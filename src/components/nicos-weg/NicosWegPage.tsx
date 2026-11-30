@@ -17,15 +17,6 @@ import { useNicosWegPlayer } from '../../hooks/useNicosWegPlayer';
 import { NICOS_LEVELS } from '../../types/nicosWeg';
 import type { NicosCue, NicosEpisodeDetail, NicosTextMode } from '../../types/nicosWeg';
 
-const SPEED_PRESETS: { label: string; value: number }[] = [
-  { label: '0.5', value: 0.5 },
-  { label: '0.75', value: 0.75 },
-  { label: '1', value: 1 },
-  { label: '1.25', value: 1.25 },
-  { label: '1.5', value: 1.5 },
-  { label: '2', value: 2 },
-];
-
 const TEXT_MODES: { mode: NicosTextMode; label: string; hint: string }[] = [
   { mode: 'bilingual', label: '中德双语', hint: '德语 + 中文翻译' },
   { mode: 'de_only', label: '仅德语', hint: '隐藏中文翻译' },
@@ -339,24 +330,8 @@ export const NicosWegPage: React.FC = () => {
 
         {/* 次控制条：速度 / 清晰度 / 文本模式 */}
         <div className="bg-white border-b border-slate-200 px-3 lg:px-5 py-2 flex flex-wrap items-center gap-x-4 gap-y-2">
-          <div className="flex items-center gap-1.5 flex-wrap">
-            <span className="text-[11px] font-semibold text-slate-500 mr-0.5">速度</span>
-            {SPEED_PRESETS.map((p) => (
-              <button
-                key={p.label}
-                type="button"
-                data-testid={`nw-speed-${p.label}`}
-                onClick={() => changeRate(p.value)}
-                aria-pressed={Math.abs(playbackRate - p.value) < 0.001}
-                className={`h-7 min-w-9 px-1.5 rounded-md text-[11px] font-bold tabular-nums border cursor-pointer transition ${
-                  Math.abs(playbackRate - p.value) < 0.001
-                    ? 'bg-indigo-600 text-white border-indigo-600'
-                    : 'bg-white text-slate-600 border-slate-200 hover:border-indigo-300'
-                }`}
-              >
-                {p.label}x
-              </button>
-            ))}
+          <div className="flex items-center gap-2">
+            <span className="text-[11px] font-semibold text-slate-500">速度</span>
             <input
               type="range"
               data-testid="nw-speed-slider"
@@ -366,9 +341,9 @@ export const NicosWegPage: React.FC = () => {
               step={0.05}
               value={playbackRate}
               onChange={(e) => changeRate(Number(e.target.value))}
-              className="w-20 accent-indigo-600 cursor-pointer"
+              className="w-28 sm:w-32 accent-indigo-600 cursor-pointer"
             />
-            <span className="text-[11px] font-bold tabular-nums text-indigo-600 w-9">
+            <span className="text-[11px] font-bold tabular-nums text-indigo-600 w-10">
               {playbackRate.toFixed(2)}x
             </span>
           </div>
@@ -602,7 +577,7 @@ export const NicosWegPage: React.FC = () => {
                   level === lv ? 'bg-white text-indigo-700 shadow-sm' : 'text-slate-500 hover:text-slate-700'
                 }`}
               >
-                {lv} · {levelCounts[lv] ?? 0}
+                {lv} · {catalogStatus === 'loading' ? '…' : levelCounts[lv] ?? 0}
               </button>
             ))}
           </div>

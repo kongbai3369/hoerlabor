@@ -21,7 +21,7 @@ import {
   nicosPageRoot,
   nicosPlayToggle,
   nicosSearchInput,
-  nicosSpeedControl,
+  setNicosSpeed,
   nicosSpeedSlider,
   nicosVideo,
   openMobileDrawer,
@@ -225,6 +225,7 @@ test.describe('Tier 2 — F02 Boundaries @regression', () => {
     await page.locator('main input[type="text"]').first().fill('Verzeihung');
     await expect(page.locator('main header')).toContainText('1/10');
 
+    await page.locator('main header').getByTitle('清空本篇听写记录').click();
     await page.locator('main header').getByTitle('清空本篇听写记录').click();
     await expect(page.locator('main header')).toContainText('0/10');
     await expect(page.locator('main input[type="text"]').first()).toHaveValue('');
@@ -869,7 +870,7 @@ test.describe('Tier 2 — F08 Boundaries @nicos-weg @r3', () => {
     };
     await waitForVideoMetadata(page, 20_000);
 
-    await nicosSpeedControl(page, '0.5').click();
+    await setNicosSpeed(page, '0.5');
     expect((await getVideoState(page)).playbackRate).toBeCloseTo(0.5, 2);
 
     const cue = detail.cues[0];
@@ -892,7 +893,7 @@ test.describe('Tier 2 — F08 Boundaries @nicos-weg @r3', () => {
     };
     await waitForVideoMetadata(page, 20_000);
 
-    await nicosSpeedControl(page, '2').click();
+    await setNicosSpeed(page, '2');
     expect((await getVideoState(page)).playbackRate).toBeCloseTo(2.0, 2);
 
     const cue = detail.cues[1] ?? detail.cues[0];
@@ -917,7 +918,7 @@ test.describe('Tier 2 — F08 Boundaries @nicos-weg @r3', () => {
       .poll(async () => (await getVideoState(page)).paused, { timeout: 10_000 })
       .toBe(false);
 
-    await nicosSpeedControl(page, '1').click();
+    await setNicosSpeed(page, '1');
     const st = await getVideoState(page);
     expect(st.paused).toBe(false);
     expect(st.playbackRate).toBeCloseTo(1.0, 2);
@@ -943,9 +944,9 @@ test.describe('Tier 2 — F08 Boundaries @nicos-weg @r3', () => {
       });
       expect((await getVideoState(page)).playbackRate).toBeLessThanOrEqual(2.0);
     } else {
-      await nicosSpeedControl(page, '0.5').click();
+      await setNicosSpeed(page, '0.5');
       expect((await getVideoState(page)).playbackRate).toBe(0.5);
-      await nicosSpeedControl(page, '2').click();
+      await setNicosSpeed(page, '2');
       expect((await getVideoState(page)).playbackRate).toBe(2.0);
     }
   });

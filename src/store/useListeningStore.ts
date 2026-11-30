@@ -85,10 +85,13 @@ interface ListeningState {
   dictationScores: Record<string, DictationScore>;
   autoPauseSeconds: number;
   isWordLookupActive: boolean;
+  isVocabQuizMode: boolean;
+  isDictationCheckMode: boolean;
   dictationInputs: Record<string, string>;
 
   // 运行时异步目录与按需详情缓存（不写入 localStorage）
   remoteCatalog: TrackListItem[];
+  isCatalogLoaded: boolean;
   loadedTrackDetails: Record<string, ListeningTrack>;
   loadingTrackId: string | null;
 
@@ -103,8 +106,11 @@ interface ListeningState {
   setAutoPauseSeconds: (sec: number) => void;
   setIsWordLookupActive: (active: boolean) => void;
   toggleWordLookup: () => void;
+  setVocabQuizMode: (active: boolean) => void;
+  setDictationCheckMode: (active: boolean) => void;
   toggleStarSegment: (segmentId: string) => void;
   markTrackCompleted: (trackId: string) => void;
+  toggleTrackCompleted: (trackId: string) => void;
   saveDictationScore: (trackId: string, correct: number, total: number) => void;
   setDictationInput: (key: string, value: string) => void;
   clearTrackDictation: (trackId: string) => void;
@@ -134,9 +140,12 @@ export const useListeningStore = create<ListeningState>()(
       dictationScores: {},
       autoPauseSeconds: 0,
       isWordLookupActive: false,
+      isVocabQuizMode: false,
+      isDictationCheckMode: false,
       dictationInputs: {},
 
       remoteCatalog: [],
+      isCatalogLoaded: false,
       loadedTrackDetails: {},
       loadingTrackId: null,
 
@@ -160,6 +169,8 @@ export const useListeningStore = create<ListeningState>()(
       setIsWordLookupActive: (active) => set({ isWordLookupActive: active }),
       toggleWordLookup: () =>
         set((state) => ({ isWordLookupActive: !state.isWordLookupActive })),
+      setVocabQuizMode: (active) => set({ isVocabQuizMode: active }),
+      setDictationCheckMode: (active) => set({ isDictationCheckMode: active }),
 
       toggleStarSegment: (segmentId) =>
         set((state) => {
@@ -176,6 +187,17 @@ export const useListeningStore = create<ListeningState>()(
           if (!trackId || state.completedTrackIds.includes(trackId)) return state;
           return {
             completedTrackIds: [...state.completedTrackIds, trackId],
+          };
+        }),
+
+      toggleTrackCompleted: (trackId) =>
+        set((state) => {
+          if (!trackId) return state;
+          const exists = state.completedTrackIds.includes(trackId);
+          return {
+            completedTrackIds: exists
+              ? state.completedTrackIds.filter((id) => id !== trackId)
+              : [...state.completedTrackIds, trackId],
           };
         }),
 
@@ -227,9 +249,16 @@ export const useListeningStore = create<ListeningState>()(
         })),
 
       deleteCustomTrack: (trackId) =>
-        set((state) => ({
-          customTracks: state.customTracks.filter((t) => t.id !== trackId),
-        })),
+        set((state) => {
+          const nextCustom = state.customTracks.filter((t) => t.id !== trackId);
+          const nextCurrentId =
+            state.currentTrackId === trackId ? SEED_TRACKS[0]?.id || '' : state.currentTrackId;
+          return {
+            customTracks: nextCustom,
+            currentTrackId: nextCurrentId,
+            completedTrackIds: state.completedTrackIds.filter((id) => id !== trackId),
+          };
+        }),
 
       loadRemoteCatalog: async () => {
         try {
@@ -247,6 +276,8 @@ export const useListeningStore = create<ListeningState>()(
           }
         } catch {
           // 离线或无扩展目录时静默降级至内嵌语料
+        } finally {
+          set({ isCatalogLoaded: true });
         }
       },
 
@@ -343,6 +374,8 @@ export const useListeningStore = create<ListeningState>()(
         dictationScores: state.dictationScores,
         autoPauseSeconds: state.autoPauseSeconds,
         isWordLookupActive: state.isWordLookupActive,
+        isVocabQuizMode: state.isVocabQuizMode,
+        isDictationCheckMode: state.isDictationCheckMode,
         dictationInputs: state.dictationInputs,
       }),
     }

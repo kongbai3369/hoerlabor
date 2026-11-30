@@ -23,7 +23,7 @@ import {
   nicosPlayToggle,
   nicosQualityToggle,
   nicosSearchInput,
-  nicosSpeedControl,
+  setNicosSpeed,
   nicosUnitFilter,
   openMobileDrawer,
   openNicosWeg,
@@ -166,7 +166,7 @@ test.describe('Tier 3 — Cross-Feature Combinations (14 Cases)', () => {
       };
       await waitForVideoMetadata(mobilePage, 20_000);
 
-      await nicosSpeedControl(mobilePage, '1.5').click();
+      await setNicosSpeed(mobilePage, '1.5');
       await nicosModeButton(mobilePage, 'de_only').click();
 
       const cue3 = detail.cues[2] ?? detail.cues[0];
@@ -219,7 +219,7 @@ test.describe('Tier 3 — Cross-Feature Combinations (14 Cases)', () => {
     await nicosEpisodeCards(page).first().click();
     await waitForVideoMetadata(page, 20_000);
 
-    await nicosSpeedControl(page, '0.5').click();
+    await setNicosSpeed(page, '0.5');
     await nicosPlayToggle(page).click();
     await expect
       .poll(async () => (await getVideoState(page)).paused, { timeout: 10_000 })
@@ -248,7 +248,7 @@ test.describe('Tier 3 — Cross-Feature Combinations (14 Cases)', () => {
     };
     await waitForVideoMetadata(page, 20_000);
 
-    await nicosSpeedControl(page, '2').click();
+    await setNicosSpeed(page, '2');
     await nicosCuePlayButtons(page).nth(Math.min(3, detail.cues.length - 1)).click();
     await page.waitForTimeout(150);
     await nicosCuePlayButtons(page).nth(0).click();
@@ -353,7 +353,7 @@ test.describe('Tier 3 — Cross-Feature Combinations (14 Cases)', () => {
       .not.toBe(sdSrc);
     await waitForVideoMetadata(page, 20_000);
 
-    await nicosSpeedControl(page, '1.25').click();
+    await setNicosSpeed(page, '1.25');
     const cue2 = detail.cues[1] ?? detail.cues[0];
     await nicosCuePlayButtons(page).nth(detail.cues[1] ? 1 : 0).click();
 

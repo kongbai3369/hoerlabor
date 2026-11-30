@@ -9,6 +9,7 @@ import {
   CheckCircle2,
   RotateCcw,
   Sparkles,
+  Trash2,
 } from 'lucide-react';
 import type { CefrLevel, SourceCategory } from '../types/listening';
 import {
@@ -43,7 +44,9 @@ export const Sidebar: React.FC<SidebarProps> = ({ onSelectTrack }) => {
     currentTrackId,
     setCurrentTrackId,
     customTracks,
+    deleteCustomTrack,
     remoteCatalog,
+    isCatalogLoaded,
     loadedTrackDetails,
     completedTrackIds,
     dictationScores,
@@ -51,6 +54,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ onSelectTrack }) => {
 
   const [isImportOpen, setIsImportOpen] = useState(false);
   const [selectedTopic, setSelectedTopic] = useState<string>('ALL');
+  const [confirmDeleteId, setConfirmDeleteId] = useState<string | null>(null);
 
   const allTracks = useMemo(
     () => mergeAllTracks(customTracks, remoteCatalog, loadedTrackDetails),
@@ -151,7 +155,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ onSelectTrack }) => {
             <h1 className="text-sm sm:text-base font-bold text-slate-900 tracking-tight flex items-center gap-1.5 flex-wrap">
               <span className="truncate">HörLabor 德语精听室</span>
               <span className="text-[10px] font-semibold px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-300 shrink-0">
-                {completedTrackIds.length}/{allTracks.length} 已练
+                {completedTrackIds.length}/{isCatalogLoaded ? allTracks.length : '…'} 已练
               </span>
             </h1>
             <p className="text-[11px] text-slate-500 font-medium truncate">
@@ -206,43 +210,47 @@ export const Sidebar: React.FC<SidebarProps> = ({ onSelectTrack }) => {
 
       {/* 动态内容分类筛选 (考级 / 新闻 / 播客 / 口语 / 自定义) */}
       <div className="p-2 border-b border-slate-200/70 bg-slate-50/60 space-y-1.5">
-        <div className="flex items-center gap-1 overflow-x-auto pb-0.5 scrollbar-none">
-          <button
-            onClick={() => setSelectedSourceCategory('ALL')}
-            className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition cursor-pointer whitespace-nowrap ${
-              selectedSourceCategory === 'ALL'
-                ? 'bg-indigo-600 text-white shadow-xs font-bold'
-                : 'bg-white text-slate-600 hover:text-slate-900 border border-slate-200/80'
-            }`}
-          >
-            全部 ({allTracks.length})
-          </button>
-          {activeCategories.map((cat) => {
-            const meta = SOURCE_CATEGORY_META[cat];
-            const active = selectedSourceCategory === cat;
-            return (
-              <button
-                key={cat}
-                onClick={() => setSelectedSourceCategory(cat)}
-                className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition cursor-pointer whitespace-nowrap inline-flex items-center gap-1 ${
-                  active
-                    ? 'bg-indigo-600 text-white shadow-xs font-bold'
-                    : 'bg-white text-slate-600 hover:text-slate-900 border border-slate-200/80'
-                }`}
-              >
-                <span>{meta.emoji}</span>
-                <span>{meta.label}</span>
-                <span className={`text-[10px] ${active ? 'text-white/80' : 'text-slate-400'}`}>
-                  {categoryCounts[cat]}
-                </span>
-              </button>
-            );
-          })}
+        <div className="relative">
+          <div className="flex items-center gap-1 overflow-x-auto lg:flex-wrap lg:overflow-visible pb-0.5 pr-5 lg:pr-0 scrollbar-none">
+            <button
+              onClick={() => setSelectedSourceCategory('ALL')}
+              className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition cursor-pointer whitespace-nowrap shrink-0 ${
+                selectedSourceCategory === 'ALL'
+                  ? 'bg-indigo-600 text-white shadow-xs font-bold'
+                  : 'bg-white text-slate-600 hover:text-slate-900 border border-slate-200/80'
+              }`}
+            >
+              全部 ({isCatalogLoaded ? allTracks.length : '…'})
+            </button>
+            {activeCategories.map((cat) => {
+              const meta = SOURCE_CATEGORY_META[cat];
+              const active = selectedSourceCategory === cat;
+              return (
+                <button
+                  key={cat}
+                  onClick={() => setSelectedSourceCategory(cat)}
+                  className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition cursor-pointer whitespace-nowrap shrink-0 inline-flex items-center gap-1 ${
+                    active
+                      ? 'bg-indigo-600 text-white shadow-xs font-bold'
+                      : 'bg-white text-slate-600 hover:text-slate-900 border border-slate-200/80'
+                  }`}
+                >
+                  <span>{meta.emoji}</span>
+                  <span>{meta.label}</span>
+                  <span className={`text-[10px] ${active ? 'text-white/80' : 'text-slate-400'}`}>
+                    {categoryCounts[cat]}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+          <div className="lg:hidden pointer-events-none absolute right-0 top-0 bottom-0 w-6 bg-gradient-to-l from-slate-50 to-transparent" />
         </div>
 
         {/* 当存在多个具体来源站点时，展示二级具体站点过滤胶囊 */}
         {availableSources.length > 1 && (
-          <div className="flex items-center gap-1 overflow-x-auto pb-0.5 scrollbar-none">
+          <div className="relative">
+            <div className="flex items-center gap-1 overflow-x-auto pb-0.5 pr-6 scrollbar-none">
             <button
               onClick={() => setSelectedSource('ALL')}
               className={`px-2 py-0.5 rounded-md text-[11px] font-medium transition cursor-pointer whitespace-nowrap ${
@@ -271,6 +279,8 @@ export const Sidebar: React.FC<SidebarProps> = ({ onSelectTrack }) => {
                 </button>
               );
             })}
+            </div>
+            <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-6 bg-gradient-to-l from-slate-50 to-transparent" />
           </div>
         )}
       </div>
@@ -396,7 +406,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ onSelectTrack }) => {
                   </span>
                 </div>
 
-                {/* 标题 + 完成打卡与听写分标 */}
+                {/* 标题 + 完成打卡、自定义删除与听写分标 */}
                 <div className="flex items-start justify-between gap-1.5 mb-1.5">
                   <h3
                     className={`text-sm font-semibold line-clamp-1 ${
@@ -405,11 +415,52 @@ export const Sidebar: React.FC<SidebarProps> = ({ onSelectTrack }) => {
                   >
                     {track.title}
                   </h3>
-                  {isCompleted && (
-                    <span title="已完成精听" className="shrink-0 mt-0.5">
-                      <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-                    </span>
-                  )}
+                  <div className="flex items-center gap-1 shrink-0 mt-0.5">
+                    {track.id.startsWith('custom-') && (
+                      <span
+                        role="button"
+                        tabIndex={0}
+                        title={confirmDeleteId === track.id ? '再次点击确认删除' : '删除此导入曲目'}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          if (confirmDeleteId === track.id) {
+                            deleteCustomTrack(track.id);
+                            setConfirmDeleteId(null);
+                          } else {
+                            setConfirmDeleteId(track.id);
+                          }
+                        }}
+                        onKeyDown={(e) => {
+                          if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            e.stopPropagation();
+                            if (confirmDeleteId === track.id) {
+                              deleteCustomTrack(track.id);
+                              setConfirmDeleteId(null);
+                            } else {
+                              setConfirmDeleteId(track.id);
+                            }
+                          }
+                        }}
+                        onMouseLeave={() => {
+                          if (confirmDeleteId === track.id) setConfirmDeleteId(null);
+                        }}
+                        className={`inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded text-[10px] font-semibold transition cursor-pointer ${
+                          confirmDeleteId === track.id
+                            ? 'bg-rose-600 text-white'
+                            : 'text-slate-400 hover:text-rose-600 hover:bg-rose-50'
+                        }`}
+                      >
+                        <Trash2 className="w-3 h-3" />
+                        {confirmDeleteId === track.id && <span>确认?</span>}
+                      </span>
+                    )}
+                    {isCompleted && (
+                      <span title="已完成精听">
+                        <CheckCircle2 className="w-4 h-4 text-emerald-600" />
+                      </span>
+                    )}
+                  </div>
                 </div>
 
                 {/* 考点 / 栏目副标签 */}
@@ -435,7 +486,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ onSelectTrack }) => {
                     <span className="inline-flex items-center gap-1 text-[11px] text-emerald-700 font-medium">
                       <Radio className="w-3 h-3 text-emerald-600" />
                       <span>
-                        原声音频 ({track.duration ? `${Math.round(track.duration)}s` : 'MP3'})
+                        原声音频 ({track.duration ? `${Math.floor(track.duration)}s` : 'MP3'})
                       </span>
                     </span>
                   ) : (

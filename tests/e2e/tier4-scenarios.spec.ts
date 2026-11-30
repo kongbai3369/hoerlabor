@@ -18,7 +18,7 @@ import {
   nicosModeButton,
   nicosPageRoot,
   nicosPlayToggle,
-  nicosSpeedControl,
+  setNicosSpeed,
   openNicosWeg,
   openTrackLibrary,
   openVocabPane,
@@ -162,7 +162,7 @@ test.describe('Tier 4 — Real-World Application Scenarios (6 Scenarios)', () =>
 
       // Step 2: de_only at 0.75x single-sentence drill
       await nicosModeButton(desktopPage, 'de_only').click();
-      await nicosSpeedControl(desktopPage, '0.75').click();
+      await setNicosSpeed(desktopPage, '0.75');
       const cue2 = detail.cues[1] ?? detail.cues[0];
       await nicosCuePlayButtons(desktopPage).nth(detail.cues[1] ? 1 : 0).click();
       expect((await getVideoState(desktopPage)).playbackRate).toBeCloseTo(0.75, 2);
@@ -200,7 +200,7 @@ test.describe('Tier 4 — Real-World Application Scenarios (6 Scenarios)', () =>
       };
       await waitForVideoMetadata(mobilePage, 20_000);
 
-      await nicosSpeedControl(mobilePage, '1.25').click();
+      await setNicosSpeed(mobilePage, '1.25');
       await nicosModeButton(mobilePage, 'de_only').click();
 
       for (const idx of [0, 2, 4]) {
@@ -250,7 +250,7 @@ test.describe('Tier 4 — Real-World Application Scenarios (6 Scenarios)', () =>
     await waitForNicosCatalogLoaded(page);
     await nicosLevelTab(page, 'B1').click();
     await nicosEpisodeCards(page).first().click();
-    await nicosSpeedControl(page, '1.5').click();
+    await setNicosSpeed(page, '1.5');
     await nicosModeButton(page, 'blind').click();
 
     await page.reload({ waitUntil: 'domcontentloaded' });

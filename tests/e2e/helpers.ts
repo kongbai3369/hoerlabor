@@ -454,22 +454,17 @@ export function nicosQualityToggle(page: Page): Locator {
     .first();
 }
 
-export function nicosSpeedControl(page: Page, rate: string): Locator {
-  return page
-    .getByTestId(`nw-speed-${rate}`)
-    .or(
-      nicosPageRoot(page).getByRole('button', {
-        name: new RegExp(`^${rate.replace('.', '\\.')}x?$`),
-      })
-    )
-    .first();
-}
-
 export function nicosSpeedSlider(page: Page): Locator {
   return page
     .getByTestId('nw-speed-slider')
     .or(nicosPageRoot(page).locator('input[type="range"][min="0.5"][max="2"]'))
     .first();
+}
+
+export async function setNicosSpeed(page: Page, rate: string): Promise<void> {
+  const slider = nicosSpeedSlider(page);
+  await slider.fill(rate);
+  await slider.dispatchEvent('change');
 }
 
 export function nicosModeButton(

@@ -41,18 +41,36 @@ export const ImportModal: React.FC<ImportModalProps> = ({ isOpen, onClose }) => 
     const rawSentences = rawGerman
       .split(/\n+|(?<=[.!?])\s+/)
       .map((s) => s.trim())
-      .filter((s) => s.length > 3);
+      .filter((s) => s.length > 1);
 
-    const chineseLines = rawChinese
+    let chineseLines = rawChinese
       .split(/\n+/)
       .map((s) => s.trim())
       .filter(Boolean);
+
+    // 若德语按句末标点拆成了多句而中文写在同一段，按中文句末标点辅助对齐
+    if (chineseLines.length > 0 && chineseLines.length < rawSentences.length) {
+      const splitByPunct = chineseLines
+        .flatMap((line) => line.split(/(?<=[。！？!?])\s*/))
+        .map((s) => s.trim())
+        .filter(Boolean);
+      if (splitByPunct.length > chineseLines.length) {
+        chineseLines = splitByPunct;
+      }
+    }
 
     const cleanAudioUrl = audioUrl.trim() || null;
     const trackId = `custom-${Date.now()}`;
     const segments: SentenceSegment[] = rawSentences.map((sent, idx) => {
       const words = sent.match(/[A-Za-zÄÖÜäöüß]+(?:-[A-Za-zÄÖÜäöüß]+)*/g) || [];
-      const clozeWords = Array.from(new Set(words.filter((w) => w.length >= 5))).slice(0, 3);
+      const longWords = words.filter((w) => w.length >= 5);
+      const fallbackWords =
+        longWords.length > 0
+          ? longWords
+          : words.filter((w) => w.length >= 3).length > 0
+          ? words.filter((w) => w.length >= 3)
+          : words.slice(0, 1);
+      const clozeWords = Array.from(new Set(fallbackWords)).slice(0, 3);
       return {
         id: `${trackId}-s${idx + 1}`,
         startTime: null,
@@ -195,7 +213,7 @@ export const ImportModal: React.FC<ImportModalProps> = ({ isOpen, onClose }) => 
 
           <div>
             <label className="block text-xs font-semibold text-slate-700 mb-1">
-              中文译文对照（可选，每行对应一句）
+              中文译文对照（可选，每行或每句对应一条德语）
             </label>
             <textarea
               rows={2}

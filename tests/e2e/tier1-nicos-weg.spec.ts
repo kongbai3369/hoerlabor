@@ -16,7 +16,7 @@ import {
   nicosPlayToggle,
   nicosQualityToggle,
   nicosSearchInput,
-  nicosSpeedControl,
+  setNicosSpeed,
   nicosSpeedSlider,
   nicosUnitFilter,
   nicosVideo,
@@ -431,7 +431,7 @@ test.describe('Tier 1 — F08: Nicos Weg Playback Rate Control 0.5–2.0 @nicos-
       ['1.5', 1.5],
       ['2', 2.0],
     ] as const) {
-      await nicosSpeedControl(page, label).click();
+      await setNicosSpeed(page, label);
       const st = await getVideoState(page);
       expect(st.playbackRate).toBeCloseTo(rate, 2);
     }
@@ -448,7 +448,7 @@ test.describe('Tier 1 — F08: Nicos Weg Playback Rate Control 0.5–2.0 @nicos-
       .poll(async () => (await getVideoState(page)).paused, { timeout: 10_000 })
       .toBe(false);
 
-    await nicosSpeedControl(page, '2').click();
+    await setNicosSpeed(page, '2');
     const st = await getVideoState(page);
     expect(st.playbackRate).toBeCloseTo(2.0, 2);
     expect(st.paused).toBe(false);
@@ -461,7 +461,7 @@ test.describe('Tier 1 — F08: Nicos Weg Playback Rate Control 0.5–2.0 @nicos-
     await waitForNicosCatalogLoaded(page);
     await selectEpisodeAndCaptureDetail(page, 0);
 
-    await nicosSpeedControl(page, '0.75').click();
+    await setNicosSpeed(page, '0.75');
 
     await nicosLevelTab(page, 'A2').click();
     await selectEpisodeAndCaptureDetail(page, 0);
@@ -481,7 +481,7 @@ test.describe('Tier 1 — F08: Nicos Weg Playback Rate Control 0.5–2.0 @nicos-
     await waitForNicosCatalogLoaded(page);
     await selectEpisodeAndCaptureDetail(page, 0);
 
-    await nicosSpeedControl(page, '1.5').click();
+    await setNicosSpeed(page, '1.5');
     await expect
       .poll(async () => (await getVideoState(page)).playbackRate)
       .toBeCloseTo(1.5, 2);
@@ -509,9 +509,9 @@ test.describe('Tier 1 — F08: Nicos Weg Playback Rate Control 0.5–2.0 @nicos-
       await slider.dispatchEvent('change');
       expect((await getVideoState(page)).playbackRate).toBeCloseTo(1.8, 1);
     } else {
-      await nicosSpeedControl(page, '0.5').click();
+      await setNicosSpeed(page, '0.5');
       expect((await getVideoState(page)).playbackRate).toBeCloseTo(0.5, 2);
-      await nicosSpeedControl(page, '2').click();
+      await setNicosSpeed(page, '2');
       expect((await getVideoState(page)).playbackRate).toBeCloseTo(2.0, 2);
     }
   });

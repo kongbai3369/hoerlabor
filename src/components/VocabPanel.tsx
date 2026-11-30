@@ -54,10 +54,14 @@ export const VocabPanel: React.FC<VocabPanelProps> = ({
   track,
   activeSegmentIndex,
 }) => {
-  const { savedVocab, toggleSaveVocab } = useListeningStore();
+  const { savedVocab, toggleSaveVocab, isVocabQuizMode, setVocabQuizMode } = useListeningStore();
   const [activeTab, setActiveTab] = useState<'track' | 'saved'>('track');
   const [copied, setCopied] = useState(false);
-  const [isQuizMode, setIsQuizMode] = useState(false);
+  const isQuizMode = isVocabQuizMode;
+  const setIsQuizMode = (updater: boolean | ((prev: boolean) => boolean)) => {
+    const next = typeof updater === 'function' ? updater(isVocabQuizMode) : updater;
+    setVocabQuizMode(next);
+  };
   const [revealedQuizWords, setRevealedQuizWords] = useState<Record<string, boolean>>({});
   const activeItemRef = useRef<HTMLDivElement | null>(null);
 

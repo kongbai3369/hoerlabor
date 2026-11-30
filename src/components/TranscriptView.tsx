@@ -88,8 +88,12 @@ export const TranscriptView: React.FC<TranscriptViewProps> = ({
     starredSegmentIds,
     completedTrackIds,
     isWordLookupActive,
+    isDictationCheckMode,
+    setDictationCheckMode,
     toggleWordLookup,
     toggleStarSegment,
+    markTrackCompleted,
+    toggleTrackCompleted,
     saveDictationScore,
     setDictationInput,
     clearTrackDictation,
@@ -100,6 +104,8 @@ export const TranscriptView: React.FC<TranscriptViewProps> = ({
   const [onlyStarred, setOnlyStarred] = useState(false);
   const [focusedInputKey, setFocusedInputKey] = useState<string | null>(null);
   const [lookupNotice, setLookupNotice] = useState<string | null>(null);
+  const [dictationCheckedTracks, setDictationCheckedTracks] = useState<Record<string, boolean>>({});
+  const [confirmClearDictation, setConfirmClearDictation] = useState(false);
 
   const segmentRefs = useRef<Record<number, HTMLDivElement | null>>({});
   const inputRefs = useRef<Record<string, HTMLInputElement | null>>({});
@@ -203,11 +209,22 @@ export const TranscriptView: React.FC<TranscriptViewProps> = ({
     return { totalBlanks: total, correctBlanks: correct };
   }, [dictationInputs, track.id, track.segments]);
 
+  const isDictationPendingCheck =
+    isDictationCheckMode && !dictationCheckedTracks[track.id];
+
+  const filledBlanksCount = useMemo(
+    () => allBlankKeys.filter((k) => Boolean(dictationInputs[k]?.trim())).length,
+    [allBlankKeys, dictationInputs]
+  );
+
   useEffect(() => {
     if (displayMode === 'dictation' && totalBlanks > 0) {
       const hasAnyInput = allBlankKeys.some((k) => Boolean(dictationInputs[k]?.trim()));
       if (hasAnyInput) {
         saveDictationScore(track.id, correctBlanks, totalBlanks);
+        if (correctBlanks === totalBlanks) {
+          markTrackCompleted(track.id);
+        }
       }
     }
   }, [
@@ -215,6 +232,7 @@ export const TranscriptView: React.FC<TranscriptViewProps> = ({
     correctBlanks,
     dictationInputs,
     displayMode,
+    markTrackCompleted,
     saveDictationScore,
     totalBlanks,
     track.id,
@@ -294,6 +312,7 @@ export const TranscriptView: React.FC<TranscriptViewProps> = ({
           const isCorrect = isGermanWordMatch(userVal, token);
           const isCaseOnlyDiff =
             !isCorrect && isGermanLettersMatchIgnoringCase(userVal, token);
+          const showJudgement = !isDictationPendingCheck;
           const widthCh = Math.max(token.length + 3, 8);
 
           return (
@@ -310,30 +329,35 @@ export const TranscriptView: React.FC<TranscriptViewProps> = ({
                   type="text"
                   value={userVal}
                   onFocus={() => setFocusedInputKey(inputKey)}
-                  onChange={(e) => setDictationInput(inputKey, e.target.value)}
+                  onChange={(e) => {
+                    setDictationInput(inputKey, e.target.value);
+                    if (isDictationCheckMode && dictationCheckedTracks[track.id]) {
+                      setDictationCheckedTracks((prev) => ({ ...prev, [track.id]: false }));
+                    }
+                  }}
                   onKeyDown={(e) => handleKeyDownCloze(inputKey, e)}
                   placeholder={'_'.repeat(token.length)}
                   style={{ width: `${widthCh}ch` }}
                   className={`px-2.5 py-1 text-base font-mono rounded-lg border outline-none transition-all text-center shadow-xs ${
-                    isCorrect
+                    showJudgement && isCorrect
                       ? 'bg-emerald-50 border-emerald-500 text-emerald-800 font-bold ring-1 ring-emerald-500/20'
-                      : isCaseOnlyDiff
+                      : showJudgement && isCaseOnlyDiff
                       ? 'bg-amber-50 border-amber-500 text-amber-900 font-semibold ring-1 ring-amber-400/30'
-                      : userVal.length > 0
+                      : showJudgement && userVal.length > 0
                       ? 'bg-rose-50/70 border-rose-300 text-rose-900 font-medium'
                       : 'bg-white border-slate-300 text-slate-900 focus:border-indigo-600 focus:ring-2 focus:ring-indigo-500/20'
                   }`}
                 />
-                {isCorrect && (
+                {showJudgement && isCorrect && (
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 ml-1 shrink-0" />
                 )}
               </span>
-              {isCaseOnlyDiff && !showAnswerHints && (
+              {showJudgement && isCaseOnlyDiff && !showAnswerHints && (
                 <span className="text-[11px] text-amber-700 font-medium mt-0.5">
                   拼写正确 · 注意大小写
                 </span>
               )}
-              {showAnswerHints && !isCorrect && (
+              {showAnswerHints && !(showJudgement && isCorrect) && (
                 <span className="text-xs text-amber-700 font-mono mt-1 font-semibold">
                   答案: {token}
                 </span>
@@ -387,12 +411,19 @@ export const TranscriptView: React.FC<TranscriptViewProps> = ({
               <span className="text-[11px] text-emerald-700 font-medium bg-emerald-50/70 border border-emerald-200 px-2 py-0.5 rounded-full">
                 🎧 {track.audioUrl ? '德语原声' : 'TTS 驱动'} · {track.segments.length} 句
               </span>
-              {isTrackCompleted && (
-                <span className="inline-flex items-center gap-1 text-[11px] text-emerald-800 bg-emerald-100/80 border border-emerald-300 px-2 py-0.5 rounded-full font-semibold">
-                  <CheckCircle2 className="w-3 h-3" />
-                  <span>已精听</span>
-                </span>
-              )}
+              <button
+                type="button"
+                onClick={() => toggleTrackCompleted(track.id)}
+                title={isTrackCompleted ? '点击取消已练标记' : '手动标记本篇为已练'}
+                className={`inline-flex items-center gap-1 text-[11px] px-2 py-0.5 rounded-full font-semibold border transition cursor-pointer ${
+                  isTrackCompleted
+                    ? 'text-emerald-800 bg-emerald-100/80 border-emerald-300 hover:bg-emerald-200/70'
+                    : 'text-slate-600 bg-white border-slate-200 hover:border-emerald-300 hover:text-emerald-700'
+                }`}
+              >
+                <CheckCircle2 className="w-3 h-3" />
+                <span>{isTrackCompleted ? '已精听' : '标记已练'}</span>
+              </button>
               {track.originalPageUrl && (
                 <a
                   href={track.originalPageUrl}
@@ -471,10 +502,52 @@ export const TranscriptView: React.FC<TranscriptViewProps> = ({
               </div>
 
               <div className="text-xs text-slate-600 font-medium">
-                <span className="font-bold text-emerald-600">
-                  {correctBlanks}/{totalBlanks}
-                </span>
+                {isDictationPendingCheck ? (
+                  <span className="font-bold text-slate-700">
+                    已填 {filledBlanksCount}/{totalBlanks}
+                  </span>
+                ) : (
+                  <span className="font-bold text-emerald-600">
+                    {correctBlanks}/{totalBlanks}
+                  </span>
+                )}
               </div>
+
+              {isDictationCheckMode && (
+                <button
+                  type="button"
+                  onClick={() =>
+                    setDictationCheckedTracks((prev) => ({
+                      ...prev,
+                      [track.id]: !prev[track.id],
+                    }))
+                  }
+                  className="px-2 py-0.5 rounded bg-indigo-600 hover:bg-indigo-700 text-xs text-white font-semibold transition cursor-pointer shadow-2xs"
+                >
+                  {isDictationPendingCheck ? '核对' : '隐藏判分'}
+                </button>
+              )}
+
+              <button
+                type="button"
+                onClick={() => {
+                  const next = !isDictationCheckMode;
+                  setDictationCheckMode(next);
+                  setDictationCheckedTracks((prev) => ({ ...prev, [track.id]: false }));
+                }}
+                title={
+                  isDictationCheckMode
+                    ? '当前为交卷核对模式（点击切回即时判分）'
+                    : '当前为即时判分模式（点击切换为交卷后再核对）'
+                }
+                className={`px-2 py-0.5 rounded border text-xs font-semibold transition cursor-pointer shadow-2xs ${
+                  isDictationCheckMode
+                    ? 'bg-indigo-50 border-indigo-300 text-indigo-700'
+                    : 'bg-white border-slate-200 hover:bg-slate-50 text-slate-600'
+                }`}
+              >
+                {isDictationCheckMode ? '交卷核对' : '即时判分'}
+              </button>
 
               <button
                 onClick={() => setShowAnswerHints((prev) => !prev)}
@@ -484,11 +557,28 @@ export const TranscriptView: React.FC<TranscriptViewProps> = ({
               </button>
 
               <button
-                onClick={() => clearTrackDictation(track.id)}
+                type="button"
+                onClick={() => {
+                  if (!confirmClearDictation && filledBlanksCount > 0) {
+                    setConfirmClearDictation(true);
+                    return;
+                  }
+                  clearTrackDictation(track.id);
+                  setDictationCheckedTracks((prev) => ({ ...prev, [track.id]: false }));
+                  setConfirmClearDictation(false);
+                }}
+                onMouseLeave={() => {
+                  if (confirmClearDictation) setConfirmClearDictation(false);
+                }}
                 title="清空本篇听写记录"
-                className="p-1 rounded bg-white border border-slate-200 hover:bg-rose-50 hover:text-rose-600 hover:border-rose-200 text-slate-500 transition cursor-pointer shadow-2xs"
+                className={`inline-flex items-center gap-1 px-1.5 py-1 rounded border text-xs font-semibold transition cursor-pointer shadow-2xs ${
+                  confirmClearDictation
+                    ? 'bg-rose-600 border-rose-600 text-white'
+                    : 'bg-white border-slate-200 hover:bg-rose-50 hover:text-rose-600 hover:border-rose-200 text-slate-500'
+                }`}
               >
                 <RotateCcw className="w-3.5 h-3.5" />
+                {confirmClearDictation && <span>确认清空?</span>}
               </button>
             </div>
           )}
@@ -529,7 +619,7 @@ export const TranscriptView: React.FC<TranscriptViewProps> = ({
       )}
 
       {/* 句子卡片流：留足安全底距，绝不被底部播放器遮挡 */}
-      <div className="flex-1 overflow-y-auto px-3.5 sm:px-4 md:px-8 py-5 sm:py-6 pb-[calc(9rem+env(safe-area-inset-bottom,0px))] md:pb-40 space-y-4">
+      <div className="flex-1 overflow-y-auto px-3.5 sm:px-4 md:px-8 py-5 sm:py-6 pb-[calc(11.5rem+env(safe-area-inset-bottom,0px))] md:pb-40 space-y-4">
         {isLoadingDetail && track.segments.length === 0 ? (
           <div className="flex flex-col items-center justify-center py-20 text-slate-500 gap-3">
             <Loader2 className="w-6 h-6 animate-spin text-indigo-600" />
