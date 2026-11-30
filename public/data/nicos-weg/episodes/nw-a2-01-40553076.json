@@ -1,0 +1,585 @@
+{
+  "id": "nw-a2-01-40553076",
+  "dwId": 40553076,
+  "level": "A2",
+  "episodeNumber": 1,
+  "title": "Lebenslinien",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 8.88,
+      "endTime": 11.72,
+      "german": "– Nico kommt aus Spanien nach Deutschland.",
+      "chinese": "– 尼科从西班牙来到德国。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 11.76,
+      "endTime": 14.48,
+      "german": "Er verliert am Flughafen seine Tasche.",
+      "chinese": "他在机场丢了包。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 14.64,
+      "endTime": 19.0,
+      "german": "In der Tasche waren sein Pass und die Adresse seiner Tante Yara.",
+      "chinese": "包里有他的护照和他阿姨亚拉的地址。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 19.84,
+      "endTime": 21.32,
+      "german": "– Alles okay?",
+      "chinese": "- 一切还好吧？"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 21.44,
+      "endTime": 24.92,
+      "german": "– Die kleine Emma und ihre Tante Lisa wollen ihm helfen.",
+      "chinese": "– 小艾玛和她的姨妈丽莎想帮助他。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 24.96,
+      "endTime": 27.08,
+      "german": "– Du willst zu deiner Tante? Zu Yara?",
+      "chinese": "– 你想去你姨妈那里吗？去雅拉？"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 27.12,
+      "endTime": 28.68,
+      "german": "Komm, wir helfen dir!",
+      "chinese": "来吧，我们会帮助你！"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 28.76,
+      "endTime": 30.04,
+      "german": "– Yippie!",
+      "chinese": "– 耶皮！"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 30.16,
+      "endTime": 33.96,
+      "german": "– Nico kann für ein paar Tage in Lisas Wohngemeinschaft bleiben.",
+      "chinese": "– 尼科可以在丽莎的合租公寓住几天。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 34.4,
+      "endTime": 38.44,
+      "german": "In der WG lernt er Lisas Mitbewohner Sebastian und Nina kennen.",
+      "chinese": "在合租公寓里，他遇到了丽莎的室友塞巴斯蒂安和尼娜。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 38.56,
+      "endTime": 39.68,
+      "german": "– Wer ist denn das?",
+      "chinese": "- 那是谁？"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 39.68,
+      "endTime": 40.88,
+      "german": "– Das ist Nico.",
+      "chinese": "– 这是尼科。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 41.4,
+      "endTime": 46.12,
+      "german": "– Sie wollen Nico helfen, seine Tante Yara und ihren Fahrradladen zu finden.",
+      "chinese": "– 他们想帮助尼科找到他的阿姨雅拉和她的自行车店。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 46.16,
+      "endTime": 47.6,
+      "german": "– Also, Freunde, ich habe 'ne Idee! Wir …",
+      "chinese": "– 好吧，朋友们，我有一个主意！我们 …"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 47.96,
+      "endTime": 51.04,
+      "german": "wir posten das Foto von Yara bei Book und fragen: ...",
+      "chinese": "我们将 Yara 的照片贴在 Book 上并询问：..."
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 51.68,
+      "endTime": 53.36,
+      "german": "Wer kennt diesen Fahrradladen?",
+      "chinese": "谁知道这家自行车店？"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 54.12,
+      "endTime": 57.64,
+      "german": "– Auf einer WG-Party lernt Nico Selma kennen.",
+      "chinese": "– 尼科在一次合租公寓聚会上遇见了塞尔玛。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 57.88,
+      "endTime": 61.52,
+      "german": "Sie ist mit ihrer Familie aus Syrien nach Deutschland geflüchtet.",
+      "chinese": "她与家人逃离叙利亚前往德国。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 61.6,
+      "endTime": 63.16,
+      "german": "– Hi, ich bin Nico.",
+      "chinese": "– 嗨，我是尼科。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 63.68,
+      "endTime": 65.64,
+      "german": "Ich komme aus Spanien, aus Sevilla.",
+      "chinese": "我来自西班牙，来自塞维利亚。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 65.68,
+      "endTime": 67.56,
+      "german": "– Ich bin Selma. Ich komme aus Syrien.",
+      "chinese": "– 我是塞尔玛。我来自叙利亚。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 68.56,
+      "endTime": 71.92,
+      "german": "– Für Selmas Familie gibt es gute Nachrichten.",
+      "chinese": "– 塞尔玛的家人有个好消息。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 71.96,
+      "endTime": 75.16,
+      "german": "– Die Aufenthaltserlaubnis! Wir dürfen in Deutschland bleiben!",
+      "chinese": "– 居留证！我们可以留在德国！"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 76.04,
+      "endTime": 80.28,
+      "german": "– Ein paar Tage später findet Selma Nicos Tasche.",
+      "chinese": "– 几天后，塞尔玛找到了尼科的包。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 80.4,
+      "endTime": 84.24,
+      "german": "– Du, Lisa? Nico von der Party, der bei euch gewohnt hat, …",
+      "chinese": "– 你，丽莎？和你住在一起的派对上的妮可……"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 84.48,
+      "endTime": 86.12,
+      "german": "... der hat doch seine Tasche verloren?",
+      "chinese": "……他丢了包？"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 86.72,
+      "endTime": 88.84,
+      "german": "– Die beiden treffen sich.",
+      "chinese": "– 两人相遇。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 89.88,
+      "endTime": 91.56,
+      "german": "– Ist das …? – Deine Tasche?",
+      "chinese": "– 那是……？ – 你的包？"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 91.6,
+      "endTime": 94.2,
+      "german": "– Nico bekommt seine Tasche zurück.",
+      "chinese": "– 尼科拿回了他的包。"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 94.24,
+      "endTime": 95.48,
+      "german": "– Ja, das gefällt mir.",
+      "chinese": "– 是的，我喜欢这样。"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 96.24,
+      "endTime": 99.52,
+      "german": "– Selma und Nico verbringen viel Zeit miteinander",
+      "chinese": "– 塞尔玛和尼科花了很多时间在一起"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 99.56,
+      "endTime": 101.16,
+      "german": "und werden Freunde.",
+      "chinese": "并成为朋友。"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 101.6,
+      "endTime": 105.44,
+      "german": "Auch mit Max und Tarek versteht Nico sich gut.",
+      "chinese": "尼科与马克斯和塔里克也相处得很好。"
+    },
+    {
+      "id": "c34",
+      "index": 33,
+      "startTime": 105.8,
+      "endTime": 108.12,
+      "german": "Er erzählt Max von seinen Sorgen.",
+      "chinese": "他告诉麦克斯他的担忧。"
+    },
+    {
+      "id": "c35",
+      "index": 34,
+      "startTime": 108.16,
+      "endTime": 110.0,
+      "german": "– Mein Vater sagt immer, ich muss studieren.",
+      "chinese": "– 我父亲总是说我必须学习。"
+    },
+    {
+      "id": "c36",
+      "index": 35,
+      "startTime": 110.32,
+      "endTime": 111.76,
+      "german": "Ich will weg von Zuhause.",
+      "chinese": "我想离开家。"
+    },
+    {
+      "id": "c37",
+      "index": 36,
+      "startTime": 111.84,
+      "endTime": 114.24,
+      "german": "– Doch dann gibt es ein Problem.",
+      "chinese": "– 但接下来有一个问题。"
+    },
+    {
+      "id": "c38",
+      "index": 37,
+      "startTime": 115.0,
+      "endTime": 117.2,
+      "german": "– Du kannst nur noch zwei Tage in der WG bleiben,",
+      "chinese": "– 你只能在合租公寓多住两天，"
+    },
+    {
+      "id": "c39",
+      "index": 38,
+      "startTime": 117.24,
+      "endTime": 119.4,
+      "german": "dann musst du umziehen. Verstehst du?",
+      "chinese": "那么你必须移动。你明白吗？"
+    },
+    {
+      "id": "c40",
+      "index": 39,
+      "startTime": 119.44,
+      "endTime": 123.84,
+      "german": "– Nico muss die WG verlassen und eine neue Unterkunft suchen.",
+      "chinese": "– 尼科必须离开合租公寓并寻找新的住所。"
+    },
+    {
+      "id": "c41",
+      "index": 40,
+      "startTime": 124.2,
+      "endTime": 128.0,
+      "german": "Im Restaurant von Max und Tarek lernt er Inge kennen.",
+      "chinese": "他在麦克斯和塔里克的餐厅遇见了英格。"
+    },
+    {
+      "id": "c42",
+      "index": 41,
+      "startTime": 128.12,
+      "endTime": 131.24,
+      "german": "Nico kann für einige Zeit bei ihr wohnen.",
+      "chinese": "尼科可以和她一起生活一段时间。"
+    },
+    {
+      "id": "c43",
+      "index": 42,
+      "startTime": 131.36,
+      "endTime": 132.72,
+      "german": "– Ich habe doch Platz.",
+      "chinese": "– 我有空间。"
+    },
+    {
+      "id": "c44",
+      "index": 43,
+      "startTime": 132.76,
+      "endTime": 135.36,
+      "german": "Der nette junge Mann kann gerne ein paar Tage bei mir wohnen.",
+      "chinese": "欢迎这位好年轻人来和我一起住几天。"
+    },
+    {
+      "id": "c45",
+      "index": 44,
+      "startTime": 135.88,
+      "endTime": 139.56,
+      "german": "– Nico und Lisa finden schließlich Yaras Fahrradladen.",
+      "chinese": "– 尼科和丽莎终于找到了雅拉的自行车店。"
+    },
+    {
+      "id": "c46",
+      "index": 45,
+      "startTime": 139.72,
+      "endTime": 140.8,
+      "german": "– Das ist der Fahrradladen!",
+      "chinese": "– 这是自行车店！"
+    },
+    {
+      "id": "c47",
+      "index": 46,
+      "startTime": 141.12,
+      "endTime": 144.12,
+      "german": "– Doch er ist geschlossen und Yara ist nicht da.",
+      "chinese": "– 但它已经关门了，雅拉也不在那里。"
+    },
+    {
+      "id": "c48",
+      "index": 47,
+      "startTime": 145.72,
+      "endTime": 150.16,
+      "german": "Nico findet heraus, dass Max und Tarek Yara kennen.",
+      "chinese": "尼科发现麦克斯和塔里克认识雅拉。"
+    },
+    {
+      "id": "c49",
+      "index": 48,
+      "startTime": 151.96,
+      "endTime": 152.88,
+      "german": "– Du kennst Yara?",
+      "chinese": "– 你认识雅拉吗？"
+    },
+    {
+      "id": "c50",
+      "index": 49,
+      "startTime": 152.96,
+      "endTime": 154.52,
+      "german": "– Das ist meine Tante!",
+      "chinese": "——这是我阿姨！"
+    },
+    {
+      "id": "c51",
+      "index": 50,
+      "startTime": 155.16,
+      "endTime": 157.84,
+      "german": "– Aber auch sie wissen nicht, wo Yara ist.",
+      "chinese": "– 但他们也不知道雅拉在哪里。"
+    },
+    {
+      "id": "c52",
+      "index": 51,
+      "startTime": 157.88,
+      "endTime": 159.08,
+      "german": "– Sie kommt wieder!",
+      "chinese": "– 她回来了！"
+    },
+    {
+      "id": "c53",
+      "index": 52,
+      "startTime": 159.12,
+      "endTime": 160.56,
+      "german": "– Doch dann ...",
+      "chinese": "– 但是然后..."
+    },
+    {
+      "id": "c54",
+      "index": 53,
+      "startTime": 164.08,
+      "endTime": 165.4,
+      "german": "– Nico!",
+      "chinese": "– 尼科！"
+    },
+    {
+      "id": "c55",
+      "index": 54,
+      "startTime": 177.28,
+      "endTime": 179.68,
+      "german": "– Was machst du denn hier?",
+      "chinese": "– 你在这里做什么？"
+    },
+    {
+      "id": "c56",
+      "index": 55,
+      "startTime": 181.84,
+      "endTime": 183.4,
+      "german": "Tarek … – Hi!",
+      "chinese": "塔里克……——嗨！"
+    },
+    {
+      "id": "c57",
+      "index": 56,
+      "startTime": 184.92,
+      "endTime": 186.2,
+      "german": "– Ihr kennt euch?",
+      "chinese": "– 你们认识吗？"
+    },
+    {
+      "id": "c58",
+      "index": 57,
+      "startTime": 186.24,
+      "endTime": 188.08,
+      "german": "– Ja, ich helfe manchmal im Restaurant.",
+      "chinese": "– 是的，我有时在餐厅帮忙。"
+    },
+    {
+      "id": "c59",
+      "index": 58,
+      "startTime": 188.48,
+      "endTime": 189.88,
+      "german": "– Und du sprichst Deutsch!",
+      "chinese": "– 而且你会说德语！"
+    },
+    {
+      "id": "c60",
+      "index": 59,
+      "startTime": 190.32,
+      "endTime": 192.44,
+      "german": "– Ein bisschen. Ich mache einen Audiokurs.",
+      "chinese": "- 一点点。我正在上音频课程。"
+    },
+    {
+      "id": "c61",
+      "index": 60,
+      "startTime": 192.6,
+      "endTime": 195.12,
+      "german": "– Wie lange bist du denn schon in Deutschland?",
+      "chinese": "– 您来德国多久了？"
+    },
+    {
+      "id": "c62",
+      "index": 61,
+      "startTime": 195.28,
+      "endTime": 200.72,
+      "german": "– Ich bin vor ein paar Wochen nach Deutschland gekommen.",
+      "chinese": "– 几周前我来到了德国。"
+    },
+    {
+      "id": "c63",
+      "index": 62,
+      "startTime": 201.88,
+      "endTime": 204.28,
+      "german": "– Aber warum? Ich meine, was machst du hier?",
+      "chinese": "- 但为什么？我的意思是，你在这里做什么？"
+    },
+    {
+      "id": "c64",
+      "index": 63,
+      "startTime": 204.32,
+      "endTime": 206.0,
+      "german": "– Nico hat dich gesucht.",
+      "chinese": "– 尼科在找你。"
+    },
+    {
+      "id": "c65",
+      "index": 64,
+      "startTime": 206.16,
+      "endTime": 208.12,
+      "german": "– Aber du warst in der Schweiz.",
+      "chinese": "– 但你当时在瑞士。"
+    },
+    {
+      "id": "c66",
+      "index": 65,
+      "startTime": 208.16,
+      "endTime": 209.32,
+      "german": "– Woher weißt du das?",
+      "chinese": "– 你怎么知道的？"
+    },
+    {
+      "id": "c67",
+      "index": 66,
+      "startTime": 209.44,
+      "endTime": 211.52,
+      "german": "– Das ist eine lange Geschichte.",
+      "chinese": "– 这是一个很长的故事。"
+    },
+    {
+      "id": "c68",
+      "index": 67,
+      "startTime": 212.24,
+      "endTime": 217.04,
+      "german": "– Okay. Und ich möchte die ganze Geschichte von Anfang an hören.",
+      "chinese": "- 好的。我想从头听听整个故事。"
+    },
+    {
+      "id": "c69",
+      "index": 68,
+      "startTime": 217.16,
+      "endTime": 222.24,
+      "german": "– Pass auf: Wir gehen alle ins Restaurant, ich koche etwas",
+      "chinese": "– 注意：我们都去餐厅了，我在做饭"
+    },
+    {
+      "id": "c70",
+      "index": 69,
+      "startTime": 222.28,
+      "endTime": 225.16,
+      "german": "und nach dem Essen erzählen wir dir alles.",
+      "chinese": "晚餐后我们会告诉你一切。"
+    },
+    {
+      "id": "c71",
+      "index": 70,
+      "startTime": 226.6,
+      "endTime": 228.4,
+      "german": "– Ja. Okay.",
+      "chinese": "- 是的。好的。"
+    },
+    {
+      "id": "c72",
+      "index": 71,
+      "startTime": 228.52,
+      "endTime": 228.88,
+      "german": "– Okay.",
+      "chinese": "- 好的。"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": "nw-b1-68-38594790",
+  "dwId": 38594790,
+  "level": "B1",
+  "episodeNumber": 68,
+  "title": "Kultur",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 8.84,
+      "endTime": 11.52,
+      "german": "– Entschuldigen Sie, dass ich Sie störe.",
+      "chinese": "- 很抱歉打扰你。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 11.56,
+      "endTime": 12.28,
+      "german": "Guten Tag.",
+      "chinese": "再会。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 12.32,
+      "endTime": 13.28,
+      "german": "– Guten Tag.",
+      "chinese": "- 再会。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 13.68,
+      "endTime": 15.24,
+      "german": "– Sie stören nicht.",
+      "chinese": "– 他们不会打扰你。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 15.28,
+      "endTime": 17.36,
+      "german": "Bitte, setzen Sie sich.",
+      "chinese": "请坐。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 17.4,
+      "endTime": 19.68,
+      "german": "– Ich habe leider nicht viel Zeit.",
+      "chinese": "– 不幸的是我没有太多时间。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 20.44,
+      "endTime": 22.52,
+      "german": "Ich habe kurzfristig zwei Tickets",
+      "chinese": "我临时有两张票"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 22.56,
+      "endTime": 25.36,
+      "german": "für eine spannende Kulturveranstaltung in der Stadt bekommen.",
+      "chinese": "在这座城市举办激动人心的文化活动。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 25.76,
+      "endTime": 28.52,
+      "german": "Es wird eine sehr interessante Ausstellung geben",
+      "chinese": "将会有一个非常有趣的展览"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 28.56,
+      "endTime": 31.4,
+      "german": "und ein neues Theaterstück wird aufgeführt.",
+      "chinese": "并上演一出新戏。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 31.44,
+      "endTime": 34.68,
+      "german": "Danach gibt es noch einen tollen Film im Kino.",
+      "chinese": "之后电影院里有一部很棒的电影。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 35.4,
+      "endTime": 37.72,
+      "german": "– Das klingt interessant.",
+      "chinese": "– 听起来很有趣。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 38.4,
+      "endTime": 41.4,
+      "german": "– Ja, das ist auch sehr interessant, weil",
+      "chinese": "– 是的，这也很有趣，因为"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 41.44,
+      "endTime": 47.08,
+      "german": "die Ausstellungen das aktuelle Thema Flucht und Heimat haben.",
+      "chinese": "展览的当前主题是逃离和家园。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 47.2,
+      "endTime": 48.88,
+      "german": "Und ich dachte,",
+      "chinese": "我想"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 48.92,
+      "endTime": 53.8,
+      "german": "es wäre vielleicht schön, wenn Selma mich begleitet.",
+      "chinese": "如果塞尔玛陪着我也许会很好。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 55.48,
+      "endTime": 60.64,
+      "german": "– Selma hat dafür leider keine Zeit.",
+      "chinese": "– 不幸的是，塞尔玛没有时间。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 60.72,
+      "endTime": 64.76,
+      "german": "– Ibrahim, du solltest Selma gehen lassen.",
+      "chinese": "– 易卜拉欣，你应该放塞尔玛。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 71.56,
+      "endTime": 74.4,
+      "german": "– Also, mich würde interessieren, wobei ich dir helfen soll,",
+      "chinese": "– 嗯，我有兴趣知道我应该帮助你什么，"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 74.44,
+      "endTime": 76.72,
+      "german": "weil ich deine Eltern gerade eiskalt anlügen musste.",
+      "chinese": "因为我不得不冷血地对你的父母撒谎。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 76.76,
+      "endTime": 78.64,
+      "german": "– Es tut mir leid, es war eine Notlüge!",
+      "chinese": "– 对不起，这是一个善意的谎言！"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 78.68,
+      "endTime": 79.72,
+      "german": "Ich muss zu Nico!",
+      "chinese": "我得去尼科！"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 79.76,
+      "endTime": 81.6,
+      "german": "Weißt du, wo er ist?",
+      "chinese": "你知道他在哪里吗？"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 81.64,
+      "endTime": 84.2,
+      "german": "– Ja komm! Wir müssen uns beeilen!",
+      "chinese": "– 是的，来吧！我们得快点！"
+    }
+  ]
+}

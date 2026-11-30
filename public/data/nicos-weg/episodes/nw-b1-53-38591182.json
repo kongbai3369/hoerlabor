@@ -1,0 +1,201 @@
+{
+  "id": "nw-b1-53-38591182",
+  "dwId": 38591182,
+  "level": "B1",
+  "episodeNumber": 53,
+  "title": "Peinlich?!",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 8.8,
+      "endTime": 11.4,
+      "german": "– Hallo? Wir wurden gerufen!",
+      "chinese": "- 你好？我们被召唤了！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 11.44,
+      "endTime": 16.04,
+      "german": "– Hallo! Ja! Das Ganze ist uns wirklich unglaublich peinlich,",
+      "chinese": "- 你好！是的！整件事对我们来说真的非常尴尬"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 16.08,
+      "endTime": 18.52,
+      "german": "aber es handelt sich um ein ärgerliches Missverständnis.",
+      "chinese": "但这是一个令人恼火的误解。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 18.56,
+      "endTime": 19.6,
+      "german": "– Ein Missverständnis?",
+      "chinese": "– 误会？"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 19.64,
+      "endTime": 21.6,
+      "german": "– Ja. Wir können das aber alles erklären.",
+      "chinese": "- 是的。但我们可以解释一切。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 21.64,
+      "endTime": 22.08,
+      "german": "– Mhm.",
+      "chinese": "– 嗯。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 22.12,
+      "endTime": 22.84,
+      "german": "– Max?",
+      "chinese": "- 最大限度？"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 22.88,
+      "endTime": 23.84,
+      "german": "– Ja.",
+      "chinese": "- 是的。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 24.04,
+      "endTime": 27.2,
+      "german": "Es war normaler Betrieb zur Mittagszeit.",
+      "chinese": "午餐时间是正常的生意。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 27.24,
+      "endTime": 29.68,
+      "german": "Nico saß im hinteren Bereich.",
+      "chinese": "尼科坐在后面。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 29.76,
+      "endTime": 33.0,
+      "german": "– Ja. Und dann begann Inge zu husten.",
+      "chinese": "- 是的。然后英格开始咳嗽。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 33.08,
+      "endTime": 33.96,
+      "german": "– Alles in Ordnung, Inge?",
+      "chinese": "– 一切都好吗，英格？"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 34.0,
+      "endTime": 36.6,
+      "german": "– Es klang richtig gefährlich. Sie wurde ganz rot.",
+      "chinese": "– 听起来真的很危险。她脸红得很。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 36.84,
+      "endTime": 39.0,
+      "german": "– Hier, trink das! Trink das!",
+      "chinese": "– 来，喝这个！喝这个！"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 39.04,
+      "endTime": 41.68,
+      "german": "– Inge trank das Wasser und der Husten wurde etwas besser.",
+      "chinese": "– 英格喝了水，咳嗽好一点了。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 41.72,
+      "endTime": 44.08,
+      "german": "– Inge lächelte sofort wieder, ging aber auf Toilette,",
+      "chinese": "——英格立刻又笑了，但是去了厕所，"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 44.12,
+      "endTime": 45.28,
+      "german": "um sich frisch zu machen.",
+      "chinese": "焕然一新。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 45.32,
+      "endTime": 46.56,
+      "german": "– Ich geh mich schnell frisch machen.",
+      "chinese": "– 我很快就去梳洗一下。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 46.6,
+      "endTime": 48.12,
+      "german": "– Wir sind dann zurück in die Küche gegangen,",
+      "chinese": "– 然后我们回到厨房，"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 48.16,
+      "endTime": 50.84,
+      "german": "während Nico offenbar mitbekam, dass Inge auf der Toilette",
+      "chinese": "而尼科显然注意到英格在厕所里"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 50.88,
+      "endTime": 52.2,
+      "german": "wieder einen Hustenanfall bekam.",
+      "chinese": "再次咳嗽。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 52.24,
+      "endTime": 54.88,
+      "german": "– Davon hatten wir gar nichts mitbekommen, weil die Tiegelwurst angebrannt ist.",
+      "chinese": "– 我们没有注意到任何事情，因为坩埚香肠烧焦了。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 54.96,
+      "endTime": 56.4,
+      "german": "– Und als ich das in der Küche gesehen habe,",
+      "chinese": "– 当我在厨房看到那个时，"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 56.44,
+      "endTime": 59.4,
+      "german": "rief ich laut: „Scheiße, die Tote Oma!“",
+      "chinese": "我大声喊道：“妈的，死奶奶了！”"
+    }
+  ]
+}

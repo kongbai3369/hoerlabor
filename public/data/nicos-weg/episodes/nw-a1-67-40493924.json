@@ -1,0 +1,145 @@
+{
+  "id": "nw-a1-67-40493924",
+  "dwId": 40493924,
+  "level": "A1",
+  "episodeNumber": 67,
+  "title": "Fitness",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 24.12,
+      "endTime": 29.28,
+      "german": "– Okay. Wir müssen besser und schneller spielen.",
+      "chinese": "- 好的。我们必须打得更好更快。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 29.88,
+      "endTime": 32.08,
+      "german": "Besonders die Technik ist bei uns allen schlechter geworden.",
+      "chinese": "对于我们所有人来说，技术尤其变得更糟。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 32.32,
+      "endTime": 33.16,
+      "german": "Außerdem …",
+      "chinese": "除此之外……"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 33.24,
+      "endTime": 35.72,
+      "german": "– … höher springen und mehr Tore schießen!",
+      "chinese": "– ……跳得更高，进球更多！"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 36.52,
+      "endTime": 38.32,
+      "german": "– Du lachst. Wir machen gleich weiter mit Sprints.",
+      "chinese": "– 你笑了。我们稍后将继续进行冲刺。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 38.36,
+      "endTime": 40.72,
+      "german": "– Ja, Max, wir wissen Bescheid. Du bist der Schnellste.",
+      "chinese": "– 是的，麦克斯，我们知道。你是最快的。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 40.84,
+      "endTime": 45.64,
+      "german": "– Okay, Max ist vielleicht am schnellsten, aber ich kann am weitesten schießen.",
+      "chinese": "– 好吧，麦克斯可能是最快的，但我可以射得最远。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 45.76,
+      "endTime": 46.64,
+      "german": "– Ah!",
+      "chinese": "- 呃！"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 46.76,
+      "endTime": 47.56,
+      "german": "– Und Tarek …",
+      "chinese": "——还有塔里克……"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 47.6,
+      "endTime": 52.92,
+      "german": "… spielt am schlechtesten. Ja, ja, ich muss mich trotzdem erst mal ausruhen.",
+      "chinese": "……发挥最差。是是是，我还是先休息吧。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 53.0,
+      "endTime": 54.16,
+      "german": "– Ausruhen?",
+      "chinese": "- 放松？"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 54.16,
+      "endTime": 54.4,
+      "german": "– Ja.",
+      "chinese": "- 是的。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 54.52,
+      "endTime": 56.4,
+      "german": "– Gute Sportler machen dreimal pro Woche Training.",
+      "chinese": "– 优秀的运动员每周训练三次。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 56.52,
+      "endTime": 58.52,
+      "german": "– Ich mache Krafttraining!",
+      "chinese": "– 我做力量训练！"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 60.68,
+      "endTime": 66.0,
+      "german": "– Das Wichtigste ist die Ernährung. Iss viel Obst, trink keinen Alkohol und rauch nicht!",
+      "chinese": "– 最重要的是营养。多吃水果，不喝酒，不抽烟！"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 66.6,
+      "endTime": 68.0,
+      "german": "– Und trink viel Wasser!",
+      "chinese": "– 并喝大量的水！"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 68.52,
+      "endTime": 72.0,
+      "german": "– Gut, ihr Fitnessprofis. Dann zeigt mal, was ihr draufhabt!",
+      "chinese": "– 好吧，你们这些健身专家。然后展示你的实力！"
+    }
+  ]
+}

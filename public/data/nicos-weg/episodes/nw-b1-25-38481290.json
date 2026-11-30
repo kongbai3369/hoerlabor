@@ -1,0 +1,305 @@
+{
+  "id": "nw-b1-25-38481290",
+  "dwId": 38481290,
+  "level": "B1",
+  "episodeNumber": 25,
+  "title": "Partnersuche",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 6.76,
+      "endTime": 13.24,
+      "german": "– Beschreiben Sie sich mit eigenen Worten, um die Partnersuche zu erleichtern. Ja.",
+      "chinese": "– 用你自己的话描述你自己，以便更容易找到合作伙伴。是的。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 13.76,
+      "endTime": 21.04,
+      "german": "Mein Name ist … Milan.",
+      "chinese": "我的名字是……米兰。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 21.96,
+      "endTime": 31.32,
+      "german": "Ich bin 75 Jahre alt, aber trotzdem noch sehr aktiv.",
+      "chinese": "我已经75岁了，但仍然很活跃。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 32.48,
+      "endTime": 37.32,
+      "german": "Ich bin für alles offen.",
+      "chinese": "我对一切都持开放态度。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 37.96,
+      "endTime": 41.64,
+      "german": "Ich bin ein ...",
+      "chinese": "我是一个..."
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 42.44,
+      "endTime": 47.44,
+      "german": "humorvoller, loyaler Mann",
+      "chinese": "幽默、忠诚的人"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 47.48,
+      "endTime": 58.28,
+      "german": "und suche eine sportliche, charmante Frau …",
+      "chinese": "我正在寻找一位运动型、迷人的女性......"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 59.28,
+      "endTime": 60.08,
+      "german": "– Jacques?",
+      "chinese": "——雅克？"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 60.12,
+      "endTime": 61.08,
+      "german": "– Inge!",
+      "chinese": "——英格！"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 61.12,
+      "endTime": 63.04,
+      "german": "– Warst du bei der Bank?",
+      "chinese": "– 你去过银行吗？"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 64.24,
+      "endTime": 66.16,
+      "german": "– Ja, ich war bei der Bank.",
+      "chinese": "– 是的，我在银行。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 66.24,
+      "endTime": 67.28,
+      "german": "– Und?",
+      "chinese": "- 和？"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 68.12,
+      "endTime": 70.8,
+      "german": "– Es gibt da immer noch irgendein Problem.",
+      "chinese": "– 还有一些问题。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 72.4,
+      "endTime": 73.24,
+      "german": "– Hast du …?",
+      "chinese": "- 你有 …？"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 73.28,
+      "endTime": 76.92,
+      "german": "– Ja, ich habe alle wichtigen Formulare ausgefüllt,",
+      "chinese": "– 是的，我已经填写了所有重要的表格，"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 77.0,
+      "endTime": 80.4,
+      "german": "trotzdem schaffen sie es nicht, meine Überweisung zu bearbeiten.",
+      "chinese": "他们仍然无法处理我的转帐。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 80.44,
+      "endTime": 82.84,
+      "german": "Ich verstehe das wirklich nicht!",
+      "chinese": "我真的不明白这个！"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 83.0,
+      "endTime": 86.36,
+      "german": "– Aber du musst doch die Übernachtung und die Fahrt heute noch bezahlen.",
+      "chinese": "– 但您仍然需要支付过夜住宿费和今天的路费。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 86.4,
+      "endTime": 88.36,
+      "german": "– Ich weiß, ich weiß.",
+      "chinese": "– 我知道，我知道。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 88.76,
+      "endTime": 90.64,
+      "german": "Es tut mir leid, Inge.",
+      "chinese": "对不起，英格。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 91.36,
+      "endTime": 94.04,
+      "german": "Das ist so peinlich. Erst lade ich dich ein und …",
+      "chinese": "这太尴尬了。首先我邀请你并且..."
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 94.08,
+      "endTime": 96.28,
+      "german": "und dann passiert so was.",
+      "chinese": "然后类似的事情发生了。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 96.4,
+      "endTime": 100.04,
+      "german": "Aber wenn die Bank das Problem nicht lösen kann, müssen wir stornieren.",
+      "chinese": "但如果银行解决不了问题，我们就得取消。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 100.4,
+      "endTime": 102.64,
+      "german": "– Auf keinen Fall!",
+      "chinese": "– 绝对不是！"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 102.72,
+      "endTime": 107.52,
+      "german": "Du hast vielleicht Probleme mit deiner Bank, trotzdem fahren wir ein paar Tage weg.",
+      "chinese": "您的银行可能有问题，但我们仍然会离开几天。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 108.04,
+      "endTime": 112.0,
+      "german": "Ja, ich kann die Reise doch bezahlen. Das ist kein Problem!",
+      "chinese": "是的，毕竟我可以支付旅费。那没问题！"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 112.08,
+      "endTime": 113.6,
+      "german": "– Auf keinen Fall!",
+      "chinese": "– 绝对不是！"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 113.76,
+      "endTime": 115.2,
+      "german": "– Ach, Jacques!",
+      "chinese": "– 哦，雅克！"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 115.24,
+      "endTime": 117.56,
+      "german": "Du bist kein Fremder aus dem Internet.",
+      "chinese": "你对互联网并不陌生。"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 117.6,
+      "endTime": 121.4,
+      "german": "Ich habe dich nicht in irgendeinem Partnerportal kennengelernt.",
+      "chinese": "我没有在任何合作伙伴门户网站上见到您。"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 121.44,
+      "endTime": 125.12,
+      "german": "Ich kenne dich lange genug. Ich vertraue dir.",
+      "chinese": "我认识你已经够久了。我相信你。"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 125.24,
+      "endTime": 127.04,
+      "german": "– Natürlich …",
+      "chinese": "- 自然地……"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 127.52,
+      "endTime": 128.56,
+      "german": "– Also,",
+      "chinese": "- 所以，"
+    },
+    {
+      "id": "c34",
+      "index": 33,
+      "startTime": 128.68,
+      "endTime": 131.36,
+      "german": "ich bezahle die Reise. Keine Diskussionen.",
+      "chinese": "我来付旅费。没有讨论。"
+    },
+    {
+      "id": "c35",
+      "index": 34,
+      "startTime": 131.4,
+      "endTime": 135.04,
+      "german": "Wenn du unbedingt willst, kannst du mir das Geld zurückgeben,",
+      "chinese": "如果你真的愿意的话可以把钱还给我"
+    },
+    {
+      "id": "c36",
+      "index": 35,
+      "startTime": 135.12,
+      "endTime": 138.72,
+      "german": "wenn du die Probleme mit der Bank gelöst hast. Einverstanden?",
+      "chinese": "一旦你解决了银行的问题。同意吗？"
+    },
+    {
+      "id": "c37",
+      "index": 36,
+      "startTime": 142.84,
+      "endTime": 144.68,
+      "german": "– Einverstanden.",
+      "chinese": "- 同意。"
+    }
+  ]
+}

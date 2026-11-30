@@ -1,0 +1,249 @@
+{
+  "id": "nw-a1-70-40505561",
+  "dwId": 40505561,
+  "level": "A1",
+  "episodeNumber": 70,
+  "title": "Beim Arzt",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 14.24,
+      "endTime": 17.64,
+      "german": "– Vorsicht, Nico. Du darfst nicht so stark auftreten.",
+      "chinese": "– 小心点，尼科。你不能表现得那么坚强。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 17.68,
+      "endTime": 19.36,
+      "german": "– Schon gut. Ich kann alleine laufen.",
+      "chinese": "- 没什么。我可以一个人走。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 19.44,
+      "endTime": 22.6,
+      "german": "– Der Arzt schaut sich den Fuß jetzt erst mal an.",
+      "chinese": "– 医生现在会检查脚部。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 22.96,
+      "endTime": 25.16,
+      "german": "– Hoffentlich müssen wir nicht lange warten.",
+      "chinese": "– 希望我们不必等待太久。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 25.32,
+      "endTime": 28.08,
+      "german": "– Das glaube ich nicht. Wir haben ja einen Termin.",
+      "chinese": "- 我不相信。我们有个约会。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 30.76,
+      "endTime": 32.16,
+      "german": "– Hallo! – Hallo!",
+      "chinese": "- 你好！ - 你好！"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 32.28,
+      "endTime": 34.2,
+      "german": "– Hallo, guten Tag! Haben Sie einen Termin?",
+      "chinese": "- 嗨，下午好！你有预约吗？"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 34.24,
+      "endTime": 35.4,
+      "german": "– Ja, ich hab angerufen.",
+      "chinese": "– 是的，我打电话了。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 35.92,
+      "endTime": 38.8,
+      "german": "Unser Freund, Nico González, hat Schmerzen am Fuß.",
+      "chinese": "我们的朋友尼科·冈萨雷斯 (Nico González) 脚部疼痛。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 40.04,
+      "endTime": 41.76,
+      "german": "– Der Fuß sieht nicht gut aus.",
+      "chinese": "– 脚看起来不太好。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 41.88,
+      "endTime": 43.4,
+      "german": "– Haben Sie starke Schmerzen?",
+      "chinese": "– 你感到剧烈疼痛吗？"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 43.72,
+      "endTime": 44.84,
+      "german": "– Es tut weh.",
+      "chinese": "- 好痛。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 44.88,
+      "endTime": 46.64,
+      "german": "– Der Arzt schaut sich das gleich an.",
+      "chinese": "– 医生会立即查看。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 46.76,
+      "endTime": 49.96,
+      "german": "Er muss den Fuß sicher auch röntgen. Vielleicht ist er gebrochen.",
+      "chinese": "他可能还得给脚做X光检查。也许他坏了。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 50.08,
+      "endTime": 51.68,
+      "german": "– Gebrochen?",
+      "chinese": "- 破碎的？"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 52.8,
+      "endTime": 54.56,
+      "german": "– Was heißt „gebrochen“?",
+      "chinese": "– “破碎”是什么意思？"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 55.64,
+      "endTime": 56.44,
+      "german": "– Egal.",
+      "chinese": "- 没关系。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 56.52,
+      "endTime": 58.92,
+      "german": "– Keine Sorge. Das steht ja auch noch gar nicht fest.",
+      "chinese": "- 不用担心。这还不确定。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 59.4,
+      "endTime": 61.44,
+      "german": "Sie waren noch nie hier in der Praxis, oder?",
+      "chinese": "你以前从来没有来过这里练习吧？"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 61.84,
+      "endTime": 63.68,
+      "german": "Dann hätte ich gern Ihre Versichertenkarte.",
+      "chinese": "那我想要你的保险卡。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 65.32,
+      "endTime": 67.24,
+      "german": "Sie haben doch eine Krankenversicherung?",
+      "chinese": "您有健康保险吗？"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 69.16,
+      "endTime": 70.64,
+      "german": "– Nico?",
+      "chinese": "– 尼科？"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 70.8,
+      "endTime": 71.68,
+      "german": "– Hier.",
+      "chinese": "- 这里。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 71.84,
+      "endTime": 73.0,
+      "german": "– Ja.",
+      "chinese": "- 是的。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 74.72,
+      "endTime": 75.88,
+      "german": "– Danke!",
+      "chinese": "- 谢谢！"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 76.12,
+      "endTime": 78.08,
+      "german": "Bitte gehen Sie schon mal in den Behandlungsraum.",
+      "chinese": "请去治疗室。"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 78.12,
+      "endTime": 79.56,
+      "german": "Der Arzt ist gleich bei Ihnen.",
+      "chinese": "医生很快就会来找您。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 79.6,
+      "endTime": 80.48,
+      "german": "– Okay. Danke!",
+      "chinese": "- 好的。谢谢！"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 80.6,
+      "endTime": 82.84,
+      "german": "– Bitte. Einmal hier lang. Die brauch ich noch. Die bring ich Ihnen.",
+      "chinese": "- 请。就这样一次。我仍然需要那个。我会把它带给你。"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 83.28,
+      "endTime": 84.88,
+      "german": "– Komm!",
+      "chinese": "- 来！"
+    }
+  ]
+}

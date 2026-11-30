@@ -1,0 +1,145 @@
+{
+  "id": "nw-b1-70-38586979",
+  "dwId": 38586979,
+  "level": "B1",
+  "episodeNumber": 70,
+  "title": "Migrationsgründe",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 7.44,
+      "endTime": 10.52,
+      "german": "– Es ist wirklich unglaublich, was du geschafft hast!",
+      "chinese": "– 你所取得的成就真是令人难以置信！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 10.56,
+      "endTime": 13.2,
+      "german": "– Ich weiß doch noch gar nicht, ob ich die Prüfung bestanden habe.",
+      "chinese": "– 我什至不知道我是否通过了考试。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 13.64,
+      "endTime": 15.4,
+      "german": "– Ich bin überzeugt, dass du bestanden hast.",
+      "chinese": "– 我确信你通过了。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 15.44,
+      "endTime": 17.08,
+      "german": "– Hoffentlich reicht’s.",
+      "chinese": "– 希望这已经足够了。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 19.04,
+      "endTime": 22.48,
+      "german": "Ich bin mir wegen des Briefs, den ich schreiben musste, nicht sicher.",
+      "chinese": "我不确定我必须写的那封信。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 22.52,
+      "endTime": 25.2,
+      "german": "Und ich habe Angst, dass ich im schriftlichen Teil meines Tests",
+      "chinese": "我担心我的笔试部分会不及格"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 25.24,
+      "endTime": 26.64,
+      "german": "zu viele Fehler gemacht habe.",
+      "chinese": "犯了太多错误。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 26.68,
+      "endTime": 28.48,
+      "german": "– Du wirst wegen ein paar Fehlern schon nicht durchfallen.",
+      "chinese": "– 你不会因为一些错误而失败。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 28.52,
+      "endTime": 30.28,
+      "german": "Du musst dir keine Sorgen machen.",
+      "chinese": "你不必担心。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 30.32,
+      "endTime": 33.24,
+      "german": "– Ich weiß nicht, ob ich es schaffe, mir keine Sorgen zu machen.",
+      "chinese": "– 我不知道我是否能做到不担心。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 33.28,
+      "endTime": 35.88,
+      "german": "– Noch drei Gläser davon und das Problem ist gelöst.",
+      "chinese": "– 再喝三杯，问题就解决了。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 35.96,
+      "endTime": 37.36,
+      "german": "– Und bald beginnt dann deine Ausbildung.",
+      "chinese": "– 你的训练很快就要开始了。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 37.36,
+      "endTime": 39.6,
+      "german": "Da wirst du noch viele Prüfungen machen müssen.",
+      "chinese": "您仍然需要参加很多测试。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 39.64,
+      "endTime": 44.2,
+      "german": "– Stimmt. Und ich bin gespannt auf alles, was jetzt kommt.",
+      "chinese": "- 真的。我对接下来发生的一切感到兴奋。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 45.12,
+      "endTime": 48.28,
+      "german": "– Diese Prüfung ist der erste Schritt auf deinem neuen Weg.",
+      "chinese": "– 这次考试是您新道路上的第一步。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 48.32,
+      "endTime": 49.32,
+      "german": "Auf Nicos Weg!",
+      "chinese": "尼科正在路上！"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 49.36,
+      "endTime": 50.76,
+      "german": "– Auf Nicos Weg!",
+      "chinese": "– 尼科正在路上！"
+    }
+  ]
+}

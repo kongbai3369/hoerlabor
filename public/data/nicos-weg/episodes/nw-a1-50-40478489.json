@@ -1,0 +1,241 @@
+{
+  "id": "nw-a1-50-40478489",
+  "dwId": 40478489,
+  "level": "A1",
+  "episodeNumber": 50,
+  "title": "Was darf es sein?",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 6.96,
+      "endTime": 8.88,
+      "german": "– Ich hätte gerne ein Brot.",
+      "chinese": "– 我想要一些面包。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 8.92,
+      "endTime": 11.44,
+      "german": "Was kostet das Roggenbrot?",
+      "chinese": "黑麦面包多少钱？"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 11.48,
+      "endTime": 12.8,
+      "german": "– 3,20 Euro.",
+      "chinese": "– 3.20 欧元。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 13.0,
+      "endTime": 14.76,
+      "german": "– Hm. Und ein halbes?",
+      "chinese": "– 嗯。还有一半？"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 14.8,
+      "endTime": 18.84,
+      "german": "– Die Hälfte. Ein halbes Roggenbrot kostet 1,60 Euro.",
+      "chinese": "- 一半。半个黑麦面包售价 1.60 欧元。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 19.0,
+      "endTime": 20.36,
+      "german": "– Hm … Ja …",
+      "chinese": "– 嗯……是的……"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 20.52,
+      "endTime": 24.12,
+      "german": "Welches Brot möchtest du denn, Nico?",
+      "chinese": "尼科，你想要哪种面包？"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 28.08,
+      "endTime": 29.2,
+      "german": "– Das.",
+      "chinese": "- 这。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 29.48,
+      "endTime": 30.32,
+      "german": "– Hm.",
+      "chinese": "- 唔。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 31.2,
+      "endTime": 32.28,
+      "german": "Ja.",
+      "chinese": "是的。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 32.52,
+      "endTime": 37.72,
+      "german": "Ich denke, ich nehme ein halbes Weißbrot und ein halbes Vollkornbrot.",
+      "chinese": "我想我会用一半白面包和一半全麦面包。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 37.76,
+      "endTime": 39.64,
+      "german": "– Sind Sie sich da auch sicher?",
+      "chinese": "– 你也确定吗？"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 41.04,
+      "endTime": 41.92,
+      "german": "– Ja.",
+      "chinese": "- 是的。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 42.12,
+      "endTime": 43.28,
+      "german": "Danke!",
+      "chinese": "谢谢！"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 49.4,
+      "endTime": 51.4,
+      "german": "– Darf es sonst noch was sein?",
+      "chinese": "——还有别的事吗？"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 51.44,
+      "endTime": 53.08,
+      "german": "– Och ja,",
+      "chinese": "- 哦是的，"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 53.84,
+      "endTime": 57.8,
+      "german": "ich hätte gerne noch zwei Stück Apfelkuchen. Oder, Nico?",
+      "chinese": "我还想要两块苹果派。或者，尼科？"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 57.84,
+      "endTime": 58.72,
+      "german": "– Ja.",
+      "chinese": "- 是的。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 59.8,
+      "endTime": 61.16,
+      "german": "– Alles klar.",
+      "chinese": "- 明白了。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 63.32,
+      "endTime": 66.0,
+      "german": "Zwei Stück Apfelkuchen …",
+      "chinese": "两块苹果派..."
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 70.32,
+      "endTime": 72.64,
+      "german": "Kann ich sonst noch etwas für Sie tun?",
+      "chinese": "我还能为您做些什么吗？"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 73.88,
+      "endTime": 75.52,
+      "german": "– Nein, danke.",
+      "chinese": "- 不，谢谢。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 76.28,
+      "endTime": 79.0,
+      "german": "– Das macht dann … 8,60 Euro.",
+      "chinese": "– 这样……8.60 欧元。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 82.36,
+      "endTime": 83.96,
+      "german": "– So. – Danke schön.",
+      "chinese": "- 所以。 - 非常感谢。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 87.8,
+      "endTime": 89.72,
+      "german": "Und 1,40 zurück.",
+      "chinese": "又回到了1.40。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 94.44,
+      "endTime": 96.24,
+      "german": "Und Ihr Apfelkuchen.",
+      "chinese": "还有你的苹果派。"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 96.28,
+      "endTime": 97.36,
+      "german": "– Danke schön.",
+      "chinese": "- 非常感谢。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 97.4,
+      "endTime": 99.96,
+      "german": "Das dauert hier immer so lange.",
+      "chinese": "这里总是要花很长时间。"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 100.0,
+      "endTime": 100.72,
+      "german": "– Ja.",
+      "chinese": "- 是的。"
+    }
+  ]
+}

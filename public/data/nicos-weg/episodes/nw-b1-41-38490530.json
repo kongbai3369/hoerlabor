@@ -1,0 +1,169 @@
+{
+  "id": "nw-b1-41-38490530",
+  "dwId": 38490530,
+  "level": "B1",
+  "episodeNumber": 41,
+  "title": "Wetter und Klima",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 14.4,
+      "endTime": 15.16,
+      "german": "– Guten Tag.",
+      "chinese": "- 再会。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 15.2,
+      "endTime": 16.76,
+      "german": "– Guten Tag.",
+      "chinese": "- 再会。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 20.48,
+      "endTime": 23.76,
+      "german": "– Ich finde es ja auch kalt. Aber übertreiben Sie nicht ein bisschen?",
+      "chinese": "– 我也觉得很冷。但你是不是有点夸张了？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 23.8,
+      "endTime": 30.52,
+      "german": "– Übertreiben? Ich kann es nicht verstehen, wie man diese lange Kälte aushalten kann.",
+      "chinese": "- 夸张吗？我不明白怎么会有人能忍受这么长时间的寒冷。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 30.84,
+      "endTime": 32.64,
+      "german": "– Man gewöhnt sich an das Klima.",
+      "chinese": "– 你已经习惯了这里的气候。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 32.68,
+      "endTime": 33.4,
+      "german": "– Ich hoffe!",
+      "chinese": "- 我希望！"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 33.48,
+      "endTime": 35.08,
+      "german": "– Woher kommen Sie?",
+      "chinese": "- 你从哪来？"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 35.24,
+      "endTime": 36.6,
+      "german": "– Ich komme aus Syrien.",
+      "chinese": "– 我来自叙利亚。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 36.72,
+      "endTime": 39.04,
+      "german": "– Da ist es natürlich meistens wärmer.",
+      "chinese": "– 当然那里通常更温暖。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 39.32,
+      "endTime": 43.16,
+      "german": "– Nur wärmer? Manchmal ist es richtig heiß.",
+      "chinese": "– 只是暖和一点？有时候真的很热。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 44.72,
+      "endTime": 46.08,
+      "german": "Kennen wir uns?",
+      "chinese": "我们认识吗？"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 46.2,
+      "endTime": 47.36,
+      "german": "– [Nein.]",
+      "chinese": "- [不。]"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 48.52,
+      "endTime": 51.28,
+      "german": "– Wie kann ich Ihnen denn helfen?",
+      "chinese": "- 我怎么帮你？"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 51.4,
+      "endTime": 56.68,
+      "german": "– Ich möchte vielleicht ein gebrauchtes Fahrrad kaufen und mich informieren.",
+      "chinese": "– 我可能想购买一辆二手自行车并了解更多信息。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 56.72,
+      "endTime": 58.68,
+      "german": "– Das heißt, Sie haben noch keins?",
+      "chinese": "– 这是否意味着你还没有？"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 58.72,
+      "endTime": 62.76,
+      "german": "– Genau. Aber meine Tochter Selma. Sie hat ein Fahrrad.",
+      "chinese": "- 确切地。但是我的女儿塞尔玛。她有一辆自行车。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 62.8,
+      "endTime": 64.4,
+      "german": "Sie fährt damit zur Arbeit",
+      "chinese": "她开车去上班"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 64.44,
+      "endTime": 68.44,
+      "german": "und das ist günstiger als eine Monatskarte für die Straßenbahn.",
+      "chinese": "这比电车月票便宜。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 68.48,
+      "endTime": 72.84,
+      "german": "– Das verstehe ich. Ich zeig Ihnen mal unsere gebrauchten Räder, ja?",
+      "chinese": "- 我明白。我给你看看我们的二手自行车，好吗？"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 73.04,
+      "endTime": 74.6,
+      "german": "– Vielen Dank.",
+      "chinese": "- 谢谢。"
+    }
+  ]
+}

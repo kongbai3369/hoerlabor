@@ -1,0 +1,233 @@
+{
+  "id": "nw-a1-19-40385658",
+  "dwId": 40385658,
+  "level": "A1",
+  "episodeNumber": 19,
+  "title": "In Europa",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 7.08,
+      "endTime": 8.72,
+      "german": "– Tada!",
+      "chinese": "– 多田！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 9.76,
+      "endTime": 10.88,
+      "german": "– Wow, was ist das denn?",
+      "chinese": "– 哇，那是什么？"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 10.92,
+      "endTime": 12.72,
+      "german": "– Spezialitäten aus verschiedenen Ländern.",
+      "chinese": "– 来自不同国家的特产。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 12.76,
+      "endTime": 14.4,
+      "german": "Ihr müsst die Fähnchen zuordnen.",
+      "chinese": "您必须分配标志。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 14.44,
+      "endTime": 15.92,
+      "german": "– Das ist ja einfach!",
+      "chinese": "– 这很容易！"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 16.0,
+      "endTime": 20.32,
+      "german": "Also, Köttbullar … isst man in Schweden! So.",
+      "chinese": "所以，Köttbullar……就是你在瑞典吃的东西！所以。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 20.96,
+      "endTime": 22.2,
+      "german": "– Warst du schon mal in Schweden?",
+      "chinese": "– 你去过瑞典吗？"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 22.24,
+      "endTime": 24.2,
+      "german": "– Nee, aber ich fahr nächstes Jahr nach Norwegen!",
+      "chinese": "– 不，但我明年要去挪威！"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 24.24,
+      "endTime": 25.56,
+      "german": "– Nimmst du mich mit?",
+      "chinese": "– 你带我一起去吗？"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 25.6,
+      "endTime": 26.28,
+      "german": "– Klar!",
+      "chinese": "- 当然！"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 26.32,
+      "endTime": 29.08,
+      "german": "– Nawin? Du gehst nach Frankreich.",
+      "chinese": "——纳文？你要去法国。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 30.0,
+      "endTime": 34.04,
+      "german": "– In Frankreich isst man gern Käse.",
+      "chinese": "– 在法国，人们喜欢吃奶酪。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 34.16,
+      "endTime": 36.2,
+      "german": "– Ja, gar nicht so schlecht!",
+      "chinese": "– 是的，一点也不差！"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 36.28,
+      "endTime": 37.4,
+      "german": "Und du, Sebastian?",
+      "chinese": "你呢，塞巴斯蒂安？"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 37.48,
+      "endTime": 39.0,
+      "german": "– Hier, gib her.",
+      "chinese": "– 给，给这里。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 40.52,
+      "endTime": 41.68,
+      "german": "So.",
+      "chinese": "所以。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 43.52,
+      "endTime": 49.8,
+      "german": "Also, Sushi isst man in Japan",
+      "chinese": "所以，你在日本吃寿司"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 51.64,
+      "endTime": 55.88,
+      "german": "und in Italien isst man Pizza!",
+      "chinese": "在意大利，他们吃披萨！"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 55.92,
+      "endTime": 57.4,
+      "german": "– Super!",
+      "chinese": "- 伟大的！"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 57.88,
+      "endTime": 62.4,
+      "german": "Und Nico, was isst man in Spanien?",
+      "chinese": "尼科，你在西班牙吃什么？"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 62.84,
+      "endTime": 68.12,
+      "german": "– In Spanien isst man Gazpacho!",
+      "chinese": "– 在西班牙，他们吃西班牙凉菜汤！"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 69.2,
+      "endTime": 70.2,
+      "german": "– Perfekt.",
+      "chinese": "- 完美的。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 75.32,
+      "endTime": 76.92,
+      "german": "– Und du wohnst in Frankreich?",
+      "chinese": "– 你住在法国吗？"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 76.96,
+      "endTime": 79.72,
+      "german": "– Bald, ja. Ich habe da einen Job.",
+      "chinese": "– 很快，是的。我在那里有工作。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 79.8,
+      "endTime": 81.12,
+      "german": "– Cool …",
+      "chinese": "- 凉爽的…"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 81.96,
+      "endTime": 83.52,
+      "german": "– Na ja.",
+      "chinese": "- 那好吧。"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 84.44,
+      "endTime": 87.12,
+      "german": "Ich mag Deutschland.",
+      "chinese": "我喜欢德国。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 90.0,
+      "endTime": 91.56,
+      "german": "– Ich auch.",
+      "chinese": "- 我也是。"
+    }
+  ]
+}

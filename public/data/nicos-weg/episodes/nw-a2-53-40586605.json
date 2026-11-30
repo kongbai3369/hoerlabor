@@ -1,0 +1,297 @@
+{
+  "id": "nw-a2-53-40586605",
+  "dwId": 40586605,
+  "level": "A2",
+  "episodeNumber": 53,
+  "title": "Kulturkalender",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 13.2,
+      "endTime": 15.16,
+      "german": "– Gehst du gerne ins Theater?",
+      "chinese": "– 你喜欢去剧院吗？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 15.2,
+      "endTime": 17.16,
+      "german": "– Eigentlich schon, aber ich hab kaum Zeit.",
+      "chinese": "– 事实上，是的，但我几乎没有时间。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 17.84,
+      "endTime": 18.84,
+      "german": "– Oh …",
+      "chinese": "-哦..."
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 18.88,
+      "endTime": 20.92,
+      "german": "Entschuldigung, ich habe nur wiederholt.",
+      "chinese": "抱歉，我只是重复了一遍。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 20.96,
+      "endTime": 22.6,
+      "german": "– Ach so.",
+      "chinese": "- 哦，对了。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 24.48,
+      "endTime": 26.72,
+      "german": "Das Thema der Lektion ist Theater?",
+      "chinese": "这节课的主题是戏剧？"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 26.76,
+      "endTime": 28.08,
+      "german": "– Kunst und Kultur.",
+      "chinese": "– 艺术和文化。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 28.12,
+      "endTime": 31.44,
+      "german": "Es geht um Literatur, Theater und Malerei,",
+      "chinese": "这是关于文学、戏剧和绘画的，"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 31.48,
+      "endTime": 33.36,
+      "german": "es geht aber auch um ...",
+      "chinese": "但这也与..."
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 33.48,
+      "endTime": 34.48,
+      "german": "Gedichte und Romane.",
+      "chinese": "诗歌和小说。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 34.52,
+      "endTime": 35.52,
+      "german": "– Cool.",
+      "chinese": "- 凉爽的。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 35.72,
+      "endTime": 37.16,
+      "german": "– Na ja …",
+      "chinese": "- 那好吧 …"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 38.6,
+      "endTime": 40.88,
+      "german": "– Du interessierst dich nicht für Kultur?",
+      "chinese": "– 你对文化不感兴趣？"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 40.92,
+      "endTime": 44.68,
+      "german": "– Ich gehe ganz gerne ins Kino, aber Theater finde ich ziemlich langweilig.",
+      "chinese": "– 我真的很喜欢去电影院，但我觉得剧院很无聊。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 44.88,
+      "endTime": 47.48,
+      "german": "– Was ist mit Musik? Du interessierst dich doch auch für Musik.",
+      "chinese": "– 音乐呢？你也对音乐感兴趣。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 47.52,
+      "endTime": 49.28,
+      "german": "– Ja, total!",
+      "chinese": "– 是的，完全可以！"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 49.76,
+      "endTime": 52.04,
+      "german": "– Bist du schon mal auf einem Festival gewesen?",
+      "chinese": "– 你参加过节日吗？"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 52.12,
+      "endTime": 55.88,
+      "german": "– Nein. Aber ich möchte nächsten Sommer unbedingt auf ein Open-Air-Festival gehen.",
+      "chinese": "- 不。但我真的很想去参加明年夏天的露天音乐节。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 55.96,
+      "endTime": 57.4,
+      "german": "– Mhm.",
+      "chinese": "– 嗯。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 58.64,
+      "endTime": 60.24,
+      "german": "Die Band hat abgesagt.",
+      "chinese": "乐队取消了。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 60.28,
+      "endTime": 61.16,
+      "german": "– Was, jetzt?",
+      "chinese": "- 现在怎么办？"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 61.2,
+      "endTime": 63.12,
+      "german": "Unsere Gäste kommen schon in ein paar Stunden.",
+      "chinese": "我们的客人将在几个小时后抵达。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 63.16,
+      "endTime": 65.44,
+      "german": "– Ja, ich weiß. Aber der Sänger ist krank.",
+      "chinese": "- 是的，我知道。但这位歌手病了。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 66.64,
+      "endTime": 67.84,
+      "german": "– Welche Band?",
+      "chinese": "– 哪个乐队？"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 67.88,
+      "endTime": 70.12,
+      "german": "– Das Restaurant hat doch zehnjähriges Jubiläum,",
+      "chinese": "– 餐厅迎来成立十周年，"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 70.16,
+      "endTime": 72.24,
+      "german": "und wir haben dafür eine Band bestellt.",
+      "chinese": "我们为此聘请了一支乐队。"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 72.28,
+      "endTime": 73.64,
+      "german": "– Jetzt haben wir kein Programm?",
+      "chinese": "– 现在我们还没有节目吗？"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 73.68,
+      "endTime": 75.72,
+      "german": "– So kurzfristig finden wir keinen …",
+      "chinese": "– 我们在这么短的时间内找不到任何人......"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 75.8,
+      "endTime": 77.52,
+      "german": "Ersatz.",
+      "chinese": "代替。"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 77.92,
+      "endTime": 79.28,
+      "german": "– Ah …",
+      "chinese": "- 呃……"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 79.72,
+      "endTime": 80.28,
+      "german": "– Oh!",
+      "chinese": "-哦！"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 80.32,
+      "endTime": 81.92,
+      "german": "Nein! Nein, auf keinen Fall!",
+      "chinese": "不！不，绝对不！"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 81.96,
+      "endTime": 82.64,
+      "german": "– Nico?",
+      "chinese": "– 尼科？"
+    },
+    {
+      "id": "c34",
+      "index": 33,
+      "startTime": 82.68,
+      "endTime": 83.12,
+      "german": "– [Nein]",
+      "chinese": "- [不]"
+    },
+    {
+      "id": "c35",
+      "index": 34,
+      "startTime": 83.16,
+      "endTime": 83.72,
+      "german": "– Komm schon.",
+      "chinese": "- 快点。"
+    },
+    {
+      "id": "c36",
+      "index": 35,
+      "startTime": 83.76,
+      "endTime": 85.0,
+      "german": "– [Nein]",
+      "chinese": "- [不]"
+    }
+  ]
+}

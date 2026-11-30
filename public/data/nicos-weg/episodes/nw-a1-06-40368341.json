@@ -1,0 +1,145 @@
+{
+  "id": "nw-a1-06-40368341",
+  "dwId": 40368341,
+  "level": "A1",
+  "episodeNumber": 6,
+  "title": "Das ist Nico",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 7.08,
+      "endTime": 7.84,
+      "german": "– Nico!",
+      "chinese": "– 尼科！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 8.08,
+      "endTime": 9.04,
+      "german": "– Stopp!",
+      "chinese": "- 停止！"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 9.32,
+      "endTime": 11.72,
+      "german": "– Sag mal, spinnst du? Was ist denn?",
+      "chinese": "– 告诉我，你疯了吗？它是什么？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 11.88,
+      "endTime": 12.8,
+      "german": "– Die Tasche!",
+      "chinese": "– 包！"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 12.88,
+      "endTime": 14.16,
+      "german": "– Oh, oh … – Die Tasche? Welche Tasche?",
+      "chinese": "– 哦，哦... – 包？哪个包？"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 14.24,
+      "endTime": 15.12,
+      "german": "– Warte, Emma!",
+      "chinese": "– 等等，艾玛！"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 15.16,
+      "endTime": 17.28,
+      "german": "– Die … die Tasche in there!",
+      "chinese": "– 里面的……袋子！"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 17.32,
+      "endTime": 18.72,
+      "german": "– Da ist keine Tasche.",
+      "chinese": "– 没有包。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 20.32,
+      "endTime": 24.84,
+      "german": "– Hallo, ich bin Lisa Brunner. Das ist Nico. Nico sucht seine Tasche.",
+      "chinese": "– 你好，我是丽莎·布伦纳。这是尼科。尼科正在寻找他的包。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 24.88,
+      "endTime": 25.76,
+      "german": "– Und?",
+      "chinese": "- 和？"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 26.52,
+      "endTime": 28.4,
+      "german": "– Ist Nicos Tasche in Ihrem Taxi?",
+      "chinese": "– 尼科的包在你的出租车里吗？"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 28.44,
+      "endTime": 31.48,
+      "german": "– Nicos Tasche? Nein. Die Tasche ist nicht im Taxi.",
+      "chinese": "– 尼科的包？不，包不在出租车里。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 31.72,
+      "endTime": 32.96,
+      "german": "– Nein.",
+      "chinese": "- 不。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 34.32,
+      "endTime": 35.08,
+      "german": "Wo?",
+      "chinese": "在哪里？"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 35.32,
+      "endTime": 37.48,
+      "german": "– Keine Ahnung, wo deine Tasche ist. Hier ist die Tasche nicht.",
+      "chinese": "– 我不知道你的包在哪里。袋子不在这里。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 37.64,
+      "endTime": 39.76,
+      "german": "– Komm, wir suchen die Tasche!",
+      "chinese": "– 来吧，我们去找包吧！"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 40.32,
+      "endTime": 42.56,
+      "german": "Suchen. Komm, Nico!",
+      "chinese": "寻找。加油，尼科！"
+    }
+  ]
+}

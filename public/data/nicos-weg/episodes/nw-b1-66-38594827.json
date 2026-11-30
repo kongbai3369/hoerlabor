@@ -1,0 +1,185 @@
+{
+  "id": "nw-b1-66-38594827",
+  "dwId": 38594827,
+  "level": "B1",
+  "episodeNumber": 66,
+  "title": "Industrie",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 11.76,
+      "endTime": 13.36,
+      "german": "– Hallo, Selma.",
+      "chinese": "– 你好，塞尔玛。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 14.8,
+      "endTime": 16.36,
+      "german": "Was liest du?",
+      "chinese": "你在读什么？"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 16.4,
+      "endTime": 19.4,
+      "german": "– Das Architekturbüro hat ein neues Wohnungsbauprojekt.",
+      "chinese": "– 建筑公司有一个新的住房项目。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 19.44,
+      "endTime": 21.84,
+      "german": "Auf dem Gebiet eines ehemaligen Tagebaus im Ruhrgebiet",
+      "chinese": "位于鲁尔区的一个前露天矿场遗址上"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 21.88,
+      "endTime": 24.88,
+      "german": "werden ökologische Wohnungen für verschiedene Generationen gebaut.",
+      "chinese": "正在为不同世代建造生态住房。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 24.92,
+      "endTime": 26.72,
+      "german": "Ich informiere mich darüber.",
+      "chinese": "我会了解更多相关信息。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 26.8,
+      "endTime": 28.36,
+      "german": "– Tagebau?",
+      "chinese": "– 露天采矿？"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 34.36,
+      "endTime": 37.44,
+      "german": "– Während des industriellen Zeitalters um 1800",
+      "chinese": "– 1800年左右的工业时代"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 37.48,
+      "endTime": 40.52,
+      "german": "entdeckte man im Ruhrgebiet große Kohlevorkommen.",
+      "chinese": "鲁尔区发现了大型煤炭矿藏。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 40.56,
+      "endTime": 43.76,
+      "german": "Seitdem wurde im Ruhrgebiet unter schweren Arbeitsbedingungen",
+      "chinese": "从那时起，鲁尔区的工作条件就变得十分困难"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 43.8,
+      "endTime": 45.68,
+      "german": "viel Bergbau betrieben.",
+      "chinese": "进行了大量的采矿工作。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 45.72,
+      "endTime": 49.8,
+      "german": "Die Region hatte während des Aufschwungs fast sechs Millionen Einwohner.",
+      "chinese": "在繁荣时期，该地区有近六百万居民。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 49.84,
+      "endTime": 52.64,
+      "german": "Heute ist die Nachfrage an Braun- und Steinkohle gesunken",
+      "chinese": "如今，对褐煤和硬煤的需求已经下降"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 52.68,
+      "endTime": 55.4,
+      "german": "und deshalb werden viele Bergwerke geschlossen.",
+      "chinese": "这就是许多矿井被关闭的原因。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 55.52,
+      "endTime": 58.48,
+      "german": "Und die Frage ist: Was macht man mit ihnen?",
+      "chinese": "问题是：你用它们做什么？"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 58.52,
+      "endTime": 61.32,
+      "german": "Schrebergärten kann man nicht überall bauen.",
+      "chinese": "你不能到处建造分配花园。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 62.0,
+      "endTime": 63.52,
+      "german": "Zufrieden?",
+      "chinese": "使满意？"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 64.28,
+      "endTime": 67.16,
+      "german": "– Selma, achte auf deinen Ton!",
+      "chinese": "– 塞尔玛，注意你的语气！"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 67.24,
+      "endTime": 71.0,
+      "german": "Du musst mich und deine[n] Vater verstehen.",
+      "chinese": "你必须理解我和你的父亲。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 73.96,
+      "endTime": 76.56,
+      "german": "– Und wer versteht mich?",
+      "chinese": "– 谁能理解我？"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 97.36,
+      "endTime": 103.2,
+      "german": "Hey, Lisa. Ich brauche deine Hilfe!",
+      "chinese": "嘿，丽莎。我需要你的帮助！"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 103.36,
+      "endTime": 105.56,
+      "german": "Liebe Grüße, Selma.",
+      "chinese": "亲切的问候，塞尔玛。"
+    }
+  ]
+}

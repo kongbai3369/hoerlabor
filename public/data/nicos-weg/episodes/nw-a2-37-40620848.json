@@ -1,0 +1,289 @@
+{
+  "id": "nw-a2-37-40620848",
+  "dwId": 40620848,
+  "level": "A2",
+  "episodeNumber": 37,
+  "title": "Bei uns oder bei euch?",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 6.96,
+      "endTime": 9.8,
+      "german": "– Also: „alles unter einen Hut bringen“.",
+      "chinese": "– 所以：“把一切放在一起”。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 9.88,
+      "endTime": 11.68,
+      "german": "– Hast du so einen großen Hut?",
+      "chinese": "– 你有这么大的帽子吗？"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 11.72,
+      "endTime": 13.52,
+      "german": "– Ich arbeite mit Perspektive.",
+      "chinese": "– 我以前瞻性的方式工作。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 13.64,
+      "endTime": 16.8,
+      "german": "Dann: „ jemanden über den Tisch ziehen“ ,",
+      "chinese": "然后：“敲诈某人”"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 17.36,
+      "endTime": 18.68,
+      "german": "„ein dickes Fell haben“",
+      "chinese": "“脸皮厚”"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 18.72,
+      "endTime": 22.92,
+      "german": "und „Unter den Blinden ist der Einäugige König“ .",
+      "chinese": "和“盲人之中，独眼者为王”。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 23.48,
+      "endTime": 25.2,
+      "german": "– Das sind wirklich gute Redewendungen.",
+      "chinese": "——这真是好话。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 25.24,
+      "endTime": 26.84,
+      "german": "Hast du schon Ideen für die Fotos?",
+      "chinese": "您已经对照片有了想法吗？"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 26.88,
+      "endTime": 29.04,
+      "german": "– Ich hab schon alles organisiert. Ich mach heute die Fotos.",
+      "chinese": "——我已经把一切都安排好了。今天我就去拍照片。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 29.08,
+      "endTime": 29.96,
+      "german": "– Wirklich?",
+      "chinese": "- 真的吗？"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 30.0,
+      "endTime": 31.24,
+      "german": "Das hast du uns gar nicht erzählt.",
+      "chinese": "你甚至没有告诉我们这一点。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 31.56,
+      "endTime": 33.84,
+      "german": "– Doch! Ich hab euch das letzte Woche erzählt.",
+      "chinese": "- 但！我上周就告诉过你了。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 35.36,
+      "endTime": 37.04,
+      "german": "Ich mache die Fotos hier.",
+      "chinese": "我在这里拍照。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 37.2,
+      "endTime": 38.56,
+      "german": "Seid ihr dabei?",
+      "chinese": "你在吗？"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 39.32,
+      "endTime": 43.6,
+      "german": "– Ich hab nicht den ganzen Tag Zeit, aber ’n paar Stunden ... vielleicht.",
+      "chinese": "– 我没有一整天的时间，但有几个小时......也许吧。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 43.64,
+      "endTime": 44.68,
+      "german": "– Okay.",
+      "chinese": "- 好的。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 46.0,
+      "endTime": 48.12,
+      "german": "Nico? Hilfst du mir?",
+      "chinese": "尼科？你会帮我吗？"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 48.4,
+      "endTime": 49.48,
+      "german": "– Klar helf ich dir.",
+      "chinese": "– 我当然会帮助你。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 53.84,
+      "endTime": 55.28,
+      "german": "– Ich bin mit Dario verabredet.",
+      "chinese": "– 我和达里奥有个约会。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 55.56,
+      "endTime": 57.44,
+      "german": "Ich hab ihm versprochen, dass ich komme.",
+      "chinese": "我答应过他我会来。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 57.64,
+      "endTime": 58.32,
+      "german": "– Okay.",
+      "chinese": "- 好的。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 58.64,
+      "endTime": 62.92,
+      "german": "Kein Problem. Dann … dann ruf ich eben noch ’n paar Freunde an.",
+      "chinese": "没问题。那……那我就打电话给几个朋友吧。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 63.52,
+      "endTime": 65.4,
+      "german": "Ich brauch schließlich Models.",
+      "chinese": "毕竟，我需要模型。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 66.12,
+      "endTime": 70.96,
+      "german": "Hi, Beatrice! Ja, wir machen heute Fotos.",
+      "chinese": "嗨，比阿特丽斯！是的，我们今天拍照。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 72.36,
+      "endTime": 73.52,
+      "german": "Komm doch vorbei!",
+      "chinese": "过来！"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 73.88,
+      "endTime": 76.32,
+      "german": "Hast du Lust vorbeizukommen? Wir machen heute Fotos.",
+      "chinese": "你愿意过来吗？今天我们去拍照。"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 76.92,
+      "endTime": 79.2,
+      "german": "Ja, du, das wird Spaß machen.",
+      "chinese": "是的，你，那会很有趣。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 79.72,
+      "endTime": 80.84,
+      "german": "Okay, cool!",
+      "chinese": "好吧，酷！"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 80.92,
+      "endTime": 83.88,
+      "german": "Ja, super! So gegen Mittag.",
+      "chinese": "是的，太棒了！中午左右。"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 84.6,
+      "endTime": 87.96,
+      "german": "Okay! Bis dann. Tschüss!",
+      "chinese": "好的！到时候见。再见！"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 89.12,
+      "endTime": 90.88,
+      "german": "– Jetzt hast du zwei Motive in einem.",
+      "chinese": "– 现在您将两个主题合而为一。"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 91.16,
+      "endTime": 95.12,
+      "german": "So, drei, zwei, eins und Schuss!",
+      "chinese": "所以，三、二、一，射击！"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 95.4,
+      "endTime": 99.2,
+      "german": "So, jetzt musst du den Hut hier so hinhalten? Sehr gut.",
+      "chinese": "所以现在你必须像这样把帽子扣在这里吗？非常好。"
+    },
+    {
+      "id": "c34",
+      "index": 33,
+      "startTime": 100.44,
+      "endTime": 103.32,
+      "german": "Und los geht’s! Zapp, zapp!",
+      "chinese": "我们开始吧！噗，噗！"
+    },
+    {
+      "id": "c35",
+      "index": 34,
+      "startTime": 103.72,
+      "endTime": 108.56,
+      "german": "Und jetzt ziehst du sie übern Tisch. Mit aller Kraft. Genau so bleiben!",
+      "chinese": "现在你却在欺骗她。尽我所能。保持原样！"
+    }
+  ]
+}

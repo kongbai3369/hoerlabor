@@ -1,0 +1,209 @@
+{
+  "id": "nw-a1-74-40508882",
+  "dwId": 40508882,
+  "level": "A1",
+  "episodeNumber": 74,
+  "title": "Leben in Deutschland",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 10.32,
+      "endTime": 13.2,
+      "german": "– Wir wünschen guten Appetit!",
+      "chinese": "– 祝您胃口好！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 13.24,
+      "endTime": 14.8,
+      "german": "– Augen auf!",
+      "chinese": "- 睁开眼睛！"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 17.68,
+      "endTime": 18.6,
+      "german": "– Paella!",
+      "chinese": "– 西班牙海鲜饭！"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 18.72,
+      "endTime": 20.08,
+      "german": "– Wir hoffen, es schmeckt dir.",
+      "chinese": "– 我们希望您喜欢它。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 20.12,
+      "endTime": 22.48,
+      "german": "Du hast ja sicher keine Lust mehr auf deutsches Essen, oder?",
+      "chinese": "您可能厌倦了德国菜，对吧？"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 22.92,
+      "endTime": 26.72,
+      "german": "– Ich finde deutsches Essen sehr lecker. Ich mag Wurst und Rouladen und Gulasch.",
+      "chinese": "– 我觉得德国菜很好吃。我喜欢香肠、肉卷和炖牛肉。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 26.72,
+      "endTime": 29.24,
+      "german": "Aber am liebsten mag ich Paella!",
+      "chinese": "但我最喜欢海鲜饭！"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 29.32,
+      "endTime": 31.76,
+      "german": "– Du musst zuerst probieren!",
+      "chinese": "– 你必须先尝试一下！"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 36.32,
+      "endTime": 37.76,
+      "german": "– Schmeckt wie in Spanien!",
+      "chinese": "– 尝起来像西班牙！"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 37.84,
+      "endTime": 38.48,
+      "german": "– Ha!",
+      "chinese": "– 哈！"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 38.52,
+      "endTime": 40.72,
+      "german": "– Das ist ein großes Kompliment!",
+      "chinese": "– 这是一个很大的赞美！"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 45.16,
+      "endTime": 47.72,
+      "german": "– Spanisches Essen vermiss ich manchmal.",
+      "chinese": "– 我有时会想念西班牙食物。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 48.28,
+      "endTime": 49.48,
+      "german": "– Das versteh ich …",
+      "chinese": "– 我明白……"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 52.08,
+      "endTime": 53.8,
+      "german": "– Hast du ein bisschen Heimweh?",
+      "chinese": "– 你有点想家吗？"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 54.84,
+      "endTime": 55.6,
+      "german": "– Heimweh?",
+      "chinese": "–想家吗？"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 55.64,
+      "endTime": 60.28,
+      "german": "– Ja, Heimweh. Das ist, wenn man traurig ist und nach Hause möchte.",
+      "chinese": "– 是的，想家。那是你悲伤并想回家的时候。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 60.92,
+      "endTime": 62.96,
+      "german": "– Ach so! Nein, ich hab kein Heimweh.",
+      "chinese": "- 哦，对了！不，我并不想家。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 63.08,
+      "endTime": 64.24,
+      "german": "Mir gefällt es hier.",
+      "chinese": "我喜欢这里。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 64.56,
+      "endTime": 66.52,
+      "german": "Aber meine Freunde vermiss ich ein bisschen.",
+      "chinese": "但我有点想念我的朋友们。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 66.6,
+      "endTime": 68.88,
+      "german": "Und das Wetter in Spanien ist besser.",
+      "chinese": "而且西班牙的天气比较好。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 68.96,
+      "endTime": 71.32,
+      "german": "Es regnet nicht so oft und es ist wärmer.",
+      "chinese": "雨不那么频繁了，而且也暖和了。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 73.72,
+      "endTime": 77.32,
+      "german": "– Ich gehe gleich in Yaras Laden und gieße da die Blumen.",
+      "chinese": "– 我会直接去雅拉的商店，给那里的花浇水。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 77.44,
+      "endTime": 78.76,
+      "german": "Willst du mitkommen?",
+      "chinese": "你想一起去吗？"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 79.2,
+      "endTime": 80.52,
+      "german": "– Ja, gerne.",
+      "chinese": "- 是的，很高兴。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 80.6,
+      "endTime": 83.0,
+      "german": "– Okay. Aber iss erst auf!",
+      "chinese": "- 好的。不过先吃饱吧！"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": "nw-a2-63-40597404",
+  "dwId": 40597404,
+  "level": "A2",
+  "episodeNumber": 63,
+  "title": "Was sollen wir schenken?",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 7.84,
+      "endTime": 10.16,
+      "german": "– Aber du kennst ihn doch überhaupt nicht.",
+      "chinese": "– 但你根本不认识他。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 10.24,
+      "endTime": 11.72,
+      "german": "Nico hasst seinen Bruder.",
+      "chinese": "尼科讨厌他的兄弟。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 11.76,
+      "endTime": 13.16,
+      "german": "– Nico hasst seinen Bruder nicht.",
+      "chinese": "– 尼科不恨他的兄弟。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 13.2,
+      "endTime": 15.4,
+      "german": "Es ist kompliziert, aber eigentlich ist Pepe in Ordnung.",
+      "chinese": "这很复杂，但实际上佩佩很好。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 16.04,
+      "endTime": 17.36,
+      "german": "– Na klar …",
+      "chinese": "- 当然，当然……"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 17.4,
+      "endTime": 21.2,
+      "german": "– Und er kennt sich aus. Das ist die Gelegenheit für meine Idee.",
+      "chinese": "– 他知道他的事情。这是我的想法的机会。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 21.24,
+      "endTime": 25.0,
+      "german": "– Genau. Deine Idee! Ich bin nicht überzeugt!",
+      "chinese": "- 确切地。你的主意！我不相信！"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 25.72,
+      "endTime": 28.16,
+      "german": "– Jungs, ich brauche eure Hilfe!",
+      "chinese": "– 伙计们，我需要你们的帮助！"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 28.2,
+      "endTime": 29.32,
+      "german": "– Inge, was ist denn los?",
+      "chinese": "– 英格，发生了什么事？"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 29.36,
+      "endTime": 31.96,
+      "german": "– Ach, ich habe ein großes Problem.",
+      "chinese": "– 哦，我有一个大问题。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 32.04,
+      "endTime": 33.88,
+      "german": "– Ja, jetzt setz dich erst mal hin ...",
+      "chinese": "– 是的，现在先坐下……"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 33.92,
+      "endTime": 36.44,
+      "german": "– Ach. Ich bin mit Jacques verabredet.",
+      "chinese": "- 哦。我和雅克有个约会。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 36.48,
+      "endTime": 37.2,
+      "german": "– Oh …",
+      "chinese": "-哦..."
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 37.32,
+      "endTime": 41.96,
+      "german": "– Das ist nicht lustig! Ich habe ihn zu mir nach Hause eingeladen.",
+      "chinese": "- 这不好笑！我邀请他来我家。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 42.6,
+      "endTime": 43.24,
+      "german": "– Ja und?",
+      "chinese": "- 是的，还有？"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 43.76,
+      "endTime": 45.76,
+      "german": "– Ich habe gesagt, ich koche.",
+      "chinese": "– 我说我正在做饭。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 45.92,
+      "endTime": 47.04,
+      "german": "– Oh …",
+      "chinese": "-哦..."
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 47.36,
+      "endTime": 50.24,
+      "german": "– Jacques weiß nicht, wie schlecht ich koche.",
+      "chinese": "– 雅克不知道我做饭有多糟糕。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 50.4,
+      "endTime": 52.36,
+      "german": "Er ist Restaurantbesitzer.",
+      "chinese": "他是一家餐馆老板。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 52.4,
+      "endTime": 55.76,
+      "german": "Sicher will er mich nach dem Essen nie wiedersehen.",
+      "chinese": "我确信晚饭后他再也不想见到我了。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 55.92,
+      "endTime": 58.0,
+      "german": "– Ach, Inge. So blöd ist er nicht.",
+      "chinese": "– 哦，英格。他没那么傻。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 58.28,
+      "endTime": 63.48,
+      "german": "Außerdem musst du das Essen nur warm machen. Wir bereiten alles vor.",
+      "chinese": "另外，您只需加热食物即可。我们准备一切。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 66.72,
+      "endTime": 69.24,
+      "german": "– Roulade mit Rotkraut und Klößen?",
+      "chinese": "– 肉卷配红甘蓝和饺子？"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 69.8,
+      "endTime": 72.04,
+      "german": "– Ihr seid zwei Schätze!",
+      "chinese": "——你们两个都是宝啊！"
+    }
+  ]
+}

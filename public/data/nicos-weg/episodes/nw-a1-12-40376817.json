@@ -1,0 +1,305 @@
+{
+  "id": "nw-a1-12-40376817",
+  "dwId": 40376817,
+  "level": "A1",
+  "episodeNumber": 12,
+  "title": "Auf dem Amt",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 8.2,
+      "endTime": 9.28,
+      "german": "– Hallo, Papa!",
+      "chinese": "- 嗨爸爸！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 9.32,
+      "endTime": 11.92,
+      "german": "– Ah! Hallo, Lisa!",
+      "chinese": "- 呃！你好，丽莎！"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 15.52,
+      "endTime": 18.2,
+      "german": "Guten Tag, Jürgen Brunner mein Name. Sie sind Nico?",
+      "chinese": "你好，尤尔根·布伦纳，我的名字。你是尼科吗？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 18.24,
+      "endTime": 20.12,
+      "german": "– Ja. Ich heiße Nicolás González.",
+      "chinese": "- 是的。我的名字是尼古拉斯·冈萨雷斯。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 20.16,
+      "endTime": 22.52,
+      "german": "– Herr González, freut mich sehr. Setzen Sie sich doch bitte.",
+      "chinese": "– 冈萨雷斯先生，我很高兴。请坐。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 22.56,
+      "endTime": 23.8,
+      "german": "Wie kann ich Ihnen helfen?",
+      "chinese": "我怎么帮你？"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 26.32,
+      "endTime": 28.32,
+      "german": "Wie ist Ihr Geburtsdatum?",
+      "chinese": "您的出生日期是哪一天？"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 28.4,
+      "endTime": 31.0,
+      "german": "Ich meine: Wann haben Sie Geburtstag?",
+      "chinese": "我的意思是：你的生日是什么时候？"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 32.2,
+      "endTime": 33.8,
+      "german": "Geburtstag?",
+      "chinese": "生日？"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 34.24,
+      "endTime": 35.76,
+      "german": "– Geburtstag.",
+      "chinese": "- 生日。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 35.84,
+      "endTime": 36.92,
+      "german": "– Mhm.",
+      "chinese": "– 嗯。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 38.64,
+      "endTime": 40.0,
+      "german": "Adresse?",
+      "chinese": "地址？"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 41.32,
+      "endTime": 42.8,
+      "german": "– Wir nehmen meine Adresse.",
+      "chinese": "– 我们会记下我的地址。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 42.84,
+      "endTime": 50.4,
+      "german": "Ich wohne in der Wagnergasse 136.",
+      "chinese": "我住在瓦格纳街 136 号。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 51.92,
+      "endTime": 53.8,
+      "german": "– Ihre Passnummer!",
+      "chinese": "– 你的护照号码！"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 54.28,
+      "endTime": 55.48,
+      "german": "Passnummer.",
+      "chinese": "护照号码。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 55.52,
+      "endTime": 57.0,
+      "german": "– Mein Pass ist weg.",
+      "chinese": "– 我的护照不见了。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 57.04,
+      "endTime": 59.52,
+      "german": "– Oh, das ist nicht gut.",
+      "chinese": "– 哦，那不好。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 68.6,
+      "endTime": 70.2,
+      "german": "– Das ist Yara.",
+      "chinese": "– 这是雅拉。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 70.6,
+      "endTime": 72.04,
+      "german": "– Und wer ist Yara?",
+      "chinese": "– 雅拉是谁？"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 72.24,
+      "endTime": 73.24,
+      "german": "– My aunt.",
+      "chinese": "– 我的阿姨。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 73.28,
+      "endTime": 74.16,
+      "german": "– Seine Tante!",
+      "chinese": "——他的阿姨！"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 74.4,
+      "endTime": 75.88,
+      "german": "– Yara ist Ihre Tante.",
+      "chinese": "– 亚拉是你的阿姨。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 75.96,
+      "endTime": 77.72,
+      "german": "– Ja, meine Tante.",
+      "chinese": "– 是的，我的阿姨。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 77.76,
+      "endTime": 80.12,
+      "german": "– Wo wohnt Yara? Haben Sie eine Adresse?",
+      "chinese": "– 雅拉住在哪里？你有地址吗？"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 81.72,
+      "endTime": 84.2,
+      "german": "Ist Yara informiert, dass Sie hier sind?",
+      "chinese": "Yara 知道你在这里了吗？"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 84.76,
+      "endTime": 87.6,
+      "german": "– Does Yara know you are here? Is she waiting for you?",
+      "chinese": "– Yara 知道你在这里吗？她在等你吗？"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 96.6,
+      "endTime": 99.8,
+      "german": "– Seine Tante weiß nicht, warum er hier ist?",
+      "chinese": "——他姑姑不知道他为什么在这里？"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 99.92,
+      "endTime": 101.24,
+      "german": "– Nein.",
+      "chinese": "- 不。"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 101.64,
+      "endTime": 103.0,
+      "german": "– Warum ist er denn hier in Deutschland?",
+      "chinese": "– 他为什么在德国？"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 103.04,
+      "endTime": 105.64,
+      "german": "– Ich weiß es nicht. Aber ich werd’s rausfinden.",
+      "chinese": "- 我不知道。但我会找出答案。"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 106.2,
+      "endTime": 107.56,
+      "german": "– Ich helfe Nico.",
+      "chinese": "– 我会帮助尼科。"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 108.0,
+      "endTime": 109.88,
+      "german": "– Danke, Papa.",
+      "chinese": "– 谢谢你，爸爸。"
+    },
+    {
+      "id": "c34",
+      "index": 33,
+      "startTime": 110.32,
+      "endTime": 111.72,
+      "german": "– Gerne.",
+      "chinese": "- 很高兴。"
+    },
+    {
+      "id": "c35",
+      "index": 34,
+      "startTime": 112.24,
+      "endTime": 115.56,
+      "german": "Wir telefonieren! Hab viel Spaß heute Abend bei der Party.",
+      "chinese": "我们正在打电话！今晚的聚会玩得开心。"
+    },
+    {
+      "id": "c36",
+      "index": 35,
+      "startTime": 116.08,
+      "endTime": 116.84,
+      "german": "– Komm!",
+      "chinese": "- 来！"
+    },
+    {
+      "id": "c37",
+      "index": 36,
+      "startTime": 116.88,
+      "endTime": 118.28,
+      "german": "– Party?",
+      "chinese": "- 派对？"
+    }
+  ]
+}

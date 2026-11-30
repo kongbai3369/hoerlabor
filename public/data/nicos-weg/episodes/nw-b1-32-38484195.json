@@ -1,0 +1,225 @@
+{
+  "id": "nw-b1-32-38484195",
+  "dwId": 38484195,
+  "level": "B1",
+  "episodeNumber": 32,
+  "title": "Gut versichert",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 7.8,
+      "endTime": 9.72,
+      "german": "– Ja, okay.",
+      "chinese": "– 是的，好的。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 11.76,
+      "endTime": 13.16,
+      "german": "Vielen Dank.",
+      "chinese": "谢谢。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 13.4,
+      "endTime": 14.88,
+      "german": "Auf Wiederhören!",
+      "chinese": "再见！"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 17.2,
+      "endTime": 18.28,
+      "german": "– Und?",
+      "chinese": "- 和？"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 18.92,
+      "endTime": 22.8,
+      "german": "– Also, es gibt gute Nachrichten und es gibt schlechte Nachrichten.",
+      "chinese": "– 所以，有好消息，也有坏消息。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 23.48,
+      "endTime": 24.88,
+      "german": "Die gute:",
+      "chinese": "好的方面："
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 25.24,
+      "endTime": 29.84,
+      "german": "Wenn eine ärztliche Verordnung vorliegt, dann bezahlt die Versicherung die Reha.",
+      "chinese": "如果有医生处方，保险将支付康复费用。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 29.88,
+      "endTime": 31.96,
+      "german": "– Das ist doch fantastisch.",
+      "chinese": "– 太棒了。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 32.28,
+      "endTime": 35.64,
+      "german": "– Ja. Und die schlechte Nachricht ist, dass Sie in dieser Zeit möglicherweise",
+      "chinese": "- 是的。坏消息是在这段时间你可能"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 35.68,
+      "endTime": 36.8,
+      "german": "kein Gehalt bekommen.",
+      "chinese": "拿不到工资。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 36.84,
+      "endTime": 37.6,
+      "german": "– Was?",
+      "chinese": "- 什么？"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 37.64,
+      "endTime": 40.04,
+      "german": "Aber Papa ist doch krankgeschrieben!",
+      "chinese": "但爸爸请病假了！"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 40.68,
+      "endTime": 44.6,
+      "german": "Das Problem ist, dass Sie einen befristeten Arbeitsvertrag haben,",
+      "chinese": "问题是你有固定期限的雇佣合同，"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 44.64,
+      "endTime": 46.24,
+      "german": "der diese Woche ausläuft.",
+      "chinese": "本周到期。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 46.32,
+      "endTime": 47.68,
+      "german": "Wenn Sie nicht arbeiten,",
+      "chinese": "如果你不工作，"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 47.72,
+      "endTime": 50.84,
+      "german": "dann wird Ihr Arbeitgeber den Vertrag bestimmt nicht verlängern.",
+      "chinese": "那么你的雇主肯定不会延长合同。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 50.88,
+      "endTime": 53.0,
+      "german": "Deshalb muss er Sie auch nicht weiter bezahlen.",
+      "chinese": "这就是为什么他不必再付钱给你了。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 53.04,
+      "endTime": 55.88,
+      "german": "– Aber Papa hat immer gut gearbeitet. Es gibt keinen Grund …",
+      "chinese": "– 但爸爸总是工作得很好。没有理由..."
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 55.92,
+      "endTime": 56.84,
+      "german": "– Selma …",
+      "chinese": "– 塞尔玛……"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 56.88,
+      "endTime": 58.88,
+      "german": "– Nein, das ist ungerecht!",
+      "chinese": "– 不，这不公平！"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 58.92,
+      "endTime": 60.56,
+      "german": "– Wir können da leider nichts machen.",
+      "chinese": "– 不幸的是我们对此无能为力。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 60.6,
+      "endTime": 62.24,
+      "german": "– Was ist mit der Unfallversicherung?",
+      "chinese": "– 意外保险怎么样？"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 62.28,
+      "endTime": 64.8,
+      "german": "Mein Vater hatte den Herzinfarkt doch während der Arbeit.",
+      "chinese": "我父亲在工作时心脏病发作。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 64.84,
+      "endTime": 68.6,
+      "german": "– Selma, es war aber kein Arbeitsunfall.",
+      "chinese": "– 塞尔玛，但这不是工作中的意外。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 68.68,
+      "endTime": 71.2,
+      "german": "– Und wie sollen wir unsere Miete bezahlen?",
+      "chinese": "– 我们该如何支付房租？"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 72.88,
+      "endTime": 74.64,
+      "german": "– Das kriegen wir hin.",
+      "chinese": "– 我们可以做到这一点。"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 74.68,
+      "endTime": 77.08,
+      "german": "Wir werden eine Lösung finden.",
+      "chinese": "我们会找到解决方案。"
+    }
+  ]
+}

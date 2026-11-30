@@ -1,0 +1,137 @@
+{
+  "id": "nw-a1-54-40481365",
+  "dwId": 40481365,
+  "level": "A1",
+  "episodeNumber": 54,
+  "title": "Jahreszeiten",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 38.12,
+      "endTime": 43.32,
+      "german": "– Aber wir können die Tasche nicht mitnehmen. Das ist nicht unsere Tasche!",
+      "chinese": "– 但我们不能随身携带包。这不是我们的包！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 46.08,
+      "endTime": 48.0,
+      "german": "– Doch. Wir haben sie gefunden.",
+      "chinese": "- 但。我们找到了她。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 48.04,
+      "endTime": 50.52,
+      "german": "– Aber sie gehört uns nicht.",
+      "chinese": "– 但它不属于我们。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 50.68,
+      "endTime": 53.12,
+      "german": "– Wir nehmen nur das, was wir brauchen.",
+      "chinese": "– 我们只拿我们需要的东西。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 53.16,
+      "endTime": 55.4,
+      "german": "– Nur, was wir brauchen!",
+      "chinese": "– 只有我们需要的！"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 55.44,
+      "endTime": 60.56,
+      "german": "– Im Oktober ist es schon kalt und im November wird es immer kälter",
+      "chinese": "– 十月已经很冷了，十一月会更冷"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 60.6,
+      "endTime": 61.88,
+      "german": "und ich will nicht frieren!",
+      "chinese": "我不想被冻住！"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 61.92,
+      "endTime": 66.0,
+      "german": "– Im letzten Jahr war es wirklich schlimm mit der Kälte.",
+      "chinese": "– 去年天气真的很冷。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 66.04,
+      "endTime": 69.08,
+      "german": "Besonders im Dezember und Januar.",
+      "chinese": "尤其是十二月和一月。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 69.12,
+      "endTime": 73.12,
+      "german": "– Im Dezember und Januar ist es immer am kältesten!",
+      "chinese": "– 十二月和一月总是最冷的！"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 79.92,
+      "endTime": 82.68,
+      "german": "– Das ist schöner als mein Hemd.",
+      "chinese": "– 这比我的衬衫好。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 82.72,
+      "endTime": 84.8,
+      "german": "– Dein Hemd ist ja auch schon alt.",
+      "chinese": "– 你的衬衫已经旧了。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 84.88,
+      "endTime": 86.28,
+      "german": "– Deswegen!",
+      "chinese": "- 因为这！"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 86.32,
+      "endTime": 90.08,
+      "german": "Ich brauch ein neues! Für den Frühling!",
+      "chinese": "我需要一个新的！为了春天！"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 90.16,
+      "endTime": 91.92,
+      "german": "– Nimm es mit! Nimm es mit!",
+      "chinese": "– 随身携带！随身携带！"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 92.36,
+      "endTime": 94.32,
+      "german": "– Aber nur, was wir brauchen.",
+      "chinese": "– 但只是我们需要的。"
+    }
+  ]
+}

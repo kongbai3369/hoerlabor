@@ -1,0 +1,249 @@
+{
+  "id": "nw-a1-35-40446324",
+  "dwId": 40446324,
+  "level": "A1",
+  "episodeNumber": 35,
+  "title": "Wann spielen wir?",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 8.96,
+      "endTime": 11.2,
+      "german": "– Max, Tarek. Wie geht’s?",
+      "chinese": "– 麦克斯，塔里克。你好吗？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 11.24,
+      "endTime": 13.56,
+      "german": "– Hallo, Yanis! Uns geht’s gut, danke. Wie geht’s euch?",
+      "chinese": "– 你好，雅尼斯！我们很好，谢谢。你好吗？"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 13.6,
+      "endTime": 14.56,
+      "german": "– Sehr gut, danke.",
+      "chinese": "- 非常好，谢谢。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 14.6,
+      "endTime": 17.72,
+      "german": "Wir hätten gern zweimal das Mittagsmenü mit Fisch.",
+      "chinese": "我们想吃两次有鱼的午餐菜单。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 17.76,
+      "endTime": 19.24,
+      "german": "– Sehr gerne. Setzt euch!",
+      "chinese": "- 非常高兴。坐下！"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 19.28,
+      "endTime": 20.28,
+      "german": "– Getränke wie immer?",
+      "chinese": "– 像往常一样喝酒吗？"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 20.32,
+      "endTime": 22.4,
+      "german": "– Wie immer, Tarek!",
+      "chinese": "– 一如既往，塔里克！"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 23.2,
+      "endTime": 24.64,
+      "german": "– Sind das deine Freunde?",
+      "chinese": "– 这些是你的朋友吗？"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 24.68,
+      "endTime": 28.4,
+      "german": "– Ja, wir spielen oft zusammen Fußball.",
+      "chinese": "– 是的，我们经常一起踢足球。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 28.44,
+      "endTime": 32.32,
+      "german": "– Apropos, Max. Wann spielen wir mal wieder zusammen Fußball? Diese Woche?",
+      "chinese": "——说到这里，麦克斯。我们什么时候再一起踢足球？本星期？"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 32.36,
+      "endTime": 37.52,
+      "german": "– Nein, diese Woche kann ich nicht. Aber nächste Woche geht’s.",
+      "chinese": "– 不，这周我不能。但那是下周了。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 37.56,
+      "endTime": 38.92,
+      "german": "Am Freitag oder Samstag?",
+      "chinese": "周五还是周六？"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 38.96,
+      "endTime": 39.84,
+      "german": "– Samstag kann ich nicht.",
+      "chinese": "– 周六我不能这么做。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 39.88,
+      "endTime": 42.12,
+      "german": "Da treffe ich Anna nachmittags im Schwimmbad.",
+      "chinese": "下午我在游泳池遇见了安娜。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 42.16,
+      "endTime": 43.96,
+      "german": "– Dann treffen wir uns am Freitag. Geht das?",
+      "chinese": "– 那么我们周五见面。这可能吗？"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 44.0,
+      "endTime": 46.68,
+      "german": "– Ja, das geht. Ah nee, Moment! Das geht doch nicht.",
+      "chinese": "- 是的，有效。啊不，等等！那是行不通的。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 46.72,
+      "endTime": 48.04,
+      "german": "Robert kann am Freitag nicht.",
+      "chinese": "罗伯特星期五不能这么做。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 48.08,
+      "endTime": 48.6,
+      "german": "– Ah!",
+      "chinese": "- 呃！"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 48.68,
+      "endTime": 56.92,
+      "german": "– Dann sind wir nur sieben, oder? Max, Julius, Linus, Daniel, Yanis, Lasse und ich.",
+      "chinese": "——那我们只有七个人吧？马克斯、朱利叶斯、莱纳斯、丹尼尔、雅尼斯、莱塞和我。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 57.52,
+      "endTime": 59.72,
+      "german": "Wir brauchen eine achte Person.",
+      "chinese": "我们需要第八个人。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 62.04,
+      "endTime": 64.24,
+      "german": "– Spielst du mit uns Fußball? Hast du Lust?",
+      "chinese": "– 你和我们一起踢足球吗？你觉得像吗？"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 66.4,
+      "endTime": 68.76,
+      "german": "– Fußball? Ja, wann?",
+      "chinese": "- 足球？是的，什么时候？"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 68.8,
+      "endTime": 72.52,
+      "german": "– Wir treffen uns nächste Woche am Freitag. Um wie viel Uhr, Max? Um eins?",
+      "chinese": "– 我们将于下周周五见面。几点了，麦克斯？一时？"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 72.56,
+      "endTime": 74.4,
+      "german": "– Das ist zu früh. Ich kann erst um zwei.",
+      "chinese": "– 那还太早了。两点之前我不能。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 74.44,
+      "endTime": 77.52,
+      "german": "– Also nächste Woche Freitag um zwei Uhr!",
+      "chinese": "– 所以下周周五两点！"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 77.56,
+      "endTime": 78.64,
+      "german": "– Und wo?",
+      "chinese": "- 哪里？"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 78.68,
+      "endTime": 81.08,
+      "german": "– Wir treffen uns hier im Restaurant.",
+      "chinese": "– 我们在餐厅见面。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 81.24,
+      "endTime": 84.6,
+      "german": "– Okay! Ich spiele gerne Fußball!",
+      "chinese": "- 好的！我喜欢踢足球！"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 84.64,
+      "endTime": 85.32,
+      "german": "– Super!",
+      "chinese": "- 伟大的！"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 85.56,
+      "endTime": 88.36,
+      "german": "– Oh, Nico! Entschuldigung, ich bin viel zu spät!",
+      "chinese": "– 哦，尼科！对不起，我来晚了！"
+    }
+  ]
+}

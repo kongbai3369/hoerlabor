@@ -1,0 +1,273 @@
+{
+  "id": "nw-a1-14-40378760",
+  "dwId": 40378760,
+  "level": "A1",
+  "episodeNumber": 14,
+  "title": "Was trinkst du?",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 8.04,
+      "endTime": 10.2,
+      "german": "– Das ist Yara.",
+      "chinese": "– 这是雅拉。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 13.08,
+      "endTime": 14.4,
+      "german": "Ja, sie ist hübsch.",
+      "chinese": "是的，她很漂亮。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 14.44,
+      "endTime": 16.4,
+      "german": "– Sie lebt in Deutschland.",
+      "chinese": "– 她住在德国。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 17.0,
+      "endTime": 19.6,
+      "german": "– Wohnt sie hier in der Stadt?",
+      "chinese": "– 她住在城里吗？"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 21.72,
+      "endTime": 24.24,
+      "german": "– Aber wo ist das? Kennt ihr Yaras Fahrradladen?",
+      "chinese": "——但是那是哪里？你知道Yara的自行车店吗？"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 24.28,
+      "endTime": 25.52,
+      "german": "– [Nein.]",
+      "chinese": "- [不。]"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 25.96,
+      "endTime": 28.0,
+      "german": "– So. Was möchtet ihr trinken?",
+      "chinese": "- 所以。你想喝点什么？"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 28.28,
+      "endTime": 29.84,
+      "german": "– Was gibt es denn?",
+      "chinese": "– 那儿有什么？"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 30.96,
+      "endTime": 37.12,
+      "german": "– Wir haben … Apfelsaft, Wasser, Bier, Wein, Cola und Limonade.",
+      "chinese": "– 我们有……苹果汁、水、啤酒、葡萄酒、可乐和柠檬水。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 37.2,
+      "endTime": 38.68,
+      "german": "– Also, ich nehm ein Bier.",
+      "chinese": "– 好吧，我要一杯啤酒。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 38.72,
+      "endTime": 40.44,
+      "german": "– Wir haben auch Kaffee und Tee im Angebot …",
+      "chinese": "– 我们还提供咖啡和茶......"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 40.68,
+      "endTime": 41.68,
+      "german": "– Bier, danke.",
+      "chinese": "– 啤酒，谢谢。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 42.56,
+      "endTime": 43.36,
+      "german": "– Alles klar.",
+      "chinese": "- 明白了。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 43.4,
+      "endTime": 44.92,
+      "german": "– Für mich bitte einen Kaffee.",
+      "chinese": "– 请给我一杯咖啡。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 45.16,
+      "endTime": 46.76,
+      "german": "– Mit Milch und Zucker?",
+      "chinese": "– 加牛奶和糖？"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 46.8,
+      "endTime": 52.44,
+      "german": "– Ja, mit viel Milch, aber wenig Zucker. Ah warte, ich mach das.",
+      "chinese": "– 是的，加大量牛奶，但加少量糖。哦，等等，我会这么做的。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 52.64,
+      "endTime": 58.24,
+      "german": "– Was ist mit dir, Nico? Hast du auch Durst? Was möchtest du trinken?",
+      "chinese": "– 你怎么了，尼科？你也渴吗？你想喝什么？"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 58.28,
+      "endTime": 59.52,
+      "german": "– Cola bitte.",
+      "chinese": "– 请喝可乐。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 60.12,
+      "endTime": 62.36,
+      "german": "– Alles klar. Dann nehme ich Limonade.",
+      "chinese": "- 明白了。然后我喝柠檬水。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 62.4,
+      "endTime": 64.68,
+      "german": "– Also, Freunde, ich hab ’ne Idee! Wir …",
+      "chinese": "– 好吧，朋友们，我有一个主意！我们 …"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 65.52,
+      "endTime": 67.96,
+      "german": "wir posten das Foto von Yara bei Book",
+      "chinese": "我们在 Book 上发布了 Yara 的照片"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 68.04,
+      "endTime": 71.64,
+      "german": "und fragen: Wer kennt diesen Fahrradladen?",
+      "chinese": "并问：谁知道这家自行车店？"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 71.68,
+      "endTime": 73.36,
+      "german": "Und so finden wir die Adresse raus.",
+      "chinese": "这就是我们找到地址的方法。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 73.4,
+      "endTime": 74.8,
+      "german": "– Ja, vielleicht.",
+      "chinese": "- 是的，也许吧。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 77.84,
+      "endTime": 79.72,
+      "german": "– Habt ihr Hunger?",
+      "chinese": "- 你饿了吗？"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 80.56,
+      "endTime": 82.12,
+      "german": "– Hunger? Hungry?",
+      "chinese": "- 饥饿的？饥饿的？"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 83.28,
+      "endTime": 84.48,
+      "german": "– Ja!",
+      "chinese": "- 是的！"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 86.8,
+      "endTime": 87.8,
+      "german": "– Hier.",
+      "chinese": "- 这里。"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 89.08,
+      "endTime": 91.56,
+      "german": "Hier sind die Speisekarten!",
+      "chinese": "这是菜单！"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 94.48,
+      "endTime": 98.12,
+      "german": "– So, also dann prost!",
+      "chinese": "– 那么，干杯！"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 98.24,
+      "endTime": 99.08,
+      "german": "– Prost!",
+      "chinese": "– 干杯！"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 100.52,
+      "endTime": 101.8,
+      "german": "– Prost!",
+      "chinese": "– 干杯！"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 104.72,
+      "endTime": 107.12,
+      "german": "– Wo ist denn Nawin? Ist er nicht hier?",
+      "chinese": "– 纳温在哪里？他不在吗？"
+    }
+  ]
+}

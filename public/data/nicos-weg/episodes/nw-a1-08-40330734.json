@@ -1,0 +1,209 @@
+{
+  "id": "nw-a1-08-40330734",
+  "dwId": 40330734,
+  "level": "A1",
+  "episodeNumber": 8,
+  "title": "Nico hat ein Problem",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 10.44,
+      "endTime": 13.04,
+      "german": "– Polizeirevier Ost, Brunner hier.",
+      "chinese": "– 东警察局，布伦纳在这里。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 13.08,
+      "endTime": 18.16,
+      "german": "Ah, hallo, Lisa. Wie geht’s dir? Was ist los? Geht es Emma nicht gut?",
+      "chinese": "啊，你好，丽莎。你好吗？这是怎么回事？艾玛不舒服吗？"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 18.36,
+      "endTime": 22.2,
+      "german": "– Doch, keine Sorge! Emma geht es gut. Aber Nico hat ein Problem.",
+      "chinese": "– 是的，别担心！艾玛很好。但尼科有一个问题。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 22.28,
+      "endTime": 25.2,
+      "german": "Er war auch am Flughafen. Er kommt aus Spanien.",
+      "chinese": "他当时也在机场。他来自西班牙。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 27.28,
+      "endTime": 31.08,
+      "german": "Ja, genau. Er kommt aus Spanien und er hat ein Problem.",
+      "chinese": "是的，完全正确。他来自西班牙，他有一个问题。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 31.16,
+      "endTime": 33.64,
+      "german": "Seine Tasche ist weg und er spricht nicht gut Deutsch.",
+      "chinese": "他的包不见了，而且他德语说得不好。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 33.68,
+      "endTime": 36.96,
+      "german": "– Hat er Papiere? Einen Ausweis oder einen Pass?",
+      "chinese": "– 他有证件吗？身份证还是护照？"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 37.04,
+      "endTime": 40.44,
+      "german": "– Hast du einen Pass? Passport?",
+      "chinese": "– 你有护照吗？护照？"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 41.12,
+      "endTime": 44.8,
+      "german": "Nein. Nicos Pass ist in seiner Tasche.",
+      "chinese": "不，尼科的护照在他的口袋里。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 45.44,
+      "endTime": 47.48,
+      "german": "Aber er hat ein Foto von seiner Tante.",
+      "chinese": "但他有一张他姨妈的照片。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 47.52,
+      "endTime": 50.68,
+      "german": "Sie wohnt auch hier in Deutschland, aber Nico hat die Adresse nicht.",
+      "chinese": "她也住在德国，但尼科不知道地址。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 50.92,
+      "endTime": 54.04,
+      "german": "– Meine Tante … She has a bicycle shop.",
+      "chinese": "– 我的阿姨……她有一家自行车店。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 54.6,
+      "endTime": 57.88,
+      "german": "– Seine Tante hat ein Geschäft, ein Fahrradgeschäft.",
+      "chinese": "– 他的姨妈有一家商店，一家自行车店。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 57.92,
+      "endTime": 62.88,
+      "german": "– Wir suchen also eine Adresse. Die Frau hat ein Fahrradgeschäft. Richtig?",
+      "chinese": "– 所以我们正在寻找一个地址。这位女士拥有一家自行车店。正确的？"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 62.96,
+      "endTime": 65.96,
+      "german": "Okay. Dann komm doch mit Nico zur Polizei.",
+      "chinese": "好的。然后和尼科一起去警察局。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 66.04,
+      "endTime": 67.16,
+      "german": "– Danke, Papa!",
+      "chinese": "– 谢谢你，爸爸！"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 67.2,
+      "endTime": 68.36,
+      "german": "– Gerne. Bis später.",
+      "chinese": "- 很高兴。稍后见。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 68.4,
+      "endTime": 69.76,
+      "german": "– Bis später!",
+      "chinese": "- 稍后见！"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 70.68,
+      "endTime": 71.28,
+      "german": "– Und?",
+      "chinese": "- 和？"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 71.32,
+      "endTime": 73.96,
+      "german": "Vielleicht kann mein Vater uns helfen.",
+      "chinese": "也许我父亲可以帮助我们。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 74.12,
+      "endTime": 76.44,
+      "german": "Er hilft. He helps.",
+      "chinese": "他帮忙。他帮忙。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 77.6,
+      "endTime": 78.88,
+      "german": "– Super! – Danke!",
+      "chinese": "- 伟大的！ - 谢谢！"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 80.28,
+      "endTime": 82.28,
+      "german": "– Mach’s gut, Lisa. Ciao, Emma.",
+      "chinese": "– 保重，丽莎。你好，艾玛。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 82.32,
+      "endTime": 83.0,
+      "german": "– Tschüss, Max!",
+      "chinese": "– 再见，麦克斯！"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 83.04,
+      "endTime": 85.12,
+      "german": "– Ciao, Nico. Viel Erfolg!",
+      "chinese": "–再见，尼科。祝你好运！"
+    }
+  ]
+}

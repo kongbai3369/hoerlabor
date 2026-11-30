@@ -1,0 +1,121 @@
+{
+  "id": "nw-a1-05-40364699",
+  "dwId": 40364699,
+  "level": "A1",
+  "episodeNumber": 5,
+  "title": "Ich heiße Emma",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 13.08,
+      "endTime": 15.36,
+      "german": "– Ich heiße Nico.",
+      "chinese": "– 我叫尼科。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 16.08,
+      "endTime": 17.6,
+      "german": "– Hallo, Nico.",
+      "chinese": "– 你好，尼科。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 17.76,
+      "endTime": 23.08,
+      "german": "– Hallo. Also: Hallo, wie heißt du?",
+      "chinese": "- 你好。那么：你好，你叫什么名字？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 23.36,
+      "endTime": 28.68,
+      "german": "Hallo, ich heiße Nico. Und wie heißt du?",
+      "chinese": "你好，我叫尼科。你叫什么名字？"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 28.76,
+      "endTime": 31.0,
+      "german": "– Ich heiße Lisa.",
+      "chinese": "– 我叫丽莎。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 31.28,
+      "endTime": 33.0,
+      "german": "– Nein, du heißt Nico.",
+      "chinese": "– 不，你的名字是尼科。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 33.36,
+      "endTime": 36.6,
+      "german": "– Das ist Emma. Emma spinnt gerade.",
+      "chinese": "– 这是艾玛。艾玛现在疯了。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 38.0,
+      "endTime": 40.24,
+      "german": "– Ich … heiße …",
+      "chinese": "- 我的名字是 …"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 42.32,
+      "endTime": 43.32,
+      "german": "Ey!",
+      "chinese": "嘿！"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 43.36,
+      "endTime": 44.4,
+      "german": "– Emma!",
+      "chinese": "——艾玛！"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 44.56,
+      "endTime": 48.04,
+      "german": "– Aber jetzt ist das „N“ weg! Das war Nico!",
+      "chinese": "– 但现在“N”不见了！那是尼科！"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 48.72,
+      "endTime": 49.72,
+      "german": "– Ich?",
+      "chinese": "- 我？"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 51.6,
+      "endTime": 54.24,
+      "german": "– Moment bitte. Ich muss noch kurz tanken.",
+      "chinese": "- 请稍等一下。我必须短暂补充能量。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 64.4,
+      "endTime": 67.52,
+      "german": "– Taxi! Stopp!",
+      "chinese": "- 出租车！停止！"
+    }
+  ]
+}

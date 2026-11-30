@@ -1,0 +1,177 @@
+{
+  "id": "nw-b1-36-38485719",
+  "dwId": 38485719,
+  "level": "B1",
+  "episodeNumber": 36,
+  "title": "Berufe an der Schule",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 7.56,
+      "endTime": 10.28,
+      "german": "– Und welcher Beruf ist das?",
+      "chinese": "——那是什么工作？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 10.36,
+      "endTime": 11.36,
+      "german": "– Bauarbeiter.",
+      "chinese": "– 建筑工人。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 11.84,
+      "endTime": 13.92,
+      "german": "– Im ganzen Satz bitte!",
+      "chinese": "– 请用整个句子！"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 16.6,
+      "endTime": 22.84,
+      "german": "– Die Frau, die den Helm trägt, ist eine Bauarbeiter?",
+      "chinese": "– 戴头盔的女人是建筑工人？"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 23.04,
+      "endTime": 26.0,
+      "german": "– Bauarbeiter-r-r-r…?",
+      "chinese": "– 建筑工人-r-r-r…？"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 26.32,
+      "endTime": 27.0,
+      "german": "– …rin?",
+      "chinese": "——……凛？"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 27.04,
+      "endTime": 28.56,
+      "german": "– Sehr gut!",
+      "chinese": "- 非常好！"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 28.76,
+      "endTime": 33.0,
+      "german": "Was ist das Besondere an den Fotos, die ich euch eben gezeigt habe?",
+      "chinese": "我刚才给你看的照片有什么特别之处？"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 34.32,
+      "endTime": 36.08,
+      "german": "– Alle sind verkleidet?",
+      "chinese": "——大家都盛装打扮了吗？"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 36.52,
+      "endTime": 37.6,
+      "german": "– Wieso?",
+      "chinese": "- 怎么会？"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 37.92,
+      "endTime": 42.36,
+      "german": "– Na ja … Bauarbeiter ist ein Beruf für Männer,",
+      "chinese": "– 嗯……建筑工作是男人的工作，"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 42.4,
+      "endTime": 45.28,
+      "german": "und im Kindergarten arbeiten meistens nur Frauen.",
+      "chinese": "而且幼儿园里的工作人员大多都是女性。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 46.0,
+      "endTime": 47.44,
+      "german": "– Nicht ganz.",
+      "chinese": "- 不完全是。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 47.48,
+      "endTime": 51.76,
+      "german": "Viele Männer sind Bauarbeiter. Und viele Frauen sind Kindergärtnerinnen.",
+      "chinese": "许多男性是建筑工人。许多女性都是幼儿园老师。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 51.8,
+      "endTime": 55.0,
+      "german": "Aber das sind Berufe, die im Prinzip jeder lernen kann.",
+      "chinese": "但这些工作原则上是任何人都可以学习的。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 55.12,
+      "endTime": 58.76,
+      "german": "Du, Zora, kannst Bauarbeiterin werden, wenn du gerne möchtest,",
+      "chinese": "你，佐拉，如果你愿意，可以成为一名建筑工人，"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 58.84,
+      "endTime": 63.4,
+      "german": "und du, Alan, kannst Erzieher in einem Kindergarten werden, wenn du willst.",
+      "chinese": "而你，艾伦，如果你愿意的话，可以成为一名幼儿园老师。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 63.72,
+      "endTime": 66.84,
+      "german": "Ihr könnt die Berufe lernen, die euch interessieren",
+      "chinese": "可以学习自己感兴趣的专业"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 66.88,
+      "endTime": 68.76,
+      "german": "und die euch Spaß machen.",
+      "chinese": "并且您喜欢。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 68.8,
+      "endTime": 70.28,
+      "german": "Egal, was es ist.",
+      "chinese": "不管它是什么。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 71.76,
+      "endTime": 75.32,
+      "german": "So, schaut bitte auf die Arbeitsblätter, die ich ausgeteilt habe!",
+      "chinese": "那么请看一下我发的作业单！"
+    }
+  ]
+}

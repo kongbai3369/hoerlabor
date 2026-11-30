@@ -1,0 +1,113 @@
+{
+  "id": "nw-b1-48-38513010",
+  "dwId": 38513010,
+  "level": "B1",
+  "episodeNumber": 48,
+  "title": "Wertstoffe",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 9.28,
+      "endTime": 14.2,
+      "german": "– Guten Tag! Fromme mein Name. Sind Sie die Veranstalterin des Flohmarkts?",
+      "chinese": "- 再会！虔诚我的名字。您是跳蚤市场的组织者吗？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 14.28,
+      "endTime": 15.36,
+      "german": "– Ja, die bin ich.",
+      "chinese": "- 我是。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 15.44,
+      "endTime": 19.12,
+      "german": "– Ich bin vom Lokalteil des Tageblatts. Darf ich Ihnen ’n paar Fragen stellen?",
+      "chinese": "– 我来自 Tageblatt 当地部分。我可以问你几个问题吗？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 19.16,
+      "endTime": 20.76,
+      "german": "– Klar, gerne.",
+      "chinese": "– 当然，很高兴。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 20.8,
+      "endTime": 23.32,
+      "german": "– Wie sind Sie auf die Idee für den Flohmarkt gekommen?",
+      "chinese": "– 你是怎么想到跳蚤市场的？"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 23.36,
+      "endTime": 28.36,
+      "german": "– Ganz einfach: Man kann nicht immer alles neu kaufen. Hier wird recycelt.",
+      "chinese": "– 很简单：你不可能总是买新的。回收工作在这里进行。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 28.4,
+      "endTime": 33.32,
+      "german": "Gebrauchte Gegenstände werden hier nicht weggeworfen, sie wechseln den Besitzer.",
+      "chinese": "用过的物品在这里不会被扔掉，而是转手。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 33.44,
+      "endTime": 37.4,
+      "german": "– Das Besondere hier ist ja, dass alles umsonst ist. Warum?",
+      "chinese": "– 这里的特别之处在于一切都是免费的。为什么？"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 37.52,
+      "endTime": 41.56,
+      "german": "– Wenn Sie etwas wegwerfen, bekommen Sie doch auch kein Geld dafür, oder?",
+      "chinese": "– 如果你扔掉东西，你就得不到任何钱，对吧？"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 42.28,
+      "endTime": 44.32,
+      "german": "– Das hier ist doch toll!",
+      "chinese": "– 这太棒了！"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 44.4,
+      "endTime": 46.24,
+      "german": "– Das hier find ich schöner.",
+      "chinese": "– 我觉得这样更好。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 49.6,
+      "endTime": 50.96,
+      "german": "– Frau González?",
+      "chinese": "– 冈萨雷斯女士？"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 51.76,
+      "endTime": 54.4,
+      "german": "– Entschuldigung, was wollten Sie noch wissen?",
+      "chinese": "– 打扰一下，您还想知道什么？"
+    }
+  ]
+}

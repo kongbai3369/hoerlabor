@@ -1,0 +1,265 @@
+{
+  "id": "nw-a1-46-40465223",
+  "dwId": 40465223,
+  "level": "A1",
+  "episodeNumber": 46,
+  "title": "Ich mag (nicht)!",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 15.64,
+      "endTime": 17.96,
+      "german": "– Hallo, ihr Lieben. Kommt rein!",
+      "chinese": "- 你好，亲爱的。进来！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 18.0,
+      "endTime": 18.52,
+      "german": "– Hallo!",
+      "chinese": "- 你好！"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 18.56,
+      "endTime": 19.32,
+      "german": "– Danke schön!",
+      "chinese": "- 非常感谢！"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 19.36,
+      "endTime": 21.72,
+      "german": "– Wo sind deine Sachen? Ist das alles?",
+      "chinese": "– 你的东西在哪里？就这样？"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 21.76,
+      "endTime": 22.28,
+      "german": "– Ja.",
+      "chinese": "- 是的。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 22.32,
+      "endTime": 24.0,
+      "german": "– Ach herrje!",
+      "chinese": "- 哦亲爱的！"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 24.04,
+      "endTime": 26.76,
+      "german": "– Danke noch mal, dass Nico ein paar Tage bei Ihnen wohnen kann.",
+      "chinese": "– 再次感谢您允许 Nico 与您一起度过几天。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 26.8,
+      "endTime": 28.76,
+      "german": "– Ja, ja. Das ist doch kein Problem.",
+      "chinese": "– 是的，是的。那不是问题。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 28.8,
+      "endTime": 30.92,
+      "german": "Möchten Sie etwas trinken?",
+      "chinese": "你想喝点什么吗？"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 30.96,
+      "endTime": 35.48,
+      "german": "– Ich muss leider sofort wieder gehen. Ich fahre heute noch in Urlaub.",
+      "chinese": "– 不幸的是，我必须立即回去。我今天要去度假。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 37.6,
+      "endTime": 38.76,
+      "german": "Ich komme bald wieder.",
+      "chinese": "我很快就会回来。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 38.8,
+      "endTime": 41.8,
+      "german": "– Okay. Danke, Lisa, für alles.",
+      "chinese": "- 好的。谢谢你，丽莎，所做的一切。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 42.32,
+      "endTime": 43.12,
+      "german": "– Tschüss!",
+      "chinese": "- 再见！"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 43.16,
+      "endTime": 44.92,
+      "german": "– Wiedersehen.",
+      "chinese": "- 再见。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 46.04,
+      "endTime": 49.04,
+      "german": "So, und du! Was möchtest du denn trinken?",
+      "chinese": "那么，还有你！你想喝点什么？"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 49.08,
+      "endTime": 53.76,
+      "german": "Möchtest du Apfelsaft oder lieber eine Apfelsaftschorle?",
+      "chinese": "您想要苹果汁还是苹果汁雪碧？"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 53.8,
+      "endTime": 56.08,
+      "german": "– Schorle? Was ist das?",
+      "chinese": "– 雪碧？那是什么？"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 56.44,
+      "endTime": 60.0,
+      "german": "– Das ist Saft mit Mineralwasser.",
+      "chinese": "– 这是加了矿泉水的果汁。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 61.36,
+      "endTime": 63.0,
+      "german": "– Dann nehme ich eine Schorle bitte.",
+      "chinese": "– 那么请给我一杯雪碧。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 63.04,
+      "endTime": 64.12,
+      "german": "– Gut.",
+      "chinese": "- 好的。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 64.24,
+      "endTime": 66.88,
+      "german": "– Möchtest du auch etwas essen?",
+      "chinese": "– 你也想吃点东西吗？"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 67.56,
+      "endTime": 68.24,
+      "german": "– Jetzt?",
+      "chinese": "- 现在？"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 68.28,
+      "endTime": 70.44,
+      "german": "– Ja, was magst du denn?",
+      "chinese": "– 是的，你喜欢什么？"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 70.48,
+      "endTime": 71.44,
+      "german": "– Was gibt es denn?",
+      "chinese": "– 那儿有什么？"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 71.48,
+      "endTime": 77.68,
+      "german": "– Es gibt Fleisch, Fisch und Gemüse. Magst du Karotten?",
+      "chinese": "– 有肉、鱼和蔬菜。你喜欢胡萝卜吗？"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 77.76,
+      "endTime": 78.84,
+      "german": "– Karotten …",
+      "chinese": "– 胡萝卜……"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 78.88,
+      "endTime": 81.36,
+      "german": "– Ich esse gerne Karotten. Und du?",
+      "chinese": "– 我喜欢吃胡萝卜。你呢？"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 81.4,
+      "endTime": 84.64,
+      "german": "– Ich esse auch gern Karotten, aber Tomaten …",
+      "chinese": "– 我也喜欢吃胡萝卜，但是西红柿……"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 84.96,
+      "endTime": 88.12,
+      "german": "– Du isst lieber Tomaten.",
+      "chinese": "– 你更喜欢吃西红柿。"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 88.56,
+      "endTime": 90.92,
+      "german": "– Ja, ich esse lieber Tomaten.",
+      "chinese": "– 是的，我更喜欢吃西红柿。"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 90.96,
+      "endTime": 94.6,
+      "german": "– Und Kohlrabi? Isst du Kohlrabi am liebsten?",
+      "chinese": "– 大头菜呢？你最喜欢吃大头菜吗？"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 94.64,
+      "endTime": 98.8,
+      "german": "– Nein, ich finde Kohlrabi nicht so lecker.",
+      "chinese": "– 不，我不认为大头菜那么好吃。"
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "id": "nw-a2-04-40555428",
+  "dwId": 40555428,
+  "level": "A2",
+  "episodeNumber": 4,
+  "title": "Sprichst du Deutsch?",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 8.52,
+      "endTime": 10.2,
+      "german": "– Yara, bitte!",
+      "chinese": "– 亚拉，拜托！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 10.44,
+      "endTime": 12.2,
+      "german": "– Du weißt nicht einmal, was du willst.",
+      "chinese": "– 你甚至不知道自己想要什么。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 12.36,
+      "endTime": 14.28,
+      "german": "Was willst du denn hier in Deutschland machen?",
+      "chinese": "你想在德国做什么？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 14.32,
+      "endTime": 15.92,
+      "german": "Und was ist mit deinem Jurastudium?",
+      "chinese": "那么你的法律研究呢？"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 16.36,
+      "endTime": 20.0,
+      "german": "– Ich weiß, was ich nicht will. Ich will nicht weiterstudieren.",
+      "chinese": "– 我知道我不想要什么。我不想继续读书了"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 20.08,
+      "endTime": 21.32,
+      "german": "– Das reicht nicht.",
+      "chinese": "– 这还不够。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 21.36,
+      "endTime": 23.6,
+      "german": "– Du bist doch auch einfach aus Spanien weggegangen.",
+      "chinese": "– 你也刚刚离开西班牙。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 23.64,
+      "endTime": 26.32,
+      "german": "– Und ich kann dir sagen, dass ein Neuanfang sehr schwer ist!",
+      "chinese": "– 我可以告诉你，重新开始是非常困难的！"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 26.4,
+      "endTime": 28.36,
+      "german": "Und ohne Deutschkenntnisse ist es noch schwerer!",
+      "chinese": "如果不懂德语那就更难了！"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 28.44,
+      "endTime": 31.44,
+      "german": "– Ich schaffe das! Ich übe die Sprache jeden Tag, Yara!",
+      "chinese": "- 我能做到！我每天都练习语言，Yara！"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 31.64,
+      "endTime": 33.08,
+      "german": "Und jetzt lerne ich noch schneller!",
+      "chinese": "现在我学得更快了！"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 33.24,
+      "endTime": 34.6,
+      "german": "– Du hast keine Arbeit.",
+      "chinese": "– 你没有工作。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 34.64,
+      "endTime": 35.84,
+      "german": "– Ich suche mir eine.",
+      "chinese": "– 我会找一个。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 35.88,
+      "endTime": 36.96,
+      "german": "– Einfach so?",
+      "chinese": "- 就这样？"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 37.64,
+      "endTime": 39.0,
+      "german": "Viel Erfolg!",
+      "chinese": "祝你好运！"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 39.44,
+      "endTime": 41.12,
+      "german": "– Du denkst, ich schaffe das nicht.",
+      "chinese": "– 你认为我做不到。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 41.68,
+      "endTime": 43.16,
+      "german": "Wie alle.",
+      "chinese": "像每个人一样。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 53.36,
+      "endTime": 56.56,
+      "german": "– Okay. Aber du kümmerst dich um alles:",
+      "chinese": "- 好的。但你会照顾一切："
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 57.0,
+      "endTime": 59.32,
+      "german": "Wohnung, Job und so weiter.",
+      "chinese": "公寓、工作等等。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 59.68,
+      "endTime": 61.04,
+      "german": "Ich mache das nicht für dich.",
+      "chinese": "我这样做不是为了你。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 61.8,
+      "endTime": 63.04,
+      "german": "– Okay.",
+      "chinese": "- 好的。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 64.24,
+      "endTime": 66.04,
+      "german": "– Ich helfe dir ein bisschen.",
+      "chinese": "– 我会帮助你一点。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 66.8,
+      "endTime": 69.04,
+      "german": "Und du kannst fürs Erste einmal bei mir wohnen.",
+      "chinese": "现在你可以和我住在一起了。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 69.44,
+      "endTime": 70.24,
+      "german": "– Danke!",
+      "chinese": "- 谢谢！"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 70.28,
+      "endTime": 71.4,
+      "german": "– Und ich will, dass du ...",
+      "chinese": "– 我想要你..."
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 71.44,
+      "endTime": 73.0,
+      "german": "– Voy a hacer todo …",
+      "chinese": "– 寻找一个待办事项..."
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 73.44,
+      "endTime": 77.72,
+      "german": "– Du sprichst kein Spanisch mehr. Ab jetzt sprichst du nur noch Deutsch.",
+      "chinese": "– 你不再说西班牙语了。从现在开始你只会说德语。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 77.76,
+      "endTime": 79.96,
+      "german": "Dann lernst du die Sprache am besten.",
+      "chinese": "那么你的语言学得最好。"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 81.32,
+      "endTime": 83.12,
+      "german": "Du rufst sofort deine Eltern an.",
+      "chinese": "你立即给你的父母打电话。"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 83.32,
+      "endTime": 84.96,
+      "german": "Sie müssen wissen, dass du bei mir bist.",
+      "chinese": "他们需要知道你和我在一起。"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 85.0,
+      "endTime": 86.96,
+      "german": "– Was? Wieso?",
+      "chinese": "- 什么？怎么会？"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 87.04,
+      "endTime": 88.76,
+      "german": "– Weil sie sich Sorgen machen.",
+      "chinese": "– 因为他们担心。"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 89.08,
+      "endTime": 90.84,
+      "german": "Und ich werde meine Schwester nicht belügen.",
+      "chinese": "而且我不会对我妹妹撒谎。"
+    },
+    {
+      "id": "c34",
+      "index": 33,
+      "startTime": 91.68,
+      "endTime": 93.48,
+      "german": "– Meine Eltern verstehen kein Deutsch.",
+      "chinese": "– 我的父母不懂德语。"
+    },
+    {
+      "id": "c35",
+      "index": 34,
+      "startTime": 93.96,
+      "endTime": 95.36,
+      "german": "– Sehr witzig.",
+      "chinese": "- 很搞笑。"
+    },
+    {
+      "id": "c36",
+      "index": 35,
+      "startTime": 96.6,
+      "endTime": 99.04,
+      "german": "Es wird nicht besser, wenn du länger wartest.",
+      "chinese": "如果再等下去，情况也不会好转。"
+    }
+  ]
+}

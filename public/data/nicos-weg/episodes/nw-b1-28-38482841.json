@@ -1,0 +1,225 @@
+{
+  "id": "nw-b1-28-38482841",
+  "dwId": 38482841,
+  "level": "B1",
+  "episodeNumber": 28,
+  "title": "Beziehungsprobleme",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 22.56,
+      "endTime": 25.32,
+      "german": "– Hey! Spinnst du?",
+      "chinese": "-嘿！你疯了？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 25.68,
+      "endTime": 27.16,
+      "german": "– Selma, es tut mir leid …",
+      "chinese": "– 塞尔玛，对不起……"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 27.2,
+      "endTime": 28.84,
+      "german": "– Was soll das?",
+      "chinese": "- 那是什么意思？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 29.36,
+      "endTime": 32.8,
+      "german": "– Warum antwortest du mir nicht? Ich hab dir geschrieben, dich angerufen und …",
+      "chinese": "- 你为什么不回答我？我写信给你，给你打电话，然后……"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 32.84,
+      "endTime": 34.44,
+      "german": "– Das hab ich gesehen.",
+      "chinese": "– 我看到了。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 34.48,
+      "endTime": 37.36,
+      "german": "– Ich ... ich versteh einfach nicht, was los ist.",
+      "chinese": "– 我...我只是不明白发生了什么事。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 37.44,
+      "endTime": 39.76,
+      "german": "Entweder du sagst mir, warum du mir nicht antwortest,",
+      "chinese": "要么你告诉我为什么不回答我"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 39.8,
+      "endTime": 42.56,
+      "german": "oder ich bleib den ganzen Tag hier vor deinem Haus stehen.",
+      "chinese": "不然我就在你家门前呆一整天。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 42.84,
+      "endTime": 44.88,
+      "german": "– Nico, wovon sprichst du?",
+      "chinese": "– 尼科，你在说什么？"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 45.56,
+      "endTime": 46.48,
+      "german": "– Ich will einfach nicht,",
+      "chinese": "– 我只是不想"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 46.52,
+      "endTime": 49.48,
+      "german": "dass es irgendwelche Missverständnisse zwischen uns gibt.",
+      "chinese": "我们之间存在一些误会。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 49.52,
+      "endTime": 51.64,
+      "german": "Hab ich was Falsches gesagt?",
+      "chinese": "我说错了吗？"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 51.68,
+      "endTime": 52.96,
+      "german": "– Nico, ich …",
+      "chinese": "– 尼科，我……"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 53.0,
+      "endTime": 57.16,
+      "german": "– Ich weiß, entweder wir treffen uns heimlich in der WG oder in der Stadt, aber …",
+      "chinese": "– 我知道我们要么在合租公寓里秘密见面，要么在城里见面，但是……"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 58.04,
+      "endTime": 60.68,
+      "german": "aber ich musste dich sehen. Deshalb bin ich gekommen.",
+      "chinese": "但我必须见你。这就是我来的原因。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 60.8,
+      "endTime": 64.8,
+      "german": "– Du hast nichts falsch gemacht, Nico. Es hat nichts mit dir zu tun.",
+      "chinese": "– 你没有做错任何事，尼科。这与你无关。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 65.24,
+      "endTime": 68.88,
+      "german": "Wir dürfen uns nicht treffen, Nico. Meine Eltern erlauben es nicht.",
+      "chinese": "我们不被允许见面，尼科。我父母不允许。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 68.92,
+      "endTime": 69.84,
+      "german": "– Ich weiß, aber …",
+      "chinese": "– 我知道，但是……"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 69.88,
+      "endTime": 73.44,
+      "german": "– Ich kann nicht mehr lügen, Nico. Ich fühl mich so …",
+      "chinese": "– 我不能再撒谎了，尼科。我感觉是这样的..."
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 73.72,
+      "endTime": 76.84,
+      "german": "so unglaublich schlecht. Gerade jetzt.",
+      "chinese": "太糟糕了。现在。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 77.4,
+      "endTime": 80.28,
+      "german": "Meine Eltern dürfen sich jetzt nicht aufregen.",
+      "chinese": "我父母现在不能生气。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 81.68,
+      "endTime": 84.68,
+      "german": "– Aber was ist denn passiert, hm?",
+      "chinese": "– 但发生了什么事，嗯？"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 86.72,
+      "endTime": 89.16,
+      "german": "– Mein Vater ist wieder im Krankenhaus.",
+      "chinese": "– 我父亲又住院了。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 91.12,
+      "endTime": 92.56,
+      "german": "– Was?",
+      "chinese": "- 什么？"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 94.96,
+      "endTime": 98.08,
+      "german": "– Er hatte einen Herzinfarkt und muss operiert werden.",
+      "chinese": "– 他心脏病发作，需要手术。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 100.36,
+      "endTime": 104.4,
+      "german": "– Das tut mir leid. Aber es ist nicht deine Schuld.",
+      "chinese": "- 我对此感到抱歉。但这不是你的错。"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 105.56,
+      "endTime": 107.84,
+      "german": "– Es tut mir leid, Nico.",
+      "chinese": "– 对不起，尼科。"
+    }
+  ]
+}

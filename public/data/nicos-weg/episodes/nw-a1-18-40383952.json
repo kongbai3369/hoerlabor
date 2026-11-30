@@ -1,0 +1,233 @@
+{
+  "id": "nw-a1-18-40383952",
+  "dwId": 40383952,
+  "level": "A1",
+  "episodeNumber": 18,
+  "title": "Wo liegt das?",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 7.32,
+      "endTime": 10.56,
+      "german": "– Nico! Komm und spiel mit!",
+      "chinese": "– 尼科！快来和我们一起玩吧！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 12.04,
+      "endTime": 13.56,
+      "german": "– So.",
+      "chinese": "- 所以。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 14.4,
+      "endTime": 17.12,
+      "german": "Also, es gibt vier Teams:",
+      "chinese": "所以，有四支球队："
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 17.16,
+      "endTime": 21.52,
+      "german": "Team Osten, Team Süden, Team Westen und Team Norden. Ja?",
+      "chinese": "东队、南队、西队、北队。是的？"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 21.56,
+      "endTime": 23.2,
+      "german": "– Team Süden!",
+      "chinese": "– 南方队！"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 24.56,
+      "endTime": 25.44,
+      "german": "– Süden?",
+      "chinese": "- 南？"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 25.48,
+      "endTime": 30.92,
+      "german": "– Hier! Das ist Süden, das ist Norden, das ist Osten und das ist Westen.",
+      "chinese": "- 这里！这是南，这是北，这是东，这是西。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 37.96,
+      "endTime": 39.92,
+      "german": "– Hi, ich bin Nico.",
+      "chinese": "– 嗨，我是尼科。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 40.0,
+      "endTime": 42.04,
+      "german": "Ich komme aus Spanien … aus Sevilla.",
+      "chinese": "我来自西班牙……来自塞维利亚。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 42.24,
+      "endTime": 44.4,
+      "german": "– Spanien – das ist im Süden, oder?",
+      "chinese": "– 西班牙 – 那是在南部，对吧？"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 44.44,
+      "endTime": 45.76,
+      "german": "Im Süden von Europa.",
+      "chinese": "在欧洲南部。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 45.8,
+      "endTime": 49.28,
+      "german": "– Ja. Und Sevilla ist im Süden von Spanien.",
+      "chinese": "- 是的。塞维利亚位于西班牙南部。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 49.32,
+      "endTime": 50.24,
+      "german": "Und du?",
+      "chinese": "你呢？"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 50.28,
+      "endTime": 53.44,
+      "german": "– Ich bin Selma. Ich komme aus Syrien … aus Damaskus.",
+      "chinese": "– 我是塞尔玛。我来自叙利亚……来自大马士革。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 53.56,
+      "endTime": 55.08,
+      "german": "– Damaskus, das ist …",
+      "chinese": "– 大马士革，那是……"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 55.12,
+      "endTime": 58.2,
+      "german": "– Damaskus ist auch im Süden. Im Süden von Syrien.",
+      "chinese": "– 大马士革也在南部。在叙利亚南部。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 58.24,
+      "endTime": 60.16,
+      "german": "Komm jetzt! Wir gewinnen!",
+      "chinese": "来吧！我们赢了！"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 61.2,
+      "endTime": 62.32,
+      "german": "– Gewinnen?",
+      "chinese": "- 赢？"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 62.36,
+      "endTime": 64.36,
+      "german": "– Nico spricht noch nicht so gut Deutsch.",
+      "chinese": "– 尼科的德语还不太好。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 64.4,
+      "endTime": 66.64,
+      "german": "– Wir gewinnen!",
+      "chinese": "– 我们赢了！"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 67.08,
+      "endTime": 67.72,
+      "german": "– Gewinnen.",
+      "chinese": "- 赢。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 67.76,
+      "endTime": 70.44,
+      "german": "Okay, alle: Gewinnen!",
+      "chinese": "好吧，大家：赢了！"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 71.2,
+      "endTime": 73.68,
+      "german": "– Ja gut, dann fangt ihr an.",
+      "chinese": "– 是的，好吧，那么你就开始吧。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 93.68,
+      "endTime": 94.68,
+      "german": "– Wir waren gut!",
+      "chinese": "– 我们很好！"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 94.8,
+      "endTime": 96.84,
+      "german": "– Kommt, gehen wir tanzen!",
+      "chinese": "– 来吧，我们去跳舞吧！"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 104.2,
+      "endTime": 105.68,
+      "german": "– Mama?",
+      "chinese": "- 妈妈？"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 107.12,
+      "endTime": 108.8,
+      "german": "Ja, ich komme.",
+      "chinese": "是的，我来了。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 108.88,
+      "endTime": 110.28,
+      "german": "Entschuldigung.",
+      "chinese": "打扰一下。"
+    }
+  ]
+}

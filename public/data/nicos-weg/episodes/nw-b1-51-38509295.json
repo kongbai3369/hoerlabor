@@ -1,0 +1,233 @@
+{
+  "id": "nw-b1-51-38509295",
+  "dwId": 38509295,
+  "level": "B1",
+  "episodeNumber": 51,
+  "title": "Analog oder digital?",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 8.56,
+      "endTime": 11.48,
+      "german": "– Und dann wollte er mit mir Kaffee trinken.",
+      "chinese": "– 然后他想和我一起喝咖啡。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 11.72,
+      "endTime": 12.8,
+      "german": "– Wieso hast du’s nicht gemacht?",
+      "chinese": "– 你为什么不这么做？"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 12.84,
+      "endTime": 15.36,
+      "german": "Du hättest es bestimmt noch auf die Titelseite gebracht!",
+      "chinese": "你肯定会成为头版！"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 15.4,
+      "endTime": 17.28,
+      "german": "– Hör auf. Ich schäme mich jetzt schon.",
+      "chinese": "- 停下来。我已经很羞耻了。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 17.32,
+      "endTime": 18.68,
+      "german": "– Ach Quatsch!",
+      "chinese": "——哦废话！"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 18.76,
+      "endTime": 22.08,
+      "german": "Aber kein Wunder, dass heutzutage niemand mehr Zeitung liest.",
+      "chinese": "但难怪现在没人看报纸了。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 22.32,
+      "endTime": 25.96,
+      "german": "Keine Sorge, die Annonce war trotzdem ’n guter Deal. Sie wird dir helfen.",
+      "chinese": "别担心，广告还是很划算的。她会帮助你的。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 26.48,
+      "endTime": 28.76,
+      "german": "– Ich lese total gerne Zeitung.",
+      "chinese": "– 我真的很喜欢看报纸。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 30.08,
+      "endTime": 32.24,
+      "german": "Und ich bin mir sicher, ich bin nicht die Einzige.",
+      "chinese": "而且我确信我不是唯一一个。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 32.28,
+      "endTime": 34.92,
+      "german": "– Wann liest du denn Zeitung?",
+      "chinese": "– 你什么时候看报纸？"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 35.28,
+      "endTime": 37.76,
+      "german": "– Ich lese am liebsten morgens.",
+      "chinese": "– 我更喜欢早上读书。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 38.24,
+      "endTime": 40.56,
+      "german": "Dazu trinke ich dann eine Tasse Kaffee.",
+      "chinese": "然后我用它喝了一杯咖啡。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 40.6,
+      "endTime": 42.64,
+      "german": "Oder abends vor dem Schlafengehen.",
+      "chinese": "或者晚上睡觉前。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 42.68,
+      "endTime": 44.96,
+      "german": "– Aber man liest doch heutzutage alles im Handy nach.",
+      "chinese": "– 但现在你可以在手机上阅读所有内容。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 45.0,
+      "endTime": 48.76,
+      "german": "Zeitungen sind unpraktisch und einfach nicht mehr modern.",
+      "chinese": "报纸不方便而且不再流行。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 48.8,
+      "endTime": 51.28,
+      "german": "– Journalismus ist immer noch extrem wichtig.",
+      "chinese": "– 新闻业仍然极其重要。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 51.32,
+      "endTime": 53.36,
+      "german": "Und Zeitungen werden auch immer wichtig sein.",
+      "chinese": "报纸也永远很重要。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 53.4,
+      "endTime": 56.32,
+      "german": "Die meisten Zeitungen haben heutzutage eine App.",
+      "chinese": "如今大多数报纸都有一个应用程序。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 57.64,
+      "endTime": 59.96,
+      "german": "– Die meisten, aber nicht alle, oder?",
+      "chinese": "– 大多数，但不是全部，对吗？"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 60.0,
+      "endTime": 61.92,
+      "german": "– Was meinst du?",
+      "chinese": "- 你怎么认为？"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 66.84,
+      "endTime": 68.72,
+      "german": "– Ich begrüße Sie ganz herzlich.",
+      "chinese": "– 我热烈欢迎你。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 68.76,
+      "endTime": 72.52,
+      "german": "Mein Name ist José González. Aber bitte nennen Sie mich Pepe.",
+      "chinese": "我叫何塞·冈萨雷斯。但请叫我佩佩。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 72.56,
+      "endTime": 76.8,
+      "german": "Ich präsentiere Ihnen eine vollständige digitale Lösung für Ihre Zeitung.",
+      "chinese": "我为您的报纸提供完整的数字解决方案。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 76.84,
+      "endTime": 79.4,
+      "german": "Wir entwickeln für Sie nicht nur Apps und Internetseiten,",
+      "chinese": "我们不仅为您开发应用程序和网站，"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 79.44,
+      "endTime": 83.0,
+      "german": "wir stellen Ihnen auch Lösungen für steigende Leserzahlen vor.",
+      "chinese": "我们还为您提供增加读者数量的解决方案。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 83.04,
+      "endTime": 85.4,
+      "german": "Die vielen Vorteile liegen natürlich auf der Hand.",
+      "chinese": "许多优点当然是显而易见的。"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 85.44,
+      "endTime": 89.52,
+      "german": "Mit der neuen App werden mehr Leute Ihre Zeitung lesen.",
+      "chinese": "有了新的应用程序，更多的人将阅读您的报纸。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 90.32,
+      "endTime": 92.8,
+      "german": "Ich bedanke mich für Ihre Aufmerksamkeit.",
+      "chinese": "我感谢您的关注。"
+    }
+  ]
+}

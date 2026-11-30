@@ -1,0 +1,153 @@
+{
+  "id": "nw-a1-43-40461864",
+  "dwId": 40461864,
+  "level": "A1",
+  "episodeNumber": 43,
+  "title": "Mit Bus und Bahn",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 6.88,
+      "endTime": 8.96,
+      "german": "– So, hier. Hier ist Yaras Fahrradladen.",
+      "chinese": "– 所以，在这里。这是 Yara 的自行车店。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 9.0,
+      "endTime": 9.92,
+      "german": "– Also dann …",
+      "chinese": "- 那么……"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 11.0,
+      "endTime": 13.68,
+      "german": "– Und wie kommt ihr jetzt nach Hause? Fahrt ihr nicht mit dem Bus?",
+      "chinese": "– 你现在回家怎么样？你不坐公交车吗？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 13.72,
+      "endTime": 17.0,
+      "german": "– Wir fahren mit der U-Bahn bis zur Uni. Den Rest gehen wir dann zu Fuß.",
+      "chinese": "– 我们乘地铁去大学。然后我们步行走完剩下的路。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 17.08,
+      "endTime": 18.72,
+      "german": "Oder fahren wir mit der Straßenbahn, Emma?",
+      "chinese": "或者我们坐电车吗，艾玛？"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 18.76,
+      "endTime": 19.8,
+      "german": "– Straßenbahn!",
+      "chinese": "– 电车！"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 19.84,
+      "endTime": 23.52,
+      "german": "– Okay, also, die nächste Haltestelle ist direkt hinter der Kreuzung.",
+      "chinese": "– 好的，下一站就在十字路口后面。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 23.56,
+      "endTime": 25.4,
+      "german": "– Ja, das weiß ich doch, das weiß ich doch. – Die nächste Straße links und ...",
+      "chinese": "– 是的，我知道，我知道。 – 左边的下一条街......"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 25.44,
+      "endTime": 27.0,
+      "german": "– Emma, du musst dich jetzt verabschieden.",
+      "chinese": "– 艾玛，你现在必须说再见了。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 27.04,
+      "endTime": 28.56,
+      "german": "– Muss ich?",
+      "chinese": "- 我必须？"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 30.4,
+      "endTime": 33.32,
+      "german": "– Tschüss, Emma. Es war hoffentlich schön bei mir. Kommst du bald wieder?",
+      "chinese": "– 再见，艾玛。希望这对我来说很好。你很快回来吗？"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 33.36,
+      "endTime": 35.48,
+      "german": "– Ja! Bei dir ist es immer cool.",
+      "chinese": "- 是的！和你在一起总是很酷。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 35.56,
+      "endTime": 37.16,
+      "german": "– Okay. Tschüss.",
+      "chinese": "- 好的。再见。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 39.16,
+      "endTime": 41.08,
+      "german": "– Sehen wir uns wieder?",
+      "chinese": "– 我们还会再见吗？"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 41.64,
+      "endTime": 43.12,
+      "german": "– Ich weiß es nicht.",
+      "chinese": "- 我不知道。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 49.2,
+      "endTime": 50.96,
+      "german": "– Viel Glück!",
+      "chinese": "- 祝你好运！"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 51.04,
+      "endTime": 52.4,
+      "german": "– Danke!",
+      "chinese": "- 谢谢！"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 53.16,
+      "endTime": 55.08,
+      "german": "– Ciao! – Tschüss!",
+      "chinese": "——再见！ - 再见！"
+    }
+  ]
+}

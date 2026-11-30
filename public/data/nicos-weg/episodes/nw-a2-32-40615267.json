@@ -1,0 +1,201 @@
+{
+  "id": "nw-a2-32-40615267",
+  "dwId": 40615267,
+  "level": "A2",
+  "episodeNumber": 32,
+  "title": "Reklamation",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 8.52,
+      "endTime": 11.16,
+      "german": "– Mailbox: speichern.",
+      "chinese": "– 邮箱：保存。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 13.96,
+      "endTime": 17.56,
+      "german": "So, der Nächste ...",
+      "chinese": "那么，下一篇..."
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 24.84,
+      "endTime": 25.68,
+      "german": "– Ja?",
+      "chinese": "- 是的？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 25.88,
+      "endTime": 27.44,
+      "german": "– Guten Tag, González hier …",
+      "chinese": "– 你好，冈萨雷斯在这里……"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 27.48,
+      "endTime": 31.56,
+      "german": "– Na endlich! Wissen Sie, wie oft ich heute schon angerufen habe?",
+      "chinese": "- 终于好了！你知道我今天打了多少电话吗？"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 31.6,
+      "endTime": 33.6,
+      "german": "– Entschuldigung, ich war beschäftigt.",
+      "chinese": "– 抱歉，我很忙。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 33.68,
+      "endTime": 36.36,
+      "german": "– Das hoffe ich. Ich möchte mich beschweren.",
+      "chinese": "- 我希望如此。我想投诉。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 36.52,
+      "endTime": 38.72,
+      "german": "– Ja, das haben Sie in der Mail schon geschrieben.",
+      "chinese": "– 是的，您已经在电子邮件中写到了。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 38.76,
+      "endTime": 40.64,
+      "german": "– Ich bin extrem unzufrieden.",
+      "chinese": "——我非常不满意。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 40.68,
+      "endTime": 43.6,
+      "german": "Die App funktioniert nicht. Die Website ist viel zu unübersichtlich.",
+      "chinese": "该应用程序无法运行。该网站太混乱了。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 43.64,
+      "endTime": 45.28,
+      "german": "Wie soll man sich denn da noch orientieren?",
+      "chinese": "你应该如何在那里定位自己？"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 45.32,
+      "endTime": 47.08,
+      "german": "– Ich verstehe Ihr Problem.",
+      "chinese": "– 我理解你的问题。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 47.28,
+      "endTime": 49.64,
+      "german": "Wir können die Website nach Ihren Wünschen ändern.",
+      "chinese": "我们可以根据您的意愿更改网站。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 49.84,
+      "endTime": 53.8,
+      "german": "– Sie ändern gar nichts mehr. Unsere Zusammenarbeit ist beendet.",
+      "chinese": "– 你不再改变任何事情了。我们的合作结束了。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 54.12,
+      "endTime": 55.32,
+      "german": "– Aber Herr Troyzig …",
+      "chinese": "– 但是特洛伊齐格先生……"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 55.36,
+      "endTime": 58.48,
+      "german": "– Die Tablets, die Sie uns empfohlen haben: auch Mist!",
+      "chinese": "– 您向我们推荐的平板电脑：也是垃圾！"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 58.52,
+      "endTime": 61.16,
+      "german": "Die sind viel zu langsam. Ich möchte sie umtauschen.",
+      "chinese": "他们太慢了。我想交换它们。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 61.2,
+      "endTime": 62.2,
+      "german": "Die Rechnung hab ich noch.",
+      "chinese": "我还有账单。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 62.24,
+      "endTime": 63.92,
+      "german": "– Das ist Ihr gutes Recht …",
+      "chinese": "– 这是你的权利……"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 64.0,
+      "endTime": 67.08,
+      "german": "– Was soll das heißen? Ich bekomme mein Geld doch zurück, oder?",
+      "chinese": "- 这是什么意思？我会拿回我的钱，对吗？"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 67.12,
+      "endTime": 69.12,
+      "german": "Ich habe doch eine Rückgabegarantie.",
+      "chinese": "我有退货保证。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 69.32,
+      "endTime": 71.8,
+      "german": "– Das ist leider nicht möglich, Herr Troyzig.",
+      "chinese": "– 不幸的是，这是不可能的，特洛伊齐格先生。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 72.48,
+      "endTime": 75.52,
+      "german": "– Nicht möglich? Das werden wir ja sehen!",
+      "chinese": "- 不可能吗？我们拭目以待吧！"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 86.12,
+      "endTime": 87.52,
+      "german": "– Der Nächste …",
+      "chinese": "- 下一个……"
+    }
+  ]
+}

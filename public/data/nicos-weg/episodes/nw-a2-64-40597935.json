@@ -1,0 +1,249 @@
+{
+  "id": "nw-a2-64-40597935",
+  "dwId": 40597935,
+  "level": "A2",
+  "episodeNumber": 64,
+  "title": "Lieblingsfeste",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 13.56,
+      "endTime": 14.88,
+      "german": "– Hm …",
+      "chinese": "- 唔…"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 17.04,
+      "endTime": 22.0,
+      "german": "Inge, das schmeckt fantastisch. Das erinnert mich an Ostern.",
+      "chinese": "英格，味道棒极了。这让我想起了复活节。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 22.16,
+      "endTime": 23.32,
+      "german": "– Ostern?",
+      "chinese": "– 复活节？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 23.36,
+      "endTime": 28.08,
+      "german": "– Ja. In unserer Familie gab es zu Ostern oft Roulade zum Mittagessen.",
+      "chinese": "- 是的。我们一家人在复活节午餐时经常吃肉卷。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 28.12,
+      "endTime": 29.72,
+      "german": "– Es gab keinen Hasenbraten?",
+      "chinese": "– 没有烤兔吗？"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 29.76,
+      "endTime": 35.76,
+      "german": "– Doch, einmal. Da war ich noch sehr klein und dachte, dass wir den Osterhasen essen.",
+      "chinese": "– 是的，一次。那时我还很小，以为我们会吃复活节兔子。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 36.44,
+      "endTime": 37.72,
+      "german": "Ich habe so geweint,",
+      "chinese": "我哭得很厉害"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 37.76,
+      "endTime": 42.16,
+      "german": "dass meine Eltern seit diesem Tag nie wieder einen Hasenbraten gemacht haben.",
+      "chinese": "从那天起我父母就再也没有做过烤兔子了。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 45.32,
+      "endTime": 49.76,
+      "german": "Ostern war für mich als Kind immer ein tolles Fest.",
+      "chinese": "复活节对我小时候来说一直是一个伟大的庆祝活动。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 50.0,
+      "endTime": 51.72,
+      "german": "Meine Eltern",
+      "chinese": "我的父母"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 52.2,
+      "endTime": 56.56,
+      "german": "haben überall im Garten bunte Eier und manchmal auch Schokolade versteckt",
+      "chinese": "花园里到处都藏着五颜六色的鸡蛋，有时还有巧克力"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 56.6,
+      "endTime": 58.0,
+      "german": "und ich musste suchen.",
+      "chinese": "我不得不寻找。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 58.2,
+      "endTime": 60.92,
+      "german": "Gab es bei euch zu Ostern auch bunt gefärbte Eier?",
+      "chinese": "复活节你也吃过颜色鲜艳的鸡蛋吗？"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 60.96,
+      "endTime": 65.56,
+      "german": "– Natürlich. Aber mein Lieblingsfest war immer Weihnachten.",
+      "chinese": "- 当然。但我最喜欢的节日始终是圣诞节。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 65.72,
+      "endTime": 68.88,
+      "german": "– Brachte bei euch der Weihnachtsmann oder das Christkind die Geschenke?",
+      "chinese": "– 圣诞老人或圣婴给你带来礼物了吗？"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 68.92,
+      "endTime": 70.24,
+      "german": "– Das Christkind.",
+      "chinese": "– 圣婴。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 70.28,
+      "endTime": 71.76,
+      "german": "– Ja, bei uns auch.",
+      "chinese": "– 是的，我们也一样。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 71.84,
+      "endTime": 74.72,
+      "german": "– Aber die Geschenke waren nicht das Wichtigste.",
+      "chinese": "——但礼物并不是最重要的。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 74.92,
+      "endTime": 78.44,
+      "german": "Ich habe mit meinem Mann Günther immer den Weihnachtsbaum geschmückt.",
+      "chinese": "我总是和我的丈夫冈瑟一起装饰圣诞树。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 78.48,
+      "endTime": 81.24,
+      "german": "Wir haben jedes Jahr im Advent Stollen gegessen",
+      "chinese": "每年降临节期间我们都会吃果子馅饼"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 81.28,
+      "endTime": 84.0,
+      "german": "und die Kerzen am Adventskranz angezündet.",
+      "chinese": "并点燃了降临节花环上的蜡烛。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 84.04,
+      "endTime": 85.4,
+      "german": "– Das klingt schön.",
+      "chinese": "– 听起来不错。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 85.48,
+      "endTime": 88.4,
+      "german": "– Das war schön. Aber allein?",
+      "chinese": "– 太好了。但独自一人？"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 89.36,
+      "endTime": 92.6,
+      "german": "Weihnachten ist kein schönes Fest, wenn man allein ist.",
+      "chinese": "当你独自一人时，圣诞节并不是一个愉快的庆祝活动。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 96.52,
+      "endTime": 99.4,
+      "german": "– Dann lass es uns doch gemeinsam feiern.",
+      "chinese": "——那就一起庆祝吧。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 100.48,
+      "endTime": 104.24,
+      "german": "Nicht hier … Lass uns wegfahren!",
+      "chinese": "不在这里……我们开车走吧！"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 105.48,
+      "endTime": 107.2,
+      "german": "Ein Weihnachtsabenteuer.",
+      "chinese": "圣诞冒险。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 108.36,
+      "endTime": 110.28,
+      "german": "– Meinst du das ernst?",
+      "chinese": "- 你是认真的吗？"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 112.96,
+      "endTime": 114.24,
+      "german": "– Vollkommen ernst!",
+      "chinese": "– 完全认真的！"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 114.44,
+      "endTime": 115.8,
+      "german": "– Das wär schön.",
+      "chinese": "——那就太好了。"
+    }
+  ]
+}

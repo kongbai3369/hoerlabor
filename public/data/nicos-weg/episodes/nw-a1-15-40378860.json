@@ -1,0 +1,273 @@
+{
+  "id": "nw-a1-15-40378860",
+  "dwId": 40378860,
+  "level": "A1",
+  "episodeNumber": 15,
+  "title": "Eine Pizza, bitte!",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 25.04,
+      "endTime": 28.32,
+      "german": "– Hey, Nawin. Möchtest du etwas essen?",
+      "chinese": "– 嘿，纳温。你想吃点东西吗？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 28.6,
+      "endTime": 29.76,
+      "german": "– Was gibt es denn?",
+      "chinese": "– 那儿有什么？"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 29.8,
+      "endTime": 32.4,
+      "german": "– Sushi, Pizza, Salat.",
+      "chinese": "– 寿司、披萨、沙拉。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 32.8,
+      "endTime": 34.0,
+      "german": "– Okay.",
+      "chinese": "- 好的。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 35.2,
+      "endTime": 37.12,
+      "german": "– Nico, was möchtest du essen?",
+      "chinese": "– 尼科，你想吃什么？"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 37.16,
+      "endTime": 39.68,
+      "german": "– Ich möchte eine Pizza bitte.",
+      "chinese": "– 我想要一份披萨。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 39.88,
+      "endTime": 42.92,
+      "german": "– Hier, das ist die Speisekarte von unserem Lieblingsitaliener.",
+      "chinese": "– 这是我们最喜欢的意大利餐厅的菜单。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 42.96,
+      "endTime": 44.12,
+      "german": "– Danke.",
+      "chinese": "- 谢谢。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 46.0,
+      "endTime": 47.84,
+      "german": "– So ... Nico,",
+      "chinese": "– 所以...尼科,"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 48.68,
+      "endTime": 50.92,
+      "german": "das ist Nawin. Nawin, Nico.",
+      "chinese": "这是纳温。纳温、尼科."
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 50.96,
+      "endTime": 52.4,
+      "german": "– Hallo! Ich bin Nico.",
+      "chinese": "- 你好！我是尼科。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 52.68,
+      "endTime": 55.44,
+      "german": "– Nico? Bist du der Nico aus dem Radio?",
+      "chinese": "– 尼科？你是广播里的Nico吗？"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 55.48,
+      "endTime": 57.8,
+      "german": "– Ja, Nico war im Radio.",
+      "chinese": "– 是的，尼科在广播中。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 58.04,
+      "endTime": 59.08,
+      "german": "– Du suchst deine Tasche!",
+      "chinese": "– 您正在寻找您的包！"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 59.12,
+      "endTime": 60.04,
+      "german": "– Ja.",
+      "chinese": "- 是的。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 60.72,
+      "endTime": 63.32,
+      "german": "– Leute, die Speisekarte. Was nehmt ihr?",
+      "chinese": "– 伙计们，菜单。你要吃什么？"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 63.36,
+      "endTime": 65.88,
+      "german": "– Ich möchte eine Pizza mit Thunfisch.",
+      "chinese": "– 我想要一份金枪鱼披萨。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 66.04,
+      "endTime": 69.2,
+      "german": "– Sehr gut. Ich nehme auch eine Pizza mit Salami.",
+      "chinese": "- 非常好。我还有一份披萨配萨拉米香肠。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 69.24,
+      "endTime": 73.4,
+      "german": "Und Nico, möchtest du eine Pizza mit Thunfisch,",
+      "chinese": "尼科，你想要一份金枪鱼披萨吗？"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 73.44,
+      "endTime": 76.56,
+      "german": "eine mit Salami oder eine mit Tomate Mozzarella?",
+      "chinese": "一份加萨拉米香肠还是一份加番茄马苏里拉奶酪？"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 76.88,
+      "endTime": 79.6,
+      "german": "– Ich nehme eine Pizza mit Salami bitte.",
+      "chinese": "– 请给我一份意大利腊肠披萨。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 79.64,
+      "endTime": 83.36,
+      "german": "– Gut. Und ich nehm wie immer meine Pizza Hawaii ohne Schinken.",
+      "chinese": "- 好的。和往常一样，我的夏威夷披萨没有火腿。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 83.68,
+      "endTime": 84.72,
+      "german": "– Pizza Hawaii?",
+      "chinese": "– 夏威夷披萨？"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 84.76,
+      "endTime": 85.76,
+      "german": "– Mhm.",
+      "chinese": "– 嗯。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 85.84,
+      "endTime": 89.0,
+      "german": "– Das ist eine Pizza mit Ananas und Schinken.",
+      "chinese": "– 这是菠萝和火腿披萨。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 89.04,
+      "endTime": 91.4,
+      "german": "Nina liebt Ananas, sie ist aber Vegetarierin",
+      "chinese": "尼娜喜欢菠萝，但她是素食主义者"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 91.44,
+      "endTime": 95.12,
+      "german": "und deshalb nimmt sie die Pizza jedes Mal ohne Schinken.",
+      "chinese": "这就是为什么她每次都吃不加火腿的披萨。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 95.36,
+      "endTime": 97.6,
+      "german": "– So ... und ich bestelle.",
+      "chinese": "– 所以...我订购了。"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 97.96,
+      "endTime": 99.48,
+      "german": "Wo ist mein Handy?",
+      "chinese": "我的手机在哪里？"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 103.56,
+      "endTime": 105.04,
+      "german": "Danke!",
+      "chinese": "谢谢！"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 106.68,
+      "endTime": 109.8,
+      "german": "Ach, eine Nachricht auf Book!",
+      "chinese": "哦，书上有留言！"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 109.84,
+      "endTime": 110.8,
+      "german": "– Das Foto?",
+      "chinese": "- 照片？"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 111.68,
+      "endTime": 113.04,
+      "german": "– Mhm.",
+      "chinese": "– 嗯。"
+    }
+  ]
+}

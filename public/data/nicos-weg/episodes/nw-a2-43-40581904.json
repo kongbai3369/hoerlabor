@@ -1,0 +1,225 @@
+{
+  "id": "nw-a2-43-40581904",
+  "dwId": 40581904,
+  "level": "A2",
+  "episodeNumber": 43,
+  "title": "Der Umzug",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 7.24,
+      "endTime": 9.28,
+      "german": "– Was? Auf gar keinen Fall!",
+      "chinese": "- 什么？绝对没办法！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 9.72,
+      "endTime": 12.88,
+      "german": "Ich finde alleine einen Job. Ich brauch deine Hilfe nicht.",
+      "chinese": "我会自己找工作。我不需要你的帮助。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 20.88,
+      "endTime": 22.6,
+      "german": "– Wohin stellen wir das Regal?",
+      "chinese": "– 我们把架子放在哪里？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 22.64,
+      "endTime": 26.6,
+      "german": "– Das Regal können wir hinten auf die Ladefläche stellen.",
+      "chinese": "– 我们可以将架子放在装载区的后面。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 26.76,
+      "endTime": 30.04,
+      "german": "– Okay. Dann legen wir die Matratzen neben das Regal.",
+      "chinese": "- 好的。然后我们把床垫放在架子旁边。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 30.36,
+      "endTime": 32.84,
+      "german": "Wohin sollen denn die Kisten? Kann da was kaputtgehen?",
+      "chinese": "箱子应该去哪里？有什么东西可以打破吗？"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 32.88,
+      "endTime": 36.44,
+      "german": "– Nein, eigentlich nicht. Die Kisten können auch nach hinten.",
+      "chinese": "– 不，不是真的。盒子也可以放在后面。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 36.48,
+      "endTime": 40.16,
+      "german": "Wir stellen sie einfach hinter das Regal auf den Boden.",
+      "chinese": "我们只是把它们放在架子后面的地板上。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 40.4,
+      "endTime": 43.56,
+      "german": "– Okay. Dann legen wir die kleinen Sachen an die Seite.",
+      "chinese": "- 好的。然后我们就把这些小事放在一边。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 48.68,
+      "endTime": 49.4,
+      "german": "– Hey, Selma!",
+      "chinese": "– 嘿，塞尔玛！"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 49.44,
+      "endTime": 51.64,
+      "german": "– Nico! Was machst du hier?",
+      "chinese": "– 尼科！你在这里做什么？"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 51.88,
+      "endTime": 54.16,
+      "german": "– Ich will wissen, warum du unser Treffen abgesagt hast.",
+      "chinese": "– 我想知道你为什么取消我们的会议。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 54.24,
+      "endTime": 57.24,
+      "german": "– Ich habe das Treffen nicht abgesagt. Das war meine Mutter.",
+      "chinese": "– 我没有取消会议。那是我的母亲。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 57.64,
+      "endTime": 58.56,
+      "german": "– Deine Mutter?",
+      "chinese": "- 你的母亲？"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 58.6,
+      "endTime": 59.72,
+      "german": "– Ja!",
+      "chinese": "- 是的！"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 59.92,
+      "endTime": 61.36,
+      "german": "Natürlich wollte ich dich treffen.",
+      "chinese": "我当然想见见你。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 61.4,
+      "endTime": 63.08,
+      "german": "Und da hat sie mich gefragt, wohin ich gehe.",
+      "chinese": "然后她问我要去哪里。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 63.12,
+      "endTime": 65.36,
+      "german": "Und da hab ich ihr gesagt, dass ich im Deutschunterricht bin.",
+      "chinese": "然后我告诉她我在上德语课。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 65.4,
+      "endTime": 66.92,
+      "german": "Sie hat mich beim Lügen erwischt.",
+      "chinese": "她发现我撒谎了。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 66.96,
+      "endTime": 68.64,
+      "german": "– Was? Aber wieso?",
+      "chinese": "- 什么？但为什么？"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 69.0,
+      "endTime": 70.64,
+      "german": "– Nico, ich kann dir das jetzt nicht erklären.",
+      "chinese": "– 尼科，我现在无法向你解释这一点。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 70.68,
+      "endTime": 72.32,
+      "german": "Ich habe jede Menge Ärger mit meinen Eltern",
+      "chinese": "我和父母之间有很多麻烦"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 72.36,
+      "endTime": 74.52,
+      "german": "und darf mich nicht mit Fremden treffen.",
+      "chinese": "并且不被允许会见陌生人。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 74.92,
+      "endTime": 76.04,
+      "german": "– Aber ich bin doch nicht fremd.",
+      "chinese": "– 但我并不陌生。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 76.24,
+      "endTime": 78.64,
+      "german": "– Für meine Eltern schon. Sie dürfen dich hier nicht sehen.",
+      "chinese": "– 对于我的父母来说，是的。他们不被允许在这里见到你。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 78.68,
+      "endTime": 79.88,
+      "german": "– Selma?",
+      "chinese": "– 塞尔玛？"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 80.68,
+      "endTime": 82.08,
+      "german": "– Nein! Mein Vater!",
+      "chinese": "- 不！我的父亲！"
+    }
+  ]
+}

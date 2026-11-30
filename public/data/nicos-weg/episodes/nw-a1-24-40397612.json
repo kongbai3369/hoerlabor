@@ -1,0 +1,145 @@
+{
+  "id": "nw-a1-24-40397612",
+  "dwId": 40397612,
+  "level": "A1",
+  "episodeNumber": 24,
+  "title": "Das Auto ist rot",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 7.84,
+      "endTime": 15.8,
+      "german": "– Also … ich sehe was, was du nicht siehst, und das ist … groß und rot.",
+      "chinese": "– 所以...我看到了一些你看不到的东西，那就是...又大又红。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 19.88,
+      "endTime": 21.44,
+      "german": "– Das Auto.",
+      "chinese": "- 汽车。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 22.08,
+      "endTime": 26.32,
+      "german": "– Das Auto ist rot, aber es ist nicht groß, es ist klein.",
+      "chinese": "– 这辆车是红色的，但它不大，很小。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 30.36,
+      "endTime": 31.48,
+      "german": "– Das Haus.",
+      "chinese": "- 房子。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 31.52,
+      "endTime": 33.92,
+      "german": "– Ja, richtig! Du bist dran.",
+      "chinese": "- 是的，对！轮到你了。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 34.48,
+      "endTime": 41.56,
+      "german": "– Ich sehe was, was du nicht siehst, und das ist ... groß und klein.",
+      "chinese": "– 我看到了一些你看不到的东西，那就是……大大小小的。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 42.6,
+      "endTime": 44.72,
+      "german": "– Ich glaube nicht …",
+      "chinese": "- 我不相信……"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 45.12,
+      "endTime": 52.96,
+      "german": "– Ah! Ich sehe was, was du nicht siehst, und das ist ... groß und gelb.",
+      "chinese": "- 呃！我看到了一些你看不到的东西，它……又大又黄。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 54.36,
+      "endTime": 55.36,
+      "german": "– Das Haus.",
+      "chinese": "- 房子。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 55.4,
+      "endTime": 56.48,
+      "german": "– Ja.",
+      "chinese": "- 是的。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 61.92,
+      "endTime": 65.92,
+      "german": "– Das hier ist die August-Straußberg-Gasse 23.",
+      "chinese": "– 这里是 August-Straußberg-Gasse 23。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 66.48,
+      "endTime": 68.4,
+      "german": "Aber wo ist der Fahrradladen?",
+      "chinese": "但是自行车店在哪里？"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 70.08,
+      "endTime": 71.52,
+      "german": "– Hier ist kein Fahrradladen.",
+      "chinese": "– 这里没有自行车店。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 71.56,
+      "endTime": 73.68,
+      "german": "– Ja, aber wir sind richtig.",
+      "chinese": "– 是的，但我们是对的。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 74.36,
+      "endTime": 80.04,
+      "german": "– Ich sehe was, was du nicht siehst, … und das ist nicht da.",
+      "chinese": "– 我看到了一些你看不到的东西……但它并不在那里。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 82.92,
+      "endTime": 85.8,
+      "german": "– Die Adresse ist falsch. Es gibt hier wirklich keinen Fahrradladen.",
+      "chinese": "– 地址不正确。这里真的没有自行车店。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 85.84,
+      "endTime": 89.16,
+      "german": "Es tut mir leid, Nico … Komm!",
+      "chinese": "对不起，尼科...来吧！"
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "id": "nw-b1-72-38591272",
+  "dwId": 38591272,
+  "level": "B1",
+  "episodeNumber": 72,
+  "title": "Existenzgründung",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 7.0,
+      "endTime": 10.32,
+      "german": "– Ich glaub nicht, dass es einfach wird, ’n Kredit zu bekommen.",
+      "chinese": "– 我认为获得贷款并不容易。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 10.88,
+      "endTime": 12.6,
+      "german": "– Das versteh ich nicht.",
+      "chinese": "– 我不明白。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 13.04,
+      "endTime": 15.64,
+      "german": "Natürlich bin ich kein reicher Mann,",
+      "chinese": "当然我不是一个有钱人"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 15.68,
+      "endTime": 20.0,
+      "german": "aber es muss trotzdem eine Möglichkeit geben.",
+      "chinese": "但还是得有办法。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 20.68,
+      "endTime": 22.16,
+      "german": "– Erst einmal gibt es Kredite nur unter",
+      "chinese": "– 首先，贷款只能在"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 22.24,
+      "endTime": 24.32,
+      "german": "bestimmten Voraussetzungen und Konditionen.",
+      "chinese": "一定的要求和条件。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 24.36,
+      "endTime": 27.64,
+      "german": "– Die Konditionen sind mir bekannt und damit bin ich einverstanden.",
+      "chinese": "– 我了解并同意这些条件。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 27.68,
+      "endTime": 31.36,
+      "german": "– Ja, das ist gut, jedoch muss vor allem die Bank mit dir einverstanden sein.",
+      "chinese": "– 是的，那很好，但最重要的是银行必须同意你的观点。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 31.44,
+      "endTime": 34.52,
+      "german": "– Warum soll sie mit mir nicht einverstanden sein?",
+      "chinese": "– 为什么她不同意我的观点？"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 34.56,
+      "endTime": 36.4,
+      "german": "– Du kannst deine Liquidität nicht belegen.",
+      "chinese": "– 您无法证明您的流动性。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 36.44,
+      "endTime": 40.08,
+      "german": "Außerdem fehlen einkommensnachweisende Unterlagen …",
+      "chinese": "另外，收入证明文件缺失……"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 41.16,
+      "endTime": 46.12,
+      "german": "– Meine Familie und ich sind vor Krieg und Tod geflohen!",
+      "chinese": "– 我和我的家人逃离了战争和死亡！"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 46.16,
+      "endTime": 49.72,
+      "german": "Die Unterlagen haben wir nicht mitgenommen.",
+      "chinese": "我们没有随身携带文件。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 49.76,
+      "endTime": 51.6,
+      "german": "– Hey. Ich bin auf deiner Seite.",
+      "chinese": "-嘿。我站在你这边。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 51.64,
+      "endTime": 54.4,
+      "german": "Aber ich kann das System nun mal nicht ändern.",
+      "chinese": "但我无法改变系统。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 55.4,
+      "endTime": 59.36,
+      "german": "– Was brauche ich, damit ich einen Kredit aufnehmen kann?",
+      "chinese": "– 我需要什么才能获得贷款？"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 59.76,
+      "endTime": 64.0,
+      "german": "Ich habe alle Unterlagen, aber ... in Syrien.",
+      "chinese": "我有所有文件，但是……在叙利亚。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 64.16,
+      "endTime": 67.08,
+      "german": "– Die Bank braucht eine Versicherung, dass du lange genug in Deutschland bleibst,",
+      "chinese": "– 银行需要您能在德国停留足够长的时间的保险"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 67.12,
+      "endTime": 69.36,
+      "german": "um den Kredit zurückzuzahlen.",
+      "chinese": "偿还贷款。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 70.64,
+      "endTime": 73.12,
+      "german": "– Wie soll diese Versicherung aussehen?",
+      "chinese": "– 该保险应该是什么样的？"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 74.36,
+      "endTime": 76.28,
+      "german": "Es muss eine Lösung geben.",
+      "chinese": "必须有一个解决方案。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 76.8,
+      "endTime": 81.0,
+      "german": "– Die gibt’s. Ich bürge für dich.",
+      "chinese": "- 有。我为你担保。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 81.2,
+      "endTime": 82.24,
+      "german": "– Bürgen?",
+      "chinese": "– 担保人？"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 82.28,
+      "endTime": 87.4,
+      "german": "– Ja, das bedeutet, wenn du nicht zahlst, trage ich die Verantwortung.",
+      "chinese": "– 是的，这意味着如果你不付钱，我将负责。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 88.48,
+      "endTime": 90.68,
+      "german": "– Das würdest du tun?",
+      "chinese": "– 你会这么做吗？"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 91.6,
+      "endTime": 93.76,
+      "german": "– Was soll schon passieren?",
+      "chinese": "– 应该发生什么？"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 98.12,
+      "endTime": 99.4,
+      "german": "– Danke.",
+      "chinese": "- 谢谢。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 101.16,
+      "endTime": 102.52,
+      "german": "– Gerne.",
+      "chinese": "- 很高兴。"
+    }
+  ]
+}

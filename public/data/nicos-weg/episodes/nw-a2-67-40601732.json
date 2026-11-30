@@ -1,0 +1,249 @@
+{
+  "id": "nw-a2-67-40601732",
+  "dwId": 40601732,
+  "level": "A2",
+  "episodeNumber": 67,
+  "title": "Im Filmstudio",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 18.16,
+      "endTime": 19.0,
+      "german": "– Hallihallo!",
+      "chinese": "- 你好你好！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 19.04,
+      "endTime": 20.8,
+      "german": "– Hey!",
+      "chinese": "-嘿！"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 21.24,
+      "endTime": 23.28,
+      "german": "– Die Serie ist abgedreht.",
+      "chinese": "– 该系列已拍摄。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 23.44,
+      "endTime": 25.36,
+      "german": "– Nico, Glückwunsch!",
+      "chinese": "– 尼科，恭喜！"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 26.28,
+      "endTime": 27.48,
+      "german": "– Und was ist das?",
+      "chinese": "——那是什么？"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 27.88,
+      "endTime": 30.92,
+      "german": "– Das ist eine Filmklappe. Ich hab sie von meinem Chef geschenkt bekommen.",
+      "chinese": "– 这是场记板。我从老板那里得到了它作为礼物。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 31.0,
+      "endTime": 32.48,
+      "german": "Das Team hat auf der Klappe unterschrieben:",
+      "chinese": "团队在皮瓣上签名："
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 32.52,
+      "endTime": 36.52,
+      "german": "Beleuchter, Schauspieler, Aufnahmeleiter, Ton, sogar der Regisseur.",
+      "chinese": "灯光师、演员、制作经理、音响，甚至导演。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 36.56,
+      "endTime": 38.72,
+      "german": "– Das ist wirklich mal ’n cooles Abschiedsgeschenk.",
+      "chinese": "– 这是一份非常酷的离别礼物。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 39.36,
+      "endTime": 41.28,
+      "german": "– Als ich mal Fahrer in einer Filmproduktion war,",
+      "chinese": "– 当我曾经是电影制作的司机时，"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 41.32,
+      "endTime": 42.96,
+      "german": "hab ich so etwas nicht bekommen.",
+      "chinese": "我没有得到那样的东西。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 43.0,
+      "endTime": 45.8,
+      "german": "– Vielleicht warst du einfach nicht gut genug und alle waren froh,",
+      "chinese": "– 也许你只是不够好，但每个人都很高兴"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 45.84,
+      "endTime": 47.92,
+      "german": "als du wieder weg warst?",
+      "chinese": "你什么时候又离开的？"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 47.96,
+      "endTime": 49.56,
+      "german": "– Danke, dass du heute den Abwasch machst, Max.",
+      "chinese": "– 谢谢你今天洗碗，麦克斯。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 49.6,
+      "endTime": 50.72,
+      "german": "– Ah …",
+      "chinese": "- 呃……"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 51.16,
+      "endTime": 53.12,
+      "german": "– Ich habe sogar in einer Szene mitgespielt.",
+      "chinese": "– 我什至还演过一场戏。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 53.92,
+      "endTime": 54.56,
+      "german": "– Was, ehrlich?",
+      "chinese": "– 什么，老实说？"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 54.6,
+      "endTime": 55.52,
+      "german": "– Mhm.",
+      "chinese": "– 嗯。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 56.6,
+      "endTime": 59.88,
+      "german": "Es war nur eine kleine Rolle, aber es hat Riesenspaß gemacht und",
+      "chinese": "虽然只是一个小角色，但是却非常有趣"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 59.92,
+      "endTime": 61.36,
+      "german": "ich hab sehr viel Talent.",
+      "chinese": "我有很多才华。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 62.12,
+      "endTime": 64.64,
+      "german": "– Nico, der Star.",
+      "chinese": "– 尼科，明星。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 65.08,
+      "endTime": 66.8,
+      "german": "– Es war das Ende einer Verfolgungsjagd.",
+      "chinese": "——一场追逐就此结束。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 66.84,
+      "endTime": 71.36,
+      "german": "Der Kommissar ist erschöpft und rennt in einen Fußgänger. Ich bin der Fußgänger.",
+      "chinese": "检查员筋疲力尽，撞上了一名行人。我是行人。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 71.4,
+      "endTime": 72.04,
+      "german": "– Hast du Text?",
+      "chinese": "– 你有文字吗？"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 72.08,
+      "endTime": 73.68,
+      "german": "– Mhm, ja:",
+      "chinese": "– 嗯，是的："
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 75.36,
+      "endTime": 77.28,
+      "german": "Passen Sie doch auf!",
+      "chinese": "当心！"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 77.36,
+      "endTime": 80.16,
+      "german": "Dann helfe ich dem Kommissar wieder auf die Beine, er rennt weiter und",
+      "chinese": "然后我帮助检查员站起来，他继续跑，然后……"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 80.2,
+      "endTime": 83.32,
+      "german": "erwischt am Ende den Gangster dank meiner Hilfe.",
+      "chinese": "最后在我的帮助下抓住了歹徒。"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 85.28,
+      "endTime": 86.88,
+      "german": "Was soll ich damit machen?",
+      "chinese": "我应该用它做什么？"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 87.16,
+      "endTime": 89.48,
+      "german": "– Ich will ’n Autogramm, bevor du berühmt bist.",
+      "chinese": "– 在你成名之前我想要一个签名。"
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "id": "nw-a2-35-40577405",
+  "dwId": 40577405,
+  "level": "A2",
+  "episodeNumber": 35,
+  "title": "Was darf es sein?",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 8.4,
+      "endTime": 9.68,
+      "german": "– Hat es Ihnen geschmeckt?",
+      "chinese": "- 您用餐愉快吗？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 9.72,
+      "endTime": 11.76,
+      "german": "– Danke, sehr gut. Und Ihnen?",
+      "chinese": "- 非常感谢。你呢？"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 11.92,
+      "endTime": 13.2,
+      "german": "– Na ja, es geht.",
+      "chinese": "- 嗯，没关系。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 13.24,
+      "endTime": 15.44,
+      "german": "– Ach, Sie sind ein Nörgler.",
+      "chinese": "– 哦，你是个爱抱怨的人。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 15.48,
+      "endTime": 20.6,
+      "german": "– Das stimmt nicht! Der Ziegenkäse war köstlich. Wunderbar intensiv.",
+      "chinese": "- 这不是真的！山羊奶酪很好吃。非常激烈。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 20.68,
+      "endTime": 22.56,
+      "german": "Aber die scharfe Wurst hat mir nicht geschmeckt.",
+      "chinese": "但我不喜欢辣香肠。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 22.6,
+      "endTime": 25.56,
+      "german": "Ziemlich langweilig. Da fehlen die richtigen Gewürze.",
+      "chinese": "很无聊。缺少合适的香料。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 25.72,
+      "endTime": 28.76,
+      "german": "Und insgesamt hat mir eine raffinierte Soße gefehlt,",
+      "chinese": "总的来说，我缺少一种精致的酱汁，"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 28.8,
+      "endTime": 30.92,
+      "german": "die man bei so einem Gericht einfach braucht.",
+      "chinese": "做这样的菜只需要它。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 31.2,
+      "endTime": 34.56,
+      "german": "– Na ja, Sie sind selbst Koch. Da ist man kritischer.",
+      "chinese": "– 嗯，你自己就是一名厨师。你比较挑剔。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 34.6,
+      "endTime": 39.48,
+      "german": "– Um ehrlich zu sein, ich bin Konditor. Ich hatte eine eigene Konditorei.",
+      "chinese": "– 说实话，我是一名糕点师。我有自己的糕点店。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 39.92,
+      "endTime": 44.52,
+      "german": "– Ach, dann sind Sie der, den man morgens in der Bäckerei sieht.",
+      "chinese": "– 哦，那么你就是我们早上在面包店看到的那个人。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 44.56,
+      "endTime": 49.64,
+      "german": "Der Mann, der Brot und Brötchen backt und die Hochzeitstorten dekoriert?",
+      "chinese": "那个烤面包、卷面包和装饰婚礼蛋糕的人？"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 49.76,
+      "endTime": 53.4,
+      "german": "– Ja! Aber das mache ich schon lange nicht mehr.",
+      "chinese": "- 是的！但我已经很久没有这样做了。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 54.0,
+      "endTime": 58.76,
+      "german": "Aber früher, da habe ich die besten Tartes und Torten der Stadt gemacht.",
+      "chinese": "但在过去，我做了城里最好的馅饼和蛋糕。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 59.04,
+      "endTime": 64.2,
+      "german": "Egal ob salzig oder süß: Der Teig, den ich gemacht habe, war immer perfekt.",
+      "chinese": "无论是咸的还是甜的：我做的面团总是完美的。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 64.52,
+      "endTime": 66.24,
+      "german": "– Das klingt spannend.",
+      "chinese": "– 听起来很令人兴奋。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 67.12,
+      "endTime": 69.88,
+      "german": "– Aber Sie backen doch sicher auch gern?",
+      "chinese": "– 但你肯定也喜欢烘焙吗？"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 71.16,
+      "endTime": 73.2,
+      "german": "– Ja. Natürlich.",
+      "chinese": "- 是的。自然。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 74.28,
+      "endTime": 76.64,
+      "german": "– Welchen Kuchen können Sie am besten backen?",
+      "chinese": "– 你最擅长烤什么蛋糕？"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 77.92,
+      "endTime": 79.0,
+      "german": "– Marmorkuchen.",
+      "chinese": "– 大理石蛋糕。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 79.2,
+      "endTime": 83.76,
+      "german": "– Toll! Marmorkuchen ist der Kuchen, den ich schon als Kind gern gegessen habe!",
+      "chinese": "- 伟大的！大理石蛋糕是我小时候最喜欢吃的蛋糕！"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 83.84,
+      "endTime": 84.92,
+      "german": "– Ich auch!",
+      "chinese": "- 我也是！"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 85.12,
+      "endTime": 86.44,
+      "german": "– Haben Sie Lust auf ein Dessert?",
+      "chinese": "– 你想吃甜点吗？"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 86.48,
+      "endTime": 88.0,
+      "german": "– Suchen Sie etwas aus!",
+      "chinese": "– 选择一些东西！"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 88.04,
+      "endTime": 91.2,
+      "german": "– Bringen Sie uns bitte noch zwei Stückchen Zitronenkuchen.",
+      "chinese": "– 请再给我们带来两块柠檬蛋糕。"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 91.44,
+      "endTime": 95.4,
+      "german": "Und zwei Gläser von dem Champagner, den Sie mir gestern empfohlen haben.",
+      "chinese": "还有两杯你昨天推荐给我的香槟。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 95.44,
+      "endTime": 96.4,
+      "german": "– Jacques!",
+      "chinese": "——雅克！"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 96.44,
+      "endTime": 98.28,
+      "german": "– Ja, warum denn nicht?",
+      "chinese": "– 是的，为什么不呢？"
+    }
+  ]
+}

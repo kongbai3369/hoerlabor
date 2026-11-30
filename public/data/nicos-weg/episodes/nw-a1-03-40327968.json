@@ -1,0 +1,129 @@
+{
+  "id": "nw-a1-03-40327968",
+  "dwId": 40327968,
+  "level": "A1",
+  "episodeNumber": 3,
+  "title": "Tschüss!",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 6.84,
+      "endTime": 9.32,
+      "german": "– Tschüss, Martina. Gute Reise!",
+      "chinese": "– 再见，玛蒂娜。旅行愉快！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 9.36,
+      "endTime": 11.88,
+      "german": "– Mach’s gut, Herbert. Bis bald!",
+      "chinese": "– 保重，赫伯特。再见！"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 11.92,
+      "endTime": 13.0,
+      "german": "– Tschüss!",
+      "chinese": "- 再见！"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 17.0,
+      "endTime": 18.96,
+      "german": "– Auf Wiedersehen, Herr Tillmanns. Gute Reise!",
+      "chinese": "– 再见，蒂尔曼斯先生。旅行愉快！"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 19.0,
+      "endTime": 20.84,
+      "german": "Danke schön! Auf Wiedersehen, Frau Scholl.",
+      "chinese": "非常感谢！再见，绍尔女士。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 32.12,
+      "endTime": 33.6,
+      "german": "– Alles okay?",
+      "chinese": "- 一切还好吧？"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 35.48,
+      "endTime": 37.28,
+      "german": "Brauchst du Hilfe?",
+      "chinese": "您需要帮助吗？"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 39.2,
+      "endTime": 41.6,
+      "german": "Hilfe, help? Do you need help?",
+      "chinese": "帮忙，帮忙？您需要帮助吗？"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 42.52,
+      "endTime": 43.88,
+      "german": "– Ja! Hilfe!",
+      "chinese": "- 是的！帮助！"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 44.16,
+      "endTime": 45.24,
+      "german": "– Wo ist die Tasche?",
+      "chinese": "– 包在哪里？"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 46.0,
+      "endTime": 51.68,
+      "german": "– Die Tasche ist … gone … in the ... Taxi!",
+      "chinese": "– 包……不见了……在……出租车里！"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 51.8,
+      "endTime": 53.28,
+      "german": "– Die Tasche ist weg in dem Taxi?",
+      "chinese": "– 包在出租车上不见了？"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 58.2,
+      "endTime": 59.4,
+      "german": "Wohin willst du?",
+      "chinese": "你想去哪里？"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 61.16,
+      "endTime": 64.08,
+      "german": "Wohin? Willst du ins Zentrum?",
+      "chinese": "在哪里？你想去中心吗？"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 64.12,
+      "endTime": 65.8,
+      "german": "– Zentrum, ja!",
+      "chinese": "– 中心，是的！"
+    }
+  ]
+}

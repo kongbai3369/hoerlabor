@@ -1,0 +1,217 @@
+{
+  "id": "nw-a2-40-40578121",
+  "dwId": 40578121,
+  "level": "A2",
+  "episodeNumber": 40,
+  "title": "Alte und neue Freunde",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 6.84,
+      "endTime": 10.72,
+      "german": "– So! Damit gehört Lisa offiziell zum Restaurant.",
+      "chinese": "——就这样！丽莎现在正式成为餐厅的一部分。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 10.76,
+      "endTime": 11.24,
+      "german": "– Yeah!",
+      "chinese": "-是的！"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 11.28,
+      "endTime": 13.44,
+      "german": "– Auf Lisa!",
+      "chinese": "– 为丽莎干杯！"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 19.48,
+      "endTime": 21.92,
+      "german": "– Das sind aber viele neue Fotos jetzt.",
+      "chinese": "– 现在有很多新照片。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 22.2,
+      "endTime": 24.08,
+      "german": "– Ja, wir haben die Wand ein bisschen erweitert.",
+      "chinese": "– 是的，我们稍微扩大了墙。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 25.04,
+      "endTime": 28.0,
+      "german": "– Sagt mal, wie lange gibt's das Restaurant eigentlich schon?",
+      "chinese": "– 告诉我，这家餐厅实际上已经开业多久了？"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 28.04,
+      "endTime": 31.44,
+      "german": "– Oh, das müssten jetzt zehn Jahre sein.",
+      "chinese": "– 哦，那已经是十年了。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 31.96,
+      "endTime": 35.84,
+      "german": "– Ja. Das sind ziemlich genau zehn Jahre.",
+      "chinese": "- 是的。那几乎整整十年了。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 36.76,
+      "endTime": 40.12,
+      "german": "– Ach Wahnsinn! Das heißt, wir haben bald zehnjähriges Jubiläum!",
+      "chinese": "– 哦疯狂！这意味着我们即将庆祝我们的十周年纪念日！"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 40.16,
+      "endTime": 43.0,
+      "german": "– Das heißt, wir haben das Jubiläum beide fast vergessen!",
+      "chinese": "– 这意味着我们都几乎忘记了周年纪念日！"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 43.12,
+      "endTime": 47.52,
+      "german": "– Heiratet bloß nicht. Ihr vergesst bestimmt den Hochzeitstag.",
+      "chinese": "– 只是不要结婚。你可能忘记了你的婚礼那天。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 50.0,
+      "endTime": 52.12,
+      "german": "Was wünscht ihr euch denn zum Jubiläum?",
+      "chinese": "周年纪念日你想要什么？"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 52.28,
+      "endTime": 53.16,
+      "german": "– Boah, keine Ahnung.",
+      "chinese": "– 哇，不知道。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 53.2,
+      "endTime": 56.52,
+      "german": "– Doch, ich wünsche mir ein Fest mit Gästen und Musik.",
+      "chinese": "– 是的，我想要一场有嘉宾和音乐的庆祝活动。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 56.56,
+      "endTime": 58.24,
+      "german": "– Hm. Hört sich gut an.",
+      "chinese": "- 唔。听起来不错。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 59.08,
+      "endTime": 60.04,
+      "german": "Hey,",
+      "chinese": "嘿，"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 60.24,
+      "endTime": 61.96,
+      "german": "wir haben hier noch etwas vergessen.",
+      "chinese": "我们在这里忘记了一些东西。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 62.0,
+      "endTime": 65.16,
+      "german": "Ein Foto von unserem Fußballhelden.",
+      "chinese": "我们的足球英雄的照片。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 66.16,
+      "endTime": 67.4,
+      "german": "– Ist nicht schlimm …",
+      "chinese": "- 还不错……"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 67.48,
+      "endTime": 68.48,
+      "german": "– Ah, wir meinen nicht dich.",
+      "chinese": "– 啊，我们不是指你。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 68.96,
+      "endTime": 69.96,
+      "german": "– Oh …",
+      "chinese": "-哦..."
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 70.52,
+      "endTime": 72.64,
+      "german": "– Natürlich meinen wir dich. Inge!",
+      "chinese": "– 当然我们指的是你。英格！"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 72.68,
+      "endTime": 74.08,
+      "german": "Kannst du ein Foto von uns dreien machen?",
+      "chinese": "可以给我们三人拍一张照片吗？"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 74.12,
+      "endTime": 74.72,
+      "german": "– Klar!",
+      "chinese": "- 当然！"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 77.4,
+      "endTime": 78.92,
+      "german": "– Komm in die Mitte!",
+      "chinese": "– 到中间来！"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 79.44,
+      "endTime": 81.48,
+      "german": "– Ja, ja, ja, ja, ja.",
+      "chinese": "– 是的，是的，是的，是的，是的。"
+    }
+  ]
+}

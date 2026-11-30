@@ -1,0 +1,353 @@
+{
+  "id": "nw-b1-74-38575937",
+  "dwId": 38575937,
+  "level": "B1",
+  "episodeNumber": 74,
+  "title": "So geht’s!",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 14.76,
+      "endTime": 16.56,
+      "german": "– So, ihr Lieben. Heute werden wir für euch",
+      "chinese": "– 好吧，亲爱的。今天我们将为您"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 16.6,
+      "endTime": 18.92,
+      "german": "unser erstes verrückt klingendes Gericht kochen.",
+      "chinese": "烹饪我们的第一道听起来很疯狂的菜。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 18.96,
+      "endTime": 22.2,
+      "german": "Wenn ihr Ideen, Fragen oder Anregungen habt, lasst es uns wissen!",
+      "chinese": "如果您有想法、问题或建议，请告诉我们！"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 22.88,
+      "endTime": 24.24,
+      "german": "– Das ganze Rezept",
+      "chinese": "– 整个食谱"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 24.32,
+      "endTime": 27.96,
+      "german": "und die Zutaten dazu haben wir euch in die Beschreibung geschrieben.",
+      "chinese": "我们已经在描述中为您写下了成分。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 28.52,
+      "endTime": 32.36,
+      "german": "Und wie das alles zubereitet wird, zeigen wir euch in dem Video.",
+      "chinese": "我们将在视频中向您展示这一切是如何准备的。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 33.0,
+      "endTime": 35.04,
+      "german": "– Dieses Mal gibt es „Himmel und Erde“.",
+      "chinese": "——这次是《天地》。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 35.08,
+      "endTime": 37.28,
+      "german": "Das ist ein Gericht aus der westfälischen Region",
+      "chinese": "这是一道来自威斯特伐利亚地区的菜肴"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 37.32,
+      "endTime": 38.6,
+      "german": "im Westen Deutschlands.",
+      "chinese": "在德国西部。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 40.64,
+      "endTime": 41.64,
+      "german": "– Dazu",
+      "chinese": "- 此外"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 42.16,
+      "endTime": 44.8,
+      "german": "werden zuerst die Kartoffeln geschält,",
+      "chinese": "首先将土豆去皮，"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 45.52,
+      "endTime": 46.48,
+      "german": "gewaschen",
+      "chinese": "洗过的"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 46.72,
+      "endTime": 48.84,
+      "german": "und ein bisschen klein geschnitten.",
+      "chinese": "并切得小一点。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 49.68,
+      "endTime": 50.8,
+      "german": "– Übrigens:",
+      "chinese": "- 顺便一提："
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 51.12,
+      "endTime": 53.52,
+      "german": "So alt und traditionell kann das Gericht gar nicht sein.",
+      "chinese": "这道菜不可能那么古老和传统。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 53.56,
+      "endTime": 54.28,
+      "german": "Denn:",
+      "chinese": "因为："
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 54.6,
+      "endTime": 56.48,
+      "german": "Die Kartoffel ist zwar mittlerweile „typisch deutsch“,",
+      "chinese": "马铃薯现在是“典型的德国”，"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 56.52,
+      "endTime": 58.96,
+      "german": "aber ihr Ursprung liegt gar nicht in Deutschland.",
+      "chinese": "但他们的起源根本不在德国。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 59.44,
+      "endTime": 61.0,
+      "german": "– Ist das so? – Ja.",
+      "chinese": "- 是这样吗？ - 是的。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 61.08,
+      "endTime": 63.48,
+      "german": "Ursprünglich kommt die Kartoffel aus Südamerika,",
+      "chinese": "马铃薯原产于南美洲，"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 63.52,
+      "endTime": 66.08,
+      "german": "aber mittlerweile gibt es sie natürlich in jedem Gewächshaus",
+      "chinese": "当然，现在每个温室都可以使用它们"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 66.12,
+      "endTime": 67.48,
+      "german": "und in jedem Supermarkt.",
+      "chinese": "以及每个超市。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 67.52,
+      "endTime": 70.08,
+      "german": "Gut für alle, die „Himmel und Erde“ machen wollen.",
+      "chinese": "适合所有想要做“天地”的人。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 71.48,
+      "endTime": 73.24,
+      "german": "– Hallo, ’tschuldigung!",
+      "chinese": "– 你好，抱歉！"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 74.0,
+      "endTime": 76.36,
+      "german": "– Jetzt kann ich das alles noch mal erzählen!",
+      "chinese": "– 现在我可以再次讲述这一切了！"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 76.4,
+      "endTime": 77.56,
+      "german": "– Das interessiert doch sowieso niemanden.",
+      "chinese": "——反正没人关心这个。"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 77.6,
+      "endTime": 79.16,
+      "german": "– Doch, das ist total spannend.",
+      "chinese": "– 是的，这真的很令人兴奋。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 79.2,
+      "endTime": 80.04,
+      "german": "– Sicher …",
+      "chinese": "- 安全的 …"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 80.68,
+      "endTime": 82.36,
+      "german": "– Entschuldigung, ich wollte nicht stören.",
+      "chinese": "– 抱歉，我不是故意打扰的。"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 82.4,
+      "endTime": 83.72,
+      "german": "– Ja, zu spät.",
+      "chinese": "– 是的，太晚了。"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 83.8,
+      "endTime": 84.56,
+      "german": "Was …",
+      "chinese": "什么..."
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 85.04,
+      "endTime": 86.6,
+      "german": "was wollen Sie hier?",
+      "chinese": "你想要什么？"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 88.8,
+      "endTime": 92.12,
+      "german": "– Ich weiß, Sie mögen mich nicht, weil ich Inge belogen habe.",
+      "chinese": "– 我知道你不喜欢我，因为我对英格撒了谎。"
+    },
+    {
+      "id": "c34",
+      "index": 33,
+      "startTime": 92.76,
+      "endTime": 93.8,
+      "german": "Aber",
+      "chinese": "但"
+    },
+    {
+      "id": "c35",
+      "index": 34,
+      "startTime": 94.08,
+      "endTime": 96.36,
+      "german": "lassen Sie es mich wiedergutmachen!",
+      "chinese": "让我来补偿你吧！"
+    },
+    {
+      "id": "c36",
+      "index": 35,
+      "startTime": 96.56,
+      "endTime": 97.96,
+      "german": "Ich liebe Inge –",
+      "chinese": "我爱英格——"
+    },
+    {
+      "id": "c37",
+      "index": 36,
+      "startTime": 98.28,
+      "endTime": 99.56,
+      "german": "von ganzem Herzen.",
+      "chinese": "我全心全意。"
+    },
+    {
+      "id": "c38",
+      "index": 37,
+      "startTime": 99.92,
+      "endTime": 101.76,
+      "german": "– Na, dann sagen Sie ihr das.",
+      "chinese": "– 好吧，那就告诉她吧。"
+    },
+    {
+      "id": "c39",
+      "index": 38,
+      "startTime": 101.96,
+      "endTime": 103.48,
+      "german": "– Sie hört mir nicht zu.",
+      "chinese": "– 她不听我的话。"
+    },
+    {
+      "id": "c40",
+      "index": 39,
+      "startTime": 103.68,
+      "endTime": 105.72,
+      "german": "– Wir lassen die ganze Zeit laufen.",
+      "chinese": "– 我们让它一直运行。"
+    },
+    {
+      "id": "c41",
+      "index": 40,
+      "startTime": 106.28,
+      "endTime": 107.52,
+      "german": "– Das ist Pech.",
+      "chinese": "——那就是运气不好了。"
+    },
+    {
+      "id": "c42",
+      "index": 41,
+      "startTime": 108.56,
+      "endTime": 110.92,
+      "german": "– Vielleicht wird sie Ihnen zuhören.",
+      "chinese": "– 也许她会听你的。"
+    },
+    {
+      "id": "c43",
+      "index": 42,
+      "startTime": 112.12,
+      "endTime": 114.4,
+      "german": "Ich flehe Sie an. Helfen Sie mir!",
+      "chinese": "我求你了。帮我！"
+    }
+  ]
+}

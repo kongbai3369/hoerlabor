@@ -1,0 +1,169 @@
+{
+  "id": "nw-a2-56-40586518",
+  "dwId": 40586518,
+  "level": "A2",
+  "episodeNumber": 56,
+  "title": "Theater und Konzerte",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 8.04,
+      "endTime": 11.8,
+      "german": "– Also, es gibt heute Abend mehrere Veranstaltungen.",
+      "chinese": "– 所以，今晚有几件事。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 12.6,
+      "endTime": 14.96,
+      "german": "Im Heimathaus gibt’s Volksmusik …",
+      "chinese": "家乡的房子里有民间音乐……"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 15.4,
+      "endTime": 17.84,
+      "german": "– Auf keinen Fall!",
+      "chinese": "– 绝对不是！"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 18.76,
+      "endTime": 21.32,
+      "german": "– Dann hier … Rockmusik im Club.",
+      "chinese": "– 然后这里......俱乐部里的摇滚音乐。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 21.72,
+      "endTime": 23.52,
+      "german": "– Das hört sich schon besser an.",
+      "chinese": "– 听起来好多了。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 23.64,
+      "endTime": 25.72,
+      "german": "– Ja, aber die Sängerin ist ziemlich populär.",
+      "chinese": "– 是的，但是这位歌手很受欢迎。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 25.76,
+      "endTime": 27.6,
+      "german": "Ich denke, die Tickets sind ausverkauft.",
+      "chinese": "我想票已经卖完了。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 27.64,
+      "endTime": 29.96,
+      "german": "– Gibt es keine Tickets an der Abendkasse?",
+      "chinese": "– 售票处没有票吗？"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 30.28,
+      "endTime": 31.72,
+      "german": "– Ich glaube nicht …",
+      "chinese": "- 我不相信……"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 32.2,
+      "endTime": 35.24,
+      "german": "– Schade. Was gibt’s denn sonst noch?",
+      "chinese": "- 太糟糕了。还有什么？"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 35.96,
+      "endTime": 40.2,
+      "german": "– Es gibt noch ein Musical oder wir können ins Theater gehen.",
+      "chinese": "– 还有另一部音乐剧，或者我们可以去剧院。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 40.36,
+      "endTime": 42.76,
+      "german": "An der Theaterkasse gibt es bestimmt noch Tickets.",
+      "chinese": "剧院售票处肯定还有票。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 42.84,
+      "endTime": 44.2,
+      "german": "– Klingt gut.",
+      "chinese": "– 听起来不错。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 50.6,
+      "endTime": 52.88,
+      "german": "– Hast du Lust, meinen Neffen Nico kennenzulernen?",
+      "chinese": "– 你想见见我的侄子尼科吗？"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 53.44,
+      "endTime": 55.2,
+      "german": "– Ja. Warum nicht?",
+      "chinese": "- 是的。为什么不呢？"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 68.36,
+      "endTime": 71.08,
+      "german": "– Sorry, sorry, sorry, sorry … – Lisa!",
+      "chinese": "– 对不起，对不起，对不起，对不起…… – 丽莎！"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 77.12,
+      "endTime": 78.8,
+      "german": "– Liebe Gäste, liebe Gäste,",
+      "chinese": "– 亲爱的客人，亲爱的客人，"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 78.84,
+      "endTime": 83.48,
+      "german": "und jetzt ein kleines Konzert von unseren guten Freunden:",
+      "chinese": "现在是我们好朋友的小型音乐会："
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 83.52,
+      "endTime": 88.12,
+      "german": "Lisa, Sebastian und Nico!",
+      "chinese": "丽莎、塞巴斯蒂安和尼科！"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 88.16,
+      "endTime": 89.56,
+      "german": "Viel Spaß!",
+      "chinese": "玩得开心！"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": "nw-a1-21-40393598",
+  "dwId": 40393598,
+  "level": "A1",
+  "episodeNumber": 21,
+  "title": "Was ist das?",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 15.8,
+      "endTime": 17.32,
+      "german": "– Wo ist meine Brille?",
+      "chinese": "– 我的眼镜在哪里？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 17.36,
+      "endTime": 19.12,
+      "german": "– Was suchst du?",
+      "chinese": "- 你要买什么？"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 19.16,
+      "endTime": 20.4,
+      "german": "– Meine Brille.",
+      "chinese": "– 我的眼镜。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 20.44,
+      "endTime": 22.8,
+      "german": "Und wo sind die Stifte und das Buch?",
+      "chinese": "笔和书在哪里？"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 22.96,
+      "endTime": 27.64,
+      "german": "– Sie sucht die Brille, die Stifte und das Buch.",
+      "chinese": "– 她寻找眼镜、钢笔和书。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 28.24,
+      "endTime": 29.72,
+      "german": "– Ich muss zum Unterricht!",
+      "chinese": "– 我得去上课了！"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 29.76,
+      "endTime": 32.4,
+      "german": "– Lisa gibt Deutschkurse in einer Sprachschule.",
+      "chinese": "– 丽莎在一所语言学校教授德语课程。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 32.8,
+      "endTime": 35.24,
+      "german": "Lisa ist Lehrerin. Sie unterrichtet Deutsch.",
+      "chinese": "丽莎是一名老师。她教德语。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 35.28,
+      "endTime": 36.6,
+      "german": "– Du bist eine Lehrerin?",
+      "chinese": "– 你是老师吗？"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 36.64,
+      "endTime": 38.12,
+      "german": "– [Ja.]",
+      "chinese": "- [是的。]"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 40.72,
+      "endTime": 42.36,
+      "german": "– Die Stifte …",
+      "chinese": "– 笔……"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 44.92,
+      "endTime": 46.76,
+      "german": "die Brille und …",
+      "chinese": "眼镜和..."
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 49.04,
+      "endTime": 50.6,
+      "german": "Und wie heißt das hier auf Deutsch?",
+      "chinese": "这里的德语叫什么？"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 50.68,
+      "endTime": 52.72,
+      "german": "– Das Buch! Danke, Nico!",
+      "chinese": "- 书！谢谢，尼科！"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 55.8,
+      "endTime": 58.08,
+      "german": "Emma wartet auch schon!",
+      "chinese": "艾玛已经在等着了！"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 58.12,
+      "endTime": 59.8,
+      "german": "– Kein Problem, Lisa. Ich hol Emma.",
+      "chinese": "– 没问题，丽莎。我去接艾玛。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 59.84,
+      "endTime": 63.28,
+      "german": "– Echt? Danke, du bist echt die Beste!",
+      "chinese": "- 真的吗？谢谢你，你真的是最棒的！"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 64.44,
+      "endTime": 67.16,
+      "german": "Und nach dem Unterricht fahren wir zu Yara, okay?",
+      "chinese": "下课后我们去雅拉店，好吗？"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 68.04,
+      "endTime": 71.44,
+      "german": "– Yara. August-Straußberg-Gasse 23.",
+      "chinese": "——雅拉。奥古斯特施特劳斯伯格街 23。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 71.48,
+      "endTime": 72.8,
+      "german": "– Ja. Ja, genau.",
+      "chinese": "- 是的。是的，完全正确。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 72.84,
+      "endTime": 73.68,
+      "german": "– Lisa!",
+      "chinese": "——丽莎！"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 73.72,
+      "endTime": 74.56,
+      "german": "– Mhm …",
+      "chinese": "– 嗯……"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 74.6,
+      "endTime": 75.76,
+      "german": "– Der Schlüssel!",
+      "chinese": "- 关键！"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 75.8,
+      "endTime": 77.28,
+      "german": "– Danke!",
+      "chinese": "- 谢谢！"
+    }
+  ]
+}

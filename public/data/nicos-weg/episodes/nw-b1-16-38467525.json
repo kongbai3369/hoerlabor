@@ -1,0 +1,145 @@
+{
+  "id": "nw-b1-16-38467525",
+  "dwId": 38467525,
+  "level": "B1",
+  "episodeNumber": 16,
+  "title": "Alle haben Probleme",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 14.96,
+      "endTime": 15.92,
+      "german": "– Nico …",
+      "chinese": "– 尼科…"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 28.88,
+      "endTime": 31.52,
+      "german": "Ich war die letzten Jahre kein guter Bruder.",
+      "chinese": "这些年来我并不是一个好兄弟。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 32.6,
+      "endTime": 34.6,
+      "german": "Ich … ich war nicht für dich da.",
+      "chinese": "我……我不是在你身边。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 39.72,
+      "endTime": 41.52,
+      "german": "Ich hab nur an die Firma gedacht.",
+      "chinese": "我只想着公司。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 42.32,
+      "endTime": 49.0,
+      "german": "Und ... am Anfang lief die auch wirklich gut. Ich … ich hab nicht die ganze Zeit gelogen.",
+      "chinese": "而且……一开始进展得非常顺利。我……我自始至终都没有说谎。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 50.44,
+      "endTime": 51.8,
+      "german": "– Vergiss es!",
+      "chinese": "- 忘了它！"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 52.92,
+      "endTime": 56.28,
+      "german": "Ich will nicht mehr zurückschauen. Was passiert ist, ist passiert.",
+      "chinese": "我不想再回头了。发生了什么，发生了。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 56.84,
+      "endTime": 59.6,
+      "german": "– Ja … leider.",
+      "chinese": "- 是的，不幸的是。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 60.56,
+      "endTime": 63.32,
+      "german": "– Jetzt sind wir beide hier und fangen neu an.",
+      "chinese": "– 现在我们都在这里并重新开始。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 65.08,
+      "endTime": 67.76,
+      "german": "– Mach nur nicht den gleichen Fehler wie ich.",
+      "chinese": "– 只是不要犯和我一样的错误。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 69.08,
+      "endTime": 71.28,
+      "german": "– Mach dir keine Sorgen.",
+      "chinese": "- 不用担心。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 72.68,
+      "endTime": 74.64,
+      "german": "Ich helfe meinem Bruder.",
+      "chinese": "我正在帮助我的兄弟。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 76.6,
+      "endTime": 78.56,
+      "german": "Wir sind eine Familie.",
+      "chinese": "我们是一家人。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 78.84,
+      "endTime": 82.2,
+      "german": "Wir passen auf uns auf und unterstützen einander.",
+      "chinese": "我们照顾好自己并互相支持。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 83.0,
+      "endTime": 87.8,
+      "german": "– Ja. Und wir geben nicht auf, versprochen?",
+      "chinese": "- 是的。我们不会放弃，保证吗？"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 88.92,
+      "endTime": 90.44,
+      "german": "Versprich mir das!",
+      "chinese": "答应我吧！"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 92.84,
+      "endTime": 95.24,
+      "german": "– Versprochen.",
+      "chinese": "- 答应了。"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": "nw-b1-24-38481220",
+  "dwId": 38481220,
+  "level": "B1",
+  "episodeNumber": 24,
+  "title": "Rollenverteilung",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 13.04,
+      "endTime": 14.36,
+      "german": "– Hast du das grade gehört?",
+      "chinese": "——你刚刚听到了吗？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 14.4,
+      "endTime": 15.28,
+      "german": "– Was denn?",
+      "chinese": "- 什么？"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 15.32,
+      "endTime": 19.0,
+      "german": "– Was denn? Na, dass die Chefin mich grade beschimpft hat!",
+      "chinese": "- 什么？好吧，老板刚刚侮辱了我！"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 19.04,
+      "endTime": 21.0,
+      "german": "Vor den anderen Kollegen!",
+      "chinese": "当着其他同事的面！"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 21.32,
+      "endTime": 25.44,
+      "german": "Obwohl ich manchmal Fehler mache, kann sie so nicht mit mir sprechen.",
+      "chinese": "虽然我有时会犯错，但她不能那样跟我说话。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 25.48,
+      "endTime": 31.4,
+      "german": "– Ja, stimmt. Das war respektlos. Aber sie ist die Chefin.",
+      "chinese": "- 是的，没错。那是不尊重的。但她是老板。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 31.44,
+      "endTime": 35.16,
+      "german": "– Jetzt hör aber auf! Ich sage dir, ich akzeptiere das nicht länger.",
+      "chinese": "– 现在停下来！我告诉你，我不再接受这一点。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 35.2,
+      "endTime": 38.0,
+      "german": "Was fällt der eigentlich ein? Okay, sie ist meine Chefin.",
+      "chinese": "他到底是怎么想的？好吧，她是我的老板。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 38.04,
+      "endTime": 40.76,
+      "german": "Trotzdem kann sie doch normal mit mir sprechen.",
+      "chinese": "不过，她还能正常跟我说话。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 40.8,
+      "endTime": 43.28,
+      "german": "Mit Herrn Müller hat es solche Probleme nie gegeben,",
+      "chinese": "穆勒先生从来没有出现过这样的问题，"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 43.32,
+      "endTime": 47.32,
+      "german": "obwohl er der Chef war! Aber diese Frauen!",
+      "chinese": "尽管他是老板！但这些女人！"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 47.36,
+      "endTime": 48.2,
+      "german": "– Na ja …",
+      "chinese": "- 那好吧 …"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 48.24,
+      "endTime": 52.44,
+      "german": "– Was denn sonst? Männer gehen arbeiten. Frauen machen den Haushalt.",
+      "chinese": "– 还有什么？男人去上班。女人做家务。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 52.48,
+      "endTime": 56.4,
+      "german": "Dafür gibt es gute Gründe! Dann macht jeder, was er am besten kann.",
+      "chinese": "这是有充分理由的！然后每个人都做他们最擅长的事情。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 56.64,
+      "endTime": 60.4,
+      "german": "– Jetzt mal langsam. Ich seh das ganz anders.",
+      "chinese": "– 现在慢慢来。我的看法完全不同。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 61.0,
+      "endTime": 66.16,
+      "german": "Meine Tochter Selma arbeitet und möchte bald studieren.",
+      "chinese": "我的女儿塞尔玛工作并想尽快学习。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 66.44,
+      "endTime": 68.12,
+      "german": "Und ich bin sehr stolz auf sie.",
+      "chinese": "我为她感到非常自豪。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 68.16,
+      "endTime": 71.72,
+      "german": "– Ich rede ja gar nicht von deiner Tochter. Gegen die hab ich ja gar nix.",
+      "chinese": "– 我什至不是在谈论你的女儿。我对他们没有任何意见。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 71.76,
+      "endTime": 76.36,
+      "german": "Aber so eine Situation wie grade wär mit dem letzten Chef nicht passiert.",
+      "chinese": "但这样的情况在上一个boss身上是不会发生的。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 76.4,
+      "endTime": 78.56,
+      "german": "Der war total anders!",
+      "chinese": "完全不同了！"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 78.88,
+      "endTime": 82.96,
+      "german": "Ibrahim! Ibrahim! Ibrahim! Hey!",
+      "chinese": "易卜拉欣！易卜拉欣！易卜拉欣！嘿！"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 87.88,
+      "endTime": 89.64,
+      "german": "Ja? Ja, ich brauch bitte einen Krankenwagen.",
+      "chinese": "是的？是的，我需要一辆救护车。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 89.72,
+      "endTime": 91.24,
+      "german": "’n Kollege von mir ist grad umgekippt.",
+      "chinese": "我的一位同事刚刚昏倒了。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 91.28,
+      "endTime": 92.88,
+      "german": "Ich weiß nicht …",
+      "chinese": "我不知道 …"
+    }
+  ]
+}

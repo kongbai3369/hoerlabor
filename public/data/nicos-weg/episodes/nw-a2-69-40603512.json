@@ -1,0 +1,209 @@
+{
+  "id": "nw-a2-69-40603512",
+  "dwId": 40603512,
+  "level": "A2",
+  "episodeNumber": 69,
+  "title": "Einfach super!",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 14.28,
+      "endTime": 15.44,
+      "german": "– Selma!",
+      "chinese": "– 塞尔玛！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 15.48,
+      "endTime": 18.28,
+      "german": "– Hallo, Nico. Was ist denn los?",
+      "chinese": "– 你好，尼科。那么到底是怎么回事呢？"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 18.44,
+      "endTime": 21.64,
+      "german": "Ich musste bei meinen Eltern schon wieder einen Sprachkurs vorschieben.",
+      "chinese": "我不得不推迟与父母一起参加的另一门语言课程。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 21.76,
+      "endTime": 22.96,
+      "german": "– Das tut mir leid.",
+      "chinese": "- 我对此感到抱歉。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 23.08,
+      "endTime": 26.24,
+      "german": "– Sie werden sehr wütend, wenn sie herausfinden, wo ich wirklich bin.",
+      "chinese": "– 当他们知道我到底在哪里时，他们会非常生气。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 26.36,
+      "endTime": 28.76,
+      "german": "– Ich bin froh, dass du trotzdem gekommen bist.",
+      "chinese": "– 不管怎样我很高兴你能来。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 28.84,
+      "endTime": 30.96,
+      "german": "– Ich freu mich auch, dich zu sehen.",
+      "chinese": "– 我也很高兴见到你。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 31.64,
+      "endTime": 34.2,
+      "german": "– Einen Moment! Nicht bewegen!",
+      "chinese": "- 等一下！别动！"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 48.88,
+      "endTime": 51.08,
+      "german": "Alles Gute zum Geburtstag!",
+      "chinese": "生日快乐！"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 51.92,
+      "endTime": 53.48,
+      "german": "– Mein Gott!",
+      "chinese": "- 我的上帝！"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 54.8,
+      "endTime": 56.64,
+      "german": "– Ich hatte das Gefühl, du kannst es brauchen.",
+      "chinese": "– 我有预感你可能需要它。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 63.48,
+      "endTime": 65.04,
+      "german": "– Ich bin so glücklich!",
+      "chinese": "- 我太高兴了！"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 65.08,
+      "endTime": 66.72,
+      "german": "So ein schönes Fahrrad!",
+      "chinese": "多么漂亮的自行车啊！"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 67.44,
+      "endTime": 69.16,
+      "german": "Ist das wirklich für mich? – Mhm.",
+      "chinese": "这真的是为了我吗？ – 嗯。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 69.2,
+      "endTime": 71.72,
+      "german": "Das Fahrrad ist toll!",
+      "chinese": "自行车很棒！"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 73.28,
+      "endTime": 75.4,
+      "german": "Und wenn meine Eltern fragen, woher ich es habe?",
+      "chinese": "如果我的父母问我从哪里得到它？"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 75.48,
+      "endTime": 77.4,
+      "german": "– Wenn deine Eltern fragen, woher du es hast,",
+      "chinese": "– 当你的父母问你从哪里得到它时，"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 77.44,
+      "endTime": 79.96,
+      "german": "dann sag einfach, es ist von Lisa.",
+      "chinese": "然后就说是丽莎发来的。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 80.36,
+      "endTime": 83.36,
+      "german": "– Aber wenn meine Eltern sich bei ihr für das Fahrrad bedanken,",
+      "chinese": "– 但是当我的父母感谢她送来的自行车时，"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 83.4,
+      "endTime": 84.8,
+      "german": "dann wird sie sich doch wundern.",
+      "chinese": "那么她会感到惊讶。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 84.84,
+      "endTime": 86.08,
+      "german": "– Lisa weiß Bescheid.",
+      "chinese": "– 丽莎知道。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 86.32,
+      "endTime": 88.2,
+      "german": "– Das ist fantastisch!",
+      "chinese": "- 这太棒了！"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 88.4,
+      "endTime": 91.72,
+      "german": "Und heute Nachmittag darf ich eislaufen gehen. Das wird so cool!",
+      "chinese": "今天下午我可以去滑冰。这会太酷了！"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 91.8,
+      "endTime": 93.76,
+      "german": "– Dein Vater hat das erlaubt?",
+      "chinese": "– 你父亲允许这样做吗？"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 95.72,
+      "endTime": 98.4,
+      "german": "– Das ist der beste Geburtstag seit Langem!",
+      "chinese": "– 这是很长一段时间以来最好的生日！"
+    }
+  ]
+}

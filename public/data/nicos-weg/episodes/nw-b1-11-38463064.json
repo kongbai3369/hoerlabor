@@ -1,0 +1,273 @@
+{
+  "id": "nw-b1-11-38463064",
+  "dwId": 38463064,
+  "level": "B1",
+  "episodeNumber": 11,
+  "title": "Die Mauer",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 7.96,
+      "endTime": 9.4,
+      "german": "– Hi, Yara!",
+      "chinese": "–嗨，雅拉！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 9.48,
+      "endTime": 12.96,
+      "german": "– Schau dir das Fahrrad an, Nico! Wunderschön, oder?",
+      "chinese": "– 看看自行车，尼科！很漂亮，对吧？"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 13.16,
+      "endTime": 14.2,
+      "german": "– Na ja.",
+      "chinese": "- 那好吧。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 14.24,
+      "endTime": 17.32,
+      "german": "– Als ich nach Deutschland gekommen bin, hatte ich auch so ein Fahrrad.",
+      "chinese": "– 当我来到德国时，我也有一辆这样的自行车。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 17.4,
+      "endTime": 19.84,
+      "german": "Es ist leider irgendwann kaputtgegangen.",
+      "chinese": "不幸的是它在某个时候坏了。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 19.88,
+      "endTime": 21.76,
+      "german": "– Ist das nicht auch kaputt?",
+      "chinese": "——那不是也坏了吗？"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 21.84,
+      "endTime": 23.16,
+      "german": "– Was? Nein!",
+      "chinese": "- 什么？不！"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 23.2,
+      "endTime": 25.04,
+      "german": "– Na ja, das Fahrrad sieht aus wie Schrott.",
+      "chinese": "– 嗯，这辆自行车看起来像垃圾。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 26.28,
+      "endTime": 29.56,
+      "german": "– Er weiß ja nicht, was er da sagt. Schrott!",
+      "chinese": "– 他不知道自己在说什么。废料！"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 29.6,
+      "endTime": 31.72,
+      "german": "– Nein, das weiß er wirklich nicht.",
+      "chinese": "– 不，他真的不知道。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 31.76,
+      "endTime": 35.84,
+      "german": "– Als ich in deinem Alter war, hab ich von diesem „Schrott“ geträumt!",
+      "chinese": "– 当我像你这个年纪的时候，我就梦想过这个“垃圾”！"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 36.8,
+      "endTime": 39.92,
+      "german": "– Nico, das ist Otto. Er sammelt Fahrräder.",
+      "chinese": "– 尼科，这是奥托。他收集自行车。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 39.96,
+      "endTime": 44.64,
+      "german": "– Ah, ich sammle viel zu viel. Deshalb verkaufe ich manche Dinge",
+      "chinese": "– 啊，我收集的太多了。这就是为什么我卖一些东西"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 44.68,
+      "endTime": 47.6,
+      "german": "– am liebsten an so nette Menschen wie Yara.",
+      "chinese": "– 最好是像 Yara 这样的好人。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 48.64,
+      "endTime": 52.24,
+      "german": "– Hallo, ich bin Nico, der Neffe von Yara. Ich wollte nicht unhöflich sein.",
+      "chinese": "– 你好，我是 Nico，Yara 的侄子。我并不是有意无礼。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 52.28,
+      "endTime": 53.64,
+      "german": "– Ist schon gut.",
+      "chinese": "- 没关系。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 54.64,
+      "endTime": 56.88,
+      "german": "– Was ist denn nun so besonders an diesem Fahrrad?",
+      "chinese": "– 那么这辆自行车有什么特别之处呢？"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 56.96,
+      "endTime": 60.16,
+      "german": "– Das ist ein altes Fahrrad aus der Deutschen Demokratischen Republik.",
+      "chinese": "– 这是一辆来自德意志民主共和国的旧自行车。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 60.24,
+      "endTime": 63.08,
+      "german": "Seit der Wiedervereinigung gibt es die DDR nicht mehr.",
+      "chinese": "自统一以来，东德已不复存在。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 63.24,
+      "endTime": 64.8,
+      "german": "– Ja, das hab ich in der Schule gelernt.",
+      "chinese": "– 是的，我在学校学到的。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 64.84,
+      "endTime": 69.84,
+      "german": "– Ja, siehst du? Und dieses Klapprad wurde in der DDR produziert,",
+      "chinese": "– 是的，你看到了吗？而这款折叠自行车是在东德生产的，"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 69.88,
+      "endTime": 71.84,
+      "german": "als es das Land noch gab.",
+      "chinese": "当国家还存在的时候。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 72.0,
+      "endTime": 74.4,
+      "german": "Dieser Typ wird heute gar nicht mehr gebaut.",
+      "chinese": "这种类型如今已不再建造。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 74.48,
+      "endTime": 75.92,
+      "german": "– Sagten Sie „Klapprad“?",
+      "chinese": "– 你说的是“折叠自行车”吗？"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 75.96,
+      "endTime": 78.52,
+      "german": "– Ja, weil man es zusammenklappen kann. Pass auf!",
+      "chinese": "– 是的，因为你可以把它折叠起来。当心！"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 78.96,
+      "endTime": 82.32,
+      "german": "– Oh, Vorsicht! Nicht, dass es jetzt noch kaputtgeht!",
+      "chinese": "– 哦，小心点！还不是说现在就坏掉了！"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 82.36,
+      "endTime": 84.48,
+      "german": "Dieses Fahrrad ist ein Stück Geschichte.",
+      "chinese": "这辆自行车是一段历史。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 84.52,
+      "endTime": 87.28,
+      "german": "– Ja, so wie ich, wenn ich nicht gleich was esse.",
+      "chinese": "– 是的，就像我一样，当我不立即吃东西时。"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 87.96,
+      "endTime": 91.88,
+      "german": "– Mach’s gut, Otto. Und vielen Dank! Das Fahrrad bedeutet mir viel!",
+      "chinese": "– 保重，奥托。非常感谢！自行车对我来说意义重大！"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 91.92,
+      "endTime": 93.36,
+      "german": "– Pass gut drauf auf!",
+      "chinese": "– 好好照顾它！"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 94.52,
+      "endTime": 95.68,
+      "german": "– Tschüss!",
+      "chinese": "- 再见！"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 98.24,
+      "endTime": 99.56,
+      "german": "Nico!",
+      "chinese": "尼科！"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 99.64,
+      "endTime": 103.28,
+      "german": "– Stabil ist es nicht. Schrott!",
+      "chinese": "– 不稳定。废料！"
+    }
+  ]
+}

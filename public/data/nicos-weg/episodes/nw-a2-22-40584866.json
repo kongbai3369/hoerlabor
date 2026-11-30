@@ -1,0 +1,217 @@
+{
+  "id": "nw-a2-22-40584866",
+  "dwId": 40584866,
+  "level": "A2",
+  "episodeNumber": 22,
+  "title": "Freizeitstress",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 10.32,
+      "endTime": 11.76,
+      "german": "– Hallo, Nico!",
+      "chinese": "– 你好，尼科！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 11.8,
+      "endTime": 13.24,
+      "german": "– Hallo, Inge!",
+      "chinese": "– 你好，英格！"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 13.68,
+      "endTime": 15.64,
+      "german": "– Ich hab nur ganz wenig Zeit.",
+      "chinese": "– 我只有一点时间。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 15.68,
+      "endTime": 18.64,
+      "german": "Ich wollte dir gerne ein paar Sachen für den Umzug mitbringen –",
+      "chinese": "我想给你带来一些搬家的东西 -"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 18.68,
+      "endTime": 22.32,
+      "german": "ein paar Kleinigkeiten. Die kannst du sicher gut gebrauchen.",
+      "chinese": "一些小事。您绝对可以充分利用它们。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 22.92,
+      "endTime": 24.96,
+      "german": "Tut mir leid, ich muss gleich wieder los.",
+      "chinese": "对不起，我得赶紧回去了。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 25.16,
+      "endTime": 27.2,
+      "german": "Ich hab doch diesen Ausflug gebucht.",
+      "chinese": "我预订了这次旅行。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 27.24,
+      "endTime": 30.8,
+      "german": "Also, Tarek und Max haben den Ausflug gebucht.",
+      "chinese": "于是，塔里克和马克斯预订了这次旅行。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 30.84,
+      "endTime": 32.8,
+      "german": "Am liebsten würde ich ihn absagen.",
+      "chinese": "我想取消它。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 32.84,
+      "endTime": 37.56,
+      "german": "Heute kriege ich fünf E-Mails mit Freizeitangeboten, Tickets, Werbung.",
+      "chinese": "今天我收到五封电子邮件，内容涉及休闲活动、门票、广告。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 37.68,
+      "endTime": 40.12,
+      "german": "Ich weiß doch gar nicht, was ich damit machen soll.",
+      "chinese": "我什至不知道该怎么办。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 40.2,
+      "endTime": 42.8,
+      "german": "Wahrscheinlich ist das meiste Werbung, ja.",
+      "chinese": "可能大部分都是广告，是的。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 42.84,
+      "endTime": 48.24,
+      "german": "Es gibt sehr viele Angebote: Ich soll wandern gehen, ich soll segeln oder surfen.",
+      "chinese": "有很多提议：我应该去徒步旅行，我应该航行或冲浪。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 48.32,
+      "endTime": 50.36,
+      "german": "Kannst du dir das vorstellen? Surfen?",
+      "chinese": "你能想象吗？冲浪？"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 50.4,
+      "endTime": 52.8,
+      "german": "Was denken die sich nur? In meinem Alter! Also ...",
+      "chinese": "他们在想什么？在我这个年纪！所以..."
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 52.84,
+      "endTime": 56.44,
+      "german": "Nein, nein, nein, macht gleich weiter. Ich will euch nicht von der Arbeit abhalten.",
+      "chinese": "不不不，继续吧。我不想让你耽误工作。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 56.48,
+      "endTime": 57.88,
+      "german": "Ich hab auch überhaupt keine Zeit.",
+      "chinese": "我也根本没有时间。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 57.92,
+      "endTime": 61.24,
+      "german": "Ich muss noch einkaufen gehen und ich muss Tarek und Max fragen,",
+      "chinese": "我还得去购物 我得问问塔里克和麦克斯"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 61.28,
+      "endTime": 66.08,
+      "german": "ob sie schon ein Hotel für mich gefunden haben. Es ist alles furchtbar stressig …",
+      "chinese": "他们是否已经为我找到了酒店。一切压力都非常大..."
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 66.2,
+      "endTime": 67.08,
+      "german": "– Kann ich dir helfen?",
+      "chinese": "- 我可以帮你吗？"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 67.12,
+      "endTime": 69.12,
+      "german": "– Nein, ihr habt doch genug zu tun.",
+      "chinese": "– 不，你有足够多的事情要做。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 69.16,
+      "endTime": 73.6,
+      "german": "Also, ihr Lieben, macht’s gut. Und komm mich mal besuchen, Nico, hm?",
+      "chinese": "所以，亲爱的们，要保重。来拜访我吧，尼科，嗯？"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 73.64,
+      "endTime": 75.96,
+      "german": "– Danke, Inge, mach ich. Und vielen Dank für die Sachen.",
+      "chinese": "– 谢谢，英格，我会做到的。非常感谢你所做的事情。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 76.0,
+      "endTime": 77.24,
+      "german": "– Ja …",
+      "chinese": "- 是的…"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 78.56,
+      "endTime": 80.52,
+      "german": "– Die hat echt keine Zeit.",
+      "chinese": "——她真的没有时间。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 80.84,
+      "endTime": 82.2,
+      "german": "– Keine Zeit.",
+      "chinese": "- 没有时间。"
+    }
+  ]
+}

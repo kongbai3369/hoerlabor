@@ -1,0 +1,305 @@
+{
+  "id": "nw-b1-19-38467622",
+  "dwId": 38467622,
+  "level": "B1",
+  "episodeNumber": 19,
+  "title": "Bewerbungen",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 13.52,
+      "endTime": 14.36,
+      "german": "– Hey!",
+      "chinese": "-嘿！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 14.4,
+      "endTime": 15.56,
+      "german": "– Huhu!",
+      "chinese": "- 嘿！"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 16.0,
+      "endTime": 17.28,
+      "german": "– Hey!",
+      "chinese": "-嘿！"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 17.68,
+      "endTime": 19.4,
+      "german": "– Ich hab grad mein Auto verkauft.",
+      "chinese": "– 我刚刚卖掉了我的车。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 19.6,
+      "endTime": 20.8,
+      "german": "– Sehr gut!",
+      "chinese": "- 非常好！"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 21.76,
+      "endTime": 24.08,
+      "german": "Du kannst mal Nicos Bewerbung für die Schauspielschule lesen.",
+      "chinese": "您可以阅读尼科的戏剧学校申请。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 24.12,
+      "endTime": 25.84,
+      "german": "Er will’s jetzt doch versuchen.",
+      "chinese": "他现在就想尝试一下。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 25.88,
+      "endTime": 27.8,
+      "german": "– Was? Wozu das denn?",
+      "chinese": "- 什么？那是做什么用的？"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 27.88,
+      "endTime": 30.08,
+      "german": "– Wozu? Du bist gut!",
+      "chinese": "- 出于什么原因？你很好！"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 30.12,
+      "endTime": 32.4,
+      "german": "Es ist wichtig, dass alles korrekt ist.",
+      "chinese": "重要的是一切都正确。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 32.44,
+      "endTime": 34.08,
+      "german": "– Also!",
+      "chinese": "- 所以！"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 36.36,
+      "endTime": 40.92,
+      "german": "Name, Adresse, Telefonnummer, Geburtsdatum, Geburtsort,",
+      "chinese": "姓名、地址、电话号码、出生日期、出生地点、"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 40.96,
+      "endTime": 43.72,
+      "german": "Nationalität: Spanier. Das ist soweit in Ordnung.",
+      "chinese": "国籍：西班牙。到目前为止还好。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 43.8,
+      "endTime": 46.52,
+      "german": "Hm … Schulausbildung ist hier …",
+      "chinese": "嗯……上学来了……"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 46.72,
+      "endTime": 51.52,
+      "german": "Sprachkenntnisse, Computerkenntnisse – okay, Interessen und Fähigkeiten …",
+      "chinese": "语言技能、计算机技能——好吧，兴趣和技能……"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 51.6,
+      "endTime": 54.56,
+      "german": "Seit wann interessierst du dich denn für modernes Theater?",
+      "chinese": "您从什么时候开始对现代戏剧感兴趣的？"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 56.24,
+      "endTime": 57.52,
+      "german": "Das hast du selbst geschrieben?",
+      "chinese": "这是你自己写的吗？"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 57.56,
+      "endTime": 58.76,
+      "german": "– Ja!",
+      "chinese": "- 是的！"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 60.24,
+      "endTime": 63.16,
+      "german": "– Also, der Lebenslauf ist bis auf ein paar kleine Rechtschreibfehler",
+      "chinese": "– 嗯，简历是正确的，除了一些小拼写错误"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 63.2,
+      "endTime": 64.76,
+      "german": "so schon in Ordnung.",
+      "chinese": "没关系。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 64.8,
+      "endTime": 67.76,
+      "german": "Ich würd vorschlagen, wir schauen uns mal dein Motivationsschreiben an.",
+      "chinese": "我建议我们看一下您的动机信。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 67.84,
+      "endTime": 70.2,
+      "german": "– Na los, fangen wir an.",
+      "chinese": "– 来吧，让我们开始吧。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 73.36,
+      "endTime": 76.8,
+      "german": "– Also hier können wir auf jeden Fall noch ’n paar Formulierungen ändern.",
+      "chinese": "– 所以我们绝对可以在这里再改变一些措辞。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 79.12,
+      "endTime": 81.6,
+      "german": "Dein Motivationsschreiben muss überzeugender sein.",
+      "chinese": "你的动机信必须更有说服力。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 81.64,
+      "endTime": 83.2,
+      "german": "Mach es persönlich.",
+      "chinese": "让它个性化。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 83.56,
+      "endTime": 86.96,
+      "german": "Warum willst du auf diese Schule und warum bist du der Richtige dafür?",
+      "chinese": "您为什么想去这所学校以及为什么您是该学校的合适人选？"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 87.0,
+      "endTime": 89.4,
+      "german": "Du interessierst dich doch für das Studium, oder?",
+      "chinese": "你有兴趣学习，对吗？"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 89.48,
+      "endTime": 90.36,
+      "german": "– Klar!",
+      "chinese": "- 当然！"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 91.8,
+      "endTime": 93.6,
+      "german": "Danke, Pepe. Bis morgen.",
+      "chinese": "谢谢，佩佩。早上见。"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 93.8,
+      "endTime": 95.52,
+      "german": "– Gern, bis später.",
+      "chinese": "– 不客气，稍后见。"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 101.76,
+      "endTime": 103.16,
+      "german": "Da ist noch was.",
+      "chinese": "还有别的事。"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 105.24,
+      "endTime": 108.36,
+      "german": "Hier: die Struktur deiner Website.",
+      "chinese": "这里：您网站的结构。"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 108.4,
+      "endTime": 110.4,
+      "german": "Ich hab ’n paar kurze Texte geschrieben und …",
+      "chinese": "我写了几篇短文，然后..."
+    },
+    {
+      "id": "c34",
+      "index": 33,
+      "startTime": 110.44,
+      "endTime": 113.92,
+      "german": "Ist nur ’n erster Entwurf, aber ... schau einfach mal rein.",
+      "chinese": "这只是初稿，但是……看看吧。"
+    },
+    {
+      "id": "c35",
+      "index": 34,
+      "startTime": 113.96,
+      "endTime": 118.92,
+      "german": "– Werd ich machen. Danke.",
+      "chinese": "- 我会做。谢谢。"
+    },
+    {
+      "id": "c36",
+      "index": 35,
+      "startTime": 119.48,
+      "endTime": 120.76,
+      "german": "– Bis später, Yara.",
+      "chinese": "– 稍后见，雅拉。"
+    },
+    {
+      "id": "c37",
+      "index": 36,
+      "startTime": 120.8,
+      "endTime": 122.6,
+      "german": "– Bis dann.",
+      "chinese": "- 到时候见。"
+    }
+  ]
+}

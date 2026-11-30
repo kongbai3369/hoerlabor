@@ -1,0 +1,97 @@
+{
+  "id": "nw-a1-02-40324275",
+  "dwId": 40324275,
+  "level": "A1",
+  "episodeNumber": 2,
+  "title": "Kein Problem!",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 37.76,
+      "endTime": 39.04,
+      "german": "– Hallo!",
+      "chinese": "- 你好！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 44.32,
+      "endTime": 45.28,
+      "german": "Mist!",
+      "chinese": "糟糕！"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 47.44,
+      "endTime": 49.08,
+      "german": "– Ja, ich bin gut angekommen.",
+      "chinese": "– 是的，我安全到达了。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 49.12,
+      "endTime": 52.76,
+      "german": "Du kannst mir die Unterlagen für das Meeting im Hotel hinterlegen.",
+      "chinese": "您可以把酒店会议的文件留给我。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 58.96,
+      "endTime": 60.92,
+      "german": "– Cool! Noch mal!",
+      "chinese": "- 凉爽的！再次！"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 67.44,
+      "endTime": 69.72,
+      "german": "– Ins Zentrum bitte. Zum Königshof.",
+      "chinese": "– 请到中心。至朝廷。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 69.8,
+      "endTime": 72.4,
+      "german": "– Ins Zentrum. Zum Königshof.",
+      "chinese": "– 到中心。至朝廷。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 72.72,
+      "endTime": 75.36,
+      "german": "Ins Restaurant Königshof oder zum Hotel Königshof?",
+      "chinese": "前往 Königshof 餐厅或 Königshof 酒店？"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 75.44,
+      "endTime": 76.56,
+      "german": "– Hotel Königshof.",
+      "chinese": "– 国王霍夫酒店。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 76.68,
+      "endTime": 78.24,
+      "german": "– Okay, kein Problem.",
+      "chinese": "– 好的，没问题。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 84.2,
+      "endTime": 86.28,
+      "german": "– Hey, stopp!",
+      "chinese": "– 嘿，停下来！"
+    }
+  ]
+}

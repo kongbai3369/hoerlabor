@@ -1,0 +1,153 @@
+{
+  "id": "nw-b1-75-38574989",
+  "dwId": 38574989,
+  "level": "B1",
+  "episodeNumber": 75,
+  "title": "Zukunftspläne",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 14.08,
+      "endTime": 17.32,
+      "german": "– Ich habe den Wettbewerb der jungen Architekten gewonnen!",
+      "chinese": "– 我赢得了青年建筑师竞赛！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 17.72,
+      "endTime": 20.76,
+      "german": "– Selma, ich bin sehr stolz auf dich.",
+      "chinese": "– 塞尔玛，我为你感到骄傲。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 20.8,
+      "endTime": 23.68,
+      "german": "Du hast dich gegen den Favoriten durchgesetzt.",
+      "chinese": "你战胜了最爱的人。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 24.12,
+      "endTime": 26.0,
+      "german": "Ich hab mit deinem Chef gesprochen.",
+      "chinese": "我和你的老板谈过。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 26.04,
+      "endTime": 27.48,
+      "german": "– Du hast mit meinem Chef gesprochen?",
+      "chinese": "– 你和我的老板谈过了？"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 27.52,
+      "endTime": 31.4,
+      "german": "– Ja, diesem Herrn mit der tiefen Stimme.",
+      "chinese": "——是的，就是那位声音低沉的绅士。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 31.84,
+      "endTime": 34.88,
+      "german": "Er meinte, der Zulassungsbescheid für die Universität",
+      "chinese": "他指的是大学录取通知书"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 34.96,
+      "endTime": 38.2,
+      "german": "wäre mit diesem Preis kein Problem.",
+      "chinese": "这个价格不会有问题。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 40.2,
+      "endTime": 42.48,
+      "german": "Du kannst hier studieren, Selma.",
+      "chinese": "你可以在这里学习，塞尔玛。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 42.6,
+      "endTime": 46.8,
+      "german": "Und ich werde einen Kredit bekommen und meine eigene Praxis eröffnen.",
+      "chinese": "我将获得贷款并开设自己的诊所。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 46.84,
+      "endTime": 48.28,
+      "german": "– Du bekommst einen Kredit?",
+      "chinese": "– 你有贷款吗？"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 48.32,
+      "endTime": 51.2,
+      "german": "– Ja. Pepe bürgt für mich.",
+      "chinese": "- 是的。佩佩为我担保。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 54.56,
+      "endTime": 58.2,
+      "german": "– Ach, plötzlich ist die Familie González keine Schande mehr!",
+      "chinese": "– 哦，冈萨雷斯家族突然不再是耻辱了！"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 58.24,
+      "endTime": 60.48,
+      "german": "– Wir bauen uns etwas hier auf!",
+      "chinese": "– 我们正在这里建造一些东西！"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 60.92,
+      "endTime": 63.2,
+      "german": "Unser Leben geht weiter, Schatz.",
+      "chinese": "我们的生活还要继续，亲爱的。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 63.24,
+      "endTime": 66.44,
+      "german": "Und es wird besser als jemals zuvor!",
+      "chinese": "而且会比以往更好！"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 66.84,
+      "endTime": 68.36,
+      "german": "– Ja, was immer ihr sagt.",
+      "chinese": "– 是的，无论你说什么。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 68.4,
+      "endTime": 72.6,
+      "german": "– Selma, ich muss dir noch etwas sagen.",
+      "chinese": "– 塞尔玛，我必须告诉你一些别的事情。"
+    }
+  ]
+}

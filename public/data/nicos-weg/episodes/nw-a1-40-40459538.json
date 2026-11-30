@@ -1,0 +1,121 @@
+{
+  "id": "nw-a1-40-40459538",
+  "dwId": 40459538,
+  "level": "A1",
+  "episodeNumber": 40,
+  "title": "Traumberufe",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 35.52,
+      "endTime": 37.08,
+      "german": "– Du bist so still.",
+      "chinese": "– 你很安静。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 47.64,
+      "endTime": 49.16,
+      "german": "Was ist denn?",
+      "chinese": "它是什么？"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 50.36,
+      "endTime": 53.16,
+      "german": "– Ich will nicht mehr studieren. Nie wieder.",
+      "chinese": "– 我不想再学习了。再也不会了。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 53.64,
+      "endTime": 55.2,
+      "german": "Ich hasse es.",
+      "chinese": "我恨它。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 56.4,
+      "endTime": 57.56,
+      "german": "– Aber?",
+      "chinese": "- 但？"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 59.16,
+      "endTime": 60.88,
+      "german": "– Aber meine Eltern wollen das.",
+      "chinese": "– 但我父母想要那样。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 61.36,
+      "endTime": 63.4,
+      "german": "Mein Vater sagt immer, ich muss studieren.",
+      "chinese": "我父亲总是说我必须学习。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 63.88,
+      "endTime": 65.72,
+      "german": "– Bist du deshalb in Deutschland?",
+      "chinese": "– 这就是你来德国的原因吗？"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 68.0,
+      "endTime": 69.76,
+      "german": "– Ich will weg von zu Hause.",
+      "chinese": "– 我想离开家。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 70.36,
+      "endTime": 72.0,
+      "german": "Weit weg!",
+      "chinese": "离这很远！"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 72.72,
+      "endTime": 74.64,
+      "german": "– Und was willst du hier machen?",
+      "chinese": "– 你想在这里做什么？"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 83.16,
+      "endTime": 84.48,
+      "german": "– Und?",
+      "chinese": "- 和？"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 85.56,
+      "endTime": 86.44,
+      "german": "– Ich hab den Job!",
+      "chinese": "– 我有工作！"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 86.48,
+      "endTime": 87.76,
+      "german": "– Ja!",
+      "chinese": "- 是的！"
+    }
+  ]
+}

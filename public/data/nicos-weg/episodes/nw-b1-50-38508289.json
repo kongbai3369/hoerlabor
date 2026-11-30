@@ -1,0 +1,145 @@
+{
+  "id": "nw-b1-50-38508289",
+  "dwId": 38508289,
+  "level": "B1",
+  "episodeNumber": 50,
+  "title": "In der Redaktion",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 7.08,
+      "endTime": 10.28,
+      "german": "– Zuerst wird eine Idee für einen Artikel vorgeschlagen",
+      "chinese": "– 首先提出一篇文章的想法"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 10.32,
+      "endTime": 13.08,
+      "german": "und dann mit der Redaktionsleitung besprochen.",
+      "chinese": "然后与编委会讨论。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 13.12,
+      "endTime": 17.6,
+      "german": "Hey, Harry, den letzten Schnaps gestern gut verkraftet?",
+      "chinese": "嘿，哈利，昨天最后一杯杜松子酒你喝得还好吗？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 19.92,
+      "endTime": 24.12,
+      "german": "Erst dann beginnen die Reporter zu recherchieren und Interviews zu machen.",
+      "chinese": "这时记者们才开始进行调查和采访。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 24.16,
+      "endTime": 28.48,
+      "german": "Dann werden die Artikel geschrieben. Danach wird lektoriert.",
+      "chinese": "然后文章就写好了。之后进行校对。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 28.52,
+      "endTime": 33.88,
+      "german": "Zum Schluss werden dann alle Artikel zusammengefasst von den Grafikern.",
+      "chinese": "最后由平面设计师对所有文章进行总结。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 33.92,
+      "endTime": 37.04,
+      "german": "Und dann erst geht das Ganze in den Druck.",
+      "chinese": "只有这样，整个事情才会被印刷出来。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 37.08,
+      "endTime": 40.68,
+      "german": "– Wow, das klingt nach viel Arbeit.",
+      "chinese": "– 哇，听起来工作量很大。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 40.72,
+      "endTime": 45.04,
+      "german": "– Natürlich. Wir sind alle Profis. Und wir wollen’s auch gar nicht anders.",
+      "chinese": "- 当然。我们都是专业人士。我们不希望有任何其他方式。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 45.08,
+      "endTime": 49.92,
+      "german": "Das hier ist die Lokalredaktion – das Herz der Zeitung.",
+      "chinese": "这是当地的编辑部——报纸的核心。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 50.2,
+      "endTime": 52.32,
+      "german": "– Ich möchte mich noch einmal sehr bedanken,",
+      "chinese": "– 我想再次非常感谢你，"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 52.36,
+      "endTime": 55.12,
+      "german": "dass die Anzeige kostenlos abgedruckt wird.",
+      "chinese": "该广告将免费印刷。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 55.16,
+      "endTime": 58.48,
+      "german": "– Gar kein Problem. Dafür ist man Chef, nicht wahr?",
+      "chinese": "– 完全没问题。这就是你当老板的目的，不是吗？"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 58.52,
+      "endTime": 62.52,
+      "german": "Da kann man hin und wieder auch mal jemandem einen Gefallen tun.",
+      "chinese": "你可以时不时地帮别人一个忙。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 62.88,
+      "endTime": 64.88,
+      "german": "– Ich weiß das wirklich sehr zu schätzen.",
+      "chinese": "– 我真的很感激。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 64.92,
+      "endTime": 68.32,
+      "german": "– Wir können ja mal ’n Kaffee trinken gehen, wenn Sie wollen.",
+      "chinese": "– 如果你愿意的话我们可以去喝杯咖啡。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 68.8,
+      "endTime": 75.16,
+      "german": "Ich zahl auch! Also, klar. Ich mein, das ist ja etwas Gutes. Nicht wahr?",
+      "chinese": "我也来付钱！所以，当然。我的意思是，这是一件好事。不是真的吗？"
+    }
+  ]
+}

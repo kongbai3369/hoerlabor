@@ -1,0 +1,145 @@
+{
+  "id": "nw-a1-32-40418546",
+  "dwId": 40418546,
+  "level": "A1",
+  "episodeNumber": 32,
+  "title": "Emmas Wochenende",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 13.32,
+      "endTime": 16.12,
+      "german": "– Was machen wir am Wochenende, Tante Lisa?",
+      "chinese": "– 丽莎阿姨，我们周末做什么？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 16.16,
+      "endTime": 17.8,
+      "german": "Wir schlafen doch erst lang aus,",
+      "chinese": "我们先睡个懒觉吧"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 17.84,
+      "endTime": 20.8,
+      "german": "dann mache ich das Frühstück und dann gehen wir ins Kino?",
+      "chinese": "那我做早餐然后我们去电影院？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 20.84,
+      "endTime": 21.8,
+      "german": "– Vielleicht.",
+      "chinese": "- 也许。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 23.68,
+      "endTime": 26.04,
+      "german": "– Und dann mache ich noch meine Hausaufgaben.",
+      "chinese": "– 然后我做作业。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 30.2,
+      "endTime": 32.0,
+      "german": "– Ähem.",
+      "chinese": "——咳咳。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 33.64,
+      "endTime": 38.04,
+      "german": "Aufwachen, aufwachen, aufwachen!",
+      "chinese": "醒醒，醒醒，醒醒！"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 39.76,
+      "endTime": 42.32,
+      "german": "– „Emma frühstückt Müsli!“",
+      "chinese": "– “艾玛早餐吃麦片！”"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 42.36,
+      "endTime": 44.6,
+      "german": "– Pf. Müsli!",
+      "chinese": "– Pf。麦片！"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 46.56,
+      "endTime": 50.24,
+      "german": "– Emma, machst du jetzt bitte die Hausaufgaben?",
+      "chinese": "– 艾玛，你现在可以做作业吗？"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 50.28,
+      "endTime": 52.76,
+      "german": "– Keine Lust. Es sind Ferien!",
+      "chinese": "- 没有欲望。放假了！"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 54.76,
+      "endTime": 56.64,
+      "german": "Sehen wir fern?",
+      "chinese": "我们在看电视吗？"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 57.48,
+      "endTime": 58.68,
+      "german": "– Nein.",
+      "chinese": "- 不。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 59.6,
+      "endTime": 64.68,
+      "german": "Zuerst machen wir die Hausaufgaben, dann räumen wir auf und dann sehen wir fern.",
+      "chinese": "我们首先做作业，然后打扫卫生，然后看电视。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 72.8,
+      "endTime": 75.16,
+      "german": "– So, ich hab Lust auf Eis!",
+      "chinese": "– 嗯，我感觉像冰淇淋！"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 82.8,
+      "endTime": 85.96,
+      "german": "Oh, mir ist schlecht!",
+      "chinese": "哦，我感觉不舒服！"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 88.64,
+      "endTime": 89.76,
+      "german": "– Was ist das?",
+      "chinese": "- 那是什么？"
+    }
+  ]
+}

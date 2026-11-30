@@ -1,0 +1,177 @@
+{
+  "id": "nw-a1-62-40490319",
+  "dwId": 40490319,
+  "level": "A1",
+  "episodeNumber": 62,
+  "title": "Meine Eltern",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 7.08,
+      "endTime": 9.84,
+      "german": "– Wie lange haben Sie Frau González nicht mehr gesehen?",
+      "chinese": "– 您有多久没见到冈萨雷斯女士了？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 11.04,
+      "endTime": 13.88,
+      "german": "– Ungefähr zwei Wochen.",
+      "chinese": "– 大约两周。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 14.76,
+      "endTime": 16.12,
+      "german": "– Und …",
+      "chinese": "- 和 …"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 19.32,
+      "endTime": 21.8,
+      "german": "hat sie denn nicht gesagt, wohin sie geht?",
+      "chinese": "她没说要去哪里吗？"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 21.84,
+      "endTime": 23.68,
+      "german": "Wissen Sie nicht, ob sie verreisen wollte?",
+      "chinese": "不知道她是否想去旅游？"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 23.72,
+      "endTime": 26.12,
+      "german": "– Nein, sie hat uns nichts gesagt.",
+      "chinese": "– 不，她什么也没告诉我们。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 27.28,
+      "endTime": 29.72,
+      "german": "– Warum haben Sie die Polizei nicht früher informiert?",
+      "chinese": "– 你为什么不早点通知警方？"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 29.88,
+      "endTime": 32.44,
+      "german": "– Na ja. Jeder kann mal zwei Wochen weg sein, oder?",
+      "chinese": "- 那好吧。每个人都可以离开两周，对吗？"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 33.16,
+      "endTime": 35.52,
+      "german": "– Haben Sie ihre Handynummer? Haben Sie sie angerufen?",
+      "chinese": "– 你有她的手机号码吗？你给她打电话了吗？"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 35.6,
+      "endTime": 37.68,
+      "german": "– Ja, aber ich erreiche sie nicht.",
+      "chinese": "– 是的，但我联系不到她。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 47.04,
+      "endTime": 48.72,
+      "german": "Das sind meine Eltern.",
+      "chinese": "这是我的父母。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 50.44,
+      "endTime": 52.32,
+      "german": "– Was machen denn Ihre Eltern?",
+      "chinese": "– 你的父母在做什么？"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 52.8,
+      "endTime": 55.04,
+      "german": "– Mein Vater ist Anwalt und meine Mutter Ingenieurin.",
+      "chinese": "– 我的父亲是一名律师，我的母亲是一名工程师。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 55.12,
+      "endTime": 59.68,
+      "german": "– Glauben Sie, dass Ihre Tante in Spanien ist und Ihre Eltern besucht?",
+      "chinese": "– 你认为你的阿姨正在西班牙探望你的父母吗？"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 59.72,
+      "endTime": 61.76,
+      "german": "Können Sie Ihre Eltern anrufen und fragen?",
+      "chinese": "可以打电话给你父母问问吗？"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 61.8,
+      "endTime": 63.4,
+      "german": "– Sie ist sicher nicht dort.",
+      "chinese": "– 她肯定不在那儿。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 63.88,
+      "endTime": 65.72,
+      "german": "Der Kontakt ist nicht sehr gut.",
+      "chinese": "联系不是很好。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 67.88,
+      "endTime": 70.36,
+      "german": "– Wo in Spanien wohnen Ihre Eltern?",
+      "chinese": "– 你的父母住在西班牙哪里？"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 71.32,
+      "endTime": 73.04,
+      "german": "– Meine Eltern wohnen in Sevilla.",
+      "chinese": "– 我的父母住在塞维利亚。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 73.84,
+      "endTime": 77.16,
+      "german": "– Hm. Na dann schauen Sie mal hier.",
+      "chinese": "– 嗯。那就看看这里吧。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 78.52,
+      "endTime": 80.52,
+      "german": "– Was macht Yara in der Schweiz?",
+      "chinese": "– Yara 在瑞士做什么？"
+    }
+  ]
+}

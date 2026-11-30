@@ -1,0 +1,145 @@
+{
+  "id": "nw-a1-44-40463291",
+  "dwId": 40463291,
+  "level": "A1",
+  "episodeNumber": 44,
+  "title": "Im Büro",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 11.76,
+      "endTime": 13.28,
+      "german": "– Hast du schon im Schrank geschaut?",
+      "chinese": "– 你已经看过衣柜了吗？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 13.32,
+      "endTime": 14.44,
+      "german": "– Ja.",
+      "chinese": "- 是的。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 14.64,
+      "endTime": 19.0,
+      "german": "– Vielleicht unter der Tastatur oder hinter dem Drucker?",
+      "chinese": "– 也许在键盘下面或打印机后面？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 24.04,
+      "endTime": 25.4,
+      "german": "– Nichts!",
+      "chinese": "- 没有什么！"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 26.24,
+      "endTime": 29.72,
+      "german": "– Hier im Regal sehe ich auch nichts.",
+      "chinese": "– 我在架子上也没有看到任何东西。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 29.84,
+      "endTime": 31.76,
+      "german": "– Dann ist es wohl nicht da.",
+      "chinese": "– 那么它可能不存在。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 31.8,
+      "endTime": 34.04,
+      "german": "– Doch, es muss da sein, ganz sicher.",
+      "chinese": "– 是的，它肯定在那里。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 34.12,
+      "endTime": 36.0,
+      "german": "Einen Moment bitte!",
+      "chinese": "请稍等一下！"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 50.6,
+      "endTime": 52.4,
+      "german": "Ich habe es gefunden!",
+      "chinese": "我找到了！"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 54.2,
+      "endTime": 56.24,
+      "german": "– Das ist der Fahrradladen!",
+      "chinese": "– 这是自行车店！"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 59.44,
+      "endTime": 62.32,
+      "german": "– Ja, stimmt. Aber vorübergehend geschlossen …",
+      "chinese": "- 是的，没错。但暂时关闭..."
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 62.36,
+      "endTime": 63.6,
+      "german": "– Geschlossen?",
+      "chinese": "- 关门了？"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 63.92,
+      "endTime": 66.48,
+      "german": "– Ja, zu. Geschlossen. Yara ist nicht da.",
+      "chinese": "– 是的，也是。关闭。雅拉不在。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 68.04,
+      "endTime": 69.76,
+      "german": "– Aber das kann nicht sein. Wo ist Yara?",
+      "chinese": "——但事实并非如此。雅拉在哪里？"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 71.88,
+      "endTime": 73.24,
+      "german": "– Endlich!",
+      "chinese": "- 最后！"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 73.28,
+      "endTime": 74.96,
+      "german": "– Und die Quittung bitte.",
+      "chinese": "– 请提供收据。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 77.08,
+      "endTime": 78.96,
+      "german": "– Schönen Tag noch.",
+      "chinese": "- 祝你今天过得愉快。"
+    }
+  ]
+}

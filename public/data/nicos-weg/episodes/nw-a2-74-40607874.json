@@ -1,0 +1,201 @@
+{
+  "id": "nw-a2-74-40607874",
+  "dwId": 40607874,
+  "level": "A2",
+  "episodeNumber": 74,
+  "title": "Das funktioniert so!",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 6.8,
+      "endTime": 9.96,
+      "german": "– Tja, und zum Schluss müssen die Leute nur noch bestellen.",
+      "chinese": "– 好吧，最后人们只需要点菜即可。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 10.2,
+      "endTime": 14.44,
+      "german": "– Also kurz gesagt: Zuerst entwickelt deine Firma eine App für unser Angebot.",
+      "chinese": "– 简而言之：首先，贵公司为我们的产品开发一个应用程序。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 14.48,
+      "endTime": 17.52,
+      "german": "– Richtig. Und wir werden einen Flyer und eine Website erstellen.",
+      "chinese": "- 正确的。我们将创建一个传单和一个网站。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 17.56,
+      "endTime": 21.32,
+      "german": "Aber ... ja, die Gerichte werden von den Kunden bestimmt über die App bestellt.",
+      "chinese": "但是......是的，顾客肯定是通过应用程序点菜的。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 21.36,
+      "endTime": 23.2,
+      "german": "– Okay. Die Leute bestellen über die App",
+      "chinese": "- 好的。人们通过应用程序订购"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 23.24,
+      "endTime": 26.16,
+      "german": "und dann wird es mit Yaras Fahrrädern ausgeliefert.",
+      "chinese": "然后它将与雅苒的自行车一起交付。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 26.2,
+      "endTime": 27.6,
+      "german": "– Im Prinzip ist das richtig.",
+      "chinese": "– 原则上这是正确的。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 27.72,
+      "endTime": 28.72,
+      "german": "– Aber das Besondere ist:",
+      "chinese": "– 但特别的是："
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 28.76,
+      "endTime": 31.24,
+      "german": "Die Leute können wählen, ob sie eine fertige Mahlzeit bestellen wollen",
+      "chinese": "人们可以选择点现成餐食"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 31.28,
+      "endTime": 32.6,
+      "german": "oder nur die Zutaten.",
+      "chinese": "或者只是成分。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 32.64,
+      "endTime": 34.84,
+      "german": "– Meinst du wirklich, dass das Angebot angenommen wird?",
+      "chinese": "– 你真的认为这个提议会被接受吗？"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 34.88,
+      "endTime": 36.0,
+      "german": "– Na klar.",
+      "chinese": "- 当然，当然。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 36.12,
+      "endTime": 40.0,
+      "german": "Außerdem wird in der App gezeigt, welche Gerichte es für Vegetarier oder Veganer gibt",
+      "chinese": "该应用程序还显示哪些菜肴适合素食者或严格素食者"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 40.04,
+      "endTime": 43.52,
+      "german": "oder Menschen mit Laktoseintoleranz. Darauf wird dann auch geachtet.",
+      "chinese": "或患有乳糖不耐症的人。这也会被考虑在内。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 44.04,
+      "endTime": 45.6,
+      "german": "– Das hab ich so wirklich noch nicht gesehen.",
+      "chinese": "– 我以前真的没见过。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 47.0,
+      "endTime": 51.28,
+      "german": "– Ja, das ist super. Aber ... wozu brauchen wir einen Investor?",
+      "chinese": "– 是的，那太好了。但是...为什么我们需要投资者？"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 51.4,
+      "endTime": 52.92,
+      "german": "Ich mein, so teuer ist das Ganze doch gar nicht.",
+      "chinese": "我的意思是，它并没有那么贵。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 52.96,
+      "endTime": 56.16,
+      "german": "– Wenn das Konzept funktioniert, könnten andere Restaurants einsteigen.",
+      "chinese": "– 如果这个概念有效，其他餐厅可以加入。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 56.2,
+      "endTime": 57.36,
+      "german": "So könnten wir in der ganzen Stadt",
+      "chinese": "这样我们就可以走遍整个城市"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 57.4,
+      "endTime": 60.28,
+      "german": "und irgendwann vielleicht im ganzen Land liefern.",
+      "chinese": "也许最终会交付到全国各地。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 64.92,
+      "endTime": 66.12,
+      "german": "– Ich weiß nicht …",
+      "chinese": "- 我不知道 …"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 66.64,
+      "endTime": 69.56,
+      "german": "– Tarek, komm schon. Das ist unsere Chance!",
+      "chinese": "– 塔里克，来吧。这是我们的机会！"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 70.64,
+      "endTime": 73.56,
+      "german": "– Dieser Investor, wann können wir den treffen?",
+      "chinese": "——这位投资人，我们什么时候可以见到他？"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 74.24,
+      "endTime": 76.44,
+      "german": "– Wenn du willst und Zeit hast, sofort.",
+      "chinese": "– 如果您愿意并且有时间，请立即。"
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "id": "nw-b1-13-38470438",
+  "dwId": 38470438,
+  "level": "B1",
+  "episodeNumber": 13,
+  "title": "Alltagsprobleme",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 8.08,
+      "endTime": 8.64,
+      "german": "– Zum Wohl!",
+      "chinese": "- 为了利益！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 8.68,
+      "endTime": 9.56,
+      "german": "– Danke!",
+      "chinese": "- 谢谢！"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 9.6,
+      "endTime": 10.8,
+      "german": "– Wir haben so schon viel zu tun.",
+      "chinese": "– 我们已经有很多事情要做。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 10.88,
+      "endTime": 12.28,
+      "german": "Es war ganz sicher die richtige Entscheidung,",
+      "chinese": "这绝对是正确的决定"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 12.36,
+      "endTime": 13.52,
+      "german": "den Betrieb nicht zu vergrößern.",
+      "chinese": "不是为了扩大业务。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 13.56,
+      "endTime": 14.72,
+      "german": "– Das denk ich auch.",
+      "chinese": "——我也这么认为。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 14.76,
+      "endTime": 18.68,
+      "german": "Aber wir könnten unser Restaurant trotzdem ein bisschen ... verändern.",
+      "chinese": "但我们仍然可以稍微改变我们的餐厅。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 19.28,
+      "endTime": 20.84,
+      "german": "– Denkst du an was Bestimmtes?",
+      "chinese": "– 你在想一些具体的事情吗？"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 20.88,
+      "endTime": 21.44,
+      "german": "– Na ja.",
+      "chinese": "- 那好吧。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 21.56,
+      "endTime": 23.8,
+      "german": "Ich finde die Idee mit dem Lieferservice immer noch total gut,",
+      "chinese": "我还是觉得送货服务的想法确实不错，"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 23.84,
+      "endTime": 25.52,
+      "german": "aber wir sollten nicht an Privatpersonen liefern,",
+      "chinese": "但我们不应该向私人交付，"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 25.56,
+      "endTime": 27.48,
+      "german": "sondern an Institutionen.",
+      "chinese": "但对于机构。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 27.52,
+      "endTime": 31.88,
+      "german": "Zum Beispiel an die Tafel, Kindergärten, Altenheime …",
+      "chinese": "比如黑板上、幼儿园、老人家……"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 31.96,
+      "endTime": 35.96,
+      "german": "– Du meinst einen kostenlosen Service mit Zutaten, die übrig bleiben?",
+      "chinese": "– 你是说免费提供剩余食材的服务吗？"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 36.32,
+      "endTime": 37.24,
+      "german": "Die Idee ist nicht schlecht.",
+      "chinese": "这个主意还不错。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 37.28,
+      "endTime": 38.32,
+      "german": "– Denk drüber nach!",
+      "chinese": "– 想想看！"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 38.4,
+      "endTime": 39.84,
+      "german": "Mahlzeit!",
+      "chinese": "吃一顿好饭吧！"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 39.92,
+      "endTime": 41.52,
+      "german": "Was darf’s denn sein?",
+      "chinese": "那么会是什么呢？"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 41.56,
+      "endTime": 43.56,
+      "german": "– Einen griechischen Salat bitte",
+      "chinese": "– 请来一份希腊沙拉"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 43.6,
+      "endTime": 45.16,
+      "german": "und ein Wasser.",
+      "chinese": "和水。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 45.6,
+      "endTime": 48.04,
+      "german": "– Sie können wohl keine Pommes mehr sehen, was?",
+      "chinese": "– 你再也看不到薯条了，是吗？"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 48.64,
+      "endTime": 52.32,
+      "german": "– Vor allen Dingen kann ich sie bald nicht mehr riechen.",
+      "chinese": "– 最重要的是，我很快就再也闻不到它们的味道了。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 52.88,
+      "endTime": 54.64,
+      "german": "Dieser …",
+      "chinese": "这 …"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 54.92,
+      "endTime": 56.8,
+      "german": "Geruch nach Fett …",
+      "chinese": "闻起来有一股脂肪味..."
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 56.84,
+      "endTime": 59.12,
+      "german": "ist ziemlich eklig.",
+      "chinese": "非常恶心。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 59.84,
+      "endTime": 63.04,
+      "german": "Aber ich möchte mich auch nicht beklagen.",
+      "chinese": "但我也不想抱怨。"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 63.08,
+      "endTime": 64.76,
+      "german": "– Ach bei uns dürfen Sie das.",
+      "chinese": "– 哦，你可以和我们一起做。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 66.2,
+      "endTime": 68.72,
+      "german": "– Ich hoffe, dass ich bald wieder als Arzt arbeiten kann.",
+      "chinese": "– 我希望我很快就能再次成为一名医生。"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 68.76,
+      "endTime": 69.68,
+      "german": "– Sie sind Arzt?",
+      "chinese": "– 你是医生吗？"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 69.72,
+      "endTime": 73.6,
+      "german": "– Ja, in Syrien war ich Arzt.",
+      "chinese": "– 是的，我是叙利亚的一名医生。"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 73.64,
+      "endTime": 75.16,
+      "german": "Ich bin Urologe.",
+      "chinese": "我是一名泌尿科医生。"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 75.2,
+      "endTime": 78.08,
+      "german": "Aber hier hab ich noch Probleme mit der Sprache.",
+      "chinese": "但在这里我的语言仍然有问题。"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 78.6,
+      "endTime": 81.84,
+      "german": "Meine Tochter spricht schon viel besser.",
+      "chinese": "我女儿说话好多了。"
+    },
+    {
+      "id": "c34",
+      "index": 33,
+      "startTime": 81.88,
+      "endTime": 84.48,
+      "german": "– Na, da sind Sie bestimmt besonders stolz auf sie.",
+      "chinese": "– 嗯，你可能特别为她感到骄傲。"
+    },
+    {
+      "id": "c35",
+      "index": 34,
+      "startTime": 84.68,
+      "endTime": 86.4,
+      "german": "– Ja und nein.",
+      "chinese": "– 是和不是。"
+    },
+    {
+      "id": "c36",
+      "index": 35,
+      "startTime": 87.4,
+      "endTime": 89.08,
+      "german": "Sie macht mir große Sorgen.",
+      "chinese": "她非常担心我。"
+    },
+    {
+      "id": "c37",
+      "index": 36,
+      "startTime": 89.2,
+      "endTime": 90.64,
+      "german": "– Das tun Töchter.",
+      "chinese": "– 这就是女儿们所做的。"
+    },
+    {
+      "id": "c38",
+      "index": 37,
+      "startTime": 90.68,
+      "endTime": 92.56,
+      "german": "– Söhne aber auch!",
+      "chinese": "– 但儿子们也一样！"
+    }
+  ]
+}

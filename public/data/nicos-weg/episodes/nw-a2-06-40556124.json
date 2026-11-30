@@ -1,0 +1,209 @@
+{
+  "id": "nw-a2-06-40556124",
+  "dwId": 40556124,
+  "level": "A2",
+  "episodeNumber": 6,
+  "title": "Mein Bankkonto",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 8.72,
+      "endTime": 12.08,
+      "german": "– Das ist wirklich nicht schwer. Du gehst zur Bank und nennst deinen Namen:",
+      "chinese": "——其实并不难。你去银行并说出你的名字："
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 12.12,
+      "endTime": 16.32,
+      "german": "Guten Tag, ich heiße Nico González und ich möchte bitte ein Konto eröffnen.",
+      "chinese": "您好，我的名字是 Nico González，我想开设一个账户。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 16.36,
+      "endTime": 17.32,
+      "german": "– Das ist alles?",
+      "chinese": "- 就这样？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 17.36,
+      "endTime": 18.6,
+      "german": "– Nicht ganz.",
+      "chinese": "- 不完全是。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 18.64,
+      "endTime": 20.8,
+      "german": "Die Bank will wissen, woher du kommst.",
+      "chinese": "银行想知道你来自哪里。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 20.84,
+      "endTime": 22.48,
+      "german": "– Ich komm aus Spanien, aus Sevilla.",
+      "chinese": "– 我来自西班牙，来自塞维利亚。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 22.6,
+      "endTime": 24.12,
+      "german": "– Ja. – Ja.",
+      "chinese": "- 是的。 - 是的。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 24.2,
+      "endTime": 26.4,
+      "german": "– Die Antwort kannst du mittlerweile im Schlaf.",
+      "chinese": "– 现在您可以在睡梦中找到答案。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 26.48,
+      "endTime": 31.0,
+      "german": "Dann musst du ein Formular ausfüllen: dein Geburtsdatum, deine Adresse …",
+      "chinese": "然后你必须填写一张表格：你的出生日期，你的地址......"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 31.04,
+      "endTime": 31.88,
+      "german": "Du kennst das ja.",
+      "chinese": "你知道的。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 32.08,
+      "endTime": 33.72,
+      "german": "– Ich schreibe einfach die …",
+      "chinese": "– 我只是写..."
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 34.24,
+      "endTime": 36.28,
+      "german": "– Tarek? Zwei Schnitzel bitte!",
+      "chinese": "——塔里克？请来两块炸肉排！"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 36.76,
+      "endTime": 39.6,
+      "german": "– Ich schreibe einfach die Adresse von Tante Yara, oder?",
+      "chinese": "– 我就写雅拉阿姨的地址吧？"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 39.64,
+      "endTime": 41.16,
+      "german": "– Ja, das ist in Ordnung.",
+      "chinese": "– 是的，没关系。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 43.2,
+      "endTime": 45.84,
+      "german": "Dann fragen sie dich vielleicht, wo du arbeitest.",
+      "chinese": "然后他们可能会问你在哪里工作。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 45.88,
+      "endTime": 49.16,
+      "german": "Die Bank findet es natürlich besser, wenn du ein festes Einkommen hast.",
+      "chinese": "当然，如果你有固定收入，银行会更喜欢你。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 49.6,
+      "endTime": 52.0,
+      "german": "– Kann ich sagen, dass ich noch keinen Job habe?",
+      "chinese": "– 我可以说我还没有工作吗？"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 52.04,
+      "endTime": 53.24,
+      "german": "– Ja, das ist okay.",
+      "chinese": "– 是的，没关系。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 53.36,
+      "endTime": 54.28,
+      "german": "– Gut ...",
+      "chinese": "- 好的 ..."
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 54.36,
+      "endTime": 56.6,
+      "german": "Und dann kann ich ein Konto eröffnen?",
+      "chinese": "然后我可以开户吗？"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 56.64,
+      "endTime": 57.36,
+      "german": "– Ja.",
+      "chinese": "- 是的。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 57.4,
+      "endTime": 60.12,
+      "german": "Und wenn es ein Problem gibt, rufst du mich einfach an. Okay?",
+      "chinese": "如果有问题，请给我打电话。好的？"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 60.2,
+      "endTime": 60.68,
+      "german": "– Okay.",
+      "chinese": "- 好的。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 60.72,
+      "endTime": 61.56,
+      "german": "– Gut.",
+      "chinese": "- 好的。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 64.52,
+      "endTime": 65.6,
+      "german": "– Okay.",
+      "chinese": "- 好的。"
+    }
+  ]
+}

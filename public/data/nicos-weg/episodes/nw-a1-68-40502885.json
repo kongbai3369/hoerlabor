@@ -1,0 +1,113 @@
+{
+  "id": "nw-a1-68-40502885",
+  "dwId": 40502885,
+  "level": "A1",
+  "episodeNumber": 68,
+  "title": "Ist das gesund?",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 11.04,
+      "endTime": 15.0,
+      "german": "– Yanis! Iss nicht so viele Süßigkeiten! Iss lieber mehr Obst!",
+      "chinese": "——雅尼斯！别吃那么多甜食！最好多吃水果！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 15.8,
+      "endTime": 17.16,
+      "german": "– Es ist kein Obst da!",
+      "chinese": "– 没有水果！"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 18.6,
+      "endTime": 20.32,
+      "german": "– Wer sollte Obst kaufen?",
+      "chinese": "– 谁应该买水果？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 21.0,
+      "endTime": 22.08,
+      "german": "– Yanis!",
+      "chinese": "——雅尼斯！"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 22.52,
+      "endTime": 24.08,
+      "german": "– Oh, stimmt.",
+      "chinese": "– 哦，是的。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 24.24,
+      "endTime": 28.2,
+      "german": "Ich wollte Äpfel, Bananen und Birnen kaufen, aber ich habe es vergessen.",
+      "chinese": "我想买苹果、香蕉和梨，但我忘了。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 29.08,
+      "endTime": 32.96,
+      "german": "Aber Fleisch und Gemüse vom Grill sind doch auch gesund.",
+      "chinese": "但烤肉和蔬菜也很健康。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 33.08,
+      "endTime": 35.24,
+      "german": "Und dazu so ein leckerer Kartoffelsalat ...",
+      "chinese": "还有这么美味的土豆沙拉……"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 35.52,
+      "endTime": 37.56,
+      "german": "– Hm, ja. Kartoffelsalat macht auch gar nicht dick.",
+      "chinese": "– 嗯，是的。土豆沙拉根本不会让你发胖。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 38.48,
+      "endTime": 40.28,
+      "german": "– Wir sind doch im Urlaub.",
+      "chinese": "– 我们正在度假。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 41.32,
+      "endTime": 44.32,
+      "german": "– Wir sind nicht im Urlaub. Wir spielen Fußball!",
+      "chinese": "– 我们不是在度假。我们正在踢足球！"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 46.32,
+      "endTime": 48.88,
+      "german": "– Ab morgen essen wir gesund!",
+      "chinese": "– 从明天开始我们要吃得健康！"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 50.92,
+      "endTime": 53.28,
+      "german": "– Au! Ah!",
+      "chinese": "– 噢！呃！"
+    }
+  ]
+}

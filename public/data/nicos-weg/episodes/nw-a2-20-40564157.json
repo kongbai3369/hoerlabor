@@ -1,0 +1,193 @@
+{
+  "id": "nw-a2-20-40564157",
+  "dwId": 40564157,
+  "level": "A2",
+  "episodeNumber": 20,
+  "title": "Der Ticketautomat",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 8.12,
+      "endTime": 12.2,
+      "german": "– ’tschuldigen Sie! Welche Linie hält am Krankenhaus?",
+      "chinese": "- 对不起！哪条线在医院停靠？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 12.76,
+      "endTime": 14.92,
+      "german": "– Die 66, die hält am Krankenhaus.",
+      "chinese": "– 66路，停在医院。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 14.96,
+      "endTime": 15.96,
+      "german": "Sind Sie krank?",
+      "chinese": "你生病了吗？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 16.0,
+      "endTime": 17.96,
+      "german": "Soll ich lieber ein Taxi rufen?",
+      "chinese": "我应该叫出租车吗？"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 18.24,
+      "endTime": 19.48,
+      "german": "– Vielen Dank,",
+      "chinese": "- 谢谢你，"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 19.68,
+      "endTime": 22.36,
+      "german": "aber ich habe dort nur meinen Ausweis vergessen.",
+      "chinese": "但我只是忘记了我的身份证。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 22.48,
+      "endTime": 23.6,
+      "german": "– Ärgerlich!",
+      "chinese": "- 恼人的！"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 23.68,
+      "endTime": 27.44,
+      "german": "– Die 64? Die hält auch am Krankenhaus?",
+      "chinese": "– 64？也停在医院吗？"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 27.52,
+      "endTime": 30.96,
+      "german": "– Die 64 fährt in die andere Richtung, zum Flughafen.",
+      "chinese": "– 64 路往另一个方向行驶，前往机场。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 31.04,
+      "endTime": 32.52,
+      "german": "Das hilft Ihnen nicht weiter.",
+      "chinese": "那对你没有帮助。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 32.6,
+      "endTime": 33.64,
+      "german": "– Okay.",
+      "chinese": "- 好的。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 33.92,
+      "endTime": 38.28,
+      "german": "Und reicht da ein normaler Fahrschein? Wissen Sie das?",
+      "chinese": "普通票就够了吗？你知道吗？"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 39.88,
+      "endTime": 44.36,
+      "german": "– Zum Krankenhaus brauchen Sie ein Ticket für 3,80 Euro.",
+      "chinese": "– 您需要一张去医院的门票，价格为 3.80 欧元。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 44.6,
+      "endTime": 46.36,
+      "german": "Moment, ich helfe Ihnen!",
+      "chinese": "等一下，我来帮你！"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 47.32,
+      "endTime": 50.6,
+      "german": "Ach, es gibt noch eine schnellere Verbindung mit der 16.",
+      "chinese": "哦，16号有更快的连接。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 50.76,
+      "endTime": 53.12,
+      "german": "Die Strecke ist kürzer, aber Sie müssen einmal umsteigen.",
+      "chinese": "路线较短，但必须换乘一次。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 53.16,
+      "endTime": 55.36,
+      "german": "– Wie lange dauert die Fahrt ohne Umsteigen?",
+      "chinese": "– 如果不换乘火车，旅程需要多长时间？"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 55.88,
+      "endTime": 57.36,
+      "german": "– 15 Minuten länger.",
+      "chinese": "– 多了 15 分钟。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 57.52,
+      "endTime": 59.84,
+      "german": "– Dann ohne Umsteigen.",
+      "chinese": "– 然后不换车。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 63.4,
+      "endTime": 64.48,
+      "german": "– Bitte schön.",
+      "chinese": "- 请。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 74.4,
+      "endTime": 75.76,
+      "german": "– Vielen Dank!",
+      "chinese": "- 谢谢你！"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 75.84,
+      "endTime": 77.92,
+      "german": "Ich wünsche Ihnen noch einen schönen Abend.",
+      "chinese": "祝您度过一个美好的夜晚。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 78.28,
+      "endTime": 80.36,
+      "german": "– Bitte schön, Ihnen auch!",
+      "chinese": "– 给你，你也是！"
+    }
+  ]
+}

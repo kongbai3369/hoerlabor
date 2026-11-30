@@ -1,0 +1,281 @@
+{
+  "id": "nw-a2-19-40562923",
+  "dwId": 40562923,
+  "level": "A2",
+  "episodeNumber": 19,
+  "title": "Bahnreisen",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 15.4,
+      "endTime": 16.32,
+      "german": "– Geht’s dir gut, Inge?",
+      "chinese": "– 你还好吗，英格？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 16.36,
+      "endTime": 18.2,
+      "german": "– Mir? Natürlich.",
+      "chinese": "- 我？自然。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 19.0,
+      "endTime": 20.08,
+      "german": "Ach …",
+      "chinese": "哦..."
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 20.92,
+      "endTime": 23.28,
+      "german": "WGs und Reisen …",
+      "chinese": "共享公寓和旅游…"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 24.0,
+      "endTime": 27.96,
+      "german": "Ich sitze den ganzen Tag nur zu Hause oder hier.",
+      "chinese": "我整天坐在家里或这里。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 29.4,
+      "endTime": 33.16,
+      "german": "– Aber warum? Du bist fit, du hast Zeit.",
+      "chinese": "- 但为什么？你身体好，有时间。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 33.28,
+      "endTime": 35.44,
+      "german": "Warum fährst du nicht weg? Mach doch mal ’ne Reise!",
+      "chinese": "你为什么不走开？去旅行吧！"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 35.72,
+      "endTime": 37.88,
+      "german": "– Das ist alles so kompliziert.",
+      "chinese": "– 一切都那么复杂。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 37.92,
+      "endTime": 40.68,
+      "german": "– Ach Quatsch! Tarek? Bringst du mal den Laptop her?",
+      "chinese": "——哦废话！塔里克？你能把笔记本电脑带到这里吗？"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 40.72,
+      "endTime": 42.36,
+      "german": "– Was? Wieso?",
+      "chinese": "- 什么？怎么会？"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 42.56,
+      "endTime": 44.84,
+      "german": "– Weil wir zusammen jetzt einen Ausflug buchen.",
+      "chinese": "– 因为我们现在一起预订旅行。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 44.88,
+      "endTime": 45.52,
+      "german": "– Ja!",
+      "chinese": "- 是的！"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 47.52,
+      "endTime": 52.4,
+      "german": "Halt! Stopp! Moment! Das hört sich gut an! Angebot für Seniorengruppen:",
+      "chinese": "停止！停止！片刻！听起来很好！老年团体优惠："
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 52.44,
+      "endTime": 56.12,
+      "german": "eine Zugfahrt durch das Rheintal nach Bingen am Rhein,",
+      "chinese": "穿过莱茵河谷前往莱茵河畔宾根的火车旅程，"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 56.16,
+      "endTime": 58.4,
+      "german": "mit Mittagessen und Stadtrundgang.",
+      "chinese": "含午餐和城市游览。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 58.48,
+      "endTime": 60.08,
+      "german": "– Wo fährt der Zug ab?",
+      "chinese": "– 火车从哪里出发？"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 60.12,
+      "endTime": 61.68,
+      "german": "– Am Hauptbahnhof in Köln.",
+      "chinese": "– 在科隆火车总站。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 61.72,
+      "endTime": 62.44,
+      "german": "– Und wann?",
+      "chinese": "- 什么时候？"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 62.48,
+      "endTime": 65.6,
+      "german": "– Die Abfahrt ist um 9:45 Uhr von Gleis 7.",
+      "chinese": "– 上午 9:45 从 7 号站台出发。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 65.68,
+      "endTime": 66.84,
+      "german": "– Was kostet das?",
+      "chinese": "- 这要花多少钱？"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 66.88,
+      "endTime": 70.44,
+      "german": "– Hin- und Rückfahrt kosten 50 Euro und du musst nicht umsteigen.",
+      "chinese": "– 往返票价 50 欧元，无需换车。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 70.76,
+      "endTime": 74.76,
+      "german": "Du kommst um Viertel vor zwölf in Bingen am Rhein an",
+      "chinese": "您于十二点一刻抵达莱茵河畔宾根"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 74.96,
+      "endTime": 77.0,
+      "german": "und um halb sieben abends fährst du wieder zurück.",
+      "chinese": "晚上六点半你又开车回来。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 77.04,
+      "endTime": 78.88,
+      "german": "– Mhm, toll!",
+      "chinese": "– 嗯，太棒了！"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 79.24,
+      "endTime": 82.48,
+      "german": "Aber alles an einem Tag? Das ist mir zu anstrengend.",
+      "chinese": "但这一切都在一天之内吗？这对我来说太费劲了。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 82.52,
+      "endTime": 83.32,
+      "german": "– Stimmt.",
+      "chinese": "- 真的。"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 83.68,
+      "endTime": 85.52,
+      "german": "– Du kannst auch in Bingen übernachten.",
+      "chinese": "– 您也可以在宾根过夜。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 85.56,
+      "endTime": 89.84,
+      "german": "Wir finden bestimmt ’n Hotelzimmer für dich. Sollen wir das buchen?",
+      "chinese": "我们一定会为您找到酒店房间。我们应该预订这个吗？"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 91.2,
+      "endTime": 92.16,
+      "german": "– Ja!",
+      "chinese": "- 是的！"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 92.56,
+      "endTime": 93.04,
+      "german": "– Ja!",
+      "chinese": "- 是的！"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 93.12,
+      "endTime": 94.04,
+      "german": "– Okay!",
+      "chinese": "- 好的！"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 95.4,
+      "endTime": 96.48,
+      "german": "Das war’s.",
+      "chinese": "就是这样。"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 96.96,
+      "endTime": 100.44,
+      "german": "Jetzt drucken wir die Verbindung noch aus und suchen auch noch ein Hotelzimmer raus.",
+      "chinese": "现在我们打印出连接并寻找酒店房间。"
+    },
+    {
+      "id": "c34",
+      "index": 33,
+      "startTime": 100.48,
+      "endTime": 106.8,
+      "german": "– Ach, toll! Jungs, ihr seid großartig! Bin schon ganz aufgeregt!",
+      "chinese": "– 哦，太棒了！伙计们，你们太棒了！我真的很兴奋！"
+    }
+  ]
+}

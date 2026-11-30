@@ -1,0 +1,225 @@
+{
+  "id": "nw-b1-73-38575949",
+  "dwId": 38575949,
+  "level": "B1",
+  "episodeNumber": 73,
+  "title": "Neue Heimat",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 7.44,
+      "endTime": 10.56,
+      "german": "– Also, welche Migrationsgründe kennt ihr?",
+      "chinese": "– 那么，您知道移民的原因有哪些吗？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 11.28,
+      "endTime": 14.76,
+      "german": "– Die Menschen verlassen ihr Land, weil sie in ihrem",
+      "chinese": "– 人们离开自己的国家是因为他们在自己的国家"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 14.8,
+      "endTime": 18.96,
+      "german": "eigenen Land keine Perspektive mehr sehen.",
+      "chinese": "在自己的国家看不到任何前景。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 19.04,
+      "endTime": 22.04,
+      "german": "– Stimmt, aber woran kann das liegen?",
+      "chinese": "– 确实如此，但为什么会这样呢？"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 22.68,
+      "endTime": 27.4,
+      "german": "– Sie sind unzufrieden mit ihrer Regierung.",
+      "chinese": "– 他们对政府不满意。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 27.76,
+      "endTime": 31.4,
+      "german": "– Politische Gründe. Manche werden sogar verfolgt.",
+      "chinese": "– 政治原因。有的甚至受到迫害。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 31.44,
+      "endTime": 34.96,
+      "german": "Diese Menschen können in anderen Ländern Asyl beantragen.",
+      "chinese": "这些人可以在其他国家申请庇护。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 36.48,
+      "endTime": 38.56,
+      "german": "Wer kann das alles?",
+      "chinese": "谁能做到这一切？"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 39.16,
+      "endTime": 41.32,
+      "german": "– Menschen, die in Kriegsgebieten leben,",
+      "chinese": "– 生活在战区的人们"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 41.36,
+      "endTime": 44.16,
+      "german": "oder Menschen, die extrem arm sind.",
+      "chinese": "或极度贫困的人。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 44.32,
+      "endTime": 49.16,
+      "german": "– Ja, im Grunde genommen alle Menschen, die um ihr Leben fürchten müssen.",
+      "chinese": "– 是的，基本上所有必须担心自己生命安全的人。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 49.2,
+      "endTime": 52.32,
+      "german": "Sie hoffen auf ein bisschen Frieden in einem anderen Land.",
+      "chinese": "他们希望另一个国家能有一点和平。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 52.64,
+      "endTime": 54.8,
+      "german": "Aber das ist oft nicht so einfach.",
+      "chinese": "但这往往并不那么容易。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 54.84,
+      "endTime": 56.32,
+      "german": "Was gibt es für Probleme?",
+      "chinese": "存在哪些问题？"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 57.0,
+      "endTime": 58.36,
+      "german": "– Bürokratie!",
+      "chinese": "– 官僚主义！"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 59.0,
+      "endTime": 61.84,
+      "german": "– Ja, aber das größte Problem ist wahrscheinlich,",
+      "chinese": "– 是的，但最大的问题可能是"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 61.88,
+      "endTime": 64.12,
+      "german": "dass man die Sprache nicht kann.",
+      "chinese": "你不懂这种语言。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 64.28,
+      "endTime": 66.44,
+      "german": "Und dann folgt der ganze Papierkram:",
+      "chinese": "然后所有的文书工作如下："
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 66.48,
+      "endTime": 70.96,
+      "german": "Asyl beantragen, Visum beantragen, Pass beantragen, Ausweis beantragen.",
+      "chinese": "申请庇护、申请签证、申请护照、申请身份证。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 71.2,
+      "endTime": 73.68,
+      "german": "Und das sind nur ein paar Beispiele.",
+      "chinese": "这些只是几个例子。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 75.08,
+      "endTime": 78.32,
+      "german": "Ihr habt alle einen Migrationshintergrund.",
+      "chinese": "你们都有移民背景。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 79.8,
+      "endTime": 83.24,
+      "german": "Und trotz der ganzen Schwierigkeiten sitzen wir alle hier zusammen",
+      "chinese": "尽管困难重重，我们都在一起"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 83.28,
+      "endTime": 85.88,
+      "german": "und lernen zusammen. Warum?",
+      "chinese": "并一起学习。为什么？"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 87.84,
+      "endTime": 91.24,
+      "german": "– Weil wir zusammen lernen wollen, Probleme zu lösen.",
+      "chinese": "– 因为我们想学习一起解决问题。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 91.96,
+      "endTime": 96.52,
+      "german": "– Weil wir wissen, dass jeder von uns irgendwann mal Hilfe braucht.",
+      "chinese": "– 因为我们知道我们每个人在某些时候都需要帮助。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 97.12,
+      "endTime": 102.16,
+      "german": "– Ein Zuhause zu finden, in dem man sich auch zu Hause fühlt, ist nicht einfach.",
+      "chinese": "– 找到一个让您有宾至如归的感觉的家并不容易。"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 103.36,
+      "endTime": 107.32,
+      "german": "– Aber jeder verdient das, findet ihr nicht?",
+      "chinese": "– 但每个人都应得的，你不觉得吗？"
+    }
+  ]
+}

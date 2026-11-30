@@ -1,0 +1,305 @@
+{
+  "id": "nw-a2-42-40584799",
+  "dwId": 40584799,
+  "level": "A2",
+  "episodeNumber": 42,
+  "title": "Auf Wohnungssuche",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 9.76,
+      "endTime": 11.88,
+      "german": "– Suchst du jetzt wirklich ’ne neue Wohnung?",
+      "chinese": "– 您现在真的在寻找新公寓吗？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 11.92,
+      "endTime": 12.96,
+      "german": "– Natürlich nicht.",
+      "chinese": "– 当然不是。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 13.0,
+      "endTime": 15.08,
+      "german": "Aber ich interessiere mich für die Angebote.",
+      "chinese": "但我对优惠很感兴趣。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 15.44,
+      "endTime": 17.16,
+      "german": "Mal schauen, was es so gibt.",
+      "chinese": "让我们看看那里有什么。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 18.96,
+      "endTime": 20.4,
+      "german": "– Die ist doch schön.",
+      "chinese": "– 她很漂亮。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 21.52,
+      "endTime": 22.48,
+      "german": "– Findest du?",
+      "chinese": "- 你找到了吗？"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 22.52,
+      "endTime": 23.84,
+      "german": "– Was kostet die Wohnung?",
+      "chinese": "– 公寓要多少钱？"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 23.88,
+      "endTime": 26.6,
+      "german": "– 1200 Euro Kaltmiete.",
+      "chinese": "– 1200欧元基本租金。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 26.72,
+      "endTime": 30.44,
+      "german": "Inklusive Nebenkosten sind das bestimmt 1500 Euro.",
+      "chinese": "算上额外费用，大概是1500欧元。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 30.48,
+      "endTime": 32.6,
+      "german": "– Was? Wo liegt die denn?",
+      "chinese": "- 什么？它在哪里？"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 32.72,
+      "endTime": 37.04,
+      "german": "In einem kleinen Vorort. Sehr ruhige Lage, Bauernhöfe in der Nähe …",
+      "chinese": "在一个小郊区。位置非常安静，附近有农场…"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 37.08,
+      "endTime": 38.24,
+      "german": "– Also stinkt’s.",
+      "chinese": "– 所以很臭。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 38.32,
+      "endTime": 40.16,
+      "german": "– In der Stadt stinkt es!",
+      "chinese": "– 城市里太臭了！"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 41.12,
+      "endTime": 42.96,
+      "german": "Die Wohnung ist doch süß:",
+      "chinese": "公寓很可爱："
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 43.12,
+      "endTime": 47.24,
+      "german": "Dachgeschoss, teilweise möbliert, 60 Quadratmeter.",
+      "chinese": "阁楼，部分家具，60平方米。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 47.28,
+      "endTime": 47.76,
+      "german": "– Preis?",
+      "chinese": "- 价格？"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 47.8,
+      "endTime": 49.92,
+      "german": "– 550 Euro Warmmiete.",
+      "chinese": "– 550 欧元的暖租。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 49.96,
+      "endTime": 51.76,
+      "german": "– Muss man denn Kaution bezahlen?",
+      "chinese": "– 需要支付押金吗？"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 51.84,
+      "endTime": 54.24,
+      "german": "– Sicher. Zwei Kaltmieten.",
+      "chinese": "- 安全的。两间寒冷的出租屋。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 54.32,
+      "endTime": 56.8,
+      "german": "– Das klingt gut. Willst du ’ne Besichtigung vereinbaren?",
+      "chinese": "- 听起来很好。您想安排观看吗？"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 57.0,
+      "endTime": 59.52,
+      "german": "– Nein, ich habe doch gesagt, dass ich nur schaue.",
+      "chinese": "– 不，我说我只是看看。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 59.56,
+      "endTime": 62.44,
+      "german": "– Manchmal muss man eine Gelegenheit ergreifen.",
+      "chinese": "– 有时你必须抓住机会。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 62.64,
+      "endTime": 65.04,
+      "german": "– Ja. Und manchmal sagt die Gelegenheit auch:",
+      "chinese": "- 是的。有时机会也说："
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 65.08,
+      "endTime": 68.64,
+      "german": "„Ich erstelle dir keine Webseite, weil du nicht wichtig genug bist.“",
+      "chinese": "“我不会为你建立一个网站，因为你还不够重要。”"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 68.76,
+      "endTime": 70.76,
+      "german": "– Familie ist mir wichtig!",
+      "chinese": "– 家庭对我来说很重要！"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 71.28,
+      "endTime": 72.32,
+      "german": "– Ach ja?",
+      "chinese": "- 哦是的？"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 72.36,
+      "endTime": 74.28,
+      "german": "– Ja. Und ich kann’s dir beweisen.",
+      "chinese": "- 是的。我可以向你证明这一点。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 74.44,
+      "endTime": 75.2,
+      "german": "– Wie denn?",
+      "chinese": "- 怎么会？"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 75.24,
+      "endTime": 77.44,
+      "german": "– Ich habe einen Job – für Nico.",
+      "chinese": "– 我有一份工作 – 是给尼科的。"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 78.04,
+      "endTime": 79.28,
+      "german": "– Einen Job?",
+      "chinese": "– 一份工作？"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 79.36,
+      "endTime": 85.44,
+      "german": "– Ja! Und ich wollte dich fragen, ob … ob du … na ja mit …",
+      "chinese": "- 是的！我想问你是否...如果你...很好..."
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 85.6,
+      "endTime": 87.2,
+      "german": "– ... ob ich es ihm sage?",
+      "chinese": "——……我要不要告诉他？"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 87.24,
+      "endTime": 87.96,
+      "german": "– Ja.",
+      "chinese": "- 是的。"
+    },
+    {
+      "id": "c34",
+      "index": 33,
+      "startTime": 88.48,
+      "endTime": 89.84,
+      "german": "– Auf keinen Fall.",
+      "chinese": "– 绝对不是。"
+    },
+    {
+      "id": "c35",
+      "index": 34,
+      "startTime": 89.92,
+      "endTime": 92.2,
+      "german": "– Dich mag er. Mir hört er nicht zu.",
+      "chinese": "– 他喜欢你。他不听我的。"
+    },
+    {
+      "id": "c36",
+      "index": 35,
+      "startTime": 92.44,
+      "endTime": 95.32,
+      "german": "– Aber ich finde, dass du es selbst versuchen musst.",
+      "chinese": "– 但我认为你必须自己尝试一下。"
+    },
+    {
+      "id": "c37",
+      "index": 36,
+      "startTime": 95.68,
+      "endTime": 99.28,
+      "german": "Wenn es ein guter Job ist, dann wird er dir auch zuhören.",
+      "chinese": "如果工作好的话，他也会听你的。"
+    }
+  ]
+}

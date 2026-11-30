@@ -1,0 +1,273 @@
+{
+  "id": "nw-a2-57-40586910",
+  "dwId": 40586910,
+  "level": "A2",
+  "episodeNumber": 57,
+  "title": "Feste und Feiertage",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 6.88,
+      "endTime": 11.56,
+      "german": "– Geh deinen Weg. Sag mir, woher du kommst und …",
+      "chinese": "– 走你的路。告诉我你从哪里来，然后..."
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 12.16,
+      "endTime": 17.88,
+      "german": "– … wohin du gehst. Wo ist dein Weg?",
+      "chinese": "– ……你要去哪里。你的路在哪里？"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 18.6,
+      "endTime": 21.48,
+      "german": "– Geh deinen Weg. Sag mir, woher du",
+      "chinese": "– 走你的路。告诉我你来自哪里"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 21.52,
+      "endTime": 25.88,
+      "german": "kommst und wohin du gehst.",
+      "chinese": "来吧，你要去哪里。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 26.24,
+      "endTime": 29.36,
+      "german": "Was ist dein Ziel?",
+      "chinese": "你的目标是什么？"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 32.24,
+      "endTime": 40.16,
+      "german": "Was ist dein Ziel?",
+      "chinese": "你的目标是什么？"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 58.88,
+      "endTime": 60.4,
+      "german": "– Nico, das war großartig!",
+      "chinese": "– 尼科，太棒了！"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 60.44,
+      "endTime": 62.08,
+      "german": "– Super, ganz toll, wirklich!",
+      "chinese": "– 太棒了，真的太棒了，真的！"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 62.12,
+      "endTime": 63.0,
+      "german": "– Danke!",
+      "chinese": "- 谢谢！"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 63.04,
+      "endTime": 64.68,
+      "german": "– Nico, das ist Sarah.",
+      "chinese": "– 尼科，这是莎拉。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 64.72,
+      "endTime": 67.12,
+      "german": "Ich war bei Sarah in Zürich, als du mich gesucht hast.",
+      "chinese": "你找我的时候我和莎拉在苏黎世。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 67.16,
+      "endTime": 69.64,
+      "german": "– Oh, okay. Freut mich, dich kennenzulernen.",
+      "chinese": "- 哦好的。很高兴见到你。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 70.28,
+      "endTime": 73.52,
+      "german": "– Wir wollen jetzt häufiger so kleine Partys feiern.",
+      "chinese": "– 我们现在希望更经常举办这样的小型聚会。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 73.6,
+      "endTime": 75.4,
+      "german": "Zum Beispiel nächstes Jahr zu Halloween.",
+      "chinese": "例如，明年的万圣节。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 75.48,
+      "endTime": 77.12,
+      "german": "– Oh, dann müsst ihr ’ne Menge Kürbisse besorgen ...",
+      "chinese": "– 哦，那么你必须得到很多南瓜......"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 77.16,
+      "endTime": 77.56,
+      "german": "- Ja.",
+      "chinese": "- 是的。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 77.6,
+      "endTime": 80.12,
+      "german": "... weil Halloween ohne Kürbisse kein Halloween ist, oder?",
+      "chinese": "...因为没有南瓜的万圣节就不是万圣节，对吗？"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 80.2,
+      "endTime": 82.48,
+      "german": "Ich erinner mich: Wir haben damals im Herbst immer",
+      "chinese": "我记得：那时候我们总是在秋天"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 82.52,
+      "endTime": 84.48,
+      "german": "ganz viele Gerichte aus Kürbissen gemacht.",
+      "chinese": "很多菜肴都是用南瓜做的。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 84.52,
+      "endTime": 89.16,
+      "german": "Also, zum Beispiel Kürbissuppe, Kürbiskuchen, Kürbismarmelade,",
+      "chinese": "例如，南瓜汤、南瓜派、南瓜酱、"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 89.2,
+      "endTime": 92.08,
+      "german": "Kürbismuffins, Kürbisbrot, Kürbisbier, Kürbis…",
+      "chinese": "南瓜松饼、南瓜面包、南瓜啤酒、南瓜……"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 92.12,
+      "endTime": 93.88,
+      "german": "– Ja, wir kriegen das schon hin mit den Kürbissen.",
+      "chinese": "– 是的，我们可以管理南瓜。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 93.92,
+      "endTime": 96.32,
+      "german": "Wo habt ihr denn dieses Jahr Halloween gefeiert?",
+      "chinese": "今年你在哪里庆祝万圣节？"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 96.4,
+      "endTime": 99.88,
+      "german": "– Wir? Wir haben dieses Jahr überhaupt kein Halloween gefeiert.",
+      "chinese": "- 我们？今年我们根本没有庆祝万圣节。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 99.92,
+      "endTime": 100.36,
+      "german": "– Nee.",
+      "chinese": "- 没有。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 100.4,
+      "endTime": 102.36,
+      "german": "– Was? Nächstes Jahr feiert ihr hier!",
+      "chinese": "- 什么？明年你将在这里庆祝！"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 102.56,
+      "endTime": 104.2,
+      "german": "– Ja! – Außerdem wollen wir noch",
+      "chinese": "- 是的！ – 我们也想"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 104.24,
+      "endTime": 107.76,
+      "german": "St. Patrick’s Day feiern und Valentinstag.",
+      "chinese": "庆祝圣帕特里克节和情人节。"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 107.8,
+      "endTime": 109.6,
+      "german": "– Valentinstag find ich ganz gut.",
+      "chinese": "– 我真的很喜欢情人节。"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 109.64,
+      "endTime": 111.8,
+      "german": "– Mit wem willst du denn Valentinstag feiern?",
+      "chinese": "– 你想和谁一起庆祝情人节？"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 111.84,
+      "endTime": 113.48,
+      "german": "– Mit wem ich …? – Ja.",
+      "chinese": "– 我……和谁在一起？ - 是的。"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 114.28,
+      "endTime": 115.52,
+      "german": "– Mal sehen.",
+      "chinese": "- 让我们来看看。"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 116.28,
+      "endTime": 118.08,
+      "german": "– Aha …",
+      "chinese": "– 啊…"
+    }
+  ]
+}

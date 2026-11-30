@@ -1,0 +1,289 @@
+{
+  "id": "nw-a2-34-40575842",
+  "dwId": 40575842,
+  "level": "A2",
+  "episodeNumber": 34,
+  "title": "Die Karte bitte!",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 6.84,
+      "endTime": 8.56,
+      "german": "– Meine Eltern kommen aus Frankreich.",
+      "chinese": "– 我的父母来自法国。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 8.6,
+      "endTime": 10.4,
+      "german": "Deshalb hab ich einen französischen Namen.",
+      "chinese": "这就是为什么我有一个法国名字。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 10.44,
+      "endTime": 13.88,
+      "german": "– Das hab ich mir schon gedacht. Sie sprechen akzentfrei Deutsch.",
+      "chinese": "——我已经这么想了。你说德语没有口音。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 14.32,
+      "endTime": 18.96,
+      "german": "Meine Eltern kommen aus Klein-Hellersdorf. Deshalb heiße ich Inge.",
+      "chinese": "我的父母来自克莱因-海勒斯多夫。这就是为什么我叫英格。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 21.36,
+      "endTime": 22.88,
+      "german": "– Sie haben Humor, Inge.",
+      "chinese": "– 你很有幽默感，英格。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 22.92,
+      "endTime": 24.36,
+      "german": "– Das sagen nicht viele.",
+      "chinese": "– 没有多少人这么说。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 25.88,
+      "endTime": 28.4,
+      "german": "– Nun, dann sehen viele nicht richtig hin.",
+      "chinese": "– 嗯，那么很多人看起来都不正常。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 29.88,
+      "endTime": 31.76,
+      "german": "Haben Sie schon aus der Speisekarte gewählt?",
+      "chinese": "您已经从菜单中选择了吗？"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 31.8,
+      "endTime": 33.88,
+      "german": "– Ja, wie denn? Ich komm ja nicht zum Lesen.",
+      "chinese": "– 是的，怎么样？我没办法读书"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 33.92,
+      "endTime": 35.64,
+      "german": "– Deutsche essen doch sowieso immer das Gleiche.",
+      "chinese": "– 无论如何，德国人总是吃同样的东西。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 35.68,
+      "endTime": 37.36,
+      "german": "– Ach, so ein Quatsch.",
+      "chinese": "——噢，胡说八道。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 37.4,
+      "endTime": 38.76,
+      "german": "– Natürlich.",
+      "chinese": "- 当然。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 39.64,
+      "endTime": 41.48,
+      "german": "Ich beweise es Ihnen.",
+      "chinese": "我会向你证明这一点。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 42.48,
+      "endTime": 44.08,
+      "german": "Der Mann da drüben …",
+      "chinese": "那边那个人..."
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 45.2,
+      "endTime": 49.28,
+      "german": "Der Mann hatte gestern das Wiener Schnitzel mit Kroketten und Gemüse.",
+      "chinese": "昨天，那个男人吃了维也纳炸肉排、炸丸子和蔬菜。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 49.4,
+      "endTime": 51.48,
+      "german": "Das bestellt er heute sicher wieder.",
+      "chinese": "他今天肯定会再次订购。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 51.84,
+      "endTime": 53.92,
+      "german": "Vielleicht diesmal mit Pommes frites.",
+      "chinese": "也许这次搭配炸薯条。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 54.88,
+      "endTime": 58.2,
+      "german": "Und die Frau mag Tomatensuppe.",
+      "chinese": "妻子喜欢番茄汤。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 58.72,
+      "endTime": 62.0,
+      "german": "Dazu nimmt sie einen gemischten Salat mit Hähnchenfleisch.",
+      "chinese": "她还有鸡肉混合沙拉。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 63.88,
+      "endTime": 67.48,
+      "german": "– Ich wette, die Frau bestellt etwas anderes.",
+      "chinese": "– 我打赌那个女人还点了别的东西。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 67.64,
+      "endTime": 68.8,
+      "german": "– Sie wollen wetten?",
+      "chinese": "– 你想打赌吗？"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 70.04,
+      "endTime": 71.36,
+      "german": "– Ich will wetten.",
+      "chinese": "– 我想打赌。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 72.28,
+      "endTime": 76.44,
+      "german": "– Wenn Sie verlieren, müssen Sie sich noch einmal mit mir treffen.",
+      "chinese": "——如果你输了，你就必须再和我见面。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 78.04,
+      "endTime": 79.6,
+      "german": "– Einverstanden.",
+      "chinese": "- 同意。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 82.52,
+      "endTime": 84.72,
+      "german": "– So, hallo! Was darf ich Ihnen bringen?",
+      "chinese": "– 所以，你好！我能给你带来什么？"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 85.0,
+      "endTime": 90.24,
+      "german": "– Ich nehme die Schweineleber mit Sauerkraut und Kartoffelpüree.",
+      "chinese": "– 我吃了猪肝配酸菜和土豆泥。"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 90.28,
+      "endTime": 91.84,
+      "german": "Bitte eine kleine Portion.",
+      "chinese": "请给我一小份。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 91.88,
+      "endTime": 92.72,
+      "german": "– Ja, sehr gern.",
+      "chinese": "- 是的，非常喜欢。"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 92.76,
+      "endTime": 94.88,
+      "german": "– Und ich nehme die Wurstplatte.",
+      "chinese": "– 我要香肠拼盘。"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 96.72,
+      "endTime": 100.64,
+      "german": "Und ich habe noch Appetit auf den kleinen Ziegenkäse als Vorspeise.",
+      "chinese": "我仍然对小山羊奶酪作为开胃菜有胃口。"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 100.68,
+      "endTime": 101.44,
+      "german": "– Natürlich.",
+      "chinese": "- 当然。"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 101.48,
+      "endTime": 103.76,
+      "german": "– Ach, noch ein Glas Wasser bitte.",
+      "chinese": "– 哦，请再来一杯水。"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 103.96,
+      "endTime": 104.68,
+      "german": "– Kommt sofort.",
+      "chinese": "- 马上来。"
+    },
+    {
+      "id": "c34",
+      "index": 33,
+      "startTime": 104.72,
+      "endTime": 106.04,
+      "german": "– Danke.",
+      "chinese": "- 谢谢。"
+    },
+    {
+      "id": "c35",
+      "index": 34,
+      "startTime": 114.32,
+      "endTime": 120.2,
+      "german": "– So, einmal die Roulade mit Salzkartoffeln und Rotkraut.",
+      "chinese": "– 那么，肉卷配煮土豆和红甘蓝。"
+    }
+  ]
+}

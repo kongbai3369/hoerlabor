@@ -1,0 +1,233 @@
+{
+  "id": "nw-a2-70-40601735",
+  "dwId": 40601735,
+  "level": "A2",
+  "episodeNumber": 70,
+  "title": "Das regt mich auf!",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 9.68,
+      "endTime": 12.48,
+      "german": "– Ich weiß, Sie ärgern sich über den neuen Termin.",
+      "chinese": "– 我知道你对新的约会感到不安。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 12.6,
+      "endTime": 13.6,
+      "german": "Ja, wenn es gut werden soll,",
+      "chinese": "是的，如果它应该是好的，"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 13.64,
+      "endTime": 15.24,
+      "german": "dann dauert es eben manchmal ’n bisschen länger.",
+      "chinese": "有时需要更长的时间。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 15.28,
+      "endTime": 17.76,
+      "german": "Aber das Warten lohnt sich ja dann auch.",
+      "chinese": "但等待是值得的。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 19.08,
+      "endTime": 21.24,
+      "german": "Sie müssen mich auch verstehen.",
+      "chinese": "你也得理解我。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 21.6,
+      "endTime": 22.8,
+      "german": "Nein.",
+      "chinese": "不。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 23.36,
+      "endTime": 26.12,
+      "german": "Okay, müssen Sie nicht. Aber bitte, regen Sie sich nicht so auf.",
+      "chinese": "好吧，你不必这样做。但请不要如此沮丧。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 26.16,
+      "endTime": 27.92,
+      "german": "Wir kriegen das schon hin!",
+      "chinese": "我们会处理好的！"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 29.16,
+      "endTime": 31.24,
+      "german": "Die neue Deadline steht.",
+      "chinese": "新的截止日期已经确定。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 32.36,
+      "endTime": 33.52,
+      "german": "Danke,",
+      "chinese": "谢谢，"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 33.56,
+      "endTime": 34.88,
+      "german": "vielen Dank!",
+      "chinese": "谢谢你！"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 38.8,
+      "endTime": 40.88,
+      "german": "Oh, ich werd wahnsinnig.",
+      "chinese": "哦，我要疯了。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 41.24,
+      "endTime": 43.4,
+      "german": "Hallo, Pepe González.",
+      "chinese": "你好，佩佩·冈萨雷斯。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 44.28,
+      "endTime": 47.68,
+      "german": "Herr Al-Pascha! Ich freu mich, Sie zu hören.",
+      "chinese": "阿尔帕夏先生！我很高兴听到你的声音。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 48.28,
+      "endTime": 51.08,
+      "german": "Sie haben den Job, seit zwei Wochen?",
+      "chinese": "你已经工作两周了？"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 51.48,
+      "endTime": 55.32,
+      "german": "Ja, großartig! Das wundert mich aber nicht. Sie waren sehr gut vorbereitet.",
+      "chinese": "是的，太棒了！但这并不令我感到惊讶。他们准备得很充分。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 57.04,
+      "endTime": 60.4,
+      "german": "Natürlich, sehr gern, jederzeit wieder.",
+      "chinese": "当然，很高兴，随时可以再次。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 63.32,
+      "endTime": 64.84,
+      "german": "Ach, Herr Al-Pascha, das ist ja witzig,",
+      "chinese": "哦，阿尔帕夏先生，这很有趣，"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 64.88,
+      "endTime": 67.64,
+      "german": "ich seh hier grad Ihre Tochter mit meinem Bruder im Park.",
+      "chinese": "我刚刚在公园里看到你的女儿和我的兄弟。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 67.68,
+      "endTime": 70.4,
+      "german": "Soll ich die beiden Turteltauben mal von Ihnen grüßen?",
+      "chinese": "我应该向这两只爱情鸟打个招呼吗？"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 70.8,
+      "endTime": 73.2,
+      "german": "Da wären sie bestimmt überrascht.",
+      "chinese": "他们肯定会感到惊讶。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 74.52,
+      "endTime": 76.8,
+      "german": "Ja natürlich, wir hören uns.",
+      "chinese": "是的，当然，我们听到彼此的声音。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 76.84,
+      "endTime": 78.84,
+      "german": "In Ordnung. Bis später und alles Gute!",
+      "chinese": "为了。稍后再见，祝一切顺利！"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 81.8,
+      "endTime": 82.88,
+      "german": "– Ist die Höhe gut?",
+      "chinese": "– 海拔好吗？"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 82.92,
+      "endTime": 83.8,
+      "german": "– Ja, perfekt!",
+      "chinese": "– 是的，完美！"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 87.72,
+      "endTime": 89.92,
+      "german": "Eine Sekunde ...",
+      "chinese": "一秒钟..."
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 93.16,
+      "endTime": 94.96,
+      "german": "Oh nein!",
+      "chinese": "哦不！"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 96.12,
+      "endTime": 97.68,
+      "german": "– Was ist?",
+      "chinese": "- 什么是？"
+    }
+  ]
+}

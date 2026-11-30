@@ -1,0 +1,161 @@
+{
+  "id": "nw-a1-22-40393806",
+  "dwId": 40393806,
+  "level": "A1",
+  "episodeNumber": 22,
+  "title": "Wem gehört das?",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 7.0,
+      "endTime": 9.08,
+      "german": "– Also, was ist das?",
+      "chinese": "– 那是什么？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 9.24,
+      "endTime": 10.84,
+      "german": "– Das ist eine Tafel.",
+      "chinese": "– 这是一块黑板。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 10.88,
+      "endTime": 13.6,
+      "german": "– Sehr gut. Kannst du das bitte buchstabieren?",
+      "chinese": "- 非常好。你能拼写一下吗？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 14.12,
+      "endTime": 17.16,
+      "german": "– T-A-F-E-L.",
+      "chinese": "– 拼写：T-A-F-E-L。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 17.4,
+      "endTime": 18.96,
+      "german": "– Super, Rana.",
+      "chinese": "– 太棒了，拉娜。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 19.04,
+      "endTime": 20.08,
+      "german": "– Der Tafel.",
+      "chinese": "– 董事会。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 20.24,
+      "endTime": 22.52,
+      "german": "– Entschuldigung, kannst du das noch mal wiederholen?",
+      "chinese": "– 抱歉，您能再说一遍吗？"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 22.56,
+      "endTime": 23.92,
+      "german": "– Das Tafel?",
+      "chinese": "– 黑板？"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 24.16,
+      "endTime": 25.6,
+      "german": "– Die Tafel.",
+      "chinese": "- 白板。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 25.96,
+      "endTime": 29.44,
+      "german": "Nomen und Artikel gehören immer zusammen:",
+      "chinese": "名词和冠词总是在一起："
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 29.48,
+      "endTime": 33.96,
+      "german": "der Stuhl, die Tafel, das Buch.",
+      "chinese": "椅子、黑板、书。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 34.04,
+      "endTime": 36.12,
+      "german": "Kennt ihr noch andere Nomen mit Artikeln?",
+      "chinese": "你还知道其他带冠词的名词吗？"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 36.16,
+      "endTime": 37.76,
+      "german": "– Die Tasche!",
+      "chinese": "– 包！"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 37.8,
+      "endTime": 39.52,
+      "german": "– Richtig. Die Tasche.",
+      "chinese": "- 正确的。袋子。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 43.48,
+      "endTime": 48.32,
+      "german": "Das ist eine Tasche. Das ist auch eine Tasche.",
+      "chinese": "这是一个袋子。这也是一个包。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 49.8,
+      "endTime": 51.48,
+      "german": "Und das ist die Tasche von Jenny.",
+      "chinese": "这是珍妮的包。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 51.8,
+      "endTime": 54.32,
+      "german": "Die Tasche, eine Tasche.",
+      "chinese": "袋子，袋子。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 55.84,
+      "endTime": 57.84,
+      "german": "So. Und jetzt alle Post-its schreiben!",
+      "chinese": "所以现在写所有的便利贴！"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 57.88,
+      "endTime": 59.56,
+      "german": "Das Wörterbuch hilft.",
+      "chinese": "字典有帮助。"
+    }
+  ]
+}

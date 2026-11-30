@@ -1,0 +1,273 @@
+{
+  "id": "nw-b1-60-38515343",
+  "dwId": 38515343,
+  "level": "B1",
+  "episodeNumber": 60,
+  "title": "Noch mal anfangen",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 8.56,
+      "endTime": 9.56,
+      "german": "– Inge!",
+      "chinese": "——英格！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 9.72,
+      "endTime": 11.04,
+      "german": "Inge, bitte!",
+      "chinese": "英格，拜托！"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 11.16,
+      "endTime": 12.24,
+      "german": "Ich weiß, du bist wütend,",
+      "chinese": "我知道你很生气"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 12.28,
+      "endTime": 16.4,
+      "german": "und … und du hast jedes Recht dazu. Ich habe gelogen.",
+      "chinese": "而且……您完全有权这样做。我撒谎了。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 17.16,
+      "endTime": 18.32,
+      "german": "Ich bin nicht Jacques,",
+      "chinese": "我不是雅克"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 18.36,
+      "endTime": 20.32,
+      "german": "ich habe keine Restaurants und …",
+      "chinese": "我没有任何餐馆，而且..."
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 22.08,
+      "endTime": 24.12,
+      "german": "und ich komme auch nicht aus Frankreich.",
+      "chinese": "我也不是来自法国。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 24.16,
+      "endTime": 26.04,
+      "german": "– Ging’s immer ums Geld?",
+      "chinese": "– 总是与钱有关吗？"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 27.16,
+      "endTime": 29.8,
+      "german": "Das Geld zum Kaufen des Champagners,",
+      "chinese": "买香槟的钱，"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 30.0,
+      "endTime": 31.68,
+      "german": "das Geld zum Bezahlen des Urlaubs …",
+      "chinese": "用来支付假期费用的钱..."
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 31.72,
+      "endTime": 32.72,
+      "german": "– Du bekommst alles wieder!",
+      "chinese": "– 你会拿回一切！"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 32.76,
+      "endTime": 35.0,
+      "german": "– Ich will nichts zurück, Jacques!",
+      "chinese": "– 我不想要任何回报，雅克！"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 35.28,
+      "endTime": 37.0,
+      "german": "Kannst du das nicht verstehen?",
+      "chinese": "你不明白吗？"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 37.04,
+      "endTime": 38.96,
+      "german": "Mir ist das Geld egal!",
+      "chinese": "我不在乎钱！"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 39.0,
+      "endTime": 41.28,
+      "german": "Ich brauche das zum Glücklichsein nicht.",
+      "chinese": "我不需要那样才能快乐。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 42.76,
+      "endTime": 44.64,
+      "german": "War irgendetwas wahr?",
+      "chinese": "有什么是真的吗？"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 45.76,
+      "endTime": 46.8,
+      "german": "– Was meinst du?",
+      "chinese": "- 你怎么认为？"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 46.84,
+      "endTime": 50.56,
+      "german": "– Ich meine: War irgendetwas wahr von dem, was du gesagt hast?",
+      "chinese": "– 我的意思是：你所说的都是真的吗？"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 50.92,
+      "endTime": 52.24,
+      "german": "Und bitte …",
+      "chinese": "还有请..."
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 52.28,
+      "endTime": 56.56,
+      "german": "bitte, dieses eine Mal: Lüg mich nicht an!",
+      "chinese": "拜托，这一次：不要对我撒谎！"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 59.84,
+      "endTime": 61.64,
+      "german": "– Alles über mich ist gelogen ...",
+      "chinese": "– 关于我的一切都是谎言......"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 61.68,
+      "endTime": 62.32,
+      "german": "– Ha!",
+      "chinese": "– 哈！"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 62.64,
+      "endTime": 68.08,
+      "german": "– ... aber … aber jetzt, seit unserem Urlaub, ist plötzlich alles wahr geworden.",
+      "chinese": "——……但是……但是现在，自从我们放假以来，一切都突然变成了现实。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 68.96,
+      "endTime": 71.52,
+      "german": "Ich will einen Neuanfang mit dir.",
+      "chinese": "我想和你有一个新的开始。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 71.8,
+      "endTime": 74.12,
+      "german": "Und ich glaube, dass alles funktionieren kann.",
+      "chinese": "我相信一切皆有可能。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 74.16,
+      "endTime": 79.12,
+      "german": "Ich weiß, du musst ein furchtbares Gefühlschaos haben,",
+      "chinese": "我知道你的情绪一定很混乱"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 79.16,
+      "endTime": 81.8,
+      "german": "und ich weiß, dass ich schuld bin.",
+      "chinese": "我知道这是我的错。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 82.28,
+      "endTime": 87.36,
+      "german": "Aber ... mein Herz und mein Verstand sagen mir …",
+      "chinese": "但是……我的心和头脑告诉我……"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 87.44,
+      "endTime": 90.56,
+      "german": "– Fang bloß nicht an, von Herz und Verstand zu sprechen!",
+      "chinese": "– 不要开始谈论内心和思想！"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 90.6,
+      "endTime": 92.36,
+      "german": "Beides hast du nicht.",
+      "chinese": "你两者都没有。"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 92.8,
+      "endTime": 95.28,
+      "german": "Und ich glaube dir kein einziges Wort mehr.",
+      "chinese": "我不再相信你说的任何一个字。"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 96.76,
+      "endTime": 99.0,
+      "german": "Ich will dich nie mehr wiedersehen ...",
+      "chinese": "我再也不想见到你了..."
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 99.56,
+      "endTime": 101.24,
+      "german": "Jacques!",
+      "chinese": "雅克！"
+    }
+  ]
+}

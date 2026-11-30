@@ -1,0 +1,1209 @@
+{
+  "id": "nw-b1-01-38462985",
+  "dwId": 38462985,
+  "level": "B1",
+  "episodeNumber": 1,
+  "title": "Berufsberatung",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 8.6,
+      "endTime": 11.64,
+      "german": "- Nico kommt aus Spanien nach Deutschland.",
+      "chinese": "- 尼科从西班牙来到德国。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 11.64,
+      "endTime": 14.2,
+      "german": "Er verliert am Flughafen seine Tasche.",
+      "chinese": "他在机场丢了包。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 14.32,
+      "endTime": 18.84,
+      "german": "In der Tasche waren sein Pass und die Adresse seiner Tante Yara.",
+      "chinese": "包里有他的护照和他阿姨亚拉的地址。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 19.88,
+      "endTime": 20.92,
+      "german": "- Alles okay?",
+      "chinese": "- 一切还好吧？"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 21.2,
+      "endTime": 24.72,
+      "german": "- Die kleine Emma und ihre Tante Lisa wollen ihm helfen.",
+      "chinese": "- 小艾玛和她的姨妈丽莎想帮助他。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 24.72,
+      "endTime": 26.6,
+      "german": "- Du willst zu deiner Tante? Zu Yara?",
+      "chinese": "- 你想去你姨妈那里吗？去雅拉？"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 26.8,
+      "endTime": 28.44,
+      "german": "Komm, wir helfen dir!",
+      "chinese": "来吧，我们会帮助你！"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 28.52,
+      "endTime": 29.8,
+      "german": "- Yippie!",
+      "chinese": "- 耶皮！"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 29.88,
+      "endTime": 33.85,
+      "german": "- Nico kann für ein paar Tage in Lisas Wohngemeinschaft bleiben.",
+      "chinese": "- 尼科可以在丽莎的合租公寓住几天。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 34.0,
+      "endTime": 38.24,
+      "german": "In der WG lernt er Lisas Mitbewohner Sebastian und Nina kennen.",
+      "chinese": "在合租公寓里，他遇到了丽莎的室友塞巴斯蒂安和尼娜。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 38.24,
+      "endTime": 39.24,
+      "german": "- Wer ist denn das?",
+      "chinese": "- 那是谁？"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 39.24,
+      "endTime": 40.32,
+      "german": "- Das ist Nico.",
+      "chinese": "- 这是尼科。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 41.0,
+      "endTime": 45.8,
+      "german": "- Sie wollen Nico helfen, seine Tante Yara und ihren Fahrradladen zu finden.",
+      "chinese": "- 他们想帮助尼科找到他的阿姨雅拉和她的自行车店。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 45.8,
+      "endTime": 47.64,
+      "german": "- Also, Freunde, ich habe 'ne Idee! Wir …",
+      "chinese": "- 好吧，朋友们，我有一个主意！我们 …"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 47.64,
+      "endTime": 50.72,
+      "german": "wir posten das Foto von Yara bei Book und fragen: ...",
+      "chinese": "我们将 Yara 的照片贴在 Book 上并询问：..."
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 51.24,
+      "endTime": 53.24,
+      "german": "Wer kennt diesen Fahrradladen?",
+      "chinese": "谁知道这家自行车店？"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 53.88,
+      "endTime": 57.4,
+      "german": "- Auf einer WG-Party lernt Nico Selma kennen.",
+      "chinese": "- 尼科在一次合租公寓聚会上遇见了塞尔玛。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 57.4,
+      "endTime": 61.32,
+      "german": "Sie ist mit ihrer Familie aus Syrien nach Deutschland geflüchtet.",
+      "chinese": "她与家人逃离叙利亚前往德国。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 61.44,
+      "endTime": 62.84,
+      "german": "- Hi, ich bin Nico.",
+      "chinese": "- 嗨，我是尼科。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 63.4,
+      "endTime": 65.32,
+      "german": "Ich komme aus Spanien … aus Sevilla.",
+      "chinese": "我来自西班牙……来自塞维利亚。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 65.32,
+      "endTime": 67.48,
+      "german": "- Ich bin Selma. Ich komme aus Syrien.",
+      "chinese": "- 我是塞尔玛。我来自叙利亚。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 68.48,
+      "endTime": 71.64,
+      "german": "- Für Selmas Familie gibt es gute Nachrichten.",
+      "chinese": "- 塞尔玛的家人有个好消息。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 71.84,
+      "endTime": 74.52,
+      "german": "- Die Aufenthaltserlaubnis! Wir dürfen in Deutschland bleiben!",
+      "chinese": "- 居留证！我们可以留在德国！"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 75.8,
+      "endTime": 79.64,
+      "german": "- Ein paar Tage später findet Selma Nicos Tasche.",
+      "chinese": "- 几天后，塞尔玛找到了尼科的包。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 80.05,
+      "endTime": 83.72,
+      "german": "- Du, Lisa? Nico von der Party, der bei euch gewohnt hat, …",
+      "chinese": "- 你，丽莎？和你住在一起的派对上的妮可……"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 84.0,
+      "endTime": 86.2,
+      "german": "... der hat doch seine Tasche verloren?",
+      "chinese": "……他丢了包？"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 86.4,
+      "endTime": 88.52,
+      "german": "- Die beiden treffen sich.",
+      "chinese": "- 两人见面。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 89.64,
+      "endTime": 90.4,
+      "german": "- Ist das …?",
+      "chinese": "- 那是……？"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 90.4,
+      "endTime": 91.36,
+      "german": "- Deine Tasche?",
+      "chinese": "- 你的包？"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 91.44,
+      "endTime": 93.84,
+      "german": "- Nico bekommt seine Tasche zurück.",
+      "chinese": "- 尼科拿回了他的包。"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 93.92,
+      "endTime": 95.92,
+      "german": "- Ja, das gefällt mir.",
+      "chinese": "- 是的，我喜欢这样。"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 95.92,
+      "endTime": 99.44,
+      "german": "- Selma und Nico verbringen viel Zeit miteinander",
+      "chinese": "- 塞尔玛和尼科花了很多时间在一起"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 99.48,
+      "endTime": 100.64,
+      "german": "und werden Freunde.",
+      "chinese": "并成为朋友。"
+    },
+    {
+      "id": "c34",
+      "index": 33,
+      "startTime": 101.28,
+      "endTime": 104.96,
+      "german": "Auch mit Max und Tarek versteht Nico sich gut.",
+      "chinese": "尼科与马克斯和塔里克也相处得很好。"
+    },
+    {
+      "id": "c35",
+      "index": 34,
+      "startTime": 105.4,
+      "endTime": 107.76,
+      "german": "Er erzählt Max von seinen Sorgen.",
+      "chinese": "他告诉麦克斯他的担忧。"
+    },
+    {
+      "id": "c36",
+      "index": 35,
+      "startTime": 107.88,
+      "endTime": 110.04,
+      "german": "- Mein Vater sagt immer, ich muss studieren.",
+      "chinese": "- 我父亲总是说我必须学习。"
+    },
+    {
+      "id": "c37",
+      "index": 36,
+      "startTime": 110.08,
+      "endTime": 111.4,
+      "german": "Ich will weg von Zuhause.",
+      "chinese": "我想离开家。"
+    },
+    {
+      "id": "c38",
+      "index": 37,
+      "startTime": 111.44,
+      "endTime": 114.0,
+      "german": "- Doch dann gibt es ein Problem.",
+      "chinese": "- 但接下来有一个问题。"
+    },
+    {
+      "id": "c39",
+      "index": 38,
+      "startTime": 114.8,
+      "endTime": 116.84,
+      "german": "- Du kannst nur noch zwei Tage in der WG bleiben,",
+      "chinese": "- 你只能在合租公寓多住两天，"
+    },
+    {
+      "id": "c40",
+      "index": 39,
+      "startTime": 116.84,
+      "endTime": 118.84,
+      "german": "dann musst du umziehen. Verstehst du?",
+      "chinese": "那么你必须移动。你明白吗？"
+    },
+    {
+      "id": "c41",
+      "index": 40,
+      "startTime": 119.12,
+      "endTime": 123.52,
+      "german": "- Nico muss die WG verlassen und eine neue Unterkunft suchen.",
+      "chinese": "- 尼科必须离开合租公寓并寻找新的住所。"
+    },
+    {
+      "id": "c42",
+      "index": 41,
+      "startTime": 124.0,
+      "endTime": 127.96,
+      "german": "Im Restaurant von Max und Tarek lernt er Inge kennen.",
+      "chinese": "他在麦克斯和塔里克的餐厅遇见了英格。"
+    },
+    {
+      "id": "c43",
+      "index": 42,
+      "startTime": 127.96,
+      "endTime": 130.72,
+      "german": "Nico kann für einige Zeit bei ihr wohnen.",
+      "chinese": "尼科可以和她一起生活一段时间。"
+    },
+    {
+      "id": "c44",
+      "index": 43,
+      "startTime": 131.0,
+      "endTime": 132.6,
+      "german": "- Ich habe doch Platz.",
+      "chinese": "- 我有空间。"
+    },
+    {
+      "id": "c45",
+      "index": 44,
+      "startTime": 132.68,
+      "endTime": 135.37,
+      "german": "Der nette junge Mann kann gerne ein paar Tage bei mir wohnen.",
+      "chinese": "欢迎这位好年轻人来和我一起住几天。"
+    },
+    {
+      "id": "c46",
+      "index": 45,
+      "startTime": 135.72,
+      "endTime": 139.48,
+      "german": "- Nico und Lisa finden schließlich Yaras Fahrradladen.",
+      "chinese": "- 尼科和丽莎终于找到了雅拉的自行车店。"
+    },
+    {
+      "id": "c47",
+      "index": 46,
+      "startTime": 139.53,
+      "endTime": 140.76,
+      "german": "- Das ist der Fahrradladen!",
+      "chinese": "- 这是自行车店！"
+    },
+    {
+      "id": "c48",
+      "index": 47,
+      "startTime": 140.84,
+      "endTime": 143.72,
+      "german": "- Doch er ist geschlossen und Yara ist nicht da.",
+      "chinese": "- 但它已经关门了，雅拉也不在那儿。"
+    },
+    {
+      "id": "c49",
+      "index": 48,
+      "startTime": 145.53,
+      "endTime": 149.32,
+      "german": "Nico findet heraus, dass Max und Tarek Yara kennen.",
+      "chinese": "尼科发现麦克斯和塔里克认识雅拉。"
+    },
+    {
+      "id": "c50",
+      "index": 49,
+      "startTime": 151.81,
+      "endTime": 152.81,
+      "german": "- Du kennst Yara?",
+      "chinese": "- 你认识雅拉吗？"
+    },
+    {
+      "id": "c51",
+      "index": 50,
+      "startTime": 152.81,
+      "endTime": 154.32,
+      "german": "- Das ist meine Tante!",
+      "chinese": "- 这是我阿姨！"
+    },
+    {
+      "id": "c52",
+      "index": 51,
+      "startTime": 155.04,
+      "endTime": 157.53,
+      "german": "- Aber auch sie wissen nicht, wo Yara ist.",
+      "chinese": "- 但他们也不知道雅拉在哪里。"
+    },
+    {
+      "id": "c53",
+      "index": 52,
+      "startTime": 157.6,
+      "endTime": 158.84,
+      "german": "- Sie kommt wieder!",
+      "chinese": "- 她回来了！"
+    },
+    {
+      "id": "c54",
+      "index": 53,
+      "startTime": 158.88,
+      "endTime": 160.09,
+      "german": "- Doch dann ...",
+      "chinese": "- 但是然后..."
+    },
+    {
+      "id": "c55",
+      "index": 54,
+      "startTime": 163.84,
+      "endTime": 165.16,
+      "german": "- Nico!",
+      "chinese": "- 尼科！"
+    },
+    {
+      "id": "c56",
+      "index": 55,
+      "startTime": 169.0,
+      "endTime": 171.24,
+      "german": "Was machst du denn hier? - Yara war in der Schweiz,",
+      "chinese": "你在这里做什么？ - Yara 在瑞士，"
+    },
+    {
+      "id": "c57",
+      "index": 56,
+      "startTime": 171.24,
+      "endTime": 172.92,
+      "german": "um einer Freundin zu helfen.",
+      "chinese": "帮助朋友。"
+    },
+    {
+      "id": "c58",
+      "index": 57,
+      "startTime": 173.6,
+      "endTime": 176.8,
+      "german": "Nico erzählt ihr, dass er in Deutschland bleiben will.",
+      "chinese": "尼科告诉她他想留在德国。"
+    },
+    {
+      "id": "c59",
+      "index": 58,
+      "startTime": 176.8,
+      "endTime": 178.88,
+      "german": "- Ich will auf keinen Fall zurück nach Spanien!",
+      "chinese": "- 我绝对不想回西班牙！"
+    },
+    {
+      "id": "c60",
+      "index": 59,
+      "startTime": 179.24,
+      "endTime": 181.24,
+      "german": "- Yara will ihn unterstützen.",
+      "chinese": "- 亚拉想支持他。"
+    },
+    {
+      "id": "c61",
+      "index": 60,
+      "startTime": 182.64,
+      "endTime": 185.44,
+      "german": "- Okay. Aber du kümmerst dich um alles.",
+      "chinese": "- 好的。但你会照顾一切。"
+    },
+    {
+      "id": "c62",
+      "index": 61,
+      "startTime": 186.88,
+      "endTime": 188.4,
+      "german": "Ich helfe dir ein bisschen.",
+      "chinese": "我会帮助你一点。"
+    },
+    {
+      "id": "c63",
+      "index": 62,
+      "startTime": 188.8,
+      "endTime": 190.52,
+      "german": "- Ich kann nicht Fahrrad fahren.",
+      "chinese": "- 我不会骑自行车。"
+    },
+    {
+      "id": "c64",
+      "index": 63,
+      "startTime": 190.8,
+      "endTime": 193.44,
+      "german": "- Ich bringe es dir bei! Ich verspreche es dir! Hast du morgen Zeit?",
+      "chinese": "- 我来教你！我答应你！明天你有时间吗？"
+    },
+    {
+      "id": "c65",
+      "index": 64,
+      "startTime": 194.16,
+      "endTime": 197.08,
+      "german": "- Nico und Selma verlieben sich. - Okay.",
+      "chinese": "- 尼科和塞尔玛坠入爱河。 - 好的。"
+    },
+    {
+      "id": "c66",
+      "index": 65,
+      "startTime": 197.08,
+      "endTime": 201.32,
+      "german": "- Sie treffen sich heimlich, denn Selmas Eltern dürfen das nicht wissen.",
+      "chinese": "- 他们秘密会面，因为塞尔玛的父母不被允许知道。"
+    },
+    {
+      "id": "c67",
+      "index": 66,
+      "startTime": 201.6,
+      "endTime": 206.88,
+      "german": "- Entschuldigung, kann nicht kommen.",
+      "chinese": "- 抱歉，不能来。"
+    },
+    {
+      "id": "c68",
+      "index": 67,
+      "startTime": 207.8,
+      "endTime": 210.12,
+      "german": "- Nico versteht Selma nicht.",
+      "chinese": "- 尼科不明白塞尔玛。"
+    },
+    {
+      "id": "c69",
+      "index": 68,
+      "startTime": 210.12,
+      "endTime": 211.92,
+      "german": "- Nico! Was machst du hier?",
+      "chinese": "- 尼科！你在这里做什么？"
+    },
+    {
+      "id": "c70",
+      "index": 69,
+      "startTime": 212.2,
+      "endTime": 214.56,
+      "german": "- Ich will wissen, warum du unser Treffen abgesagt hast.",
+      "chinese": "- 我想知道你为什么取消我们的会议。"
+    },
+    {
+      "id": "c71",
+      "index": 70,
+      "startTime": 214.8,
+      "endTime": 217.4,
+      "german": "- Ich habe das Treffen nicht abgesagt. Das war meine Mutter.",
+      "chinese": "- 我没有取消会议。那是我的母亲。"
+    },
+    {
+      "id": "c72",
+      "index": 71,
+      "startTime": 217.8,
+      "endTime": 220.0,
+      "german": "- Nico zieht in die WG ein.",
+      "chinese": "- 尼科搬进合租公寓。"
+    },
+    {
+      "id": "c73",
+      "index": 72,
+      "startTime": 220.04,
+      "endTime": 221.96,
+      "german": "- Möchtest du bei uns einziehen?",
+      "chinese": "- 你愿意搬来和我们一起住吗？"
+    },
+    {
+      "id": "c74",
+      "index": 73,
+      "startTime": 222.44,
+      "endTime": 225.4,
+      "german": "- Und Nina hat Neuigkeiten.",
+      "chinese": "- 尼娜有消息了。"
+    },
+    {
+      "id": "c75",
+      "index": 74,
+      "startTime": 226.04,
+      "endTime": 227.0,
+      "german": "- Lisa ...",
+      "chinese": "-丽莎..."
+    },
+    {
+      "id": "c76",
+      "index": 75,
+      "startTime": 229.32,
+      "endTime": 230.92,
+      "german": "Ich bin schwanger.",
+      "chinese": "我怀孕了。"
+    },
+    {
+      "id": "c77",
+      "index": 76,
+      "startTime": 231.84,
+      "endTime": 233.84,
+      "german": "- Ja, dann herzlichen Glückwunsch!",
+      "chinese": "- 是的，那么恭喜你！"
+    },
+    {
+      "id": "c78",
+      "index": 77,
+      "startTime": 235.04,
+      "endTime": 236.08,
+      "german": "- Hola, Nico!",
+      "chinese": "- 你好，尼科！"
+    },
+    {
+      "id": "c79",
+      "index": 78,
+      "startTime": 236.08,
+      "endTime": 239.08,
+      "german": "- Nicos Bruder Pepe kommt in die Stadt.",
+      "chinese": "- 尼科的兄弟佩佩来到镇上。"
+    },
+    {
+      "id": "c80",
+      "index": 79,
+      "startTime": 239.4,
+      "endTime": 240.48,
+      "german": "- Pepe!",
+      "chinese": "-佩佩！"
+    },
+    {
+      "id": "c81",
+      "index": 80,
+      "startTime": 240.48,
+      "endTime": 244.12,
+      "german": "- Er will Nico zurück zu seinen Eltern nach Spanien bringen.",
+      "chinese": "- 他想把尼科带回西班牙的父母身边。"
+    },
+    {
+      "id": "c82",
+      "index": 81,
+      "startTime": 244.12,
+      "endTime": 246.44,
+      "german": "Aber Nico möchte nicht zurück.",
+      "chinese": "但尼科不想回去。"
+    },
+    {
+      "id": "c83",
+      "index": 82,
+      "startTime": 246.44,
+      "endTime": 247.68,
+      "german": "- Du kannst gleich wieder gehen.",
+      "chinese": "- 你可以马上回去。"
+    },
+    {
+      "id": "c84",
+      "index": 83,
+      "startTime": 249.52,
+      "endTime": 253.68,
+      "german": "- Ich bin der Älteste und war irgendwie schon immer der Lieblingssohn meiner Eltern.",
+      "chinese": "- 我是最大的儿子，不知何故一直是我父母最喜欢的儿子。"
+    },
+    {
+      "id": "c85",
+      "index": 84,
+      "startTime": 255.24,
+      "endTime": 260.2,
+      "german": "- Ich verstehe, aber das ist doch nicht der Grund, weshalb er nicht mit dir redet.",
+      "chinese": "- 我明白，但这不是他不跟你说话的原因。"
+    },
+    {
+      "id": "c86",
+      "index": 85,
+      "startTime": 260.44,
+      "endTime": 263.0,
+      "german": "- Nein, der Grund ist, dass ich ihn nie unterstützt hab'.",
+      "chinese": "- 不，原因是我从来不支持他。"
+    },
+    {
+      "id": "c87",
+      "index": 86,
+      "startTime": 264.84,
+      "endTime": 266.24,
+      "german": "Ich hab' mir etwas überlegt.",
+      "chinese": "我一直在想一件事。"
+    },
+    {
+      "id": "c88",
+      "index": 87,
+      "startTime": 267.32,
+      "endTime": 268.73,
+      "german": "Ich bleibe hier.",
+      "chinese": "我会留在这里。"
+    },
+    {
+      "id": "c89",
+      "index": 88,
+      "startTime": 268.8,
+      "endTime": 270.64,
+      "german": "- Darf ich mich zu Ihnen setzen?",
+      "chinese": "- 我可以和你坐在一起吗？"
+    },
+    {
+      "id": "c90",
+      "index": 89,
+      "startTime": 271.0,
+      "endTime": 274.56,
+      "german": "- Währenddessen lernt Inge den charmanten Jacques kennen.",
+      "chinese": "- 与此同时，英格遇到了迷人的雅克。"
+    },
+    {
+      "id": "c91",
+      "index": 90,
+      "startTime": 274.56,
+      "endTime": 276.08,
+      "german": "- Ich esse nicht gern allein.",
+      "chinese": "- 我不喜欢一个人吃饭。"
+    },
+    {
+      "id": "c92",
+      "index": 91,
+      "startTime": 277.05,
+      "endTime": 277.8,
+      "german": "- Bitte!",
+      "chinese": "- 请！"
+    },
+    {
+      "id": "c93",
+      "index": 92,
+      "startTime": 278.2,
+      "endTime": 279.36,
+      "german": "- Danke!",
+      "chinese": "- 谢谢！"
+    },
+    {
+      "id": "c94",
+      "index": 93,
+      "startTime": 279.56,
+      "endTime": 281.0,
+      "german": "- Alles in Ordnung?",
+      "chinese": "- 一切都好吗？"
+    },
+    {
+      "id": "c95",
+      "index": 94,
+      "startTime": 281.73,
+      "endTime": 282.84,
+      "german": "- Mein Portemonnaie, ...",
+      "chinese": "- 我的钱包，..."
+    },
+    {
+      "id": "c96",
+      "index": 95,
+      "startTime": 285.44,
+      "endTime": 287.08,
+      "german": "... ich habe es im Hotel vergessen.",
+      "chinese": "……我把它忘在酒店了。"
+    },
+    {
+      "id": "c97",
+      "index": 96,
+      "startTime": 287.32,
+      "endTime": 289.36,
+      "german": "- Kein Problem, ich übernehme das.",
+      "chinese": "- 没问题，我会处理的。"
+    },
+    {
+      "id": "c98",
+      "index": 97,
+      "startTime": 289.8,
+      "endTime": 293.28,
+      "german": "- Schnell wird daraus mehr als nur Freundschaft.",
+      "chinese": "- 它很快就不仅仅是友谊了。"
+    },
+    {
+      "id": "c99",
+      "index": 98,
+      "startTime": 294.56,
+      "endTime": 297.0,
+      "german": "Doch Jacques hat ein Geheimnis.",
+      "chinese": "但雅克有一个秘密。"
+    },
+    {
+      "id": "c100",
+      "index": 99,
+      "startTime": 300.61,
+      "endTime": 301.52,
+      "german": "- Bremsen!",
+      "chinese": "- 刹车！"
+    },
+    {
+      "id": "c101",
+      "index": 100,
+      "startTime": 301.52,
+      "endTime": 302.8,
+      "german": "- Wie? - Bremsen!",
+      "chinese": "- 如何？ - 刹车！"
+    },
+    {
+      "id": "c102",
+      "index": 101,
+      "startTime": 302.8,
+      "endTime": 303.92,
+      "german": "- Wie? - Da! Ziehen, ziehen, ziehen, ziehen! Up!",
+      "chinese": "- 如何？ - 那里！拉，拉，拉，拉！向上！"
+    },
+    {
+      "id": "c103",
+      "index": 102,
+      "startTime": 303.92,
+      "endTime": 307.48,
+      "german": "- Nico und Selma treffen sich weiterhin heimlich im Park.",
+      "chinese": "- 尼科和塞尔玛继续在公园里秘密会面。"
+    },
+    {
+      "id": "c104",
+      "index": 103,
+      "startTime": 307.8,
+      "endTime": 309.12,
+      "german": "- Sorry … - Kein Problem.",
+      "chinese": "- 抱歉... - 没问题。"
+    },
+    {
+      "id": "c105",
+      "index": 104,
+      "startTime": 309.12,
+      "endTime": 311.84,
+      "german": "- Bis Pepe die Beiden im Park beobachtet.",
+      "chinese": "- 直到佩佩在公园里看着他们。"
+    },
+    {
+      "id": "c106",
+      "index": 105,
+      "startTime": 311.84,
+      "endTime": 313.4,
+      "german": "- Herr Al Pascha, das ist ja witzig!",
+      "chinese": "- 阿尔帕夏先生，这很有趣！"
+    },
+    {
+      "id": "c107",
+      "index": 106,
+      "startTime": 313.4,
+      "endTime": 316.0,
+      "german": "Ich seh' hier gerade Ihre Tochter mit meinem Bruder im Park.",
+      "chinese": "我刚刚在公园里看到你的女儿和我的兄弟。"
+    },
+    {
+      "id": "c108",
+      "index": 107,
+      "startTime": 316.05,
+      "endTime": 318.32,
+      "german": "Soll ich die beiden Turteltauben mal von Ihnen grüßen?",
+      "chinese": "我应该向这两只爱情鸟打个招呼吗？"
+    },
+    {
+      "id": "c109",
+      "index": 108,
+      "startTime": 319.05,
+      "endTime": 320.92,
+      "german": "Da wären sie bestimmt überrascht.",
+      "chinese": "他们肯定会感到惊讶。"
+    },
+    {
+      "id": "c110",
+      "index": 109,
+      "startTime": 323.0,
+      "endTime": 326.64,
+      "german": "- Selmas Eltern sind mehr als enttäuscht.",
+      "chinese": "- 塞尔玛的父母非常失望。"
+    },
+    {
+      "id": "c111",
+      "index": 110,
+      "startTime": 326.76,
+      "endTime": 327.84,
+      "german": "- Mein Vater ...",
+      "chinese": "- 我的父亲..."
+    },
+    {
+      "id": "c112",
+      "index": 111,
+      "startTime": 327.88,
+      "endTime": 330.96,
+      "german": "er hat irgendwie herausgefunden, dass ich nicht beim Sprachkurs bin.",
+      "chinese": "他不知何故发现我没有参加语言课程。"
+    },
+    {
+      "id": "c113",
+      "index": 112,
+      "startTime": 331.0,
+      "endTime": 332.6,
+      "german": "Er ist total sauer.",
+      "chinese": "他彻底生气了。"
+    },
+    {
+      "id": "c114",
+      "index": 113,
+      "startTime": 333.4,
+      "endTime": 335.72,
+      "german": "- Du weißt nicht, was du gemacht hast. Du bist so ein Idiot!",
+      "chinese": "- 你不知道你做了什么。你真是个白痴！"
+    },
+    {
+      "id": "c115",
+      "index": 114,
+      "startTime": 335.72,
+      "endTime": 337.64,
+      "german": "Halt dich einfach aus meinem Leben raus!",
+      "chinese": "远离我的生活！"
+    },
+    {
+      "id": "c116",
+      "index": 115,
+      "startTime": 339.2,
+      "endTime": 340.84,
+      "german": "- Wir können uns nicht mehr sehen, Nico.",
+      "chinese": "- 我们再也见不到对方了，尼科。"
+    },
+    {
+      "id": "c117",
+      "index": 116,
+      "startTime": 357.52,
+      "endTime": 358.44,
+      "german": "- Selma!",
+      "chinese": "-塞尔玛！"
+    },
+    {
+      "id": "c118",
+      "index": 117,
+      "startTime": 358.44,
+      "endTime": 360.88,
+      "german": "- Wie wird die Geschichte weitergehen?",
+      "chinese": "- 故事将如何继续？"
+    },
+    {
+      "id": "c119",
+      "index": 118,
+      "startTime": 361.24,
+      "endTime": 364.0,
+      "german": "Werden Nico und Selma sich wiedersehen?",
+      "chinese": "尼科和塞尔玛会再次见面吗？"
+    },
+    {
+      "id": "c120",
+      "index": 119,
+      "startTime": 371.44,
+      "endTime": 374.28,
+      "german": "- Sie können eine Ausbildung beginnen oder studieren.",
+      "chinese": "- 您可以开始培训或学习。"
+    },
+    {
+      "id": "c121",
+      "index": 120,
+      "startTime": 374.36,
+      "endTime": 377.6,
+      "german": "Ohne gute bis sehr gute Deutschkenntnisse geht das nicht.",
+      "chinese": "如果没有良好或非常好的德语知识，这是不可能的。"
+    },
+    {
+      "id": "c122",
+      "index": 121,
+      "startTime": 377.92,
+      "endTime": 381.0,
+      "german": "- Aber so wie ich das sehe, haben Sie schon viel Deutsch gelernt.",
+      "chinese": "- 但在我看来，你已经学了很多德语了。"
+    },
+    {
+      "id": "c123",
+      "index": 122,
+      "startTime": 384.0,
+      "endTime": 385.2,
+      "german": "- Herr Gonzáles?",
+      "chinese": "- 冈萨雷斯先生？"
+    },
+    {
+      "id": "c124",
+      "index": 123,
+      "startTime": 385.4,
+      "endTime": 389.08,
+      "german": "- Hm ... Ähm, 'tschuldigung.",
+      "chinese": "- 嗯...嗯，抱歉。"
+    },
+    {
+      "id": "c125",
+      "index": 124,
+      "startTime": 389.08,
+      "endTime": 391.08,
+      "german": "Könnten Sie das bitte noch einmal wiederholen?",
+      "chinese": "您能再说一遍吗？"
+    },
+    {
+      "id": "c126",
+      "index": 125,
+      "startTime": 391.2,
+      "endTime": 395.08,
+      "german": "- Ich habe gesagt, dass Sie für viele Ausbildungsberufe oder ein Studium",
+      "chinese": "- 我说你正在寻找很多学徒或学习机会"
+    },
+    {
+      "id": "c127",
+      "index": 126,
+      "startTime": 395.08,
+      "endTime": 397.44,
+      "german": "gute bis sehr gute Deutschkenntnisse brauchen.",
+      "chinese": "您需要精通德语。"
+    },
+    {
+      "id": "c128",
+      "index": 127,
+      "startTime": 397.8,
+      "endTime": 400.12,
+      "german": "- Ich hab' gerade mit B1-Niveau angefangen.",
+      "chinese": "- 我刚刚开始B1水平。"
+    },
+    {
+      "id": "c129",
+      "index": 128,
+      "startTime": 400.24,
+      "endTime": 403.6,
+      "german": "- Das klingt gut. Haben Sie die A2-Prüfung gemacht?",
+      "chinese": "- 听起来很好。你参加过A2考试吗？"
+    },
+    {
+      "id": "c130",
+      "index": 129,
+      "startTime": 404.44,
+      "endTime": 407.12,
+      "german": "- Hmhm. Aber ich hab' einen A2-Kurs gemacht.",
+      "chinese": "- 嗯。但我参加了A2课程。"
+    },
+    {
+      "id": "c131",
+      "index": 130,
+      "startTime": 407.2,
+      "endTime": 410.84,
+      "german": "- Ich bin mir sicher, dass Sie das können, aber ich bin mir auch sicher,",
+      "chinese": "- 我确信你可以，但我也确信"
+    },
+    {
+      "id": "c132",
+      "index": 131,
+      "startTime": 410.84,
+      "endTime": 414.92,
+      "german": "dass die meisten Betriebe einen Nachweis über Ihre Deutschkenntnisse verlangen.",
+      "chinese": "大多数公司都要求您提供德语技能证明。"
+    },
+    {
+      "id": "c133",
+      "index": 132,
+      "startTime": 414.96,
+      "endTime": 417.2,
+      "german": "Dafür müssen Sie eine Sprachprüfung machen.",
+      "chinese": "为此，您必须参加语言测试。"
+    },
+    {
+      "id": "c134",
+      "index": 133,
+      "startTime": 418.12,
+      "endTime": 420.32,
+      "german": "- Okay, dann mach' ich diese Spachprüfung.",
+      "chinese": "- 好吧，那我就参加这个语言测试。"
+    },
+    {
+      "id": "c135",
+      "index": 134,
+      "startTime": 420.32,
+      "endTime": 421.96,
+      "german": "Und dann kann ich eine Ausbildung machen?",
+      "chinese": "那我可以去实习吗？"
+    },
+    {
+      "id": "c136",
+      "index": 135,
+      "startTime": 422.08,
+      "endTime": 423.28,
+      "german": "- Mal sehen.",
+      "chinese": "- 让我们来看看。"
+    },
+    {
+      "id": "c137",
+      "index": 136,
+      "startTime": 423.28,
+      "endTime": 425.28,
+      "german": "Welchen Beruf möchten Sie denn lernen?",
+      "chinese": "你想学什么专业？"
+    },
+    {
+      "id": "c138",
+      "index": 137,
+      "startTime": 425.4,
+      "endTime": 427.04,
+      "german": "- Ich bin mir nicht sicher.",
+      "chinese": "- 我不知道。"
+    },
+    {
+      "id": "c139",
+      "index": 138,
+      "startTime": 427.08,
+      "endTime": 428.76,
+      "german": "- Sie sind sich unsicher? - Hm.",
+      "chinese": "- 你不确定吗？ - 唔。"
+    },
+    {
+      "id": "c140",
+      "index": 139,
+      "startTime": 429.44,
+      "endTime": 431.04,
+      "german": "Gibt es eine Schauspiel-Ausbildung?",
+      "chinese": "有表演训练吗？"
+    },
+    {
+      "id": "c141",
+      "index": 140,
+      "startTime": 432.04,
+      "endTime": 434.8,
+      "german": "- Sie können in Deutschland eine Schauspielschule besuchen.",
+      "chinese": "- 您可以就读德国的表演学校。"
+    },
+    {
+      "id": "c142",
+      "index": 141,
+      "startTime": 435.72,
+      "endTime": 437.72,
+      "german": "Aber da gibt es eine sehr schwere Aufnahmeprüfung.",
+      "chinese": "但有一个非常困难的入学考试。"
+    },
+    {
+      "id": "c143",
+      "index": 142,
+      "startTime": 438.48,
+      "endTime": 441.48,
+      "german": "Niemand kann Ihnen garantieren, dass Sie nach der Ausbildung",
+      "chinese": "没有人能保证你训练后"
+    },
+    {
+      "id": "c144",
+      "index": 143,
+      "startTime": 441.48,
+      "endTime": 442.92,
+      "german": "auch als Schauspieler arbeiten können.",
+      "chinese": "也可以当演员。"
+    },
+    {
+      "id": "c145",
+      "index": 144,
+      "startTime": 443.08,
+      "endTime": 446.72,
+      "german": "Die Situation auf dem Arbeitsmark ist für Schauspieler sehr schwierig.",
+      "chinese": "劳动力市场的形势对于演员来说非常困难。"
+    },
+    {
+      "id": "c146",
+      "index": 145,
+      "startTime": 446.76,
+      "endTime": 448.48,
+      "german": "- Hab' ich schon gehört, ja.",
+      "chinese": "- 我听说过，是的。"
+    },
+    {
+      "id": "c147",
+      "index": 146,
+      "startTime": 448.8,
+      "endTime": 450.32,
+      "german": "- Sie können es natürlich versuchen.",
+      "chinese": "- 你当然可以尝试。"
+    },
+    {
+      "id": "c148",
+      "index": 147,
+      "startTime": 451.2,
+      "endTime": 453.44,
+      "german": "Haben Sie denn vielleicht noch andere Interessen?",
+      "chinese": "您也许还有其他兴趣吗？"
+    },
+    {
+      "id": "c149",
+      "index": 148,
+      "startTime": 453.48,
+      "endTime": 455.4,
+      "german": "Oder gibt es etwas, das Sie sehr gut können?",
+      "chinese": "或者你有什么非常擅长的事情吗？"
+    },
+    {
+      "id": "c150",
+      "index": 149,
+      "startTime": 455.72,
+      "endTime": 459.8,
+      "german": "- Ja! Ich kann Fahrräder und Mopeds reparieren.",
+      "chinese": "- 是的！我可以修理自行车和轻便摩托车。"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "nw-b1-31-38483514",
+  "dwId": 38483514,
+  "level": "B1",
+  "episodeNumber": 31,
+  "title": "112",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 15.76,
+      "endTime": 18.12,
+      "german": "– Danke, das geht schon.",
+      "chinese": "– 谢谢，没关系。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 24.84,
+      "endTime": 27.12,
+      "german": "– Hat der Mann von der Versicherung schon angerufen?",
+      "chinese": "– 保险公司的人打电话了吗？"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 27.16,
+      "endTime": 28.64,
+      "german": "– Nein, noch nicht.",
+      "chinese": "- 不，还没有。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 28.68,
+      "endTime": 31.6,
+      "german": "Und ich hatte auch kein[e] Zeit zum Telefonieren.",
+      "chinese": "而且我也没有时间打电话。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 32.2,
+      "endTime": 35.04,
+      "german": "– Lisa, hast du vielleicht Zeit, den Unfallbericht einmal durchzulesen?",
+      "chinese": "– 丽莎，你也许有时间阅读事故报告吗？"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 35.08,
+      "endTime": 36.68,
+      "german": "– Na klar!",
+      "chinese": "- 当然，当然！"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 37.08,
+      "endTime": 38.6,
+      "german": "– Danke für Ihre Hilfe!",
+      "chinese": "- 感谢您的帮助！"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 38.68,
+      "endTime": 40.68,
+      "german": "– Kein Problem. Das mach ich doch gerne.",
+      "chinese": "- 没问题。我很乐意这样做。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 41.6,
+      "endTime": 45.68,
+      "german": "– Das könnten wir auch bei einer Tasse Tee machen, oder?",
+      "chinese": "– 我们可以用一杯茶做到这一点，对吗？"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 45.88,
+      "endTime": 48.92,
+      "german": "Trinken Sie eine Tasse mit, Frau Brunner?",
+      "chinese": "布伦纳女士，您想和我们一起喝一杯吗？"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 49.0,
+      "endTime": 50.08,
+      "german": "– Gerne.",
+      "chinese": "- 很高兴。"
+    }
+  ]
+}

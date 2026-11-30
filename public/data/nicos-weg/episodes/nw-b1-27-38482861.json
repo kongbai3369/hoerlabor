@@ -1,0 +1,369 @@
+{
+  "id": "nw-b1-27-38482861",
+  "dwId": 38482861,
+  "level": "B1",
+  "episodeNumber": 27,
+  "title": "Männer und Frauen",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 11.84,
+      "endTime": 14.36,
+      "german": "– Steckt ihr in einer Beziehungskrise?",
+      "chinese": "– 你正处于人际关系危机中吗？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 15.16,
+      "endTime": 16.2,
+      "german": "– Eine was?",
+      "chinese": "– 什么？"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 16.4,
+      "endTime": 18.4,
+      "german": "– Was Nina meint, ist:",
+      "chinese": "——妮娜的意思是："
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 19.08,
+      "endTime": 21.04,
+      "german": "Habt ihr euch gestritten?",
+      "chinese": "你们有争论吗？"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 21.56,
+      "endTime": 23.08,
+      "german": "– Nein.",
+      "chinese": "- 不。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 23.36,
+      "endTime": 25.0,
+      "german": "– Selma antwortet nicht.",
+      "chinese": "– 塞尔玛没有回答。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 25.04,
+      "endTime": 26.24,
+      "german": "Na und?",
+      "chinese": "所以呢？"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 26.28,
+      "endTime": 28.88,
+      "german": "Vielleicht hat sie einfach keine Zeit, mit dir zu schreiben.",
+      "chinese": "也许她只是没有时间给你写信。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 30.4,
+      "endTime": 32.36,
+      "german": "Und sie arbeitet doch jetzt auch, oder?",
+      "chinese": "她现在也工作了，对吧？"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 32.4,
+      "endTime": 34.32,
+      "german": "– Aber sie geht seit gestern nicht ans Telefon,",
+      "chinese": "– 但她从昨天起就没有接电话，"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 34.44,
+      "endTime": 36.52,
+      "german": "obwohl ich dreimal angerufen habe.",
+      "chinese": "尽管我打了三遍电话。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 36.6,
+      "endTime": 38.0,
+      "german": "– Ja, das kann tausend Gründe haben.",
+      "chinese": "– 是的，可能有一千个原因。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 38.04,
+      "endTime": 40.56,
+      "german": "Wahrscheinlich hat sie einfach keine Zeit.",
+      "chinese": "她可能只是没有时间。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 41.56,
+      "endTime": 43.24,
+      "german": "– Ich denke ja:",
+      "chinese": "- 我认为是这样："
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 44.0,
+      "endTime": 45.72,
+      "german": "Sie will dich testen.",
+      "chinese": "她想考验你。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 46.76,
+      "endTime": 48.48,
+      "german": "Sie will nicht, dass du aufgibst!",
+      "chinese": "她不想让你放弃！"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 48.52,
+      "endTime": 49.6,
+      "german": "– So ein Unsinn!",
+      "chinese": "——真是胡说八道！"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 49.64,
+      "endTime": 51.56,
+      "german": "– Das ist überhaupt gar kein Unsinn.",
+      "chinese": "——这根本不是废话。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 51.76,
+      "endTime": 53.56,
+      "german": "– Selma hat deinen Anruf bestimmt gesehen.",
+      "chinese": "– 塞尔玛肯定看到了你的电话。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 53.68,
+      "endTime": 55.68,
+      "german": "Jetzt warte mal ab, sonst nervst du sie nur.",
+      "chinese": "现在等一下，否则你只会惹恼她。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 55.72,
+      "endTime": 58.92,
+      "german": "– Obwohl sie deinen Anruf gesehen hat, geht sie nicht ran.",
+      "chinese": "– 尽管她看到了你的电话，但她没有接听。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 58.96,
+      "endTime": 60.24,
+      "german": "Komisch.",
+      "chinese": "有趣的。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 60.44,
+      "endTime": 62.2,
+      "german": "Ich denke,",
+      "chinese": "我认为，"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 63.24,
+      "endTime": 65.4,
+      "german": "sie ist doch sauer.",
+      "chinese": "她很生气。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 65.92,
+      "endTime": 68.32,
+      "german": "Vielleicht hast du irgendwas Falsches gesagt.",
+      "chinese": "也许你说错了什么。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 68.52,
+      "endTime": 71.4,
+      "german": "– Nein, wir haben nur über ihr Praktikum geredet.",
+      "chinese": "– 不，我们只是谈论她的实习。"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 71.48,
+      "endTime": 73.84,
+      "german": "– Die Frage ist nicht, worüber ihr gesprochen habt,",
+      "chinese": "– 问题不在于你谈论什么，"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 73.88,
+      "endTime": 76.16,
+      "german": "sondern was du gesagt hast.",
+      "chinese": "但你说的。"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 76.24,
+      "endTime": 79.52,
+      "german": "Zwischen Männern und Frauen, da gibt’s manchmal …",
+      "chinese": "男人和女人之间，有时..."
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 79.84,
+      "endTime": 81.88,
+      "german": "Kommunikationsprobleme.",
+      "chinese": "沟通问题。"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 82.04,
+      "endTime": 83.08,
+      "german": "Mhm.",
+      "chinese": "嗯。"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 83.24,
+      "endTime": 85.52,
+      "german": "Ja, vielleicht ist Selma sauer,",
+      "chinese": "是的，也许塞尔玛生气了，"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 85.56,
+      "endTime": 87.72,
+      "german": "obwohl für dich alles okay ist.",
+      "chinese": "尽管一切对你来说都很好。"
+    },
+    {
+      "id": "c34",
+      "index": 33,
+      "startTime": 88.56,
+      "endTime": 89.64,
+      "german": "Oder ihr ist irgendwas passiert.",
+      "chinese": "或者她出了什么事情。"
+    },
+    {
+      "id": "c35",
+      "index": 34,
+      "startTime": 89.68,
+      "endTime": 90.84,
+      "german": "Das kann natürlich auch sein.",
+      "chinese": "当然也可以是这样。"
+    },
+    {
+      "id": "c36",
+      "index": 35,
+      "startTime": 90.88,
+      "endTime": 91.68,
+      "german": "– Sebastian!",
+      "chinese": "——塞巴斯蒂安！"
+    },
+    {
+      "id": "c37",
+      "index": 36,
+      "startTime": 91.72,
+      "endTime": 92.56,
+      "german": "– Was denn?",
+      "chinese": "- 什么？"
+    },
+    {
+      "id": "c38",
+      "index": 37,
+      "startTime": 92.6,
+      "endTime": 93.68,
+      "german": "– Mann!",
+      "chinese": "- 男人！"
+    },
+    {
+      "id": "c39",
+      "index": 38,
+      "startTime": 93.8,
+      "endTime": 95.68,
+      "german": "Du sollst ihn nicht verunsichern, sondern ihm helfen.",
+      "chinese": "你不应该让他不安，而应该帮助他。"
+    },
+    {
+      "id": "c40",
+      "index": 39,
+      "startTime": 95.72,
+      "endTime": 97.76,
+      "german": "– Ich helf ihm doch!",
+      "chinese": "– 我会帮助他！"
+    },
+    {
+      "id": "c41",
+      "index": 40,
+      "startTime": 98.56,
+      "endTime": 101.0,
+      "german": "– Hm. Ich muss das klären.",
+      "chinese": "- 唔。我必须澄清这一点。"
+    },
+    {
+      "id": "c42",
+      "index": 41,
+      "startTime": 105.6,
+      "endTime": 107.64,
+      "german": "– Also, Basti, du hast wirklich gar keine Ahnung.",
+      "chinese": "– 好吧，巴斯蒂，你真的不知道。"
+    },
+    {
+      "id": "c43",
+      "index": 42,
+      "startTime": 107.88,
+      "endTime": 108.68,
+      "german": "Von nichts!",
+      "chinese": "什么也没有！"
+    },
+    {
+      "id": "c44",
+      "index": 43,
+      "startTime": 108.76,
+      "endTime": 109.52,
+      "german": "– Von nichts.",
+      "chinese": "——从无到有。"
+    },
+    {
+      "id": "c45",
+      "index": 44,
+      "startTime": 109.6,
+      "endTime": 110.64,
+      "german": "– Von nichts.",
+      "chinese": "——从无到有。"
+    }
+  ]
+}

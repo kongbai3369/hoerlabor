@@ -1,0 +1,121 @@
+{
+  "id": "nw-a1-53-40481449",
+  "dwId": 40481449,
+  "level": "A1",
+  "episodeNumber": 53,
+  "title": "Wie war dein Urlaub?",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 17.04,
+      "endTime": 20.72,
+      "german": "– Auf jeden Fall. Ich freue mich auch, dass ich wieder da bin.",
+      "chinese": "- 无论如何。我也很高兴能回来。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 21.04,
+      "endTime": 23.56,
+      "german": "Ich schlafe heute Nacht im Hotel, morgen habe ich noch einen Termin,",
+      "chinese": "今晚我在酒店睡觉，明天我还有一个约会，"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 23.6,
+      "endTime": 25.24,
+      "german": "dann komme ich nach Hause.",
+      "chinese": "然后我就回家了。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 25.56,
+      "endTime": 26.96,
+      "german": "Mit dem Zug, genau.",
+      "chinese": "确切地说，坐火车。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 27.52,
+      "endTime": 30.48,
+      "german": "Ja, es waren nur zwei Wochen. Kaum zu glauben …",
+      "chinese": "是的，只有两周。很难相信……"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 31.76,
+      "endTime": 34.2,
+      "german": "Ja, der Urlaub war großartig.",
+      "chinese": "是的，假期过得真好。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 34.6,
+      "endTime": 37.12,
+      "german": "Ja, natürlich war ich schwimmen.",
+      "chinese": "是的，我当然去游泳了。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 37.32,
+      "endTime": 39.08,
+      "german": "Das Meer war fantastisch.",
+      "chinese": "大海太棒了。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 39.32,
+      "endTime": 42.32,
+      "german": "Ja. Ja, ich vermisse den Strand jetzt schon.",
+      "chinese": "是的。是的，我已经开始想念海滩了。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 44.32,
+      "endTime": 48.48,
+      "german": "Oh, ich habe viele Fotos gemacht: von den Bergen, vom Strand …",
+      "chinese": "哦，我拍了很多照片：山上的、海滩上的……"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 48.72,
+      "endTime": 51.8,
+      "german": "Was? … Ja, natürlich hab ich auch Fotos vom Hotel gemacht.",
+      "chinese": "什么？ ……是的，当然我也拍了酒店的照片。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 51.84,
+      "endTime": 53.32,
+      "german": "Wieso willst du das wissen?",
+      "chinese": "你为什么想知道这个？"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 53.36,
+      "endTime": 55.64,
+      "german": "Hotels sind alle gleich.",
+      "chinese": "酒店都是一样的。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 55.72,
+      "endTime": 58.96,
+      "german": "Ach, keine Sorge! Ich hab mich großartig entspannt.",
+      "chinese": "噢，别担心！我放松了很多。"
+    }
+  ]
+}

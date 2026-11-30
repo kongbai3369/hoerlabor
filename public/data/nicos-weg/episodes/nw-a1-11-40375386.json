@@ -1,0 +1,249 @@
+{
+  "id": "nw-a1-11-40375386",
+  "dwId": 40375386,
+  "level": "A1",
+  "episodeNumber": 11,
+  "title": "Adressen",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 9.32,
+      "endTime": 12.32,
+      "german": "– So, hier ist noch meine Handynummer.",
+      "chinese": "– 嗯，这是我的手机号码。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 12.48,
+      "endTime": 14.56,
+      "german": "– Ist das eine Zwei oder eine Sieben?",
+      "chinese": "– 那是二还是七？"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 14.6,
+      "endTime": 23.04,
+      "german": "– Das ist eine Sieben … 0173 90 76 34 29 58.",
+      "chinese": "– 那是七……0173 90 76 34 29 58。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 23.36,
+      "endTime": 30.16,
+      "german": "– 0173 90 76 34 29 58.",
+      "chinese": "– 0173 90 76 34 29 58。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 30.68,
+      "endTime": 31.84,
+      "german": "– Alles klar, danke.",
+      "chinese": "– 好的，谢谢。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 32.0,
+      "endTime": 33.48,
+      "german": "– Ja, hallo! Wie heißt du?",
+      "chinese": "– 是的，你好！你叫什么名字？"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 33.52,
+      "endTime": 35.16,
+      "german": "– Nico, wie geht’s?",
+      "chinese": "– 尼科，你好吗？"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 35.2,
+      "endTime": 36.56,
+      "german": "– Danke, danke, mir geht’s gut.",
+      "chinese": "– 谢谢你，谢谢你，我很好。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 36.6,
+      "endTime": 38.28,
+      "german": "– Oh mein Gott … – Wie geht’s dir?",
+      "chinese": "– 天哪... – 你好吗？"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 38.32,
+      "endTime": 39.96,
+      "german": "– Hmm. Nicht so gut.",
+      "chinese": "– 嗯。不太好。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 40.0,
+      "endTime": 42.12,
+      "german": "– Nicht so gut? Warum nicht so gut?",
+      "chinese": "- 不太好？为什么不那么好呢？"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 42.16,
+      "endTime": 46.24,
+      "german": "– Meine Tasche. Meine Tasche ... Tasche verloren ...",
+      "chinese": "– 我的包。我的包……包丢了……"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 46.28,
+      "endTime": 48.84,
+      "german": "– Oh, okay, Moment ...",
+      "chinese": "– 哦，好吧，等一下......"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 49.0,
+      "endTime": 52.72,
+      "german": "Du hast deine Tasche verloren? Wie ist das passiert?",
+      "chinese": "你丢了包吗？这是怎么发生的？"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 53.12,
+      "endTime": 53.84,
+      "german": "– Hallo?",
+      "chinese": "- 你好？"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 53.88,
+      "endTime": 55.76,
+      "german": "– Oh, hallo ... Wer bist du denn?",
+      "chinese": "– 哦，你好...你是谁？"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 56.08,
+      "endTime": 59.36,
+      "german": "– Entschuldigung. Ich bin nicht Nico. Mein Name ist Lisa.",
+      "chinese": "- 打扰一下。我不是尼科。我叫丽莎。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 59.84,
+      "endTime": 63.08,
+      "german": "Nico spricht nicht so gut Deutsch. Er sucht seine Tasche.",
+      "chinese": "尼科德语说得不太好。他正在寻找他的包。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 63.16,
+      "endTime": 65.8,
+      "german": "Seine Tasche ist schwarz und ...",
+      "chinese": "他的包是黑色的..."
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 69.96,
+      "endTime": 72.64,
+      "german": "... sie hat einen Aufnäher mit einem Fahrrad.",
+      "chinese": "...她有一个带有自行车的补丁。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 72.72,
+      "endTime": 73.56,
+      "german": "– Okay.",
+      "chinese": "- 好的。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 73.6,
+      "endTime": 74.96,
+      "german": "– Nicos Pass ist in der Tasche.",
+      "chinese": "– 尼科的护照在他的口袋里。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 75.04,
+      "endTime": 79.92,
+      "german": "Also wenn ihr die Tasche findet, dann gebt sie bitte bei der Polizeistelle Ost ab.",
+      "chinese": "因此，如果您找到这个包，请将其交给东部警察局。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 80.12,
+      "endTime": 83.48,
+      "german": "Die ist in der Schreinerstraße 144.",
+      "chinese": "地址：Schreinerstrasse 144。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 83.56,
+      "endTime": 85.56,
+      "german": "– Scheinerstraße 144?",
+      "chinese": "– 沙纳大街 144 号？"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 85.6,
+      "endTime": 92.72,
+      "german": "– Nein, Schreinerstraße, mit „R“, S-C-H-R-E-I-N-E-R.",
+      "chinese": "– 不，Schreinerstraße，带有“R”，S-C-H-R-E-I-N-E-R。"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 92.76,
+      "endTime": 94.96,
+      "german": "Und die Hausnummer ist die 144.",
+      "chinese": "门牌号是144。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 95.08,
+      "endTime": 97.24,
+      "german": "– Danke euch! Viel Glück!",
+      "chinese": "- 谢谢你！祝你好运！"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 98.68,
+      "endTime": 99.6,
+      "german": "– Was soll das denn?",
+      "chinese": "——这是什么意思？"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 99.64,
+      "endTime": 100.52,
+      "german": "– Entschuldigung ...",
+      "chinese": "- 对不起..."
+    }
+  ]
+}

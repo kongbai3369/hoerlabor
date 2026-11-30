@@ -1,0 +1,201 @@
+{
+  "id": "nw-a1-20-40392667",
+  "dwId": 40392667,
+  "level": "A1",
+  "episodeNumber": 20,
+  "title": "Andere Länder",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 12.4,
+      "endTime": 13.72,
+      "german": "– War die Party gut?",
+      "chinese": "– 聚会好吗？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 13.76,
+      "endTime": 16.44,
+      "german": "– Sehr gut! Die Party war super!",
+      "chinese": "- 非常好！聚会太棒了！"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 16.6,
+      "endTime": 18.44,
+      "german": "– International, oder?",
+      "chinese": "– 国际，对吗？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 18.48,
+      "endTime": 24.2,
+      "german": "Marc kommt aus Frankreich, Sascha aus Russland und Selma aus Syrien.",
+      "chinese": "马克来自法国，萨沙来自俄罗斯，塞尔玛来自叙利亚。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 24.24,
+      "endTime": 28.76,
+      "german": "– Selma – ist sie … refugee?",
+      "chinese": "– 塞尔玛 – 她是……难民吗？"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 29.0,
+      "endTime": 30.56,
+      "german": "– Ja, sie ist ein Flüchtling.",
+      "chinese": "– 是的，她是难民。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 30.6,
+      "endTime": 32.08,
+      "german": "– Flüchtling.",
+      "chinese": "– 难民。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 32.36,
+      "endTime": 34.4,
+      "german": "– Darf Selma in Deutschland bleiben?",
+      "chinese": "– 塞尔玛可以留在德国吗？"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 34.44,
+      "endTime": 37.44,
+      "german": "– Keine Ahnung. Sie hat noch keine Aufenthaltserlaubnis.",
+      "chinese": "- 不知道。她还没有居留证。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 37.48,
+      "endTime": 39.36,
+      "german": "– Sie spricht sehr gut Deutsch!",
+      "chinese": "– 她德语说得很好！"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 39.4,
+      "endTime": 43.88,
+      "german": "– Stimmt. Sie macht einen Deutschkurs und lernt sehr schnell.",
+      "chinese": "- 真的。她正在学习德语课程并且学得很快。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 44.48,
+      "endTime": 47.48,
+      "german": "Und welche Sprachen sprichst du, Nico?",
+      "chinese": "尼科，你会说什么语言？"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 48.84,
+      "endTime": 51.96,
+      "german": "– Englisch. Na ja ... ein bisschen.",
+      "chinese": "- 英语。嗯……一点点。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 52.0,
+      "endTime": 55.48,
+      "german": "– Und Spanisch und ein bisschen Deutsch.",
+      "chinese": "– 还有西班牙语和一点德语。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 55.6,
+      "endTime": 62.12,
+      "german": "– Ja, ich spreche Spanisch, ein bisschen Englisch und ein bisschen Deutsch.",
+      "chinese": "– 是的，我会说西班牙语、一点英语和一点德语。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 63.12,
+      "endTime": 64.96,
+      "german": "Welche Sprachen sprichst du?",
+      "chinese": "你会说哪几种语言？"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 65.12,
+      "endTime": 70.2,
+      "german": "– Ich spreche Deutsch, Englisch und Italienisch, aber sehr schlecht.",
+      "chinese": "– 我会说德语、英语和意大利语，但很差。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 71.8,
+      "endTime": 74.28,
+      "german": "– Woher kommst du? Welche Sprachen sprichst du?",
+      "chinese": "- 你从哪里来的？你会说哪几种语言？"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 74.32,
+      "endTime": 75.56,
+      "german": "– Ich komme aus Thailand.",
+      "chinese": "– 我来自泰国。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 75.64,
+      "endTime": 81.0,
+      "german": "Ich spreche Thai, Chinesisch, Englisch, Deutsch, Französisch und Italienisch.",
+      "chinese": "我会说泰语、汉语、英语、德语、法语和意大利语。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 81.04,
+      "endTime": 82.24,
+      "german": "– Wow.",
+      "chinese": "-哇。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 83.24,
+      "endTime": 84.72,
+      "german": "– Freunde!",
+      "chinese": "- 朋友们！"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 85.68,
+      "endTime": 87.84,
+      "german": "So, kommt mal schnell her!",
+      "chinese": "所以，快点过来吧！"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 88.56,
+      "endTime": 94.24,
+      "german": "Das Foto von deiner Tante Yara. Es gibt eine Antwort und eine Adresse.",
+      "chinese": "你雅拉阿姨的照片。有一个答案和一个地址。"
+    }
+  ]
+}

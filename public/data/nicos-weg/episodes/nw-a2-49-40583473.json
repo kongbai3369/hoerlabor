@@ -1,0 +1,297 @@
+{
+  "id": "nw-a2-49-40583473",
+  "dwId": 40583473,
+  "level": "A2",
+  "episodeNumber": 49,
+  "title": "Berufswahl",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 11.0,
+      "endTime": 11.96,
+      "german": "– Hat’s geschmeckt?",
+      "chinese": "– 味道好吗？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 12.0,
+      "endTime": 13.28,
+      "german": "– Sehr gut, vielen Dank!",
+      "chinese": "– 很好，非常感谢！"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 13.64,
+      "endTime": 15.52,
+      "german": "– Passt schon, geht aufs Haus.",
+      "chinese": "– 没关系，就在房子里。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 15.8,
+      "endTime": 17.6,
+      "german": "– Aber ich bin der böse Bruder. Schon vergessen?",
+      "chinese": "– 但我是坏兄弟。已经忘记了吗？"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 17.64,
+      "endTime": 19.08,
+      "german": "– Aber nicht mein böser Bruder.",
+      "chinese": "– 但不是我的坏兄弟。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 19.12,
+      "endTime": 19.88,
+      "german": "– Danke.",
+      "chinese": "- 谢谢。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 21.04,
+      "endTime": 22.8,
+      "german": "– Konntest du denn mit Nico reden?",
+      "chinese": "– 你能和尼科谈谈吗？"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 23.16,
+      "endTime": 25.72,
+      "german": "– Mehr oder weniger. Wir haben ja seit Jahren kaum Kontakt.",
+      "chinese": "- 或多或少。我们已经很多年没有太多联系了。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 27.52,
+      "endTime": 28.64,
+      "german": "– Wieso eigentlich nicht?",
+      "chinese": "– 为什么不呢？"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 29.4,
+      "endTime": 30.96,
+      "german": "– Das ist ’ne lange Geschichte.",
+      "chinese": "– 这是一个很长的故事。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 31.44,
+      "endTime": 32.4,
+      "german": "– Hm.",
+      "chinese": "- 唔。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 43.76,
+      "endTime": 45.2,
+      "german": "Ich hab Zeit.",
+      "chinese": "我有时间。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 48.4,
+      "endTime": 53.44,
+      "german": "– Ich bin der Älteste und war irgendwie schon immer der Lieblingssohn meiner Eltern.",
+      "chinese": "– 我是最大的儿子，不知何故一直是我父母最喜欢的儿子。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 53.68,
+      "endTime": 56.16,
+      "german": "Nach der Schule hab ich im Gegensatz zu Nico studiert",
+      "chinese": "放学后，我和尼科不同，学习了"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 56.2,
+      "endTime": 59.24,
+      "german": "und das Studium dann mit ’ner sehr guten Note abgeschlossen.",
+      "chinese": "然后以非常好的成绩完成了学业。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 59.68,
+      "endTime": 62.52,
+      "german": "Dann bin ich nach Deutschland gegangen, um hier eine Firma zu gründen.",
+      "chinese": "然后我去了德国，在这里创办了一家公司。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 62.76,
+      "endTime": 63.92,
+      "german": "– Wow.",
+      "chinese": "-哇。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 65.16,
+      "endTime": 66.92,
+      "german": "– Unsere Eltern waren sehr stolz,",
+      "chinese": "– 我们的父母非常自豪，"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 66.96,
+      "endTime": 71.88,
+      "german": "denn sie wollten einen Arzt, Anwalt oder Geschäftsführer in der Familie haben.",
+      "chinese": "因为他们希望家里有一位医生、律师或企业经理。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 73.92,
+      "endTime": 75.0,
+      "german": "Mein Vater hat immer gesagt:",
+      "chinese": "我父亲总是说："
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 75.04,
+      "endTime": 79.8,
+      "german": "„Ihr müsst Medizin, Maschinenbau oder Jura studieren. Das hat Zukunft.“",
+      "chinese": "“你必须学习医学、机械工程或法律。那是有前途的。”"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 80.88,
+      "endTime": 82.56,
+      "german": "– Und Nico wollte das nicht.",
+      "chinese": "– 尼科不想这样。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 82.6,
+      "endTime": 84.12,
+      "german": "– Nico ist kein Akademiker.",
+      "chinese": "– 尼科不是学者。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 84.2,
+      "endTime": 87.16,
+      "german": "Nico will anpacken – beruflich und privat.",
+      "chinese": "尼科希望以专业和私下的方式参与进来。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 87.2,
+      "endTime": 88.8,
+      "german": "Er wollte immer ’n Handwerk lernen.",
+      "chinese": "他一直想学一门手艺。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 89.96,
+      "endTime": 95.28,
+      "german": "– Ich verstehe. Aber das ist doch nicht der Grund, weshalb er nicht mit dir redet.",
+      "chinese": "- 我明白。但这并不是他不跟你说话的原因。"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 95.36,
+      "endTime": 98.6,
+      "german": "– Nein. Der Grund ist, dass ich ihn nie unterstützt hab.",
+      "chinese": "- 不，原因是我从来不支持他。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 100.04,
+      "endTime": 101.84,
+      "german": "– Und jetzt willst du es wiedergutmachen?",
+      "chinese": "– 现在你想补偿我吗？"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 102.64,
+      "endTime": 104.44,
+      "german": "– Keine Ahnung …",
+      "chinese": "- 不知道……"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 107.28,
+      "endTime": 109.2,
+      "german": "– Vertrauen entsteht nicht von heute auf morgen.",
+      "chinese": "– 信任不是一朝一夕就能产生的。"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 109.24,
+      "endTime": 113.04,
+      "german": "– Ich weiß. Ich kann warten.",
+      "chinese": "- 我知道。我可以等。"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 117.92,
+      "endTime": 120.4,
+      "german": "– Deine Firma, was macht die denn so?",
+      "chinese": "– 你的公司是做什么的？"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 120.8,
+      "endTime": 123.8,
+      "german": "– Wir entwickeln Apps und im Prinzip alles, was digital ist.",
+      "chinese": "– 我们开发应用程序以及基本上所有数字化的东西。"
+    },
+    {
+      "id": "c34",
+      "index": 33,
+      "startTime": 123.84,
+      "endTime": 124.68,
+      "german": "– Echt?",
+      "chinese": "- 真的吗？"
+    },
+    {
+      "id": "c35",
+      "index": 34,
+      "startTime": 124.72,
+      "endTime": 127.4,
+      "german": "– Ja. Wieso?",
+      "chinese": "- 是的。怎么会？"
+    },
+    {
+      "id": "c36",
+      "index": 35,
+      "startTime": 128.6,
+      "endTime": 130.92,
+      "german": "– Ich hab da schon lange eine Idee …",
+      "chinese": "– 我有一个想法很久了......"
+    }
+  ]
+}

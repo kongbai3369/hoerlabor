@@ -1,0 +1,233 @@
+{
+  "id": "nw-a2-71-40605395",
+  "dwId": 40605395,
+  "level": "A2",
+  "episodeNumber": 71,
+  "title": "Meiner Meinung nach",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 8.96,
+      "endTime": 10.2,
+      "german": "– Mein Vater.",
+      "chinese": "- 我的父亲。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 10.24,
+      "endTime": 13.4,
+      "german": "Er hat irgendwie herausgefunden, dass ich nicht beim Sprachkurs bin.",
+      "chinese": "他不知何故发现我没有参加语言课程。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 13.56,
+      "endTime": 15.04,
+      "german": "Er ist total sauer!",
+      "chinese": "他彻底生气了！"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 15.52,
+      "endTime": 16.96,
+      "german": "– Was? Aber ... wie?",
+      "chinese": "- 什么？但如何呢？"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 17.0,
+      "endTime": 18.56,
+      "german": "– Keine Ahnung, Nico. Ich muss gehen.",
+      "chinese": "– 我不知道，尼科。我得走了。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 18.64,
+      "endTime": 20.76,
+      "german": "– Ich denke nicht, dass er irgendetwas ahnt.",
+      "chinese": "– 我认为他没有怀疑任何事情。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 20.8,
+      "endTime": 23.68,
+      "german": "– Ich glaube schon. Es tut mir leid!",
+      "chinese": "- 我想是的。对不起！"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 26.24,
+      "endTime": 27.76,
+      "german": "– Hey, Nico.",
+      "chinese": "– 嘿，尼科。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 28.24,
+      "endTime": 30.6,
+      "german": "Wo will Selma denn hin?",
+      "chinese": "塞尔玛想去哪里？"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 31.56,
+      "endTime": 34.92,
+      "german": "Ich soll dich von ... Herrn Al-Pascha grüßen, ihrem Vater.",
+      "chinese": "我是你父亲阿尔帕夏先生向你致意的。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 34.96,
+      "endTime": 36.56,
+      "german": "Ich hab grad mit ihm telefoniert.",
+      "chinese": "我刚刚和他通了电话。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 37.44,
+      "endTime": 38.36,
+      "german": "– Du hast was?",
+      "chinese": "– 你有什么？"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 38.4,
+      "endTime": 40.88,
+      "german": "– Ich hab mit Selmas Vater telefoniert.",
+      "chinese": "– 我通过电话与塞尔玛的父亲交谈。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 40.92,
+      "endTime": 42.88,
+      "german": "– Und ihm gesagt, dass wir hier sind.",
+      "chinese": "– 并告诉他我们在这里。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 42.92,
+      "endTime": 43.92,
+      "german": "– Ja.",
+      "chinese": "- 是的。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 44.52,
+      "endTime": 46.8,
+      "german": "– Du weißt nicht, was du gemacht hast! Du bist so ein Idiot!",
+      "chinese": "– 你不知道你做了什么！你真是个白痴！"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 46.84,
+      "endTime": 48.12,
+      "german": "– Spinnst du?",
+      "chinese": "- 你疯了？"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 48.24,
+      "endTime": 49.52,
+      "german": "– Es war alles in Ordnung.",
+      "chinese": "– 一切都很好。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 49.6,
+      "endTime": 52.72,
+      "german": "Dann kommst du, Selma kriegt Riesenärger und du bist schuld!",
+      "chinese": "那你来吧，塞尔玛遇到了很多麻烦，都是你的错！"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 52.8,
+      "endTime": 55.16,
+      "german": "– Ich find nicht, dass ich an irgendwas Schuld hab.",
+      "chinese": "– 我不认为我应该为任何事情负责。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 55.2,
+      "endTime": 56.84,
+      "german": "Was ist denn eigentlich dein Problem?",
+      "chinese": "你的问题到底是什么？"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 56.88,
+      "endTime": 59.68,
+      "german": "– Selmas Eltern denken, dass sie beim Deutschunterricht ist.",
+      "chinese": "– 塞尔玛的父母认为她正在上德语课。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 59.72,
+      "endTime": 61.48,
+      "german": "Sie darf sich nicht mit mir treffen.",
+      "chinese": "她不被允许与我见面。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 61.52,
+      "endTime": 63.48,
+      "german": "– Seid ihr beiden … zusammen?",
+      "chinese": "– 你们两个……在一起吗？"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 63.52,
+      "endTime": 64.76,
+      "german": "– Nein, wir sind nur Freunde,",
+      "chinese": "– 不，我们只是朋友，"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 64.8,
+      "endTime": 66.56,
+      "german": "aber das ist jetzt vielleicht alles vorbei.",
+      "chinese": "但也许现在一切都结束了。"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 66.6,
+      "endTime": 71.72,
+      "german": "– Nico, das ist mir echt ... Es tut mir leid. Ich wusste das nicht.",
+      "chinese": "– 尼科，我是真的……对不起。我不知道。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 73.72,
+      "endTime": 76.48,
+      "german": "– Halt dich einfach aus meinem Leben raus!",
+      "chinese": "– 远离我的生活！"
+    }
+  ]
+}

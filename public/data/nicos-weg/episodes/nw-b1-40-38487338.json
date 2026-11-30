@@ -1,0 +1,273 @@
+{
+  "id": "nw-b1-40-38487338",
+  "dwId": 38487338,
+  "level": "B1",
+  "episodeNumber": 40,
+  "title": "Studium und Beruf",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 8.72,
+      "endTime": 12.72,
+      "german": "– Juhu! Ja!",
+      "chinese": "- 耶！是的！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 12.76,
+      "endTime": 14.32,
+      "german": "– Was ist denn los?",
+      "chinese": "- 那么这是怎么回事？"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 14.36,
+      "endTime": 16.08,
+      "german": "– Alles in Ordnung?",
+      "chinese": "- 一切都好吗？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 16.36,
+      "endTime": 18.52,
+      "german": "– Wisst ihr, wer vor euch steht?",
+      "chinese": "– 你知道站在你面前的是谁吗？"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 19.52,
+      "endTime": 21.88,
+      "german": "– Ein Mann, der blöde Fragen stellt?",
+      "chinese": "– 一个问愚蠢问题的人？"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 23.36,
+      "endTime": 28.48,
+      "german": "– Der Mann mit dem besten Abschluss im gesamten Jahrgang.",
+      "chinese": "– 全年获得最佳学位的人。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 28.52,
+      "endTime": 29.96,
+      "german": "– Nein!",
+      "chinese": "- 不！"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 30.08,
+      "endTime": 31.28,
+      "german": "– Gratuliere!",
+      "chinese": "– 恭喜！"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 31.44,
+      "endTime": 32.88,
+      "german": "– Schön!",
+      "chinese": "- 好的！"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 33.2,
+      "endTime": 34.48,
+      "german": "– Das ist ja toll!",
+      "chinese": "- 那太棒了！"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 34.56,
+      "endTime": 40.52,
+      "german": "– Ja. Tja, das bedeutet: Ein Ende meines Studiengangs ist in Sicht.",
+      "chinese": "- 是的。嗯，这意味着：我的学业即将结束。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 40.68,
+      "endTime": 42.16,
+      "german": "– Dein Studium ist erst beendet,",
+      "chinese": "– 你的学业刚刚结束，"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 42.2,
+      "endTime": 44.68,
+      "german": "wenn du deine Studiengebühren abbezahlt hast.",
+      "chinese": "一旦你还清了学费。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 45.44,
+      "endTime": 47.84,
+      "german": "– Tja, wenn ich erst mal arbeite, wird das kein Problem.",
+      "chinese": "– 好吧，一旦我开始工作，那就不成问题了。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 47.92,
+      "endTime": 51.2,
+      "german": "Könnt ihr euch an die Fotos erinnern, die ich für die Zeitschrift gemacht hab?",
+      "chinese": "你还记得我为杂志拍的照片吗？"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 51.24,
+      "endTime": 52.12,
+      "german": "– Mhm.",
+      "chinese": "– 嗯。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 52.4,
+      "endTime": 54.52,
+      "german": "Die Berufsporträts?",
+      "chinese": "专业肖像照？"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 55.64,
+      "endTime": 58.56,
+      "german": "Die Redakteurin hat mir schon einen Job angeboten.",
+      "chinese": "编辑已经给我提供了一份工作。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 58.68,
+      "endTime": 59.56,
+      "german": "– Krass!",
+      "chinese": "- 凉爽的！"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 59.6,
+      "endTime": 61.32,
+      "german": "Und nimmst du ihn an?",
+      "chinese": "你接受吗？"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 62.08,
+      "endTime": 64.6,
+      "german": "– Ich weiß noch nicht. Dann wär ich ja angestellt.",
+      "chinese": "- 我还不知道。然后我就会被雇用。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 64.64,
+      "endTime": 66.68,
+      "german": "– Und du willst dich lieber selbstständig machen?",
+      "chinese": "– 您更愿意成为自营职业者吗？"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 67.8,
+      "endTime": 68.88,
+      "german": "– Schon …",
+      "chinese": "- 已经 …"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 69.16,
+      "endTime": 71.8,
+      "german": "– Was bedeutet „selbstständig-machen“?",
+      "chinese": "– “成为自营职业者”是什么意思？"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 72.24,
+      "endTime": 76.8,
+      "german": "– Wenn ich selbstständig arbeite, dann bin ich mein eigener Chef.",
+      "chinese": "– 如果我独立工作，那么我就是我自己的老板。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 76.96,
+      "endTime": 79.0,
+      "german": "Und ich kann entscheiden, welche Aufträge ich annehme",
+      "chinese": "我可以决定接受哪些订单"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 79.04,
+      "endTime": 80.32,
+      "german": "und welche nicht.",
+      "chinese": "哪些没有。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 80.4,
+      "endTime": 83.48,
+      "german": "– Aber es kann auch sein, dass du gar keine Aufträge bekommst.",
+      "chinese": "– 但也有可能你根本没有收到任何订单。"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 83.52,
+      "endTime": 85.36,
+      "german": "– So wie bei Pepe, hm?",
+      "chinese": "– 就像佩佩一样，是吧？"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 87.44,
+      "endTime": 90.68,
+      "german": "– Tja, das ist eben ’n bisschen unsicher, ja.",
+      "chinese": "– 嗯，这只是有点不确定，是的。"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 90.72,
+      "endTime": 93.0,
+      "german": "Aber das muss ich ja jetzt nicht entscheiden!",
+      "chinese": "但我现在不必做决定！"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 93.48,
+      "endTime": 94.64,
+      "german": "Später!",
+      "chinese": "之后！"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 96.04,
+      "endTime": 97.68,
+      "german": "– Cheese!",
+      "chinese": "- 奶酪！"
+    }
+  ]
+}

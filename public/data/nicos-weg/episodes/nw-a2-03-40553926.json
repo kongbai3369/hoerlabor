@@ -1,0 +1,81 @@
+{
+  "id": "nw-a2-03-40553926",
+  "dwId": 40553926,
+  "level": "A2",
+  "episodeNumber": 3,
+  "title": "Pläne machen",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 6.88,
+      "endTime": 8.84,
+      "german": "– Meine Eltern verstehen mich nicht.",
+      "chinese": "– 我的父母不理解我。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 8.88,
+      "endTime": 12.12,
+      "german": "Sie sagen, ich muss weiterstudieren. Aber ich will nicht mehr studieren.",
+      "chinese": "他们说我必须继续学习。但我不想再学习了。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 12.48,
+      "endTime": 14.84,
+      "german": "Ich hasse es. Ich hasse Jura, ich hasse alles daran.",
+      "chinese": "我恨它。我讨厌法律，我讨厌与它有关的一切。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 14.88,
+      "endTime": 17.64,
+      "german": "Ich bin eben nicht so perfekt wie mein Bruder …",
+      "chinese": "我只是没有我哥哥那么完美..."
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 17.68,
+      "endTime": 20.0,
+      "german": "Ich möchte mit den Händen arbeiten.",
+      "chinese": "我想用我的双手工作。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 20.36,
+      "endTime": 22.08,
+      "german": "– Das verstehe ich.",
+      "chinese": "- 我明白。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 22.8,
+      "endTime": 26.4,
+      "german": "– Und was willst du jetzt machen? Wo willst du wohnen?",
+      "chinese": "– 那你现在想做什么？你想住在哪里？"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 26.44,
+      "endTime": 29.16,
+      "german": "Wie möchtest du Geld verdienen und leben?",
+      "chinese": "你想怎样赚钱、怎样生活？"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 30.28,
+      "endTime": 32.32,
+      "german": "– Ich will auf keinen Fall zurück nach Spanien.",
+      "chinese": "– 我绝对不想回西班牙。"
+    }
+  ]
+}

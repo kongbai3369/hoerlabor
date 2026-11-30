@@ -1,0 +1,161 @@
+{
+  "id": "nw-a2-09-40558004",
+  "dwId": 40558004,
+  "level": "A2",
+  "episodeNumber": 9,
+  "title": "Familiengeschichten",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 19.2,
+      "endTime": 20.52,
+      "german": "– Hallo?",
+      "chinese": "- 你好？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 22.84,
+      "endTime": 24.48,
+      "german": "Ich bin bei meinem Sprachkurs.",
+      "chinese": "我正在上语言课。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 24.52,
+      "endTime": 26.36,
+      "german": "Das weißt du doch.",
+      "chinese": "你知道的。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 28.12,
+      "endTime": 29.6,
+      "german": "Ja, mach ich.",
+      "chinese": "是的，我愿意。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 29.68,
+      "endTime": 31.64,
+      "german": "Tschüss!",
+      "chinese": "再见！"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 32.36,
+      "endTime": 34.36,
+      "german": "– Hast du mit deinem Vater telefoniert?",
+      "chinese": "– 你和你父亲通过电话吗？"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 34.52,
+      "endTime": 35.76,
+      "german": "– Nein, das war meine Mutter.",
+      "chinese": "– 不，那是我的母亲。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 35.8,
+      "endTime": 38.28,
+      "german": "Sie macht sich Sorgen, weil ich nicht angerufen habe.",
+      "chinese": "她很担心，因为我没有打电话。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 38.32,
+      "endTime": 41.48,
+      "german": "Ich habe ihr aber gesagt, dass ich beim Sprachkurs bin.",
+      "chinese": "但我告诉她我正在上语言课。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 42.2,
+      "endTime": 44.56,
+      "german": "– Vielleicht hat sie es ja nur vergessen.",
+      "chinese": "– 也许她只是忘记了。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 44.68,
+      "endTime": 47.48,
+      "german": "– Ja, zum hundertsten Mal.",
+      "chinese": "– 是的，第一百次了。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 48.84,
+      "endTime": 51.16,
+      "german": "– Ich kenne das. Meine Eltern hören mir auch nie zu.",
+      "chinese": "- 我知道。我的父母也从来不听我的。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 51.24,
+      "endTime": 53.76,
+      "german": "Es ist ihnen egal, was ich denke.",
+      "chinese": "他们不在乎我的想法。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 55.72,
+      "endTime": 58.24,
+      "german": "– Aber du darfst allein in Deutschland sein.",
+      "chinese": "– 但你可以独自一人在德国。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 58.48,
+      "endTime": 60.08,
+      "german": "– Ich bin abgehauen.",
+      "chinese": "– 我逃跑了。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 61.04,
+      "endTime": 64.08,
+      "german": "Außerdem bin ich erwachsen. Ich darf sein, wo ich will.",
+      "chinese": "再说了，我已经是成年人了。我可以去任何我想去的地方。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 64.4,
+      "endTime": 66.04,
+      "german": "Du doch auch.",
+      "chinese": "你也是。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 68.0,
+      "endTime": 71.16,
+      "german": "– Ich würde meine Familie nie verlassen.",
+      "chinese": "– 我永远不会离开我的家人。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 71.56,
+      "endTime": 72.92,
+      "german": "– Okay …",
+      "chinese": "- 好的…"
+    }
+  ]
+}

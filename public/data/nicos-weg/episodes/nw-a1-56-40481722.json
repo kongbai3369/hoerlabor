@@ -1,0 +1,161 @@
+{
+  "id": "nw-a1-56-40481722",
+  "dwId": 40481722,
+  "level": "A1",
+  "episodeNumber": 56,
+  "title": "Wie wird das Wetter?",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 13.88,
+      "endTime": 15.48,
+      "german": "– Lisa!",
+      "chinese": "——丽莎！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 15.96,
+      "endTime": 19.8,
+      "german": "Ja, kein Problem. Ich habe noch genug Deutschübungen, die ich machen kann.",
+      "chinese": "是的，没问题。我还有足够的德语练习可以做。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 19.88,
+      "endTime": 22.4,
+      "german": "Ich freue mich aber schon, wenn du wiederkommst.",
+      "chinese": "但我很期待你回来。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 23.08,
+      "endTime": 25.92,
+      "german": "Wie ist denn der Urlaub? Habt ihr tolles Wetter?",
+      "chinese": "假期怎么样？你的天气好吗？"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 26.72,
+      "endTime": 29.08,
+      "german": "Toll! Das klingt super!",
+      "chinese": "伟大的！听起来很棒！"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 30.08,
+      "endTime": 32.08,
+      "german": "Das Wetter bei mir?",
+      "chinese": "我那里的天气怎么样？"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 32.52,
+      "endTime": 35.6,
+      "german": "Ich glaube, es sind so um die sieben Grad, und es ist bewölkt.",
+      "chinese": "我认为气温大约是七度，而且是多云。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 36.16,
+      "endTime": 37.88,
+      "german": "Abends soll es vielleicht noch regnen",
+      "chinese": "晚上可能还会下雨"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 37.92,
+      "endTime": 39.96,
+      "german": "und morgen wird es noch kälter.",
+      "chinese": "明天会更冷。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 40.68,
+      "endTime": 42.84,
+      "german": "Der Himmel ist einfach immer grau.",
+      "chinese": "天空总是灰色的。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 44.76,
+      "endTime": 46.8,
+      "german": "Ihr habt Sonne und 20 Grad?",
+      "chinese": "有阳光和20度吗？"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 46.84,
+      "endTime": 48.96,
+      "german": "Boah, das ist so gemein.",
+      "chinese": "哇，这太卑鄙了。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 52.84,
+      "endTime": 53.72,
+      "german": "Du, Lisa?",
+      "chinese": "你，丽莎？"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 53.76,
+      "endTime": 56.92,
+      "german": "Nico von der Party, der bei euch gewohnt hat …",
+      "chinese": "和你住在一起的派对上的妮可……"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 56.96,
+      "endTime": 58.6,
+      "german": "Der hat doch seine Tasche verloren.",
+      "chinese": "他丢了包。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 59.24,
+      "endTime": 62.4,
+      "german": "Was hat Nico im Radio gesagt, wie die Tasche aussieht?",
+      "chinese": "尼科在广播中对这个包的样子说了什么？"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 62.68,
+      "endTime": 65.8,
+      "german": "Schwarz und ein Aufnäher mit einem Fahrrad?",
+      "chinese": "黑色和自行车补丁？"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 66.32,
+      "endTime": 67.76,
+      "german": "Wieso?",
+      "chinese": "怎么会？"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 67.92,
+      "endTime": 70.32,
+      "german": "Na ja, ich glaube, ich habe sie gefunden.",
+      "chinese": "嗯，我想我找到了她。"
+    }
+  ]
+}

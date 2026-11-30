@@ -1,0 +1,289 @@
+{
+  "id": "nw-a2-14-40560093",
+  "dwId": 40560093,
+  "level": "A2",
+  "episodeNumber": 14,
+  "title": "Nachbarschaft",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 12.08,
+      "endTime": 14.0,
+      "german": "– Schönen guten Tag! Wie geht es Ihnen?",
+      "chinese": "- 美好的一天！你好吗？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 14.04,
+      "endTime": 15.52,
+      "german": "– Schönen guten Tag!",
+      "chinese": "- 美好的一天！"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 15.6,
+      "endTime": 16.76,
+      "german": "Sehen Sie mal da!",
+      "chinese": "看那儿！"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 16.84,
+      "endTime": 19.76,
+      "german": "Schon wieder steht diese Mülltonne direkt vor meinem Laden.",
+      "chinese": "我的店门口又出现了这个垃圾桶。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 20.28,
+      "endTime": 24.2,
+      "german": "Der Nachbar, Herr Murz, stellt sie immer wieder genau vor mein Fenster!",
+      "chinese": "邻居穆尔兹先生一直把它们放在我的窗前！"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 24.32,
+      "endTime": 25.08,
+      "german": "– Und?",
+      "chinese": "- 和？"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 25.68,
+      "endTime": 27.96,
+      "german": "– Na ja … Sie sind doch der Vermieter hier.",
+      "chinese": "– 嗯……你是这里的房东。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 28.2,
+      "endTime": 30.04,
+      "german": "Können Sie ihm nicht mal sagen, dass das so nicht geht",
+      "chinese": "你不能直接告诉他这样行不通吗？"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 30.12,
+      "endTime": 32.76,
+      "german": "und dass er Rücksicht auf seine Nachbarn nehmen soll?",
+      "chinese": "他应该体谅他的邻居吗？"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 32.8,
+      "endTime": 33.8,
+      "german": "Auf mich hört er nicht.",
+      "chinese": "他不听我的。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 33.88,
+      "endTime": 36.4,
+      "german": "– So schlimm ist das doch nicht.",
+      "chinese": "– 没那么糟糕。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 36.48,
+      "endTime": 38.44,
+      "german": "Regen Sie sich doch nicht immer so auf!",
+      "chinese": "别总是这么心烦意乱！"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 38.72,
+      "endTime": 40.2,
+      "german": "– Ich rege mich nicht auf.",
+      "chinese": "– 我不会生气。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 40.6,
+      "endTime": 43.0,
+      "german": "Aber ich brauche Kunden, um meine Miete zu bezahlen.",
+      "chinese": "但我需要客户来支付我的租金。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 43.04,
+      "endTime": 44.68,
+      "german": "Das ist doch auch in Ihrem Sinn, oder?",
+      "chinese": "你也是这么想的，不是吗？"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 44.72,
+      "endTime": 46.68,
+      "german": "– Ich … spreche mal mit ihm.",
+      "chinese": "– 我……和他说话。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 46.72,
+      "endTime": 48.56,
+      "german": "Ich will hier keinen Streit unter Nachbarn.",
+      "chinese": "我不希望邻居之间发生任何争执。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 48.64,
+      "endTime": 50.6,
+      "german": "– Ich will mich auch nicht mit ihm streiten,",
+      "chinese": "– 我也不想和他争论，"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 50.64,
+      "endTime": 52.4,
+      "german": "aber er sucht den Streit mit mir!",
+      "chinese": "但他却想跟我打架！"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 52.48,
+      "endTime": 56.28,
+      "german": "Er parkt sein Auto vor dem Laden, hört superlaut Musik,",
+      "chinese": "他把车停在商店门前，大声地听音乐，"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 56.32,
+      "endTime": 57.88,
+      "german": "ist unhöflich und …",
+      "chinese": "很粗鲁而且..."
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 57.92,
+      "endTime": 59.76,
+      "german": "– Ja, ja, Probleme haben wir alle.",
+      "chinese": "– 是的，是的，我们都有问题。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 59.88,
+      "endTime": 62.64,
+      "german": "Ich muss noch mit Ihnen über etwas sprechen,",
+      "chinese": "我还有事要和你说"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 62.68,
+      "endTime": 65.72,
+      "german": "aber … das hat Zeit.",
+      "chinese": "但是……这需要时间。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 65.76,
+      "endTime": 66.88,
+      "german": "Wir machen das ein andermal.",
+      "chinese": "我们下次再这样做。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 66.96,
+      "endTime": 69.24,
+      "german": "Schön, dass Sie wieder da sind, Frau González!",
+      "chinese": "很高兴您回来，冈萨雷斯女士！"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 69.32,
+      "endTime": 70.56,
+      "german": "– Hallo. – Hallo.",
+      "chinese": "- 你好。 - 你好。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 70.6,
+      "endTime": 71.8,
+      "german": "– Guten Tag. – Wiedersehen.",
+      "chinese": "- 再会。 - 再见。"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 77.12,
+      "endTime": 78.36,
+      "german": "– Wer war das?",
+      "chinese": "- 那是谁？"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 78.44,
+      "endTime": 80.72,
+      "german": "– Mein Vermieter, Herr Friese.",
+      "chinese": "– 我的房东弗里斯先生。"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 80.8,
+      "endTime": 83.24,
+      "german": "Ich habe mich bei ihm über meinen Nachbarn beschwert.",
+      "chinese": "我向他抱怨我的邻居。"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 83.32,
+      "endTime": 86.68,
+      "german": "Er stellt immer seinen Müll vor meinen Laden.",
+      "chinese": "他总是把垃圾放在我的店门口。"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 88.12,
+      "endTime": 90.08,
+      "german": "– Du bist schon sehr deutsch geworden!",
+      "chinese": "– 你已经变得非常德国了！"
+    },
+    {
+      "id": "c34",
+      "index": 33,
+      "startTime": 91.04,
+      "endTime": 92.28,
+      "german": "– Bin ich nicht!",
+      "chinese": "- 我不是！"
+    },
+    {
+      "id": "c35",
+      "index": 34,
+      "startTime": 92.76,
+      "endTime": 94.6,
+      "german": "– Oh doch!",
+      "chinese": "- 哦但是！"
+    }
+  ]
+}

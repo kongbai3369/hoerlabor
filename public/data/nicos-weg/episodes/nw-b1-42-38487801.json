@@ -1,0 +1,305 @@
+{
+  "id": "nw-b1-42-38487801",
+  "dwId": 38487801,
+  "level": "B1",
+  "episodeNumber": 42,
+  "title": "Wieder so ein Wetter",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 9.08,
+      "endTime": 10.16,
+      "german": "– Hallo!",
+      "chinese": "- 你好！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 10.2,
+      "endTime": 12.04,
+      "german": "– Inge!",
+      "chinese": "——英格！"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 12.52,
+      "endTime": 15.72,
+      "german": "– Ich hätte gerne das Mittagsmenü und ich möchte nicht nur Bohnen,",
+      "chinese": "– 我想要午餐菜单，而且我不只是想要豆子，"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 15.76,
+      "endTime": 17.36,
+      "german": "sondern auch Karotten.",
+      "chinese": "还有胡萝卜。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 17.4,
+      "endTime": 19.56,
+      "german": "– Inge, schön, dich zu sehen!",
+      "chinese": "– 英格，很高兴见到你！"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 20.0,
+      "endTime": 21.96,
+      "german": "– Du wirkst mindestens",
+      "chinese": "– 至少你工作了"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 22.32,
+      "endTime": 24.36,
+      "german": "zehn Jahre jünger.",
+      "chinese": "年轻十岁。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 24.48,
+      "endTime": 27.12,
+      "german": "– Der Urlaub war offenbar sehr entspannend.",
+      "chinese": "——这个假期显然是非常放松的。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 27.2,
+      "endTime": 29.08,
+      "german": "– Macht euch nur lustig!",
+      "chinese": "– 只是玩得开心！"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 29.16,
+      "endTime": 31.28,
+      "german": "Ich erfreue mich bester Gesundheit.",
+      "chinese": "我身体健康。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 31.32,
+      "endTime": 34.16,
+      "german": "Es sei denn, Alter ist eine Krankheit.",
+      "chinese": "除非老年是一种疾病。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 34.2,
+      "endTime": 35.92,
+      "german": "– Heißt das etwa, der Urlaub war anstrengend?",
+      "chinese": "– 这是否意味着假期压力很大？"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 36.0,
+      "endTime": 38.68,
+      "german": "– Ach, der Urlaub war toll.",
+      "chinese": "– 哦，假期真棒。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 39.04,
+      "endTime": 41.0,
+      "german": "Das Problem war das Wetter.",
+      "chinese": "问题是天气。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 41.04,
+      "endTime": 43.92,
+      "german": "Je größer die Temperaturschwankungen sind,",
+      "chinese": "温度波动越大，"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 43.96,
+      "endTime": 46.92,
+      "german": "desto stärker spüre ich meine Knochen.",
+      "chinese": "我感觉自己的骨头越强壮。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 47.4,
+      "endTime": 49.72,
+      "german": "– Ich mach dir erst mal einen Tee, dann werden die Beschwerden gleich besser.",
+      "chinese": "– 我先给你泡点茶，这样症状就会立刻好起来。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 49.76,
+      "endTime": 51.76,
+      "german": "– Ach, das ist lieb, danke!",
+      "chinese": "– 噢，太好了，谢谢！"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 51.8,
+      "endTime": 53.12,
+      "german": "– Inge, wo wart ihr noch gleich?",
+      "chinese": "– 英格，你在哪里？"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 53.16,
+      "endTime": 53.84,
+      "german": "– In Ägypten.",
+      "chinese": "– 在埃及。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 53.88,
+      "endTime": 54.84,
+      "german": "– In Ägypten!",
+      "chinese": "– 在埃及！"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 54.88,
+      "endTime": 55.84,
+      "german": "– Schön!",
+      "chinese": "- 好的！"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 57.08,
+      "endTime": 57.6,
+      "german": "– Ach!",
+      "chinese": "- 哦！"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 57.64,
+      "endTime": 61.24,
+      "german": "– Ich hoffe, ihr wart nicht nur im Hotel, sondern auch im Landesinneren?",
+      "chinese": "– 我希望你不仅在酒店，还在内陆？"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 61.72,
+      "endTime": 64.36,
+      "german": "– Unser Hotel war im Landesinneren.",
+      "chinese": "– 我们的酒店位于内陆。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 64.4,
+      "endTime": 64.92,
+      "german": "– Inge!",
+      "chinese": "——英格！"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 64.96,
+      "endTime": 68.6,
+      "german": "– Aber natürlich haben wir uns auch die Sehenswürdigkeiten angeschaut:",
+      "chinese": "– 当然我们也看了景点："
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 68.64,
+      "endTime": 73.4,
+      "german": "das Tal der Könige, Gizeh, die Pyramiden …",
+      "chinese": "帝王谷、吉萨、金字塔……"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 73.44,
+      "endTime": 74.44,
+      "german": "– Toll!",
+      "chinese": "- 伟大的！"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 74.48,
+      "endTime": 77.68,
+      "german": "– Ja. Aber diese vielen Touristen!",
+      "chinese": "- 是的。但是所有这些游客！"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 77.76,
+      "endTime": 79.2,
+      "german": "Das war furchtbar!",
+      "chinese": "太可怕了！"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 79.32,
+      "endTime": 82.64,
+      "german": "Die alten Pharaonen würden sich im Grabe umdrehen.",
+      "chinese": "古代法老们会在坟墓里翻身。"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 82.88,
+      "endTime": 84.6,
+      "german": "– Habt ihr etwa keinen Selfie-Stick gekauft?",
+      "chinese": "– 你没买自拍杆吗？"
+    },
+    {
+      "id": "c34",
+      "index": 33,
+      "startTime": 84.64,
+      "endTime": 87.08,
+      "german": "– Haha. Jacques wollte.",
+      "chinese": "– 哈哈。雅克想要。"
+    },
+    {
+      "id": "c35",
+      "index": 34,
+      "startTime": 87.6,
+      "endTime": 90.36,
+      "german": "Männer werden einfach nie erwachsen.",
+      "chinese": "男人永远不会长大。"
+    },
+    {
+      "id": "c36",
+      "index": 35,
+      "startTime": 91.04,
+      "endTime": 92.8,
+      "german": "Ach, danke!",
+      "chinese": "哦，谢谢你！"
+    },
+    {
+      "id": "c37",
+      "index": 36,
+      "startTime": 93.0,
+      "endTime": 97.56,
+      "german": "Ach! Nee, Jungs, nee.",
+      "chinese": "哦！不，孩子们，不。"
+    }
+  ]
+}

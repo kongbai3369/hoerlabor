@@ -1,0 +1,241 @@
+{
+  "id": "nw-b1-37-38485694",
+  "dwId": 38485694,
+  "level": "B1",
+  "episodeNumber": 37,
+  "title": "Die Berufswahl",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 7.68,
+      "endTime": 9.64,
+      "german": "– Ich musste die Büros verkaufen.",
+      "chinese": "– 我不得不卖掉办公室。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 10.2,
+      "endTime": 12.12,
+      "german": "– Und wo arbeitet ihr jetzt?",
+      "chinese": "– 你现在在哪里工作？"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 12.6,
+      "endTime": 14.52,
+      "german": "– Zu Hause oder in Cafés.",
+      "chinese": "– 在家里或在咖啡馆。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 14.56,
+      "endTime": 16.24,
+      "german": "Es ist schwierig, aber es geht.",
+      "chinese": "这很困难，但这是可能的。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 16.28,
+      "endTime": 18.72,
+      "german": "Immerhin musste ich niemanden entlassen.",
+      "chinese": "至少我不必解雇任何人。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 19.48,
+      "endTime": 23.24,
+      "german": "– Und hast du neue Aufträge? Ich mein, wovon willst du jetzt leben?",
+      "chinese": "– 你们有新订单吗？我的意思是，你现在靠什么生活？"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 23.36,
+      "endTime": 25.16,
+      "german": "– Ich rede gerade mit ’n paar kleineren Firmen,",
+      "chinese": "– 我目前正在与几家较小的公司交谈，"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 25.2,
+      "endTime": 27.72,
+      "german": "die sich für unsere Arbeit interessieren.",
+      "chinese": "对我们的工作感兴趣的人。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 28.08,
+      "endTime": 32.04,
+      "german": "Es sieht ganz gut aus, und wenn das klappt, können wir die Schulden bald abbezahlen.",
+      "chinese": "情况看起来不错，如果可行的话，我们很快就能还清债务。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 32.44,
+      "endTime": 34.84,
+      "german": "Und du? Arbeitest bald bei Yara?",
+      "chinese": "你呢？您很快会在 Yara 工作吗？"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 35.28,
+      "endTime": 37.76,
+      "german": "Du kannst dich ja auch noch bei mir bewerben.",
+      "chinese": "你也可以向我申请。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 38.2,
+      "endTime": 41.84,
+      "german": "– Zuerst mach ich eine Ausbildung. Dafür muss ich eine Sprachprüfung machen.",
+      "chinese": "– 首先我做学徒。为此我必须参加语言测试。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 41.96,
+      "endTime": 43.44,
+      "german": "– Wofür brauchst du ’n diese Ausbildung?",
+      "chinese": "– 你为什么需要这个培训？"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 43.48,
+      "endTime": 47.0,
+      "german": "Wenn du die Sprachprüfung gemacht hast, kannst du doch auch studieren.",
+      "chinese": "一旦你参加了语言测试，你也可以学习。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 47.04,
+      "endTime": 48.96,
+      "german": "– Aber ich will nicht studieren.",
+      "chinese": "– 但我不想学习。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 49.2,
+      "endTime": 52.8,
+      "german": "– Du willst also wirklich lieber Zweiradmechatroniker werden?",
+      "chinese": "– 那么您真的想成为一名两轮车机电工程师吗？"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 53.6,
+      "endTime": 55.12,
+      "german": "Aber wovon willst du leben?",
+      "chinese": "但你想靠什么生活？"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 55.16,
+      "endTime": 57.8,
+      "german": "Womit willst du dein Geld verdienen? Mit kaputten Fahrrädern?",
+      "chinese": "您想如何赚钱？自行车坏了？"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 57.84,
+      "endTime": 59.96,
+      "german": "– Ich weiß ja nicht, wie es dir geht,",
+      "chinese": "– 我不知道你感觉如何，"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 60.0,
+      "endTime": 62.68,
+      "german": "aber ich habe keine Schulden.",
+      "chinese": "但我没有债务。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 63.36,
+      "endTime": 65.56,
+      "german": "– Ich will ja nur, dass du jetzt keinen Fehler machst.",
+      "chinese": "– 我只是希望你现在不要犯错误。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 65.6,
+      "endTime": 68.16,
+      "german": "– Okay, worum geht es hier eigentlich?",
+      "chinese": "– 好吧，这到底是关于什么的？"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 68.2,
+      "endTime": 69.88,
+      "german": "Ich muss nicht reich werden.",
+      "chinese": "我不必变得富有。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 69.92,
+      "endTime": 71.76,
+      "german": "Ich will, dass mir meine Arbeit gefällt.",
+      "chinese": "我想要喜欢我的工作。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 71.8,
+      "endTime": 73.48,
+      "german": "– Sag das mal unseren Eltern.",
+      "chinese": "– 告诉我们的父母。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 73.52,
+      "endTime": 74.88,
+      "german": "– Wieso sollte ich?",
+      "chinese": "– 我为什么要这么做？"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 75.2,
+      "endTime": 77.28,
+      "german": "– Wir rufen sie gemeinsam an.",
+      "chinese": "– 我们把他们叫到一起。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 78.0,
+      "endTime": 81.0,
+      "german": "Wird Zeit, dass wir uns gegenseitig helfen, oder?",
+      "chinese": "是时候我们互相帮助了，对吗？"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 81.28,
+      "endTime": 84.28,
+      "german": "– Okay. Wenn es sein muss.",
+      "chinese": "- 好的。如果需要的话。"
+    }
+  ]
+}

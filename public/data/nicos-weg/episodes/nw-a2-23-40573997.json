@@ -1,0 +1,249 @@
+{
+  "id": "nw-a2-23-40573997",
+  "dwId": 40573997,
+  "level": "A2",
+  "episodeNumber": 23,
+  "title": "Das hört sich gut an!",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 8.84,
+      "endTime": 10.52,
+      "german": "– Dein Bruder arbeitet also in Deutschland?",
+      "chinese": "– 那么你的兄弟在德国工作？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 10.56,
+      "endTime": 13.64,
+      "german": "– Ja. Seit ein paar Jahren. Er hat eine eigene Firma.",
+      "chinese": "- 是的。几年了。他有自己的公司。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 14.24,
+      "endTime": 17.6,
+      "german": "– Und warum will er, dass du dann zurück nach Spanien gehst?",
+      "chinese": "– 那他为什么要你回西班牙呢？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 17.76,
+      "endTime": 19.76,
+      "german": "– Er macht immer, was meine Eltern sagen.",
+      "chinese": "– 他总是听我父母的话。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 20.04,
+      "endTime": 23.04,
+      "german": "Pepe interessiert sich überhaupt nicht für mich. Ich bin für ihn egal …",
+      "chinese": "佩佩对我一点也不感兴趣。我对他来说不重要..."
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 23.16,
+      "endTime": 24.28,
+      "german": "– Du bist ihm egal.",
+      "chinese": "– 他不关心你。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 24.32,
+      "endTime": 26.16,
+      "german": "– Ich bin ihm egal.",
+      "chinese": "– 他不关心我。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 27.52,
+      "endTime": 29.04,
+      "german": "– Du ärgerst dich über deinen Bruder, oder?",
+      "chinese": "– 你对你哥哥很生气，不是吗？"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 29.08,
+      "endTime": 32.6,
+      "german": "– Ärgern? Ja. Ich ärgere mich oft über meinen Bruder.",
+      "chinese": "- 惹恼？是的。我经常生我弟弟的气。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 36.16,
+      "endTime": 38.44,
+      "german": "Komm, jetzt reg dich nicht so über ihn auf.",
+      "chinese": "得了吧，现在别对他这么生气了。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 38.68,
+      "endTime": 40.04,
+      "german": "Hier hat er Hausverbot.",
+      "chinese": "他被禁止进入这里的房子。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 40.28,
+      "endTime": 41.48,
+      "german": "– Danke. – Ja.",
+      "chinese": "- 谢谢。 - 是的。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 43.2,
+      "endTime": 44.76,
+      "german": "Was war in der Post?",
+      "chinese": "邮件里写的是什么？"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 46.08,
+      "endTime": 48.56,
+      "german": "– Ein Brief von der Abendschule.",
+      "chinese": "–一封来自夜校的信。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 48.6,
+      "endTime": 50.0,
+      "german": "– Oh, eine Antwort?",
+      "chinese": "– 哦，答案？"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 51.24,
+      "endTime": 53.6,
+      "german": "– Na los. Mach ihn auf!",
+      "chinese": "- 快点。打开它！"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 53.64,
+      "endTime": 55.12,
+      "german": "– Ich trau mich nicht.",
+      "chinese": "- 我不敢。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 55.16,
+      "endTime": 56.56,
+      "german": "– Es ist bestimmt ’ne Zusage.",
+      "chinese": "——这绝对是一个承诺。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 56.6,
+      "endTime": 60.48,
+      "german": "– Das ... Nina? Das ist ein Brief. Hm?",
+      "chinese": "– 那个……尼娜？这是一封信。嗯？"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 60.56,
+      "endTime": 64.0,
+      "german": "– Genau. Das ist ein Umschlag.",
+      "chinese": "- 确切地。这是一个信封。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 64.04,
+      "endTime": 65.92,
+      "german": "Und das ist die Briefmarke.",
+      "chinese": "这就是邮票。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 66.0,
+      "endTime": 68.76,
+      "german": "Dann schreibst du die Adresse auf den Umschlag",
+      "chinese": "然后把地址写在信封上"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 68.8,
+      "endTime": 71.2,
+      "german": "und wirfst den Brief dann in den Briefkasten.",
+      "chinese": "然后把信投进邮箱。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 71.28,
+      "endTime": 73.0,
+      "german": "– Okay. Verstanden.",
+      "chinese": "- 好的。明白了。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 75.68,
+      "endTime": 77.0,
+      "german": "– Eine Zusage!",
+      "chinese": "– 一个承诺！"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 79.32,
+      "endTime": 82.48,
+      "german": "– Toll! Ich hoffe, du hast dann auch noch Zeit für mein Fotoprojekt?",
+      "chinese": "- 伟大的！我希望您还有时间参与我的摄影项目吗？"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 82.8,
+      "endTime": 85.4,
+      "german": "– Na klar. Ich freu mich auf dein Projekt. Ich mach mit!",
+      "chinese": "- 当然，当然。我期待着你的项目。我也来参加！"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 86.04,
+      "endTime": 87.76,
+      "german": "– Das ist mein Mädchen!",
+      "chinese": "– 那是我的女孩！"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 88.44,
+      "endTime": 90.56,
+      "german": "– Pizza? Zur Feier des Tages?",
+      "chinese": "- 比萨？为了庆祝这一天？"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 90.6,
+      "endTime": 93.16,
+      "german": "– Ich möchte bitte eine Salami-Pizza.",
+      "chinese": "– 我想要一份萨拉米披萨。"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "nw-a1-66-40491489",
+  "dwId": 40491489,
+  "level": "A1",
+  "episodeNumber": 66,
+  "title": "Bist du fit?",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 20.32,
+      "endTime": 21.92,
+      "german": "– Spielt ihr gut?",
+      "chinese": "– 你打得好吗？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 22.0,
+      "endTime": 24.44,
+      "german": "– Na ja, wir können leider nicht so oft trainieren.",
+      "chinese": "– 嗯，不幸的是我们不能经常训练。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 24.52,
+      "endTime": 25.92,
+      "german": "– Wie oft trainiert ihr?",
+      "chinese": "– 你多久训练一次？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 26.08,
+      "endTime": 28.04,
+      "german": "– So zweimal im Monat?",
+      "chinese": "– 比如每月两次？"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 28.16,
+      "endTime": 31.2,
+      "german": "Montag bis Freitag müssen alle arbeiten und haben Termine.",
+      "chinese": "周一到周五每个人都必须工作并有约会。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 31.4,
+      "endTime": 34.12,
+      "german": "Max und ich haben einen vollen Terminkalender und die anderen auch.",
+      "chinese": "麦克斯和我的日程很忙，其他人也是如此。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 34.6,
+      "endTime": 37.52,
+      "german": "Wir können meistens nur samstags oder sonntags trainieren.",
+      "chinese": "我们通常只能在周六或周日训练。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 37.6,
+      "endTime": 39.36,
+      "german": "Oder mal abends unter der Woche.",
+      "chinese": "或者一周中晚上一次。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 40.92,
+      "endTime": 43.44,
+      "german": "– Aber wir sind nicht so schlecht, wie du denkst.",
+      "chinese": "– 但我们并没有你想象的那么糟糕。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 44.36,
+      "endTime": 45.88,
+      "german": "– Wie lange spielt ihr schon zusammen?",
+      "chinese": "– 你们在一起玩多久了？"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 46.0,
+      "endTime": 48.44,
+      "german": "– Seit fünf Jahren. Ungefähr.",
+      "chinese": "– 五年了。大约。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 48.48,
+      "endTime": 50.04,
+      "german": "– Hey. Helft mal mit!",
+      "chinese": "-嘿。帮助我们！"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 50.64,
+      "endTime": 53.4,
+      "german": "Erst trainieren wir, dann wird gespielt.",
+      "chinese": "首先我们训练，然后我们比赛。"
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "id": "nw-b1-17-38467171",
+  "dwId": 38467171,
+  "level": "B1",
+  "episodeNumber": 17,
+  "title": "Jobsuche",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 10.04,
+      "endTime": 11.88,
+      "german": "– Das haben Sie geschrieben?",
+      "chinese": "——这是你写的？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 12.08,
+      "endTime": 13.48,
+      "german": "Das ist super.",
+      "chinese": "那太棒了。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 13.52,
+      "endTime": 15.52,
+      "german": "Haben Sie die Bewerbung denn auch abgeschickt?",
+      "chinese": "你也寄了申请吗？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 15.56,
+      "endTime": 17.96,
+      "german": "– Nein, der Text war nicht für eine bestimmte Bewerbung,",
+      "chinese": "– 不，该文本并非针对特定应用，"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 18.0,
+      "endTime": 20.2,
+      "german": "sondern nur eine Übung in meinem Sprachkurs.",
+      "chinese": "但这只是我语言课程中的一个练习。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 20.24,
+      "endTime": 23.36,
+      "german": "– Dann wird es Zeit, dass wir die Theorie in die Praxis umsetzen.",
+      "chinese": "– 那么是时候我们将理论付诸实践了。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 23.8,
+      "endTime": 26.44,
+      "german": "Sie haben jetzt hier eine Aufenthaltserlaubnis.",
+      "chinese": "您现在在这里拥有居留许可。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 26.48,
+      "endTime": 29.56,
+      "german": "Mit dieser Erlaubnis dürfen Sie nicht nur in Deutschland wohnen,",
+      "chinese": "有了这个许可，您不仅可以在德国居住，"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 29.76,
+      "endTime": 32.52,
+      "german": "sondern können hier auch arbeiten oder studieren.",
+      "chinese": "但也可以在这里工作或学习。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 33.48,
+      "endTime": 36.36,
+      "german": "Sie haben die B1-Prüfung bestanden und wie ich das hier so sehe,",
+      "chinese": "你已经通过了 B1 考试，正如我在这里看到的，"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 36.4,
+      "endTime": 38.52,
+      "german": "ist B2 auch für Sie gar kein Problem.",
+      "chinese": "B2对你来说也不成问题。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 38.56,
+      "endTime": 41.84,
+      "german": "Haben Sie schon mal über die Möglichkeit nachgedacht, hier zu studieren?",
+      "chinese": "你有没有想过在这里学习的可能性？"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 42.68,
+      "endTime": 44.84,
+      "german": "– Ja, aber …",
+      "chinese": "- 是的，但是……"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 45.4,
+      "endTime": 47.76,
+      "german": "– Sie wissen nicht, was Sie studieren möchten?",
+      "chinese": "– 不知道你想学什么？"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 47.88,
+      "endTime": 50.24,
+      "german": "– Selma ist sehr gut mit Zahlen.",
+      "chinese": "– 塞尔玛非常擅长数字。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 51.28,
+      "endTime": 53.72,
+      "german": "– Interessieren Sie sich für ein technisches Fach?",
+      "chinese": "– 您对技术主题感兴趣吗？"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 54.28,
+      "endTime": 57.08,
+      "german": "– Eigentlich macht mir kreative Arbeit mehr Spaß.",
+      "chinese": "– 事实上我更喜欢创造性的工作。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 57.32,
+      "endTime": 60.48,
+      "german": "– Nun, es gibt viele Berufe, in denen man nicht nur technisch",
+      "chinese": "– 嗯，有很多职业，你不仅仅是技术人员"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 60.52,
+      "endTime": 64.04,
+      "german": "und mathematisch interessiert, sondern auch kreativ sein muss.",
+      "chinese": "而且对数学感兴趣，还必须有创造力。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 64.2,
+      "endTime": 68.04,
+      "german": "Vielleicht interessieren Sie sich für die Arbeit im Produktdesign",
+      "chinese": "也许您对产品设计工作感兴趣"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 68.32,
+      "endTime": 70.52,
+      "german": "oder im Social-Media-Bereich.",
+      "chinese": "或在社交媒体领域。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 70.76,
+      "endTime": 72.32,
+      "german": "Mein Vorschlag:",
+      "chinese": "我的建议："
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 72.36,
+      "endTime": 74.92,
+      "german": "Bewerben Sie sich für ein Praktikum in einer Firma.",
+      "chinese": "申请公司实习。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 74.96,
+      "endTime": 78.12,
+      "german": "Dann sehen Sie, ob Ihnen die Arbeit Spaß macht, okay?",
+      "chinese": "然后看看你是否喜欢这份工作，好吗？"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 78.32,
+      "endTime": 81.88,
+      "german": "Ich such Ihnen mal etwas Informationsmaterial raus.",
+      "chinese": "我会帮你找一些资料。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 82.92,
+      "endTime": 85.28,
+      "german": "– Danke, Mama.",
+      "chinese": "– 谢谢你，妈妈。"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 86.08,
+      "endTime": 87.96,
+      "german": "– Bitte schön!",
+      "chinese": "- 请！"
+    }
+  ]
+}

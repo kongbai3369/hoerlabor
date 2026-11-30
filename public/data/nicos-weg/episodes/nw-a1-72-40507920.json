@@ -1,0 +1,217 @@
+{
+  "id": "nw-a1-72-40507920",
+  "dwId": 40507920,
+  "level": "A1",
+  "episodeNumber": 72,
+  "title": "Nehmen Sie …",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 8.72,
+      "endTime": 10.32,
+      "german": "– Vorsicht.",
+      "chinese": "- 注意。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 11.24,
+      "endTime": 12.84,
+      "german": "Ja … Gut.",
+      "chinese": "是的……很好。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 13.0,
+      "endTime": 16.2,
+      "german": "– Ach herrje … Was ist denn mit dir passiert?",
+      "chinese": "– 哦天哪……你怎么了？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 16.24,
+      "endTime": 18.44,
+      "german": "– Es ist nichts, nur ein kleiner Unfall.",
+      "chinese": "——没什么，只是一个小意外而已。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 18.64,
+      "endTime": 21.32,
+      "german": "– So sieht es aber nicht aus.",
+      "chinese": "——但看起来并非如此。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 21.48,
+      "endTime": 22.56,
+      "german": "Hallo, Lisa!",
+      "chinese": "你好，丽莎！"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 22.6,
+      "endTime": 23.64,
+      "german": "– Hallo. Wie geht es Ihnen?",
+      "chinese": "- 你好。你好吗？"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 23.72,
+      "endTime": 26.08,
+      "german": "– Mir geht es gut. Aber Nico …",
+      "chinese": "- 我很好。但尼科..."
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 26.12,
+      "endTime": 28.28,
+      "german": "– Der Arzt sagt, es ist nicht gebrochen.",
+      "chinese": "– 医生说它没有坏。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 28.48,
+      "endTime": 30.88,
+      "german": "– Der Arzt sagt auch, du sollst dich ausruhen.",
+      "chinese": "– 医生还说你应该休息。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 31.64,
+      "endTime": 36.04,
+      "german": "Dr. Grube hat Nico Schmerztabletten und eine Salbe verschrieben.",
+      "chinese": "格鲁布医生开了尼科止痛药和药膏。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 36.08,
+      "endTime": 38.72,
+      "german": "Wir waren mit dem Rezept schon bei der Apotheke.",
+      "chinese": "我们已经拿着处方去了药房。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 38.84,
+      "endTime": 43.84,
+      "german": "Nico, du darfst dein Bein nicht bewegen, okay?",
+      "chinese": "尼科，你的腿不能动，好吗？"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 44.6,
+      "endTime": 48.56,
+      "german": "Nimm die Tabletten dreimal täglich.",
+      "chinese": "每天服用 3 次药片。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 48.64,
+      "endTime": 52.68,
+      "german": "Und die Salbe sollst du abends vor dem Schlafengehen benutzen. Okay?",
+      "chinese": "您应该在晚上睡觉前使用该药膏。好的？"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 53.28,
+      "endTime": 54.32,
+      "german": "– Okay.",
+      "chinese": "- 好的。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 54.36,
+      "endTime": 55.28,
+      "german": "– Das machen wir.",
+      "chinese": "- 我们这样做。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 55.36,
+      "endTime": 60.24,
+      "german": "Soll er die Tabletten morgens, mittags und abends vor oder nach dem Essen nehmen?",
+      "chinese": "他应该在早上、下午和晚上饭前还是饭后服用药片？"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 60.28,
+      "endTime": 63.04,
+      "german": "– Nach dem Essen. Danke für Ihre Hilfe.",
+      "chinese": "– 吃完饭后。感谢您的帮助。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 63.48,
+      "endTime": 66.48,
+      "german": "Ich muss jetzt gehen. Aber wir sehen uns nachher, okay?",
+      "chinese": "我现在得走了。但我稍后会见到你，好吗？"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 66.52,
+      "endTime": 68.04,
+      "german": "– Ja, gerne!",
+      "chinese": "- 是的，很高兴！"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 68.2,
+      "endTime": 71.4,
+      "german": "– Ich komme mit und besorge uns etwas zu essen.",
+      "chinese": "– 我跟你一起去，给我们买点吃的。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 71.52,
+      "endTime": 72.56,
+      "german": "– Darf ich mitkommen?",
+      "chinese": "– 我可以和你一起去吗？"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 72.6,
+      "endTime": 75.32,
+      "german": "– Du musst dich ausruhen!",
+      "chinese": "– 你需要休息！"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 77.24,
+      "endTime": 78.76,
+      "german": "– Tschüss!",
+      "chinese": "- 再见！"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 78.84,
+      "endTime": 80.52,
+      "german": "– Tschüss!",
+      "chinese": "- 再见！"
+    }
+  ]
+}

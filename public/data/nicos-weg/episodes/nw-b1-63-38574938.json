@@ -1,0 +1,265 @@
+{
+  "id": "nw-b1-63-38574938",
+  "dwId": 38574938,
+  "level": "B1",
+  "episodeNumber": 63,
+  "title": "Gerechtigkeit?",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 9.16,
+      "endTime": 11.04,
+      "german": "– Ich weiß nicht, ob ich gut genug bin.",
+      "chinese": "– 我不知道我是否足够好。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 11.12,
+      "endTime": 12.68,
+      "german": "– Keine falsche Bescheidenheit, Bruderherz!",
+      "chinese": "– 没有虚假的谦虚，兄弟！"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 12.72,
+      "endTime": 14.0,
+      "german": "Du sprichst großartig.",
+      "chinese": "你说得真好。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 14.04,
+      "endTime": 15.68,
+      "german": "Du kannst die Regeln.",
+      "chinese": "你知道规则。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 16.4,
+      "endTime": 17.88,
+      "german": "Sei einfach entspannt.",
+      "chinese": "放松点。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 18.6,
+      "endTime": 20.2,
+      "german": "– Hey, Pepe. – Hi!",
+      "chinese": "– 嘿，佩佩。 -你好！"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 20.84,
+      "endTime": 24.2,
+      "german": "– Du, ich weiß, ihr lernt gerade für die Sprachprüfung. Aber",
+      "chinese": "– 你，我知道你现在正在准备语言考试。但"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 24.24,
+      "endTime": 27.32,
+      "german": "kannst du vielleicht mal kurz über meine Steuererklärung schauen?",
+      "chinese": "您能快速浏览一下我的纳税申报表吗？"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 27.36,
+      "endTime": 29.08,
+      "german": "Ich mach das zum ersten Mal und ich hab da",
+      "chinese": "这是我第一次这样做，我有这个"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 29.12,
+      "endTime": 30.56,
+      "german": "noch nicht so die Gelassenheit.",
+      "chinese": "还没有那么平静。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 31.88,
+      "endTime": 33.4,
+      "german": "– Ich komm alleine klar.",
+      "chinese": "– 我可以自己处理。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 33.56,
+      "endTime": 35.36,
+      "german": "– Bist du sicher? – Ja.",
+      "chinese": "- 你确定吗？ - 是的。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 36.08,
+      "endTime": 37.92,
+      "german": "– Dann helf ich dir.",
+      "chinese": "– 那我来帮你。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 44.96,
+      "endTime": 48.12,
+      "german": "– Ach, vielen, vielen Dank! Jetzt hab ich ein bisschen Klarheit.",
+      "chinese": "– 噢，非常感谢！现在我有点清楚了。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 48.16,
+      "endTime": 51.2,
+      "german": "Ich wusste nicht, dass ich meine Fahrtkosten für meine ehrenamtlichen",
+      "chinese": "我不知道我必须承担志愿者工作的旅费"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 51.24,
+      "endTime": 52.68,
+      "german": "Tätigkeiten absetzen kann.",
+      "chinese": "可以停止活动。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 52.72,
+      "endTime": 54.28,
+      "german": "– Manchmal geht’s, manchmal nicht.",
+      "chinese": "– 有时有效，有时无效。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 54.32,
+      "endTime": 56.4,
+      "german": "Du solltest es aber auf jeden Fall probieren.",
+      "chinese": "但你绝对应该尝试一下。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 58.0,
+      "endTime": 60.4,
+      "german": "– Mich wundert, wie du die ganzen Sachen überhaupt schaffst.",
+      "chinese": "– 我很惊讶你能做到这一切。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 60.48,
+      "endTime": 61.96,
+      "german": "– Mich auch.",
+      "chinese": "- 我也是。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 64.52,
+      "endTime": 66.08,
+      "german": "– Machst du Sport?",
+      "chinese": "- 你做运动吗？"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 68.8,
+      "endTime": 70.4,
+      "german": "– Ich meine, wenn ich so viel zu tun hab,",
+      "chinese": "– 我的意思是，当我有很多事情要做时，"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 70.44,
+      "endTime": 72.64,
+      "german": "dann brauch ich immer irgendeinen Ausgleich.",
+      "chinese": "那么我总是需要某种平衡。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 74.8,
+      "endTime": 77.08,
+      "german": "– Nein, tu ich nicht. Was machst du?",
+      "chinese": "– 不，我不。你在干什么？"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 77.4,
+      "endTime": 81.0,
+      "german": "– Boxen. Das ist anstrengend und man kann sich super abreagieren.",
+      "chinese": "– 拳击。这很累，你真的可以发泄一下。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 82.0,
+      "endTime": 84.24,
+      "german": "Aber das ist vielleicht nicht das Richtige für dich.",
+      "chinese": "但这可能不适合你。"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 85.92,
+      "endTime": 87.08,
+      "german": "– Also, um ehrlich zu sein,",
+      "chinese": "– 嗯，说实话，"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 87.12,
+      "endTime": 89.04,
+      "german": "wollte ich das schon immer mal ausprobieren.",
+      "chinese": "我一直想尝试这个。"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 89.64,
+      "endTime": 91.72,
+      "german": "– Okay. Wann?",
+      "chinese": "- 好的。什么时候？"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 95.52,
+      "endTime": 96.6,
+      "german": "– Jetzt?",
+      "chinese": "- 现在？"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 96.64,
+      "endTime": 98.52,
+      "german": "– Okay, dann gehen wir!",
+      "chinese": "——好吧，那我们走吧！"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 101.24,
+      "endTime": 103.0,
+      "german": "– Tschüss!",
+      "chinese": "- 再见！"
+    }
+  ]
+}

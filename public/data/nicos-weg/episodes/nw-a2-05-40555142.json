@@ -1,0 +1,217 @@
+{
+  "id": "nw-a2-05-40555142",
+  "dwId": 40555142,
+  "level": "A2",
+  "episodeNumber": 5,
+  "title": "Geld ist für mich …",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 12.32,
+      "endTime": 14.84,
+      "german": "– Und? Wie war das Gespräch mit deinen Eltern?",
+      "chinese": "- 和？和父母的谈话怎么样？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 14.88,
+      "endTime": 17.36,
+      "german": "– Sie freuen sich, weil es mir gut geht,",
+      "chinese": "– 他们很高兴因为我做得很好，"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 17.44,
+      "endTime": 20.04,
+      "german": "wünschen mir viel Glück, und sie lieben mich sehr.",
+      "chinese": "祝我好运，他们非常爱我。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 20.2,
+      "endTime": 21.04,
+      "german": "– Wirklich?",
+      "chinese": "- 真的吗？"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 21.08,
+      "endTime": 23.32,
+      "german": "– Nein. Sie sind …",
+      "chinese": "- 不，他们是……"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 23.84,
+      "endTime": 25.2,
+      "german": "– ... stinksauer ...?",
+      "chinese": "- ... 生气 ...？"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 25.6,
+      "endTime": 27.0,
+      "german": "... wütend ...? – Ja.",
+      "chinese": "... 生气的 ...？ - 是的。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 27.16,
+      "endTime": 29.76,
+      "german": "Sie sind wütend, weil ich nicht mehr studieren will.",
+      "chinese": "他们很生气，因为我不想再学习了。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 29.88,
+      "endTime": 32.48,
+      "german": "Sie sind wütend, weil ich nicht zurückkommen will …",
+      "chinese": "他们很生气，因为我不想回来......"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 34.2,
+      "endTime": 35.12,
+      "german": "– Und?",
+      "chinese": "- 和？"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 35.24,
+      "endTime": 36.56,
+      "german": "– Ich bleibe hier.",
+      "chinese": "– 我会留在这里。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 38.92,
+      "endTime": 41.28,
+      "german": "– Okay. Gehen wir nach Hause!",
+      "chinese": "- 好的。我们回家吧！"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 41.88,
+      "endTime": 43.72,
+      "german": "– Okay.",
+      "chinese": "- 好的。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 52.8,
+      "endTime": 56.28,
+      "german": "– Ich muss zur Bank gehen, weil ich ein Konto eröffnen will.",
+      "chinese": "– 我必须去银行，因为我想开户。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 56.88,
+      "endTime": 59.52,
+      "german": "– Sehr gut. Du musst dich jetzt um vieles kümmern.",
+      "chinese": "- 非常好。你现在有很多事情要担心。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 60.12,
+      "endTime": 61.44,
+      "german": "– Ich kann heute nicht zur Bank gehen,",
+      "chinese": "– 我今天不能去银行，"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 61.52,
+      "endTime": 64.92,
+      "german": "weil ich zu Lisa zum Sprachkurs gehen muss.",
+      "chinese": "因为我要去参加丽莎的语言课程。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 65.08,
+      "endTime": 66.48,
+      "german": "– Um wie viel Uhr musst du zu Lisa?",
+      "chinese": "– 你什么时候要去丽莎家？"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 66.84,
+      "endTime": 68.12,
+      "german": "– Ich gehe um elf zu Lisa.",
+      "chinese": "– 我十一点要去丽莎家。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 68.28,
+      "endTime": 71.24,
+      "german": "– Dann kannst du danach zur Bank gehen. Das schaffst du.",
+      "chinese": "– 然后你就可以去银行了。你可以这样做。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 71.28,
+      "endTime": 72.12,
+      "german": "– Mhm.",
+      "chinese": "– 嗯。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 76.16,
+      "endTime": 77.0,
+      "german": "– Hier:",
+      "chinese": "- 这里："
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 78.08,
+      "endTime": 80.2,
+      "german": "dein Willkommensgeschenk.",
+      "chinese": "您的欢迎礼物。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 80.92,
+      "endTime": 82.68,
+      "german": "Damit geht’s schneller!",
+      "chinese": "这使得速度更快！"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 83.36,
+      "endTime": 84.96,
+      "german": "– Wow!",
+      "chinese": "-哇！"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 85.4,
+      "endTime": 87.0,
+      "german": "Danke!",
+      "chinese": "谢谢！"
+    }
+  ]
+}

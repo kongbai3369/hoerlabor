@@ -1,0 +1,305 @@
+{
+  "id": "nw-b1-76-38575043",
+  "dwId": 38575043,
+  "level": "B1",
+  "episodeNumber": 76,
+  "title": "Wünsche und Träume",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 15.84,
+      "endTime": 16.92,
+      "german": "– Max?",
+      "chinese": "- 最大限度？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 16.96,
+      "endTime": 19.44,
+      "german": "Bring mir bitte einen Champagner, ja?",
+      "chinese": "请给我一些香槟，好吗？"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 19.92,
+      "endTime": 22.76,
+      "german": "– Inge! Gibt’s was zu feiern?",
+      "chinese": "——英格！有什么值得庆祝的吗？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 23.0,
+      "endTime": 24.08,
+      "german": "– Nein.",
+      "chinese": "- 不。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 25.08,
+      "endTime": 29.68,
+      "german": "Ich hab mich nur gerade an eine besondere … Begegnung erinnert.",
+      "chinese": "我刚刚想起了一次特别的……遭遇。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 29.92,
+      "endTime": 32.28,
+      "german": "– Ach, ich würd auch gerne ’n Champagner trinken.",
+      "chinese": "– 哦，我还想喝点香槟。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 32.4,
+      "endTime": 34.6,
+      "german": "– Du trinkst Orangensaft!",
+      "chinese": "– 你喝橙汁！"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 34.76,
+      "endTime": 37.32,
+      "german": "– Ja, ist ja gut! Ich mein ja nur.",
+      "chinese": "– 是的，那很好！我只是说说而已。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 37.36,
+      "endTime": 40.0,
+      "german": "Es wäre schön, wenn ich jetzt ein Glas trinken könnte.",
+      "chinese": "如果我现在能喝一杯就好了。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 46.32,
+      "endTime": 47.84,
+      "german": "– Oh mein Gott.",
+      "chinese": "- 我的天啊。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 53.48,
+      "endTime": 55.72,
+      "german": "– Oh, ich heul gleich.",
+      "chinese": "– 哦，我要哭了。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 55.76,
+      "endTime": 58.44,
+      "german": "– Oh Gott. Ich glaube, ich auch.",
+      "chinese": "- 天哪。我想我也是。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 64.88,
+      "endTime": 66.28,
+      "german": "– Inge!",
+      "chinese": "——英格！"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 67.32,
+      "endTime": 68.84,
+      "german": "Vor vielen …",
+      "chinese": "很多年前…"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 71.24,
+      "endTime": 74.32,
+      "german": "vielen Jahren bin ich von zu Hause weggegangen.",
+      "chinese": "我离开家很多年了。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 76.64,
+      "endTime": 79.4,
+      "german": "Ich habe nicht nur meine Arbeit verloren,",
+      "chinese": "我不仅失去了工作"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 80.44,
+      "endTime": 82.2,
+      "german": "ich habe mich verloren.",
+      "chinese": "我迷失了自己。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 83.44,
+      "endTime": 85.04,
+      "german": "Otto gab es nicht mehr.",
+      "chinese": "奥托已经不存在了。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 85.84,
+      "endTime": 87.6,
+      "german": "Nur noch Jacques.",
+      "chinese": "只有雅克."
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 89.08,
+      "endTime": 90.6,
+      "german": "Nur noch Lügen,",
+      "chinese": "只是谎言，"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 92.36,
+      "endTime": 94.12,
+      "german": "nur noch Unwahrheiten.",
+      "chinese": "只有谎言。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 96.76,
+      "endTime": 98.72,
+      "german": "Und dann kamst du, Inge.",
+      "chinese": "然后你来了，英格。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 102.4,
+      "endTime": 107.52,
+      "german": "Ich hätte nicht gedacht, dass ich Jacques mal nicht mehr brauche.",
+      "chinese": "我不认为我不再需要雅克。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 110.4,
+      "endTime": 112.16,
+      "german": "Aber es ist so weit.",
+      "chinese": "但时机已到。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 114.6,
+      "endTime": 116.72,
+      "german": "Ich will heimkehren.",
+      "chinese": "我想回家。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 121.64,
+      "endTime": 127.84,
+      "german": "Ich will nie wieder lügen und nie wieder jemandem wehtun, vor allem dir nicht.",
+      "chinese": "我不想再撒谎，也不想再伤害任何人，尤其是你。"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 131.0,
+      "endTime": 135.44,
+      "german": "Ich wünsche mir nichts mehr, als mein Leben mit dir zu verbringen, Inge.",
+      "chinese": "我只想和你共度一生，英格。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 138.36,
+      "endTime": 140.28,
+      "german": "Ich liebe dich!",
+      "chinese": "我爱你！"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 144.32,
+      "endTime": 146.88,
+      "german": "Willst du meine Frau werden?",
+      "chinese": "你想成为我的妻子吗？"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 151.8,
+      "endTime": 153.28,
+      "german": "– Ist der Champagner …",
+      "chinese": "– 香槟是吗……"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 153.44,
+      "endTime": 154.72,
+      "german": "– … bezahlt?",
+      "chinese": "- … 有薪酬的？"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 154.96,
+      "endTime": 156.28,
+      "german": "Ja.",
+      "chinese": "是的。"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 159.96,
+      "endTime": 162.16,
+      "german": "– Ich glaube dir, Otto.",
+      "chinese": "– 我相信你，奥托。"
+    },
+    {
+      "id": "c34",
+      "index": 33,
+      "startTime": 163.08,
+      "endTime": 167.04,
+      "german": "Und ich wünsche mir auch, deine Frau zu werden.",
+      "chinese": "而且我也想成为你的妻子。"
+    },
+    {
+      "id": "c35",
+      "index": 34,
+      "startTime": 170.4,
+      "endTime": 172.56,
+      "german": "– Champagner, Champagner, Champagner!",
+      "chinese": "– 香槟，香槟，香槟！"
+    },
+    {
+      "id": "c36",
+      "index": 35,
+      "startTime": 197.28,
+      "endTime": 201.0,
+      "german": "– Oh!",
+      "chinese": "-哦！"
+    },
+    {
+      "id": "c37",
+      "index": 36,
+      "startTime": 201.72,
+      "endTime": 204.52,
+      "german": "Auf die Liebe!",
+      "chinese": "这里是爱！"
+    }
+  ]
+}

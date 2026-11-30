@@ -1,0 +1,289 @@
+{
+  "id": "nw-a2-61-40588818",
+  "dwId": 40588818,
+  "level": "A2",
+  "episodeNumber": 61,
+  "title": "Herzlichen Glückwunsch!",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 6.96,
+      "endTime": 11.32,
+      "german": "– Schau mal hier: Wer schenkt wem was?",
+      "chinese": "– 看看这里：谁给了谁什么？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 11.36,
+      "endTime": 15.52,
+      "german": "Ich mache mal ein Beispiel: Ich schenke dir einen Stift.",
+      "chinese": "让我举个例子：我给你一支笔。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 16.6,
+      "endTime": 22.44,
+      "german": "– Okay, jetzt ich. Ich schenke dir … ein Wörterbuch.",
+      "chinese": "– 好吧，现在是我。我给你……一本字典。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 22.52,
+      "endTime": 24.56,
+      "german": "– Vielen Dank. Das hast du gut gemacht.",
+      "chinese": "- 谢谢。你做得很好。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 25.04,
+      "endTime": 28.68,
+      "german": "Weiter geht’s: Was schenkst du deinem Vater?",
+      "chinese": "继续：你给你父亲什么？"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 29.24,
+      "endTime": 31.0,
+      "german": "– Moment ...",
+      "chinese": "- 等一下..."
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 31.52,
+      "endTime": 32.56,
+      "german": "Okay.",
+      "chinese": "好的。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 32.6,
+      "endTime": 37.04,
+      "german": "„der Vater“ ist ein maskulines Nomen.",
+      "chinese": "“父亲”是一个阳性名词。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 37.44,
+      "endTime": 40.24,
+      "german": "Das Personalpronomen heißt „er“.",
+      "chinese": "人称代词是“他”。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 40.28,
+      "endTime": 44.2,
+      "german": "Jetzt brauche ich die Dativform für „er“ – genau: „ihm“.",
+      "chinese": "现在我需要“呃”的与格形式——确切地说：“他”。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 44.24,
+      "endTime": 48.04,
+      "german": "Also: Ich schenke ihm ein Ticket fürs Theater.",
+      "chinese": "所以：我会给他一张剧院的票。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 48.08,
+      "endTime": 49.2,
+      "german": "– Prima!",
+      "chinese": "- 伟大的！"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 49.84,
+      "endTime": 55.24,
+      "german": "Mach ruhig weiter. Was schenkst du deiner Mutter zum Geburtstag?",
+      "chinese": "前进。你给你妈妈送什么生日礼物？"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 56.2,
+      "endTime": 59.96,
+      "german": "– Ich schenke ihr eine DVD.",
+      "chinese": "– 我会给她一张 DVD。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 60.44,
+      "endTime": 63.24,
+      "german": "– Sehr gut. Und was schenkst du Nico?",
+      "chinese": "- 非常好。你给尼科什么？"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 68.28,
+      "endTime": 70.2,
+      "german": "– Guten Tag.",
+      "chinese": "- 再会。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 71.32,
+      "endTime": 73.8,
+      "german": "– Hallo, Mama. – Hallo, Selma.",
+      "chinese": "- 你好妈妈。 – 你好，塞尔玛。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 78.08,
+      "endTime": 85.0,
+      "german": "– Also, Selma, eine letzte Frage: Wen lädst du zu deinem Geburtstag ein?",
+      "chinese": "– 那么，塞尔玛，最后一个问题：你要邀请谁来参加你的生日？"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 85.44,
+      "endTime": 91.2,
+      "german": "– „einladen“ ... Moment. „einladen“ benutzt man mit Akkusativ.",
+      "chinese": "– “邀请”……等等。 “邀请”与宾格一起使用。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 91.32,
+      "endTime": 94.28,
+      "german": "Also: Ich lade dich ein.",
+      "chinese": "所以：我邀请你。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 94.32,
+      "endTime": 96.4,
+      "german": "– Sehr gut! Und vielen Dank.",
+      "chinese": "- 非常好！非常感谢。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 96.68,
+      "endTime": 99.44,
+      "german": "– Ich kann jetzt Einladungen schreiben für meinen Geburtstag.",
+      "chinese": "– 我现在可以写生日请柬了。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 99.52,
+      "endTime": 100.8,
+      "german": "– Wann hast du denn Geburtstag?",
+      "chinese": "- 你的生日是什么时候？"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 100.84,
+      "endTime": 101.88,
+      "german": "– In ein paar Wochen.",
+      "chinese": "– 几周后。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 101.92,
+      "endTime": 103.68,
+      "german": "– Ach was! Hast du schon etwas geplant?",
+      "chinese": "- 哦什么！你已经计划好一些事情了吗？"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 103.72,
+      "endTime": 105.44,
+      "german": "– Ich würde gerne eislaufen gehen.",
+      "chinese": "– 我想去滑冰。"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 105.48,
+      "endTime": 106.28,
+      "german": "– Eislaufen?",
+      "chinese": "- 溜冰？"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 106.32,
+      "endTime": 109.8,
+      "german": "– Ja, das habe ich noch nie gemacht. Ich möchte es mal ausprobieren.",
+      "chinese": "– 是的，我以前从未这样做过。我想尝试一下。"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 110.04,
+      "endTime": 112.44,
+      "german": "– Selmas Vater muss noch Ja sagen.",
+      "chinese": "– 塞尔玛的父亲仍然必须答应。"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 112.52,
+      "endTime": 115.0,
+      "german": "– Ach ja, wie geht es ihm denn? Hat er den Job bekommen?",
+      "chinese": "– 哦，是的，他怎么样？他得到那份工作了吗？"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 115.04,
+      "endTime": 116.64,
+      "german": "– Ja. Er arbeitet jetzt.",
+      "chinese": "- 是的。他现在正在工作。"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 117.2,
+      "endTime": 118.48,
+      "german": "– Ah, sehr gut.",
+      "chinese": "– 啊，很好。"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 118.52,
+      "endTime": 121.28,
+      "german": "Ja, wir sind fertig für heute. Bis zum nächsten Mal.",
+      "chinese": "是的，我们今天就结束了。下次见。"
+    },
+    {
+      "id": "c34",
+      "index": 33,
+      "startTime": 124.44,
+      "endTime": 126.64,
+      "german": "Sie können stolz auf Ihre Tochter sein.",
+      "chinese": "你可以为你的女儿感到骄傲。"
+    },
+    {
+      "id": "c35",
+      "index": 34,
+      "startTime": 126.76,
+      "endTime": 128.28,
+      "german": "– Ich weiß.",
+      "chinese": "- 我知道。"
+    }
+  ]
+}

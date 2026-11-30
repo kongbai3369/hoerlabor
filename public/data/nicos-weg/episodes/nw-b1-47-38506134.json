@@ -1,0 +1,337 @@
+{
+  "id": "nw-b1-47-38506134",
+  "dwId": 38506134,
+  "level": "B1",
+  "episodeNumber": 47,
+  "title": "Umweltschutz",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 7.56,
+      "endTime": 12.72,
+      "german": "– Danke. Also, erzähl mal: Wie geht’s denn mit deiner Brücke voran?",
+      "chinese": "- 谢谢。那么，告诉我：你的桥梁进展得怎么样？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 12.76,
+      "endTime": 14.44,
+      "german": "– Du meinst die Brücke für den Wettbewerb?",
+      "chinese": "– 你是说比赛的桥梁吗？"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 14.48,
+      "endTime": 15.64,
+      "german": "– Ja, genau.",
+      "chinese": "- 是的，完全正确。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 15.8,
+      "endTime": 19.2,
+      "german": "– Ich habe ziemlich viel zu tun, trotzdem bin ich schon weitergekommen.",
+      "chinese": "– 我还有很多事情要做，但我已经取得了一些进展。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 20.04,
+      "endTime": 21.6,
+      "german": "– Und bist du zufrieden?",
+      "chinese": "——那你还满意吗？"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 21.76,
+      "endTime": 23.44,
+      "german": "– Hm, noch nicht ganz.",
+      "chinese": "– 嗯，还没有。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 23.48,
+      "endTime": 26.24,
+      "german": "Aber ich hatte die Idee, Solarzellen an die Seiten zu montieren.",
+      "chinese": "但我想到了在侧面安装太阳能电池的想法。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 26.28,
+      "endTime": 28.68,
+      "german": "Die können die Lampen auf der Brücke dann mit Strom versorgen.",
+      "chinese": "然后他们可以为桥上的灯供电。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 28.72,
+      "endTime": 31.0,
+      "german": "Das fanden ein paar andere gut und machen jetzt mit.",
+      "chinese": "其他一些人喜欢它并且现在正在加入。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 31.12,
+      "endTime": 31.72,
+      "german": "– Cool!",
+      "chinese": "- 凉爽的！"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 31.76,
+      "endTime": 35.52,
+      "german": "– Ich finde alternative Energien sowieso am interessantesten, auch in der Architektur.",
+      "chinese": "– 无论如何，我发现替代能源是最有趣的，在建筑领域也是如此。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 35.56,
+      "endTime": 39.12,
+      "german": "Man kann auch an Gebäuden viel Energie sparen. Das ist so spannend!",
+      "chinese": "您还可以节省建筑物的大量能源。这太令人兴奋了！"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 39.28,
+      "endTime": 44.0,
+      "german": "– Ja, ich hab neulich einen Artikel über intelligente Häuser gelesen.",
+      "chinese": "– 是的，我最近读了一篇关于智能家居的文章。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 44.08,
+      "endTime": 48.4,
+      "german": "– So, zweimal die Tagessuppe. Bitte schön. Guten Appetit.",
+      "chinese": "– 所以，一天的汤是两倍。请。祝你胃口好。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 48.44,
+      "endTime": 49.68,
+      "german": "– Danke.",
+      "chinese": "- 谢谢。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 49.8,
+      "endTime": 50.96,
+      "german": "– Hallo, Tarek.",
+      "chinese": "– 你好，塔里克。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 51.0,
+      "endTime": 52.64,
+      "german": "– Na? Hallo!",
+      "chinese": "- 不适用？你好！"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 52.8,
+      "endTime": 53.88,
+      "german": "– Ist Max gar nicht hier?",
+      "chinese": "——麦克斯不在吗？"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 53.92,
+      "endTime": 56.76,
+      "german": "– Nein, der hat heute frei. Möchtest du was essen?",
+      "chinese": "– 不，他今天有空。你想吃点东西吗？"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 56.96,
+      "endTime": 58.16,
+      "german": "– Gleich.",
+      "chinese": "- 甚至。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 59.84,
+      "endTime": 61.2,
+      "german": "Lisa, hallo!",
+      "chinese": "丽莎，你好！"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 61.24,
+      "endTime": 62.36,
+      "german": "– Hallo, Yara. Wie geht’s?",
+      "chinese": "– 你好，雅拉。你好吗？"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 62.4,
+      "endTime": 64.8,
+      "german": "– Gut. Ich will auch gar nicht lange stören,",
+      "chinese": "- 好的。我不想打扰你太久"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 64.84,
+      "endTime": 66.4,
+      "german": "aber wenn ich dich jetzt gerade sehe ...",
+      "chinese": "但当我现在看到你..."
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 66.44,
+      "endTime": 67.88,
+      "german": "– Was gibt’s denn?",
+      "chinese": "- 这是怎么回事？"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 68.08,
+      "endTime": 71.68,
+      "german": "– Ich will für morgen einen kleinen Flohmarkt für Flüchtlinge organisieren:",
+      "chinese": "– 我想明天为难民组织一个小型跳蚤市场："
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 71.72,
+      "endTime": 74.48,
+      "german": "– gebrauchte Sachen, Fahrräder, Klamotten …",
+      "chinese": "– 二手物品、自行车、衣服……"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 74.52,
+      "endTime": 78.24,
+      "german": "Wenn ihr irgendwas habt, was ihr nicht mehr braucht, dann bringt’s gerne vorbei.",
+      "chinese": "如果您有不再需要的东西，请拿过来。"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 78.4,
+      "endTime": 80.92,
+      "german": "– Ja, das ist ’ne super Idee. Ich sag gleich meinen Schülern Bescheid",
+      "chinese": "– 是的，这是个好主意。我会立即通知我的学生"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 80.96,
+      "endTime": 82.16,
+      "german": "und du deinen Eltern!",
+      "chinese": "还有你对你的父母！"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 82.2,
+      "endTime": 83.16,
+      "german": "– Ja, auf jeden Fall.",
+      "chinese": "- 是的，绝对是。"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 83.2,
+      "endTime": 83.8,
+      "german": "– Super.",
+      "chinese": "- 伟大的。"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 83.84,
+      "endTime": 85.72,
+      "german": "– Das ist echt sehr nett, vielen Dank!",
+      "chinese": "– 这真的非常好，非常感谢！"
+    },
+    {
+      "id": "c34",
+      "index": 33,
+      "startTime": 85.88,
+      "endTime": 87.48,
+      "german": "– Entschuldigung. Yara.",
+      "chinese": "- 打扰一下。雅拉。"
+    },
+    {
+      "id": "c35",
+      "index": 34,
+      "startTime": 87.52,
+      "endTime": 88.32,
+      "german": "– Selma.",
+      "chinese": "——塞尔玛。"
+    },
+    {
+      "id": "c36",
+      "index": 35,
+      "startTime": 88.4,
+      "endTime": 91.56,
+      "german": "– Selma? Nicos Selma?",
+      "chinese": "– 塞尔玛？尼科的塞尔玛？"
+    },
+    {
+      "id": "c37",
+      "index": 36,
+      "startTime": 92.68,
+      "endTime": 94.08,
+      "german": "Freut mich.",
+      "chinese": "我很高兴。"
+    },
+    {
+      "id": "c38",
+      "index": 37,
+      "startTime": 94.12,
+      "endTime": 95.6,
+      "german": "Dann sehen wir uns morgen.",
+      "chinese": "那么我们明天再见。"
+    },
+    {
+      "id": "c39",
+      "index": 38,
+      "startTime": 95.68,
+      "endTime": 96.72,
+      "german": "– Bis morgen.",
+      "chinese": "- 早上见。"
+    },
+    {
+      "id": "c40",
+      "index": 39,
+      "startTime": 96.76,
+      "endTime": 97.96,
+      "german": "– Bis dann.",
+      "chinese": "- 到时候见。"
+    },
+    {
+      "id": "c41",
+      "index": 40,
+      "startTime": 100.6,
+      "endTime": 104.8,
+      "german": "– Also, Selma, du und Nico: Was ist denn da los?",
+      "chinese": "– 那么，塞尔玛、你和尼科：发生了什么事？"
+    }
+  ]
+}

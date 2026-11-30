@@ -1,0 +1,217 @@
+{
+  "id": "nw-a2-30-40616871",
+  "dwId": 40616871,
+  "level": "A2",
+  "episodeNumber": 30,
+  "title": "Das Internet",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 9.12,
+      "endTime": 11.64,
+      "german": "– Deine Firma erstellt doch Internetseiten.",
+      "chinese": "– 您的公司创建网站。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 11.72,
+      "endTime": 16.4,
+      "german": "– Wir designen digitale Lösungen: Marketingkonzepte, Blogs …",
+      "chinese": "– 我们设计数字解决方案：营销概念、博客……"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 16.72,
+      "endTime": 19.2,
+      "german": "– Ja, okay. Ich möchte wissen, ob du mir hilfst.",
+      "chinese": "– 是的，好的。我想知道你是否可以帮助我。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 19.48,
+      "endTime": 21.0,
+      "german": "Ich brauche mehr Kunden.",
+      "chinese": "我需要更多的客户。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 21.04,
+      "endTime": 23.2,
+      "german": "Funktioniert das mit einer neuen Website?",
+      "chinese": "这适用于新网站吗？"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 23.56,
+      "endTime": 26.6,
+      "german": "– Yara, eine Website allein reicht nicht.",
+      "chinese": "– Yara，仅靠一个网站是不够的。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 26.64,
+      "endTime": 29.64,
+      "german": "Du musst in den sozialen Netzwerken aktiv sein.",
+      "chinese": "您必须活跃于社交网络。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 29.8,
+      "endTime": 32.6,
+      "german": "Die Leute müssen deine Seiten liken.",
+      "chinese": "人们需要喜欢您的页面。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 32.64,
+      "endTime": 34.6,
+      "german": "Sie müssen die Möglichkeit haben, zu posten:",
+      "chinese": "您必须有能力发帖："
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 34.64,
+      "endTime": 38.88,
+      "german": "mit dem Smartphone, Tablet, Laptop – immer und überall.",
+      "chinese": "随时随地使用您的智能手机、平板电脑、笔记本电脑。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 39.6,
+      "endTime": 41.56,
+      "german": "– Ich habe nur einen kleinen Fahrradladen.",
+      "chinese": "– 我只有一家小自行车店。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 41.6,
+      "endTime": 44.36,
+      "german": "Ich denke, eine überarbeitete Website reicht erst mal.",
+      "chinese": "我认为目前修改后的网站就足够了。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 44.64,
+      "endTime": 46.72,
+      "german": "Ich meine, ich benutze nie soziale Netzwerke.",
+      "chinese": "我的意思是，我从不使用社交网络。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 46.76,
+      "endTime": 49.0,
+      "german": "– Na, dann solltest du vielleicht mal damit anfangen.",
+      "chinese": "– 好吧，那么也许你应该从这个开始。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 51.44,
+      "endTime": 53.08,
+      "german": "– Aber du kennst dich doch super damit aus.",
+      "chinese": "– 但你对此了解很多。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 53.12,
+      "endTime": 56.08,
+      "german": "Kannst du mir nicht einfach eine Website erstellen?",
+      "chinese": "你就不能帮我建立一个网站吗？"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 57.76,
+      "endTime": 58.28,
+      "german": "Pepe?",
+      "chinese": "佩佩？"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 58.32,
+      "endTime": 59.04,
+      "german": "– Was?",
+      "chinese": "- 什么？"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 59.4,
+      "endTime": 62.52,
+      "german": "– Ich habe dich gefragt, ob du eine Webseite für mich machen kannst.",
+      "chinese": "– 我问你是否可以为我做一个网站。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 62.8,
+      "endTime": 64.56,
+      "german": "– Ich hab Mitarbeiter für so was.",
+      "chinese": "– 我有员工做这类事情。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 64.6,
+      "endTime": 66.36,
+      "german": "– Ja, können die das dann machen?",
+      "chinese": "– 是的，那么他们能做到吗？"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 68.6,
+      "endTime": 72.36,
+      "german": "– Yara, wir kriegen Aufträge von riesigen Firmen.",
+      "chinese": "– Yara，我们收到大公司的订单。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 72.8,
+      "endTime": 76.32,
+      "german": "Und dein Laden hier ist einfach zu klein. Das lohnt sich nicht.",
+      "chinese": "而且你们这里的店太小了。这是不值得的。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 76.6,
+      "endTime": 80.96,
+      "german": "– Aber es ist mein Fahrradladen. Und ich bin deine Tante.",
+      "chinese": "– 但这是我的自行车店。我是你的阿姨。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 84.56,
+      "endTime": 89.28,
+      "german": "Vielleicht hat Nico recht. Du interessierst dich überhaupt nicht für deine Familie.",
+      "chinese": "也许尼科是对的。你根本不关心你的家人。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 92.72,
+      "endTime": 94.48,
+      "german": "– Tut mir leid.",
+      "chinese": "- 对不起。"
+    }
+  ]
+}

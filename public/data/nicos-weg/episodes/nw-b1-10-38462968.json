@@ -1,0 +1,233 @@
+{
+  "id": "nw-b1-10-38462968",
+  "dwId": 38462968,
+  "level": "B1",
+  "episodeNumber": 10,
+  "title": "Krieg und Frieden",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 7.84,
+      "endTime": 10.36,
+      "german": "– Selma, du hast auch Fotos mitgebracht.",
+      "chinese": "– 塞尔玛，你还带来了照片。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 10.4,
+      "endTime": 14.16,
+      "german": "– Ja. Also, die Fotos zeigen meine Heimatstadt in Syrien.",
+      "chinese": "- 是的。所以，这些照片显示的是我在叙利亚的家乡。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 14.76,
+      "endTime": 17.56,
+      "german": "Das ist die Straße, in der wir gewohnt haben.",
+      "chinese": "这是我们住的街道。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 18.36,
+      "endTime": 22.72,
+      "german": "– Wirklich schön. Wenn ich das sehe, denke ich sofort an Urlaub.",
+      "chinese": "- 真的很好。看到这个，我立刻就想到了假期。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 22.8,
+      "endTime": 26.0,
+      "german": "Während Selma spricht, könnt ihr gerne Notizen machen.",
+      "chinese": "塞尔玛讲话时，请随意记笔记。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 26.04,
+      "endTime": 28.64,
+      "german": "– Ja, es gab viele Touristen, als noch Frieden war.",
+      "chinese": "– 是的，在还很和平的时候，有很多游客。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 28.68,
+      "endTime": 30.72,
+      "german": "Aber jetzt ist alles anders.",
+      "chinese": "但现在一切都不同了。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 30.84,
+      "endTime": 33.28,
+      "german": "Viele Häuser und Wohnungen sind zerstört.",
+      "chinese": "许多房屋和公寓被毁。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 33.36,
+      "endTime": 35.8,
+      "german": "Sehr viele Menschen sind vor dem Krieg geflohen,",
+      "chinese": "很多人逃离战争"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 36.04,
+      "endTime": 39.32,
+      "german": "und es kommen natürlich auch schon lange keine Touristen mehr.",
+      "chinese": "当然，已经很久没有游客前来了。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 39.48,
+      "endTime": 43.12,
+      "german": "– Willst du wieder zurück? Denkst du oft an deine Heimat?",
+      "chinese": "– 你想回去吗？你是否经常想起自己的家乡？"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 43.28,
+      "endTime": 45.64,
+      "german": "– Ich denke sogar sehr oft an meine Heimat.",
+      "chinese": "– 我什至经常想起我的祖国。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 45.96,
+      "endTime": 49.36,
+      "german": "Hier ist es auch schön, aber ich möchte gerne wieder zurück nach Hause.",
+      "chinese": "这里也很好，但我想回家。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 49.4,
+      "endTime": 51.28,
+      "german": "Aber im Moment ist das nicht möglich.",
+      "chinese": "但目前这是不可能的。"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 51.32,
+      "endTime": 54.36,
+      "german": "Wir versuchen jetzt, hier ein neues Leben zu beginnen.",
+      "chinese": "现在我们正努力在这里开始新的生活。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 55.36,
+      "endTime": 57.28,
+      "german": "– Schicke Krone.",
+      "chinese": "– 花哨的皇冠。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 58.92,
+      "endTime": 62.08,
+      "german": "– Ja, das war mein sechzehnter Geburtstag.",
+      "chinese": "– 是的，那是我十六岁生日。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 62.12,
+      "endTime": 65.12,
+      "german": "Daran erinner ich mich gut. Wir haben richtig toll gefeiert.",
+      "chinese": "我记得很清楚。我们庆祝得很好。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 65.16,
+      "endTime": 69.08,
+      "german": "Es gab so viel zu essen, dass allen ’am Abend ganz schlecht war.",
+      "chinese": "食物太多了，晚上每个人都感到很恶心。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 69.24,
+      "endTime": 71.52,
+      "german": "– Ist das Ihre Familie?",
+      "chinese": "– 这是你的家人吗？"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 71.56,
+      "endTime": 75.8,
+      "german": "– Ja genau. Das ist meine Familie. Das kleine Mädchen bin ich.",
+      "chinese": "- 是的，完全正确。这是我的家人。小女孩就是我。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 75.96,
+      "endTime": 78.44,
+      "german": "Das war für mich ein ganz besonderer Tag,",
+      "chinese": "那对我来说是非常特别的一天"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 78.48,
+      "endTime": 81.56,
+      "german": "weil ich das erste Mal mein neues Kleid anhatte.",
+      "chinese": "因为我第一次穿我的新衣服。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 81.6,
+      "endTime": 86.48,
+      "german": "Es war etwas Besonderes. Meine Eltern hatten nicht sehr viel Geld damals.",
+      "chinese": "这很特别。那时我的父母并没有很多钱。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 88.64,
+      "endTime": 91.68,
+      "german": "– Vielen Dank für die tollen Geschichten und die Fotos.",
+      "chinese": "– 感谢您提供精彩的故事和照片。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 91.72,
+      "endTime": 92.76,
+      "german": "Das war’s auch schon wieder.",
+      "chinese": "又是这样。"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 92.8,
+      "endTime": 95.28,
+      "german": "– Darf ich mit Ihnen und Selma noch ein Foto machen?",
+      "chinese": "– 我可以和你和塞尔玛再拍一张照片吗？"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 96.08,
+      "endTime": 97.12,
+      "german": "– Klar.",
+      "chinese": "- 当然。"
+    }
+  ]
+}

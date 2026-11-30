@@ -1,0 +1,305 @@
+{
+  "id": "nw-a1-49-40468738",
+  "dwId": 40468738,
+  "level": "A1",
+  "episodeNumber": 49,
+  "title": "Mengen und Preise",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 8.44,
+      "endTime": 10.96,
+      "german": "– Wir wissen nicht, wo Yara ist.",
+      "chinese": "– 我们不知道雅拉在哪里。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 11.0,
+      "endTime": 14.44,
+      "german": "Sie ist nicht hier und wir wissen auch nicht, wann sie wiederkommt.",
+      "chinese": "她不在，我们不知道她什么时候回来。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 15.36,
+      "endTime": 17.64,
+      "german": "– Du und Tarek, ihr habt den Schlüssel?",
+      "chinese": "– 你和塔里克，你们有钥匙吗？"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 17.68,
+      "endTime": 18.6,
+      "german": "– Ja.",
+      "chinese": "- 是的。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 18.64,
+      "endTime": 20.68,
+      "german": "Yara, Tarek und ich sind Freunde.",
+      "chinese": "亚拉、塔里克和我是朋友。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 20.72,
+      "endTime": 23.6,
+      "german": "Sie hat auch die Schlüssel fürs Restaurant. Wir helfen uns.",
+      "chinese": "她还有餐厅的钥匙。我们互相帮助。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 23.64,
+      "endTime": 24.56,
+      "german": "– Das ist ja toll!",
+      "chinese": "- 那太棒了！"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 24.6,
+      "endTime": 25.4,
+      "german": "– Inge!",
+      "chinese": "——英格！"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 25.44,
+      "endTime": 29.24,
+      "german": "– Ich möchte noch ein paar Brötchen kaufen. Kommst du mit, Nico?",
+      "chinese": "– 我想再买几卷。你跟我一起去吗，尼科？"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 29.32,
+      "endTime": 31.08,
+      "german": "– Könnt ihr mir einen Gefallen tun?",
+      "chinese": "– 你能帮我一个忙吗？"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 32.48,
+      "endTime": 34.12,
+      "german": "Wir brauchen noch ein paar Lebensmittel,",
+      "chinese": "我们还需要一些食物"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 34.16,
+      "endTime": 36.16,
+      "german": "aber ich will Tarek im Restaurant nicht allein lassen.",
+      "chinese": "但我不想把塔里克一个人留在餐厅里。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 36.2,
+      "endTime": 39.0,
+      "german": "– Wir können doch für euch einkaufen gehen, oder, Nico?",
+      "chinese": "– 我们可以帮你去购物，对吧，尼科？"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 39.04,
+      "endTime": 40.04,
+      "german": "– Vielen Dank!",
+      "chinese": "- 谢谢你！"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 40.08,
+      "endTime": 42.28,
+      "german": "Dafür bekommt ihr das nächste Essen umsonst!",
+      "chinese": "作为回报，您可以免费享用下一餐！"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 43.04,
+      "endTime": 45.24,
+      "german": "Oh, und könnt ihr mir noch …",
+      "chinese": "哦，你能告诉我吗..."
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 46.16,
+      "endTime": 49.88,
+      "german": "ein Hähnchen, drei Gurken und ein Pfund Tomaten mitbringen?",
+      "chinese": "带一只鸡、三根黄瓜和一磅西红柿？"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 49.96,
+      "endTime": 51.56,
+      "german": "– Ein Pfund Tomaten?",
+      "chinese": "– 一磅西红柿？"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 51.6,
+      "endTime": 54.96,
+      "german": "Das ist aber nicht viel. Schreibst du es auf, Nico?",
+      "chinese": "但这还不算多。你写下来了吗，尼科？"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 55.52,
+      "endTime": 57.68,
+      "german": "– Das ist für mein Abendbrot.",
+      "chinese": "– 这是我的晚餐。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 60.48,
+      "endTime": 62.8,
+      "german": "– Kannst du das bitte noch einmal wiederholen?",
+      "chinese": "– 你能再说一遍吗？"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 64.72,
+      "endTime": 66.48,
+      "german": "– Ein Hähnchen.",
+      "chinese": "– 一只鸡。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 67.52,
+      "endTime": 68.96,
+      "german": "– Hähn-chen!",
+      "chinese": "- 鸡！"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 71.08,
+      "endTime": 72.44,
+      "german": "– Drei Gurken.",
+      "chinese": "– 三根黄瓜。"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 73.44,
+      "endTime": 76.32,
+      "german": "– Gur-ken!",
+      "chinese": "– 黄瓜！"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 78.32,
+      "endTime": 80.48,
+      "german": "– Und ein Pfund Tomaten.",
+      "chinese": "– 还有一磅西红柿。"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 80.56,
+      "endTime": 81.68,
+      "german": "– Ein Pf…?",
+      "chinese": "– 普夫……？"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 81.96,
+      "endTime": 83.08,
+      "german": "– Pfund!",
+      "chinese": "– 磅！"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 83.12,
+      "endTime": 84.32,
+      "german": "– Ja. – Tomaten.",
+      "chinese": "- 是的。 – 西红柿。"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 84.36,
+      "endTime": 85.12,
+      "german": "– Ein Pfund?",
+      "chinese": "– 一磅？"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 85.16,
+      "endTime": 90.32,
+      "german": "– Pfund. Das sind 500 Gramm, also ein halbes Kilo.",
+      "chinese": "– 磅。那是 500 克，即半公斤。"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 92.36,
+      "endTime": 93.16,
+      "german": "– Ja.",
+      "chinese": "- 是的。"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 93.28,
+      "endTime": 94.64,
+      "german": "– Vielen Dank!",
+      "chinese": "- 谢谢你！"
+    },
+    {
+      "id": "c34",
+      "index": 33,
+      "startTime": 95.76,
+      "endTime": 97.12,
+      "german": "Und bis später!",
+      "chinese": "稍后见！"
+    },
+    {
+      "id": "c35",
+      "index": 34,
+      "startTime": 97.32,
+      "endTime": 98.16,
+      "german": "– Tschüss!",
+      "chinese": "- 再见！"
+    },
+    {
+      "id": "c36",
+      "index": 35,
+      "startTime": 98.2,
+      "endTime": 100.12,
+      "german": "– Dann reden wir über deine Tante, okay?",
+      "chinese": "– 那我们来谈谈你的阿姨，好吗？"
+    },
+    {
+      "id": "c37",
+      "index": 36,
+      "startTime": 100.16,
+      "endTime": 101.24,
+      "german": "– Ja.",
+      "chinese": "- 是的。"
+    }
+  ]
+}

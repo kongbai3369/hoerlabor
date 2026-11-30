@@ -1,0 +1,385 @@
+{
+  "id": "nw-a2-33-40575951",
+  "dwId": 40575951,
+  "level": "A2",
+  "episodeNumber": 33,
+  "title": "Essen gehen",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 12.76,
+      "endTime": 13.84,
+      "german": "– Hallo! – Hallo!",
+      "chinese": "- 你好！ - 你好！"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 13.88,
+      "endTime": 14.64,
+      "german": "– Darf ich Ihren Mantel nehmen?",
+      "chinese": "– 我可以拿你的外套吗？"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 14.68,
+      "endTime": 16.0,
+      "german": "– Ja, gern.",
+      "chinese": "- 是的，很高兴。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 20.76,
+      "endTime": 21.68,
+      "german": "– Schal auch? – Ja!",
+      "chinese": "– 还有围巾吗？ - 是的！"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 22.68,
+      "endTime": 23.68,
+      "german": "– Danke.",
+      "chinese": "- 谢谢。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 31.48,
+      "endTime": 37.44,
+      "german": "– Ich möchte ja nicht zu viel verraten, aber die Frau bekommt am Ende ihren Prinzen.",
+      "chinese": "– 我不想放弃太多，但女人最终得到了她的王子。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 38.28,
+      "endTime": 41.76,
+      "german": "– Und ich habe gedacht, dem Autor fällt etwas Besseres ein.",
+      "chinese": "– 我认为作者可以想出更好的东西。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 41.8,
+      "endTime": 43.32,
+      "german": "– Leider nicht.",
+      "chinese": "- 不幸的是没有。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 44.92,
+      "endTime": 46.24,
+      "german": "Darf ich mich zu Ihnen setzen?",
+      "chinese": "我可以和你坐在一起吗？"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 47.4,
+      "endTime": 49.48,
+      "german": "– Weil die Kneipe voll ist?",
+      "chinese": "– 因为酒吧已经满了？"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 50.6,
+      "endTime": 52.24,
+      "german": "– Ich esse nicht gern allein.",
+      "chinese": "– 我不喜欢一个人吃饭。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 52.68,
+      "endTime": 54.96,
+      "german": "Eine gute Mahlzeit ist eine Mahlzeit,",
+      "chinese": "一顿美餐就是一顿饭"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 55.2,
+      "endTime": 58.28,
+      "german": "die man mit anderen netten Menschen an einem Tisch isst.",
+      "chinese": "你和其他好人一起吃饭。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 59.04,
+      "endTime": 60.0,
+      "german": "– Bitte!",
+      "chinese": "- 请！"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 60.44,
+      "endTime": 61.48,
+      "german": "– Danke.",
+      "chinese": "- 谢谢。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 67.08,
+      "endTime": 69.36,
+      "german": "Mein Name ist übrigens Jacques.",
+      "chinese": "顺便说一句，我叫雅克。"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 69.76,
+      "endTime": 70.76,
+      "german": "– Inge.",
+      "chinese": "– 英格."
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 71.2,
+      "endTime": 72.88,
+      "german": "– Freut mich sehr, Inge.",
+      "chinese": "– 我很高兴，英格。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 74.76,
+      "endTime": 76.2,
+      "german": "– Machen Sie auch den Ausflug?",
+      "chinese": "– 你也要去旅行吗？"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 76.24,
+      "endTime": 78.64,
+      "german": "– Nein, ich bin nur auf der Durchreise.",
+      "chinese": "– 不，我只是路过。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 79.56,
+      "endTime": 81.76,
+      "german": "Man kann sagen, dass ich hier arbeite.",
+      "chinese": "你可以说我在这里工作。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 82.08,
+      "endTime": 84.12,
+      "german": "Ich teste deutsche Gaststätten.",
+      "chinese": "我测试了德国餐馆。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 84.32,
+      "endTime": 86.68,
+      "german": "– Sie testen deutsche Restaurants?",
+      "chinese": "– 您正在测试德国餐厅吗？"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 86.72,
+      "endTime": 89.28,
+      "german": "Für wen arbeiten Sie? Fürs Fernsehen?",
+      "chinese": "你为谁工作？为了电视？"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 89.68,
+      "endTime": 90.52,
+      "german": "– Nein.",
+      "chinese": "- 不。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 91.28,
+      "endTime": 95.52,
+      "german": "Nein, ich besitze drei Restaurants in Frankreich und jetzt",
+      "chinese": "不，我现在在法国拥有三家餐厅"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 95.8,
+      "endTime": 99.12,
+      "german": "möchte ich auch in Deutschland ein Restaurant eröffnen.",
+      "chinese": "我还想在德国开一家餐馆。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 100.08,
+      "endTime": 100.92,
+      "german": "– Aber?",
+      "chinese": "- 但？"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 101.08,
+      "endTime": 108.32,
+      "german": "– Na ja, die typischen deutschen Gerichte sind immer so … einfach:",
+      "chinese": "– 嗯，典型的德国菜总是那么……简单："
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 108.6,
+      "endTime": 112.12,
+      "german": "Bratwurst, Currywurst, alles immer mit Wurst.",
+      "chinese": "腊肠、咖喱香肠，所有东西都配香肠。"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 112.76,
+      "endTime": 116.08,
+      "german": "Wissen Sie, Inge, ich koche gern.",
+      "chinese": "你知道，英格，我喜欢做饭。"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 116.72,
+      "endTime": 122.0,
+      "german": "Und für mich ist ein gutes Essen ein Essen, das wirklich lecker ist.",
+      "chinese": "对我来说，一顿美餐就是一顿真正美味的饭菜。"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 122.08,
+      "endTime": 124.44,
+      "german": "Es darf ruhig ein bisschen raffiniert sein.",
+      "chinese": "它可能有点复杂。"
+    },
+    {
+      "id": "c34",
+      "index": 33,
+      "startTime": 124.8,
+      "endTime": 126.12,
+      "german": "– Da stimm ich Ihnen zu.",
+      "chinese": "- 我同意你的看法。"
+    },
+    {
+      "id": "c35",
+      "index": 34,
+      "startTime": 126.16,
+      "endTime": 130.4,
+      "german": "Aber es stimmt nicht, dass wir hier in Deutschland immer nur Wurst essen.",
+      "chinese": "但在德国我们只吃香肠是不正确的。"
+    },
+    {
+      "id": "c36",
+      "index": 35,
+      "startTime": 130.48,
+      "endTime": 133.76,
+      "german": "Die Franzosen essen ja auch nicht immer nur Baguette, oder?",
+      "chinese": "法国人并不总是只吃法棍面包，不是吗？"
+    },
+    {
+      "id": "c37",
+      "index": 36,
+      "startTime": 134.04,
+      "endTime": 136.2,
+      "german": "– Nein, das stimmt natürlich!",
+      "chinese": "– 不，这当然是真的！"
+    },
+    {
+      "id": "c38",
+      "index": 37,
+      "startTime": 137.48,
+      "endTime": 141.4,
+      "german": "Aber meine Restaurants sind etwas für Feinschmecker.",
+      "chinese": "但我的餐厅是为美食家准备的。"
+    },
+    {
+      "id": "c39",
+      "index": 38,
+      "startTime": 141.44,
+      "endTime": 143.32,
+      "german": "Meine Köche sind top.",
+      "chinese": "我的厨师很棒。"
+    },
+    {
+      "id": "c40",
+      "index": 39,
+      "startTime": 144.0,
+      "endTime": 147.52,
+      "german": "Köche sollten Menschen sein, die innovativ sind.",
+      "chinese": "厨师应该是具有创新精神的人。"
+    },
+    {
+      "id": "c41",
+      "index": 40,
+      "startTime": 149.52,
+      "endTime": 152.04,
+      "german": "Sind Sie eine Feinschmeckerin, Inge?",
+      "chinese": "英格，你是美食家吗？"
+    },
+    {
+      "id": "c42",
+      "index": 41,
+      "startTime": 152.6,
+      "endTime": 153.96,
+      "german": "– Ich weiß nicht.",
+      "chinese": "- 我不知道。"
+    },
+    {
+      "id": "c43",
+      "index": 42,
+      "startTime": 154.2,
+      "endTime": 155.84,
+      "german": "– Ich denke, ja.",
+      "chinese": "- 我想是的。"
+    },
+    {
+      "id": "c44",
+      "index": 43,
+      "startTime": 156.76,
+      "endTime": 160.04,
+      "german": "Ich bin mir sicher, Sie haben einen tollen Geschmack.",
+      "chinese": "我相信你的品味一定很棒。"
+    },
+    {
+      "id": "c45",
+      "index": 44,
+      "startTime": 160.76,
+      "endTime": 162.96,
+      "german": "Also, sollen wir bestellen? – Ja.",
+      "chinese": "那么，我们应该订购吗？ - 是的。"
+    },
+    {
+      "id": "c46",
+      "index": 45,
+      "startTime": 168.16,
+      "endTime": 169.76,
+      "german": "– Bitte schön. – Danke schön.",
+      "chinese": "- 请。 - 非常感谢。"
+    },
+    {
+      "id": "c47",
+      "index": 46,
+      "startTime": 169.88,
+      "endTime": 171.16,
+      "german": "– Bitte. – Danke.",
+      "chinese": "- 请。 - 谢谢。"
+    }
+  ]
+}

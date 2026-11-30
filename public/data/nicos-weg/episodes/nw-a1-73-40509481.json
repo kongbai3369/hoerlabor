@@ -1,0 +1,153 @@
+{
+  "id": "nw-a1-73-40509481",
+  "dwId": 40509481,
+  "level": "A1",
+  "episodeNumber": 73,
+  "title": "Meine Heimat",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 7.0,
+      "endTime": 9.76,
+      "german": "– Wir wohnen in Damaskus in einem großen Haus.",
+      "chinese": "– 我们住在大马士革的一栋大房子里。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 9.84,
+      "endTime": 13.04,
+      "german": "Meine Großmutter und mein Großvater wohnen auch bei uns.",
+      "chinese": "我的祖母和祖父也和我们住在一起。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 13.52,
+      "endTime": 16.52,
+      "german": "Wir haben auch einen kleinen Vogel, einen Papagei.",
+      "chinese": "我们还有一只小鸟，一只鹦鹉。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 16.64,
+      "endTime": 18.24,
+      "german": "Er heißt Leli.",
+      "chinese": "他的名字叫莱利。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 19.6,
+      "endTime": 20.84,
+      "german": "Wir wohnen am Stadtrand.",
+      "chinese": "我们住在城郊。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 20.88,
+      "endTime": 23.96,
+      "german": "Es ist fast wie im Dorf. Bei uns kennt jeder jeden.",
+      "chinese": "这几乎就像在村庄里一样。这里每个人都认识每个人。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 24.72,
+      "endTime": 26.72,
+      "german": "Aber am Ende sind viele weggegangen.",
+      "chinese": "但最终很多人离开了。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 26.76,
+      "endTime": 27.84,
+      "german": "So wie wir.",
+      "chinese": "就像我们一样。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 30.88,
+      "endTime": 33.88,
+      "german": "– Sind deine Großeltern noch in Syrien?",
+      "chinese": "– 你的祖父母还在叙利亚吗？"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 35.44,
+      "endTime": 36.76,
+      "german": "– Leli auch.",
+      "chinese": "– 莱利也是。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 36.92,
+      "endTime": 39.52,
+      "german": "Meine Großmutter schreibt, dass er jeden Tag am Fenster sitzt",
+      "chinese": "我祖母写道，他每天都坐在窗前"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 39.56,
+      "endTime": 41.0,
+      "german": "und auf uns wartet.",
+      "chinese": "正在等待我们。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 43.84,
+      "endTime": 44.72,
+      "german": "– Aya?!",
+      "chinese": "– 绫？！"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 45.76,
+      "endTime": 47.08,
+      "german": "Aya?!",
+      "chinese": "绫？！"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 49.0,
+      "endTime": 51.76,
+      "german": "– Ich finde, du sprichst schon sehr gut Deutsch, Selma!",
+      "chinese": "– 我认为你德语说得很好，塞尔玛！"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 51.8,
+      "endTime": 53.48,
+      "german": "Wirklich klasse!",
+      "chinese": "真的很棒！"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 56.32,
+      "endTime": 57.84,
+      "german": "– Mama?",
+      "chinese": "- 妈妈？"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 63.28,
+      "endTime": 67.32,
+      "german": "Die Aufenthaltserlaubnis! Wir dürfen in Deutschland bleiben!",
+      "chinese": "居住证！我们可以留在德国！"
+    }
+  ]
+}

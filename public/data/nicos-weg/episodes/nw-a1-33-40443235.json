@@ -1,0 +1,337 @@
+{
+  "id": "nw-a1-33-40443235",
+  "dwId": 40443235,
+  "level": "A1",
+  "episodeNumber": 33,
+  "title": "Wie spät ist es?",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 9.52,
+      "endTime": 11.12,
+      "german": "– Unsere Öffnungszeiten?",
+      "chinese": "– 我们的营业时间？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 11.16,
+      "endTime": 16.4,
+      "german": "Wir haben von Dienstag bis Sonntag von neun bis dreiundzwanzig Uhr geöffnet.",
+      "chinese": "我们的营业时间为周二至周日上午 9 点至晚上 10 点。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 16.92,
+      "endTime": 19.04,
+      "german": "Am Montag haben wir leider geschlossen.",
+      "chinese": "不幸的是我们周一休息。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 19.36,
+      "endTime": 19.96,
+      "german": "Ja!",
+      "chinese": "是的！"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 20.8,
+      "endTime": 21.8,
+      "german": "Danke!",
+      "chinese": "谢谢！"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 22.6,
+      "endTime": 23.04,
+      "german": "Tschüss!",
+      "chinese": "再见！"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 23.08,
+      "endTime": 25.16,
+      "german": "– Magst du noch eine Limonade, Nico?",
+      "chinese": "– 尼科，你想再来一杯柠檬水吗？"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 25.44,
+      "endTime": 27.68,
+      "german": "– Ja, ich nehme noch eine Limonade.",
+      "chinese": "– 是的，我要再来一杯柠檬水。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 28.6,
+      "endTime": 31.36,
+      "german": "– So! Es ist zwölf Uhr.",
+      "chinese": "——就这样！现在是十二点了。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 32.12,
+      "endTime": 34.64,
+      "german": "Und das Mittagsangebot beginnt jetzt.",
+      "chinese": "特别午餐现在开始。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 34.68,
+      "endTime": 35.2,
+      "german": "– Ja!",
+      "chinese": "- 是的！"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 35.44,
+      "endTime": 36.96,
+      "german": "– Was gibt’s denn heute?",
+      "chinese": "– 今天有什么事吗？"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 37.0,
+      "endTime": 41.52,
+      "german": "– Heute gibt es Rouladen mit Rotkraut und Kartoffeln",
+      "chinese": "– 今天我们有红甘蓝和土豆卷饼"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 41.96,
+      "endTime": 43.32,
+      "german": "oder Fisch mit Gemüse",
+      "chinese": "或鱼配蔬菜"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 43.68,
+      "endTime": 46.52,
+      "german": "oder die türkische Linsensuppe.",
+      "chinese": "或土耳其扁豆汤。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 47.16,
+      "endTime": 50.12,
+      "german": "– Vielleicht nehme ich die … den Fisch ...",
+      "chinese": "– 也许我会带...鱼..."
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 50.4,
+      "endTime": 51.92,
+      "german": "Nein, die Suppe …",
+      "chinese": "不，汤..."
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 52.08,
+      "endTime": 53.4,
+      "german": "Oder warte!",
+      "chinese": "或者等等！"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 53.44,
+      "endTime": 56.76,
+      "german": "Die Rouladen, ich nehme die Rouladen.",
+      "chinese": "肉卷，我要吃肉卷。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 56.8,
+      "endTime": 57.72,
+      "german": "– Sicher?",
+      "chinese": "- 安全的？"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 58.28,
+      "endTime": 59.32,
+      "german": "– Bitte schön.",
+      "chinese": "- 请。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 59.56,
+      "endTime": 63.04,
+      "german": "– Danke schön. Entschuldigung, wie viel Uhr ist es?",
+      "chinese": "- 非常感谢。打扰一下，现在几点了？"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 63.08,
+      "endTime": 64.72,
+      "german": "– Es ist zwölf Uhr.",
+      "chinese": "– 现在十二点了。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 64.88,
+      "endTime": 66.28,
+      "german": "Du wartest auf Lisa, oder?",
+      "chinese": "你在等丽莎，对吗？"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 66.32,
+      "endTime": 66.88,
+      "german": "– Mhm.",
+      "chinese": "– 嗯。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 66.92,
+      "endTime": 69.24,
+      "german": "– Kommt sie um Viertel nach zwölf oder um halb eins?",
+      "chinese": "– 她是十二点十五分还是十二点半来的？"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 69.28,
+      "endTime": 70.64,
+      "german": "– Um halb zwölf.",
+      "chinese": "– 十一点半。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 70.68,
+      "endTime": 74.04,
+      "german": "– Oh, normalerweise ist sie pünktlich.",
+      "chinese": "– 哦，她通常都很准时。"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 74.64,
+      "endTime": 76.92,
+      "german": "– „Das Marek“. Hier ist Tarek.",
+      "chinese": "– “马立克”。这是塔里克。"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 77.08,
+      "endTime": 78.56,
+      "german": "Hallo, Lisa!",
+      "chinese": "你好，丽莎！"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 79.96,
+      "endTime": 81.4,
+      "german": "Nico?",
+      "chinese": "尼科？"
+    },
+    {
+      "id": "c32",
+      "index": 31,
+      "startTime": 82.2,
+      "endTime": 83.92,
+      "german": "Ja, der ist hier.",
+      "chinese": "是的，他在这里。"
+    },
+    {
+      "id": "c33",
+      "index": 32,
+      "startTime": 84.52,
+      "endTime": 89.0,
+      "german": "Okay. Ich sage es Nico. Bis gleich! Tschüss!",
+      "chinese": "好的。我会告诉尼科。再见！再见！"
+    },
+    {
+      "id": "c34",
+      "index": 33,
+      "startTime": 89.6,
+      "endTime": 90.52,
+      "german": "– War das Lisa?",
+      "chinese": "——那是丽莎吗？"
+    },
+    {
+      "id": "c35",
+      "index": 34,
+      "startTime": 90.56,
+      "endTime": 96.08,
+      "german": "– Ja. Sie kommt um Viertel vor eins, also um 12:45 Uhr.",
+      "chinese": "- 是的。她在一点点一刻到达，即中午 12 点 45 分。"
+    },
+    {
+      "id": "c36",
+      "index": 35,
+      "startTime": 97.84,
+      "endTime": 102.76,
+      "german": "Ich meine: Sie kommt in 45 Minuten. Das Bewerbungsgespräch dauert länger.",
+      "chinese": "我的意思是：她 45 分钟后就来。面试时间比较长。"
+    },
+    {
+      "id": "c37",
+      "index": 36,
+      "startTime": 102.8,
+      "endTime": 104.64,
+      "german": "– Okay, ich verstehe.",
+      "chinese": "– 好吧，我明白了。"
+    },
+    {
+      "id": "c38",
+      "index": 37,
+      "startTime": 104.68,
+      "endTime": 105.92,
+      "german": "– Ich bin übrigens Tarek.",
+      "chinese": "– 顺便说一句，我是塔里克。"
+    },
+    {
+      "id": "c39",
+      "index": 38,
+      "startTime": 106.0,
+      "endTime": 107.76,
+      "german": "– Hallo, ich bin Nico!",
+      "chinese": "– 你好，我是尼科！"
+    },
+    {
+      "id": "c40",
+      "index": 39,
+      "startTime": 109.68,
+      "endTime": 112.4,
+      "german": "– Oh, Nico, kannst du mir helfen?",
+      "chinese": "– 哦，尼科，你能帮我吗？"
+    },
+    {
+      "id": "c41",
+      "index": 40,
+      "startTime": 112.44,
+      "endTime": 114.08,
+      "german": "– Ja, gerne.",
+      "chinese": "- 是的，很高兴。"
+    }
+  ]
+}

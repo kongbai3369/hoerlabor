@@ -1,0 +1,257 @@
+{
+  "id": "nw-a1-37-40448376",
+  "dwId": 40448376,
+  "level": "A1",
+  "episodeNumber": 37,
+  "title": "Ich bin Lehrerin",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 7.2,
+      "endTime": 10.12,
+      "german": "– Das ist die Adresse und die Telefonnummer.",
+      "chinese": "– 这是地址和电话号码。"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 10.2,
+      "endTime": 12.76,
+      "german": "– Ich kenne die Adresse. Ich komme morgen mit.",
+      "chinese": "– 我知道地址。明天我和你一起去。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 13.12,
+      "endTime": 14.92,
+      "german": "– Das ist super!",
+      "chinese": "- 那太棒了！"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 15.84,
+      "endTime": 16.68,
+      "german": "– Wohin gehst du?",
+      "chinese": "- 你要去哪里？"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 16.88,
+      "endTime": 19.84,
+      "german": "– Ich habe gleich ein Bewerbungsgespräch.",
+      "chinese": "– 我即将进行工作面试。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 21.2,
+      "endTime": 24.24,
+      "german": "– Was ist dein Beruf? Arbeitest du nicht als Lehrerin?",
+      "chinese": "- 你做什么工作？你不是当老师吗？"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 24.28,
+      "endTime": 26.72,
+      "german": "– Doch. Ich bin Lehrerin für Deutsch und Englisch.",
+      "chinese": "- 但。我是一名德语和英语老师。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 26.76,
+      "endTime": 29.12,
+      "german": "Aber ich habe keine feste Arbeit an einer Schule.",
+      "chinese": "但我在学校没有固定的工作。"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 29.56,
+      "endTime": 31.64,
+      "german": "– Und die Sprachkurse?",
+      "chinese": "– 语言课程呢？"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 32.12,
+      "endTime": 35.56,
+      "german": "– Die Sprachkurse sind nur ein Nebenjob. Jetzt brauch ich eine richtige Arbeit.",
+      "chinese": "– 语言课程只是一份兼职工作。现在我需要一份真正的工作。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 36.48,
+      "endTime": 37.24,
+      "german": "– Viel Erfolg!",
+      "chinese": "- 祝你好运！"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 37.28,
+      "endTime": 37.92,
+      "german": "– Viel Glück!",
+      "chinese": "- 祝你好运！"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 37.96,
+      "endTime": 38.92,
+      "german": "– Danke. Tschüss!",
+      "chinese": "- 谢谢。再见！"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 38.96,
+      "endTime": 40.4,
+      "german": "– Ciao, Lisa!",
+      "chinese": "–再见，丽莎！"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 40.48,
+      "endTime": 41.76,
+      "german": "– Arbeitest du schon?",
+      "chinese": "– 你已经在工作了吗？"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 44.56,
+      "endTime": 46.4,
+      "german": "Welchen Beruf findest du gut?",
+      "chinese": "你喜欢什么工作？"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 46.44,
+      "endTime": 48.44,
+      "german": "Möchtest du auch Lehrer werden?",
+      "chinese": "你也想成为一名老师吗？"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 48.68,
+      "endTime": 51.0,
+      "german": "– Meine Eltern sagen, Ingenieur ist gut.",
+      "chinese": "– 我的父母说成为一名工程师很好。"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 52.16,
+      "endTime": 53.4,
+      "german": "– Und du?",
+      "chinese": "- 你呢？"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 53.76,
+      "endTime": 56.84,
+      "german": "Ich war lange in einer Bank. Ich bin Bankkaufmann.",
+      "chinese": "我在银行呆了很长时间。我是银行业工作者。"
+    },
+    {
+      "id": "c21",
+      "index": 20,
+      "startTime": 57.4,
+      "endTime": 60.08,
+      "german": "– Das verstehe ich nicht. Du hast doch ein Restaurant.",
+      "chinese": "- 我不明白。毕竟你有一家餐厅。"
+    },
+    {
+      "id": "c22",
+      "index": 21,
+      "startTime": 60.12,
+      "endTime": 62.24,
+      "german": "– Stimmt. Zusammen mit Tarek.",
+      "chinese": "- 真的。与塔里克一起。"
+    },
+    {
+      "id": "c23",
+      "index": 22,
+      "startTime": 62.76,
+      "endTime": 65.2,
+      "german": "Tarek ist eigentlich Elektriker von Beruf.",
+      "chinese": "塔里克实际上是一名电工。"
+    },
+    {
+      "id": "c24",
+      "index": 23,
+      "startTime": 65.6,
+      "endTime": 66.92,
+      "german": "– Warum?",
+      "chinese": "- 为什么？"
+    },
+    {
+      "id": "c25",
+      "index": 24,
+      "startTime": 67.88,
+      "endTime": 72.68,
+      "german": "– Na ja, wir finden die Arbeit im Restaurant interessant. Es macht Spaß.",
+      "chinese": "– 嗯，我们发现在餐厅工作很有趣。很有趣。"
+    },
+    {
+      "id": "c26",
+      "index": 25,
+      "startTime": 73.56,
+      "endTime": 75.76,
+      "german": "Und hier sind Tarek und ich die Chefs.",
+      "chinese": "在这里，塔里克和我是老板。"
+    },
+    {
+      "id": "c27",
+      "index": 26,
+      "startTime": 76.4,
+      "endTime": 78.16,
+      "german": "– Du arbeitest also gerne im Restaurant.",
+      "chinese": "– 所以你喜欢在餐厅工作。"
+    },
+    {
+      "id": "c28",
+      "index": 27,
+      "startTime": 78.28,
+      "endTime": 80.56,
+      "german": "– Ja. Ich mag meine Arbeit.",
+      "chinese": "- 是的。我喜欢我的工作。"
+    },
+    {
+      "id": "c29",
+      "index": 28,
+      "startTime": 81.52,
+      "endTime": 83.04,
+      "german": "Und Tarek auch. Oder, Tarek?",
+      "chinese": "还有塔里克。或者，塔里克？"
+    },
+    {
+      "id": "c30",
+      "index": 29,
+      "startTime": 83.76,
+      "endTime": 85.48,
+      "german": "– Klar mag ich meinen Job.",
+      "chinese": "– 我当然喜欢我的工作。"
+    },
+    {
+      "id": "c31",
+      "index": 30,
+      "startTime": 85.72,
+      "endTime": 88.48,
+      "german": "Und du findest bestimmt auch noch ’ne gute Arbeit!",
+      "chinese": "而且你一定会找到一份好工作的！"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": "nw-a1-09-40368845",
+  "dwId": 40368845,
+  "level": "A1",
+  "episodeNumber": 9,
+  "title": "Zahlen von 1 bis 100",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 11.8,
+      "endTime": 15.04,
+      "german": "– Wie ist die Hausnummer, Emma? 38 oder 83?",
+      "chinese": "– 艾玛，门牌号码是多少？ 38还是83？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 15.08,
+      "endTime": 17.04,
+      "german": "– Moment … elf.",
+      "chinese": "– 等等……十一点。"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 18.0,
+      "endTime": 20.08,
+      "german": "– Ah, ja. Dann sind wir richtig hier.",
+      "chinese": "- 啊，是的。那么我们就在这里。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 21.16,
+      "endTime": 22.12,
+      "german": "– Da.",
+      "chinese": "- 那里。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 22.44,
+      "endTime": 24.44,
+      "german": "– Wie viele Zahlen sind das?",
+      "chinese": "– 那是多少个数字？"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 25.16,
+      "endTime": 26.28,
+      "german": "– Wie viele?",
+      "chinese": "– 有多少？"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 26.68,
+      "endTime": 30.28,
+      "german": "– Das sind 31 Zahlen. – 31 …",
+      "chinese": "– 那是 31 个数字。 – 31…"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 30.56,
+      "endTime": 38.76,
+      "german": "– Eins, zwei, drei, vier, fünf …",
+      "chinese": "——一二三四五……"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 39.32,
+      "endTime": 44.12,
+      "german": "– Eins, zwei, drei, vier, fünf.",
+      "chinese": "- 一二三四五。"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 44.84,
+      "endTime": 54.04,
+      "german": "– ... sechs, sieben, acht, neun, zehn, elf, zwölf.",
+      "chinese": "——……六、七、八、九、十、十一、十二。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 54.16,
+      "endTime": 61.56,
+      "german": "– Sechs, sieben, acht, neun, zehn, elf, zwölf.",
+      "chinese": "– 六、七、八、九、十、十一、十二。"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 64.16,
+      "endTime": 65.52,
+      "german": "Was ist das?",
+      "chinese": "那是什么？"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 65.6,
+      "endTime": 68.6,
+      "german": "– Eine Einladung zum Geburtstag von Charlotte.",
+      "chinese": "– 夏洛特生日邀请函。"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 69.36,
+      "endTime": 70.12,
+      "german": "– Geburtstag?",
+      "chinese": "- 生日？"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 70.48,
+      "endTime": 72.84,
+      "german": "– Happy birthday to you …",
+      "chinese": "- 祝你生日快乐 …"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 72.88,
+      "endTime": 74.28,
+      "german": "– Ah, Geburtstag!",
+      "chinese": "– 啊，生日！"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 74.32,
+      "endTime": 78.08,
+      "german": "– Ja, und das hier ist ein Geschenk.",
+      "chinese": "– 是的，这是一份礼物。"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 86.4,
+      "endTime": 88.08,
+      "german": "– Tschüss, Nico! Bis morgen!",
+      "chinese": "– 再见，尼科！早上见！"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 90.8,
+      "endTime": 92.44,
+      "german": "– Tschüss, Emma!",
+      "chinese": "– 再见，艾玛！"
+    }
+  ]
+}

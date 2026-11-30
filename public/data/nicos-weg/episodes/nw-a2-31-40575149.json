@@ -1,0 +1,169 @@
+{
+  "id": "nw-a2-31-40575149",
+  "dwId": 40575149,
+  "level": "A2",
+  "episodeNumber": 31,
+  "title": "Mit freundlichen Grüßen",
+  "cues": [
+    {
+      "id": "c1",
+      "index": 0,
+      "startTime": 9.0,
+      "endTime": 11.2,
+      "german": "– Wo gehst du hin, Selma?",
+      "chinese": "– 你要去哪里，塞尔玛？"
+    },
+    {
+      "id": "c2",
+      "index": 1,
+      "startTime": 11.48,
+      "endTime": 13.04,
+      "german": "– Wohin ich gehe?",
+      "chinese": "– 我要去哪里？"
+    },
+    {
+      "id": "c3",
+      "index": 2,
+      "startTime": 13.52,
+      "endTime": 14.6,
+      "german": "Zum Sprachkurs.",
+      "chinese": "去语言课程。"
+    },
+    {
+      "id": "c4",
+      "index": 3,
+      "startTime": 14.64,
+      "endTime": 16.4,
+      "german": "– Aber da warst du gestern.",
+      "chinese": "– 但你昨天就在那儿。"
+    },
+    {
+      "id": "c5",
+      "index": 4,
+      "startTime": 16.44,
+      "endTime": 19.44,
+      "german": "– Ja, das stimmt. Und heute hab ich wieder Unterricht.",
+      "chinese": "- 是的，没错。今天我又上课了。"
+    },
+    {
+      "id": "c6",
+      "index": 5,
+      "startTime": 21.0,
+      "endTime": 24.0,
+      "german": "Ehrlich, Mama, du musst dir keine Sorgen machen.",
+      "chinese": "说实话，妈妈，你不用担心。"
+    },
+    {
+      "id": "c7",
+      "index": 6,
+      "startTime": 24.32,
+      "endTime": 26.92,
+      "german": "– Okay. Dann bis später.",
+      "chinese": "- 好的。那么稍后再见。"
+    },
+    {
+      "id": "c8",
+      "index": 7,
+      "startTime": 27.32,
+      "endTime": 29.92,
+      "german": "– Ich schreibe dir eine SMS, wenn ich fertig bin!",
+      "chinese": "– 完成后我会给你发短信！"
+    },
+    {
+      "id": "c9",
+      "index": 8,
+      "startTime": 31.4,
+      "endTime": 33.2,
+      "german": "– Hey, Selma!",
+      "chinese": "– 嘿，塞尔玛！"
+    },
+    {
+      "id": "c10",
+      "index": 9,
+      "startTime": 34.8,
+      "endTime": 36.68,
+      "german": "Bin schon da.",
+      "chinese": "我已经在那里了。"
+    },
+    {
+      "id": "c11",
+      "index": 10,
+      "startTime": 37.72,
+      "endTime": 40.16,
+      "german": "Wie lange brauchst du noch?",
+      "chinese": "你还需要多长时间？"
+    },
+    {
+      "id": "c12",
+      "index": 11,
+      "startTime": 41.16,
+      "endTime": 43.12,
+      "german": "Ich warte auf dich.",
+      "chinese": "我在等你。"
+    },
+    {
+      "id": "c13",
+      "index": 12,
+      "startTime": 46.08,
+      "endTime": 48.12,
+      "german": "Moment, wie war das?",
+      "chinese": "等等，那怎么样？"
+    },
+    {
+      "id": "c14",
+      "index": 13,
+      "startTime": 49.32,
+      "endTime": 53.16,
+      "german": "LG … Liebe Grüße! Ja!",
+      "chinese": "LG...亲切的问候！是的！"
+    },
+    {
+      "id": "c15",
+      "index": 14,
+      "startTime": 54.2,
+      "endTime": 55.4,
+      "german": "Liebe Grüße.",
+      "chinese": "此致。"
+    },
+    {
+      "id": "c16",
+      "index": 15,
+      "startTime": 63.92,
+      "endTime": 65.32,
+      "german": "– Nico?",
+      "chinese": "– 尼科？"
+    },
+    {
+      "id": "c17",
+      "index": 16,
+      "startTime": 68.88,
+      "endTime": 72.52,
+      "german": "– Danach Kaffee bei Max und Tarek?",
+      "chinese": "– 之后与马克斯和塔里克一起喝咖啡吗？"
+    },
+    {
+      "id": "c18",
+      "index": 17,
+      "startTime": 73.32,
+      "endTime": 74.32,
+      "german": "Freu mich auf dich!",
+      "chinese": "我期待见到你！"
+    },
+    {
+      "id": "c19",
+      "index": 18,
+      "startTime": 78.28,
+      "endTime": 83.44,
+      "german": "– Entschuldigung. Kann nicht kommen.",
+      "chinese": "- 打扰一下。不能来。"
+    },
+    {
+      "id": "c20",
+      "index": 19,
+      "startTime": 88.56,
+      "endTime": 89.88,
+      "german": "– Was?",
+      "chinese": "- 什么？"
+    }
+  ]
+}
