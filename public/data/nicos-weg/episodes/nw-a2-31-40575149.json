@@ -19,7 +19,16 @@
           "type": "contraction",
           "note": "动词词尾 -t 与 du 融合缩略，日常问句常读作“gehs-tu / gehs-te”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wo",
+          "gehst",
+          "hin"
+        ],
+        "contour": "↘",
+        "note": "疑问词和动词重读，代词轻读，呼语微降，句末降调收尾。"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +44,15 @@
           "type": "linking",
           "note": "wohin 词尾 -n 与 ich 顺滑连读，听起来像“wo-hi-nich”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wohin",
+          "gehe"
+        ],
+        "contour": "↗",
+        "note": "反问回声句，疑问副词与动词重读，代词轻读，句末升调。"
+      }
     },
     {
       "id": "c3",
@@ -51,7 +68,14 @@
           "type": "contraction",
           "note": "zu 与 dem 融合为常用缩略形式 zum，重音落在后面的名词上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sprachkurs"
+        ],
+        "contour": "↘",
+        "note": "缩合介词轻读滑过，核心复合名词重读，句末降调收尾。"
+      }
     },
     {
       "id": "c4",
@@ -67,7 +91,15 @@
           "type": "contraction",
           "note": "warst 与 du 在口语中连成一体，读作“wars-tu / wars-te”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "warst",
+          "gestern"
+        ],
+        "contour": "↘",
+        "note": "连词与代词轻读弱化，动词与时间副词重读，句末降调。"
+      }
     },
     {
       "id": "c5",
@@ -82,8 +114,23 @@
           "spoken": "ha-bich [haːp‿ɪç]",
           "type": "linking",
           "note": "habe 省去词尾 -e 后，词尾清化的 b 直接连入 ich，读作“ha-bich”。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "stimmt",
+          "heute",
+          "Unterricht"
+        ],
+        "contour": "↘",
+        "note": "应答词与功能词轻读，动词、时间词和核心名词重读降调。"
+      }
     },
     {
       "id": "c6",
@@ -99,7 +146,16 @@
           "type": "elision",
           "note": "musst 中的 -t 在 ss 与 d 之间脱落，听感接近“muss-dir”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ehrlich",
+          "Sorgen",
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "情态动词与代词轻读，副词、宾语名词和实义动词重读降调。"
+      }
     },
     {
       "id": "c7",
@@ -107,7 +163,15 @@
       "startTime": 24.32,
       "endTime": 26.92,
       "german": "– Okay. Dann bis später.",
-      "chinese": "– 好吧。那待会儿见。"
+      "chinese": "– 好吧。那待会儿见。",
+      "rhythm": {
+        "stressed": [
+          "Okay",
+          "später"
+        ],
+        "contour": "↘",
+        "note": "连接词与介词轻读，应答词和时间副词重读，句末降调。"
+      }
     },
     {
       "id": "c8",
@@ -128,8 +192,23 @@
           "spoken": "wen-nich [vɛn‿ɪç]",
           "type": "linking",
           "note": "wenn 的尾音 -n 连入 ich，不作停顿，读作“wen-nich”。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schreibe",
+          "SMS",
+          "fertig"
+        ],
+        "contour": "↘",
+        "note": "代词、冠词和系动词轻读，主从句核心实词重读降调收尾。"
+      }
     },
     {
       "id": "c9",
@@ -137,7 +216,15 @@
       "startTime": 31.4,
       "endTime": 33.2,
       "german": "– Hey, Selma!",
-      "chinese": "– 嘿，塞尔玛！"
+      "chinese": "– 嘿，塞尔玛！",
+      "rhythm": {
+        "stressed": [
+          "Hey",
+          "Selma"
+        ],
+        "contour": "↘",
+        "note": "短促招呼语，叹词与人名清晰重读，语气自然降调收尾。"
+      }
     },
     {
       "id": "c10",
@@ -145,7 +232,14 @@
       "startTime": 34.8,
       "endTime": 36.68,
       "german": "Bin schon da.",
-      "chinese": "我已经到了。"
+      "chinese": "我已经到了。",
+      "rhythm": {
+        "stressed": [
+          "da"
+        ],
+        "contour": "↘",
+        "note": "省略主语的短句，系动词与副词轻读，核心地点词重读降调。"
+      }
     },
     {
       "id": "c11",
@@ -161,7 +255,15 @@
           "type": "contraction",
           "note": "brauchst 与 du 缩略融合，口语常读作“brauchs-tu / brauchs-te”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lange",
+          "brauchst"
+        ],
+        "contour": "↘",
+        "note": "特殊疑问句，疑问副词与实义动词重读，代词轻读，句末降调。"
+      }
     },
     {
       "id": "c12",
@@ -177,7 +279,14 @@
           "type": "elision",
           "note": "warte 词尾 -e 在元音 auf 前脱落，t 直接连入 auf 成“war-tauf”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "warte"
+        ],
+        "contour": "↘",
+        "note": "主语代词与介词短语轻读连贯，核心动词重读，句末降调。"
+      }
     },
     {
       "id": "c13",
@@ -185,7 +294,15 @@
       "startTime": 46.08,
       "endTime": 48.12,
       "german": "Moment, wie war das?",
-      "chinese": "等一下，那个词怎么说来着？"
+      "chinese": "等一下，那个词怎么说来着？",
+      "rhythm": {
+        "stressed": [
+          "Moment",
+          "war"
+        ],
+        "contour": "↘",
+        "note": "提示名词与动词重读，疑问词和指示代词轻读，句末降调。"
+      }
     },
     {
       "id": "c14",
@@ -193,7 +310,16 @@
       "startTime": 49.32,
       "endTime": 53.16,
       "german": "LG … Liebe Grüße! Ja!",
-      "chinese": "“LG”……就是“祝好”！对！"
+      "chinese": "“LG”……就是“祝好”！对！",
+      "rhythm": {
+        "stressed": [
+          "LG",
+          "Liebe",
+          "Grüße"
+        ],
+        "contour": "↘",
+        "note": "缩写与完整名词短语依次重读，语气词干脆收尾，整体降调。"
+      }
     },
     {
       "id": "c15",
@@ -201,7 +327,15 @@
       "startTime": 54.2,
       "endTime": 55.4,
       "german": "Liebe Grüße.",
-      "chinese": "祝好。"
+      "chinese": "祝好。",
+      "rhythm": {
+        "stressed": [
+          "Liebe",
+          "Grüße"
+        ],
+        "contour": "↘",
+        "note": "形容词与核心名词清晰重读，节奏紧凑平稳，句末降调。"
+      }
     },
     {
       "id": "c16",
@@ -209,7 +343,14 @@
       "startTime": 63.92,
       "endTime": 65.32,
       "german": "– Nico?",
-      "chinese": "– 尼科？"
+      "chinese": "– 尼科？",
+      "rhythm": {
+        "stressed": [
+          "Nico"
+        ],
+        "contour": "↗",
+        "note": "单名确认呼唤，人名重读拉长，句末明显升调表询问。"
+      }
     },
     {
       "id": "c17",
@@ -225,7 +366,17 @@
           "type": "elision",
           "note": "und 在 T 前弱读吞掉 -d（或与 T 同化），听感接近“un-Tarek”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Danach",
+          "Kaffee",
+          "Max",
+          "Tarek"
+        ],
+        "contour": "↗",
+        "note": "介词与连词轻读弱化，时间词、饮品和人名重读，句末升调。"
+      }
     },
     {
       "id": "c18",
@@ -247,7 +398,14 @@
           "type": "linking",
           "note": "mich 尾音 -ch 与 auf 顺滑连读，弱化喉塞音读作“mi-chauf”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Freu"
+        ],
+        "contour": "↘",
+        "note": "反身代词与介词宾语轻读连读，句首核心动词重读降调。"
+      }
     },
     {
       "id": "c19",
@@ -263,7 +421,16 @@
           "type": "elision",
           "note": "在辅音 k 前，nicht 词尾 -t 常弱读脱落，听作“nich”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Entschuldigung",
+          "nicht",
+          "kommen"
+        ],
+        "contour": "↘",
+        "note": "道歉名词、否定副词与实义动词重读，情态动词轻读降调。"
+      }
     },
     {
       "id": "c20",
@@ -271,7 +438,14 @@
       "startTime": 88.56,
       "endTime": 89.88,
       "german": "– Was?",
-      "chinese": "– 什么？"
+      "chinese": "– 什么？",
+      "rhythm": {
+        "stressed": [
+          "Was"
+        ],
+        "contour": "↗",
+        "note": "惊讶反问词重读，短促上扬，句末呈明显升调表追问。"
+      }
     }
   ]
 }

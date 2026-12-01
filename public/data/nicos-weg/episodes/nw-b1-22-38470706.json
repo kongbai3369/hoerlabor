@@ -18,8 +18,24 @@
           "spoken": "in-n Ur-laub / in dn̩ Ur-laub",
           "type": "assimilation",
           "note": "介词 in 与冠词 den 在快语速中常融合成近乎一个鼻音，随后与 Urlaub 连贯带出。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bald",
+          "fahren",
+          "gemeinsam",
+          "Urlaub"
+        ],
+        "contour": "↘",
+        "note": "时间、动作、方式与名词重读，代词与介词冠词轻读。"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +57,16 @@
           "type": "linking",
           "note": "两个元音相邻时，日常语流往往不刻意停顿，直接从长元音 e 滑入短元音 i。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "glaubst",
+          "gute",
+          "Idee"
+        ],
+        "contour": "↗",
+        "note": "动词、定语与名词重读，疑问语气带动句末语调上扬。"
+      }
     },
     {
       "id": "c3",
@@ -57,7 +82,15 @@
           "type": "assimilation",
           "note": "相邻双 n 同化衔接并弱化词尾 -t，口语中 nicht 极常吞音读作 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wieso",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "疑问词与否定词重读，小品词denn轻读压缩降调。"
+      }
     },
     {
       "id": "c4",
@@ -73,7 +106,17 @@
           "type": "linking",
           "note": "Männern 词尾鼻音 -n 与助动词 ist 跨词连读，平滑过渡到后面的形容词列举。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gegensatz",
+          "meisten",
+          "Männern",
+          "Jacques"
+        ],
+        "contour": "↗",
+        "note": "对比名词与人名重读，介词与冠词轻读，句末未完微扬。"
+      }
     },
     {
       "id": "c5",
@@ -81,7 +124,17 @@
       "startTime": 16.76,
       "endTime": 21.8,
       "german": "rücksichtsvoll, charmant, humorvoll, romantisch …",
-      "chinese": "体贴、迷人、风趣、浪漫……"
+      "chinese": "体贴、迷人、风趣、浪漫……",
+      "rhythm": {
+        "stressed": [
+          "rücksichtsvoll",
+          "charmant",
+          "humorvoll",
+          "romantisch"
+        ],
+        "contour": "↗",
+        "note": "四个形容词依次重读列举，句末省略停顿保持微扬。"
+      }
     },
     {
       "id": "c6",
@@ -97,7 +150,17 @@
           "type": "assimilation",
           "note": "heißt 词尾 -t 在后续辅音 d 前常被同化吸收或仅做短暂闭塞，听感顺畅连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "Gegensatz",
+          "meisten",
+          "Männern"
+        ],
+        "contour": "↘",
+        "note": "疑问词与引述核心词重读，denn与介词轻读降调。"
+      }
     },
     {
       "id": "c7",
@@ -113,7 +176,16 @@
           "type": "linking",
           "note": "sind 词尾辅音与 unsensibel 首元音跨词连音，不刻意加喉塞音会更显口语流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "viele",
+          "Männer",
+          "unsensibel"
+        ],
+        "contour": "↗",
+        "note": "数量词、名词与形容词重读，语气词na与系动词轻读。"
+      }
     },
     {
       "id": "c8",
@@ -121,7 +193,16 @@
       "startTime": 27.04,
       "endTime": 29.88,
       "german": "und reagieren verständnislos, wenn sie … hey, hey, hey!",
-      "chinese": "而且还特别不解风情，要是他们……喂，喂，喂！"
+      "chinese": "而且还特别不解风情，要是他们……喂，喂，喂！",
+      "rhythm": {
+        "stressed": [
+          "reagieren",
+          "verständnislos",
+          "hey"
+        ],
+        "contour": "↘",
+        "note": "动词、副词与呼喊词重读，连词与代词轻读降调收尾。"
+      }
     },
     {
       "id": "c9",
@@ -142,8 +223,24 @@
           "spoken": "nich be-dient",
           "type": "elision",
           "note": "nicht 处于句中辅音 b 前时，词尾 -t 在日常对话里经常脱落读作 nich。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "leid",
+          "Klischees",
+          "nicht",
+          "bedient"
+        ],
+        "contour": "↘",
+        "note": "核心实词与否定重读，助动词与固定套语前词轻读。"
+      }
     },
     {
       "id": "c10",
@@ -159,7 +256,15 @@
           "type": "linking",
           "note": "seid 词尾清化辅音 d 与 aber 首元音自然连读，节奏重心落在句尾 sensibel 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "heute",
+          "sensibel"
+        ],
+        "contour": "↘",
+        "note": "时间副词与形容词重读，aber、auch与系动词轻读。"
+      }
     },
     {
       "id": "c11",
@@ -167,7 +272,14 @@
       "startTime": 34.36,
       "endTime": 35.32,
       "german": "– Hi!",
-      "chinese": "– 嗨！"
+      "chinese": "– 嗨！",
+      "rhythm": {
+        "stressed": [
+          "Hi"
+        ],
+        "contour": "↘",
+        "note": "单音节问候词重读轻快，句末短促自然降调收尾。"
+      }
     },
     {
       "id": "c12",
@@ -175,7 +287,16 @@
       "startTime": 35.72,
       "endTime": 37.68,
       "german": "– Hallo, Nico! – Hi, Nico!",
-      "chinese": "– 你好，尼科！– 嗨，尼科！"
+      "chinese": "– 你好，尼科！– 嗨，尼科！",
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Nico",
+          "Hi"
+        ],
+        "contour": "↘",
+        "note": "问候语与人名依次重读，语气热情句末降调收尾。"
+      }
     },
     {
       "id": "c13",
@@ -197,7 +318,17 @@
           "type": "linking",
           "note": "法语借词 Jacques 结尾发 [k] 音，直接与 eigentlich 首元音跨词连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Warum",
+          "Jacques",
+          "nicht",
+          "gesehen"
+        ],
+        "contour": "↘",
+        "note": "疑问词、人名、否定与分词重读，eigentlich轻读。"
+      }
     },
     {
       "id": "c14",
@@ -219,7 +350,14 @@
           "type": "linking",
           "note": "介词 von 词尾鼻音 -n 直接与代词 ihm 的长元音连读，不必刻意断气。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Foto"
+        ],
+        "contour": "↗",
+        "note": "核心名词重读，否定冠词与介词代词轻读，疑问上扬。"
+      }
     },
     {
       "id": "c15",
@@ -247,7 +385,17 @@
           "type": "linking",
           "note": "gut 词尾 -t 与分离动词前缀 aus 跨词连音，注意把重音留在 aus 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sieht",
+          "nicht",
+          "gut",
+          "sagst"
+        ],
+        "contour": "↗",
+        "note": "动词、否定与核心词重读，虚词轻读，一般疑问上扬。"
+      }
     },
     {
       "id": "c16",
@@ -269,7 +417,16 @@
           "type": "elision",
           "note": "nicht 后接辅音 f 时常略去词尾 -t，使整个感叹句收尾干脆有力。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Jetzt",
+          "nicht",
+          "frech"
+        ],
+        "contour": "↘",
+        "note": "副词、否定与形容词重读，bloß与动词轻读句末降调。"
+      }
     },
     {
       "id": "c17",
@@ -285,7 +442,16 @@
           "type": "linking",
           "note": "sehr 词尾弱化 r 与 attraktiv 首元音轻柔连读，形成自然的元音过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Jacques",
+          "sehr",
+          "attraktiv"
+        ],
+        "contour": "↘",
+        "note": "人名、程度副词与形容词重读，系动词轻读降调收尾。"
+      }
     },
     {
       "id": "c18",
@@ -301,7 +467,15 @@
           "type": "linking",
           "note": "groß 词尾清擦音与弱读的 und 连读，且 und 词尾 -d 在 schlank 前常脱落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "groß",
+          "schlank"
+        ],
+        "contour": "↗",
+        "note": "两个并列形容词重读，代词、系动词与连词轻读微扬。"
+      }
     },
     {
       "id": "c19",
@@ -317,7 +491,17 @@
           "type": "linking",
           "note": "词尾弱元音与 Augen 首双元音平滑衔接，语流中弱化喉塞音以保持连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schöne",
+          "Augen",
+          "Moment",
+          "Hier"
+        ],
+        "contour": "↘",
+        "note": "定语、名词与提示词重读，代词与动词轻读降调收尾。"
+      }
     },
     {
       "id": "c20",
@@ -339,7 +523,15 @@
           "type": "assimilation",
           "note": "固定词组 noch mal 在口语中高度连缀且 mal 轻读，词尾 -l 常弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kann",
+          "sehen"
+        ],
+        "contour": "↗",
+        "note": "情态与实义动词重读，mal与代词轻读，请求句上扬。"
+      }
     },
     {
       "id": "c21",
@@ -355,7 +547,16 @@
           "type": "linking",
           "note": "高频句首组合，das 词尾 s 与 ist 顺畅连音，快读时常略去 ist 词尾 -t。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Otto",
+          "Fahrradhändler",
+          "Yara"
+        ],
+        "contour": "↘",
+        "note": "人名与复合职业名词重读，冠词、系动词与介词轻读。"
+      }
     },
     {
       "id": "c22",
@@ -363,7 +564,16 @@
       "startTime": 64.12,
       "endTime": 66.36,
       "german": "– Wie bitte? Ein Fahrradhändler?",
-      "chinese": "– 你说什么？自行车行老板？"
+      "chinese": "– 你说什么？自行车行老板？",
+      "rhythm": {
+        "stressed": [
+          "Wie",
+          "bitte",
+          "Fahrradhändler"
+        ],
+        "contour": "↗",
+        "note": "疑问与核心名词重读，冠词轻读，惊愕反问句末上扬。"
+      }
     },
     {
       "id": "c23",
@@ -385,7 +595,15 @@
           "type": "linking",
           "note": "Das 词尾清擦音与 ist 连读为 da-sist，重音直接落在随后的人名 Jacques 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Quatsch",
+          "Jacques"
+        ],
+        "contour": "↘",
+        "note": "两个核心名词重读反驳，指示代词与冠词轻读降调。"
+      }
     },
     {
       "id": "c24",
@@ -407,7 +625,16 @@
           "type": "linking",
           "note": "dass 词尾 s 与弱读的 er 跨词连音，er 常轻化为央元音，带过即可。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sag",
+          "nur",
+          "aussieht"
+        ],
+        "contour": "↘",
+        "note": "动词与限制副词重读，小品词ja与从句虚词轻读降调。"
+      }
     },
     {
       "id": "c25",
@@ -429,7 +656,16 @@
           "type": "linking",
           "note": "介词 mit 词尾 -t 直接连读 euch，弱化元音前喉塞，整句情绪紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wieso",
+          "red",
+          "überhaupt"
+        ],
+        "contour": "↘",
+        "note": "疑问词、动词与副词重读，代词与介词轻读句末降调。"
+      }
     },
     {
       "id": "c26",
@@ -445,7 +681,16 @@
           "type": "linking",
           "note": "相邻元音 u 在快语速中轻滑过渡，注意重音落在后面的动词 magst 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "magst",
+          "liebe",
+          "Inge"
+        ],
+        "contour": "↘",
+        "note": "实义动词与称呼重读，连词与人称代词轻读降调收尾。"
+      }
     },
     {
       "id": "c27",
@@ -461,7 +706,16 @@
           "type": "linking",
           "note": "代词 wir 弱化后词尾隐含 r 音与 immer 首元音自然衔接，带出轻松调侃语气。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "besten",
+          "Köche",
+          "kennst"
+        ],
+        "contour": "↘",
+        "note": "最高级、名词与从句动词重读，连词与关系代词轻读。"
+      }
     },
     {
       "id": "c28",
@@ -469,7 +723,14 @@
       "startTime": 79.92,
       "endTime": 80.6,
       "german": "– Hm.",
-      "chinese": "– 哼。"
+      "chinese": "– 哼。",
+      "rhythm": {
+        "stressed": [
+          "Hm"
+        ],
+        "contour": "↘",
+        "note": "单音节鼻音叹词轻微重读，语气收束句末降调收尾。"
+      }
     }
   ]
 }

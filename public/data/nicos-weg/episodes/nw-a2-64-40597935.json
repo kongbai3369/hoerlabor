@@ -11,7 +11,14 @@
       "startTime": 13.56,
       "endTime": 14.88,
       "german": "– Hm …",
-      "chinese": "– 嗯……"
+      "chinese": "– 嗯……",
+      "rhythm": {
+        "stressed": [
+          "Hm"
+        ],
+        "contour": "↘",
+        "note": "鼻音感叹词略拖长并平稳下沉，表达正在品尝与赞许。"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +34,17 @@
           "type": "linking",
           "note": "mich 尾音 ch 与 an 首元音连读，减少喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schmeckt",
+          "fantastisch",
+          "erinnert",
+          "Ostern"
+        ],
+        "contour": "↘",
+        "note": "动词、形容词与节日名词重读，代词与介词an轻读，降调。"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +52,14 @@
       "startTime": 22.16,
       "endTime": 23.32,
       "german": "– Ostern?",
-      "chinese": "– 复活节？"
+      "chinese": "– 复活节？",
+      "rhythm": {
+        "stressed": [
+          "Ostern"
+        ],
+        "contour": "↗",
+        "note": "名词首音节重读，作为回声疑问确认，句末语调上扬。"
+      }
     },
     {
       "id": "c4",
@@ -57,7 +81,17 @@
           "type": "contraction",
           "note": "zu dem 缩略为 zum，作为时间介词轻快带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Familie",
+          "Ostern",
+          "Roulade",
+          "Mittagessen"
+        ],
+        "contour": "↘",
+        "note": "关键名词重读撑起节奏，介词、物主词与弱读动词轻滑，降调。"
+      }
     },
     {
       "id": "c5",
@@ -73,7 +107,15 @@
           "type": "assimilation",
           "note": "keinen 词尾 -en 同化为成音节鼻音 [n̩]，读作 kein’n。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "keinen",
+          "Hasenbraten"
+        ],
+        "contour": "↗",
+        "note": "否定词与复合名词重读，陈述语序作疑问句，句末上扬。"
+      }
     },
     {
       "id": "c6",
@@ -88,8 +130,24 @@
           "spoken": "wa-rich [vaːʁ‿ɪç]",
           "type": "linking",
           "note": "war 与 ich 弱化喉塞音后连读成 wa-rich，轻快过渡。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Doch",
+          "einmal",
+          "klein",
+          "Osterhasen"
+        ],
+        "contour": "↘",
+        "note": "反驳词Doch、形容词与核心名词重读，连词冠词轻读，降调。"
+      }
     },
     {
       "id": "c7",
@@ -105,7 +163,15 @@
           "type": "elision",
           "note": "口语中助动词 habe 词尾 -e 常弱化脱落为 hab。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "so",
+          "geweint"
+        ],
+        "contour": "↗",
+        "note": "程度副词so与过去分词重读，助动词轻读，从句未完微扬。"
+      }
     },
     {
       "id": "c8",
@@ -120,8 +186,24 @@
           "spoken": "gemacht ha-bm̩ [ɡəˈmaxt ˈhaːbm̩]",
           "type": "assimilation",
           "note": "haben 词尾 -en 在 b 后同化为双唇鼻音 [m̩]，口语常缩为 ham。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Eltern",
+          "nie",
+          "Hasenbraten",
+          "gemacht"
+        ],
+        "contour": "↘",
+        "note": "名词、否定副词与核心动词重读，介词与末位助动词轻读，降调。"
+      }
     },
     {
       "id": "c9",
@@ -137,7 +219,17 @@
           "type": "linking",
           "note": "immer 尾音 [ɐ] 与 ein 首元音顺滑连读，喉塞音弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ostern",
+          "Kind",
+          "tolles",
+          "Fest"
+        ],
+        "contour": "↘",
+        "note": "名词与形容词重读，介词短语für mich与冠词轻读，降调。"
+      }
     },
     {
       "id": "c10",
@@ -145,7 +237,14 @@
       "startTime": 50.0,
       "endTime": 51.72,
       "german": "Meine Eltern",
-      "chinese": "我爸妈"
+      "chinese": "我爸妈",
+      "rhythm": {
+        "stressed": [
+          "Eltern"
+        ],
+        "contour": "↗",
+        "note": "核心主语名词重读，物主代词轻读，句意未完语调微扬。"
+      }
     },
     {
       "id": "c11",
@@ -167,7 +266,17 @@
           "type": "elision",
           "note": "und 词尾 -d 在辅音 m 前常脱落，读成 un manchmal。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Garten",
+          "bunte",
+          "Eier",
+          "Schokolade"
+        ],
+        "contour": "↗",
+        "note": "地点与宾语名词重读，助动词与介词冠词轻读，未完句微扬。"
+      }
     },
     {
       "id": "c12",
@@ -183,7 +292,15 @@
           "type": "linking",
           "note": "und 尾音与 ich 首元音连读，弱化喉塞音读作 un-dich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "musste",
+          "suchen"
+        ],
+        "contour": "↘",
+        "note": "承接前句，动词suchen为主重音，连词代词轻读，降调。"
+      }
     },
     {
       "id": "c13",
@@ -205,7 +322,17 @@
           "type": "linking",
           "note": "两个双元音之间弱化喉塞音，顺滑连读成 bei-euch。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ostern",
+          "bunt",
+          "gefärbte",
+          "Eier"
+        ],
+        "contour": "↗",
+        "note": "节日名词与修饰语重读，介词代词轻读，一般疑问句末上扬。"
+      }
     },
     {
       "id": "c14",
@@ -213,7 +340,31 @@
       "startTime": 60.96,
       "endTime": 65.56,
       "german": "– Natürlich. Aber mein Lieblingsfest war immer Weihnachten.",
-      "chinese": "– 当然有啊。不过我最喜欢的节日一直是圣诞节。"
+      "chinese": "– 当然有啊。不过我最喜欢的节日一直是圣诞节。",
+      "liaisons": [
+        {
+          "phrase": "Natürlich",
+          "spoken": "natü-lich [naˈtyːɐ̯lɪç]",
+          "type": "elision",
+          "note": "快语速中 r 常弱化为轻滑音或与 l 连缀，听感像少了一拍。"
+        },
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Natürlich",
+          "Lieblingsfest",
+          "immer",
+          "Weihnachten"
+        ],
+        "contour": "↘",
+        "note": "副词与两个核心名词重读，连词物主词与系动词轻读，降调。"
+      }
     },
     {
       "id": "c15",
@@ -228,8 +379,23 @@
           "spoken": "bei-euch [baɪ̯‿ɔɪ̯ç]",
           "type": "linking",
           "note": "bei 与 euch 间弱化喉塞音顺滑连读，避免生硬断开。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Weihnachtsmann",
+          "Christkind",
+          "Geschenke"
+        ],
+        "contour": "↘",
+        "note": "选择疑问前项微升、后项Christkind重读，句末降调。"
+      }
     },
     {
       "id": "c16",
@@ -237,7 +403,14 @@
       "startTime": 68.92,
       "endTime": 70.24,
       "german": "– Das Christkind.",
-      "chinese": "– 是圣婴。"
+      "chinese": "– 是圣婴。",
+      "rhythm": {
+        "stressed": [
+          "Christkind"
+        ],
+        "contour": "↘",
+        "note": "核心复合名词重读，定冠词das弱读压缩，干脆降调收尾。"
+      }
     },
     {
       "id": "c17",
@@ -253,7 +426,14 @@
           "type": "linking",
           "note": "bei 与 uns 间弱化喉塞音，双元音顺滑过渡到 uns。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "auch"
+        ],
+        "contour": "↘",
+        "note": "强调副词auch重读，介词与代词略轻，平稳降调表赞同。"
+      }
     },
     {
       "id": "c18",
@@ -269,7 +449,16 @@
           "type": "elision",
           "note": "nicht 词尾 -t 在辅音 d 前常弱读脱落，读成 nich das。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Geschenke",
+          "nicht",
+          "Wichtigste"
+        ],
+        "contour": "↘",
+        "note": "名词、否定词与名词化形容词重读，冠词系动词轻读，降调。"
+      }
     },
     {
       "id": "c19",
@@ -290,8 +479,24 @@
           "spoken": "mit mein’m [mɪt ˈmaɪ̯nm̩]",
           "type": "assimilation",
           "note": "meinem 末尾 -em 常弱化同化为成音节鼻音 [m̩]，整体轻快带过。"
+        },
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Günther",
+          "immer",
+          "Weihnachtsbaum",
+          "geschmückt"
+        ],
+        "contour": "↘",
+        "note": "人名、副词与核心动宾重读，介词物主词与助动词轻读，降调。"
+      }
     },
     {
       "id": "c20",
@@ -307,7 +512,17 @@
           "type": "assimilation",
           "note": "haben 词尾 -en 同化为双唇鼻音 [m̩]，口语常缩成 ham。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Jahr",
+          "Advent",
+          "Stollen",
+          "gegessen"
+        ],
+        "contour": "↗",
+        "note": "时间名词与核心动宾重读，代词助动词轻读，分句未完微扬。"
+      }
     },
     {
       "id": "c21",
@@ -323,7 +538,16 @@
           "type": "elision",
           "note": "und 词尾 -d 在辅音 d 前常弱化脱落为 un，顺滑衔接 die。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kerzen",
+          "Adventskranz",
+          "angezündet"
+        ],
+        "contour": "↘",
+        "note": "核心名词与可分动词重读，连词介词轻读，句末降调收尾。"
+      }
     },
     {
       "id": "c22",
@@ -331,7 +555,15 @@
       "startTime": 84.04,
       "endTime": 85.4,
       "german": "– Das klingt schön.",
-      "chinese": "– 听起来真美好。"
+      "chinese": "– 听起来真美好。",
+      "rhythm": {
+        "stressed": [
+          "klingt",
+          "schön"
+        ],
+        "contour": "↘",
+        "note": "动词与表语形容词重读，指示代词das弱读，温和降调。"
+      }
     },
     {
       "id": "c23",
@@ -339,7 +571,16 @@
       "startTime": 85.48,
       "endTime": 88.4,
       "german": "– Das war schön. Aber allein?",
-      "chinese": "– 以前是很美好。可是一个人呢？"
+      "chinese": "– 以前是很美好。可是一个人呢？",
+      "rhythm": {
+        "stressed": [
+          "war",
+          "schön",
+          "allein"
+        ],
+        "contour": "↗",
+        "note": "前句轻降后转问allein，重读副词并上扬表孤单感。"
+      }
     },
     {
       "id": "c24",
@@ -355,7 +596,17 @@
           "type": "linking",
           "note": "man 尾音 n 与 allein 首元音连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Weihnachten",
+          "schönes",
+          "Fest",
+          "allein"
+        ],
+        "contour": "↘",
+        "note": "核心名词与结尾表语allein重读，连词与泛指代词轻读，降调。"
+      }
     },
     {
       "id": "c25",
@@ -371,7 +622,16 @@
           "type": "linking",
           "note": "lass 与弱读代词 es 连读成 las-ses，并紧凑衔接 uns。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lass",
+          "gemeinsam",
+          "feiern"
+        ],
+        "contour": "↘",
+        "note": "祈使动词、副词与不定式重读，doch与代词轻读，降调。"
+      }
     },
     {
       "id": "c26",
@@ -386,8 +646,23 @@
           "spoken": "las-suns [las‿ʊns]",
           "type": "linking",
           "note": "lass 尾音 s 与 uns 首元音连读成 las-suns，语气果断自然。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nicht",
+          "hier",
+          "wegfahren"
+        ],
+        "contour": "↘",
+        "note": "否定与地点词突出，随后命令动词wegfahren重读降调。"
+      }
     },
     {
       "id": "c27",
@@ -395,7 +670,14 @@
       "startTime": 105.48,
       "endTime": 107.2,
       "german": "Ein Weihnachtsabenteuer.",
-      "chinese": "来一场圣诞大冒险。"
+      "chinese": "来一场圣诞大冒险。",
+      "rhythm": {
+        "stressed": [
+          "Weihnachtsabenteuer"
+        ],
+        "contour": "↘",
+        "note": "长复合名词为主重音所在，不定冠词ein弱读，降调收尾。"
+      }
     },
     {
       "id": "c28",
@@ -411,7 +693,15 @@
           "type": "contraction",
           "note": "meinst du 在日常口语中常融合为 meinste，d 音被同化弱读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Meinst",
+          "ernst"
+        ],
+        "contour": "↗",
+        "note": "动词与副词ernst重读，代词轻读，一般疑问句句末上扬。"
+      }
     },
     {
       "id": "c29",
@@ -419,7 +709,15 @@
       "startTime": 112.96,
       "endTime": 114.24,
       "german": "– Vollkommen ernst!",
-      "chinese": "– 绝对认真的！"
+      "chinese": "– 绝对认真的！",
+      "rhythm": {
+        "stressed": [
+          "Vollkommen",
+          "ernst"
+        ],
+        "contour": "↘",
+        "note": "程度副词与核心副词双重重读，语气坚定，句末降调。"
+      }
     },
     {
       "id": "c30",
@@ -435,7 +733,15 @@
           "type": "elision",
           "note": "wäre 词尾 -e 脱落后的口语缩略形式，语气轻柔自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wär",
+          "schön"
+        ],
+        "contour": "↘",
+        "note": "虚拟动词与形容词schön重读，主语代词轻读，柔和降调。"
+      }
     }
   ]
 }

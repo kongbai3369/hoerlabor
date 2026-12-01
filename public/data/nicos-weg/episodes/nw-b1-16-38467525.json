@@ -11,7 +11,14 @@
       "startTime": 14.96,
       "endTime": 15.92,
       "german": "– Nico …",
-      "chinese": "– 尼科……"
+      "chinese": "– 尼科……",
+      "rhythm": {
+        "stressed": [
+          "Nico"
+        ],
+        "contour": "↗",
+        "note": "呼语重读首音节Ni-，尾音拉长停顿，省略号未完语调微扬。"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +26,17 @@
       "startTime": 28.88,
       "endTime": 31.52,
       "german": "Ich war die letzten Jahre kein guter Bruder.",
-      "chinese": "这几年我不是个好哥哥。"
+      "chinese": "这几年我不是个好哥哥。",
+      "rhythm": {
+        "stressed": [
+          "letzten",
+          "Jahre",
+          "guter",
+          "Bruder"
+        ],
+        "contour": "↘",
+        "note": "修饰词与名词重读，代词、系动词与否定冠词轻读；句末降调。"
+      }
     },
     {
       "id": "c3",
@@ -27,7 +44,15 @@
       "startTime": 32.6,
       "endTime": 34.6,
       "german": "Ich … ich war nicht für dich da.",
-      "chinese": "我……我一直没在你需要的时候陪在你身边。"
+      "chinese": "我……我一直没在你需要的时候陪在你身边。",
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "da"
+        ],
+        "contour": "↘",
+        "note": "nicht与da重读突出，重复代词、系动词与介词轻读；降调。"
+      }
     },
     {
       "id": "c4",
@@ -35,7 +60,16 @@
       "startTime": 39.72,
       "endTime": 41.52,
       "german": "Ich hab nur an die Firma gedacht.",
-      "chinese": "我满脑子只想着公司。"
+      "chinese": "我满脑子只想着公司。",
+      "rhythm": {
+        "stressed": [
+          "nur",
+          "Firma",
+          "gedacht"
+        ],
+        "contour": "↘",
+        "note": "副词、名词与分词重读，代词、助动词与介词冠词轻读；降调。"
+      }
     },
     {
       "id": "c5",
@@ -43,7 +77,17 @@
       "startTime": 42.32,
       "endTime": 49.0,
       "german": "Und ... am Anfang lief die auch wirklich gut. Ich … ich hab nicht die ganze Zeit gelogen.",
-      "chinese": "而且……一开始公司确实经营得不错。我……我并不是一直都在撒谎。"
+      "chinese": "而且……一开始公司确实经营得不错。我……我并不是一直都在撒谎。",
+      "rhythm": {
+        "stressed": [
+          "Anfang",
+          "wirklich",
+          "gut",
+          "gelogen"
+        ],
+        "contour": "↘",
+        "note": "名词、副词与分词重读，重复代词与助动词轻读；句末降调。"
+      }
     },
     {
       "id": "c6",
@@ -51,7 +95,14 @@
       "startTime": 50.44,
       "endTime": 51.8,
       "german": "– Vergiss es!",
-      "chinese": "– 别提了！"
+      "chinese": "– 别提了！",
+      "rhythm": {
+        "stressed": [
+          "Vergiss"
+        ],
+        "contour": "↘",
+        "note": "祈使动词重读第二音节-giss，宾格代词es弱读连读；降调。"
+      }
     },
     {
       "id": "c7",
@@ -67,7 +118,16 @@
           "type": "elision",
           "note": "nicht 词尾的 -t 在双唇鼻音 m 前常弱读脱落，直接念成 nich mehr。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "zurückschauen",
+          "passiert"
+        ],
+        "contour": "↘",
+        "note": "否定与可分动词、分词重读，代词与系动词轻读；句末降调。"
+      }
     },
     {
       "id": "c8",
@@ -75,7 +135,15 @@
       "startTime": 56.84,
       "endTime": 59.6,
       "german": "– Ja … leider.",
-      "chinese": "– 是啊……可惜了。"
+      "chinese": "– 是啊……可惜了。",
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "leider"
+        ],
+        "contour": "↘",
+        "note": "应答词轻停后副词leider重读，无奈叹息语气缓慢降调。"
+      }
     },
     {
       "id": "c9",
@@ -90,8 +158,24 @@
           "spoken": "un fangen [ʊn ˈfaŋən]",
           "type": "elision",
           "note": "连词 und 在清擦音 f 前常吞掉末尾 -d，弱读为轻短的 un 后接 fangen。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Jetzt",
+          "hier",
+          "neu",
+          "an"
+        ],
+        "contour": "↘",
+        "note": "时间地点词与neu、前缀an重读，系动词与代词轻读；降调。"
+      }
     },
     {
       "id": "c10",
@@ -107,7 +191,17 @@
           "type": "elision",
           "note": "nicht 在辅音开头的定冠词 den 前常省去尾音 -t，让否定短语听起来更顺滑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mach",
+          "nicht",
+          "gleichen",
+          "Fehler"
+        ],
+        "contour": "↘",
+        "note": "动词、否定与名词重读，nur与冠词轻读压缩；告诫句降调。"
+      }
     },
     {
       "id": "c11",
@@ -115,7 +209,23 @@
       "startTime": 69.08,
       "endTime": 71.28,
       "german": "– Mach dir keine Sorgen.",
-      "chinese": "– 别担心。"
+      "chinese": "– 别担心。",
+      "liaisons": [
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mach",
+          "Sorgen"
+        ],
+        "contour": "↘",
+        "note": "动词与名词Sorgen重读，反身代词与否定词轻读；安慰降调。"
+      }
     },
     {
       "id": "c12",
@@ -123,7 +233,15 @@
       "startTime": 72.68,
       "endTime": 74.64,
       "german": "Ich helfe meinem Bruder.",
-      "chinese": "我会帮我哥哥的。"
+      "chinese": "我会帮我哥哥的。",
+      "rhythm": {
+        "stressed": [
+          "helfe",
+          "Bruder"
+        ],
+        "contour": "↘",
+        "note": "动词与名词Bruder重读，主语代词与物主词轻读；句末降调。"
+      }
     },
     {
       "id": "c13",
@@ -131,7 +249,14 @@
       "startTime": 76.6,
       "endTime": 78.56,
       "german": "Wir sind eine Familie.",
-      "chinese": "我们是一家人。"
+      "chinese": "我们是一家人。",
+      "rhythm": {
+        "stressed": [
+          "Familie"
+        ],
+        "contour": "↘",
+        "note": "名词Familie重读，主语、系动词与冠词轻读；句末降调。"
+      }
     },
     {
       "id": "c14",
@@ -147,7 +272,16 @@
           "type": "linking",
           "note": "介词与反身代词及可分前缀连续出现，喉塞音弱化后形成一气呵成的连读串。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "passen",
+          "auf",
+          "unterstützen"
+        ],
+        "contour": "↘",
+        "note": "两动词与前缀auf重读，代词与连词轻读压缩；句末降调。"
+      }
     },
     {
       "id": "c15",
@@ -168,8 +302,24 @@
           "spoken": "nich-tauf [nɪçt‿aʊ̯f]",
           "type": "linking",
           "note": "nicht 尾音与元音开头的 auf 连读过渡，有时也会先轻化或省略喉塞音再衔接。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "geben",
+          "nicht",
+          "auf",
+          "versprochen"
+        ],
+        "contour": "↗",
+        "note": "动词、否定与前缀auf重读，连词代词轻读；反问确认词上扬。"
+      }
     },
     {
       "id": "c16",
@@ -177,7 +327,22 @@
       "startTime": 88.92,
       "endTime": 90.44,
       "german": "Versprich mir das!",
-      "chinese": "快答应我！"
+      "chinese": "快答应我！",
+      "liaisons": [
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Versprich"
+        ],
+        "contour": "↘",
+        "note": "祈使动词重读词干-sprich，宾语代词轻读；坚定祈使降调。"
+      }
     },
     {
       "id": "c17",
@@ -185,7 +350,14 @@
       "startTime": 92.84,
       "endTime": 95.24,
       "german": "– Versprochen.",
-      "chinese": "– 一言为定。"
+      "chinese": "– 一言为定。",
+      "rhythm": {
+        "stressed": [
+          "Versprochen"
+        ],
+        "contour": "↘",
+        "note": "过去分词重读第二音节-spro-，音调沉稳下沉，表郑重承诺。"
+      }
     }
   ]
 }

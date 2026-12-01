@@ -25,7 +25,17 @@
           "type": "elision",
           "note": "nicht 在辅音 s 前常吞掉词尾 -t，轻巧过渡到 so。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "letzter",
+          "Zeit",
+          "gut",
+          "vorbereitet"
+        ],
+        "contour": "↘",
+        "note": "时间短语、程度副词与分词重读，人名轻收，陈述句降调。"
+      }
     },
     {
       "id": "c2",
@@ -33,7 +43,23 @@
       "startTime": 11.84,
       "endTime": 13.36,
       "german": "– Tut mir leid.",
-      "chinese": "– 真抱歉。"
+      "chinese": "– 真抱歉。",
+      "liaisons": [
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tut",
+          "leid"
+        ],
+        "contour": "↘",
+        "note": "固定道歉短语动词与核心词重读，代词mir轻读，降调收尾。"
+      }
     },
     {
       "id": "c3",
@@ -49,7 +75,16 @@
           "type": "linking",
           "note": "bist 尾音 t 与 immer 词首元音直接连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "immer",
+          "gut",
+          "meine"
+        ],
+        "contour": "↗",
+        "note": "副词、形容词与末句动词重读，省略号未完待续语气微扬。"
+      }
     },
     {
       "id": "c4",
@@ -77,7 +112,15 @@
           "type": "linking",
           "note": "介词 in 的鼻音直接连向 Ordnung 词首，消除词间断档。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "alles",
+          "Ordnung"
+        ],
+        "contour": "↗",
+        "note": "不定代词与核心名词重读，系动词介词轻读，一般疑问上扬。"
+      }
     },
     {
       "id": "c5",
@@ -85,7 +128,15 @@
       "startTime": 17.92,
       "endTime": 21.16,
       "german": "– Ja, ja. Ich habe nur viel Stress.",
-      "chinese": "– 没事，没事。我只是压力有点大。"
+      "chinese": "– 没事，没事。我只是压力有点大。",
+      "rhythm": {
+        "stressed": [
+          "viel",
+          "Stress"
+        ],
+        "contour": "↘",
+        "note": "程度副词与核心名词重读，小品词与动词轻读，陈述降调收尾。"
+      }
     },
     {
       "id": "c6",
@@ -101,7 +152,16 @@
           "type": "linking",
           "note": "ziemlich 尾音与 anstrengend 词首元音顺滑连读，不顿挫。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Praktikum",
+          "ziemlich",
+          "anstrengend"
+        ],
+        "contour": "↗",
+        "note": "主语名词、副词与形容词重读，小品词wohl轻读，疑问上扬。"
+      }
     },
     {
       "id": "c7",
@@ -123,7 +183,15 @@
           "type": "linking",
           "note": "macht 尾音 t 与 auch 词首元音连读，读作 mach-tauch。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "großen",
+          "Spaß"
+        ],
+        "contour": "↘",
+        "note": "修饰形容词与宾语名词重读，连词代词轻读，感叹句降调收尾。"
+      }
     },
     {
       "id": "c8",
@@ -145,7 +213,17 @@
           "type": "assimilation",
           "note": "mit 尾音 t 在双唇音 m 前常弱化不完全爆破，顺滑连向 mir。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Architektur",
+          "superinteressant",
+          "Chef",
+          "zufrieden"
+        ],
+        "contour": "↘",
+        "note": "两分句主语与表语形容词重读，系动词与介词轻读，降调收尾。"
+      }
     },
     {
       "id": "c9",
@@ -167,7 +245,15 @@
           "type": "linking",
           "note": "mich 尾音与 auch 词首连读，弱化元音前的喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "andere",
+          "wundern"
+        ],
+        "contour": "↘",
+        "note": "核心不定词与句末动词重读，助动词与代词轻读，降调收尾。"
+      }
     },
     {
       "id": "c10",
@@ -189,7 +275,16 @@
           "type": "linking",
           "note": "an 尾鼻音与 einer 词首元音直接连读，形成 a-nei-ner。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nehmen",
+          "Projektausschreibung",
+          "teil"
+        ],
+        "contour": "↘",
+        "note": "可分动词词干前缀与长复合名词重读，介词冠词轻读，降调。"
+      }
     },
     {
       "id": "c11",
@@ -205,7 +300,15 @@
           "type": "linking",
           "note": "das 尾音 s 与 ist 词首元音连读，是最常见的主谓连音组合。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "total",
+          "spannend"
+        ],
+        "contour": "↘",
+        "note": "程度副词与评价形容词重读，主系词轻读压缩，句末降调收尾。"
+      }
     },
     {
       "id": "c12",
@@ -221,7 +324,15 @@
           "type": "linking",
           "note": "geht 尾音 t 与 es 词首连读，听起来像连续的 ge-tes。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Worum",
+          "geht"
+        ],
+        "contour": "↘",
+        "note": "疑问副词与动词重读，小品词denn轻读弱化，特殊疑问降调。"
+      }
     },
     {
       "id": "c13",
@@ -243,7 +354,16 @@
           "type": "linking",
           "note": "冠词 den 尾音 n 与 Entwurf 词首元音顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Entwurf",
+          "neue",
+          "Brücke"
+        ],
+        "contour": "↘",
+        "note": "核心名词短语重读突出新信息，功能词与介词轻读，降调收尾。"
+      }
     },
     {
       "id": "c14",
@@ -271,7 +391,16 @@
           "type": "assimilation",
           "note": "动词词尾 -en 弱化为成音节鼻音 n̩，省去中间元音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "auch",
+          "Vorschlag",
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "副词、名词与句末动词重读，连词代词情态动词轻读，降调。"
+      }
     },
     {
       "id": "c15",
@@ -279,7 +408,24 @@
       "startTime": 41.4,
       "endTime": 44.04,
       "german": "Und der Gewinnerentwurf wird vielleicht wirklich gebaut.",
-      "chinese": "中标的方案说不定真的会建起来呢。"
+      "chinese": "中标的方案说不定真的会建起来呢。",
+      "liaisons": [
+        {
+          "phrase": "vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gewinnerentwurf",
+          "wirklich",
+          "gebaut"
+        ],
+        "contour": "↘",
+        "note": "复合主语、强调副词与被动分词重读，助动词轻读，降调收尾。"
+      }
     },
     {
       "id": "c16",
@@ -287,7 +433,25 @@
       "startTime": 44.08,
       "endTime": 47.12,
       "german": "Stell dir das mal vor: eine richtige Brücke!",
-      "chinese": "你想象一下：一座真真正正的桥！"
+      "chinese": "你想象一下：一座真真正正的桥！",
+      "liaisons": [
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Stell",
+          "vor",
+          "richtige",
+          "Brücke"
+        ],
+        "contour": "↘",
+        "note": "可分动词与强调名词短语重读，小品词mal轻读，感叹降调。"
+      }
     },
     {
       "id": "c17",
@@ -303,7 +467,16 @@
           "type": "linking",
           "note": "das 尾音 s 与 ist 词首连读，短促带过且不做喉塞停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wow",
+          "klingt",
+          "großartig"
+        ],
+        "contour": "↘",
+        "note": "感叹词与末句系表结构重读，停顿自然衔接，陈述降调收尾。"
+      }
     },
     {
       "id": "c18",
@@ -331,7 +504,16 @@
           "type": "linking",
           "note": "ist 尾音 t 与 eigentlich 词首元音顺滑连读，减弱顿挫感。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wettbewerb",
+          "junge",
+          "Architekten"
+        ],
+        "contour": "↘",
+        "note": "表语与修饰名词短语重读，副词eigentlich轻带，降调。"
+      }
     },
     {
       "id": "c19",
@@ -346,8 +528,24 @@
           "spoken": "al-sich [als‿ɪç]",
           "type": "linking",
           "note": "als 尾音 s 与 ich 词首元音直接连读，读作 al-sich。"
+        },
+        {
+          "phrase": "natürlich",
+          "spoken": "natü-lich [naˈtyːɐ̯lɪç]",
+          "type": "elision",
+          "note": "快语速中 r 常弱化为轻滑音或与 l 连缀，听感像少了一拍。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "können",
+          "wissen",
+          "viel",
+          "mehr"
+        ],
+        "contour": "↘",
+        "note": "并列动词与比较核心词重读，代词连词轻读，陈述降调收尾。"
+      }
     },
     {
       "id": "c20",
@@ -375,7 +573,16 @@
           "type": "linking",
           "note": "dass 尾音与 ich 连读，s 音直接滑入元音 i。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sehr",
+          "unwahrscheinlich",
+          "gewinne"
+        ],
+        "contour": "↘",
+        "note": "程度副词、形容词与从句动词重读，主系连词轻读，降调收尾。"
+      }
     },
     {
       "id": "c21",
@@ -403,7 +610,14 @@
           "type": "linking",
           "note": "冠词 ein 的尾鼻音与 Anfang 词首元音连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Anfang"
+        ],
+        "contour": "↘",
+        "note": "句末核心名词重读表达鼓励，连词代词冠词轻读，感叹降调。"
+      }
     },
     {
       "id": "c22",
@@ -411,7 +625,14 @@
       "startTime": 62.8,
       "endTime": 63.4,
       "german": "– Bis dann!",
-      "chinese": "– 回头见！"
+      "chinese": "– 回头见！",
+      "rhythm": {
+        "stressed": [
+          "dann"
+        ],
+        "contour": "↘",
+        "note": "告别副词重读，前置介词轻短带过，日常道别语调降调收尾。"
+      }
     },
     {
       "id": "c23",
@@ -419,7 +640,14 @@
       "startTime": 63.44,
       "endTime": 64.76,
       "german": "– Bis dann!",
-      "chinese": "– 回头见！"
+      "chinese": "– 回头见！",
+      "rhythm": {
+        "stressed": [
+          "dann"
+        ],
+        "contour": "↘",
+        "note": "回应告别副词清晰重读，介词轻读，自然干脆降调收尾。"
+      }
     },
     {
       "id": "c24",
@@ -435,7 +663,16 @@
           "type": "linking",
           "note": "gespannt 尾音 t 与 auf 词首元音直接连读，形成 -ntauf。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sehr",
+          "gespannt",
+          "Brücke"
+        ],
+        "contour": "↘",
+        "note": "程度副词、形容词与介词宾语名词重读，功能词轻读，降调。"
+      }
     }
   ]
 }

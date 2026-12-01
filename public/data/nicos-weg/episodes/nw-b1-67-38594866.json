@@ -11,7 +11,17 @@
       "startTime": 9.96,
       "endTime": 14.96,
       "german": "– Inge! Bitte! Lass mich rein!",
-      "chinese": "– 英格！求你了！让我进去吧！"
+      "chinese": "– 英格！求你了！让我进去吧！",
+      "rhythm": {
+        "stressed": [
+          "Inge",
+          "Bitte",
+          "Lass",
+          "rein"
+        ],
+        "contour": "↘",
+        "note": "称呼与祈使重音突出，代词 mich 轻读；句末降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -33,7 +43,16 @@
           "type": "linking",
           "note": "würde 词尾弱元音 -e 常在 alles 首元音前弱化滑连。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "könnte",
+          "rückgängig",
+          "machen"
+        ],
+        "contour": "↗",
+        "note": "条件句动词与 rückgängig 重读，虚词轻读；句末微扬衔接"
+      }
     },
     {
       "id": "c3",
@@ -41,7 +60,17 @@
       "startTime": 24.92,
       "endTime": 28.36,
       "german": "– die ganze Lügerei so viele Jahre lang.",
-      "chinese": "– 抹掉这么多年来撒下的所有谎言。"
+      "chinese": "– 抹掉这么多年来撒下的所有谎言。",
+      "rhythm": {
+        "stressed": [
+          "ganze",
+          "Lügerei",
+          "Jahre",
+          "lang"
+        ],
+        "contour": "↘",
+        "note": "修饰语与核心名词重读，冠词轻读带过；句末降调收尾"
+      }
     },
     {
       "id": "c4",
@@ -57,7 +86,15 @@
           "type": "linking",
           "note": "代词 es 尾音 s 与动词 ist 首元音连读，听感如 e-sist。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "einfach",
+          "passiert"
+        ],
+        "contour": "↘",
+        "note": "einfach 与 passiert 重读，助代词轻读；句末降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -73,7 +110,16 @@
           "type": "elision",
           "note": "口语中 komme 词尾 -e 常脱落，辅音 m 直接与 aus 连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "komme",
+          "Duisburg",
+          "Inge"
+        ],
+        "contour": "↘",
+        "note": "动词、地名与人名重读，代词和介词轻读；句末降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -88,8 +134,23 @@
           "spoken": "wa-rAr-bei-ter [vaːɐ̯‿ˈaʁbaɪ̯tɐ]",
           "type": "linking",
           "note": "war 尾音与 Arbeiter 首元音在流利语流中平滑衔接。"
+        },
+        {
+          "phrase": "Vater",
+          "spoken": "Vata [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vater",
+          "Arbeiter",
+          "Stahlindustrie"
+        ],
+        "contour": "↗",
+        "note": "主语与复合名词重读，物主代词和介词轻读；省略处微扬"
+      }
     },
     {
       "id": "c7",
@@ -105,7 +166,15 @@
           "type": "linking",
           "note": "连词 und 尾音 d/t 与主语 ich 连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "später",
+          "auch"
+        ],
+        "contour": "↘",
+        "note": "时间副词 später 与 auch 重读，连词代词轻读；句末降调"
+      }
     },
     {
       "id": "c8",
@@ -127,7 +196,17 @@
           "type": "contraction",
           "note": "介词 in 与定冠词 das 的标准口语缩合形式。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "viele",
+          "60er-Jahren",
+          "Ruhrgebiet",
+          "gezogen"
+        ],
+        "contour": "↘",
+        "note": "年代、地名与分词重读，插入语紧凑功能词轻读；句末降调"
+      }
     },
     {
       "id": "c9",
@@ -143,7 +222,16 @@
           "type": "linking",
           "note": "连词 bis 尾音 s 与弱读代词 es 连读，紧凑如同单音节词。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Arbeit",
+          "mehr",
+          "gab"
+        ],
+        "contour": "↘",
+        "note": "Arbeit 与 gab 重读，小品词 ja 与冠词轻读；句末降调"
+      }
     },
     {
       "id": "c10",
@@ -159,7 +247,16 @@
           "type": "linking",
           "note": "形容词 gut 尾辅音 t 与前缀 aus 首元音连读，减弱喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sah",
+          "gut",
+          "aus"
+        ],
+        "contour": "↘",
+        "note": "表语 gut 与可分前缀 aus 重读，连词代词轻读；句末降调"
+      }
     },
     {
       "id": "c11",
@@ -180,8 +277,23 @@
           "spoken": "klapp-t‿es [ˈklapt‿əs]",
           "type": "linking",
           "note": "动词过去式词尾 -e 在 es 前常弱化，辅音 t 与 es 连读。"
+        },
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Frauen",
+          "klappte",
+          "immer"
+        ],
+        "contour": "↘",
+        "note": "名词 Frauen、动词与 immer 重读，介冠代词轻读；降调"
+      }
     },
     {
       "id": "c12",
@@ -202,8 +314,24 @@
           "spoken": "mi-tei-ner [mɪt‿ˈaɪ̯nɐ]",
           "type": "linking",
           "note": "介词 mit 尾音 t 与代词 einer 首元音连读，听感作 mi-teiner。"
+        },
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "immer",
+          "ausgegangen",
+          "bestand",
+          "einzuladen"
+        ],
+        "contour": "↗",
+        "note": "核心动词与时间副词重读，代词介词轻滑；句末微扬未完"
+      }
     },
     {
       "id": "c13",
@@ -219,7 +347,16 @@
           "type": "linking",
           "note": "词尾鼻音 n 与 arbeits- 首元音连读，修饰语语流连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "armen",
+          "arbeitslosen",
+          "Burschen"
+        ],
+        "contour": "↘",
+        "note": "两个形容词与名词 Burschen 重读，冠词轻读；句末降调"
+      }
     },
     {
       "id": "c14",
@@ -235,7 +372,16 @@
           "type": "linking",
           "note": "口语中 habe 常省去词尾 -e，尾辅音 b 与 ich 连读成 ha-bich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Irgendwann",
+          "genutzt",
+          "verinnerlicht"
+        ],
+        "contour": "↘",
+        "note": "时间副词与两个分词重读，助动词与 dann 轻读；句末降调"
+      }
     },
     {
       "id": "c15",
@@ -251,7 +397,16 @@
           "type": "linking",
           "note": "过去式词尾 -e 在 ich 前易弱化脱落，辅音 t 直接连读 ich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Miete",
+          "zahlte",
+          "Gebrauchtwagenhandel"
+        ],
+        "contour": "↗",
+        "note": "Miete、动词与复合名词重读，功能词轻读；逗号处微扬"
+      }
     },
     {
       "id": "c16",
@@ -259,7 +414,16 @@
       "startTime": 93.56,
       "endTime": 97.24,
       "german": "Fahrrädern, allem möglichen Kram.",
-      "chinese": "还有自行车，各种杂七杂八的营生。"
+      "chinese": "还有自行车，各种杂七杂八的营生。",
+      "rhythm": {
+        "stressed": [
+          "Fahrrädern",
+          "möglichen",
+          "Kram"
+        ],
+        "contour": "↘",
+        "note": "列举名词与修饰形容词重读，词间短停顿；句末降调收尾"
+      }
     },
     {
       "id": "c17",
@@ -267,7 +431,25 @@
       "startTime": 98.84,
       "endTime": 104.52,
       "german": "Und die Frauen ermöglichten mir ein schönes Leben.",
-      "chinese": "而那些女人们则让我过上了舒坦的日子。"
+      "chinese": "而那些女人们则让我过上了舒坦的日子。",
+      "liaisons": [
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Frauen",
+          "ermöglichten",
+          "schönes",
+          "Leben"
+        ],
+        "contour": "↘",
+        "note": "主宾语名词、动词与形容词重读，功能词轻读；句末降调"
+      }
     },
     {
       "id": "c18",
@@ -275,7 +457,15 @@
       "startTime": 107.28,
       "endTime": 108.88,
       "german": "Ein schönes Leben –",
-      "chinese": "舒坦的好日子——"
+      "chinese": "舒坦的好日子——",
+      "rhythm": {
+        "stressed": [
+          "schönes",
+          "Leben"
+        ],
+        "contour": "↗",
+        "note": "形容词与名词重读，不定冠词 ein 轻读弱化；句末微扬"
+      }
     },
     {
       "id": "c19",
@@ -297,7 +487,17 @@
           "type": "assimilation",
           "note": "前词尾 t 与后词首 d 相邻同化合并，只发一次齿龈爆破。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bedeutet",
+          "jetzt",
+          "zusammen",
+          "Inge"
+        ],
+        "contour": "↘",
+        "note": "动词、zusammen 与人名重读，功能词轻读；句末降调"
+      }
     },
     {
       "id": "c20",
@@ -319,7 +519,17 @@
           "type": "linking",
           "note": "指示代词 das 尾音 s 与不定冠词 ein 连读，语流连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "allein",
+          "schuld",
+          "Traum",
+          "bleibt"
+        ],
+        "contour": "↘",
+        "note": "allein、schuld 与从句实词重读，虚词轻读；句末降调"
+      }
     }
   ]
 }

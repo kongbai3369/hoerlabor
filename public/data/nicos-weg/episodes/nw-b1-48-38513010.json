@@ -25,7 +25,17 @@
           "type": "assimilation",
           "note": "sind 词尾清化的 d [t] 在 Sie 前常弱化或与 s 融合，读得轻巧顺畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tag",
+          "Fromme",
+          "Veranstalterin",
+          "Flohmarkts"
+        ],
+        "contour": "↗",
+        "note": "姓氏与核心名词重读，系动词、人称代词与冠词轻读；句末升调"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +51,15 @@
           "type": "linking",
           "note": "bin 尾音 n 与 ich 首元音跨词连读，整体像一个双音节词收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "bin"
+        ],
+        "contour": "↘",
+        "note": "肯定应答Ja与系动词重读确认，前后代词轻读收束；句末降调"
+      }
     },
     {
       "id": "c3",
@@ -63,7 +81,17 @@
           "type": "contraction",
           "note": "ein 缩略为 ’n，在口语中依附在后面的 paar 上，读作极轻的鼻音 n。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lokalteil",
+          "Tageblatts",
+          "Fragen",
+          "stellen"
+        ],
+        "contour": "↗",
+        "note": "报社栏目名与动宾搭配重读，弱化冠词’n及代词轻读；句末升调"
+      }
     },
     {
       "id": "c4",
@@ -71,7 +99,15 @@
       "startTime": 19.16,
       "endTime": 20.76,
       "german": "– Klar, gerne.",
-      "chinese": "– 当然可以，请讲。"
+      "chinese": "– 当然可以，请讲。",
+      "rhythm": {
+        "stressed": [
+          "Klar",
+          "gerne"
+        ],
+        "contour": "↘",
+        "note": "两个应答副词干脆重读，中间短顿语气爽快；句末降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -93,7 +129,17 @@
           "type": "assimilation",
           "note": "den 在快语速中常弱读为成音节 dn̩，贴在介词 für 之后带出。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wie",
+          "Idee",
+          "Flohmarkt",
+          "gekommen"
+        ],
+        "contour": "↘",
+        "note": "疑问词、核心名词与分词重读，助动词与介词冠词轻读；句末降调"
+      }
     },
     {
       "id": "c6",
@@ -109,7 +155,17 @@
           "type": "linking",
           "note": "nicht 尾音 t 与 immer 词首元音连读，弱化喉塞音使句流紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "einfach",
+          "nicht",
+          "neu",
+          "recycelt"
+        ],
+        "contour": "↘",
+        "note": "副词、否定与核心动词重读，泛指代词与助动词轻读；句末降调"
+      }
     },
     {
       "id": "c7",
@@ -124,8 +180,24 @@
           "spoken": "nich weggeworfen",
           "type": "elision",
           "note": "nicht 词尾 -t 在辅音 w 前常弱读省略，轻快过渡到后面的复合动词。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gegenstände",
+          "weggeworfen",
+          "wechseln",
+          "Besitzer"
+        ],
+        "contour": "↘",
+        "note": "核心名词与对比动词重读，助动词、代词与定冠词轻读；句末降调"
+      }
     },
     {
       "id": "c8",
@@ -146,8 +218,23 @@
           "spoken": "um-sons-tist [ʊmˈzɔnst‿ɪst]",
           "type": "linking",
           "note": "umsonst 尾音 t 与句末 ist 首元音连读，收尾自然。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Besondere",
+          "umsonst",
+          "Warum"
+        ],
+        "contour": "↘",
+        "note": "核心词、形容词与疑问词重读，小品词ja与系动词轻读；句末降调"
+      }
     },
     {
       "id": "c9",
@@ -168,8 +255,24 @@
           "spoken": "do-chauch [dɔx‿ˈaʊx]",
           "type": "linking",
           "note": "doch 尾音擦音 ch 与 auch 词首元音相连，语气连贯紧凑。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wegwerfen",
+          "bekommen",
+          "kein",
+          "Geld"
+        ],
+        "contour": "↗",
+        "note": "动词与否定名词重读，小品词doch与代词轻读；反问尾词升调"
+      }
     },
     {
       "id": "c10",
@@ -184,8 +287,22 @@
           "spoken": "is doch [ɪs dɔx]",
           "type": "elision",
           "note": "口语中 ist 尾音 -t 紧邻 d 时常合并省略，只保留 is 顺接 doch。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hier",
+          "toll"
+        ],
+        "contour": "↘",
+        "note": "指示副词与感叹词重读，小品词doch与系动词轻读；句末降调"
+      }
     },
     {
       "id": "c11",
@@ -200,8 +317,23 @@
           "spoken": "fin-dich [ˈfɪnt‿ɪç]",
           "type": "linking",
           "note": "finde 省略词尾 -e 为 find，尾音清化为 [t] 并与 ich 连读，极常见。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hier",
+          "find",
+          "schöner"
+        ],
+        "contour": "↘",
+        "note": "指示副词、动词与比较级重读，前后代词轻读连过；句末降调"
+      }
     },
     {
       "id": "c12",
@@ -209,7 +341,15 @@
       "startTime": 49.6,
       "endTime": 50.96,
       "german": "– Frau González?",
-      "chinese": "– 冈萨雷斯女士？"
+      "chinese": "– 冈萨雷斯女士？",
+      "rhythm": {
+        "stressed": [
+          "Frau",
+          "González"
+        ],
+        "contour": "↗",
+        "note": "呼语姓氏重音清晰，借礼貌呼唤重新吸引对方注意；句末升调"
+      }
     },
     {
       "id": "c13",
@@ -225,7 +365,16 @@
           "type": "assimilation",
           "note": "wollten 词尾 -en 弱化为成音节 n̩，与后面的 Sie 衔接紧实流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Entschuldigung",
+          "was",
+          "wissen"
+        ],
+        "contour": "↘",
+        "note": "致歉词、疑问词与实义动词重读，情态动词与代词轻读；句末降调"
+      }
     }
   ]
 }

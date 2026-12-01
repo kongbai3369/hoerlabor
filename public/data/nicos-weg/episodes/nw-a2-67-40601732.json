@@ -11,7 +11,14 @@
       "startTime": 18.16,
       "endTime": 19.0,
       "german": "– Hallihallo!",
-      "chinese": "– 嗨喽！"
+      "chinese": "– 嗨喽！",
+      "rhythm": {
+        "stressed": [
+          "Hallihallo"
+        ],
+        "contour": "↘",
+        "note": "热情招呼语重读核心词干，语气明快后微降收尾"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +26,14 @@
       "startTime": 19.04,
       "endTime": 20.8,
       "german": "– Hey!",
-      "chinese": "– 嘿！"
+      "chinese": "– 嘿！",
+      "rhythm": {
+        "stressed": [
+          "Hey"
+        ],
+        "contour": "↘",
+        "note": "单音节招呼词短促重读，发音饱满后自然降调"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +49,15 @@
           "type": "linking",
           "note": "ist 词尾 /t/ 越过词界直接连向 abgedreht 的元音 a，衔接自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Serie",
+          "abgedreht"
+        ],
+        "contour": "↘",
+        "note": "主语名词与可分动词重读，冠词和系动词轻读带过"
+      }
     },
     {
       "id": "c4",
@@ -43,7 +65,15 @@
       "startTime": 23.44,
       "endTime": 25.36,
       "german": "– Nico, Glückwunsch!",
-      "chinese": "– 尼科，恭喜啊！"
+      "chinese": "– 尼科，恭喜啊！",
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "Glückwunsch"
+        ],
+        "contour": "↘",
+        "note": "呼语人名与祝贺名词双核重读，句末干脆降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -59,7 +89,14 @@
           "type": "elision",
           "note": "口语问句中 ist 尾音 /t/ 常弱化脱落，整句三个单音节词连贯输出。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "was"
+        ],
+        "contour": "↘",
+        "note": "特殊疑问词重读，连词、系动词与代词轻读压缩降调"
+      }
     },
     {
       "id": "c6",
@@ -81,7 +118,17 @@
           "type": "elision",
           "note": "habe 缩略为 hab，词尾 b 在清浊转换中收口极快，紧接 sie。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Filmklappe",
+          "Chef",
+          "geschenkt",
+          "bekommen"
+        ],
+        "contour": "↘",
+        "note": "核心名词与过去分词群重读，代词、介词和助动词轻读"
+      }
     },
     {
       "id": "c7",
@@ -97,7 +144,16 @@
           "type": "linking",
           "note": "助动词 hat 尾音 /t/ 连向 auf 首元音，der 弱读滑过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Team",
+          "Klappe",
+          "unterschrieben"
+        ],
+        "contour": "↗",
+        "note": "名词与分词重读，介冠词轻读；冒号前语调微扬待续"
+      }
     },
     {
       "id": "c8",
@@ -105,7 +161,17 @@
       "startTime": 32.52,
       "endTime": 36.52,
       "german": "Beleuchter, Schauspieler, Aufnahmeleiter, Ton, sogar der Regisseur.",
-      "chinese": "灯光师、演员、现场制片、录音师，甚至还有导演。"
+      "chinese": "灯光师、演员、现场制片、录音师，甚至还有导演。",
+      "rhythm": {
+        "stressed": [
+          "Beleuchter",
+          "Schauspieler",
+          "Aufnahmeleiter",
+          "Regisseur"
+        ],
+        "contour": "↘",
+        "note": "列举职业名词依次重读，冠词轻读，末项降调收尾"
+      }
     },
     {
       "id": "c9",
@@ -127,7 +193,16 @@
           "type": "contraction",
           "note": "ein 缩略为 ’n，直接附着在前面弱读的语气词 mal 之后，形成连鼻音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wirklich",
+          "cooles",
+          "Abschiedsgeschenk"
+        ],
+        "contour": "↘",
+        "note": "副词、形容词与复合名词重读，小品词mal与冠词轻读"
+      }
     },
     {
       "id": "c10",
@@ -149,7 +224,16 @@
           "type": "linking",
           "note": "介词 in 的鼻音 /n/ 连向 einer，快速口语中常连成顺滑的 i-neiner。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fahrer",
+          "Filmproduktion",
+          "war"
+        ],
+        "contour": "↗",
+        "note": "职业与机构名词重读，代词及小品词mal轻读；未完微扬"
+      }
     },
     {
       "id": "c11",
@@ -171,7 +255,15 @@
           "type": "contraction",
           "note": "so etwas 口语常略读为 sowas，nicht 词尾 -t 也常弱化脱落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "bekommen"
+        ],
+        "contour": "↘",
+        "note": "否定词与实义动词重读，助动词与代词轻读压缩；降调"
+      }
     },
     {
       "id": "c12",
@@ -192,8 +284,24 @@
           "spoken": "un-dalle [ʊnt‿ˈalə]",
           "type": "linking",
           "note": "und 尾音 /d/ 或清化音直接与 alle 首元音连读，节奏紧凑。"
+        },
+        {
+          "phrase": "Vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vielleicht",
+          "gut",
+          "genug",
+          "froh"
+        ],
+        "contour": "↗",
+        "note": "关键副词与形容词重读，系词及小品词轻读；从句前微扬"
+      }
     },
     {
       "id": "c13",
@@ -201,7 +309,24 @@
       "startTime": 45.84,
       "endTime": 47.92,
       "german": "als du wieder weg warst?",
-      "chinese": "你总算走了吧？"
+      "chinese": "你总算走了吧？",
+      "liaisons": [
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "wieder",
+          "weg",
+          "warst"
+        ],
+        "contour": "↗",
+        "note": "副词与动词重读，连词和人称代词轻读；疑虑问句末上扬"
+      }
     },
     {
       "id": "c14",
@@ -217,7 +342,17 @@
           "type": "assimilation",
           "note": "dass 尾音清擦音 /s/ 紧接代词 du，口语中 du 轻读且起音更柔。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "heute",
+          "Abwasch",
+          "machst"
+        ],
+        "contour": "↘",
+        "note": "感谢词、时间副词与动宾核心重读，连词冠词轻读降调"
+      }
     },
     {
       "id": "c15",
@@ -225,7 +360,14 @@
       "startTime": 49.6,
       "endTime": 50.72,
       "german": "– Ah …",
-      "chinese": "– 呃……"
+      "chinese": "– 呃……",
+      "rhythm": {
+        "stressed": [
+          "Ah"
+        ],
+        "contour": "↘",
+        "note": "叹词拉长微降收尾，表现若有所思或略显无奈的语气"
+      }
     },
     {
       "id": "c16",
@@ -241,7 +383,16 @@
           "type": "linking",
           "note": "介词 in 词尾 /n/ 跨越词界连向 einer 首元音，一气带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sogar",
+          "Szene",
+          "mitgespielt"
+        ],
+        "contour": "↘",
+        "note": "强调副词、名词与可分分词重读，助动词和介冠词轻读"
+      }
     },
     {
       "id": "c17",
@@ -249,7 +400,15 @@
       "startTime": 53.92,
       "endTime": 54.56,
       "german": "– Was, ehrlich?",
-      "chinese": "– 什么，真的假的？"
+      "chinese": "– 什么，真的假的？",
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "ehrlich"
+        ],
+        "contour": "↗",
+        "note": "疑问词与形容词重读，表达惊讶反问，句末语调上扬"
+      }
     },
     {
       "id": "c18",
@@ -257,7 +416,14 @@
       "startTime": 54.6,
       "endTime": 55.52,
       "german": "– Mhm.",
-      "chinese": "– 嗯。"
+      "chinese": "– 嗯。",
+      "rhythm": {
+        "stressed": [
+          "Mhm"
+        ],
+        "contour": "↘",
+        "note": "鼻音肯定应答词轻短平稳，句末略微降调表示确认"
+      }
     },
     {
       "id": "c19",
@@ -273,7 +439,17 @@
           "type": "linking",
           "note": "aber 尾音与代词 es、助动词 hat 连续轻读过渡，快速带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kleine",
+          "Rolle",
+          "Riesenspaß",
+          "gemacht"
+        ],
+        "contour": "↗",
+        "note": "形容词与名词短语重读，连词und处未完悬念上扬"
+      }
     },
     {
       "id": "c20",
@@ -289,7 +465,16 @@
           "type": "elision",
           "note": "habe 在口语中省去词尾 -e 缩为 hab，重音落在后面的 sehr viel Talent。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sehr",
+          "viel",
+          "Talent"
+        ],
+        "contour": "↘",
+        "note": "程度副词与核心名词重读，代词和助动词轻读；句末降调"
+      }
     },
     {
       "id": "c21",
@@ -297,7 +482,15 @@
       "startTime": 62.12,
       "endTime": 64.64,
       "german": "– Nico, der Star.",
-      "chinese": "– 尼科，大明星。"
+      "chinese": "– 尼科，大明星。",
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "Star"
+        ],
+        "contour": "↘",
+        "note": "人名与表语名词重读，定冠词der轻读带过；调侃降调"
+      }
     },
     {
       "id": "c22",
@@ -313,7 +506,15 @@
           "type": "linking",
           "note": "Ende 尾元音与 einer 衔接时喉塞音弱化，听感流畅自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ende",
+          "Verfolgungsjagd"
+        ],
+        "contour": "↘",
+        "note": "两个核心名词重读，系动词与冠词轻读压缩；降调收尾"
+      }
     },
     {
       "id": "c23",
@@ -335,7 +536,17 @@
           "type": "linking",
           "note": "rennt 尾音 /t/ 连向 in，in 的 /n/ 再连向 einen，三词连贯顺滑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kommissar",
+          "erschöpft",
+          "rennt",
+          "Fußgänger"
+        ],
+        "contour": "↘",
+        "note": "主语、状态词与动词重读，冠词介词与系动词轻读降调"
+      }
     },
     {
       "id": "c24",
@@ -351,7 +562,15 @@
           "type": "contraction",
           "note": "口语高频组合 hast du 常发生融合，/t/ 与 /d/ 合并听起来像 has-tu。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hast",
+          "Text"
+        ],
+        "contour": "↗",
+        "note": "动词与宾语名词重读，代词du轻读；一般疑问句末上扬"
+      }
     },
     {
       "id": "c25",
@@ -359,7 +578,15 @@
       "startTime": 72.08,
       "endTime": 73.68,
       "german": "– Mhm, ja:",
-      "chinese": "– 嗯，有的："
+      "chinese": "– 嗯，有的：",
+      "rhythm": {
+        "stressed": [
+          "Mhm",
+          "ja"
+        ],
+        "contour": "↗",
+        "note": "肯定应答词后接冒号引出台词，语调保持平缓微扬待续"
+      }
     },
     {
       "id": "c26",
@@ -375,7 +602,15 @@
           "type": "assimilation",
           "note": "passen 词尾 -en 弱化为成音节鼻音，紧接轻读的敬称 Sie。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Passen",
+          "auf"
+        ],
+        "contour": "↘",
+        "note": "祈使动词与可分前缀重读，小品词doch与代词轻读降调"
+      }
     },
     {
       "id": "c27",
@@ -390,8 +625,24 @@
           "spoken": "hel-fich [ˈhɛlf‿ɪç]",
           "type": "elision",
           "note": "快语速下 helfe 词尾 -e 常弱化脱落，/f/ 直接与 ich 连读。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "helfe",
+          "Kommissar",
+          "Beine",
+          "weiter"
+        ],
+        "contour": "↗",
+        "note": "动作与核心名词重读，介冠词轻读；连词und处语调上扬"
+      }
     },
     {
       "id": "c28",
@@ -407,7 +658,17 @@
           "type": "linking",
           "note": "erwischt 尾音 /t/ 直接连向介词 am，形成流畅的动介连音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "erwischt",
+          "Ende",
+          "Gangster",
+          "Hilfe"
+        ],
+        "contour": "↘",
+        "note": "动词与关键名词重读，介词冠词及物主代词轻读；降调"
+      }
     },
     {
       "id": "c29",
@@ -423,7 +684,16 @@
           "type": "linking",
           "note": "soll 词尾 /l/ 越过词界与 ich 首元音连读，无明显停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "damit",
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "疑问词与实义动词重读，情态动词与人称代词轻读降调"
+      }
     },
     {
       "id": "c30",
@@ -439,7 +709,16 @@
           "type": "contraction",
           "note": "ein 缩略为 ’n 夹在 will 与元音开头的 Autogramm 之间，三词连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "will",
+          "Autogramm",
+          "berühmt"
+        ],
+        "contour": "↘",
+        "note": "意愿动词、名词与形容词重读，缩略冠词和从句系词轻读"
+      }
     }
   ]
 }

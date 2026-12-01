@@ -11,7 +11,14 @@
       "startTime": 15.84,
       "endTime": 16.92,
       "german": "– Max?",
-      "chinese": "– 马克斯？"
+      "chinese": "– 马克斯？",
+      "rhythm": {
+        "stressed": [
+          "Max"
+        ],
+        "contour": "↗",
+        "note": "单人名呼唤重读，句末语调上扬以引起对方注意并确认"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +26,24 @@
       "startTime": 16.96,
       "endTime": 19.44,
       "german": "Bring mir bitte einen Champagner, ja?",
-      "chinese": "请给我来一杯香槟，好吗？"
+      "chinese": "请给我来一杯香槟，好吗？",
+      "liaisons": [
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bring",
+          "bitte",
+          "Champagner"
+        ],
+        "contour": "↗",
+        "note": "祈使动词、礼貌副词与名词重读，句末确认词ja轻读上扬"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +59,15 @@
           "type": "contraction",
           "note": "gibt es 缩略融合为单音节，日常口语极为高频。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Inge",
+          "feiern"
+        ],
+        "contour": "↗",
+        "note": "人名与句末不定式动词重读，缩略动词与代词轻读；疑问上扬"
+      }
     },
     {
       "id": "c4",
@@ -43,7 +75,14 @@
       "startTime": 23.0,
       "endTime": 24.08,
       "german": "– Nein.",
-      "chinese": "– 没有。"
+      "chinese": "– 没有。",
+      "rhythm": {
+        "stressed": [
+          "Nein"
+        ],
+        "contour": "↘",
+        "note": "单个否定应答词重读，发音干脆利落；句末降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -65,7 +104,16 @@
           "type": "linking",
           "note": "介词尾音 n 与 eine 词首元音连读，轻读带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "besondere",
+          "Begegnung",
+          "erinnert"
+        ],
+        "contour": "↘",
+        "note": "形容词、核心名词与分词重读，助动词、代词与副词轻读"
+      }
     },
     {
       "id": "c6",
@@ -87,7 +135,16 @@
           "type": "contraction",
           "note": "不定冠词 einen 缩略为轻读鼻音成音节 ’n。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gerne",
+          "Champagner",
+          "trinken"
+        ],
+        "contour": "↘",
+        "note": "副词、名词与句末动词重读，感叹词、助动词与缩略冠词轻读"
+      }
     },
     {
       "id": "c7",
@@ -95,7 +152,15 @@
       "startTime": 32.4,
       "endTime": 34.6,
       "german": "– Du trinkst Orangensaft!",
-      "chinese": "– 你还是喝橙汁吧！"
+      "chinese": "– 你还是喝橙汁吧！",
+      "rhythm": {
+        "stressed": [
+          "trinkst",
+          "Orangensaft"
+        ],
+        "contour": "↘",
+        "note": "核心动词与复合名词重读，人称代词轻读弱化；指令降调"
+      }
     },
     {
       "id": "c8",
@@ -117,7 +182,16 @@
           "type": "elision",
           "note": "meine 词尾 -e 在口语中脱落，直接读作 mein。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gut",
+          "mein",
+          "nur"
+        ],
+        "contour": "↘",
+        "note": "形容词、动词与副词重读，小品词ja与代词轻读压缩；降调"
+      }
     },
     {
       "id": "c9",
@@ -133,7 +207,17 @@
           "type": "linking",
           "note": "词尾 n 与 ich 词首元音连读，代词轻读依附。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schön",
+          "jetzt",
+          "Glas",
+          "trinken"
+        ],
+        "contour": "↘",
+        "note": "形容词、时间副词、名词与动词重读，助动词与冠词轻读"
+      }
     },
     {
       "id": "c10",
@@ -141,7 +225,14 @@
       "startTime": 46.32,
       "endTime": 47.84,
       "german": "– Oh mein Gott.",
-      "chinese": "– 哦，我的天啊。"
+      "chinese": "– 哦，我的天啊。",
+      "rhythm": {
+        "stressed": [
+          "Gott"
+        ],
+        "contour": "↘",
+        "note": "句末名词重读，感叹词Oh与物主代词轻读弱化；降调收尾"
+      }
     },
     {
       "id": "c11",
@@ -157,7 +248,15 @@
           "type": "elision",
           "note": "第一人称动词 heule 省去词尾 -e，读作 ich heul。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "heul",
+          "gleich"
+        ],
+        "contour": "↘",
+        "note": "核心动词与时间副词重读，感叹词Oh与人称代词轻读；降调"
+      }
     },
     {
       "id": "c12",
@@ -165,7 +264,16 @@
       "startTime": 55.76,
       "endTime": 58.44,
       "german": "– Oh Gott. Ich glaube, ich auch.",
-      "chinese": "– 天啊，我想我也是。"
+      "chinese": "– 天啊，我想我也是。",
+      "rhythm": {
+        "stressed": [
+          "Gott",
+          "glaube",
+          "auch"
+        ],
+        "contour": "↘",
+        "note": "名词、动词与句末副词重读，感叹词Oh与人称代词轻读"
+      }
     },
     {
       "id": "c13",
@@ -173,7 +281,14 @@
       "startTime": 64.88,
       "endTime": 66.28,
       "german": "– Inge!",
-      "chinese": "– 英格！"
+      "chinese": "– 英格！",
+      "rhythm": {
+        "stressed": [
+          "Inge"
+        ],
+        "contour": "↘",
+        "note": "人名呼唤单独重读，重音落在首音节；深情呼唤降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -181,7 +296,14 @@
       "startTime": 67.32,
       "endTime": 68.84,
       "german": "Vor vielen …",
-      "chinese": "在很多……"
+      "chinese": "在很多……",
+      "rhythm": {
+        "stressed": [
+          "vielen"
+        ],
+        "contour": "↗",
+        "note": "数量形容词重读拉长，介词轻读；省略号处微扬悬停待续"
+      }
     },
     {
       "id": "c15",
@@ -197,7 +319,17 @@
           "type": "linking",
           "note": "词尾 n 与 ich 词首元音连读，合为一拍更地道。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "vielen",
+          "Jahren",
+          "Hause",
+          "weggegangen"
+        ],
+        "contour": "↘",
+        "note": "形容词、名词与句末可分分词重读，助动词介词轻读；降调"
+      }
     },
     {
       "id": "c16",
@@ -205,7 +337,15 @@
       "startTime": 76.64,
       "endTime": 79.4,
       "german": "Ich habe nicht nur meine Arbeit verloren,",
-      "chinese": "我失去的不只是工作，"
+      "chinese": "我失去的不只是工作，",
+      "rhythm": {
+        "stressed": [
+          "Arbeit",
+          "verloren"
+        ],
+        "contour": "↗",
+        "note": "核心名词与分词重读，助动词、否定副词与物主代词轻读；微扬"
+      }
     },
     {
       "id": "c17",
@@ -213,7 +353,14 @@
       "startTime": 80.44,
       "endTime": 82.2,
       "german": "ich habe mich verloren.",
-      "chinese": "我还迷失了自己。"
+      "chinese": "我还迷失了自己。",
+      "rhythm": {
+        "stressed": [
+          "verloren"
+        ],
+        "contour": "↘",
+        "note": "句末过去分词重读，反身代词带轻对比；助动词轻读降调收尾"
+      }
     },
     {
       "id": "c18",
@@ -229,7 +376,16 @@
           "type": "linking",
           "note": "词尾 b 清化后与 es 连读，口语也常缩略为 gab’s。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Otto",
+          "nicht",
+          "mehr"
+        ],
+        "contour": "↘",
+        "note": "人名与否定短语重读，动词与虚主语es轻读弱化；降调收尾"
+      }
     },
     {
       "id": "c19",
@@ -237,7 +393,15 @@
       "startTime": 85.84,
       "endTime": 87.6,
       "german": "Nur noch Jacques.",
-      "chinese": "只剩下雅克。"
+      "chinese": "只剩下雅克。",
+      "rhythm": {
+        "stressed": [
+          "Nur",
+          "Jacques"
+        ],
+        "contour": "↘",
+        "note": "限定副词与人名重读，小词noch轻读压缩；句末降调收尾"
+      }
     },
     {
       "id": "c20",
@@ -245,7 +409,14 @@
       "startTime": 89.08,
       "endTime": 90.6,
       "german": "Nur noch Lügen,",
-      "chinese": "只剩下谎言，"
+      "chinese": "只剩下谎言，",
+      "rhythm": {
+        "stressed": [
+          "Lügen"
+        ],
+        "contour": "↗",
+        "note": "核心名词重读，限定词nur noch轻读；逗号处微扬待续"
+      }
     },
     {
       "id": "c21",
@@ -253,7 +424,14 @@
       "startTime": 92.36,
       "endTime": 94.12,
       "german": "nur noch Unwahrheiten.",
-      "chinese": "只剩下假话。"
+      "chinese": "只剩下假话。",
+      "rhythm": {
+        "stressed": [
+          "Unwahrheiten"
+        ],
+        "contour": "↘",
+        "note": "复合名词主重音在首音节，nur noch轻读；降调收尾"
+      }
     },
     {
       "id": "c22",
@@ -275,7 +453,15 @@
           "type": "assimilation",
           "note": "词尾 st 与 du 连缀，快读时常弱化融合为 kamste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kamst",
+          "Inge"
+        ],
+        "contour": "↘",
+        "note": "核心动词与句末呼语重读，连词副词及人称代词轻读；降调"
+      }
     },
     {
       "id": "c23",
@@ -291,7 +477,17 @@
           "type": "linking",
           "note": "词尾 s 与 ich 词首元音连读，代词轻读滑过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gedacht",
+          "Jacques",
+          "nicht",
+          "brauche"
+        ],
+        "contour": "↘",
+        "note": "分词、人名、否定词与动词重读，小品词mal与连词轻读"
+      }
     },
     {
       "id": "c24",
@@ -313,7 +509,14 @@
           "type": "elision",
           "note": "ist 词尾 t 在辅音 s 前弱读脱落，顺滑过渡到 so。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weit"
+        ],
+        "contour": "↘",
+        "note": "句末核心词weit重读，连词、代词与系动词轻读压缩；降调"
+      }
     },
     {
       "id": "c25",
@@ -321,7 +524,15 @@
       "startTime": 114.6,
       "endTime": 116.72,
       "german": "Ich will heimkehren.",
-      "chinese": "我想回家。"
+      "chinese": "我想回家。",
+      "rhythm": {
+        "stressed": [
+          "will",
+          "heimkehren"
+        ],
+        "contour": "↘",
+        "note": "情态动词与可分不定式重读，人称代词轻读；坚定降调收尾"
+      }
     },
     {
       "id": "c26",
@@ -342,8 +553,24 @@
           "spoken": "vo-rallem [foːɐ̯‿ˈaləm]",
           "type": "linking",
           "note": "词尾 r 与 allem 词首元音连读，注意重音落在 allem 上。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nie",
+          "lügen",
+          "wehtun",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "否定副词与核心动词重读，人称不定代词与连词轻读；降调"
+      }
     },
     {
       "id": "c27",
@@ -351,7 +578,25 @@
       "startTime": 131.0,
       "endTime": 135.44,
       "german": "Ich wünsche mir nichts mehr, als mein Leben mit dir zu verbringen, Inge.",
-      "chinese": "英格，我别无所求，只愿与你共度余生。"
+      "chinese": "英格，我别无所求，只愿与你共度余生。",
+      "liaisons": [
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "wünsche",
+          "Leben",
+          "verbringen",
+          "Inge"
+        ],
+        "contour": "↘",
+        "note": "动词、名词与句末呼语重读，反身代词、介词及小词轻读"
+      }
     },
     {
       "id": "c28",
@@ -359,7 +604,14 @@
       "startTime": 138.36,
       "endTime": 140.28,
       "german": "Ich liebe dich!",
-      "chinese": "我爱你！"
+      "chinese": "我爱你！",
+      "rhythm": {
+        "stressed": [
+          "liebe"
+        ],
+        "contour": "↘",
+        "note": "核心动词重读凸显情感，主宾语人称代词均轻读；感叹降调"
+      }
     },
     {
       "id": "c29",
@@ -375,7 +627,15 @@
           "type": "assimilation",
           "note": "willst 与 du 在口语中常同化融合为 willste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Frau",
+          "werden"
+        ],
+        "contour": "↗",
+        "note": "名词与不定式动词重读，句首助动词与代词轻读；求婚问句上扬"
+      }
     },
     {
       "id": "c30",
@@ -383,7 +643,15 @@
       "startTime": 151.8,
       "endTime": 153.28,
       "german": "– Ist der Champagner …",
-      "chinese": "– 那香槟……"
+      "chinese": "– 那香槟……",
+      "rhythm": {
+        "stressed": [
+          "Ist",
+          "Champagner"
+        ],
+        "contour": "↗",
+        "note": "动词与名词重读，定冠词轻读；未完一般疑问句语调上扬"
+      }
     },
     {
       "id": "c31",
@@ -391,7 +659,14 @@
       "startTime": 153.44,
       "endTime": 154.72,
       "german": "– … bezahlt?",
-      "chinese": "– ……付过钱了吗？"
+      "chinese": "– ……付过钱了吗？",
+      "rhythm": {
+        "stressed": [
+          "bezahlt"
+        ],
+        "contour": "↗",
+        "note": "单个过去分词重读，补全前句一般疑问句；句末语调上扬"
+      }
     },
     {
       "id": "c32",
@@ -399,7 +674,14 @@
       "startTime": 154.96,
       "endTime": 156.28,
       "german": "Ja.",
-      "chinese": "付过了。"
+      "chinese": "付过了。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "肯定应答词单独重读，音节清晰干脆；句末降调收尾"
+      }
     },
     {
       "id": "c33",
@@ -407,7 +689,23 @@
       "startTime": 159.96,
       "endTime": 162.16,
       "german": "– Ich glaube dir, Otto.",
-      "chinese": "– 我相信你，奥托。"
+      "chinese": "– 我相信你，奥托。",
+      "liaisons": [
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "glaube",
+          "Otto"
+        ],
+        "contour": "↘",
+        "note": "核心动词与人名重读，人称代词轻读弱化；真诚降调收尾"
+      }
     },
     {
       "id": "c34",
@@ -429,7 +727,17 @@
           "type": "linking",
           "note": "词尾弱化 r 与 auch 词首元音顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wünsche",
+          "auch",
+          "Frau",
+          "werden"
+        ],
+        "contour": "↘",
+        "note": "动词、副词与名词重读，连词、反身及物主代词轻读；降调"
+      }
     },
     {
       "id": "c35",
@@ -437,7 +745,14 @@
       "startTime": 170.4,
       "endTime": 172.56,
       "german": "– Champagner, Champagner, Champagner!",
-      "chinese": "– 香槟、香槟、香槟！"
+      "chinese": "– 香槟、香槟、香槟！",
+      "rhythm": {
+        "stressed": [
+          "Champagner"
+        ],
+        "contour": "↘",
+        "note": "核心名词连续三次重读欢呼，重音在第二音节；感叹降调"
+      }
     },
     {
       "id": "c36",
@@ -445,7 +760,14 @@
       "startTime": 197.28,
       "endTime": 201.0,
       "german": "– Oh!",
-      "chinese": "– 哦！"
+      "chinese": "– 哦！",
+      "rhythm": {
+        "stressed": [
+          "Oh"
+        ],
+        "contour": "↘",
+        "note": "感叹词单独重读，短促表达惊喜情绪；感叹句降调收尾"
+      }
     },
     {
       "id": "c37",
@@ -453,7 +775,14 @@
       "startTime": 201.72,
       "endTime": 204.52,
       "german": "Auf die Liebe!",
-      "chinese": "敬爱情！"
+      "chinese": "敬爱情！",
+      "rhythm": {
+        "stressed": [
+          "Liebe"
+        ],
+        "contour": "↘",
+        "note": "句末名词重读，介词与定冠词轻读压缩；举杯祝酒降调收尾"
+      }
     }
   ]
 }

@@ -25,7 +25,17 @@
           "type": "contraction",
           "note": "einen 缩略为 ’n，弱读成鼻音成音节后紧贴后面的 Kredit。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "glaub",
+          "nicht",
+          "einfach",
+          "Kredit"
+        ],
+        "contour": "↘",
+        "note": "主句否定、einfach 与 Kredit 重读，虚词轻滑；句末降调"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +51,15 @@
           "type": "elision",
           "note": "verstehe 省略词尾 -e，随后与 ich 顺滑连读，中间不留停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "versteh",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "动词 versteh 与否定词 nicht 重读，代词轻读压缩；降调"
+      }
     },
     {
       "id": "c3",
@@ -56,8 +74,23 @@
           "spoken": "bi-nich [bɪn‿ɪç]",
           "type": "linking",
           "note": "bin 尾音 n 与 ich 连读，取消喉塞音，听感接近 bi-nich。"
+        },
+        {
+          "phrase": "Natürlich",
+          "spoken": "natü-lich [naˈtyːɐ̯lɪç]",
+          "type": "elision",
+          "note": "快语速中 r 常弱化为轻滑音或与 l 连缀，听感像少了一拍。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Natürlich",
+          "reicher",
+          "Mann"
+        ],
+        "contour": "↗",
+        "note": "副词 Natürlich 与 reicher Mann 重读，虚词轻读；句末微扬"
+      }
     },
     {
       "id": "c4",
@@ -79,7 +112,16 @@
           "type": "assimilation",
           "note": "词尾 -en 受双唇音 b 同化，口语常读作双唇鼻音成音节 m̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "trotzdem",
+          "Möglichkeit",
+          "geben"
+        ],
+        "contour": "↘",
+        "note": "副词 trotzdem、名词与 geben 重读，虚词轻读；句末降调"
+      }
     },
     {
       "id": "c5",
@@ -101,7 +143,15 @@
           "type": "linking",
           "note": "gibt 尾音 t 与弱读代词 es 连读，消除停顿，读作 gip-tes。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Erst",
+          "Kredite"
+        ],
+        "contour": "↗",
+        "note": "时间副词与 Kredite 重读，句末介词 unter 悬停；微扬"
+      }
     },
     {
       "id": "c6",
@@ -117,7 +167,16 @@
           "type": "assimilation",
           "note": "词尾 -en 弱读为鼻音成音节，t 与 n 紧密连缀，读作 bestimm-tn̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bestimmten",
+          "Voraussetzungen",
+          "Konditionen"
+        ],
+        "contour": "↘",
+        "note": "形容词与两个并列长名词重读，连词 und 轻读压缩；降调"
+      }
     },
     {
       "id": "c7",
@@ -138,8 +197,23 @@
           "spoken": "i-cheinverstanden [ɪç‿ˈaɪ̯nfɛɐ̯ʃtandn̩]",
           "type": "linking",
           "note": "ich 尾音与 einverstanden 首元音连读，喉塞音弱化，注意区分清楚。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Konditionen",
+          "bekannt",
+          "einverstanden"
+        ],
+        "contour": "↘",
+        "note": "Konditionen 与两个表语形容词重读，虚词轻读；句末降调"
+      }
     },
     {
       "id": "c8",
@@ -158,10 +232,25 @@
         {
           "phrase": "vor allem",
           "spoken": "fo-rallem [foːɐ̯‿ˈaləm]",
-          "type": "linking",
+          "type": "reduction",
           "note": "vor 尾音 r 弱化元音化后与 allem 连读，整体过渡自然流畅。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gut",
+          "Bank",
+          "einverstanden"
+        ],
+        "contour": "↘",
+        "note": "表语 gut、Bank 与 einverstanden 重读，ja 轻读；降调"
+      }
     },
     {
       "id": "c9",
@@ -183,7 +272,16 @@
           "type": "linking",
           "note": "nicht 尾音 t 与 einverstanden 首元音连读，消除喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Warum",
+          "nicht",
+          "einverstanden"
+        ],
+        "contour": "↘",
+        "note": "疑问词 Warum 与 nicht einverstanden 重读，代词轻读；降调"
+      }
     },
     {
       "id": "c10",
@@ -199,7 +297,16 @@
           "type": "elision",
           "note": "nicht 词尾 t 在辅音 b 前常脱落，口语读作 nich belegen。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Liquidität",
+          "nicht",
+          "belegen"
+        ],
+        "contour": "↘",
+        "note": "Liquidität、否定词与 belegen 重读，虚词轻读；句末降调"
+      }
     },
     {
       "id": "c11",
@@ -215,7 +322,17 @@
           "type": "assimilation",
           "note": "词尾 -en 弱读，元音 e 脱落，由鼻音 n 直接成音节收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Außerdem",
+          "fehlen",
+          "einkommensnachweisende",
+          "Unterlagen"
+        ],
+        "contour": "↗",
+        "note": "副词、动词与长定语名词重读，语气无奈；省略处语调微扬"
+      }
     },
     {
       "id": "c12",
@@ -231,7 +348,17 @@
           "type": "linking",
           "note": "und 尾音与 ich 首元音连读，取消停顿，听感接近 un-dich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Familie",
+          "Krieg",
+          "Tod",
+          "geflohen"
+        ],
+        "contour": "↘",
+        "note": "主语、Krieg、Tod 与 geflohen 激动重读，虚词轻读；降调"
+      }
     },
     {
       "id": "c13",
@@ -247,7 +374,16 @@
           "type": "assimilation",
           "note": "口语中 haben 常同化为 ha-bm̩ 或缩读为 ham，再与 wir 顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Unterlagen",
+          "nicht",
+          "mitgenommen"
+        ],
+        "contour": "↘",
+        "note": "Unterlagen、否定词与分词重读，助代词轻读；句末降调"
+      }
     },
     {
       "id": "c14",
@@ -255,7 +391,15 @@
       "startTime": 49.76,
       "endTime": 51.6,
       "german": "– Hey. Ich bin auf deiner Seite.",
-      "chinese": "– 嘿，我站在你这边。"
+      "chinese": "– 嘿，我站在你这边。",
+      "rhythm": {
+        "stressed": [
+          "Hey",
+          "Seite"
+        ],
+        "contour": "↘",
+        "note": "叹词 Hey 与名词 Seite 重读安抚语气，功能词轻读；降调"
+      }
     },
     {
       "id": "c15",
@@ -271,7 +415,16 @@
           "type": "linking",
           "note": "nicht 尾音 t 与 ändern 首元音连读，喉塞音弱化，读作 nich-tändern。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "System",
+          "nicht",
+          "ändern"
+        ],
+        "contour": "↘",
+        "note": "System、nicht 与 ändern 重读，小品词 nun mal 轻读；降调"
+      }
     },
     {
       "id": "c16",
@@ -293,7 +446,17 @@
           "type": "linking",
           "note": "damit 尾音 t 与 ich 连读，取消停顿，听感接近 da-mi-tich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "brauche",
+          "Kredit",
+          "aufnehmen"
+        ],
+        "contour": "↘",
+        "note": "疑问词 Was、动词与 Kredit aufnehmen 重读，虚词轻读；降调"
+      }
     },
     {
       "id": "c17",
@@ -308,8 +471,23 @@
           "spoken": "ha-balle [ˈhaːbə‿ˈalə]",
           "type": "linking",
           "note": "habe 词尾 -e 弱化后与 alle 首元音顺滑连读，听感接近 ha-balle。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "alle",
+          "Unterlagen",
+          "Syrien"
+        ],
+        "contour": "↘",
+        "note": "alle Unterlagen 与转折后的 Syrien 重读，虚词轻读；降调"
+      }
     },
     {
       "id": "c18",
@@ -331,7 +509,17 @@
           "type": "linking",
           "note": "genug 尾音与介词 in 首元音连读，听感接近 genu-gin。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bank",
+          "braucht",
+          "Versicherung",
+          "bleibst"
+        ],
+        "contour": "↗",
+        "note": "主句实词与从句动词 bleibst 重读，功能词压缩；逗号处微扬"
+      }
     },
     {
       "id": "c19",
@@ -347,7 +535,15 @@
           "type": "assimilation",
           "note": "词尾 -en 弱读脱落，由鼻音 n 直接成音节收尾，读作 -zah-ln̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kredit",
+          "zurückzuzahlen"
+        ],
+        "contour": "↘",
+        "note": "名词 Kredit 与带 zu 不定式重读，um 与冠词轻读；降调"
+      }
     },
     {
       "id": "c20",
@@ -355,7 +551,16 @@
       "startTime": 70.64,
       "endTime": 73.12,
       "german": "– Wie soll diese Versicherung aussehen?",
-      "chinese": "– 这种担保要怎么提供呢？"
+      "chinese": "– 这种担保要怎么提供呢？",
+      "rhythm": {
+        "stressed": [
+          "Wie",
+          "Versicherung",
+          "aussehen"
+        ],
+        "contour": "↘",
+        "note": "疑问词 Wie、名词与 aussehen 重读，助词指示词轻读；降调"
+      }
     },
     {
       "id": "c21",
@@ -377,7 +582,15 @@
           "type": "assimilation",
           "note": "词尾 -en 受双唇音 b 同化，常弱读为双唇鼻音成音节 m̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lösung",
+          "geben"
+        ],
+        "contour": "↘",
+        "note": "名词 Lösung 与动词 geben 重读，情态动词与冠词轻读；降调"
+      }
     },
     {
       "id": "c22",
@@ -393,7 +606,15 @@
           "type": "contraction",
           "note": "gibt es 缩略为 gibt’s，口语快读时 b 与 t 常合并弱化，听感接近 gips。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gibt’s",
+          "bürge"
+        ],
+        "contour": "↘",
+        "note": "动词 gibt’s 与 bürge 明确重读，代词与介词轻读；降调"
+      }
     },
     {
       "id": "c23",
@@ -401,7 +622,14 @@
       "startTime": 81.2,
       "endTime": 82.24,
       "german": "– Bürgen?",
-      "chinese": "– 做担保？"
+      "chinese": "– 做担保？",
+      "rhythm": {
+        "stressed": [
+          "Bürgen"
+        ],
+        "contour": "↗",
+        "note": "单词反问重复 Bürgen，首音节重读带疑惑；句末明显上扬"
+      }
     },
     {
       "id": "c24",
@@ -417,7 +645,17 @@
           "type": "linking",
           "note": "trage 词尾 -e 常弱化并连入代词 ich，听感接近 tra-gich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bedeutet",
+          "nicht",
+          "zahlst",
+          "Verantwortung"
+        ],
+        "contour": "↘",
+        "note": "条件从句否定动词与 Verantwortung 重读，ja 轻读；降调"
+      }
     },
     {
       "id": "c25",
@@ -433,7 +671,15 @@
           "type": "contraction",
           "note": "würdest 与 du 在口语中常连读融合，t 与 d 合并成 würdes-tu。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "würdest",
+          "tun"
+        ],
+        "contour": "↗",
+        "note": "确认性一般疑问句重音落在动词 tun 上，带惊讶；句末上扬"
+      }
     },
     {
       "id": "c26",
@@ -449,7 +695,15 @@
           "type": "elision",
           "note": "词尾 -en 在 r 后常弱化合并，发音短促紧凑，接近 passie-rn̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "passieren"
+        ],
+        "contour": "↘",
+        "note": "疑问词 Was 与 passieren 重读，小品词 schon 轻读；降调"
+      }
     },
     {
       "id": "c27",
@@ -457,7 +711,14 @@
       "startTime": 98.12,
       "endTime": 99.4,
       "german": "– Danke.",
-      "chinese": "– 谢谢。"
+      "chinese": "– 谢谢。",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "致谢词 Danke 首音节饱满重读，语气诚恳柔和；句末降调"
+      }
     },
     {
       "id": "c28",
@@ -465,7 +726,14 @@
       "startTime": 101.16,
       "endTime": 102.52,
       "german": "– Gerne.",
-      "chinese": "– 不客气。"
+      "chinese": "– 不客气。",
+      "rhythm": {
+        "stressed": [
+          "Gerne"
+        ],
+        "contour": "↘",
+        "note": "回应词 Gerne 首音节重读，尾音轻柔自然；句末降调收尾"
+      }
     }
   ]
 }

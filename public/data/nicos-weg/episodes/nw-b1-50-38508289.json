@@ -25,7 +25,17 @@
           "type": "linking",
           "note": "einen 尾音 [n] 顺滑连入 Artikel，减少喉塞音隔断。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zuerst",
+          "Idee",
+          "Artikel",
+          "vorgeschlagen"
+        ],
+        "contour": "↗",
+        "note": "被动助动词与不定冠词轻读，时间词与主干实词重读；尾音微扬"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +51,15 @@
           "type": "assimilation",
           "note": "und 词尾 d 在 dann 前同化脱落，连成顺畅的 un-dann。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Redaktionsleitung",
+          "besprochen"
+        ],
+        "contour": "↘",
+        "note": "连词及介词冠词轻读带过，复合名词与分词重读；句末降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -49,7 +67,17 @@
       "startTime": 13.12,
       "endTime": 17.6,
       "german": "Hey, Harry, den letzten Schnaps gestern gut verkraftet?",
-      "chinese": "嘿，哈里，昨晚最后那杯烈酒喝完今天还好吧？"
+      "chinese": "嘿，哈里，昨晚最后那杯烈酒喝完今天还好吧？",
+      "rhythm": {
+        "stressed": [
+          "letzten",
+          "Schnaps",
+          "gestern",
+          "verkraftet"
+        ],
+        "contour": "↗",
+        "note": "呼语轻快带过，定语名词与核心分词重读；一般疑问句句末上扬"
+      }
     },
     {
       "id": "c4",
@@ -65,7 +93,17 @@
           "type": "linking",
           "note": "und 尾音与 Interviews 连读，听感类似“un-dIn-ter-views”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "beginnen",
+          "Reporter",
+          "recherchieren",
+          "Interviews"
+        ],
+        "contour": "↘",
+        "note": "不定式标记zu与冠词连词轻读，核心名词与动词重读；句末降调"
+      }
     },
     {
       "id": "c5",
@@ -73,7 +111,17 @@
       "startTime": 24.16,
       "endTime": 28.48,
       "german": "Dann werden die Artikel geschrieben. Danach wird lektoriert.",
-      "chinese": "接着撰写稿件，然后再进行审校。"
+      "chinese": "接着撰写稿件，然后再进行审校。",
+      "rhythm": {
+        "stressed": [
+          "Artikel",
+          "geschrieben",
+          "Danach",
+          "lektoriert"
+        ],
+        "contour": "↘",
+        "note": "被动助动词werden轻读压缩，时间副词与核心动作重读；降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -89,7 +137,17 @@
           "type": "contraction",
           "note": "zu 与 dem 的标准缩合形式，日常语流中短促带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schluss",
+          "Artikel",
+          "zusammengefasst",
+          "Grafikern"
+        ],
+        "contour": "↘",
+        "note": "介词冠词与助动词弱读压缩，突出顺序名词与核心动词；句末降调"
+      }
     },
     {
       "id": "c7",
@@ -111,7 +169,17 @@
           "type": "linking",
           "note": "dann 尾音 [n] 与 erst 连读，听感像“dan-nerst”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "erst",
+          "geht",
+          "Ganze",
+          "Druck"
+        ],
+        "contour": "↘",
+        "note": "连词与介词短语中的冠词轻读，核心动词与名词重读；句末降调"
+      }
     },
     {
       "id": "c8",
@@ -127,7 +195,16 @@
           "type": "linking",
           "note": "viel 尾音 [l] 自然过渡到 Arbeit 首元音，连接紧密。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "klingt",
+          "viel",
+          "Arbeit"
+        ],
+        "contour": "↘",
+        "note": "感叹词与代词介词轻滑带过，动词及数量名词重读；句末降调"
+      }
     },
     {
       "id": "c9",
@@ -155,7 +232,17 @@
           "type": "linking",
           "note": "nicht 尾音 [t] 直接连入 anders，听感如同“nich-tan-ders”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Natürlich",
+          "Profis",
+          "wollen",
+          "anders"
+        ],
+        "contour": "↘",
+        "note": "人称代词、系动词与缩略词弱读，核心实词稳健重读；句末降调"
+      }
     },
     {
       "id": "c10",
@@ -171,7 +258,16 @@
           "type": "linking",
           "note": "hier 尾音 r 弱化后与 ist 连读，常听作“hie-rist”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lokalredaktion",
+          "Herz",
+          "Zeitung"
+        ],
+        "contour": "↘",
+        "note": "指示代词、系动词与冠词轻读压缩，突出两个核心名词；降调收尾"
+      }
     },
     {
       "id": "c11",
@@ -187,7 +283,16 @@
           "type": "linking",
           "note": "noch 尾音 [x] 与 einmal 连读，口语中也常进一步缩为 noch-mal。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "einmal",
+          "sehr",
+          "bedanken"
+        ],
+        "contour": "↗",
+        "note": "代词与情态动词轻读，程度副词与核心动词重读；逗号微扬待续"
+      }
     },
     {
       "id": "c12",
@@ -203,7 +308,16 @@
           "type": "linking",
           "note": "kostenlos 尾音 [s] 跨词连读到 abgedruckt 上，语流不中断。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Anzeige",
+          "kostenlos",
+          "abgedruckt"
+        ],
+        "contour": "↘",
+        "note": "连词、冠词及句末助动词弱读，主语与方式分词重读；句末降调"
+      }
     },
     {
       "id": "c13",
@@ -219,7 +333,16 @@
           "type": "elision",
           "note": "nicht 在辅音 w 前常脱落尾音 -t，读作轻巧的 nich wahr。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kein",
+          "Problem",
+          "Chef"
+        ],
+        "contour": "↗",
+        "note": "泛指代词与系动词轻读带过，否定与名词重读；反意疑问尾音上扬"
+      }
     },
     {
       "id": "c14",
@@ -235,7 +358,16 @@
           "type": "linking",
           "note": "hin 与 und 连读，同时 und 尾音 d 弱读脱落成“hi-nun wieder”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wieder",
+          "Gefallen",
+          "tun"
+        ],
+        "contour": "↘",
+        "note": "情态动词、代词及mal轻读压缩，名词与动词重读；句末降调"
+      }
     },
     {
       "id": "c15",
@@ -243,7 +375,17 @@
       "startTime": 62.88,
       "endTime": 64.88,
       "german": "– Ich weiß das wirklich sehr zu schätzen.",
-      "chinese": "– 我真的很感激。"
+      "chinese": "– 我真的很感激。",
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "wirklich",
+          "sehr",
+          "schätzen"
+        ],
+        "contour": "↘",
+        "note": "人称与指示代词及zu轻读，程度副词与核心动词重读；句末降调"
+      }
     },
     {
       "id": "c16",
@@ -259,7 +401,16 @@
           "type": "contraction",
           "note": "einen 在口语中高频缩略为成音节鼻音 ’n，一带而过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kaffee",
+          "trinken",
+          "wollen"
+        ],
+        "contour": "↘",
+        "note": "小品词ja mal与缩略冠词轻读，核心动宾与条件动词重读；降调"
+      }
     },
     {
       "id": "c17",
@@ -287,7 +438,16 @@
           "type": "linking",
           "note": "das 尾音 [s] 与 ist 连读，语速较快时合成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zahl",
+          "klar",
+          "Gutes"
+        ],
+        "contour": "↗",
+        "note": "小品词ja与代词系动词弱读，核心实词重读；结尾反问句上扬"
+      }
     }
   ]
 }

@@ -11,7 +11,14 @@
       "startTime": 8.68,
       "endTime": 10.16,
       "german": "– Yara?",
-      "chinese": "– 亚拉？"
+      "chinese": "– 亚拉？",
+      "rhythm": {
+        "stressed": [
+          "Yara"
+        ],
+        "contour": "↗",
+        "note": "呼唤人名首音节重读，带有询问试探语气，句末上扬。"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +26,14 @@
       "startTime": 10.4,
       "endTime": 11.84,
       "german": "– Ja?",
-      "chinese": "– 嗯？"
+      "chinese": "– 嗯？",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↗",
+        "note": "单音节应答词作疑问回应，语调明显上扬表示倾听。"
+      }
     },
     {
       "id": "c3",
@@ -27,7 +41,25 @@
       "startTime": 15.2,
       "endTime": 19.16,
       "german": "– Lisa hat mir gesagt, dass Selma bald Geburtstag hat.",
-      "chinese": "– 丽莎跟我说，塞尔玛快过生日了。"
+      "chinese": "– 丽莎跟我说，塞尔玛快过生日了。",
+      "liaisons": [
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lisa",
+          "gesagt",
+          "bald",
+          "Geburtstag"
+        ],
+        "contour": "↘",
+        "note": "人名、核心动词与时间名词重读，助动词代词连词轻读，降调。"
+      }
     },
     {
       "id": "c4",
@@ -35,7 +67,14 @@
       "startTime": 19.76,
       "endTime": 20.6,
       "german": "– Selma?",
-      "chinese": "– 塞尔玛？"
+      "chinese": "– 塞尔玛？",
+      "rhythm": {
+        "stressed": [
+          "Selma"
+        ],
+        "contour": "↗",
+        "note": "人名首音节重读，确认对方所指人物，句末语调上扬。"
+      }
     },
     {
       "id": "c5",
@@ -50,8 +89,22 @@
           "spoken": "möcht ihr [ˈmœçt‿iːɐ̯]",
           "type": "elision",
           "note": "möchte 词尾 -e 在日常口语中常轻化，直接与 ihr 顺滑连读。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Freundin",
+          "schenken"
+        ],
+        "contour": "↘",
+        "note": "核心名词与不定式动词重读，冠词介词代词与情态动词轻读，降调。"
+      }
     },
     {
       "id": "c6",
@@ -59,7 +112,14 @@
       "startTime": 22.8,
       "endTime": 24.08,
       "german": "– Aha.",
-      "chinese": "– 哦，这样啊。"
+      "chinese": "– 哦，这样啊。",
+      "rhythm": {
+        "stressed": [
+          "Aha"
+        ],
+        "contour": "↘",
+        "note": "感叹词重音落在第二音节，平稳降调表示听懂并接受信息。"
+      }
     },
     {
       "id": "c7",
@@ -75,7 +135,15 @@
           "type": "linking",
           "note": "ihr 与不定冠词 ein 在快语速中弱化喉塞音并连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fahrrad",
+          "schenken"
+        ],
+        "contour": "↘",
+        "note": "宾语名词与动词不定式重读，主语、情态动词与代词轻读，降调。"
+      }
     },
     {
       "id": "c8",
@@ -83,7 +151,14 @@
       "startTime": 26.84,
       "endTime": 27.48,
       "german": "– Was?",
-      "chinese": "– 什么？"
+      "chinese": "– 什么？",
+      "rhythm": {
+        "stressed": [
+          "Was"
+        ],
+        "contour": "↗",
+        "note": "惊讶反问单个疑问词，重读并快速上扬表示难以置信。"
+      }
     },
     {
       "id": "c9",
@@ -104,8 +179,23 @@
           "spoken": "gar nich [ɡaːɐ̯ nɪç]",
           "type": "elision",
           "note": "口语中 nicht 词尾 -t 常弱读脱落，听起来像 gar nich。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gar",
+          "nicht",
+          "leisten"
+        ],
+        "contour": "↘",
+        "note": "否定短语与核心动词重读，小品词doch与代词轻读，降调。"
+      }
     },
     {
       "id": "c10",
@@ -113,7 +203,16 @@
       "startTime": 29.44,
       "endTime": 31.2,
       "german": "– Es muss ja auch kein neues Fahrrad sein.",
-      "chinese": "– 也不一定要买新的自行车嘛。"
+      "chinese": "– 也不一定要买新的自行车嘛。",
+      "rhythm": {
+        "stressed": [
+          "kein",
+          "neues",
+          "Fahrrad"
+        ],
+        "contour": "↘",
+        "note": "否定词、形容词与名词重读，小品词ja与情态动词轻读，降调。"
+      }
     },
     {
       "id": "c11",
@@ -129,7 +228,15 @@
           "type": "linking",
           "note": "meinst 尾音 -t 与 ein 首元音弱化喉塞音后连读成 meins-tein。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "meinst",
+          "gebrauchtes"
+        ],
+        "contour": "↗",
+        "note": "动词与核心形容词重读，代词冠词轻读，疑问语气句末上扬。"
+      }
     },
     {
       "id": "c12",
@@ -151,7 +258,16 @@
           "type": "linking",
           "note": "ihr 与 ein 紧接连读，弱化喉塞音使节奏更流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schenke",
+          "gebrauchtes",
+          "Fahrrad"
+        ],
+        "contour": "↘",
+        "note": "动词、定语形容词与名词重读，代词冠词轻读压缩，降调。"
+      }
     },
     {
       "id": "c13",
@@ -172,8 +288,23 @@
           "spoken": "fü-rein [fyːɐ̯‿aɪ̯n]",
           "type": "linking",
           "note": "介词 für 与 ein 连读，弱化喉塞音后顺滑衔接。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "ziemlich",
+          "teuer",
+          "Geburtstagsgeschenk"
+        ],
+        "contour": "↘",
+        "note": "程度副词、形容词与长复合名词重读，连词介词轻读，降调。"
+      }
     },
     {
       "id": "c14",
@@ -181,7 +312,15 @@
       "startTime": 40.0,
       "endTime": 41.52,
       "german": "– Ich möchte Selma überraschen.",
-      "chinese": "– 我想给塞尔玛一个惊喜。"
+      "chinese": "– 我想给塞尔玛一个惊喜。",
+      "rhythm": {
+        "stressed": [
+          "Selma",
+          "überraschen"
+        ],
+        "contour": "↘",
+        "note": "人名与不定式动词重读，主语代词和情态动词轻读，降调。"
+      }
     },
     {
       "id": "c15",
@@ -196,8 +335,22 @@
           "spoken": "da-sist [das‿ɪst]",
           "type": "linking",
           "note": "das 与 ist 连读成 da-sist，日常口语极少分开停顿。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wirklich",
+          "nett"
+        ],
+        "contour": "↘",
+        "note": "程度副词与表语形容词重读，系动词、介词及代词轻读，降调。"
+      }
     },
     {
       "id": "c16",
@@ -212,8 +365,24 @@
           "spoken": "na-cheiner [naːx‿ˈaɪ̯nɐ]",
           "type": "linking",
           "note": "nach 尾辅音 ch 与 einer 首元音连读，读作 na-cheiner。"
+        },
+        {
+          "phrase": "vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zeit",
+          "Suche",
+          "Arbeit",
+          "verbringen"
+        ],
+        "contour": "↘",
+        "note": "关键名词与句末动词重读，介词冠词及情态动词轻读连贯，降调。"
+      }
     },
     {
       "id": "c17",
@@ -228,8 +397,24 @@
           "spoken": "bal-detwas [balt‿ˈɛtvas]",
           "type": "linking",
           "note": "bald 尾音 d 清化为 [t] 并与 etwas 首元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "keine",
+          "Sorgen",
+          "finde",
+          "bald"
+        ],
+        "contour": "↘",
+        "note": "否定名词短语与动词副词重读，代词轻读压缩，句末降调。"
+      }
     },
     {
       "id": "c18",
@@ -237,7 +422,14 @@
       "startTime": 51.44,
       "endTime": 52.36,
       "german": "– Bestimmt.",
-      "chinese": "– 肯定的。"
+      "chinese": "– 肯定的。",
+      "rhythm": {
+        "stressed": [
+          "Bestimmt"
+        ],
+        "contour": "↘",
+        "note": "副词重音在第二音节，语调下行带有略微怀疑或敷衍感。"
+      }
     },
     {
       "id": "c19",
@@ -253,7 +445,17 @@
           "type": "contraction",
           "note": "musst du 在口语中常融合为 musste，d 音被同化弱读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Freundinnen",
+          "preiswerte",
+          "Geschenke",
+          "kaufen"
+        ],
+        "contour": "↘",
+        "note": "名词、形容词与动词重读，小品词eben与情态动词轻读，降调。"
+      }
     },
     {
       "id": "c20",
@@ -269,7 +471,17 @@
           "type": "linking",
           "note": "bestimmt 尾音 -t 与 ein 首元音连读，减弱喉塞音顺滑过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bitte",
+          "Tante",
+          "Yara",
+          "bestimmt"
+        ],
+        "contour": "↗",
+        "note": "呼语与副词重读，doch轻读，句尾未完停顿呈悬念微扬。"
+      }
     },
     {
       "id": "c21",
@@ -285,7 +497,16 @@
           "type": "assimilation",
           "note": "finden 词尾 -en 在口语中常同化为成音节鼻音 [n̩]。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gebrauchtes",
+          "Fahrrad",
+          "finden"
+        ],
+        "contour": "↘",
+        "note": "承接前句，形容词、名词与不定式重读，句末降调完整收尾。"
+      }
     },
     {
       "id": "c22",
@@ -301,7 +522,17 @@
           "type": "elision",
           "note": "zahle 词尾 -e 在日常快语速中常弱化脱落，顺滑连向 dir。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zahle",
+          "Geld",
+          "schnell",
+          "zurück"
+        ],
+        "contour": "↘",
+        "note": "动词、名词、副词与可分前缀重读，代词冠词轻读，降调。"
+      }
     },
     {
       "id": "c23",
@@ -317,7 +548,15 @@
           "type": "elision",
           "note": "ist 在 denn 前词尾 -t 常同化脱落，连说成 is denn。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wann",
+          "Geburtstag"
+        ],
+        "contour": "↘",
+        "note": "疑问词Wann与名词重读，小品词denn与系动词轻读，降调。"
+      }
     },
     {
       "id": "c24",
@@ -339,7 +578,17 @@
           "type": "elision",
           "note": "heute 词尾 -e 脱落后的口语常用形式，节奏更短促。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bald",
+          "finde",
+          "heut",
+          "heraus"
+        ],
+        "contour": "↘",
+        "note": "时间副词、动词与可分前缀重读，代词轻读压缩，感叹降调。"
+      }
     },
     {
       "id": "c25",
@@ -347,7 +596,14 @@
       "startTime": 70.88,
       "endTime": 72.52,
       "german": "– Na schön.",
-      "chinese": "– 那好吧。"
+      "chinese": "– 那好吧。",
+      "rhythm": {
+        "stressed": [
+          "schön"
+        ],
+        "contour": "↘",
+        "note": "核心形容词schön重读，小品词Na轻读，降调表示妥协。"
+      }
     },
     {
       "id": "c26",
@@ -355,7 +611,14 @@
       "startTime": 73.6,
       "endTime": 75.8,
       "german": "– Danke, danke, danke, danke, danke, danke!",
-      "chinese": "– 谢谢，谢谢，谢谢，谢谢，谢谢，谢谢！"
+      "chinese": "– 谢谢，谢谢，谢谢，谢谢，谢谢，谢谢！",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "重复连说多个Danke，首音节重读，节奏紧凑末尾降调。"
+      }
     },
     {
       "id": "c27",
@@ -377,7 +640,17 @@
           "type": "elision",
           "note": "jetzt 词尾 -t 在快语速中常弱化脱落为 jetz。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gut",
+          "jetzt",
+          "pack",
+          "an"
+        ],
+        "contour": "↘",
+        "note": "形容词、副词与可分动词重读，连词与应答词轻读，降调。"
+      }
     }
   ]
 }

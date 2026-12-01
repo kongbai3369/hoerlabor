@@ -19,7 +19,15 @@
           "type": "linking",
           "note": "词尾 t 与 ihr 词首元音连读，喉塞音弱化，注意区分复数“你们”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Migrationsgründe",
+          "kennt"
+        ],
+        "contour": "↘",
+        "note": "疑问词引出，名词与核心动词重读；句末降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +43,16 @@
           "type": "linking",
           "note": "介词尾音 n 与 ihrem 词首元音连读，避免生硬停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Menschen",
+          "verlassen",
+          "Land"
+        ],
+        "contour": "↗",
+        "note": "主语、动词与宾语重读，连词代词轻读；语调微扬延续"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +60,17 @@
       "startTime": 14.8,
       "endTime": 18.96,
       "german": "eigenen Land keine Perspektive mehr sehen.",
-      "chinese": "国家里再也看不到任何前景。"
+      "chinese": "国家里再也看不到任何前景。",
+      "rhythm": {
+        "stressed": [
+          "eigenen",
+          "Land",
+          "Perspektive",
+          "sehen"
+        ],
+        "contour": "↘",
+        "note": "形容词、名词与句末动词重读，否定词连读；降调收尾"
+      }
     },
     {
       "id": "c4",
@@ -51,7 +78,23 @@
       "startTime": 19.04,
       "endTime": 22.04,
       "german": "– Stimmt, aber woran kann das liegen?",
-      "chinese": "– 没错，但这可能是由什么引起的呢？"
+      "chinese": "– 没错，但这可能是由什么引起的呢？",
+      "liaisons": [
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Stimmt",
+          "liegen"
+        ],
+        "contour": "↘",
+        "note": "动词重读，情态动词与代词轻读；特殊疑问句末降调"
+      }
     },
     {
       "id": "c5",
@@ -67,7 +110,15 @@
           "type": "linking",
           "note": "词尾 t 与 ihrer 词首元音顺滑连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "unzufrieden",
+          "Regierung"
+        ],
+        "contour": "↘",
+        "note": "表语形容词与句末名词重读，系动词介词轻读；降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -75,7 +126,16 @@
       "startTime": 27.76,
       "endTime": 31.4,
       "german": "– Politische Gründe. Manche werden sogar verfolgt.",
-      "chinese": "– 政治原因。有些人甚至遭到迫害。"
+      "chinese": "– 政治原因。有些人甚至遭到迫害。",
+      "rhythm": {
+        "stressed": [
+          "Politische",
+          "Gründe",
+          "verfolgt"
+        ],
+        "contour": "↘",
+        "note": "形容词、名词与分词重读，助动词与副词轻读；降调收尾"
+      }
     },
     {
       "id": "c7",
@@ -91,7 +151,17 @@
           "type": "linking",
           "note": "词尾 n 与 anderen 词首元音连读，语流更加自然连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Menschen",
+          "Ländern",
+          "Asyl",
+          "beantragen"
+        ],
+        "contour": "↘",
+        "note": "主宾语名词与句末动词重读，指示代词介词轻读；降调"
+      }
     },
     {
       "id": "c8",
@@ -107,7 +177,15 @@
           "type": "linking",
           "note": "词尾 s 与 alles 词首元音连读，注意 s 保持清音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wer",
+          "kann"
+        ],
+        "contour": "↘",
+        "note": "疑问词与核心动词重读，指示代词轻读弱化；句末降调"
+      }
     },
     {
       "id": "c9",
@@ -115,7 +193,16 @@
       "startTime": 39.16,
       "endTime": 41.32,
       "german": "– Menschen, die in Kriegsgebieten leben,",
-      "chinese": "– 生活在战区的人，"
+      "chinese": "– 生活在战区的人，",
+      "rhythm": {
+        "stressed": [
+          "Menschen",
+          "Kriegsgebieten",
+          "leben"
+        ],
+        "contour": "↗",
+        "note": "名词与动词重读，关系代词与介词轻读；句末上扬待续"
+      }
     },
     {
       "id": "c10",
@@ -123,7 +210,24 @@
       "startTime": 41.36,
       "endTime": 44.16,
       "german": "oder Menschen, die extrem arm sind.",
-      "chinese": "或者极度贫困的人。"
+      "chinese": "或者极度贫困的人。",
+      "liaisons": [
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Menschen",
+          "extrem",
+          "arm"
+        ],
+        "contour": "↘",
+        "note": "名词、程度副词与形容词重读，系动词轻读；降调收尾"
+      }
     },
     {
       "id": "c11",
@@ -139,7 +243,17 @@
           "type": "linking",
           "note": "词尾 m 与 ihr 词首元音连读，一气呵成带出宾语。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Grunde",
+          "Menschen",
+          "Leben",
+          "fürchten"
+        ],
+        "contour": "↘",
+        "note": "核心名词与实义动词重读，介词冠词及情态动词轻读；降调"
+      }
     },
     {
       "id": "c12",
@@ -161,7 +275,17 @@
           "type": "linking",
           "note": "介词尾音 n 与 einem 词首元音连读，弱读不重停。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hoffen",
+          "Frieden",
+          "anderen",
+          "Land"
+        ],
+        "contour": "↘",
+        "note": "动词、名词与形容词重读，介词冠词及代词轻读；降调"
+      }
     },
     {
       "id": "c13",
@@ -183,7 +307,16 @@
           "type": "elision",
           "note": "nicht 词尾 t 在辅音 s 前常弱读脱落，轻读为 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "oft",
+          "nicht",
+          "einfach"
+        ],
+        "contour": "↘",
+        "note": "副词与表语形容词重读，连词代词及系动词轻读；降调"
+      }
     },
     {
       "id": "c14",
@@ -199,7 +332,15 @@
           "type": "linking",
           "note": "词尾 t 与 es 连读，日常口语中常直接缩略为 gibt’s。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gibt",
+          "Probleme"
+        ],
+        "contour": "↘",
+        "note": "核心动词与名词重读，疑问词及虚词轻读；疑问句末降调"
+      }
     },
     {
       "id": "c15",
@@ -207,7 +348,14 @@
       "startTime": 57.0,
       "endTime": 58.36,
       "german": "– Bürokratie!",
-      "chinese": "– 繁琐的官僚手续！"
+      "chinese": "– 繁琐的官僚手续！",
+      "rhythm": {
+        "stressed": [
+          "Bürokratie"
+        ],
+        "contour": "↘",
+        "note": "单个核心名词重读，重音落在词尾长音节；感叹降调收尾"
+      }
     },
     {
       "id": "c16",
@@ -222,8 +370,23 @@
           "spoken": "is wahrscheinlich [ɪs vaːɐ̯ˈʃaɪ̯nlɪç]",
           "type": "elision",
           "note": "ist 词尾 t 在辅音 w 前常弱读脱落，顺滑过渡到后续词。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "größte",
+          "Problem",
+          "wahrscheinlich"
+        ],
+        "contour": "↗",
+        "note": "最高级形容词、名词与副词重读，小品词连词轻读；上扬待续"
+      }
     },
     {
       "id": "c17",
@@ -239,7 +402,16 @@
           "type": "elision",
           "note": "nicht 词尾 t 在辅音 k 前弱读脱落，听感接近 nich kann。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sprache",
+          "nicht",
+          "kann"
+        ],
+        "contour": "↘",
+        "note": "宾语名词、否定词与动词重读，从句连词及泛指代词轻读"
+      }
     },
     {
       "id": "c18",
@@ -255,7 +427,16 @@
           "type": "assimilation",
           "note": "und 词尾 d 与 dann 词首 d 同化合并，顺滑连读为一拍。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "folgt",
+          "ganze",
+          "Papierkram"
+        ],
+        "contour": "↗",
+        "note": "动词、形容词与名词重读，连词冠词轻读；冒号前微扬引出"
+      }
     },
     {
       "id": "c19",
@@ -263,7 +444,17 @@
       "startTime": 66.48,
       "endTime": 70.96,
       "german": "Asyl beantragen, Visum beantragen, Pass beantragen, Ausweis beantragen.",
-      "chinese": "申请庇护、申请签证、申请护照、申请身份证。"
+      "chinese": "申请庇护、申请签证、申请护照、申请身份证。",
+      "rhythm": {
+        "stressed": [
+          "Asyl",
+          "Visum",
+          "Pass",
+          "Ausweis"
+        ],
+        "contour": "↘",
+        "note": "四个并列名词对比重读，重复动词弱读压缩；末尾降调"
+      }
     },
     {
       "id": "c20",
@@ -285,7 +476,15 @@
           "type": "assimilation",
           "note": "ein 尾音 n 受双唇音 p 影响，口语常同化为鼻音 m。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nur",
+          "Beispiele"
+        ],
+        "contour": "↘",
+        "note": "副词与句末名词重读，连词代词及冠词轻读压缩；降调"
+      }
     },
     {
       "id": "c21",
@@ -301,7 +500,15 @@
           "type": "linking",
           "note": "词尾 t 与 alle 词首元音连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "habt",
+          "Migrationshintergrund"
+        ],
+        "contour": "↘",
+        "note": "动词与长复合名词重读，人称代词与冠词轻读；降调收尾"
+      }
     },
     {
       "id": "c22",
@@ -317,7 +524,17 @@
           "type": "linking",
           "note": "wir 词尾弱化 r 与 alle 词首元音顺滑连读，不卡顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schwierigkeiten",
+          "sitzen",
+          "hier",
+          "zusammen"
+        ],
+        "contour": "↗",
+        "note": "名词、动词与地点副词重读，介词冠词及代词轻读；微扬待续"
+      }
     },
     {
       "id": "c23",
@@ -333,7 +550,16 @@
           "type": "elision",
           "note": "und 词尾 d 在辅音 l 前弱读脱落，轻读为 un。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lernen",
+          "zusammen",
+          "Warum"
+        ],
+        "contour": "↘",
+        "note": "动词、副词与疑问词重读，连词轻读；特殊疑问句末降调"
+      }
     },
     {
       "id": "c24",
@@ -341,7 +567,25 @@
       "startTime": 87.84,
       "endTime": 91.24,
       "german": "– Weil wir zusammen lernen wollen, Probleme zu lösen.",
-      "chinese": "– 因为我们想一起学会如何解决问题。"
+      "chinese": "– 因为我们想一起学会如何解决问题。",
+      "liaisons": [
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "zusammen",
+          "lernen",
+          "Probleme",
+          "lösen"
+        ],
+        "contour": "↘",
+        "note": "副词、实义动词与名词重读，连词代词及助动词轻读；降调"
+      }
     },
     {
       "id": "c25",
@@ -356,8 +600,24 @@
           "spoken": "vo-nuns [fɔn‿ʊns]",
           "type": "linking",
           "note": "词尾 n 与 uns 词首元音连读，两词合为一拍。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wissen",
+          "irgendwann",
+          "Hilfe",
+          "braucht"
+        ],
+        "contour": "↘",
+        "note": "核心动词、时间副词与名词重读，小品词mal及从属连词轻读"
+      }
     },
     {
       "id": "c26",
@@ -373,7 +633,17 @@
           "type": "linking",
           "note": "词尾 ch 与 auch 词首元音连读，喉塞音弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zuhause",
+          "finden",
+          "nicht",
+          "einfach"
+        ],
+        "contour": "↘",
+        "note": "核心名词、不定式动词与否定形容词重读，关系代词介词轻读"
+      }
     },
     {
       "id": "c27",
@@ -389,7 +659,16 @@
           "type": "elision",
           "note": "句末 nicht 的词尾 t 在口语中常轻读甚至脱落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "verdient",
+          "findet",
+          "nicht"
+        ],
+        "contour": "↗",
+        "note": "核心动词与反问部分重读，连词与代词轻读；反问句末上扬"
+      }
     }
   ]
 }

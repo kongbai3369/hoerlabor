@@ -25,7 +25,17 @@
           "type": "linking",
           "note": "Gericht 尾音 -t 与 aus 首元音弱化喉塞音后连读，听感接近 Ge-rich-taus。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "glaube",
+          "nicht",
+          "Gericht",
+          "Baden-Württemberg"
+        ],
+        "contour": "↘",
+        "note": "主句否定与从句名词重读，连接词与冠词介词轻读，句末降调收尾。"
+      }
     },
     {
       "id": "c2",
@@ -33,7 +43,17 @@
       "startTime": 11.6,
       "endTime": 14.8,
       "german": "– Hier steht: „eine Spezialität der Stadt Oldenburg“.",
-      "chinese": "– 这里写着：“奥尔登堡市的特色菜”。"
+      "chinese": "– 这里写着：“奥尔登堡市的特色菜”。",
+      "rhythm": {
+        "stressed": [
+          "steht",
+          "Spezialität",
+          "Stadt",
+          "Oldenburg"
+        ],
+        "contour": "↘",
+        "note": "动词与核心名词依次重读，冠词轻读压缩，引用部分句末降调。"
+      }
     },
     {
       "id": "c3",
@@ -49,7 +69,16 @@
           "type": "linking",
           "note": "动词尾音 -t 与介词 in 跨词连读，减弱元音前的顿挫感。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Oldenburg",
+          "liegt",
+          "Baden-Württemberg"
+        ],
+        "contour": "↗",
+        "note": "以陈述语序表质疑的确认问句，句尾地名重读并明显上扬。"
+      }
     },
     {
       "id": "c4",
@@ -65,7 +94,14 @@
           "type": "linking",
           "note": "快速口语中 dachte 词尾 -e 常弱化并与 ich 顺滑连读，接近 dach-tich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "dachte"
+        ],
+        "contour": "↘",
+        "note": "应答词微停，动词重读突出回忆，句末代词轻读呈略微迟疑降调。"
+      }
     },
     {
       "id": "c5",
@@ -87,7 +123,17 @@
           "type": "linking",
           "note": "动词 bist 尾音与介词 in 紧密连读，减少词间停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "falschen",
+          "Bundesland",
+          "komplett",
+          "Region"
+        ],
+        "contour": "↘",
+        "note": "前句重读错误所在，后句副词与核心名词重读，功能词连读降调。"
+      }
     },
     {
       "id": "c6",
@@ -103,7 +149,17 @@
           "type": "linking",
           "note": "liegt 尾音 -t 与介词 im 首元音跨词连读，整体读作 lieg-tim。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Oldenburg",
+          "liegt",
+          "Nordwesten",
+          "Niedersachsen"
+        ],
+        "contour": "↘",
+        "note": "地名与方位名词清晰重读，介词和二格冠词轻读带过，句末降调。"
+      }
     },
     {
       "id": "c7",
@@ -111,7 +167,14 @@
       "startTime": 28.96,
       "endTime": 30.32,
       "german": "– Oh, ups …",
-      "chinese": "– 哦，哎呀……"
+      "chinese": "– 哦，哎呀……",
+      "rhythm": {
+        "stressed": [
+          "ups"
+        ],
+        "contour": "↘",
+        "note": "感叹词短促轻顿，尾音拉长略降收尾，体现恍然发现失误。"
+      }
     },
     {
       "id": "c8",
@@ -119,7 +182,15 @@
       "startTime": 32.12,
       "endTime": 33.2,
       "german": "Hi, Nico.",
-      "chinese": "嗨，尼科。"
+      "chinese": "嗨，尼科。",
+      "rhythm": {
+        "stressed": [
+          "Hi",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "招呼语与人名清晰重读，语气轻松自然，句末平缓降调收尾。"
+      }
     },
     {
       "id": "c9",
@@ -127,7 +198,14 @@
       "startTime": 33.24,
       "endTime": 34.32,
       "german": "– Hey!",
-      "chinese": "– 嗨！"
+      "chinese": "– 嗨！",
+      "rhythm": {
+        "stressed": [
+          "Hey"
+        ],
+        "contour": "↘",
+        "note": "单音节感叹招呼重读拉长少许，语气明快，句末降调收尾。"
+      }
     },
     {
       "id": "c10",
@@ -142,8 +220,24 @@
           "spoken": "ha-bi-ches [haːb‿ɪç‿əs]",
           "type": "linking",
           "note": "省略 habe 词尾 -e 后，连续弱化喉塞音将三个短词连读成 ha-bi-ches。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "suche",
+          "Vokabelheft",
+          "zufällig",
+          "liegen"
+        ],
+        "contour": "↗",
+        "note": "前句重读动词与名词，后句一般疑问句末尾动词连读轻降后上扬。"
+      }
     },
     {
       "id": "c11",
@@ -159,7 +253,16 @@
           "type": "linking",
           "note": "名词尾音 -k 与 unter 首元音顺滑连读，避免生硬切分。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "linken",
+          "Schrank",
+          "Theke"
+        ],
+        "contour": "↘",
+        "note": "定语形容词与两个地点名词重读，介词和冠词轻读压缩，句末降调。"
+      }
     },
     {
       "id": "c12",
@@ -181,7 +284,17 @@
           "type": "linking",
           "note": "从句连词 weil 与主语 ich 弱化喉塞音后连读，听感像 wei-lich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Super",
+          "brauch",
+          "später",
+          "B1-Prüfung"
+        ],
+        "contour": "↘",
+        "note": "评价词、动词与时间考试名词重读，小品词与从句动词轻读降调。"
+      }
     },
     {
       "id": "c13",
@@ -197,7 +310,16 @@
           "type": "linking",
           "note": "词尾 -l 与后续元音开头的 Erfolg 顺滑过渡，连成 Vie-lerfolg。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Echt",
+          "Viel",
+          "Erfolg"
+        ],
+        "contour": "↘",
+        "note": "反问词先扬后，祝福短语重读核心名词，语气热情，句末降调。"
+      }
     },
     {
       "id": "c14",
@@ -205,7 +327,14 @@
       "startTime": 47.6,
       "endTime": 48.6,
       "german": "– Danke!",
-      "chinese": "– 谢谢！"
+      "chinese": "– 谢谢！",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "首音节重读，尾音轻快收短，呈干脆清晰的降调收尾。"
+      }
     },
     {
       "id": "c15",
@@ -221,7 +350,16 @@
           "type": "assimilation",
           "note": "前词尾清塞音 t 与后词首浊塞音 d 相邻同化，只做一次除阻爆破。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Yara",
+          "gestern",
+          "gesucht"
+        ],
+        "contour": "↘",
+        "note": "主语人名、时间副词与句末分词重读，助动词与代词轻读压缩降调。"
+      }
     },
     {
       "id": "c16",
@@ -237,7 +375,15 @@
           "type": "linking",
           "note": "反身代词 sich 与 alles 首元音弱化喉塞音后连读，语流更连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "alles",
+          "geklärt"
+        ],
+        "contour": "↘",
+        "note": "口语省略主语，重读核心词与过去分词，小品词轻读降调。"
+      }
     },
     {
       "id": "c17",
@@ -253,7 +399,15 @@
           "type": "linking",
           "note": "人名尾音 -n 与介词 im 在短语中顺滑连读为 Ja-nim。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Jan",
+          "Sack"
+        ],
+        "contour": "↗",
+        "note": "重复确认陌生菜名，两个实词清晰重读，句末明显上扬表疑问。"
+      }
     },
     {
       "id": "c18",
@@ -268,8 +422,22 @@
           "spoken": "mach-tihr [maxt‿iːɐ̯]",
           "type": "linking",
           "note": "动词词尾 -t 与人称代词 ihr 连读并弱化停顿，听感接近 mach-tihr。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "macht",
+          "hier"
+        ],
+        "contour": "↘",
+        "note": "特殊疑问句以重读动词和地点副词为主，代词轻读连带，句末降调。"
+      }
     },
     {
       "id": "c19",
@@ -285,7 +453,17 @@
           "type": "assimilation",
           "note": "两个相邻的 t 发生辅音合并同化，不重复爆破，直接顺滑过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "suchen",
+          "klassische",
+          "Gerichte",
+          "Namen"
+        ],
+        "contour": "↗",
+        "note": "动词与修饰语、名词节奏重读，句末未完待续呈轻微上扬悬念调。"
+      }
     },
     {
       "id": "c20",
@@ -293,7 +471,15 @@
       "startTime": 62.28,
       "endTime": 63.6,
       "german": "– wie „Tote Oma“.",
-      "chinese": "– 比如“死奶奶”。"
+      "chinese": "– 比如“死奶奶”。",
+      "rhythm": {
+        "stressed": [
+          "Tote",
+          "Oma"
+        ],
+        "contour": "↘",
+        "note": "接续补充的举例短语，连词轻读，菜名两个实词清晰重读并降调。"
+      }
     },
     {
       "id": "c21",
@@ -309,7 +495,17 @@
           "type": "linking",
           "note": "不定代词 man 与弱读宾语 es 紧密连读，口语听感接近 ma-nes。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "erklären",
+          "Herkunft",
+          "Gerichts",
+          "zubereitet"
+        ],
+        "contour": "↘",
+        "note": "动词与核心名词重读，冠词、连词和不定代词轻读压缩，句末降调。"
+      }
     },
     {
       "id": "c22",
@@ -330,8 +526,23 @@
           "spoken": "in-sInternet [ɪns‿ˈɪntɐnɛt]",
           "type": "linking",
           "note": "ins 为 in das 的缩略，且尾音 -s 与 Internet 首元音自然连读。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Videos",
+          "stellen",
+          "Internet"
+        ],
+        "contour": "↘",
+        "note": "宾语、谓语与句末地点名词重读，连词、代词与副词轻读后降调。"
+      }
     },
     {
       "id": "c23",
@@ -347,7 +558,15 @@
           "type": "linking",
           "note": "形容词词尾 -e 与后续名词首元音衔接时弱化喉塞音，流畅过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Coole",
+          "Idee"
+        ],
+        "contour": "↘",
+        "note": "赞叹形容词与核心名词双双突出重读，语气热情，句末降调收尾。"
+      }
     },
     {
       "id": "c24",
@@ -355,7 +574,14 @@
       "startTime": 71.12,
       "endTime": 72.04,
       "german": "– Danke!",
-      "chinese": "– 谢谢！"
+      "chinese": "– 谢谢！",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "首音节重读，尾音轻快收短，呈干脆清晰的降调收尾。"
+      }
     },
     {
       "id": "c25",
@@ -371,7 +597,15 @@
           "type": "linking",
           "note": "词尾 -l 与后续元音开头的 Erfolg 顺滑连读，减少词间停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Viel",
+          "Erfolg"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读最突出，限定词次重读，语气诚挚，句末降调收尾。"
+      }
     },
     {
       "id": "c26",
@@ -379,7 +613,14 @@
       "startTime": 75.2,
       "endTime": 76.12,
       "german": "– Danke!",
-      "chinese": "– 谢谢！"
+      "chinese": "– 谢谢！",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "首音节重读，尾音干脆利落，自然降调收尾。"
+      }
     },
     {
       "id": "c27",
@@ -387,7 +628,16 @@
       "startTime": 76.68,
       "endTime": 80.48,
       "german": "– Also: Woher kommt „Kalter Hund“?",
-      "chinese": "– 那么，“冷狗”这道菜是怎么来的？"
+      "chinese": "– 那么，“冷狗”这道菜是怎么来的？",
+      "rhythm": {
+        "stressed": [
+          "kommt",
+          "Kalter",
+          "Hund"
+        ],
+        "contour": "↘",
+        "note": "话题引入词后略停，特殊疑问句重读动词与菜名，句末降调收尾。"
+      }
     },
     {
       "id": "c28",
@@ -395,7 +645,15 @@
       "startTime": 81.2,
       "endTime": 83.36,
       "german": "– „Kalter Hund“ …",
-      "chinese": "– “冷狗”嘛……"
+      "chinese": "– “冷狗”嘛……",
+      "rhythm": {
+        "stressed": [
+          "Kalter",
+          "Hund"
+        ],
+        "contour": "↗",
+        "note": "重复思索未完，形容词与名词重读，尾音略微悬停上扬留白。"
+      }
     }
   ]
 }

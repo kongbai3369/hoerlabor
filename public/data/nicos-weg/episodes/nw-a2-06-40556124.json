@@ -25,7 +25,17 @@
           "type": "elision",
           "note": "und 词尾 d 在鼻音 n 前脱落，与 nennst 合并顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "schwer",
+          "Bank",
+          "Namen"
+        ],
+        "contour": "↘",
+        "note": "否定形容词与核心名词重读，介词物主词与代词轻读；降调"
+      }
     },
     {
       "id": "c2",
@@ -53,7 +63,17 @@
           "type": "linking",
           "note": "Konto 尾元音顺滑过渡到 eröffnen，后词词尾 -en 鼻音化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tag",
+          "Nico",
+          "Konto",
+          "eröffnen"
+        ],
+        "contour": "↘",
+        "note": "问候名词人名与句末动词重读，情态词冠词礼貌词轻读；降调"
+      }
     },
     {
       "id": "c3",
@@ -69,7 +89,14 @@
           "type": "linking",
           "note": "三词间的喉塞音均弱化，连成一串 da-sis-talles，一气呵成。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "alles"
+        ],
+        "contour": "↗",
+        "note": "重音落在句末不定代词上，指示代词与系词轻读；疑问升调"
+      }
     },
     {
       "id": "c4",
@@ -85,7 +112,15 @@
           "type": "elision",
           "note": "在辅音 g 前，nicht 词尾的 t 常脱落弱读为 nich，听感更轻快。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nicht",
+          "ganz"
+        ],
+        "contour": "↘",
+        "note": "否定词与程度副词依次重读，构成简洁修正答复；句末降调"
+      }
     },
     {
       "id": "c5",
@@ -93,7 +128,17 @@
       "startTime": 18.64,
       "endTime": 20.8,
       "german": "Die Bank will wissen, woher du kommst.",
-      "chinese": "银行会想知道你是从哪儿来的。"
+      "chinese": "银行会想知道你是从哪儿来的。",
+      "rhythm": {
+        "stressed": [
+          "Bank",
+          "wissen",
+          "woher",
+          "kommst"
+        ],
+        "contour": "↘",
+        "note": "主语动词与从句疑问动词重读，冠词情态词代词轻读；降调"
+      }
     },
     {
       "id": "c6",
@@ -109,7 +154,16 @@
           "type": "linking",
           "note": "口语中 komme 省略词尾 -e，且 komm 尾音 m 直接连读 aus。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "komm",
+          "Spanien",
+          "Sevilla"
+        ],
+        "contour": "↘",
+        "note": "动词与两个地名重读，代词与介词轻读压缩；句末降调收尾"
+      }
     },
     {
       "id": "c7",
@@ -117,7 +171,14 @@
       "startTime": 22.6,
       "endTime": 24.12,
       "german": "– Ja. – Ja.",
-      "chinese": "– 对。 – 对。"
+      "chinese": "– 对。 – 对。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "简短应答词依次重读确认，语气平稳并自然降调收尾"
+      }
     },
     {
       "id": "c8",
@@ -133,7 +194,16 @@
           "type": "contraction",
           "note": "kannst 词尾 t 与 du 融合，日常语速下常弱读成 kannste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Antwort",
+          "mittlerweile",
+          "Schlaf"
+        ],
+        "contour": "↘",
+        "note": "名词与时间副词重读，冠词情态词介词轻读压缩；句末降调"
+      }
     },
     {
       "id": "c9",
@@ -155,7 +225,17 @@
           "type": "linking",
           "note": "Formular 尾音与 ausfüllen 连读，后词词尾 -en 弱化为鼻音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Formular",
+          "ausfüllen",
+          "Geburtsdatum",
+          "Adresse"
+        ],
+        "contour": "↗",
+        "note": "核心名词与可分动词重读，冠词情态词轻读；列举未完升调"
+      }
     },
     {
       "id": "c10",
@@ -171,7 +251,14 @@
           "type": "assimilation",
           "note": "kennst 词尾 t 在 d 前同化减弱甚至脱落，听感接近 kenns-das。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kennst"
+        ],
+        "contour": "↘",
+        "note": "重音落在实义动词上，主宾代词与小品词轻读带过；降调"
+      }
     },
     {
       "id": "c11",
@@ -187,7 +274,15 @@
           "type": "elision",
           "note": "快语速中 schreibe 词尾 -e 常弱化脱落，直接以 b 连读 einfach。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schreibe",
+          "einfach"
+        ],
+        "contour": "↗",
+        "note": "动词与副词重读，定冠词未说完即停顿呈未完悬念升调"
+      }
     },
     {
       "id": "c12",
@@ -203,7 +298,16 @@
           "type": "assimilation",
           "note": "Schnitzel 非重读尾音 -el 弱化为成音节 l̩，与 bitte 轻快衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tarek",
+          "Zwei",
+          "Schnitzel"
+        ],
+        "contour": "↘",
+        "note": "呼语人名与数量名词重读，点餐礼貌词轻读；句末降调收尾"
+      }
     },
     {
       "id": "c13",
@@ -224,8 +328,24 @@
           "spoken": "di-j‿Adresse [di‿aˈdʁɛsə]",
           "type": "linking",
           "note": "die 的长元音 i 直接滑动过渡到 Adresse，中间常产生轻微滑音。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schreibe",
+          "Adresse",
+          "Yara",
+          "oder"
+        ],
+        "contour": "↗",
+        "note": "动词名词人名与附加词重读，介词冠词轻读；确认句末上扬"
+      }
     },
     {
       "id": "c14",
@@ -241,7 +361,14 @@
           "type": "linking",
           "note": "高频连读串：抹平各词间喉塞音连成一气，in 尾音直接连向 Ordnung。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ordnung"
+        ],
+        "contour": "↘",
+        "note": "重音落在句末名词上，应答词代词系词与介词轻读；降调"
+      }
     },
     {
       "id": "c15",
@@ -256,8 +383,23 @@
           "spoken": "fragŋ-sie [ˈfʁaːɡŋ̩ ziː]",
           "type": "assimilation",
           "note": "fragen 词尾 -en 受 g 影响同化为后鼻音 ŋ̩，与 sie 紧凑相连。"
+        },
+        {
+          "phrase": "vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "fragen",
+          "vielleicht",
+          "arbeitest"
+        ],
+        "contour": "↘",
+        "note": "主从句动词与副词重读，连词代词轻读压缩；句末降调收尾"
+      }
     },
     {
       "id": "c16",
@@ -278,8 +420,24 @@
           "spoken": "fes-te-s‿Einkomm’n [ˈfɛstəs‿ˈaɪ̯nkɔmn̩]",
           "type": "linking",
           "note": "形容词词尾 s 跨越词界连读 Einkommen，后者尾音 -en 鼻音化。"
+        },
+        {
+          "phrase": "natürlich",
+          "spoken": "natü-lich [naˈtyːɐ̯lɪç]",
+          "type": "elision",
+          "note": "快语速中 r 常弱化为轻滑音或与 l 连缀，听感像少了一拍。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bank",
+          "besser",
+          "festes",
+          "Einkommen"
+        ],
+        "contour": "↘",
+        "note": "主语比较级与宾语短语重读，连词冠词助动词轻读；句末降调"
+      }
     },
     {
       "id": "c17",
@@ -307,7 +465,15 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化压缩为延长鼻音 kein’n，快速过渡到 Job。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sagen",
+          "Job"
+        ],
+        "contour": "↗",
+        "note": "动词与宾语名词重读，情态词连词否定冠词轻读；一般疑问升调"
+      }
     },
     {
       "id": "c18",
@@ -323,7 +489,14 @@
           "type": "linking",
           "note": "das、ist、okay 三词连读成一体，ist 在口语中轻短且无停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "okay"
+        ],
+        "contour": "↘",
+        "note": "焦点重音落在句末形容词上，代词系词轻读带过；肯定降调"
+      }
     },
     {
       "id": "c19",
@@ -331,7 +504,14 @@
       "startTime": 53.36,
       "endTime": 54.28,
       "german": "– Gut ...",
-      "chinese": "– 好的……"
+      "chinese": "– 好的……",
+      "rhythm": {
+        "stressed": [
+          "Gut"
+        ],
+        "contour": "↗",
+        "note": "单字形容词重读后留白停顿，思考过渡语调微扬引出下文"
+      }
     },
     {
       "id": "c20",
@@ -353,7 +533,16 @@
           "type": "linking",
           "note": "kann 尾音 n 与 ich 无缝连读，省略元音前的喉塞停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "dann",
+          "Konto",
+          "eröffnen"
+        ],
+        "contour": "↗",
+        "note": "时间词名词与句末动词重读，情态词冠词代词轻读；疑问升调"
+      }
     },
     {
       "id": "c21",
@@ -361,7 +550,14 @@
       "startTime": 56.64,
       "endTime": 57.36,
       "german": "– Ja.",
-      "chinese": "– 是的。"
+      "chinese": "– 是的。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单字肯定应答清晰重读，简短干脆地降调结束回答"
+      }
     },
     {
       "id": "c22",
@@ -389,7 +585,17 @@
           "type": "linking",
           "note": "副词 einfach 尾音 ch 连读重读可分前缀 an，衔接紧密。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Problem",
+          "rufst",
+          "an",
+          "Okay"
+        ],
+        "contour": "↗",
+        "note": "名词可分动词与确认词重读，功能词轻读；句末疑问上扬"
+      }
     },
     {
       "id": "c23",
@@ -397,7 +603,14 @@
       "startTime": 60.2,
       "endTime": 60.68,
       "german": "– Okay.",
-      "chinese": "– 好的。"
+      "chinese": "– 好的。",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↘",
+        "note": "单字应答重音在第二音节，平稳降调收尾表示明白"
+      }
     },
     {
       "id": "c24",
@@ -405,7 +618,14 @@
       "startTime": 60.72,
       "endTime": 61.56,
       "german": "– Gut.",
-      "chinese": "– 行。"
+      "chinese": "– 行。",
+      "rhythm": {
+        "stressed": [
+          "Gut"
+        ],
+        "contour": "↘",
+        "note": "单字评价词清晰重读，收束对话时自然降调落音"
+      }
     },
     {
       "id": "c25",
@@ -413,7 +633,14 @@
       "startTime": 64.52,
       "endTime": 65.6,
       "german": "– Okay.",
-      "chinese": "– 好的。"
+      "chinese": "– 好的。",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↘",
+        "note": "单字回应重读第二音节，简短降调结束整段对话"
+      }
     }
   ]
 }

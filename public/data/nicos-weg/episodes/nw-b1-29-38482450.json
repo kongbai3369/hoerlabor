@@ -11,7 +11,14 @@
       "startTime": 12.52,
       "endTime": 13.84,
       "german": "– Selma!",
-      "chinese": "– 塞尔玛！"
+      "chinese": "– 塞尔玛！",
+      "rhythm": {
+        "stressed": [
+          "Selma"
+        ],
+        "contour": "↘",
+        "note": "人名首音节重读招呼对方，声音明亮干脆；感叹句末降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +26,15 @@
       "startTime": 16.8,
       "endTime": 17.8,
       "german": "– Hallo, Sebastian!",
-      "chinese": "– 你好，塞巴斯蒂安！"
+      "chinese": "– 你好，塞巴斯蒂安！",
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Sebastian"
+        ],
+        "contour": "↘",
+        "note": "问候语与人名重读，次重音落在人名第二音节；亲切降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -34,8 +49,24 @@
           "spoken": "geht's [ɡeːts]",
           "type": "contraction",
           "note": "geht es 缩略为 geht’s，s 直接紧贴词尾 t 发出清擦音，语速轻快。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schön",
+          "sehen",
+          "Geht’s",
+          "gut"
+        ],
+        "contour": "↗",
+        "note": "形容词与动词重读，代词及缩略词轻读连贯；末尾一般疑问上扬"
+      }
     },
     {
       "id": "c4",
@@ -50,8 +81,24 @@
           "spoken": "geht's [ɡeːts]",
           "type": "contraction",
           "note": "geht es 缩略融合为 geht’s，尾音 [ts] 与后面的 gut 顺滑衔接。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "gut",
+          "Weg",
+          "Praktikum"
+        ],
+        "contour": "↘",
+        "note": "礼貌词、形容词与核心名词重读，代词、介词与冠词轻读；降调"
+      }
     },
     {
       "id": "c5",
@@ -67,7 +114,14 @@
           "type": "elision",
           "note": "und 词尾 d 在同部位辅音 d 前常脱落弱读，直接连成 un-du。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "du"
+        ],
+        "contour": "↗",
+        "note": "连词轻读，反问代词du承载对比重音；简短追问语调明显上扬"
+      }
     },
     {
       "id": "c6",
@@ -95,7 +149,17 @@
           "type": "contraction",
           "note": "zu dem 融合缩略为 zum，作为功能词轻读带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "treff",
+          "jetzt",
+          "Freundin",
+          "Frühstück"
+        ],
+        "contour": "↘",
+        "note": "动词、时间副词与名词重读，应答词、代词及缩略冠词轻读；降调"
+      }
     },
     {
       "id": "c7",
@@ -117,7 +181,16 @@
           "type": "assimilation",
           "note": "快语速中 der 常弱读为 [dɐ]，与前面介词 in 连成轻短音节群。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lust",
+          "Kantinenessen",
+          "Uni"
+        ],
+        "contour": "↘",
+        "note": "核心名词与复合名词重读，代词、否定词与介词轻读；句末降调"
+      }
     },
     {
       "id": "c8",
@@ -125,7 +198,24 @@
       "startTime": 29.96,
       "endTime": 31.52,
       "german": "Und wie gefällt dir das Praktikum?",
-      "chinese": "你觉得实习怎么样？"
+      "chinese": "你觉得实习怎么样？",
+      "liaisons": [
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "wie",
+          "gefällt",
+          "Praktikum"
+        ],
+        "contour": "↘",
+        "note": "疑问词、动词与核心名词重读，连词、代词与冠词轻读；特殊疑问降调"
+      }
     },
     {
       "id": "c9",
@@ -133,7 +223,16 @@
       "startTime": 31.6,
       "endTime": 33.84,
       "german": "– Die Arbeitsbedingungen in der Firma sind toll,",
-      "chinese": "– 公司的工作条件很棒，"
+      "chinese": "– 公司的工作条件很棒，",
+      "rhythm": {
+        "stressed": [
+          "Arbeitsbedingungen",
+          "Firma",
+          "toll"
+        ],
+        "contour": "↗",
+        "note": "复合名词、地点名词与形容词重读，冠词介词轻读；逗号微扬"
+      }
     },
     {
       "id": "c10",
@@ -141,7 +240,17 @@
       "startTime": 33.88,
       "endTime": 37.08,
       "german": "obwohl die Arbeitszeiten an manchen Tagen ziemlich lang sind.",
-      "chinese": "虽然有些天的工作时间挺长的。"
+      "chinese": "虽然有些天的工作时间挺长的。",
+      "rhythm": {
+        "stressed": [
+          "Arbeitszeiten",
+          "Tagen",
+          "ziemlich",
+          "lang"
+        ],
+        "contour": "↘",
+        "note": "复合名词、副词与形容词重读，连词、介词与系动词轻读；降调"
+      }
     },
     {
       "id": "c11",
@@ -157,7 +266,16 @@
           "type": "elision",
           "note": "ist 词尾 t 在辅音 d 前常弱化脱落，der 弱读为 [dɐ]，连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Chef",
+          "Ist",
+          "nett"
+        ],
+        "contour": "↗",
+        "note": "核心名词、句首系动词与形容词重读，连词与代词轻读；问句上扬"
+      }
     },
     {
       "id": "c12",
@@ -165,7 +283,24 @@
       "startTime": 40.04,
       "endTime": 43.68,
       "german": "– Er ist streng, aber hilfsbereit und verständnisvoll.",
-      "chinese": "– 他挺严厉的，不过人很热心，也很体谅人。"
+      "chinese": "– 他挺严厉的，不过人很热心，也很体谅人。",
+      "liaisons": [
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "streng",
+          "hilfsbereit",
+          "verständnisvoll"
+        ],
+        "contour": "↘",
+        "note": "三个表语形容词依次重读形成对比，代词、系动词与连词轻读；降调"
+      }
     },
     {
       "id": "c13",
@@ -187,7 +322,17 @@
           "type": "linking",
           "note": "dass 词尾 s 与 ich 词首元音弱化喉塞音后连读，读作 das-sich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gut",
+          "viele",
+          "verantwortungsvolle",
+          "Aufgaben"
+        ],
+        "contour": "↘",
+        "note": "形容词、数量词与名词重读，连词、代词及一般动词轻读；降调"
+      }
     },
     {
       "id": "c14",
@@ -195,7 +340,16 @@
       "startTime": 46.68,
       "endTime": 48.52,
       "german": "– Cool, das klingt super.",
-      "chinese": "– 酷，听起来真不错。"
+      "chinese": "– 酷，听起来真不错。",
+      "rhythm": {
+        "stressed": [
+          "Cool",
+          "klingt",
+          "super"
+        ],
+        "contour": "↘",
+        "note": "感叹形容词、动词与副词重读显赞叹，指示代词轻读；句末降调"
+      }
     },
     {
       "id": "c15",
@@ -211,7 +365,17 @@
           "type": "linking",
           "note": "nett 尾音 t 与 und 词首元音连读，同时 und 尾音 d 轻化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hoffe",
+          "Kollegen",
+          "nett",
+          "unkompliziert"
+        ],
+        "contour": "↘",
+        "note": "主句动词、名词与并列形容词重读，代词、连词与系动词轻读；降调"
+      }
     },
     {
       "id": "c16",
@@ -232,8 +396,24 @@
           "spoken": "nich [nɪç]",
           "type": "elision",
           "note": "日常口语中 nicht 词尾 t 常脱落弱读为 nich，语气更自然。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "meisten",
+          "nicht",
+          "viel",
+          "tun"
+        ],
+        "contour": "↘",
+        "note": "数量词、否定词与动词短语重读，应答词、代词与介词轻读；降调"
+      }
     },
     {
       "id": "c17",
@@ -255,7 +435,17 @@
           "type": "assimilation",
           "note": "ein 常弱读成鼻音 n̩，与后面的 bisschen 连缀，词尾 -en 弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "arbeite",
+          "nicht",
+          "Team",
+          "schade"
+        ],
+        "contour": "↗",
+        "note": "动词、否定词、名词与形容词重读，代词与程度短语轻读；逗号微扬"
+      }
     },
     {
       "id": "c18",
@@ -276,8 +466,24 @@
           "spoken": "zum [tsʊm]",
           "type": "contraction",
           "note": "zu dem 缩略为 zum，轻读过渡到核心名词 Essen。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "treffen",
+          "jeden",
+          "Mittag",
+          "Essen"
+        ],
+        "contour": "↘",
+        "note": "动词、时间名词与动名词重读，连词、代词与介词轻读；句末降调"
+      }
     },
     {
       "id": "c19",
@@ -299,7 +505,17 @@
           "type": "contraction",
           "note": "an dem 缩略为 am，在句中弱读并迅速衔接后面的 Anfang。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "Anfang",
+          "alles",
+          "perfekt"
+        ],
+        "contour": "↘",
+        "note": "否定词、名词、不定代词与形容词重读，小品词ja轻读；句末降调"
+      }
     },
     {
       "id": "c20",
@@ -315,7 +531,16 @@
           "type": "linking",
           "note": "geht 与代词 es 跨词连读为 geh-tes，es 弱读为中央元音 [əs]。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wie",
+          "geht",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "疑问词、动词与人名重读，虚主语es轻读快速带过；特殊疑问降调"
+      }
     },
     {
       "id": "c21",
@@ -330,8 +555,24 @@
           "spoken": "geht's [ɡeːts]",
           "type": "contraction",
           "note": "geht es 缩略为 geht's，词尾 t 与 s 紧合发清塞擦音 [ts]。"
+        },
+        {
+          "phrase": "eigentlich",
+          "spoken": "ei(g)n-tlich [ˈaɪ̯ɡn̩tlɪç]",
+          "type": "elision",
+          "note": "多音节词内部在快语速中常弱化中间音节并轻读 -t-，整体紧凑带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "eigentlich",
+          "ganz",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "人名、副词与形容词重读，话语填充词与缩略代词轻读；句末降调"
+      }
     },
     {
       "id": "c22",
@@ -353,7 +594,17 @@
           "type": "contraction",
           "note": "einem 缩略为 ’nem，弱读作轻音节 [nəm]，紧贴后面的名词。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "immer",
+          "noch",
+          "Suche",
+          "Ausbildungsplatz"
+        ],
+        "contour": "↘",
+        "note": "时间副词、名词与复合名词重读，代词、介词与缩略冠词轻读；降调"
+      }
     },
     {
       "id": "c23",
@@ -368,8 +619,22 @@
           "spoken": "sol-lich [zɔl‿ɪç]",
           "type": "linking",
           "note": "动词与后置代词 ich 跨词连读，l 直接滑向元音，读作 sol-lich。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Soll",
+          "grüßen"
+        ],
+        "contour": "↗",
+        "note": "句首情态动词与句末实义动词重读，人称代词与介词轻读；疑问上扬"
+      }
     },
     {
       "id": "c24",
@@ -377,7 +642,15 @@
       "startTime": 73.56,
       "endTime": 74.96,
       "german": "– Besser nicht.",
-      "chinese": "– 还是算了吧。"
+      "chinese": "– 还是算了吧。",
+      "rhythm": {
+        "stressed": [
+          "Besser",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "比较级副词与否定词相继重读委婉拒绝，节奏紧凑；陈述降调收尾"
+      }
     },
     {
       "id": "c25",
@@ -385,7 +658,14 @@
       "startTime": 75.0,
       "endTime": 76.52,
       "german": "– Okay.",
-      "chinese": "– 好吧。"
+      "chinese": "– 好吧。",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↘",
+        "note": "唯一应答词第二音节重读表接受，语气平缓自然；句末降调收尾"
+      }
     },
     {
       "id": "c26",
@@ -400,8 +680,24 @@
           "spoken": "wün-schich [ˈvʏnʃ‿ɪç]",
           "type": "linking",
           "note": "wünsche 省去词尾 -e 后，[ʃ] 与 ich 跨词连读成 wün-schich。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wünsch",
+          "viel",
+          "Spaß",
+          "Arbeit"
+        ],
+        "contour": "↘",
+        "note": "动词、程度词与核心名词重读，代词、冠词与介词轻读；感叹降调"
+      }
     },
     {
       "id": "c27",
@@ -409,7 +705,15 @@
       "startTime": 78.52,
       "endTime": 79.96,
       "german": "– Danke. – Bis bald!",
-      "chinese": "– 谢谢。 – 回头见！"
+      "chinese": "– 谢谢。 – 回头见！",
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "bald"
+        ],
+        "contour": "↘",
+        "note": "礼貌词与道别副词重读，介词bis轻读紧凑衔接；感叹句降调收尾"
+      }
     },
     {
       "id": "c28",
@@ -417,7 +721,15 @@
       "startTime": 80.0,
       "endTime": 80.76,
       "german": "– Bis bald, Sebastian!",
-      "chinese": "– 回头见，塞巴斯蒂安！"
+      "chinese": "– 回头见，塞巴斯蒂安！",
+      "rhythm": {
+        "stressed": [
+          "bald",
+          "Sebastian"
+        ],
+        "contour": "↘",
+        "note": "道别副词与人名重读，介词轻读带过；亲切告别句末降调收尾"
+      }
     },
     {
       "id": "c29",
@@ -425,7 +737,14 @@
       "startTime": 80.8,
       "endTime": 82.16,
       "german": "– Ciao!",
-      "chinese": "– 拜拜！"
+      "chinese": "– 拜拜！",
+      "rhythm": {
+        "stressed": [
+          "Ciao"
+        ],
+        "contour": "↘",
+        "note": "唯一告别词饱满重读，单音节干脆利落；友好收尾自然降调"
+      }
     }
   ]
 }

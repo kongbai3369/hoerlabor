@@ -25,7 +25,17 @@
           "type": "assimilation",
           "note": "vielen 词尾 -en 省略元音同化为鼻音 [n̩]，高频致谢表达语速较快。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ordnung",
+          "machen",
+          "Dank",
+          "Ciao"
+        ],
+        "contour": "↘",
+        "note": "核心名词、动词与告别词重读，代词与连词轻读，句末降调。"
+      }
     },
     {
       "id": "c2",
@@ -33,7 +43,14 @@
       "startTime": 15.52,
       "endTime": 16.64,
       "german": "– Und?",
-      "chinese": "– 怎么样？"
+      "chinese": "– 怎么样？",
+      "rhythm": {
+        "stressed": [
+          "Und"
+        ],
+        "contour": "↗",
+        "note": "单音节连词作追问，明显重读并快速上扬询问结果。"
+      }
     },
     {
       "id": "c3",
@@ -49,7 +66,17 @@
           "type": "contraction",
           "note": "bist 尾音 /t/ 与 du 融合同化，口语中常连读成紧凑的 bis-tu。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nächster",
+          "Woche",
+          "Filmbranche",
+          "tätig"
+        ],
+        "contour": "↘",
+        "note": "时间短语、名词与形容词重读，介词冠词与系动词轻读，降调。"
+      }
     },
     {
       "id": "c4",
@@ -65,7 +92,16 @@
           "type": "linking",
           "note": "es、ist、eine 三个高频词跨词连音，喉塞音弱化，口语中一气呵成。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Cool",
+          "sagst",
+          "Serie"
+        ],
+        "contour": "↘",
+        "note": "感叹词、动词与核心名词重读，代词系动词与冠词轻读，降调。"
+      }
     },
     {
       "id": "c5",
@@ -87,7 +123,16 @@
           "type": "linking",
           "note": "geht 尾音 /t/ 直接连向 es，常伴随 es 轻读甚至缩略为 geht’s 的听感。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "mehr",
+          "Worum",
+          "geht"
+        ],
+        "contour": "↘",
+        "note": "前句一般疑问略升，后句Worum与动词重读，特疑句降调。"
+      }
     },
     {
       "id": "c6",
@@ -108,8 +153,23 @@
           "spoken": "nich so [nɪç zoː]",
           "type": "elision",
           "note": "日常口语中 nicht 词尾的 -t 在辅音前极易脱落，读成轻短的 nich。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Krimiserie",
+          "nicht",
+          "ernst"
+        ],
+        "contour": "↘",
+        "note": "复合名词与否定形容词重读，缩略冠词’ne及连词轻读，降调。"
+      }
     },
     {
       "id": "c7",
@@ -122,10 +182,18 @@
         {
           "phrase": "Mehr ’ne",
           "spoken": "mea ne [meːɐ̯ nə]",
-          "type": "contraction",
+          "type": "reduction",
           "note": "mehr 尾音 r 元音化，与缩略不定冠词 ’ne 紧密衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mehr",
+          "Krimikomödie"
+        ],
+        "contour": "↘",
+        "note": "比较副词与长复合名词重读，缩略冠词轻读压缩，句末降调。"
+      }
     },
     {
       "id": "c8",
@@ -133,7 +201,14 @@
       "startTime": 32.92,
       "endTime": 34.32,
       "german": "– Eine Krimikomödie.",
-      "chinese": "– 刑侦喜剧。"
+      "chinese": "– 刑侦喜剧。",
+      "rhythm": {
+        "stressed": [
+          "Krimikomödie"
+        ],
+        "contour": "↘",
+        "note": "核心复合名词重读以确认词义，不定冠词eine弱读，降调。"
+      }
     },
     {
       "id": "c9",
@@ -141,7 +216,15 @@
       "startTime": 34.36,
       "endTime": 37.08,
       "german": "– Ja. Komödie. Una comedia.",
-      "chinese": "– 对，喜剧，一部喜剧。"
+      "chinese": "– 对，喜剧，一部喜剧。",
+      "rhythm": {
+        "stressed": [
+          "Komödie",
+          "comedia"
+        ],
+        "contour": "↘",
+        "note": "德语与西语对应词依次重读对比，冠词与应答词略轻，降调。"
+      }
     },
     {
       "id": "c10",
@@ -157,7 +240,15 @@
           "type": "linking",
           "note": "geht、es、um 连续跨词连音，前词尾辅音直接带出后词元音，节奏紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Serie",
+          "Kommissar"
+        ],
+        "contour": "↗",
+        "note": "两个核心名词重读，介词冠词及虚义动词轻读，分句未完微扬。"
+      }
     },
     {
       "id": "c11",
@@ -173,7 +264,15 @@
           "type": "assimilation",
           "note": "复合词中 zusammen 的 -en 缩略为鼻音，连读后半段 arbeiten 时更紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gegner",
+          "zusammenarbeiten"
+        ],
+        "contour": "↘",
+        "note": "宾语名词与长动词重读，关系代词、介词与情态动词轻读，降调。"
+      }
     },
     {
       "id": "c12",
@@ -195,7 +294,16 @@
           "type": "linking",
           "note": "wird 尾音清化为 /t/ 连向 es，es 尾音 /s/ 再连向 aber，一气呵成。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Meistens",
+          "komisch",
+          "tragisch"
+        ],
+        "contour": "↘",
+        "note": "时间副词与对比形容词重读，连词助动词与代词轻读，降调。"
+      }
     },
     {
       "id": "c13",
@@ -216,8 +324,24 @@
           "spoken": "wenn gra-de [vɛn ˈɡʁaːdə]",
           "type": "elision",
           "note": "口语高频副词 gerade 中第一个非重读元音 e 常脱落，听起来接近 grade。"
+        },
+        {
+          "phrase": "eigentlich",
+          "spoken": "ei(g)n-tlich [ˈaɪ̯ɡn̩tlɪç]",
+          "type": "elision",
+          "note": "多音节词内部在快语速中常弱化中间音节并轻读 -t-，整体紧凑带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Serie",
+          "gern",
+          "Dokus",
+          "laufen"
+        ],
+        "contour": "↗",
+        "note": "名词、副词与从句动宾重读，eigentlich轻读，尾音微扬。"
+      }
     },
     {
       "id": "c14",
@@ -225,7 +349,15 @@
       "startTime": 49.56,
       "endTime": 51.32,
       "german": "– Das klingt ja spannend.",
-      "chinese": "– 听起来真精彩啊。"
+      "chinese": "– 听起来真精彩啊。",
+      "rhythm": {
+        "stressed": [
+          "klingt",
+          "spannend"
+        ],
+        "contour": "↘",
+        "note": "动词与形容词spannend重读，小品词ja与代词轻读，降调。"
+      }
     },
     {
       "id": "c15",
@@ -241,7 +373,17 @@
           "type": "linking",
           "note": "介词 auf 尾音 /f/ 直接与 einem 首元音连读，弱化了中间的停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "glaube",
+          "Drehbuch",
+          "basiert",
+          "Roman"
+        ],
+        "contour": "↘",
+        "note": "动词与核心名词重读，介词、冠词与副词sogar略轻，降调。"
+      }
     },
     {
       "id": "c16",
@@ -257,7 +399,15 @@
           "type": "linking",
           "note": "ist 尾音连向 also，后面的 eine 在快速口语中常弱化为轻短的 ne。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Serie",
+          "Buchverfilmung"
+        ],
+        "contour": "↘",
+        "note": "主语与长复合名词重读，系动词、冠词与also轻读，降调。"
+      }
     },
     {
       "id": "c17",
@@ -265,7 +415,16 @@
       "startTime": 57.16,
       "endTime": 58.64,
       "german": "– Und wo läuft die Serie denn?",
-      "chinese": "– 那这部剧在哪儿播出呢？"
+      "chinese": "– 那这部剧在哪儿播出呢？",
+      "rhythm": {
+        "stressed": [
+          "wo",
+          "läuft",
+          "Serie"
+        ],
+        "contour": "↘",
+        "note": "疑问词wo、动词与名词重读，小品词denn与连词轻读，降调。"
+      }
     },
     {
       "id": "c18",
@@ -287,7 +446,16 @@
           "type": "elision",
           "note": "glaube 词尾 -e 脱落并直接与 ich 连读，是口语插入语典型读法。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fernsehen",
+          "Internet",
+          "auch"
+        ],
+        "contour": "↘",
+        "note": "两个媒介名词与auch重读，缩合介词与插入语轻读，降调。"
+      }
     },
     {
       "id": "c19",
@@ -303,7 +471,17 @@
           "type": "linking",
           "note": "口语中 fange 词尾 -e 常弱化甚至脱落，后鼻音 /ŋ/ 直接连向 ich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gut",
+          "fange",
+          "Serie",
+          "schauen"
+        ],
+        "contour": "↘",
+        "note": "核心动词与名词重读，代词、不定式符号zu与副词略轻，降调。"
+      }
     },
     {
       "id": "c20",
@@ -319,7 +497,16 @@
           "type": "elision",
           "note": "句中 ist 词尾 -t 常弱化不送气或脱落，读作轻短的 is。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gut",
+          "Vorbereitung",
+          "wichtig"
+        ],
+        "contour": "↘",
+        "note": "评价形容词、主语名词与表语重读，系动词轻读，句末降调。"
+      }
     },
     {
       "id": "c21",
@@ -327,7 +514,14 @@
       "startTime": 67.64,
       "endTime": 69.2,
       "german": "– Filmbranche …",
-      "chinese": "– 影视圈啊……"
+      "chinese": "– 影视圈啊……",
+      "rhythm": {
+        "stressed": [
+          "Filmbranche"
+        ],
+        "contour": "↘",
+        "note": "复合名词重读第一部分，尾音略拖长低沉，表达憧憬与思考。"
+      }
     }
   ]
 }

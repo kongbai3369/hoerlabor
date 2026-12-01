@@ -11,7 +11,25 @@
       "startTime": 6.96,
       "endTime": 11.32,
       "german": "– Schau mal hier: Wer schenkt wem was?",
-      "chinese": "– 看这里：谁送给谁什么？"
+      "chinese": "– 看这里：谁送给谁什么？",
+      "liaisons": [
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schau",
+          "schenkt",
+          "wem",
+          "was"
+        ],
+        "contour": "↘",
+        "note": "动词与疑问词重读，小品词mal轻读，句末降调。"
+      }
     },
     {
       "id": "c2",
@@ -32,8 +50,23 @@
           "spoken": "ma-lein [maːl‿aɪ̯n]",
           "type": "linking",
           "note": "mal 尾音 l 与元音开头的 ein 连读，弱化喉塞音顺滑衔接。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Beispiel",
+          "schenke",
+          "Stift"
+        ],
+        "contour": "↘",
+        "note": "核心动词与名词重读，mal及代词冠词轻读，降调收尾。"
+      }
     },
     {
       "id": "c3",
@@ -48,8 +81,23 @@
           "spoken": "jetz-tich [jɛt͡st‿ɪç]",
           "type": "linking",
           "note": "jetzt 尾音 t 轻化并与元音开头的 ich 连读，避免生硬停顿。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "jetzt",
+          "schenke",
+          "Wörterbuch"
+        ],
+        "contour": "↘",
+        "note": "核心词jetzt、动词与名词重读，功能词轻读，降调收尾。"
+      }
     },
     {
       "id": "c4",
@@ -71,7 +119,17 @@
           "type": "contraction",
           "note": "日常快语速中 hast du 常缩略融合为 haste，d 音弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vielen",
+          "Dank",
+          "gut",
+          "gemacht"
+        ],
+        "contour": "↘",
+        "note": "感谢短语与副词动词重读，助动词与代词弱读，句末降调。"
+      }
     },
     {
       "id": "c5",
@@ -92,8 +150,23 @@
           "spoken": "schenks-tu / schenks-te [ˈʃɛŋkstə]",
           "type": "contraction",
           "note": "schenkst du 在自然语速中常融合为 schenkste，d 音被同化弱读。"
+        },
+        {
+          "phrase": "Vater",
+          "spoken": "Vata [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Weiter",
+          "schenkst",
+          "Vater"
+        ],
+        "contour": "↘",
+        "note": "副词、实义动词与名词重读，代词物主词轻读，特疑句降调。"
+      }
     },
     {
       "id": "c6",
@@ -101,7 +174,14 @@
       "startTime": 29.24,
       "endTime": 31.0,
       "german": "– Moment ...",
-      "chinese": "– 等一下……"
+      "chinese": "– 等一下……",
+      "rhythm": {
+        "stressed": [
+          "Moment"
+        ],
+        "contour": "↗",
+        "note": "名词重读，语尾略带停顿微扬，表示正在思考。"
+      }
     },
     {
       "id": "c7",
@@ -109,7 +189,14 @@
       "startTime": 31.52,
       "endTime": 32.56,
       "german": "Okay.",
-      "chinese": "好的。"
+      "chinese": "好的。",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↘",
+        "note": "单句词重音落在第二音节，干脆降调收尾表示确认。"
+      }
     },
     {
       "id": "c8",
@@ -124,8 +211,23 @@
           "spoken": "is-tein [ɪst‿aɪ̯n]",
           "type": "linking",
           "note": "ist 尾音 t 与 ein 词首元音弱化喉塞音后连读，听感连贯。"
+        },
+        {
+          "phrase": "Vater",
+          "spoken": "Vata [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vater",
+          "maskulines",
+          "Nomen"
+        ],
+        "contour": "↘",
+        "note": "核心名词与形容词重读，冠词与系动词轻读，句末降调。"
+      }
     },
     {
       "id": "c9",
@@ -133,7 +235,15 @@
       "startTime": 37.44,
       "endTime": 40.24,
       "german": "Das Personalpronomen heißt „er“.",
-      "chinese": "人称代词是“er”。"
+      "chinese": "人称代词是“er”。",
+      "rhythm": {
+        "stressed": [
+          "Personalpronomen",
+          "heißt"
+        ],
+        "contour": "↘",
+        "note": "主语名词与动词重读，冠词轻读压缩，句末降调收尾。"
+      }
     },
     {
       "id": "c10",
@@ -149,7 +259,15 @@
           "type": "linking",
           "note": "brauche 词尾 -e 常轻化脱落，辅音 ch 直接与 ich 连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Dativform",
+          "genau"
+        ],
+        "contour": "↘",
+        "note": "核心名词Dativform与副词重读，介词代词轻读，降调。"
+      }
     },
     {
       "id": "c11",
@@ -171,7 +289,16 @@
           "type": "contraction",
           "note": "für das 的口语常用缩略形式，需轻快一气读出，不可拆开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schenke",
+          "Ticket",
+          "Theater"
+        ],
+        "contour": "↘",
+        "note": "动词与宾语名词重读，代词冠词及缩合介词轻读，降调。"
+      }
     },
     {
       "id": "c12",
@@ -179,7 +306,14 @@
       "startTime": 48.08,
       "endTime": 49.2,
       "german": "– Prima!",
-      "chinese": "– 太棒了！"
+      "chinese": "– 太棒了！",
+      "rhythm": {
+        "stressed": [
+          "Prima"
+        ],
+        "contour": "↘",
+        "note": "感叹词重读首音节，语调干脆下行表示赞许。"
+      }
     },
     {
       "id": "c13",
@@ -200,8 +334,24 @@
           "spoken": "zum [t͡sʊm]",
           "type": "contraction",
           "note": "zu dem 缩略为 zum，日常口语中作非重读介词快速带过。"
+        },
+        {
+          "phrase": "Mutter",
+          "spoken": "Mutta [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiter",
+          "schenkst",
+          "Mutter",
+          "Geburtstag"
+        ],
+        "contour": "↘",
+        "note": "实义动词与名词重读，小品词ruhig及介词轻读，降调。"
+      }
     },
     {
       "id": "c14",
@@ -217,7 +367,15 @@
           "type": "elision",
           "note": "schenke 词尾 -e 在日常对话中常弱化脱落，直接连向 ihr。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schenke",
+          "DVD"
+        ],
+        "contour": "↘",
+        "note": "动词与核心名词重读，人称代词和不定冠词轻读，降调。"
+      }
     },
     {
       "id": "c15",
@@ -233,7 +391,16 @@
           "type": "contraction",
           "note": "schenkst du 连说时常缩略融合为 schenkste，节省口舌动作。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gut",
+          "schenkst",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "表语形容词、动词与人名重读，连词代词轻读，特疑降调。"
+      }
     },
     {
       "id": "c16",
@@ -249,7 +416,15 @@
           "type": "assimilation",
           "note": "guten 词尾 -en 常同化为成音节鼻音 [n̩]，问候时语速轻快。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Guten",
+          "Tag"
+        ],
+        "contour": "↘",
+        "note": "问候语重心落在Tag上，Guten略轻，平稳降调收尾。"
+      }
     },
     {
       "id": "c17",
@@ -257,7 +432,16 @@
       "startTime": 71.32,
       "endTime": 73.8,
       "german": "– Hallo, Mama. – Hallo, Selma.",
-      "chinese": "– 嗨，妈妈。 – 嗨，塞尔玛。"
+      "chinese": "– 嗨，妈妈。 – 嗨，塞尔玛。",
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Mama",
+          "Selma"
+        ],
+        "contour": "↘",
+        "note": "双人问候重读Hallo与称呼名，语调自然下降收尾。"
+      }
     },
     {
       "id": "c18",
@@ -273,7 +457,17 @@
           "type": "contraction",
           "note": "lädst du 在日常口语中常融合为 lädste，d 音弱化合并。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "letzte",
+          "Frage",
+          "lädst",
+          "Geburtstag"
+        ],
+        "contour": "↘",
+        "note": "核心名词与可分动词词干重读，介词代词轻读，特疑降调。"
+      }
     },
     {
       "id": "c19",
@@ -281,7 +475,17 @@
       "startTime": 85.44,
       "endTime": 91.2,
       "german": "– „einladen“ ... Moment. „einladen“ benutzt man mit Akkusativ.",
-      "chinese": "– “einladen”……等一下。“einladen”后面要搭配宾格。"
+      "chinese": "– “einladen”……等一下。“einladen”后面要搭配宾格。",
+      "rhythm": {
+        "stressed": [
+          "einladen",
+          "Moment",
+          "benutzt",
+          "Akkusativ"
+        ],
+        "contour": "↘",
+        "note": "引用动词与语法名词重读，泛指代词man与介词轻读，降调。"
+      }
     },
     {
       "id": "c20",
@@ -297,7 +501,15 @@
           "type": "elision",
           "note": "口语中 lade 词尾 -e 常轻化或脱落，与后面的 dich 紧凑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lade",
+          "ein"
+        ],
+        "contour": "↘",
+        "note": "可分动词词干与重读前缀ein突出，代词轻读，句末降调。"
+      }
     },
     {
       "id": "c21",
@@ -313,7 +525,16 @@
           "type": "assimilation",
           "note": "vielen 词尾 -en 同化为成音节鼻音 [n̩]，与 Dank 顺滑连缀。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gut",
+          "vielen",
+          "Dank"
+        ],
+        "contour": "↘",
+        "note": "形容词与感谢名词重读，连词及程度副词略轻，降调收尾。"
+      }
     },
     {
       "id": "c22",
@@ -329,7 +550,16 @@
           "type": "elision",
           "note": "jetzt 词尾 -t 在日常快语速中常弱读脱落，听感接近 jetz。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Einladungen",
+          "schreiben",
+          "Geburtstag"
+        ],
+        "contour": "↘",
+        "note": "宾语、不定式动词与末位名词重读，情态动词与介词轻读，降调。"
+      }
     },
     {
       "id": "c23",
@@ -345,7 +575,15 @@
           "type": "contraction",
           "note": "hast du 在口语中常融合为 haste，d 音被同化弱读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wann",
+          "Geburtstag"
+        ],
+        "contour": "↘",
+        "note": "疑问词Wann与名词重读，小品词denn与助动词轻读，降调。"
+      }
     },
     {
       "id": "c24",
@@ -361,7 +599,15 @@
           "type": "linking",
           "note": "in 尾音 n 与 ein 首元音跳过喉塞音连读，轻快带出时间状语。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "paar",
+          "Wochen"
+        ],
+        "contour": "↘",
+        "note": "数量词与核心名词Wochen重读，介词冠词轻读压缩，降调。"
+      }
     },
     {
       "id": "c25",
@@ -377,7 +623,15 @@
           "type": "contraction",
           "note": "Hast du 在快语速问句中常融合为 haste，d 音轻化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ach",
+          "geplant"
+        ],
+        "contour": "↗",
+        "note": "感叹短语后接一般疑问句，动词分词重读，句末上扬收尾。"
+      }
     },
     {
       "id": "c26",
@@ -393,7 +647,16 @@
           "type": "elision",
           "note": "口语中 würde 和 gerne 词尾 -e 均常弱化脱落，听起来更紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gerne",
+          "eislaufen",
+          "gehen"
+        ],
+        "contour": "↘",
+        "note": "核心副词与动词组合重读，主语和虚拟助动词轻读，降调。"
+      }
     },
     {
       "id": "c27",
@@ -401,7 +664,14 @@
       "startTime": 105.48,
       "endTime": 106.28,
       "german": "– Eislaufen?",
-      "chinese": "– 滑冰？"
+      "chinese": "– 滑冰？",
+      "rhythm": {
+        "stressed": [
+          "Eislaufen"
+        ],
+        "contour": "↗",
+        "note": "单个复合词首音节重读，作确认疑问用，句末语调上扬。"
+      }
     },
     {
       "id": "c28",
@@ -429,7 +699,16 @@
           "type": "linking",
           "note": "mal 尾音 l 与 aus- 词首元音弱化喉塞音后连读成 ma-laus。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nie",
+          "gemacht",
+          "ausprobieren"
+        ],
+        "contour": "↘",
+        "note": "否定副词与实义动词重读，小品词mal及代词助动词轻读，降调。"
+      }
     },
     {
       "id": "c29",
@@ -437,7 +716,25 @@
       "startTime": 110.04,
       "endTime": 112.44,
       "german": "– Selmas Vater muss noch Ja sagen.",
-      "chinese": "– 塞尔玛的爸爸还得点头同意才行。"
+      "chinese": "– 塞尔玛的爸爸还得点头同意才行。",
+      "liaisons": [
+        {
+          "phrase": "Vater",
+          "spoken": "Vata [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Selmas",
+          "Vater",
+          "Ja",
+          "sagen"
+        ],
+        "contour": "↘",
+        "note": "人名名词与短语Ja sagen重读，情态动词与副词略轻，降调。"
+      }
     },
     {
       "id": "c30",
@@ -459,7 +756,16 @@
           "type": "linking",
           "note": "hat 尾音 t 与弱读的 er 连读，er 弱化为央元音 [ɐ]。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "geht",
+          "Job",
+          "bekommen"
+        ],
+        "contour": "↗",
+        "note": "核心动词与名词Job重读，denn及代词轻读，末句一般疑问上扬。"
+      }
     },
     {
       "id": "c31",
@@ -475,7 +781,15 @@
           "type": "elision",
           "note": "句末 jetzt 词尾 -t 在日常口语中常轻化或脱落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "arbeitet",
+          "jetzt"
+        ],
+        "contour": "↘",
+        "note": "主要动词与时间副词重读，应答词Ja与人称代词轻读，降调。"
+      }
     },
     {
       "id": "c32",
@@ -483,7 +797,15 @@
       "startTime": 117.2,
       "endTime": 118.48,
       "german": "– Ah, sehr gut.",
-      "chinese": "– 啊，太好了。"
+      "chinese": "– 啊，太好了。",
+      "rhythm": {
+        "stressed": [
+          "sehr",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "副词与形容词gut重读，感叹词轻起，句末干脆降调收尾。"
+      }
     },
     {
       "id": "c33",
@@ -504,8 +826,24 @@
           "spoken": "nächs-tn̩ Mal [ˈnɛːçstn̩ maːl]",
           "type": "assimilation",
           "note": "nächsten 词尾 -en 同化为成音节鼻音 [n̩]，顺滑连向 Mal。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "fertig",
+          "heute",
+          "nächsten",
+          "Mal"
+        ],
+        "contour": "↘",
+        "note": "表语、时间词与告别名词重读，代词介词冠词轻读压缩，降调。"
+      }
     },
     {
       "id": "c34",
@@ -527,7 +865,15 @@
           "type": "linking",
           "note": "stolz 尾音 z [t͡s] 与 auf 首元音连读，减弱喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "stolz",
+          "Tochter"
+        ],
+        "contour": "↘",
+        "note": "表语形容词stolz与名词重读，情态动词与介词轻读，降调。"
+      }
     },
     {
       "id": "c35",
@@ -535,7 +881,14 @@
       "startTime": 126.76,
       "endTime": 128.28,
       "german": "– Ich weiß.",
-      "chinese": "– 我知道。"
+      "chinese": "– 我知道。",
+      "rhythm": {
+        "stressed": [
+          "weiß"
+        ],
+        "contour": "↘",
+        "note": "核心动词weiß重读，主语代词ich弱读压缩，句末降调收尾。"
+      }
     }
   ]
 }

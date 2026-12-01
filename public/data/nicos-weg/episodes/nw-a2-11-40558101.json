@@ -11,7 +11,14 @@
       "startTime": 10.16,
       "endTime": 11.88,
       "german": "– Ibrahim?",
-      "chinese": "– 易卜拉欣？"
+      "chinese": "– 易卜拉欣？",
+      "rhythm": {
+        "stressed": [
+          "Ibrahim"
+        ],
+        "contour": "↗",
+        "note": "轻声呼唤人名重读首音节，带确认试探感，句末上扬。"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +26,14 @@
       "startTime": 21.84,
       "endTime": 23.0,
       "german": "Ibrahim!",
-      "chinese": "易卜拉欣！"
+      "chinese": "易卜拉欣！",
+      "rhythm": {
+        "stressed": [
+          "Ibrahim"
+        ],
+        "contour": "↘",
+        "note": "再次急切呼唤人名重读首音节，语气加重，降调收尾。"
+      }
     },
     {
       "id": "c3",
@@ -41,7 +55,17 @@
           "type": "linking",
           "note": "介词 in 的尾音 n 直接连入 einem，弱化元音前喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "anderen",
+          "Großeltern",
+          "wohnen",
+          "Pflegeheim"
+        ],
+        "contour": "↘",
+        "note": "对比定语、名词与动词重读，代词介冠词轻读降调。"
+      }
     },
     {
       "id": "c4",
@@ -63,7 +87,17 @@
           "type": "elision",
           "note": "句末 sind 的词尾 d 在自然语速中常弱化或脱落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "brauchen",
+          "Hilfe",
+          "sehr",
+          "alt"
+        ],
+        "contour": "↘",
+        "note": "主句动宾与从句程度表语重读，schon等轻读降调。"
+      }
     },
     {
       "id": "c5",
@@ -85,7 +119,17 @@
           "type": "linking",
           "note": "alleine 词尾元音与 essen 平滑衔接，弱化双词间停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Opa",
+          "nicht",
+          "alleine",
+          "essen"
+        ],
+        "contour": "↘",
+        "note": "主语、否定词、方式副词与动词重读，情态词轻读降调。"
+      }
     },
     {
       "id": "c6",
@@ -107,7 +151,17 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化脱落元音，形成 g 后接成音节鼻音 n。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Oma",
+          "Probleme",
+          "Augen",
+          "schlecht"
+        ],
+        "contour": "↘",
+        "note": "主从句名词与评价表语重读，代词连词系动词轻读降调。"
+      }
     },
     {
       "id": "c7",
@@ -123,7 +177,16 @@
           "type": "elision",
           "note": "nicht 在辅音前常省去词尾 t，听起来像 nich mehr。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sieht",
+          "nicht",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "动词、否定词与句末副词重读，代词与mehr轻读降调。"
+      }
     },
     {
       "id": "c8",
@@ -131,7 +194,15 @@
       "startTime": 39.12,
       "endTime": 41.6,
       "german": "– Selma? Dein Handy.",
-      "chinese": "– 塞尔玛？你手机响了。"
+      "chinese": "– 塞尔玛？你手机响了。",
+      "rhythm": {
+        "stressed": [
+          "Selma",
+          "Handy"
+        ],
+        "contour": "↘",
+        "note": "先升调呼唤人名提醒，再重读名词并以陈述降调收尾。"
+      }
     },
     {
       "id": "c9",
@@ -139,7 +210,15 @@
       "startTime": 49.52,
       "endTime": 50.76,
       "german": "– Oh nein!",
-      "chinese": "– 哎呀，糟了！"
+      "chinese": "– 哎呀，糟了！",
+      "rhythm": {
+        "stressed": [
+          "Oh",
+          "nein"
+        ],
+        "contour": "↘",
+        "note": "惊呼感叹词与否定词重读，表现突然慌乱，降调收尾。"
+      }
     },
     {
       "id": "c10",
@@ -155,7 +234,15 @@
           "type": "linking",
           "note": "was 词尾 s 与 ist 连读成一音，疑问短句读得紧凑干脆。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "ist"
+        ],
+        "contour": "↘",
+        "note": "特殊疑问词与系动词重读，简短急切发问，降调收尾。"
+      }
     },
     {
       "id": "c11",
@@ -170,8 +257,23 @@
           "spoken": "fünf-ma-langerufen [fʏnfmaːl‿ˈanɡəʁuːfn̩]",
           "type": "linking",
           "note": "fünfmal 词尾 l 轻连至 angerufen 词首，减少生硬断音。"
+        },
+        {
+          "phrase": "Mutter",
+          "spoken": "Mutta [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mutter",
+          "fünfmal",
+          "angerufen"
+        ],
+        "contour": "↘",
+        "note": "主语名词、次数副词与分词重读，代词助动词轻读降调。"
+      }
     },
     {
       "id": "c12",
@@ -179,7 +281,15 @@
       "startTime": 56.04,
       "endTime": 57.48,
       "german": "– Nur fünfmal?",
-      "chinese": "– 才五通吗？"
+      "chinese": "– 才五通吗？",
+      "rhythm": {
+        "stressed": [
+          "Nur",
+          "fünfmal"
+        ],
+        "contour": "↗",
+        "note": "限定副词与次数词重读，带惊讶反问语气，句末上扬。"
+      }
     },
     {
       "id": "c13",
@@ -187,7 +297,15 @@
       "startTime": 58.56,
       "endTime": 60.24,
       "german": "– Ich muss los!",
-      "chinese": "– 我得赶紧走了！"
+      "chinese": "– 我得赶紧走了！",
+      "rhythm": {
+        "stressed": [
+          "muss",
+          "los"
+        ],
+        "contour": "↘",
+        "note": "情态动词与方向副词重读，人称代词轻读，急促降调。"
+      }
     },
     {
       "id": "c14",
@@ -203,7 +321,15 @@
           "type": "linking",
           "note": "was 词尾 s 与 ist 顺滑连读，省去元音前的喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "passiert"
+        ],
+        "contour": "↘",
+        "note": "疑问词与过去分词重读，系动词轻读夹在中间降调收尾。"
+      }
     },
     {
       "id": "c15",
@@ -224,8 +350,22 @@
           "spoken": "wei-ler [ˈvaɪ̯l‿eːɐ̯]",
           "type": "linking",
           "note": "weil 词尾 l 与弱读代词 er 连音，语流快而不断。"
+        },
+        {
+          "phrase": "Vater",
+          "spoken": "Vata [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vater",
+          "Arzt"
+        ],
+        "contour": "↗",
+        "note": "主语与地点名词重读，系动词介冠词轻读，语塞悬念上扬。"
+      }
     },
     {
       "id": "c16",
@@ -233,7 +373,15 @@
       "startTime": 66.04,
       "endTime": 68.04,
       "german": "Er hat ... Kreislauf?",
-      "chinese": "他得了……血液循环？"
+      "chinese": "他得了……血液循环？",
+      "rhythm": {
+        "stressed": [
+          "hat",
+          "Kreislauf"
+        ],
+        "contour": "↗",
+        "note": "动词短暂停顿后重读核心复合词，找词求助句末上扬。"
+      }
     },
     {
       "id": "c17",
@@ -249,7 +397,14 @@
           "type": "assimilation",
           "note": "口语中 einen 常弱化中间元音，缩读成带长鼻音的 ein’n。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kreislaufzusammenbruch"
+        ],
+        "contour": "↗",
+        "note": "长复合名词重读首词干，不定冠词轻读，确认问句上扬。"
+      }
     },
     {
       "id": "c18",
@@ -257,7 +412,16 @@
       "startTime": 69.64,
       "endTime": 71.56,
       "german": "– Ja, keine Ahnung, ich muss los!",
-      "chinese": "– 对，我也不清楚，我得走了！"
+      "chinese": "– 对，我也不清楚，我得走了！",
+      "rhythm": {
+        "stressed": [
+          "Ahnung",
+          "muss",
+          "los"
+        ],
+        "contour": "↘",
+        "note": "名词与行动短语重读，肯定词、冠词与代词轻读降调。"
+      }
     },
     {
       "id": "c19",
@@ -273,7 +437,15 @@
           "type": "linking",
           "note": "soll 词尾 l 与 ich 连读，疑问句开头节奏轻快。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Soll",
+          "hinfahren"
+        ],
+        "contour": "↗",
+        "note": "情态动词与可分动词重读，人称代词轻读，提议问句上扬。"
+      }
     },
     {
       "id": "c20",
@@ -289,7 +461,16 @@
           "type": "assimilation",
           "note": "快语速中 mit 与 dem 常同化缩读为 mit’m，后缀鼻音化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Auto",
+          "schnell",
+          "hinbringen"
+        ],
+        "contour": "↘",
+        "note": "交通名词、副词与动词重读，代词介冠词轻读降调收尾。"
+      }
     }
   ]
 }

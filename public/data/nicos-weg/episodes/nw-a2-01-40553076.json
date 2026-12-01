@@ -19,7 +19,17 @@
           "type": "linking",
           "note": "词尾 -t 与后词首元音 aus 连读，听感接近 komm-taus。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "kommt",
+          "Spanien",
+          "Deutschland"
+        ],
+        "contour": "↘",
+        "note": "主语与地名名词重读，介词轻读连贯；句末降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +45,16 @@
           "type": "linking",
           "note": "词尾 -t 与介词 am 连读，听感滑向 verlier-tam。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "verliert",
+          "Flughafen",
+          "Tasche"
+        ],
+        "contour": "↘",
+        "note": "动词与核心名词重读，代词介词及物主词轻读；句末降调"
+      }
     },
     {
       "id": "c3",
@@ -51,7 +70,17 @@
           "type": "linking",
           "note": "词尾辅音 s 与 und 连读，注意喉塞音弱化后的顺滑过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tasche",
+          "Pass",
+          "Adresse",
+          "Yara"
+        ],
+        "contour": "↘",
+        "note": "关键名词依次重读，介词冠词与系动词轻读带过；句末降调"
+      }
     },
     {
       "id": "c4",
@@ -67,7 +96,15 @@
           "type": "linking",
           "note": "词尾 -s 与 okay 跨词连读，听感接近 alle-sokay。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Alles",
+          "okay"
+        ],
+        "contour": "↗",
+        "note": "重音落在表语形容词上，疑问确认语气句末明显上扬"
+      }
     },
     {
       "id": "c5",
@@ -83,7 +120,17 @@
           "type": "linking",
           "note": "wollen 弱化为成音节 n，再与 ihm 顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kleine",
+          "Emma",
+          "Lisa",
+          "helfen"
+        ],
+        "contour": "↘",
+        "note": "人名形容词与句末实义动词重读，情态动词与代词轻读；降调"
+      }
     },
     {
       "id": "c6",
@@ -99,7 +146,15 @@
           "type": "assimilation",
           "note": "词尾 -t 与塞擦音 z- 相遇同化，只保留一次除阻不重复停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tante",
+          "Yara"
+        ],
+        "contour": "↗",
+        "note": "核心名词重读突出确认焦点，介词代词轻读；句末升调"
+      }
     },
     {
       "id": "c7",
@@ -107,7 +162,23 @@
       "startTime": 27.12,
       "endTime": 28.68,
       "german": "Komm, wir helfen dir!",
-      "chinese": "来，我们来帮你！"
+      "chinese": "来，我们来帮你！",
+      "liaisons": [
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Komm",
+          "helfen"
+        ],
+        "contour": "↘",
+        "note": "祈使动词与实义动词重读，代词轻读紧贴动词；句末降调"
+      }
     },
     {
       "id": "c8",
@@ -115,7 +186,14 @@
       "startTime": 28.76,
       "endTime": 30.04,
       "german": "– Yippie!",
-      "chinese": "– 太棒了！"
+      "chinese": "– 太棒了！",
+      "rhythm": {
+        "stressed": [
+          "Yippie"
+        ],
+        "contour": "↘",
+        "note": "单字欢呼感叹重读饱满，情绪高扬后自然降调收尾"
+      }
     },
     {
       "id": "c9",
@@ -131,7 +209,17 @@
           "type": "linking",
           "note": "介词 für 词尾 r 音弱化为央元音并与 ein 自然连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "Tage",
+          "Wohngemeinschaft",
+          "bleiben"
+        ],
+        "contour": "↘",
+        "note": "主语时长与句末动词框结构重读，介词冠词轻读；降调收尾"
+      }
     },
     {
       "id": "c10",
@@ -147,7 +235,17 @@
           "type": "linking",
           "note": "动词词尾 -t 与代词 er 连读，听感接近 lern-ter。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "WG",
+          "lernt",
+          "Mitbewohner",
+          "kennen"
+        ],
+        "contour": "↘",
+        "note": "可分动词前缀句末重读，冠词代词轻读压缩；句末降调"
+      }
     },
     {
       "id": "c11",
@@ -163,7 +261,14 @@
           "type": "elision",
           "note": "口语中 ist 词尾 -t 在 d 前常弱读脱落，读作 is denn。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wer"
+        ],
+        "contour": "↘",
+        "note": "疑问词重读领起全句，小品词与系词轻读；特殊疑问降调"
+      }
     },
     {
       "id": "c12",
@@ -179,7 +284,14 @@
           "type": "linking",
           "note": "高频固定搭配跨词连读，语速快时也常弱读为 da-sis。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "焦点重音落在人名上，指示代词与系动词轻读；句末降调"
+      }
     },
     {
       "id": "c13",
@@ -195,7 +307,17 @@
           "type": "linking",
           "note": "und 词尾与元音开头的 ihren 连读，注意轻重音过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "helfen",
+          "Yara",
+          "Fahrradladen"
+        ],
+        "contour": "↘",
+        "note": "动作与核心对象名词重读，不定式小品词及物主词轻读；降调"
+      }
     },
     {
       "id": "c14",
@@ -211,7 +333,15 @@
           "type": "contraction",
           "note": "不定冠词 eine 的高频口语缩略形式，轻读带过即可。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Freunde",
+          "Idee"
+        ],
+        "contour": "↗",
+        "note": "呼语与核心名词重读，缩略冠词轻读；话语未完呈悬念升调"
+      }
     },
     {
       "id": "c15",
@@ -226,8 +356,24 @@
           "spoken": "Boo-kund [bʊk‿ʊnt]",
           "type": "linking",
           "note": "词尾清塞音 k 与 und 连读，注意不要在两词间刻意停顿。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "posten",
+          "Foto",
+          "Yara",
+          "fragen"
+        ],
+        "contour": "↗",
+        "note": "动词与关键名词重读，冠词介词轻读；引出下文语调微扬"
+      }
     },
     {
       "id": "c16",
@@ -235,7 +381,16 @@
       "startTime": 51.68,
       "endTime": 53.36,
       "german": "Wer kennt diesen Fahrradladen?",
-      "chinese": "谁知道这家自行车店？"
+      "chinese": "谁知道这家自行车店？",
+      "rhythm": {
+        "stressed": [
+          "Wer",
+          "kennt",
+          "Fahrradladen"
+        ],
+        "contour": "↘",
+        "note": "疑问词与复合名词重读，指示冠词轻读；特殊疑问句末降调"
+      }
     },
     {
       "id": "c17",
@@ -251,7 +406,17 @@
           "type": "linking",
           "note": "介词 auf 尾音 f 与 einer 跨词连读，听感如 au-feiner。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "WG-Party",
+          "Nico",
+          "Selma",
+          "kennen"
+        ],
+        "contour": "↘",
+        "note": "场景人名与可分前缀重读，介词冠词轻读压缩；句末降调"
+      }
     },
     {
       "id": "c18",
@@ -267,7 +432,17 @@
           "type": "linking",
           "note": "介词 mit 词尾 -t 与 ihrer 连读，听感接近 mi-tihrer。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Familie",
+          "Syrien",
+          "Deutschland",
+          "geflüchtet"
+        ],
+        "contour": "↘",
+        "note": "地点名词与句末分词重读，助动词介词轻读连贯；降调收尾"
+      }
     },
     {
       "id": "c19",
@@ -275,7 +450,15 @@
       "startTime": 61.6,
       "endTime": 63.16,
       "german": "– Hi, ich bin Nico.",
-      "chinese": "– 嗨，我是尼科。"
+      "chinese": "– 嗨，我是尼科。",
+      "rhythm": {
+        "stressed": [
+          "Hi",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "问候词与姓名重读突出，主系结构轻读压缩；句末降调"
+      }
     },
     {
       "id": "c20",
@@ -291,7 +474,16 @@
           "type": "linking",
           "note": "口语中 komme 词尾 -e 常弱化并与 aus 顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "komme",
+          "Spanien",
+          "Sevilla"
+        ],
+        "contour": "↘",
+        "note": "动词与地名重读，介词与人称代词轻读连带；句末降调"
+      }
     },
     {
       "id": "c21",
@@ -307,7 +499,16 @@
           "type": "linking",
           "note": "口语中 komme 词尾 -e 常弱化并与 aus 顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Selma",
+          "komme",
+          "Syrien"
+        ],
+        "contour": "↘",
+        "note": "人名与国名核心重读，系动词与介词轻读弱化；句末降调"
+      }
     },
     {
       "id": "c22",
@@ -323,7 +524,16 @@
           "type": "linking",
           "note": "词尾 -t 与 es 连读为 gib-tes，口语也常缩略作 gibt’s。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Familie",
+          "gute",
+          "Nachrichten"
+        ],
+        "contour": "↘",
+        "note": "修饰语与核心名词重读，介词与虚主语结构轻读；句末降调"
+      }
     },
     {
       "id": "c23",
@@ -339,7 +549,16 @@
           "type": "linking",
           "note": "dürfen 词尾弱化为成音节 n，随后与介词 in 连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Aufenthaltserlaubnis",
+          "Deutschland",
+          "bleiben"
+        ],
+        "contour": "↘",
+        "note": "长复合名词与句末动词重读，情态动词与介词轻读；感叹降调"
+      }
     },
     {
       "id": "c24",
@@ -355,7 +574,17 @@
           "type": "assimilation",
           "note": "词尾 n 受双唇音 p 影响同化为 m，听感接近 eim paar。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tage",
+          "später",
+          "findet",
+          "Tasche"
+        ],
+        "contour": "↘",
+        "note": "时间副词与动词宾语重读，量词短语前轻后重；句末降调"
+      }
     },
     {
       "id": "c25",
@@ -371,7 +600,17 @@
           "type": "linking",
           "note": "双元音结尾与后词首双元音连缀过渡，减少中间喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lisa",
+          "Nico",
+          "Party",
+          "gewohnt"
+        ],
+        "contour": "↗",
+        "note": "呼语与主干名词分词重读，介词关系代词轻读；未完悬念升调"
+      }
     },
     {
       "id": "c26",
@@ -387,7 +626,15 @@
           "type": "assimilation",
           "note": "词尾 -t 与词首 d- 同化合并持阻，避免发成两次独立塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tasche",
+          "verloren"
+        ],
+        "contour": "↗",
+        "note": "宾语名词与过去分词重读，小品词与助动词轻读；确认句升调"
+      }
     },
     {
       "id": "c27",
@@ -395,7 +642,15 @@
       "startTime": 86.72,
       "endTime": 88.84,
       "german": "– Die beiden treffen sich.",
-      "chinese": "– 两人见了面。"
+      "chinese": "– 两人见了面。",
+      "rhythm": {
+        "stressed": [
+          "beiden",
+          "treffen"
+        ],
+        "contour": "↘",
+        "note": "数词短语与实义动词重读，冠词与反身代词轻读；句末降调"
+      }
     },
     {
       "id": "c28",
@@ -411,7 +666,14 @@
           "type": "elision",
           "note": "快语速中 ist 词尾 -t 在 d 前常弱读脱落，听感作 is das。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tasche"
+        ],
+        "contour": "↗",
+        "note": "焦点重音落在名词上，物主冠词与系词轻读；疑问句末上扬"
+      }
     },
     {
       "id": "c29",
@@ -419,7 +681,17 @@
       "startTime": 91.6,
       "endTime": 94.2,
       "german": "– Nico bekommt seine Tasche zurück.",
-      "chinese": "– 尼科拿回了自己的包。"
+      "chinese": "– 尼科拿回了自己的包。",
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "bekommt",
+          "Tasche",
+          "zurück"
+        ],
+        "contour": "↘",
+        "note": "主语名词与可分副词重读，物主代词轻读压缩；句末降调"
+      }
     },
     {
       "id": "c30",
@@ -427,7 +699,22 @@
       "startTime": 94.24,
       "endTime": 95.48,
       "german": "– Ja, das gefällt mir.",
-      "chinese": "– 是啊，我很喜欢这样。"
+      "chinese": "– 是啊，我很喜欢这样。",
+      "liaisons": [
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "gefällt"
+        ],
+        "contour": "↘",
+        "note": "主重音落在实义动词上，应答词与代词轻读带过；句末降调"
+      }
     },
     {
       "id": "c31",
@@ -443,7 +730,17 @@
           "type": "elision",
           "note": "连词 und 词尾 -d/-t 在辅音前常弱读脱落，仅留鼻音 un。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Selma",
+          "Nico",
+          "verbringen",
+          "Zeit"
+        ],
+        "contour": "↗",
+        "note": "人名动词与时间名词重读，连词轻读；分句未完语调上扬"
+      }
     },
     {
       "id": "c32",
@@ -459,7 +756,15 @@
           "type": "elision",
           "note": "连词 und 在辅音 w 前常省去尾音 -d，轻读为 un。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "werden",
+          "Freunde"
+        ],
+        "contour": "↘",
+        "note": "表语名词为主重音，连词与系动词轻读带过；句末降调收尾"
+      }
     },
     {
       "id": "c33",
@@ -475,7 +780,17 @@
           "type": "assimilation",
           "note": "und 尾音与 T- 同化合并持阻，连缀过渡不额外爆破。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Max",
+          "Tarek",
+          "versteht",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "人名动词与副词重读，介词及反身代词轻读；句末降调"
+      }
     },
     {
       "id": "c34",
@@ -483,7 +798,16 @@
       "startTime": 105.8,
       "endTime": 108.12,
       "german": "Er erzählt Max von seinen Sorgen.",
-      "chinese": "他向马克斯倾诉了自己的烦恼。"
+      "chinese": "他向马克斯倾诉了自己的烦恼。",
+      "rhythm": {
+        "stressed": [
+          "erzählt",
+          "Max",
+          "Sorgen"
+        ],
+        "contour": "↘",
+        "note": "动词人名与名词重读，代词介词与物主词轻读；句末降调"
+      }
     },
     {
       "id": "c35",
@@ -498,8 +822,23 @@
           "spoken": "sag-timmer [zaːkt‿ˈɪmɐ]",
           "type": "linking",
           "note": "动词词尾 -t 与 immer 跨词连读，听感接近 sag-timmer。"
+        },
+        {
+          "phrase": "Vater",
+          "spoken": "Vata [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vater",
+          "immer",
+          "studieren"
+        ],
+        "contour": "↘",
+        "note": "名词副词与句末动词重读，情态动词与代词轻读；降调收尾"
+      }
     },
     {
       "id": "c36",
@@ -507,7 +846,16 @@
       "startTime": 110.32,
       "endTime": 111.76,
       "german": "Ich will weg von Zuhause.",
-      "chinese": "我想离开家。"
+      "chinese": "我想离开家。",
+      "rhythm": {
+        "stressed": [
+          "will",
+          "weg",
+          "Zuhause"
+        ],
+        "contour": "↘",
+        "note": "意愿动词副词与名词重读，介词与主语代词轻读；句末降调"
+      }
     },
     {
       "id": "c37",
@@ -529,7 +877,15 @@
           "type": "linking",
           "note": "es 词尾 -s 与不定冠词 ein 顺滑连读，听感如 e-sain。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "dann",
+          "Problem"
+        ],
+        "contour": "↘",
+        "note": "转折时间词与焦点名词重读，固定存现结构轻读；句末降调"
+      }
     },
     {
       "id": "c38",
@@ -545,7 +901,17 @@
           "type": "assimilation",
           "note": "高频介冠搭配快语速常弱化同化，d 音轻化近乎 in-nɐ。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zwei",
+          "Tage",
+          "WG",
+          "bleiben"
+        ],
+        "contour": "↗",
+        "note": "数量时长与地点动词重读，功能词轻读压缩；分句未完升调"
+      }
     },
     {
       "id": "c39",
@@ -567,7 +933,15 @@
           "type": "contraction",
           "note": "动词词尾 -st 与 du 口语缩略融合，听感近 ver-steh-ste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "umziehen",
+          "Verstehst"
+        ],
+        "contour": "↗",
+        "note": "可分动词前缀与确认动词重读，代词轻读；一般疑问升调"
+      }
     },
     {
       "id": "c40",
@@ -583,7 +957,17 @@
           "type": "linking",
           "note": "und 尾音与元音开头的 eine 跨词连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "WG",
+          "verlassen",
+          "neue",
+          "Unterkunft"
+        ],
+        "contour": "↘",
+        "note": "宾语形容词与动词重读，情态词冠词连词轻读；句末降调"
+      }
     },
     {
       "id": "c41",
@@ -599,7 +983,17 @@
           "type": "linking",
           "note": "动词词尾 -t 与代词 er 连读，听感接近 lern-ter。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Restaurant",
+          "Max",
+          "Inge",
+          "kennen"
+        ],
+        "contour": "↘",
+        "note": "地点人名与可分前缀重读，介词与人称代词轻读；句末降调"
+      }
     },
     {
       "id": "c42",
@@ -621,7 +1015,16 @@
           "type": "linking",
           "note": "两个元音相接时省略硬喉塞音，用滑音平滑过渡到 ihr。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "Zeit",
+          "wohnen"
+        ],
+        "contour": "↘",
+        "note": "主语名词与句末动词重读，介词代词与情态词轻读；句末降调"
+      }
     },
     {
       "id": "c43",
@@ -629,7 +1032,15 @@
       "startTime": 131.36,
       "endTime": 132.72,
       "german": "– Ich habe doch Platz.",
-      "chinese": "– 我这儿地方宽敞着呢。"
+      "chinese": "– 我这儿地方宽敞着呢。",
+      "rhythm": {
+        "stressed": [
+          "habe",
+          "Platz"
+        ],
+        "contour": "↘",
+        "note": "动词与焦点名词重读，小品词与主语代词轻读弱化；降调"
+      }
     },
     {
       "id": "c44",
@@ -644,8 +1055,24 @@
           "spoken": "eim paar [aɪ̯m paːɐ̯]",
           "type": "assimilation",
           "note": "鼻音 n 在双唇清塞音 p 前顺向同化为 m，读作 eim paar。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nette",
+          "Mann",
+          "Tage",
+          "wohnen"
+        ],
+        "contour": "↘",
+        "note": "形容词名词与句末动词重读，冠词介词代词轻读；降调收尾"
+      }
     },
     {
       "id": "c45",
@@ -661,7 +1088,17 @@
           "type": "elision",
           "note": "连词 und 在辅音 l 前常弱读吞音，尾音 -d 几乎不发音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "finden",
+          "schließlich",
+          "Fahrradladen"
+        ],
+        "contour": "↘",
+        "note": "主语动词与复合名词重读，连词与属格流畅连读；句末降调"
+      }
     },
     {
       "id": "c46",
@@ -677,7 +1114,14 @@
           "type": "linking",
           "note": "高频句首连读，das 尾音 s 与 ist 顺滑相接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fahrradladen"
+        ],
+        "contour": "↘",
+        "note": "复合名词首重音突出，指示代词冠词与系词轻读；感叹降调"
+      }
     },
     {
       "id": "c47",
@@ -699,7 +1143,17 @@
           "type": "elision",
           "note": "口语中 nicht 词尾 -t 在辅音前极易弱读脱落为 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "geschlossen",
+          "Yara",
+          "nicht",
+          "da"
+        ],
+        "contour": "↘",
+        "note": "状态分词否定词与副词重读，连词系词轻读；句末降调收尾"
+      }
     },
     {
       "id": "c48",
@@ -715,7 +1169,17 @@
           "type": "linking",
           "note": "词尾 -t 与弱化的 h- 相遇连读，听感接近 finde-theraus。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "findet",
+          "heraus",
+          "Yara",
+          "kennen"
+        ],
+        "contour": "↘",
+        "note": "动词可分前缀与从句动词重读，连词轻读压缩；句末降调"
+      }
     },
     {
       "id": "c49",
@@ -723,7 +1187,15 @@
       "startTime": 151.96,
       "endTime": 152.88,
       "german": "– Du kennst Yara?",
-      "chinese": "– 你认识亚拉？"
+      "chinese": "– 你认识亚拉？",
+      "rhythm": {
+        "stressed": [
+          "kennst",
+          "Yara"
+        ],
+        "contour": "↗",
+        "note": "动词与专有名词重读，主语代词轻读；确认疑问句末上扬"
+      }
     },
     {
       "id": "c50",
@@ -739,7 +1211,14 @@
           "type": "linking",
           "note": "高频主系结构跨词连读，注意弱化 ist 前的喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tante"
+        ],
+        "contour": "↘",
+        "note": "核心亲属名词重读，指示代词系词与物主词轻读；感叹降调"
+      }
     },
     {
       "id": "c51",
@@ -755,7 +1234,16 @@
           "type": "elision",
           "note": "wissen 鼻音成音节化，且 nicht 词尾 -t 常弱读脱落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wissen",
+          "nicht",
+          "Yara"
+        ],
+        "contour": "↘",
+        "note": "动词否定词与人名重读，连词副词轻读带过；句末降调"
+      }
     },
     {
       "id": "c52",
@@ -763,7 +1251,23 @@
       "startTime": 157.88,
       "endTime": 159.08,
       "german": "– Sie kommt wieder!",
-      "chinese": "– 她会回来的！"
+      "chinese": "– 她会回来的！",
+      "liaisons": [
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "kommt",
+          "wieder"
+        ],
+        "contour": "↘",
+        "note": "实义动词与副词重读，人称代词轻读压缩；肯定感叹降调"
+      }
     },
     {
       "id": "c53",
@@ -771,7 +1275,14 @@
       "startTime": 159.12,
       "endTime": 160.56,
       "german": "– Doch dann ...",
-      "chinese": "– 可就在这时……"
+      "chinese": "– 可就在这时……",
+      "rhythm": {
+        "stressed": [
+          "dann"
+        ],
+        "contour": "↗",
+        "note": "转折时间副词重读，连词轻读；话语戛然而止呈悬念升调"
+      }
     },
     {
       "id": "c54",
@@ -779,7 +1290,14 @@
       "startTime": 164.08,
       "endTime": 165.4,
       "german": "– Nico!",
-      "chinese": "– 尼科！"
+      "chinese": "– 尼科！",
+      "rhythm": {
+        "stressed": [
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "单字呼唤人名重读清晰，惊讶呼语后语调下沉收尾"
+      }
     },
     {
       "id": "c55",
@@ -794,8 +1312,23 @@
           "spoken": "machs-te [ˈmaxstə]",
           "type": "contraction",
           "note": "口语中 -st 与 du 缩略融合，听感常接近 machs-te。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "machst",
+          "hier"
+        ],
+        "contour": "↘",
+        "note": "疑问词动词与地点词重读，小品词与代词轻读；特殊疑问降调"
+      }
     },
     {
       "id": "c56",
@@ -803,7 +1336,15 @@
       "startTime": 181.84,
       "endTime": 183.4,
       "german": "Tarek … – Hi!",
-      "chinese": "塔里克…… – 嗨！"
+      "chinese": "塔里克…… – 嗨！",
+      "rhythm": {
+        "stressed": [
+          "Tarek",
+          "Hi"
+        ],
+        "contour": "↘",
+        "note": "呼唤人名与问候语重读，停顿后简短回应降调收尾"
+      }
     },
     {
       "id": "c57",
@@ -819,7 +1360,14 @@
           "type": "linking",
           "note": "动词词尾 -t 与代词 euch 连读，听感接近 kenn-teuch。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kennt"
+        ],
+        "contour": "↗",
+        "note": "重音落在动词上，主宾代词均轻读弱化；一般疑问句末上扬"
+      }
     },
     {
       "id": "c58",
@@ -835,7 +1383,16 @@
           "type": "linking",
           "note": "词尾边音 l 与介词 im 顺滑连读，减少中间停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "helfe",
+          "manchmal",
+          "Restaurant"
+        ],
+        "contour": "↘",
+        "note": "动词频度副词与名词重读，应答词代词介词轻读；句末降调"
+      }
     },
     {
       "id": "c59",
@@ -851,7 +1408,15 @@
           "type": "assimilation",
           "note": "und 尾音与 du 的 d 同化合并持阻，只发一次清晰爆破。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sprichst",
+          "Deutsch"
+        ],
+        "contour": "↘",
+        "note": "动词与语言名词重读，连词与代词轻读压缩；惊叹句末降调"
+      }
     },
     {
       "id": "c60",
@@ -867,7 +1432,16 @@
           "type": "linking",
           "note": "词尾弱读 -e 与 einen 顺滑连缀，口语常省去中间停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bisschen",
+          "mache",
+          "Audiokurs"
+        ],
+        "contour": "↘",
+        "note": "程度词动词与复合名词重读，冠词与代词轻读；句末降调"
+      }
     },
     {
       "id": "c61",
@@ -889,7 +1463,15 @@
           "type": "linking",
           "note": "词尾鼻音 n 与介词 in 跨词连读，听感接近 scho-nin。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lange",
+          "Deutschland"
+        ],
+        "contour": "↘",
+        "note": "时长词与国名重读，小品词系词介词轻读；特殊疑问降调"
+      }
     },
     {
       "id": "c62",
@@ -911,7 +1493,16 @@
           "type": "assimilation",
           "note": "n 在双唇音 p 前同化为 m，实际听感接近 eim paar。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wochen",
+          "Deutschland",
+          "gekommen"
+        ],
+        "contour": "↘",
+        "note": "时间地点与句末分词重读，助动词介词冠词轻读；句末降调"
+      }
     },
     {
       "id": "c63",
@@ -926,8 +1517,23 @@
           "spoken": "machs-te [ˈmaxstə]",
           "type": "contraction",
           "note": "动词词尾 -st 与 du 融合缩略，轻快读作 machs-te。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "warum",
+          "machst",
+          "hier"
+        ],
+        "contour": "↘",
+        "note": "疑问词与核心动词重读，插入语与代词轻读；特殊疑问降调"
+      }
     },
     {
       "id": "c64",
@@ -935,7 +1541,15 @@
       "startTime": 204.32,
       "endTime": 206.0,
       "german": "– Nico hat dich gesucht.",
-      "chinese": "– 尼科一直在找你。"
+      "chinese": "– 尼科一直在找你。",
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "gesucht"
+        ],
+        "contour": "↘",
+        "note": "主语人名与过去分词重读，助动词与宾格代词轻读；降调"
+      }
     },
     {
       "id": "c65",
@@ -951,7 +1565,15 @@
           "type": "linking",
           "note": "动词词尾 -t 与介词 in 连读，听感接近 wars-tin。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "warst",
+          "Schweiz"
+        ],
+        "contour": "↘",
+        "note": "系动词与国名重读，连词介词冠词轻读连带；句末降调"
+      }
     },
     {
       "id": "c66",
@@ -967,7 +1589,15 @@
           "type": "contraction",
           "note": "口语中 weißt 与 du 融合缩略，常弱读为 weiß-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Woher",
+          "weißt"
+        ],
+        "contour": "↘",
+        "note": "疑问副词与动词重读，代词轻读压缩；特殊疑问句末降调"
+      }
     },
     {
       "id": "c67",
@@ -989,7 +1619,15 @@
           "type": "linking",
           "note": "词尾 -t 与 eine 跨词连读，听感接近 is-teine。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lange",
+          "Geschichte"
+        ],
+        "contour": "↘",
+        "note": "形容词与名词重读，指示代词系词与冠词轻读；句末降调"
+      }
     },
     {
       "id": "c68",
@@ -1011,7 +1649,17 @@
           "type": "linking",
           "note": "固定短语三词连读，前词尾辅音分别自然带出后词首元音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Okay",
+          "ganze",
+          "Geschichte",
+          "hören"
+        ],
+        "contour": "↘",
+        "note": "形容词名词与句末动词重读，情态词介词轻读；句末降调"
+      }
     },
     {
       "id": "c69",
@@ -1033,7 +1681,16 @@
           "type": "contraction",
           "note": "介词 in 与定冠词 das 的标准口语缩略融合形式。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Pass",
+          "Restaurant",
+          "koche"
+        ],
+        "contour": "↗",
+        "note": "祈使动词地点与动作重读，功能词轻读；句子未完语调微扬"
+      }
     },
     {
       "id": "c70",
@@ -1048,8 +1705,23 @@
           "spoken": "es-sn̩-erzählen [ˈɛsn̩‿ɛɐ̯ˈtsɛːlən]",
           "type": "linking",
           "note": "Essen 成音节 n 后弱化喉塞音，平滑过渡到 erzählen。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Essen",
+          "erzählen",
+          "alles"
+        ],
+        "contour": "↘",
+        "note": "名词动词与不定代词重读，介词冠词代词轻读；句末降调"
+      }
     },
     {
       "id": "c71",
@@ -1057,7 +1729,15 @@
       "startTime": 226.6,
       "endTime": 228.4,
       "german": "– Ja. Okay.",
-      "chinese": "– 好。行吧。"
+      "chinese": "– 好。行吧。",
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "Okay"
+        ],
+        "contour": "↘",
+        "note": "简短双重应答依次清晰重读，语气肯定干脆并降调收尾"
+      }
     },
     {
       "id": "c72",
@@ -1065,7 +1745,14 @@
       "startTime": 228.52,
       "endTime": 228.88,
       "german": "– Okay.",
-      "chinese": "– 好。"
+      "chinese": "– 好。",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↘",
+        "note": "单字确认应答重音在第二音节，平稳降调结束对话"
+      }
     }
   ]
 }

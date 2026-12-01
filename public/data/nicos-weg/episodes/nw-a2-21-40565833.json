@@ -19,7 +19,16 @@
           "type": "elision",
           "note": "词尾 t 在 z 后及辅音前极易脱落，口语常读作 jetz，避免过度爆破。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "steht",
+          "draußen"
+        ],
+        "contour": "↘",
+        "note": "特殊疑问句，小品词denn、jetzt、noch轻读，实词重读降调。"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +36,14 @@
       "startTime": 10.4,
       "endTime": 11.6,
       "german": "– Die Möbel.",
-      "chinese": "– 家具。"
+      "chinese": "– 家具。",
+      "rhythm": {
+        "stressed": [
+          "Möbel"
+        ],
+        "contour": "↘",
+        "note": "简短回答，冠词Die轻读，核心名词重读降调。"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +51,15 @@
       "startTime": 11.84,
       "endTime": 12.92,
       "german": "– Du hast Möbel?",
-      "chinese": "– 你有家具？"
+      "chinese": "– 你有家具？",
+      "rhythm": {
+        "stressed": [
+          "hast",
+          "Möbel"
+        ],
+        "contour": "↗",
+        "note": "惊讶确认问句，代词Du轻读，动词与名词重读并升调。"
+      }
     },
     {
       "id": "c4",
@@ -57,7 +81,16 @@
           "type": "linking",
           "note": "und 尾音 d 弱化，常直接用鼻音 n 与后面的 eine 顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schrank",
+          "Bett",
+          "Matratze"
+        ],
+        "contour": "↘",
+        "note": "列举陈述，三项家具名词重读，冠词连词轻读，末项降调。"
+      }
     },
     {
       "id": "c5",
@@ -73,7 +106,15 @@
           "type": "contraction",
           "note": "aus dem 在口语中缩略为 ausm，鼻音 m 直接成音节附着在 aus 后。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Alles",
+          "Secondhandladen"
+        ],
+        "contour": "↘",
+        "note": "补充说明来源，介词缩略ausm轻读，核心实词重读降调。"
+      }
     },
     {
       "id": "c6",
@@ -95,7 +136,17 @@
           "type": "assimilation",
           "note": "两词常连缀成一个紧凑的节奏单位，中间不停顿，语流自然顺滑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Möbel",
+          "tragen",
+          "gleich",
+          "duschen"
+        ],
+        "contour": "↘",
+        "note": "先点题再陈述，小品词ja、noch、mal轻读，实词重读降调。"
+      }
     },
     {
       "id": "c7",
@@ -116,8 +167,23 @@
           "spoken": "ma-chn̩ das [maxn̩ das]",
           "type": "assimilation",
           "note": "machen 词尾 -en 弱化为成音节鼻音，顺滑过渡到后面的 das。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "machen",
+          "oder"
+        ],
+        "contour": "↗",
+        "note": "句末附加确认词oder，人名与动词重读，句尾上扬。"
+      }
     },
     {
       "id": "c8",
@@ -125,7 +191,14 @@
       "startTime": 25.96,
       "endTime": 26.88,
       "german": "– Ja!",
-      "chinese": "– 好啊！"
+      "chinese": "– 好啊！",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "简短肯定回应，单音节干脆重读，降调收尾。"
+      }
     },
     {
       "id": "c9",
@@ -133,7 +206,14 @@
       "startTime": 27.64,
       "endTime": 28.64,
       "german": "– Wirklich?",
-      "chinese": "– 真的吗？"
+      "chinese": "– 真的吗？",
+      "rhythm": {
+        "stressed": [
+          "Wirklich"
+        ],
+        "contour": "↗",
+        "note": "反问确认副词，带惊讶语气重读，句末明显升调。"
+      }
     },
     {
       "id": "c10",
@@ -149,7 +229,15 @@
           "type": "linking",
           "note": "unter 尾音弱化为央元音，与后词 einer 间喉塞音减弱并顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nur",
+          "Bedingung"
+        ],
+        "contour": "↘",
+        "note": "限定条件陈述，核心副词与名词重读，介词冠词轻读降调。"
+      }
     },
     {
       "id": "c11",
@@ -157,7 +245,14 @@
       "startTime": 30.16,
       "endTime": 31.32,
       "german": "– Aha!",
-      "chinese": "– 啊哈！"
+      "chinese": "– 啊哈！",
+      "rhythm": {
+        "stressed": [
+          "Aha"
+        ],
+        "contour": "↘",
+        "note": "恍然大悟感叹，重音落第二音节，降调收尾。"
+      }
     },
     {
       "id": "c12",
@@ -173,7 +268,16 @@
           "type": "elision",
           "note": "machst 在辅音 b 前词尾 -t 极易吞音脱落，听感接近 machs bei。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "machst",
+          "Fotoprojekt",
+          "mit"
+        ],
+        "contour": "↘",
+        "note": "陈述要求，动词、复合名词与可分前缀mit重读，降调收尾。"
+      }
     },
     {
       "id": "c13",
@@ -181,7 +285,15 @@
       "startTime": 34.56,
       "endTime": 35.8,
       "german": "– Welches Projekt?",
-      "chinese": "– 什么项目？"
+      "chinese": "– 什么项目？",
+      "rhythm": {
+        "stressed": [
+          "Welches",
+          "Projekt"
+        ],
+        "contour": "↘",
+        "note": "简短特殊疑问句，疑问词与名词重读，句末降调收尾。"
+      }
     },
     {
       "id": "c14",
@@ -203,7 +315,17 @@
           "type": "elision",
           "note": "口语中 gerne 尾音 -e 常轻读或趋近 gern，使表达更干脆利落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "deutsche",
+          "Redewendungen",
+          "Fotos",
+          "darstellen"
+        ],
+        "contour": "↘",
+        "note": "解释计划，核心名词动词重读，情态动词与小品词轻读降调。"
+      }
     },
     {
       "id": "c15",
@@ -211,7 +333,14 @@
       "startTime": 41.4,
       "endTime": 42.36,
       "german": "– Wow.",
-      "chinese": "– 哇。"
+      "chinese": "– 哇。",
+      "rhythm": {
+        "stressed": [
+          "Wow"
+        ],
+        "contour": "↘",
+        "note": "单音节惊叹词，干脆重读，降调收尾。"
+      }
     },
     {
       "id": "c16",
@@ -227,7 +356,17 @@
           "type": "linking",
           "note": "Warte 尾音弱化央元音与 ab 首元音连读，减少词间喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Warte",
+          "alles",
+          "wortwörtlich",
+          "umsetzen"
+        ],
+        "contour": "↘",
+        "note": "先祈使后说明，副词wortwörtlich与动词重读，功能词轻读降调。"
+      }
     },
     {
       "id": "c17",
@@ -249,7 +388,17 @@
           "type": "linking",
           "note": "dann 尾鼻音直接滑入 auch 的双元音，语气连贯自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "cool",
+          "Fotos",
+          "Sprachübungen",
+          "benutzen"
+        ],
+        "contour": "↗",
+        "note": "评价后接一般疑问句，实词重读，功能词轻读压缩，句末升调。"
+      }
     },
     {
       "id": "c18",
@@ -265,7 +414,15 @@
           "type": "contraction",
           "note": "bist du 在快语速中常发生爆破音合并与元音弱化，听感接近 biste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Klar",
+          "dabei"
+        ],
+        "contour": "↗",
+        "note": "肯定后接一般疑问，Klar与核心副词dabei重读，句末升调。"
+      }
     },
     {
       "id": "c19",
@@ -286,8 +443,24 @@
           "spoken": "freu mich [fʁɔɪ̯ mɪç]",
           "type": "contraction",
           "note": "动词省略词尾 -e 缩略为 freu’，使反身句式节奏更紧凑轻快。"
+        },
+        {
+          "phrase": "eigentlich",
+          "spoken": "ei(g)n-tlich [ˈaɪ̯ɡn̩tlɪç]",
+          "type": "elision",
+          "note": "多音节词内部在快语速中常弱化中间音节并轻读 -t-，整体紧凑带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Moment",
+          "Freizeit",
+          "geht",
+          "freu’"
+        ],
+        "contour": "↘",
+        "note": "爽快答应，时间名词与核心动词重读，小品词与代词轻读降调。"
+      }
     },
     {
       "id": "c20",
@@ -295,7 +468,14 @@
       "startTime": 54.56,
       "endTime": 55.36,
       "german": "– Super.",
-      "chinese": "– 太棒了。"
+      "chinese": "– 太棒了。",
+      "rhythm": {
+        "stressed": [
+          "Super"
+        ],
+        "contour": "↘",
+        "note": "简短积极评价，首音节重读，平稳降调收尾。"
+      }
     },
     {
       "id": "c21",
@@ -317,7 +497,16 @@
           "type": "assimilation",
           "note": "两词连缀紧读，schon 尾鼻音顺滑过渡到 mal，常弱读一带而过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "überlegen",
+          "Redewendungen",
+          "wichtig"
+        ],
+        "contour": "↗",
+        "note": "句末连词und未完，小品词ja、schon、mal轻读，实词重读微升。"
+      }
     },
     {
       "id": "c22",
@@ -333,7 +522,16 @@
           "type": "assimilation",
           "note": "und 尾音 d 与 dich 首音 d 发生同音合并，只保留一次轻柔爆破。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "besonders",
+          "interessant",
+          "entscheiden"
+        ],
+        "contour": "↘",
+        "note": "补全上句从句并收束，核心形容词与不定式重读，句末降调。"
+      }
     },
     {
       "id": "c23",
@@ -354,8 +552,22 @@
           "spoken": "noch-mal [nɔxmaːl]",
           "type": "assimilation",
           "note": "副词组合连读成一个整体，中间无停顿，声调平顺自然。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "unterhalten",
+          "morgen"
+        ],
+        "contour": "↘",
+        "note": "约定后续，动词与时间副词重读，noch mal轻读压缩并降调。"
+      }
     },
     {
       "id": "c24",
@@ -363,7 +575,14 @@
       "startTime": 63.04,
       "endTime": 64.12,
       "german": "– Okay.",
-      "chinese": "– 好的。"
+      "chinese": "– 好的。",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↘",
+        "note": "简短确认应答，重音落第二音节，降调收尾。"
+      }
     },
     {
       "id": "c25",
@@ -371,7 +590,14 @@
       "startTime": 64.36,
       "endTime": 65.72,
       "german": "– Spitze!",
-      "chinese": "– 太赞了！"
+      "chinese": "– 太赞了！",
+      "rhythm": {
+        "stressed": [
+          "Spitze"
+        ],
+        "contour": "↘",
+        "note": "赞叹感叹词，首音节干脆重读，降调收尾。"
+      }
     },
     {
       "id": "c26",
@@ -387,7 +613,14 @@
           "type": "assimilation",
           "note": "und 尾音与 der 首音同部位合并为一个轻柔的 d 音，快速带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schrank"
+        ],
+        "contour": "↗",
+        "note": "话题追问片段，连词冠词轻读，名词重读且句末升调。"
+      }
     }
   ]
 }

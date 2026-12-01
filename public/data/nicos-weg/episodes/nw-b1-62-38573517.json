@@ -19,7 +19,15 @@
           "type": "elision",
           "note": "快语速中 ist 词尾 -t 常在辅音前脱落，读成 is das 更顺口。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "vollkommen",
+          "egal"
+        ],
+        "contour": "↗",
+        "note": "代词与小品词轻读压缩，重读强调表态词，句末未完保持微扬悬念。"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +43,17 @@
           "type": "assimilation",
           "note": "词尾 -en 在双唇音 b 后发生鼻音同化，常弱化读作 ha-bm 甚至 ham。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Freizeit",
+          "beschäftigen",
+          "Nachbarn",
+          "beschwert"
+        ],
+        "contour": "↘",
+        "note": "前句收束于名词与动词，后句转折重读主语与动词，功能词轻读降调。"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +61,14 @@
       "startTime": 12.68,
       "endTime": 14.68,
       "german": "– Wer hat sich beschwert?",
-      "chinese": "– 谁投诉了？"
+      "chinese": "– 谁投诉了？",
+      "rhythm": {
+        "stressed": [
+          "beschwert"
+        ],
+        "contour": "↘",
+        "note": "特殊疑问词带焦点，重音落在句末核心分词，助动词与代词轻读降调。"
+      }
     },
     {
       "id": "c4",
@@ -51,7 +76,15 @@
       "startTime": 15.12,
       "endTime": 16.64,
       "german": "Etwa Herr Murz?",
-      "chinese": "该不会是穆尔茨先生吧？"
+      "chinese": "该不会是穆尔茨先生吧？",
+      "rhythm": {
+        "stressed": [
+          "Herr",
+          "Murz"
+        ],
+        "contour": "↗",
+        "note": "小品词轻读，焦点集中在人名上，一般疑问猜想句末明显上扬。"
+      }
     },
     {
       "id": "c5",
@@ -59,7 +92,14 @@
       "startTime": 16.72,
       "endTime": 18.28,
       "german": "Worüber denn?",
-      "chinese": "到底投诉什么呀？"
+      "chinese": "到底投诉什么呀？",
+      "rhythm": {
+        "stressed": [
+          "Worüber"
+        ],
+        "contour": "↘",
+        "note": "特殊疑问代副词重读突出追问焦点，小品词轻读紧随，句末降调。"
+      }
     },
     {
       "id": "c6",
@@ -75,7 +115,17 @@
           "type": "linking",
           "note": "名词尾音 -k 与 über 首元音弱化喉塞音后连读，读作 Ta-güber。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "ganzen",
+          "Tag",
+          "sehr",
+          "laut"
+        ],
+        "contour": "↗",
+        "note": "句首过渡词轻读，重读时间词与程度形容词，未完续接略微上扬。"
+      }
     },
     {
       "id": "c7",
@@ -91,7 +141,16 @@
           "type": "linking",
           "note": "动词 war 与不定冠词 ein 顺滑连读，减少元音前的喉塞顿挫。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "großes",
+          "Gedränge",
+          "Eingangstür"
+        ],
+        "contour": "↘",
+        "note": "连词、冠词与介词轻读带过，重读修饰语与两个核心名词，句末降调。"
+      }
     },
     {
       "id": "c8",
@@ -99,7 +158,15 @@
       "startTime": 25.92,
       "endTime": 27.28,
       "german": "– Ein großes Gedränge.",
-      "chinese": "– 挤了一大堆人？"
+      "chinese": "– 挤了一大堆人？",
+      "rhythm": {
+        "stressed": [
+          "großes",
+          "Gedränge"
+        ],
+        "contour": "↘",
+        "note": "反讽复述对方用词，冠词轻读，形容词与名词重读后平缓降调。"
+      }
     },
     {
       "id": "c9",
@@ -107,7 +174,30 @@
       "startTime": 27.32,
       "endTime": 30.28,
       "german": "– Ich gebe doch nur wieder, wovon mir berichtet wurde.",
-      "chinese": "– 我也只是转述别人跟我反映的情况。"
+      "chinese": "– 我也只是转述别人跟我反映的情况。",
+      "liaisons": [
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "gebe",
+          "wieder",
+          "berichtet"
+        ],
+        "contour": "↘",
+        "note": "小品词轻读压缩，主句重读动词及可分前缀，从句重读分词并降调。"
+      }
     },
     {
       "id": "c10",
@@ -115,7 +205,22 @@
       "startTime": 31.32,
       "endTime": 32.72,
       "german": "– Ja, natürlich.",
-      "chinese": "– 是啊，那当然。"
+      "chinese": "– 是啊，那当然。",
+      "liaisons": [
+        {
+          "phrase": "natürlich",
+          "spoken": "natü-lich [naˈtyːɐ̯lɪç]",
+          "type": "elision",
+          "note": "快语速中 r 常弱化为轻滑音或与 l 连缀，听感像少了一拍。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "natürlich"
+        ],
+        "contour": "↘",
+        "note": "应答词略顿，副词重读带微讽语气，句末降调干脆收尾。"
+      }
     },
     {
       "id": "c11",
@@ -123,7 +228,16 @@
       "startTime": 33.48,
       "endTime": 35.72,
       "german": "– Sie hätten mich einfach vorher anrufen können.",
-      "chinese": "– 您本来完全可以先给我打个电话的。"
+      "chinese": "– 您本来完全可以先给我打个电话的。",
+      "rhythm": {
+        "stressed": [
+          "vorher",
+          "anrufen",
+          "können"
+        ],
+        "contour": "↘",
+        "note": "代词、虚拟助动词与小品词轻读，时间副词与不定式动词重读降调。"
+      }
     },
     {
       "id": "c12",
@@ -139,7 +253,16 @@
           "type": "contraction",
           "note": "日常口语中 gibt es 常弱化连读，并常进一步缩略为单音节 gibt’s。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gibt",
+          "heutzutage",
+          "Handys"
+        ],
+        "contour": "↘",
+        "note": "特殊疑问反问句，重读动词、时间副词与末尾名词，句末降调收尾。"
+      }
     },
     {
       "id": "c13",
@@ -155,7 +278,17 @@
           "type": "assimilation",
           "note": "动词 haben 词尾发生鼻音同化，口语常弱读为 ha-bm 或 ham。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hauseingang",
+          "extra",
+          "frei",
+          "gelassen"
+        ],
+        "contour": "↘",
+        "note": "主语、助动词与冠词轻读，宾语名词、副词与动词词组重读降调。"
+      }
     },
     {
       "id": "c14",
@@ -171,7 +304,16 @@
           "type": "linking",
           "note": "副词尾音与 abgebaut 首元音顺滑连读，弱化词间喉塞停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ruhezeiten",
+          "alles",
+          "abgebaut"
+        ],
+        "contour": "↘",
+        "note": "介词冠词轻读连贯，时间名词、总括词与过去分词依次重读降调。"
+      }
     },
     {
       "id": "c15",
@@ -179,7 +321,14 @@
       "startTime": 45.44,
       "endTime": 46.96,
       "german": "– Sie meinen …?",
-      "chinese": "– 您的意思是……？"
+      "chinese": "– 您的意思是……？",
+      "rhythm": {
+        "stressed": [
+          "meinen"
+        ],
+        "contour": "↗",
+        "note": "代词轻读，重音落于动词，未完悬念式反问句末语调明显上扬。"
+      }
     },
     {
       "id": "c16",
@@ -187,7 +336,16 @@
       "startTime": 47.16,
       "endTime": 49.2,
       "german": "– Ich habe nichts falsch gemacht.",
-      "chinese": "– 我什么也没做错。"
+      "chinese": "– 我什么也没做错。",
+      "rhythm": {
+        "stressed": [
+          "nichts",
+          "falsch",
+          "gemacht"
+        ],
+        "contour": "↘",
+        "note": "主语和助动词轻读压缩，否定词、副词与句末分词重读并坚定降调。"
+      }
     },
     {
       "id": "c17",
@@ -195,7 +353,14 @@
       "startTime": 49.92,
       "endTime": 50.96,
       "german": "Ich meine,",
-      "chinese": "我是说，"
+      "chinese": "我是说，",
+      "rhythm": {
+        "stressed": [
+          "meine"
+        ],
+        "contour": "↗",
+        "note": "口语话语标记，代词轻读，动词重读后短暂停顿并微扬引出下文。"
+      }
     },
     {
       "id": "c18",
@@ -210,8 +375,22 @@
           "spoken": "hie-reigentlich [hiːɐ̯‿ˈaɪ̯ɡn̩tlɪç]",
           "type": "linking",
           "note": "hier 尾音 r 弱化后与 eigentlich 首元音自然过渡连读，减少顿挫。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "worüber",
+          "reden"
+        ],
+        "contour": "↘",
+        "note": "特殊疑问句重读疑问副词与核心动词，代词与小品词轻读，句末降调。"
+      }
     },
     {
       "id": "c19",
@@ -227,7 +406,16 @@
           "type": "assimilation",
           "note": "词尾 -en 鼻音同化为 m̩ 后，快速滑向尊称代词 Sie。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nichts",
+          "Besseres",
+          "tun"
+        ],
+        "contour": "↗",
+        "note": "句首助动词与代词轻读，重读否定词、形容词与动词，问句末尾上扬。"
+      }
     },
     {
       "id": "c20",
@@ -249,7 +437,17 @@
           "type": "elision",
           "note": "连词 und 词尾 -d 在辅音 s 前常脱落，读作 un Sie 更自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "engagieren",
+          "Flüchtlinge",
+          "interessiert",
+          "Lärm"
+        ],
+        "contour": "↗",
+        "note": "前后对比重读各自核心动词与名词，功能词轻读，反问末尾上扬。"
+      }
     },
     {
       "id": "c21",
@@ -257,7 +455,24 @@
       "startTime": 64.36,
       "endTime": 67.12,
       "german": "– Überlassen Sie das doch besser den Politikern.",
-      "chinese": "– 这种事您还是交给政客们去操心吧。"
+      "chinese": "– 这种事您还是交给政客们去操心吧。",
+      "liaisons": [
+        {
+          "phrase": "besser",
+          "spoken": "bessa [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Überlassen",
+          "besser",
+          "Politikern"
+        ],
+        "contour": "↘",
+        "note": "祈使动词、比较级副词与末尾名词重读，代词、小品词与冠词轻读。"
+      }
     },
     {
       "id": "c22",
@@ -265,7 +480,17 @@
       "startTime": 67.84,
       "endTime": 71.08,
       "german": "– Ich finde, dass Politiker viel zu wenig tun.",
-      "chinese": "– 我觉得政客们做得远远不够。"
+      "chinese": "– 我觉得政客们做得远远不够。",
+      "rhythm": {
+        "stressed": [
+          "finde",
+          "Politiker",
+          "wenig",
+          "tun"
+        ],
+        "contour": "↘",
+        "note": "主句重读态度动词，从句突出名词、程度副词与末尾动词，句末降调。"
+      }
     },
     {
       "id": "c23",
@@ -287,7 +512,17 @@
           "type": "linking",
           "note": "代词 wir 与 uns 在语流中弱化喉塞音并顺滑连读为 wi-runs。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "müssen",
+          "selbst",
+          "mehr",
+          "engagieren"
+        ],
+        "contour": "↘",
+        "note": "情态动词、强调副词与实义动词重读，代词与小品词轻读压缩降调。"
+      }
     },
     {
       "id": "c24",
@@ -303,7 +538,17 @@
           "type": "elision",
           "note": "nicht 词尾 -t 在辅音 d 前常弱化脱落，日常口语读作 nich direkt。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Warum",
+          "engagieren",
+          "direkt",
+          "Politik"
+        ],
+        "contour": "↘",
+        "note": "疑问词与核心动词、副词、名词重读，代词与介冠词轻读，句末降调。"
+      }
     },
     {
       "id": "c25",
@@ -318,8 +563,23 @@
           "spoken": "ma-chich [max‿ɪç]",
           "type": "linking",
           "note": "省略 mache 词尾 -e 后，尾音直接与代词 ich 紧密连读为 ma-chich。"
+        },
+        {
+          "phrase": "Vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vielleicht",
+          "mach",
+          "sogar"
+        ],
+        "contour": "↘",
+        "note": "副词与实义动词重读，代词与小品词快速轻读连带，句末降调收尾。"
+      }
     }
   ]
 }

@@ -19,7 +19,16 @@
           "type": "assimilation",
           "note": "Schönen 词尾 -en 弱化压缩成延长鼻音 schön’n，重心在 Tag。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wiedersehen",
+          "Schönen",
+          "Tag"
+        ],
+        "contour": "↘",
+        "note": "告别名词与形容词重读，介词与副词轻读，降调收尾。"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +44,15 @@
           "type": "linking",
           "note": "Ihnen 词尾鼻音 n 直接连读 auch，消除元音前的喉塞停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "auch",
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "回应副词与感谢词重读，人称代词轻读，句末降调收尾。"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +60,16 @@
       "startTime": 18.0,
       "endTime": 21.52,
       "german": "– Empfänger, IBAN, Verwendungszweck war …",
-      "chinese": "– 收款人、国际银行账号、转账附言是……"
+      "chinese": "– 收款人、国际银行账号、转账附言是……",
+      "rhythm": {
+        "stressed": [
+          "Empfänger",
+          "IBAN",
+          "Verwendungszweck"
+        ],
+        "contour": "↗",
+        "note": "列举核心名词依次重读，系动词轻读，句末悬停上扬。"
+      }
     },
     {
       "id": "c4",
@@ -65,7 +91,17 @@
           "type": "elision",
           "note": "und 在辅音前常省去 d 弱读为 un，fertig 词尾读作轻擦音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "TAN",
+          "eingeben",
+          "absenden",
+          "fertig"
+        ],
+        "contour": "↘",
+        "note": "名词、动作不定式与结尾形容词重读，连词轻读降调收尾。"
+      }
     },
     {
       "id": "c5",
@@ -81,7 +117,14 @@
           "type": "assimilation",
           "note": "und 的 d 与 die 的 d 同化合并为一次塞音，略去重复停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nächste"
+        ],
+        "contour": "↗",
+        "note": "序数形容词重读，连词与定冠词轻读，句末悬念上扬。"
+      }
     },
     {
       "id": "c6",
@@ -89,7 +132,15 @@
       "startTime": 30.64,
       "endTime": 31.8,
       "german": "– Hi, Yara.",
-      "chinese": "– 嗨，雅拉。"
+      "chinese": "– 嗨，雅拉。",
+      "rhythm": {
+        "stressed": [
+          "Hi",
+          "Yara"
+        ],
+        "contour": "↘",
+        "note": "简短问候语与人名清晰重读，语气自然，句末降调收尾。"
+      }
     },
     {
       "id": "c7",
@@ -97,7 +148,15 @@
       "startTime": 31.88,
       "endTime": 33.52,
       "german": "– Hallo, Tarek.",
-      "chinese": "– 你好，塔里克。"
+      "chinese": "– 你好，塔里克。",
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Tarek"
+        ],
+        "contour": "↘",
+        "note": "问候语与人名依次重读，语气亲切平稳，句末降调收尾。"
+      }
     },
     {
       "id": "c8",
@@ -113,7 +172,15 @@
           "type": "contraction",
           "note": "动词 hast 与 du 在日常口语中紧缩为 haste，省去生硬的 d。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "viel",
+          "tun"
+        ],
+        "contour": "↗",
+        "note": "不定代词与动词重读，助动词与人称代词轻读，句末上扬。"
+      }
     },
     {
       "id": "c9",
@@ -126,7 +193,7 @@
         {
           "phrase": "nicht hier",
           "spoken": "nich-hia [nɪç hiːɐ̯]",
-          "type": "elision",
+          "type": "reduction",
           "note": "nicht 词尾 t 常弱化脱落为 nich，hier 尾音 r 央化带过。"
         },
         {
@@ -135,7 +202,17 @@
           "type": "elision",
           "note": "und 在辅音 m 前常吞去 d 音，弱读为 un 与后词紧凑衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lange",
+          "hier",
+          "viel",
+          "erledigen"
+        ],
+        "contour": "↘",
+        "note": "时间副词与句尾实义动词重读，代词助动词连读轻化降调。"
+      }
     },
     {
       "id": "c10",
@@ -157,7 +234,17 @@
           "type": "assimilation",
           "note": "aufgeben 词尾 -en 受 b 同化为闭唇鼻音 bm̩，口语不念出 e。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Rechnungen",
+          "bezahlen",
+          "beantworten",
+          "aufgeben"
+        ],
+        "contour": "↗",
+        "note": "并列短语中宾语与动词重读，列举未完，句末语调微扬。"
+      }
     },
     {
       "id": "c11",
@@ -165,7 +252,14 @@
       "startTime": 45.32,
       "endTime": 46.4,
       "german": "– Okay.",
-      "chinese": "– 好的。"
+      "chinese": "– 好的。",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↘",
+        "note": "单字回应重读第一音节后轻微滑落，简洁降调收尾。"
+      }
     },
     {
       "id": "c12",
@@ -178,10 +272,18 @@
         {
           "phrase": "mit der",
           "spoken": "mit-dea [mɪt deːɐ̯]",
-          "type": "assimilation",
+          "type": "reduction",
           "note": "mit 与 der 齿龈音同化合并，der 词尾 r 央化为弱读的 a。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sache",
+          "Miete"
+        ],
+        "contour": "↗",
+        "note": "核心名词重读，冠词与介词轻读连带，话题未完微扬。"
+      }
     },
     {
       "id": "c13",
@@ -197,7 +299,15 @@
           "type": "linking",
           "note": "dass 尾音 s 连读 ihr，两个代词顺滑衔接成一体，ihr 轻读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "gekümmert"
+        ],
+        "contour": "↘",
+        "note": "感谢词与过去分词重读，从句连词与代词轻读降调收尾。"
+      }
     },
     {
       "id": "c14",
@@ -219,7 +329,17 @@
           "type": "linking",
           "note": "zu 与 überweisen 间不加明显停顿，词尾 -en 弱化为鼻音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "total",
+          "vergessen",
+          "Miete",
+          "überweisen"
+        ],
+        "contour": "↘",
+        "note": "程度副词、核心动词与名词重读，助动词与冠词轻读降调。"
+      }
     },
     {
       "id": "c15",
@@ -227,7 +347,14 @@
       "startTime": 57.16,
       "endTime": 58.92,
       "german": "– Kein Problem.",
-      "chinese": "– 没关系，小事一桩。"
+      "chinese": "– 没关系，小事一桩。",
+      "rhythm": {
+        "stressed": [
+          "Problem"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读，否定冠词轻读附着，语气宽慰降调收尾。"
+      }
     },
     {
       "id": "c16",
@@ -243,7 +370,15 @@
           "type": "elision",
           "note": "语气词 mal 在口语中常弱读且省去词尾 l，连读成 schau-ma。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schau",
+          "Tarek"
+        ],
+        "contour": "↘",
+        "note": "祈使动词与呼语人名重读，小品词mal轻读，降调收尾。"
+      }
     },
     {
       "id": "c17",
@@ -265,7 +400,16 @@
           "type": "linking",
           "note": "ein 尾音 n 跨越词界连读 eigenes，去掉元音前的喉塞停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "eigenes",
+          "Konto"
+        ],
+        "contour": "↘",
+        "note": "主语人名与句末新信息重读，助动词与冠词轻读降调。"
+      }
     },
     {
       "id": "c18",
@@ -273,7 +417,14 @@
       "startTime": 64.88,
       "endTime": 65.96,
       "german": "– Oh!",
-      "chinese": "– 哦！"
+      "chinese": "– 哦！",
+      "rhythm": {
+        "stressed": [
+          "Oh"
+        ],
+        "contour": "↘",
+        "note": "单音节感叹词重读发声，表达惊讶，语调自然下降。"
+      }
     }
   ]
 }

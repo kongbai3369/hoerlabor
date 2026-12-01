@@ -19,7 +19,15 @@
           "type": "linking",
           "note": "auf 词尾 f 与 eine 词首双元音跨词连读，语流不断开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Stelle",
+          "bewerben"
+        ],
+        "contour": "↘",
+        "note": "核心名词与不定式重读，代词、情态词与介冠轻读；句末降调"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +43,14 @@
           "type": "linking",
           "note": "Das 词尾 s 与 ist 跨词连读成 da-sist，节奏轻快。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "richtig"
+        ],
+        "contour": "↘",
+        "note": "表语形容词重读，指示代词与系动词快速轻读；句末降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +58,14 @@
       "startTime": 12.04,
       "endTime": 13.0,
       "german": "– Wo?",
-      "chinese": "– 在哪里？"
+      "chinese": "– 在哪里？",
+      "rhythm": {
+        "stressed": [
+          "Wo"
+        ],
+        "contour": "↘",
+        "note": "单音节疑问副词重读，简短直接追问地点；特殊疑问降调收尾"
+      }
     },
     {
       "id": "c4",
@@ -59,7 +81,14 @@
           "type": "linking",
           "note": "In 词尾 n 与 einem 词首双元音连读成 i-nei-nem。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fast-Food-Restaurant"
+        ],
+        "contour": "↘",
+        "note": "介冠词轻读压缩，重音落复合名词重音节；陈述作答降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -67,7 +96,14 @@
       "startTime": 15.44,
       "endTime": 16.48,
       "german": "– Okay.",
-      "chinese": "– 好的。"
+      "chinese": "– 好的。",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↘",
+        "note": "双音节应答词重音落第二音节，语气平静；句末降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -83,7 +119,16 @@
           "type": "linking",
           "note": "ist 词尾 t 与 eigentlich 词首双元音跨词连读，衔接紧密。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Papa",
+          "eigentlich",
+          "Arzt"
+        ],
+        "contour": "↗",
+        "note": "主语与职业名词重读，系动词轻读带出转折；句末微扬待续"
+      }
     },
     {
       "id": "c7",
@@ -98,8 +143,23 @@
           "spoken": "no-chei-ne [nɔx‿aɪ̯nə]",
           "type": "linking",
           "note": "noch 词尾软腭擦音 [x] 直接滑入 eine 词首元音，连成 no-cheine。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "noch",
+          "Sprachprüfung",
+          "bestehen"
+        ],
+        "contour": "↗",
+        "note": "复合名词与动词重读，代词、情态词与冠词轻读；句末微扬待续"
+      }
     },
     {
       "id": "c8",
@@ -115,7 +175,16 @@
           "type": "linking",
           "note": "damit 词尾 t 与弱读代词 er 跨词连读成 da-mi-ter。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Deutschland",
+          "arbeiten",
+          "darf"
+        ],
+        "contour": "↘",
+        "note": "地名与从句动词重读，连词、代词与介词轻读；句末降调收尾"
+      }
     },
     {
       "id": "c9",
@@ -123,7 +192,14 @@
       "startTime": 21.88,
       "endTime": 23.0,
       "german": "– Selma …",
-      "chinese": "– 塞尔玛……"
+      "chinese": "– 塞尔玛……",
+      "rhythm": {
+        "stressed": [
+          "Selma"
+        ],
+        "contour": "↘",
+        "note": "人名重音落首音节，略作停顿表提醒劝阻；语气低沉平稳收尾"
+      }
     },
     {
       "id": "c10",
@@ -131,7 +207,22 @@
       "startTime": 23.08,
       "endTime": 24.16,
       "german": "– Was denn?",
-      "chinese": "– 怎么了嘛？"
+      "chinese": "– 怎么了嘛？",
+      "liaisons": [
+        {
+          "phrase": "Was denn",
+          "spoken": "was’n [vasn̩]",
+          "type": "contraction",
+          "note": "口语中 denn 常缩略为 ’n 并紧接在 was 后，读作紧凑的 was’n。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was"
+        ],
+        "contour": "↘",
+        "note": "疑问代词重读，语气小品词denn轻滑紧随；特殊疑问降调"
+      }
     },
     {
       "id": "c11",
@@ -147,7 +238,16 @@
           "type": "linking",
           "note": "niemanden 词尾 -en 弱化成鼻音 [n̩] 后顺滑连向 etwas。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "geht",
+          "niemanden",
+          "an"
+        ],
+        "contour": "↘",
+        "note": "可分动词、否定代词与前缀重读，指示代词轻读；句末降调"
+      }
     },
     {
       "id": "c12",
@@ -162,8 +262,23 @@
           "spoken": "hel-fm̩ [ˈhɛlfm̩]",
           "type": "assimilation",
           "note": "helfen 词尾 -en 在唇齿音 f 后弱化同化，收尾轻促。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lisa",
+          "helfen",
+          "Papa"
+        ],
+        "contour": "↘",
+        "note": "主语、动词与呼语重读，情态词与人称代词轻读；句末降调"
+      }
     },
     {
       "id": "c13",
@@ -179,7 +294,16 @@
           "type": "assimilation",
           "note": "müssen 词尾 -en 弱化为成音节鼻音 [n̩]，读作 müs-sn̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zuerst",
+          "dort",
+          "anrufen"
+        ],
+        "contour": "↗",
+        "note": "序数副词、地点词与可分动词重读，情态词轻读；句末微扬待续"
+      }
     },
     {
       "id": "c14",
@@ -201,7 +325,17 @@
           "type": "linking",
           "note": "noch 词尾 [x] 与 ein 连读成 no-chein，减弱元音前停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "danach",
+          "persönliches",
+          "Gespräch",
+          "Richtig"
+        ],
+        "contour": "↗",
+        "note": "时间副词与核心名词短语重读，连词与虚词轻读；句末升调确认"
+      }
     },
     {
       "id": "c15",
@@ -209,7 +343,15 @@
       "startTime": 35.8,
       "endTime": 37.16,
       "german": "– Ja, richtig.",
-      "chinese": "– 对，没错。"
+      "chinese": "– 对，没错。",
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "richtig"
+        ],
+        "contour": "↘",
+        "note": "肯定词与确认形容词先后重读，节奏干脆；句末降调收尾"
+      }
     },
     {
       "id": "c16",
@@ -225,7 +367,17 @@
           "type": "assimilation",
           "note": "würden 词尾 -en 弱化成鼻音 [n̩]，顺滑连向后面的 Sie。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zuerst",
+          "Anruf",
+          "Was",
+          "sagen"
+        ],
+        "contour": "↘",
+        "note": "前句步骤词重读，后句疑问词与动词重读；特殊疑问降调收尾"
+      }
     },
     {
       "id": "c17",
@@ -240,8 +392,24 @@
           "spoken": "gu-tn̩ Tag [ˈɡuːtn̩ taːk]",
           "type": "assimilation",
           "note": "Guten 词尾 -en 弱化成鼻音 [n̩]，与 Tag 的 t 同部位无缝衔接。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tag",
+          "spricht",
+          "Ibrahim",
+          "Al-Pascha"
+        ],
+        "contour": "↘",
+        "note": "问候名词、动词与全名重读，地点副词轻滑带过；句末降调"
+      }
     },
     {
       "id": "c18",
@@ -249,7 +417,14 @@
       "startTime": 48.24,
       "endTime": 49.12,
       "german": "– Mhm.",
-      "chinese": "– 嗯。"
+      "chinese": "– 嗯。",
+      "rhythm": {
+        "stressed": [
+          "Mhm"
+        ],
+        "contour": "↘",
+        "note": "鼻音应答词平缓发声，表示肯定并鼓励继续；语气平稳收尾"
+      }
     },
     {
       "id": "c19",
@@ -271,7 +446,17 @@
           "type": "linking",
           "note": "weil 词尾 l 与 ich 词首元音跨词连读成 wei-lich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "rufe",
+          "an",
+          "bewerben",
+          "möchte"
+        ],
+        "contour": "↘",
+        "note": "可分动词与从句核心动词重读，代词与介词轻读；句末降调"
+      }
     },
     {
       "id": "c20",
@@ -279,7 +464,15 @@
       "startTime": 56.52,
       "endTime": 58.64,
       "german": "– Auf welche Arbeitsstelle?",
-      "chinese": "– 您想应聘哪个职位？"
+      "chinese": "– 您想应聘哪个职位？",
+      "rhythm": {
+        "stressed": [
+          "welche",
+          "Arbeitsstelle"
+        ],
+        "contour": "↘",
+        "note": "介词轻读压缩，重音落疑问词与复合名词；特殊疑问降调收尾"
+      }
     },
     {
       "id": "c21",
@@ -287,7 +480,14 @@
       "startTime": 58.72,
       "endTime": 60.28,
       "german": "– Restaurant-Mitarbeiter.",
-      "chinese": "– 餐厅店员。"
+      "chinese": "– 餐厅店员。",
+      "rhythm": {
+        "stressed": [
+          "Restaurant-Mitarbeiter"
+        ],
+        "contour": "↘",
+        "note": "复合职业名词重读，注意前词重音与连字符节奏；句末降调"
+      }
     },
     {
       "id": "c22",
@@ -303,7 +503,16 @@
           "type": "linking",
           "note": "nach 词尾 [x] 与 einem 连读成 na-chei-nem，过渡顺畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fragen",
+          "Termin",
+          "Bewerbungsgespräch"
+        ],
+        "contour": "↘",
+        "note": "祈使动词与两个核心名词重读，代词与介冠轻读；句末降调"
+      }
     },
     {
       "id": "c23",
@@ -325,7 +534,17 @@
           "type": "assimilation",
           "note": "haben 词尾 -en 同化为双唇鼻音 [m̩]，自然衔接 kann。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wissen",
+          "Termin",
+          "Gespräch",
+          "haben"
+        ],
+        "contour": "↘",
+        "note": "实义动词与名词重读，人称代词、连词与介冠轻读；句末降调"
+      }
     },
     {
       "id": "c24",
@@ -340,8 +559,23 @@
           "spoken": "kön-nn̩ Sie [ˈkœnn̩ ziː]",
           "type": "assimilation",
           "note": "Können 词尾 -en 弱化成鼻音 [n̩]，顺滑带出后面的 Sie。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lieber",
+          "Können",
+          "sagen"
+        ],
+        "contour": "↗",
+        "note": "建议副词、情态词与动词重读，人称代词轻读；句末微扬待续"
+      }
     },
     {
       "id": "c25",
@@ -349,7 +583,16 @@
       "startTime": 75.24,
       "endTime": 78.72,
       "german": "wie ich einen Termin für ein Bewerbungsgespräch bekomme?",
-      "chinese": "怎么预约面试时间吗？"
+      "chinese": "怎么预约面试时间吗？",
+      "rhythm": {
+        "stressed": [
+          "Termin",
+          "Bewerbungsgespräch",
+          "bekomme"
+        ],
+        "contour": "↗",
+        "note": "名词与句末动词重读，连接词与介冠轻读压缩；礼貌问句升调"
+      }
     },
     {
       "id": "c26",
@@ -357,7 +600,15 @@
       "startTime": 78.76,
       "endTime": 80.52,
       "german": "Das klingt höflicher.",
-      "chinese": "这样听起来更有礼貌。"
+      "chinese": "这样听起来更有礼貌。",
+      "rhythm": {
+        "stressed": [
+          "klingt",
+          "höflicher"
+        ],
+        "contour": "↘",
+        "note": "系动词与比较级形容词重读，指示代词轻读带过；句末降调"
+      }
     },
     {
       "id": "c27",
@@ -373,7 +624,15 @@
           "type": "linking",
           "note": "Soll 词尾 l 与 ich 词首元音跨词连读成 sol-lich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Soll",
+          "Quali"
+        ],
+        "contour": "↗",
+        "note": "情态动词与未完名词片段重读，代词轻读；话语中断悬念升调"
+      }
     },
     {
       "id": "c28",
@@ -381,7 +640,15 @@
       "startTime": 85.6,
       "endTime": 87.6,
       "german": "– ... Qualifikationen sagen?",
-      "chinese": "– ……个人资质吗？"
+      "chinese": "– ……个人资质吗？",
+      "rhythm": {
+        "stressed": [
+          "Qualifikationen",
+          "sagen"
+        ],
+        "contour": "↗",
+        "note": "长名词与动词重读，接续上句保持疑问语气；句末升调询问"
+      }
     },
     {
       "id": "c29",
@@ -389,7 +656,16 @@
       "startTime": 87.64,
       "endTime": 89.48,
       "german": "Nur wenn man Sie danach fragt.",
-      "chinese": "只有对方问您的时候再说。"
+      "chinese": "只有对方问您的时候再说。",
+      "rhythm": {
+        "stressed": [
+          "Nur",
+          "danach",
+          "fragt"
+        ],
+        "contour": "↘",
+        "note": "限定词、副词与动词重读，从句连词与代词轻读；句末降调"
+      }
     },
     {
       "id": "c30",
@@ -411,7 +687,16 @@
           "type": "linking",
           "note": "das 词尾 s 与 ein 词首双元音跨词连读成 da-sein。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ansonsten",
+          "Thema",
+          "Bewerbungsgespräch"
+        ],
+        "contour": "↘",
+        "note": "句首副词与两个名词重读，系动词与介冠轻读压缩；句末降调"
+      }
     },
     {
       "id": "c31",
@@ -427,7 +712,15 @@
           "type": "assimilation",
           "note": "müssen 词尾 -en 弱化为成音节鼻音 [n̩]，连向 wir。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Dafür",
+          "vorbereiten"
+        ],
+        "contour": "↘",
+        "note": "代副词与句末动词重读，情态词、代词与小词轻读；句末降调"
+      }
     },
     {
       "id": "c32",
@@ -443,7 +736,17 @@
           "type": "contraction",
           "note": "Kennst 词尾 -st 与 du 融合同化，口语常读作 kennste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kennst",
+          "zufällig",
+          "Bewerbungsgespräche",
+          "ablaufen"
+        ],
+        "contour": "↗",
+        "note": "主句动词、副词与复合名词、动词重读，关系词轻读；句末升调"
+      }
     },
     {
       "id": "c33",
@@ -458,8 +761,23 @@
           "spoken": "kenn-ich [kɛn‿ɪç]",
           "type": "elision",
           "note": "kenne 词尾非重读 -e 在元音 ich 前常脱落并与之连读成 kennich。"
+        },
+        {
+          "phrase": "Vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vielleicht",
+          "kenne",
+          "Geschäftsführer"
+        ],
+        "contour": "↗",
+        "note": "副词、动词与职业名词重读，代词与冠词轻读压缩；句末微扬待续"
+      }
     },
     {
       "id": "c34",
@@ -467,7 +785,16 @@
       "startTime": 103.72,
       "endTime": 106.76,
       "german": "der häufig Bewerbungsgespräche führt.",
-      "chinese": "他经常主持求职面试。"
+      "chinese": "他经常主持求职面试。",
+      "rhythm": {
+        "stressed": [
+          "häufig",
+          "Bewerbungsgespräche",
+          "führt"
+        ],
+        "contour": "↘",
+        "note": "频度副词、复合名词与动词重读，关系代词轻读；句末降调"
+      }
     }
   ]
 }

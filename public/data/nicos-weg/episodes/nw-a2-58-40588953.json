@@ -25,7 +25,17 @@
           "type": "linking",
           "note": "kommt 尾音 t 直接滑向 aus 元音，听感近似 komm-taus。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Patrick’s",
+          "Irland",
+          "Halloween",
+          "USA"
+        ],
+        "contour": "↘",
+        "note": "节日名与国家名对比重读，介词冠词及代词轻读；句末降调"
+      }
     },
     {
       "id": "c2",
@@ -47,7 +57,16 @@
           "type": "contraction",
           "note": "不定冠词 ein 口语缩略为成音节鼻音 ’n，极轻读带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "deutsche",
+          "Volksfeste",
+          "feiern"
+        ],
+        "contour": "↘",
+        "note": "定语、复合名词与动词重读，小品词及缩写轻读；降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -55,7 +74,15 @@
       "startTime": 12.56,
       "endTime": 13.88,
       "german": "– Du meinst Karneval?",
-      "chinese": "– 你是指狂欢节吗？"
+      "chinese": "– 你是指狂欢节吗？",
+      "rhythm": {
+        "stressed": [
+          "meinst",
+          "Karneval"
+        ],
+        "contour": "↗",
+        "note": "动词与核心节日名词重读，主语代词轻读；确认问句末上扬"
+      }
     },
     {
       "id": "c4",
@@ -77,7 +104,17 @@
           "type": "assimilation",
           "note": "ein 词尾 n 受后续 g 影响，顺滑同化为后鼻音 ŋ。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kostüm",
+          "kommt",
+          "Getränk",
+          "umsonst"
+        ],
+        "contour": "↘",
+        "note": "核心名词、动词与副词重读，冠词介词关系词轻读；降调"
+      }
     },
     {
       "id": "c5",
@@ -93,7 +130,16 @@
           "type": "assimilation",
           "note": "könnten 词尾 -en 弱化为成音节鼻音，轻快带出后面的 wir。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Weinfest",
+          "Frühjahr",
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "两个名词与句末动词重读，代词情态动词与介词轻读；降调"
+      }
     },
     {
       "id": "c6",
@@ -109,7 +155,17 @@
           "type": "linking",
           "note": "Weine 词尾弱化元音与 aus 连读，保持句中语流不断开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Woche",
+          "Weine",
+          "Region",
+          "jung"
+        ],
+        "contour": "↘",
+        "note": "时间、核心名词与表语形容词重读，介词冠词轻读；降调"
+      }
     },
     {
       "id": "c7",
@@ -131,7 +187,16 @@
           "type": "linking",
           "note": "mit 尾音 t 与 einem 首元音连读，跳过喉塞音更顺畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wie",
+          "wär’s",
+          "Oktoberfest"
+        ],
+        "contour": "↘",
+        "note": "疑问词与复合名词重读，介词冠词及缩写轻读；问句降调"
+      }
     },
     {
       "id": "c8",
@@ -153,7 +218,15 @@
           "type": "linking",
           "note": "aber 词尾弱化为央元音，在 in 前常顺滑连缀。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kommst",
+          "Lederhosen"
+        ],
+        "contour": "↘",
+        "note": "核心动词与复合名词重读，小品词代词与介词轻读；降调"
+      }
     },
     {
       "id": "c9",
@@ -168,8 +241,24 @@
           "spoken": "n [n̩]",
           "type": "contraction",
           "note": "不定冠词 ein 口语缩略为 ’n，附在 dir 后轻快带过。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "ziehst",
+          "schickes",
+          "Dirndl",
+          "an"
+        ],
+        "contour": "↘",
+        "note": "动词框架与名词词组重读，代词与缩写冠词轻读；句末降调"
+      }
     },
     {
       "id": "c10",
@@ -191,7 +280,16 @@
           "type": "elision",
           "note": "ist 词尾 -t 在辅音 d 前常脱落弱读，使语速更顺滑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "eher",
+          "Kostüm",
+          "Halloween"
+        ],
+        "contour": "↗",
+        "note": "比较副词与名词重读，小品词与介词轻读；省略号留白微扬"
+      }
     },
     {
       "id": "c11",
@@ -199,7 +297,14 @@
       "startTime": 32.76,
       "endTime": 33.88,
       "german": "– Ja.",
-      "chinese": "– 是啊。"
+      "chinese": "– 是啊。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单个肯定词干脆重读，语气自然平稳；陈述收尾语调降落"
+      }
     },
     {
       "id": "c12",
@@ -221,7 +326,15 @@
           "type": "linking",
           "note": "ist 尾音与 erst 元音顺滑连读，注意重音落在 erst 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "beiden",
+          "Hübschen"
+        ],
+        "contour": "↘",
+        "note": "数量词与名词化形容词重读，小品词与介代词轻读；降调"
+      }
     },
     {
       "id": "c13",
@@ -229,7 +342,14 @@
       "startTime": 39.56,
       "endTime": 40.0,
       "german": "– Danke.",
-      "chinese": "– 谢谢。"
+      "chinese": "– 谢谢。",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "核心致谢词首音节清晰重读，尾音轻落；句末降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -237,7 +357,17 @@
       "startTime": 40.04,
       "endTime": 42.72,
       "german": "– Und ... Sarah, Yara, Lisa, kommt rüber!",
-      "chinese": "– 还有……莎拉、雅拉、丽莎，快过来！"
+      "chinese": "– 还有……莎拉、雅拉、丽莎，快过来！",
+      "rhythm": {
+        "stressed": [
+          "Sarah",
+          "Yara",
+          "Lisa",
+          "rüber"
+        ],
+        "contour": "↘",
+        "note": "人名依次清晰呼唤，指令副词重读；祈使感叹句降调收尾"
+      }
     },
     {
       "id": "c15",
@@ -245,7 +375,14 @@
       "startTime": 44.36,
       "endTime": 46.08,
       "german": "Nico! Nico!",
-      "chinese": "尼科！尼科！"
+      "chinese": "尼科！尼科！",
+      "rhythm": {
+        "stressed": [
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "人名连续两次清晰重读呼唤，首音节饱满；句末降调收尾"
+      }
     },
     {
       "id": "c16",
@@ -253,7 +390,17 @@
       "startTime": 49.2,
       "endTime": 51.64,
       "german": "Zehn Jahre „Das Marek“. Zum Wohl!",
-      "chinese": "庆祝“Das Marek”十周年！干杯！"
+      "chinese": "庆祝“Das Marek”十周年！干杯！",
+      "rhythm": {
+        "stressed": [
+          "Zehn",
+          "Jahre",
+          "Marek",
+          "Wohl"
+        ],
+        "contour": "↘",
+        "note": "周年数词、店名与祝酒词重读，冠词介词轻读；感叹降调"
+      }
     },
     {
       "id": "c17",
@@ -261,7 +408,15 @@
       "startTime": 51.72,
       "endTime": 53.24,
       "german": "– Prost. Zum Wohl!",
-      "chinese": "– 干杯！敬大家！"
+      "chinese": "– 干杯！敬大家！",
+      "rhythm": {
+        "stressed": [
+          "Prost",
+          "Wohl"
+        ],
+        "contour": "↘",
+        "note": "两句祝酒核心词依次有力重读，介词轻读；感叹降调收尾"
+      }
     },
     {
       "id": "c18",
@@ -269,7 +424,22 @@
       "startTime": 53.48,
       "endTime": 54.28,
       "german": "– Was denn?",
-      "chinese": "– 怎么了？"
+      "chinese": "– 怎么了？",
+      "liaisons": [
+        {
+          "phrase": "Was denn",
+          "spoken": "was’n [vasn̩]",
+          "type": "contraction",
+          "note": "口语中 denn 常缩略为 ’n 并紧接在 was 后，读作紧凑的 was’n。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was"
+        ],
+        "contour": "↘",
+        "note": "疑问词清晰重读，语气小品词轻读弱化；短问句干脆降调"
+      }
     },
     {
       "id": "c19",
@@ -285,7 +455,15 @@
           "type": "contraction",
           "note": "口语中 bist du 常紧密融合为 bis-tu 或弱读作 bis-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bist",
+          "wahnsinnig"
+        ],
+        "contour": "↗",
+        "note": "句首动词与形容词重读，代词轻读压缩；一般疑问句末上扬"
+      }
     },
     {
       "id": "c20",
@@ -307,7 +485,15 @@
           "type": "contraction",
           "note": "动词词尾 -st 与 du 融合成 spinn-stu，反问语气更强。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sag",
+          "spinnst"
+        ],
+        "contour": "↗",
+        "note": "两个动词重读，小品词与人称代词轻读；一般疑问句末上扬"
+      }
     },
     {
       "id": "c21",
@@ -329,7 +515,17 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化脱落，鼻音与 k 同化为成音节鼻音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schwanger",
+          "darfst",
+          "nichts",
+          "trinken"
+        ],
+        "contour": "↘",
+        "note": "表语、情态与否定动词短语重读，代词轻读；感叹降调收尾"
+      }
     }
   ]
 }

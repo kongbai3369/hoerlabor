@@ -11,7 +11,16 @@
       "startTime": 16.8,
       "endTime": 19.0,
       "german": "– Also, das gibt maximal die Note Vier.",
-      "chinese": "– 嗯，这最多只能得四分。"
+      "chinese": "– 嗯，这最多只能得四分。",
+      "rhythm": {
+        "stressed": [
+          "maximal",
+          "Note",
+          "Vier"
+        ],
+        "contour": "↘",
+        "note": "副词与评分名词重读，引词Also与das gibt轻读；降调"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +28,15 @@
       "startTime": 19.04,
       "endTime": 21.52,
       "german": "– Pff! Ich will dich mal sehen …",
-      "chinese": "– 切！我倒想看看你来做……"
+      "chinese": "– 切！我倒想看看你来做……",
+      "rhythm": {
+        "stressed": [
+          "will",
+          "sehen"
+        ],
+        "contour": "↗",
+        "note": "动词will与sehen重读，小品词mal及代词轻读；未完升调"
+      }
     },
     {
       "id": "c3",
@@ -27,7 +44,14 @@
       "startTime": 23.24,
       "endTime": 25.04,
       "german": "– Kein Problem.",
-      "chinese": "– 没问题。"
+      "chinese": "– 没问题。",
+      "rhythm": {
+        "stressed": [
+          "Problem"
+        ],
+        "contour": "↘",
+        "note": "核心名词Problem重读，否定冠词Kein轻读压缩；降调"
+      }
     },
     {
       "id": "c4",
@@ -43,7 +67,15 @@
           "type": "linking",
           "note": "“Pass”尾音[s]与后词元音[aʊ̯]直接连读，喉塞音弱化，连成“pas-sauf”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Pass",
+          "auf"
+        ],
+        "contour": "↘",
+        "note": "祈使动词与重读可分前缀auf齐重，短促有力；句末降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -59,7 +91,14 @@
           "type": "elision",
           "note": "“und”在辅音“r”前常吞掉词尾“-d”，轻读作“un”，再顺滑带出“runter”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "runter"
+        ],
+        "contour": "↘",
+        "note": "方向副词runter重读突出，连词与Ja轻读带过；句末降调"
+      }
     },
     {
       "id": "c6",
@@ -75,7 +114,16 @@
           "type": "elision",
           "note": "日常快语速中“nicht”词尾“-t”常脱落，听感接近“nich”，再衔接“so”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "krieg",
+          "gut",
+          "hin"
+        ],
+        "contour": "↘",
+        "note": "副词gut与可分前缀hin重读，代词与助词轻读；句末降调"
+      }
     },
     {
       "id": "c7",
@@ -91,7 +139,17 @@
           "type": "elision",
           "note": "口语中“habe”省去词尾“-e”作“hab”，弱读时首音[h]也常弱化并与前词连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wahrscheinlich",
+          "lange",
+          "Sport",
+          "gemacht"
+        ],
+        "contour": "↘",
+        "note": "副词名词与实义分词重读，连词代词及助动词轻读；句末降调"
+      }
     },
     {
       "id": "c8",
@@ -99,7 +157,16 @@
       "startTime": 36.76,
       "endTime": 38.4,
       "german": "Sport war früher mein Lieblingsfach.",
-      "chinese": "体育以前是我最喜欢的科目。"
+      "chinese": "体育以前是我最喜欢的科目。",
+      "rhythm": {
+        "stressed": [
+          "Sport",
+          "früher",
+          "Lieblingsfach"
+        ],
+        "contour": "↘",
+        "note": "主语名词时间副词与表语重读，系词与物主代词轻读；降调"
+      }
     },
     {
       "id": "c9",
@@ -107,7 +174,14 @@
       "startTime": 38.44,
       "endTime": 38.96,
       "german": "– Ernsthaft?",
-      "chinese": "– 认真的吗？"
+      "chinese": "– 认真的吗？",
+      "rhythm": {
+        "stressed": [
+          "Ernsthaft"
+        ],
+        "contour": "↗",
+        "note": "单字形容词反问重读，表达惊讶确认；句末明显上扬升调"
+      }
     },
     {
       "id": "c10",
@@ -115,7 +189,15 @@
       "startTime": 39.0,
       "endTime": 40.08,
       "german": "– Mhm, deins nicht?",
-      "chinese": "– 嗯，你的不是吗？"
+      "chinese": "– 嗯，你的不是吗？",
+      "rhythm": {
+        "stressed": [
+          "deins",
+          "nicht"
+        ],
+        "contour": "↗",
+        "note": "对比物主词与否定词重读，语气词Mhm轻读；疑问句末升调"
+      }
     },
     {
       "id": "c11",
@@ -123,7 +205,14 @@
       "startTime": 40.12,
       "endTime": 41.08,
       "german": "– Ne!",
-      "chinese": "– 不是！"
+      "chinese": "– 不是！",
+      "rhythm": {
+        "stressed": [
+          "Ne"
+        ],
+        "contour": "↘",
+        "note": "口语否定词Ne单音节重读，干脆利落拒绝；句末降调收尾"
+      }
     },
     {
       "id": "c12",
@@ -139,7 +228,16 @@
           "type": "elision",
           "note": "“und”在辅音“G”前常脱落词尾“-d”而弱读为“un”，让句中节奏更流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lieblingsfächer",
+          "Deutsch",
+          "Geschichte"
+        ],
+        "contour": "↘",
+        "note": "学科名词与核心名词重读，物主代词系词连词轻读；句末降调"
+      }
     },
     {
       "id": "c13",
@@ -147,7 +245,14 @@
       "startTime": 44.44,
       "endTime": 45.72,
       "german": "– Oh Gott!",
-      "chinese": "– 天哪！"
+      "chinese": "– 天哪！",
+      "rhythm": {
+        "stressed": [
+          "Gott"
+        ],
+        "contour": "↘",
+        "note": "核心名词Gott重读感叹，叹词Oh轻促引入；句末降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -169,7 +274,16 @@
           "type": "elision",
           "note": "“nicht”在口语中常吞掉词尾“-t”，轻读为“nich”，注意不要漏听否定含义。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "mochte",
+          "überhaupt",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "动词与强调否定短语重读，指示代词与人称代词轻读；降调"
+      }
     },
     {
       "id": "c15",
@@ -184,8 +298,30 @@
           "spoken": "ge-ge-bm̩ [ɡəˈɡeːbm̩]",
           "type": "assimilation",
           "note": "“gegeben”词尾“-en”同化为双唇成音节鼻音[m̩]，快读时常听作“ge-ge-bm̩”。"
+        },
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wahrscheinlich",
+          "Lehrerin",
+          "schlechte",
+          "Noten"
+        ],
+        "contour": "↘",
+        "note": "副词名词与修饰语重读，连词代词及句末助动词轻读；降调"
+      }
     },
     {
       "id": "c16",
@@ -200,8 +336,24 @@
           "spoken": "ge-ge-bm̩ [ɡəˈɡeːbm̩]",
           "type": "assimilation",
           "note": "词尾“-en”受前面双唇音[b]同化，弱读成成音节鼻音[m̩]，收音短促自然。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wahrscheinlich",
+          "schlechte",
+          "Noten",
+          "gegeben"
+        ],
+        "contour": "↗",
+        "note": "副词定语名词与分词重读，助动词与代词轻读；未完微升调"
+      }
     },
     {
       "id": "c17",
@@ -209,7 +361,15 @@
       "startTime": 54.68,
       "endTime": 56.32,
       "german": "weil du schlecht warst.",
-      "chinese": "是因为你当时太差了。"
+      "chinese": "是因为你当时太差了。",
+      "rhythm": {
+        "stressed": [
+          "schlecht",
+          "warst"
+        ],
+        "contour": "↘",
+        "note": "核心形容词与系词重读，连词weil与代词du轻读；降调"
+      }
     },
     {
       "id": "c18",
@@ -217,7 +377,24 @@
       "startTime": 56.68,
       "endTime": 59.2,
       "german": "– Ich konnte Naturwissenschaften immer ziemlich gut:",
-      "chinese": "– 我以前理科一直学得挺好："
+      "chinese": "– 我以前理科一直学得挺好：",
+      "liaisons": [
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Naturwissenschaften",
+          "ziemlich",
+          "gut"
+        ],
+        "contour": "↗",
+        "note": "长名词与程度副词短语重读，代词情态动词轻读；冒号前微升调"
+      }
     },
     {
       "id": "c19",
@@ -225,7 +402,15 @@
       "startTime": 59.24,
       "endTime": 61.24,
       "german": "Physik, Bio,",
-      "chinese": "物理、生物、"
+      "chinese": "物理、生物、",
+      "rhythm": {
+        "stressed": [
+          "Physik",
+          "Bio"
+        ],
+        "contour": "↗",
+        "note": "并列学科名词逐一重读，中间短促停顿；列举未完句末升调"
+      }
     },
     {
       "id": "c20",
@@ -233,7 +418,14 @@
       "startTime": 61.28,
       "endTime": 62.96,
       "german": "Chemie …",
-      "chinese": "化学……"
+      "chinese": "化学……",
+      "rhythm": {
+        "stressed": [
+          "Chemie"
+        ],
+        "contour": "↗",
+        "note": "学科名词Chemie尾音节重读，保持列举悬念；句末微升调"
+      }
     },
     {
       "id": "c21",
@@ -241,7 +433,14 @@
       "startTime": 64.0,
       "endTime": 64.8,
       "german": "Mathe!",
-      "chinese": "数学！"
+      "chinese": "数学！",
+      "rhythm": {
+        "stressed": [
+          "Mathe"
+        ],
+        "contour": "↘",
+        "note": "列举收尾名词Mathe重读强调，语气干脆利落；降调收尾"
+      }
     },
     {
       "id": "c22",
@@ -257,7 +456,15 @@
           "type": "elision",
           "note": "“und”在辅音“G”前词尾“-d”脱落，轻读为“un”，避免重读成完整音节。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Deutsch",
+          "Geschichte"
+        ],
+        "contour": "↗",
+        "note": "对比学科名词重读，连词Aber与und轻读；话未说完微升调"
+      }
     },
     {
       "id": "c23",
@@ -265,7 +472,24 @@
       "startTime": 67.48,
       "endTime": 69.16,
       "german": "– Ich fand Mathe immer superätzend!",
-      "chinese": "– 我以前一直觉得数学超级讨厌！"
+      "chinese": "– 我以前一直觉得数学超级讨厌！",
+      "liaisons": [
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "fand",
+          "Mathe",
+          "superätzend"
+        ],
+        "contour": "↘",
+        "note": "动词名词与复合形容词重读，代词与immer轻读；降调"
+      }
     },
     {
       "id": "c24",
@@ -280,8 +504,22 @@
           "spoken": "ich find [ɪç fɪnt]",
           "type": "elision",
           "note": "口语中第一人称动词“finde”常省去词尾“-e”读作“find”，发音干脆利落。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "find",
+          "superätzend"
+        ],
+        "contour": "↘",
+        "note": "动词与核心形容词重读，代词das与hier轻读压缩；降调"
+      }
     },
     {
       "id": "c25",
@@ -289,7 +527,15 @@
       "startTime": 71.2,
       "endTime": 73.0,
       "german": "Entschuldige bitte!",
-      "chinese": "不好意思打扰一下！"
+      "chinese": "不好意思打扰一下！",
+      "rhythm": {
+        "stressed": [
+          "Entschuldige",
+          "bitte"
+        ],
+        "contour": "↘",
+        "note": "动词词干与礼貌词bitte重读，非重读前缀轻带；句末降调"
+      }
     },
     {
       "id": "c26",
@@ -305,7 +551,15 @@
           "type": "contraction",
           "note": "“geht es”在口语中高频缩略合并为单音节“geht’s”，[t]与[s]合读为[ts]。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Geht’s",
+          "leiser"
+        ],
+        "contour": "↗",
+        "note": "动词与比较级副词重读，auch与ein bisschen轻读；升调"
+      }
     },
     {
       "id": "c27",
@@ -321,7 +575,16 @@
           "type": "assimilation",
           "note": "“-ten”弱读为[t]加鼻音成音节[n̩]，省去中间央元音，跟读时舌尖抵住上齿龈直接成音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Menschen",
+          "wollen",
+          "arbeiten"
+        ],
+        "contour": "↘",
+        "note": "名词与核心动词重读，限定词Manche轻读连贯；句末降调"
+      }
     },
     {
       "id": "c28",
@@ -336,8 +599,23 @@
           "spoken": "nich [nɪç]",
           "type": "elision",
           "note": "口语快速否定中“nicht”常省去词尾“-t”读作“nich”，顺滑过渡到“besser”。"
+        },
+        {
+          "phrase": "besser",
+          "spoken": "bessa [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Laune",
+          "nicht",
+          "besser"
+        ],
+        "contour": "↗",
+        "note": "名词否定词与比较级重读，引导词连词与代词轻读；条件升调"
+      }
     },
     {
       "id": "c29",
@@ -353,7 +631,15 @@
           "type": "linking",
           "note": "“zieh”中的“h”不发音，长元音[iː]直接滑向代词“ich”的[ɪç]，连读作“zie-hich”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zieh",
+          "aus"
+        ],
+        "contour": "↘",
+        "note": "动词与可分前缀aus齐重，重复连接词与代词轻读；降调"
+      }
     }
   ]
 }

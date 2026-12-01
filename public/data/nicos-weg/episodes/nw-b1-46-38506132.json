@@ -19,7 +19,17 @@
           "type": "linking",
           "note": "nicht 尾音 t 与 euer 词首双元音顺滑连读，减弱喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "Leben",
+          "Plastik",
+          "verzichten"
+        ],
+        "contour": "↗",
+        "note": "否定词、名词与动词重读，代词、情态词与介词轻读；未完微升"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +37,15 @@
       "startTime": 12.04,
       "endTime": 13.76,
       "german": "sondern nur eine Woche.",
-      "chinese": "而只是坚持一周而已。"
+      "chinese": "而只是坚持一周而已。",
+      "rhythm": {
+        "stressed": [
+          "nur",
+          "Woche"
+        ],
+        "contour": "↘",
+        "note": "限定副词与名词Woche重读，连词sondern与冠词轻读；降调"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +53,14 @@
       "startTime": 13.8,
       "endTime": 15.24,
       "german": "Kommt schon!",
-      "chinese": "来吧，试试看！"
+      "chinese": "来吧，试试看！",
+      "rhythm": {
+        "stressed": [
+          "Kommt"
+        ],
+        "contour": "↘",
+        "note": "祈使动词主重读，小品词schon轻读弱化带过；句末降调收尾"
+      }
     },
     {
       "id": "c4",
@@ -51,7 +76,17 @@
           "type": "linking",
           "note": "ist 尾音 t 与 eine 连读，在快速陈述中也可弱化读作 i-seine。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Plastik",
+          "wahnsinnig",
+          "große",
+          "Umweltbelastung"
+        ],
+        "contour": "↘",
+        "note": "主语、程度修饰词与长复合名词重读，系动词冠词轻读；句末降调"
+      }
     },
     {
       "id": "c5",
@@ -67,7 +102,17 @@
           "type": "linking",
           "note": "动词词尾 t 与人称代词 ihr 直接连读，ihr 在句中轻读且喉塞音弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tonnen",
+          "Plastik",
+          "Meer",
+          "schwimmen"
+        ],
+        "contour": "↗",
+        "note": "数量、材质名词与句尾动词重读，代词连词与介词轻读；句末升调"
+      }
     },
     {
       "id": "c6",
@@ -75,7 +120,15 @@
       "startTime": 23.64,
       "endTime": 25.4,
       "german": "Die Fische werden krank davon.",
-      "chinese": "鱼类会因此生病。"
+      "chinese": "鱼类会因此生病。",
+      "rhythm": {
+        "stressed": [
+          "Fische",
+          "krank"
+        ],
+        "contour": "↘",
+        "note": "主语名词与状态形容词重读，冠词、助动词与副词轻读；句末降调"
+      }
     },
     {
       "id": "c7",
@@ -91,7 +144,15 @@
           "type": "linking",
           "note": "wir 弱化后的元音滑向 essen，同时 essen 词尾 -en 缩读为成音节 n̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "essen",
+          "Fische"
+        ],
+        "contour": "↗",
+        "note": "实义动词与宾语名词重读，主语代词与定冠词轻读；未完微升"
+      }
     },
     {
       "id": "c8",
@@ -107,7 +168,14 @@
           "type": "assimilation",
           "note": "werden 词尾 -en 弱化为成音节 n̩，与轻读的 wir 流畅连成一片。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "krank"
+        ],
+        "contour": "↘",
+        "note": "核心状态词主重读，句首连词、助动词与代词轻读；句末降调"
+      }
     },
     {
       "id": "c9",
@@ -123,7 +191,14 @@
           "type": "linking",
           "note": "das、ist、ein 三个短词连续跨词连读，语速快时常听成 da-si-sein。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kreislauf"
+        ],
+        "contour": "↘",
+        "note": "句尾复合名词重读，指示代词、系动词与不定冠词轻读；句末降调"
+      }
     },
     {
       "id": "c10",
@@ -131,7 +206,14 @@
       "startTime": 30.48,
       "endTime": 31.28,
       "german": "Also,",
-      "chinese": "那么，"
+      "chinese": "那么，",
+      "rhythm": {
+        "stressed": [
+          "Also"
+        ],
+        "contour": "↗",
+        "note": "过渡话语词拖音微停，为后续提问蓄势铺垫；语调微升衔接"
+      }
     },
     {
       "id": "c11",
@@ -147,7 +229,15 @@
           "type": "linking",
           "note": "macht 词尾 t 与代词 ihr 连读成 -tihr，问句语调上扬且不留停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "macht",
+          "mit"
+        ],
+        "contour": "↗",
+        "note": "可分动词两段前后重读，主语人称代词ihr轻读夹心；句末升调"
+      }
     },
     {
       "id": "c12",
@@ -163,7 +253,16 @@
           "type": "linking",
           "note": "Sie 与 auch 元音直接平滑过渡，弱化喉塞音，突出重音 auch。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "auch",
+          "Frau",
+          "Brunner"
+        ],
+        "contour": "↘",
+        "note": "副词auch与称呼姓氏重读，主语代词顺滑带入；感叹降调收尾"
+      }
     },
     {
       "id": "c13",
@@ -171,7 +270,22 @@
       "startTime": 34.96,
       "endTime": 36.68,
       "german": "– Natürlich!",
-      "chinese": "– 那当然！"
+      "chinese": "– 那当然！",
+      "liaisons": [
+        {
+          "phrase": "Natürlich",
+          "spoken": "natü-lich [naˈtyːɐ̯lɪç]",
+          "type": "elision",
+          "note": "快语速中 r 常弱化为轻滑音或与 l 连缀，听感像少了一拍。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Natürlich"
+        ],
+        "contour": "↘",
+        "note": "单字副词重音落在第二音节，语气爽快坚定；句末降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -193,7 +307,16 @@
           "type": "elision",
           "note": "动词 habe 省略词尾 -e，是德语日常口语第一人称现在时的标准缩略。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nina",
+          "Ernst",
+          "Hunger"
+        ],
+        "contour": "↘",
+        "note": "呼语与两个核心名词重读，系动词、代词与动词hab轻读；降调"
+      }
     },
     {
       "id": "c15",
@@ -201,7 +324,14 @@
       "startTime": 42.64,
       "endTime": 43.48,
       "german": "– Lisa,",
-      "chinese": "– 丽莎，"
+      "chinese": "– 丽莎，",
+      "rhythm": {
+        "stressed": [
+          "Lisa"
+        ],
+        "contour": "↗",
+        "note": "人名呼语首音节重读微停，引出后续提醒内容；句末微升衔接"
+      }
     },
     {
       "id": "c16",
@@ -217,7 +347,15 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节 n̩，贴合软腭擦音 ch 发出，不必读出完整 e。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Klasse",
+          "versprochen"
+        ],
+        "contour": "↗",
+        "note": "对象名词与过去分词重读，代词与助动词hast轻读；未完升调"
+      }
     },
     {
       "id": "c17",
@@ -233,7 +371,16 @@
           "type": "linking",
           "note": "Woche 尾元音 e 与 auf 首元音连贯过渡，弱化喉塞音使节奏紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Woche",
+          "Plastik",
+          "verzichten"
+        ],
+        "contour": "↘",
+        "note": "时间、宾语名词与动词重读，冠词、介词与zu轻读；句末降调"
+      }
     },
     {
       "id": "c18",
@@ -249,7 +396,16 @@
           "type": "elision",
           "note": "口语中 ist 词尾 -t 易在 k 前弱读省去，听感近似 is kein。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Umweltschutz",
+          "kein",
+          "Zuckerschlecken"
+        ],
+        "contour": "↘",
+        "note": "主语复合名词与否定名词重读，系动词ist轻读弱化；句末降调"
+      }
     },
     {
       "id": "c19",
@@ -265,7 +421,14 @@
           "type": "elision",
           "note": "快速对话中 hast 的尾音 t 常在 j 前弱化，轻巧滑入语气词 ja。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "recht"
+        ],
+        "contour": "↘",
+        "note": "核心词recht主重读，代词、助动词与小品词ja轻读；句末降调"
+      }
     },
     {
       "id": "c20",
@@ -273,7 +436,14 @@
       "startTime": 50.56,
       "endTime": 52.64,
       "german": "Gegenvorschläge?",
-      "chinese": "那有什么别的建议吗？"
+      "chinese": "那有什么别的建议吗？",
+      "rhythm": {
+        "stressed": [
+          "Gegenvorschläge"
+        ],
+        "contour": "↗",
+        "note": "单字复合名词重音在第一成分，短促提问邀约回应；句末升调"
+      }
     }
   ]
 }

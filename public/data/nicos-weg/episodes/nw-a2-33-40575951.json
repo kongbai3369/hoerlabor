@@ -11,7 +11,14 @@
       "startTime": 12.76,
       "endTime": 13.84,
       "german": "– Hallo! – Hallo!",
-      "chinese": "– 您好！ – 您好！"
+      "chinese": "– 您好！ – 您好！",
+      "rhythm": {
+        "stressed": [
+          "Hallo"
+        ],
+        "contour": "↘",
+        "note": "双人简短问候，核心感叹词清晰重读，语气明快降调收尾。"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +34,15 @@
           "type": "linking",
           "note": "词尾 f 与后词元音 i 顺滑连读，弱化喉塞音，跟读时一口气带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mantel",
+          "nehmen"
+        ],
+        "contour": "↗",
+        "note": "情态动词与代词轻读，核心宾语名词和句末动词重读并升调。"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +50,15 @@
       "startTime": 14.68,
       "endTime": 16.0,
       "german": "– Ja, gern.",
-      "chinese": "– 好的，麻烦您了。"
+      "chinese": "– 好的，麻烦您了。",
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "gern"
+        ],
+        "contour": "↘",
+        "note": "礼貌应答短句，肯定词与副词清晰重读，柔和降调收尾。"
+      }
     },
     {
       "id": "c4",
@@ -43,7 +66,16 @@
       "startTime": 20.76,
       "endTime": 21.68,
       "german": "– Schal auch? – Ja!",
-      "chinese": "– 围巾也一起吗？ – 好的！"
+      "chinese": "– 围巾也一起吗？ – 好的！",
+      "rhythm": {
+        "stressed": [
+          "Schal",
+          "auch",
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "名词与副词重读上扬发问，随后肯定应答重读干脆降调收尾。"
+      }
     },
     {
       "id": "c5",
@@ -51,7 +83,14 @@
       "startTime": 22.68,
       "endTime": 23.68,
       "german": "– Danke.",
-      "chinese": "– 谢谢。"
+      "chinese": "– 谢谢。",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "礼貌道谢单词，首音节重读、尾音弱化，自然降调收尾。"
+      }
     },
     {
       "id": "c6",
@@ -72,8 +111,24 @@
           "spoken": "a-mEnde [am‿ˈɛndə]",
           "type": "linking",
           "note": "介词 am 词尾 m 与 Ende 词首元音连读，减弱元音前喉塞音。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "verraten",
+          "Frau",
+          "bekommt",
+          "Prinzen"
+        ],
+        "contour": "↘",
+        "note": "小品词、介词与冠词轻读连贯，两分句主要实词重读降调。"
+      }
     },
     {
       "id": "c7",
@@ -95,7 +150,17 @@
           "type": "linking",
           "note": "动词词尾 t 与 etwas 词首元音连读，注意不要在中间刻意停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gedacht",
+          "Autor",
+          "fällt",
+          "Besseres"
+        ],
+        "contour": "↘",
+        "note": "连词、助动词与冠词轻读，核心动词、名词和形容词重读降调。"
+      }
     },
     {
       "id": "c8",
@@ -103,7 +168,15 @@
       "startTime": 41.8,
       "endTime": 43.32,
       "german": "– Leider nicht.",
-      "chinese": "– 可惜并没有。"
+      "chinese": "– 可惜并没有。",
+      "rhythm": {
+        "stressed": [
+          "Leider",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "省略主句的简短回答，副词与否定词先后重读，句末降调。"
+      }
     },
     {
       "id": "c9",
@@ -125,7 +198,14 @@
           "type": "linking",
           "note": "两个元音相连时喉塞音减弱，从 u 自然滑向长音 i。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "setzen"
+        ],
+        "contour": "↗",
+        "note": "情态动词、代词与介词均轻读，句末核心动词重读并升调。"
+      }
     },
     {
       "id": "c10",
@@ -141,7 +221,15 @@
           "type": "linking",
           "note": "voll 词尾 l 与 ist 词首元音连读，同时词尾 t 在句末常轻读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kneipe",
+          "voll"
+        ],
+        "contour": "↗",
+        "note": "连词、冠词与系动词轻读，名词与表语形容词重读，句末升调。"
+      }
     },
     {
       "id": "c11",
@@ -157,7 +245,17 @@
           "type": "elision",
           "note": "高频否定词 nicht 在辅音 g 前常吞掉词尾 t，读作 nich gern。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "esse",
+          "nicht",
+          "gern",
+          "allein"
+        ],
+        "contour": "↘",
+        "note": "主语代词轻读，动词与否定、程度副词依次重读，句末降调。"
+      }
     },
     {
       "id": "c12",
@@ -173,7 +271,15 @@
           "type": "linking",
           "note": "ist 词尾 t 与不定冠词 eine 词首连读，弱化喉塞音使语流连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gute",
+          "Mahlzeit"
+        ],
+        "contour": "↗",
+        "note": "冠词与系动词轻读，形容词与名词重读，逗号未完微升衔接。"
+      }
     },
     {
       "id": "c13",
@@ -201,7 +307,17 @@
           "type": "linking",
           "note": "词尾 ʃ 与 isst 词首元音紧接连读，注意区分 isst 与 ist。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "netten",
+          "Menschen",
+          "Tisch",
+          "isst"
+        ],
+        "contour": "↘",
+        "note": "关系代词、介词与冠词轻读，核心修饰语、名词和动词重读降调。"
+      }
     },
     {
       "id": "c14",
@@ -209,7 +325,14 @@
       "startTime": 59.04,
       "endTime": 60.0,
       "german": "– Bitte!",
-      "chinese": "– 请坐！"
+      "chinese": "– 请坐！",
+      "rhythm": {
+        "stressed": [
+          "Bitte"
+        ],
+        "contour": "↘",
+        "note": "礼貌应答单词，首音节清晰重读，尾音轻收并呈降调。"
+      }
     },
     {
       "id": "c15",
@@ -217,7 +340,14 @@
       "startTime": 60.44,
       "endTime": 61.48,
       "german": "– Danke.",
-      "chinese": "– 谢谢。"
+      "chinese": "– 谢谢。",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "单音节核心重读，非重读尾音弱化，语气自然降调收尾。"
+      }
     },
     {
       "id": "c16",
@@ -233,7 +363,16 @@
           "type": "linking",
           "note": "ist 尾音 t 与 übrigens 词首元音连读，ü 保持圆唇饱满。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Name",
+          "übrigens",
+          "Jacques"
+        ],
+        "contour": "↘",
+        "note": "物主代词与系动词轻读，名词、插入副词及人名重读降调。"
+      }
     },
     {
       "id": "c17",
@@ -241,7 +380,14 @@
       "startTime": 69.76,
       "endTime": 70.76,
       "german": "– Inge.",
-      "chinese": "– 英格。"
+      "chinese": "– 英格。",
+      "rhythm": {
+        "stressed": [
+          "Inge"
+        ],
+        "contour": "↘",
+        "note": "自我介绍单名，首音节重读清晰，尾音轻收降调收尾。"
+      }
     },
     {
       "id": "c18",
@@ -257,7 +403,16 @@
           "type": "assimilation",
           "note": "词尾 t 与双唇鼻音 m 顺滑衔接，语速快时 t 轻微除阻或同化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Freut",
+          "sehr",
+          "Inge"
+        ],
+        "contour": "↘",
+        "note": "代词轻读附着动词后，动词、程度词和人名重读降调收尾。"
+      }
     },
     {
       "id": "c19",
@@ -279,7 +434,15 @@
           "type": "linking",
           "note": "冠词 den 词尾 n 与 Ausflug 词首元音连读，减弱喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Machen",
+          "Ausflug"
+        ],
+        "contour": "↗",
+        "note": "代词、副词与冠词轻读压缩，动词和宾语名词重读并升调。"
+      }
     },
     {
       "id": "c20",
@@ -295,7 +458,15 @@
           "type": "assimilation",
           "note": "介词 der 在句中非重读，常弱化为轻短的 [dɐ]，一带而过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "Durchreise"
+        ],
+        "contour": "↘",
+        "note": "代词、系动词与介冠词轻读，否定词和核心名词重读降调。"
+      }
     },
     {
       "id": "c21",
@@ -314,10 +485,19 @@
         {
           "phrase": "hier arbeite",
           "spoken": "hie-rarbeite [hiːɐ̯‿ˈaʁbaɪ̯tə]",
-          "type": "linking",
+          "type": "reduction",
           "note": "hier 尾音或元音化 r 与 arbeite 词首元音顺滑过渡连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sagen",
+          "hier",
+          "arbeite"
+        ],
+        "contour": "↘",
+        "note": "代词、情态动词与连词轻读，两个实义动词与副词重读降调。"
+      }
     },
     {
       "id": "c22",
@@ -325,7 +505,16 @@
       "startTime": 82.08,
       "endTime": 84.12,
       "german": "Ich teste deutsche Gaststätten.",
-      "chinese": "我在考察德国的餐馆。"
+      "chinese": "我在考察德国的餐馆。",
+      "rhythm": {
+        "stressed": [
+          "teste",
+          "deutsche",
+          "Gaststätten"
+        ],
+        "contour": "↘",
+        "note": "主语代词轻读，动词、形容词与复合名词依次重读降调。"
+      }
     },
     {
       "id": "c23",
@@ -341,7 +530,16 @@
           "type": "elision",
           "note": "词尾 -en 弱读省去非重读元音 e，直接由 t 过渡到成音节 n̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "testen",
+          "deutsche",
+          "Restaurants"
+        ],
+        "contour": "↗",
+        "note": "陈述语序的确认问句，代词轻读，核心实词重读，句末升调。"
+      }
     },
     {
       "id": "c24",
@@ -363,7 +561,15 @@
           "type": "contraction",
           "note": "für 与 das 的标准口语缩略形式，比完整拼读更紧凑自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "arbeiten",
+          "Fernsehen"
+        ],
+        "contour": "↗",
+        "note": "介词与代词轻读，前句疑问降调，后句补充询问转升调。"
+      }
     },
     {
       "id": "c25",
@@ -371,7 +577,14 @@
       "startTime": 89.68,
       "endTime": 90.52,
       "german": "– Nein.",
-      "chinese": "– 不是。"
+      "chinese": "– 不是。",
+      "rhythm": {
+        "stressed": [
+          "Nein"
+        ],
+        "contour": "↘",
+        "note": "简短否定回答，单词干脆重读，语气明确降调收尾。"
+      }
     },
     {
       "id": "c26",
@@ -393,7 +606,17 @@
           "type": "elision",
           "note": "日常快语速中 und 尾音 d 与 jetzt 尾音 t 常弱读脱落，读作 un jetz。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "besitze",
+          "drei",
+          "Restaurants",
+          "Frankreich"
+        ],
+        "contour": "↗",
+        "note": "功能词轻读连接，动词、数词和地名重读，句末未完微升。"
+      }
     },
     {
       "id": "c27",
@@ -415,7 +638,16 @@
           "type": "linking",
           "note": "auch 词尾摩擦音 ch 与介词 in 词首元音连读，减弱喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Deutschland",
+          "Restaurant",
+          "eröffnen"
+        ],
+        "contour": "↘",
+        "note": "情态动词、代词与介冠词轻读，地点、宾语及动词重读降调。"
+      }
     },
     {
       "id": "c28",
@@ -423,7 +655,14 @@
       "startTime": 100.08,
       "endTime": 100.92,
       "german": "– Aber?",
-      "chinese": "– 不过呢？"
+      "chinese": "– 不过呢？",
+      "rhythm": {
+        "stressed": [
+          "Aber"
+        ],
+        "contour": "↗",
+        "note": "单字转折追问，重读并明显上扬，句末呈升调表催促下文。"
+      }
     },
     {
       "id": "c29",
@@ -439,7 +678,17 @@
           "type": "linking",
           "note": "sind 词尾清化辅音 t 与 immer 词首元音连读，使语流更连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "typischen",
+          "deutschen",
+          "Gerichte",
+          "einfach"
+        ],
+        "contour": "↘",
+        "note": "叹词、冠词与系动词轻读，名词短语和停顿后形容词重读降调。"
+      }
     },
     {
       "id": "c30",
@@ -455,7 +704,17 @@
           "type": "linking",
           "note": "alles 词尾 s 与 immer 词首元音连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bratwurst",
+          "Currywurst",
+          "immer",
+          "Wurst"
+        ],
+        "contour": "↘",
+        "note": "列举复合名词依次重读，介词轻读，末尾重音落在名词并降调。"
+      }
     },
     {
       "id": "c31",
@@ -471,7 +730,17 @@
           "type": "assimilation",
           "note": "wissen 词尾 -en 弱读为成音节 n̩，与 Sie 紧接连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wissen",
+          "Inge",
+          "koche",
+          "gern"
+        ],
+        "contour": "↘",
+        "note": "代词轻读插入，主句动词、称呼及偏好表达重读降调收尾。"
+      }
     },
     {
       "id": "c32",
@@ -496,10 +765,20 @@
         {
           "phrase": "lecker ist",
           "spoken": "le-cke-rist [ˈlɛkɐ‿ɪst]",
-          "type": "linking",
+          "type": "reduction",
           "note": "lecker 词尾弱读元音化 r 与 ist 词首连读，句末 t 轻读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gutes",
+          "Essen",
+          "wirklich",
+          "lecker"
+        ],
+        "contour": "↘",
+        "note": "介词、冠词、代词与系动词轻读，核心名词和修饰语重读降调。"
+      }
     },
     {
       "id": "c33",
@@ -515,7 +794,16 @@
           "type": "assimilation",
           "note": "受双唇音 b 影响，ein 词尾 n 在口语中常同化为双唇鼻音 m。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "ruhig",
+          "bisschen",
+          "raffiniert"
+        ],
+        "contour": "↘",
+        "note": "代词、情态动词与系动词轻读，核心形容词重读突出降调。"
+      }
     },
     {
       "id": "c34",
@@ -537,7 +825,15 @@
           "type": "linking",
           "note": "ich 尾音 ç 与 Ihnen 词首长元音 i 连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "stimm",
+          "zu"
+        ],
+        "contour": "↘",
+        "note": "指示副词与代词轻读，可分动词词干与前缀重读，句末降调。"
+      }
     },
     {
       "id": "c35",
@@ -558,8 +854,24 @@
           "spoken": "hie-rin [hiːɐ̯‿ɪn]",
           "type": "linking",
           "note": "hier 词尾与介词 in 词首元音顺滑连读，减弱中间停顿。"
+        },
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "stimmt",
+          "nicht",
+          "Deutschland",
+          "Wurst"
+        ],
+        "contour": "↘",
+        "note": "连词、代词与介词短语轻读，否定焦点与核心名词重读降调。"
+      }
     },
     {
       "id": "c36",
@@ -581,7 +893,16 @@
           "type": "linking",
           "note": "nicht 尾音 t 与 immer 词首元音连读，比单独重读更连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Franzosen",
+          "essen",
+          "Baguette"
+        ],
+        "contour": "↗",
+        "note": "冠词与小品词轻读压缩，民族、饮食核心词重读，尾词升调。"
+      }
     },
     {
       "id": "c37",
@@ -596,8 +917,23 @@
           "spoken": "das-stimmt [das ʃtɪmt]",
           "type": "assimilation",
           "note": "das 尾音 s 与 stimmt 词首 ʃ 紧接，注意 s 不要吞掉 ʃ 的音色。"
+        },
+        {
+          "phrase": "natürlich",
+          "spoken": "natü-lich [naˈtyːɐ̯lɪç]",
+          "type": "elision",
+          "note": "快语速中 r 常弱化为轻滑音或与 l 连缀，听感像少了一拍。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "stimmt",
+          "natürlich"
+        ],
+        "contour": "↘",
+        "note": "指示代词轻读，否定词、动词与语气副词清晰重读并降调。"
+      }
     },
     {
       "id": "c38",
@@ -613,7 +949,15 @@
           "type": "linking",
           "note": "sind 词尾清化音 t 与 etwas 词首元音连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Restaurants",
+          "Feinschmecker"
+        ],
+        "contour": "↘",
+        "note": "连词、物主代词、系动词与介词轻读，核心名词重读降调。"
+      }
     },
     {
       "id": "c39",
@@ -621,7 +965,15 @@
       "startTime": 141.44,
       "endTime": 143.32,
       "german": "Meine Köche sind top.",
-      "chinese": "我的厨师个个都是一流好手。"
+      "chinese": "我的厨师个个都是一流好手。",
+      "rhythm": {
+        "stressed": [
+          "Köche",
+          "top"
+        ],
+        "contour": "↘",
+        "note": "物主代词与系动词轻读，主语名词与表语形容词重读降调。"
+      }
     },
     {
       "id": "c40",
@@ -637,7 +989,16 @@
           "type": "elision",
           "note": "词尾 -en 弱读吞去 e，只保留成音节鼻音 n̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Köche",
+          "Menschen",
+          "innovativ"
+        ],
+        "contour": "↘",
+        "note": "情态动词、系动词与关系代词轻读，主表名词及形容词重读降调。"
+      }
     },
     {
       "id": "c41",
@@ -653,7 +1014,16 @@
           "type": "assimilation",
           "note": "口语快速提问时 sind 词尾 t 常弱化脱落，直接连向 Sie。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sind",
+          "Feinschmeckerin",
+          "Inge"
+        ],
+        "contour": "↗",
+        "note": "代词与不定冠词轻读，核心名词重读，一般疑问句尾明显升调。"
+      }
     },
     {
       "id": "c42",
@@ -669,7 +1039,15 @@
           "type": "elision",
           "note": "句末 nicht 词尾 t 在口语中常轻读或脱落，听感更柔和。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "主语代词轻读弱化，实义动词与否定副词重读，句末降调。"
+      }
     },
     {
       "id": "c43",
@@ -677,7 +1055,15 @@
       "startTime": 154.2,
       "endTime": 155.84,
       "german": "– Ich denke, ja.",
-      "chinese": "– 我想是的。"
+      "chinese": "– 我想是的。",
+      "rhythm": {
+        "stressed": [
+          "denke",
+          "ja"
+        ],
+        "contour": "↘",
+        "note": "主语代词轻读，动词重读后短顿，肯定副词重读降调收尾。"
+      }
     },
     {
       "id": "c44",
@@ -692,8 +1078,23 @@
           "spoken": "ham-einen / ha-bm̩-einen",
           "type": "assimilation",
           "note": "口语中 haben 常缩并弱读为 ham 或 ha-bm̩，并与 einen 连读。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sicher",
+          "tollen",
+          "Geschmack"
+        ],
+        "contour": "↘",
+        "note": "代词、系动词与冠词轻读，形容词与宾语名词重读降调收尾。"
+      }
     },
     {
       "id": "c45",
@@ -709,7 +1110,15 @@
           "type": "assimilation",
           "note": "sollen 词尾 -en 弱化为成音节 n̩，与轻读的 wir 顺滑相连。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bestellen",
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "问句动词重读上扬，话语标记与代词轻读，随后肯定答复降调。"
+      }
     },
     {
       "id": "c46",
@@ -717,7 +1126,16 @@
       "startTime": 168.16,
       "endTime": 169.76,
       "german": "– Bitte schön. – Danke schön.",
-      "chinese": "– 请拿好。 – 非常感谢。"
+      "chinese": "– 请拿好。 – 非常感谢。",
+      "rhythm": {
+        "stressed": [
+          "Bitte",
+          "schön",
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "两组礼貌套语依次重读，副词轻附收尾，整体平稳降调。"
+      }
     },
     {
       "id": "c47",
@@ -725,7 +1143,15 @@
       "startTime": 169.88,
       "endTime": 171.16,
       "german": "– Bitte. – Danke.",
-      "chinese": "– 请。 – 谢谢。"
+      "chinese": "– 请。 – 谢谢。",
+      "rhythm": {
+        "stressed": [
+          "Bitte",
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "极简礼貌对答，两词首音节各自重读，句末自然降调收尾。"
+      }
     }
   ]
 }

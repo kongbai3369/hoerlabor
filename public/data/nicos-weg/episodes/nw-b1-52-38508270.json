@@ -11,7 +11,15 @@
       "startTime": 7.08,
       "endTime": 8.08,
       "german": "– Hallo, Otto!",
-      "chinese": "– 你好，奥托！"
+      "chinese": "– 你好，奥托！",
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Otto"
+        ],
+        "contour": "↘",
+        "note": "招呼词与人名双音步清晰重读，语气热情干脆；感叹句句末降调"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 8.12,
       "endTime": 9.24,
       "german": "– Hallo, Thomas.",
-      "chinese": "– 你好，托马斯。"
+      "chinese": "– 你好，托马斯。",
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Thomas"
+        ],
+        "contour": "↘",
+        "note": "问候语与人名依次重读，节奏平稳自然；陈述问候句末降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +51,17 @@
           "type": "linking",
           "note": "der 尾音弱化后自然连入 Urlaub，减弱喉塞音隔断。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schön",
+          "sehen",
+          "Wie",
+          "Urlaub"
+        ],
+        "contour": "↘",
+        "note": "代词、zu与系动词冠词轻读，评价词与核心名词重读；问句降调"
+      }
     },
     {
       "id": "c4",
@@ -43,7 +69,16 @@
       "startTime": 12.16,
       "endTime": 14.0,
       "german": "Bestimmt total günstig.",
-      "chinese": "肯定特别划算吧。"
+      "chinese": "肯定特别划算吧。",
+      "rhythm": {
+        "stressed": [
+          "Bestimmt",
+          "total",
+          "günstig"
+        ],
+        "contour": "↘",
+        "note": "三个实词节奏渐强，突出调侃语气的核心形容词；句末降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -65,7 +100,17 @@
           "type": "linking",
           "note": "Zeitung 尾音 [ŋ] 顺滑带出 in，语流连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "groß",
+          "größer",
+          "Zeitung",
+          "Stadt"
+        ],
+        "contour": "↘",
+        "note": "代词、助动词及介词冠词轻读压缩，形容词比较级与名词重读；降调"
+      }
     },
     {
       "id": "c6",
@@ -80,8 +125,24 @@
           "spoken": "sin-da-bei [zɪn daˈbaɪ̯]",
           "type": "assimilation",
           "note": "sind 尾音 d 与 dabei 首音合并同化，避免重复爆破停顿。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Netzwerke",
+          "Versionen",
+          "Apps",
+          "dabei"
+        ],
+        "contour": "↘",
+        "note": "前段名词词组并列重读，后段连词代词轻读，dabei重读降调"
+      }
     },
     {
       "id": "c7",
@@ -102,8 +163,24 @@
           "spoken": "dan-n‿auch [dan‿aʊ̯x]",
           "type": "linking",
           "note": "dann 尾音 [n] 与 auch 连读，听感接近“dan-nauch”。"
+        },
+        {
+          "phrase": "besser",
+          "spoken": "bessa [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "besser",
+          "mehr",
+          "Frauen",
+          "Anzeigen"
+        ],
+        "contour": "↘",
+        "note": "连词、代词与副词dann auch轻读，比较级与名词重读；降调"
+      }
     },
     {
       "id": "c8",
@@ -119,7 +196,16 @@
           "type": "linking",
           "note": "habe 尾音 -e 顺滑滑向 eine，减少元音间停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "habe",
+          "Bitte",
+          "Thomas"
+        ],
+        "contour": "↘",
+        "note": "人称代词与不定冠词轻读压缩，核心动宾与呼语重读；句末降调"
+      }
     },
     {
       "id": "c9",
@@ -135,7 +221,17 @@
           "type": "contraction",
           "note": "willst du 在口语中常融合读作 willste，词尾轻快带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "heißen",
+          "Jérôme",
+          "Rodrigo"
+        ],
+        "contour": "↗",
+        "note": "代词与情态动词轻读带过，动词与列举人名清晰重读；结尾猜测上扬"
+      }
     },
     {
       "id": "c10",
@@ -163,7 +259,14 @@
           "type": "elision",
           "note": "句末 nicht 常脱落尾音 -t，轻收为 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht"
+        ],
+        "contour": "↗",
+        "note": "指示代词与系动词短促弱读，重音落在句末否定词；悬停微扬未尽"
+      }
     },
     {
       "id": "c11",
@@ -185,7 +288,16 @@
           "type": "linking",
           "note": "dich 尾音 [ç] 顺滑连入 in，减弱停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nächsten",
+          "Kontaktanzeige",
+          "beschreiben"
+        ],
+        "contour": "↘",
+        "note": "情态动词、代词与介词轻读压缩，复合名词与动词重读；问句降调"
+      }
     },
     {
       "id": "c12",
@@ -201,7 +313,17 @@
           "type": "linking",
           "note": "冠词 Der 尾音弱化后与 einfühlsamste 连读，保持朗读流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "einfühlsamste",
+          "Mann",
+          "Welt",
+          "Erfüllung"
+        ],
+        "contour": "↗",
+        "note": "定冠词与物主代词轻读带过，最高级定语与名词重读；疑问句上扬"
+      }
     },
     {
       "id": "c13",
@@ -223,7 +345,17 @@
           "type": "linking",
           "note": "als 尾音 [s] 与 alle 连读，听感像“al-sal-le”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "verständnisvoller",
+          "charmanter",
+          "anderen",
+          "Männer"
+        ],
+        "contour": "↗",
+        "note": "比较词als与限定词alle轻读，两个比较级与名词重读；句末上扬"
+      }
     },
     {
       "id": "c14",
@@ -239,7 +371,16 @@
           "type": "contraction",
           "note": "ein 在口语中缩略为 ’n，轻读黏附在 bisschen 前。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lieber",
+          "bisschen",
+          "direkter"
+        ],
+        "contour": "↗",
+        "note": "连词与缩略冠词’n短促轻读，偏爱副词与比较级重读；问句上扬"
+      }
     },
     {
       "id": "c15",
@@ -247,7 +388,16 @@
       "startTime": 64.76,
       "endTime": 67.96,
       "german": "Der Mann, vor dem Sie Ihre Kinder warnen,",
-      "chinese": "“那个让您告诫孩子们千万提防，"
+      "chinese": "“那个让您告诫孩子们千万提防，",
+      "rhythm": {
+        "stressed": [
+          "Mann",
+          "Kinder",
+          "warnen"
+        ],
+        "contour": "↗",
+        "note": "冠词、关系代词及物主代词轻读，核心名词与动词重读；微扬待续"
+      }
     },
     {
       "id": "c16",
@@ -255,7 +405,24 @@
       "startTime": 68.24,
       "endTime": 71.28,
       "german": "aber von dem Sie ganz heimlich träumen?",
-      "chinese": "自己却又暗自朝思暮想的男人”？"
+      "chinese": "自己却又暗自朝思暮想的男人”？",
+      "liaisons": [
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "ganz",
+          "heimlich",
+          "träumen"
+        ],
+        "contour": "↗",
+        "note": "连词、介词与关系代词轻读，程度副词与句末动词重读；问句上扬"
+      }
     },
     {
       "id": "c17",
@@ -263,7 +430,17 @@
       "startTime": 71.36,
       "endTime": 76.16,
       "german": "– Thomas, ich möchte keine Kontaktanzeige mehr.",
-      "chinese": "– 托马斯，我不想再登交友启事了。"
+      "chinese": "– 托马斯，我不想再登交友启事了。",
+      "rhythm": {
+        "stressed": [
+          "Thomas",
+          "keine",
+          "Kontaktanzeige",
+          "mehr"
+        ],
+        "contour": "↘",
+        "note": "人称代词与情态动词轻读带过，否定词与复合名词重读；句末降调"
+      }
     },
     {
       "id": "c18",
@@ -271,7 +448,15 @@
       "startTime": 76.24,
       "endTime": 77.88,
       "german": "– Was? Wieso?",
-      "chinese": "– 什么？为什么？"
+      "chinese": "– 什么？为什么？",
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "Wieso"
+        ],
+        "contour": "↘",
+        "note": "两个短促疑问词依次重读，体现惊讶追问节奏；特殊疑问句末降调"
+      }
     },
     {
       "id": "c19",
@@ -279,7 +464,16 @@
       "startTime": 79.04,
       "endTime": 83.56,
       "german": "– Ich habe mich total verliebt, Thomas. Und zwar echt.",
-      "chinese": "– 我彻底坠入爱河了，托马斯。这次是动真格的。"
+      "chinese": "– 我彻底坠入爱河了，托马斯。这次是动真格的。",
+      "rhythm": {
+        "stressed": [
+          "total",
+          "verliebt",
+          "echt"
+        ],
+        "contour": "↘",
+        "note": "人称代词、助动词与连词短语轻读，核心分词与强调词重读；降调"
+      }
     },
     {
       "id": "c20",
@@ -287,7 +481,17 @@
       "startTime": 84.08,
       "endTime": 90.2,
       "german": "Sie ist die tollste, lustigste Frau, die ich in meinem Leben kennengelernt habe.",
-      "chinese": "她是我这辈子遇到过最棒、最有趣的女人。"
+      "chinese": "她是我这辈子遇到过最棒、最有趣的女人。",
+      "rhythm": {
+        "stressed": [
+          "tollste",
+          "lustigste",
+          "Frau",
+          "kennengelernt"
+        ],
+        "contour": "↘",
+        "note": "主系词、关系代词与句末助动词轻读，最高级与核心动词重读；降调"
+      }
     },
     {
       "id": "c21",
@@ -302,8 +506,24 @@
           "spoken": "un-d‿ich [ʊnt‿ɪç]",
           "type": "linking",
           "note": "Und 尾音与 ich 连读，听感如同“un-dich”。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hilfst",
+          "nie",
+          "mehr",
+          "verlieren"
+        ],
+        "contour": "↘",
+        "note": "连词、各类人称代词与zu轻读压缩，动词与否定词重读；降调收尾"
+      }
     },
     {
       "id": "c22",
@@ -325,7 +545,17 @@
           "type": "elision",
           "note": "jetzt 尾音 -t 在 seit 前脱落，连读作 jetz seit。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kennen",
+          "15",
+          "Jahren",
+          "Otto"
+        ],
+        "contour": "↘",
+        "note": "代词、副词jetzt与介词轻读，动词、数词与时间名词重读；降调"
+      }
     },
     {
       "id": "c23",
@@ -347,7 +577,17 @@
           "type": "linking",
           "note": "Kontaktanzeigen 尾音 [n] 直接连入 in，语流连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zehn",
+          "Jahren",
+          "schalte",
+          "Kontaktanzeigen"
+        ],
+        "contour": "↘",
+        "note": "介词、代词与物主词轻读连贯，时间数量与核心动宾重读；句末降调"
+      }
     },
     {
       "id": "c24",
@@ -362,8 +602,24 @@
           "spoken": "tu‿ich [tuː‿ɪç]",
           "type": "linking",
           "note": "tu 尾音元音与 ich 顺滑连读，不带生硬喉塞音。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gefallen",
+          "sehr",
+          "gerne",
+          "Freund"
+        ],
+        "contour": "↘",
+        "note": "冠词、代词与动词tu轻读带过，宾语名词与情感副词重读；降调"
+      }
     }
   ]
 }

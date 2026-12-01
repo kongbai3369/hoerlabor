@@ -19,7 +19,16 @@
           "type": "linking",
           "note": "es 尾音 s 与 ist 首元音顺滑连读，取消元音前喉塞音，读作 e-sist。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wirklich",
+          "unglaublich",
+          "geschafft"
+        ],
+        "contour": "↘",
+        "note": "形容词 unglaublich 与分词 geschafft 重读，虚词轻读；降调"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +50,17 @@
           "type": "linking",
           "note": "连词 ob 与 ich 之间喉塞音弱化，前词尾辅音直接连入 ich，读作 o-bich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "nicht",
+          "Prüfung",
+          "bestanden"
+        ],
+        "contour": "↘",
+        "note": "核心动词与 Prüfung 重读，小品词 doch noch gar 轻滑；降调"
+      }
     },
     {
       "id": "c3",
@@ -49,7 +68,15 @@
       "startTime": 13.64,
       "endTime": 15.4,
       "german": "– Ich bin überzeugt, dass du bestanden hast.",
-      "chinese": "– 我敢肯定你一定通过了。"
+      "chinese": "– 我敢肯定你一定通过了。",
+      "rhythm": {
+        "stressed": [
+          "überzeugt",
+          "bestanden"
+        ],
+        "contour": "↘",
+        "note": "表语 überzeugt 与分词 bestanden 重读，助动词轻读；降调"
+      }
     },
     {
       "id": "c4",
@@ -65,7 +92,15 @@
           "type": "contraction",
           "note": "reicht es 在口语中常缩略为 reicht’s，es 的元音完全脱落并与动词融为一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hoffentlich",
+          "reicht’s"
+        ],
+        "contour": "↘",
+        "note": "副词 Hoffentlich 与 reicht’s 重读，缩合代词弱化；降调"
+      }
     },
     {
       "id": "c5",
@@ -86,8 +121,24 @@
           "spoken": "nich sicher [nɪç ˈzɪçɐ]",
           "type": "elision",
           "note": "nicht 词尾 t 在后续辅音 s 前常弱化脱落，口语读作 nich sicher。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Briefs",
+          "schreiben",
+          "nicht",
+          "sicher"
+        ],
+        "contour": "↘",
+        "note": "名词 Briefs、动词与 nicht sicher 重读，虚词轻读；降调"
+      }
     },
     {
       "id": "c6",
@@ -109,7 +160,17 @@
           "type": "assimilation",
           "note": "词尾 -en 弱读为鼻音成音节 n̩，与前面的 ç 顺滑衔接，避免多余元音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Angst",
+          "schriftlichen",
+          "Teil",
+          "Tests"
+        ],
+        "contour": "↗",
+        "note": "Angst 与定语名词短语重读，连词介词轻读；句末微扬未完"
+      }
     },
     {
       "id": "c7",
@@ -117,7 +178,16 @@
       "startTime": 25.24,
       "endTime": 26.64,
       "german": "zu viele Fehler gemacht habe.",
-      "chinese": "我犯了太多错误。"
+      "chinese": "我犯了太多错误。",
+      "rhythm": {
+        "stressed": [
+          "viele",
+          "Fehler",
+          "gemacht"
+        ],
+        "contour": "↘",
+        "note": "修饰词 viele、Fehler 与分词重读，助动词轻读；句末降调"
+      }
     },
     {
       "id": "c8",
@@ -133,7 +203,16 @@
           "type": "elision",
           "note": "nicht 尾音 t 在辅音 d 前常脱落，顺滑过渡到 durchfallen，读作 nich durchfallen。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fehlern",
+          "nicht",
+          "durchfallen"
+        ],
+        "contour": "↘",
+        "note": "名词、否定词与 durchfallen 重读，schon 轻读；降调"
+      }
     },
     {
       "id": "c9",
@@ -148,8 +227,22 @@
           "spoken": "ma-chn̩ [ˈmaxn̩]",
           "type": "assimilation",
           "note": "动词词尾 -en 的 e 弱读脱落，鼻音 n 直接成音节，听感接近 mach’n。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sorgen",
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "名词 Sorgen 与动词 machen 重读，情态动词轻读；降调"
+      }
     },
     {
       "id": "c10",
@@ -164,8 +257,24 @@
           "spoken": "o-bi-ches [ɔp‿ɪç‿əs]",
           "type": "linking",
           "note": "ob、ich 与 es 连续弱化喉塞音，快语速中一气呵成连读为 o-bi-ches。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "nicht",
+          "schaffe",
+          "Sorgen"
+        ],
+        "contour": "↘",
+        "note": "否定主句动词、schaffe 与 Sorgen 重读，功能词轻读；降调"
+      }
     },
     {
       "id": "c11",
@@ -187,7 +296,17 @@
           "type": "elision",
           "note": "ist 词尾 t 在辅音 g 前常脱落，轻快读作 is gelöst。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "drei",
+          "Gläser",
+          "Problem",
+          "gelöst"
+        ],
+        "contour": "↘",
+        "note": "数量词、Gläser、Problem 与 gelöst 重读，虚词轻读；降调"
+      }
     },
     {
       "id": "c12",
@@ -195,7 +314,16 @@
       "startTime": 35.96,
       "endTime": 37.36,
       "german": "– Und bald beginnt dann deine Ausbildung.",
-      "chinese": "– 很快你的职业培训就要开始了。"
+      "chinese": "– 很快你的职业培训就要开始了。",
+      "rhythm": {
+        "stressed": [
+          "bald",
+          "beginnt",
+          "Ausbildung"
+        ],
+        "contour": "↘",
+        "note": "副词 bald、动词与 Ausbildung 重读，dann 等轻读；降调"
+      }
     },
     {
       "id": "c13",
@@ -217,7 +345,16 @@
           "type": "assimilation",
           "note": "词尾 -en 常弱读为鼻音成音节，与前面的软腭鼻音 ŋ 连贯收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "viele",
+          "Prüfungen",
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "viele Prüfungen 与实义动词 machen 重读，助动词轻读；降调"
+      }
     },
     {
       "id": "c14",
@@ -239,7 +376,17 @@
           "type": "elision",
           "note": "jetzt 词尾 t 在辅音 k 前常吞音脱落，听感接近 jetz kommt。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Stimmt",
+          "gespannt",
+          "jetzt",
+          "kommt"
+        ],
+        "contour": "↘",
+        "note": "Stimmt、gespannt 与从句动词重读，功能词轻读；句末降调"
+      }
     },
     {
       "id": "c15",
@@ -255,7 +402,17 @@
           "type": "elision",
           "note": "ist 词尾 t 在定冠词 der 的辅音 d 前常脱落，轻快读作 is der。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Prüfung",
+          "erste",
+          "Schritt",
+          "Weg"
+        ],
+        "contour": "↘",
+        "note": "核心名词与序数词 erste 重读，介冠词轻读；句末降调收尾"
+      }
     },
     {
       "id": "c16",
@@ -263,7 +420,15 @@
       "startTime": 48.32,
       "endTime": 49.32,
       "german": "Auf Nicos Weg!",
-      "chinese": "为尼科之路干杯！"
+      "chinese": "为尼科之路干杯！",
+      "rhythm": {
+        "stressed": [
+          "Nicos",
+          "Weg"
+        ],
+        "contour": "↘",
+        "note": "祝酒词重音落在 Nicos 与 Weg 上，介词轻读；感叹降调"
+      }
     },
     {
       "id": "c17",
@@ -271,7 +436,15 @@
       "startTime": 49.36,
       "endTime": 50.76,
       "german": "– Auf Nicos Weg!",
-      "chinese": "– 为尼科之路干杯！"
+      "chinese": "– 为尼科之路干杯！",
+      "rhythm": {
+        "stressed": [
+          "Nicos",
+          "Weg"
+        ],
+        "contour": "↘",
+        "note": "齐声呼应祝词，Nicos 与 Weg 饱满重读；高昂降调收尾"
+      }
     }
   ]
 }

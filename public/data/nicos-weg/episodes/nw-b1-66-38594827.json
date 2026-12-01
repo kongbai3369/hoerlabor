@@ -11,7 +11,15 @@
       "startTime": 11.76,
       "endTime": 13.36,
       "german": "– Hallo, Selma.",
-      "chinese": "– 你好，塞尔玛。"
+      "chinese": "– 你好，塞尔玛。",
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Selma"
+        ],
+        "contour": "↘",
+        "note": "招呼词与人名各自重读，重音落于各词首音节，语气自然降调收尾。"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +35,14 @@
           "type": "contraction",
           "note": "动词词尾 -st 与主语 du 融合，t/d 合并常读作 lies-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "liest"
+        ],
+        "contour": "↘",
+        "note": "疑问词轻带或次重，焦点重读核心动词，代词轻读，特殊问句降调。"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +58,16 @@
           "type": "linking",
           "note": "动词 hat 尾辅音 t 与不定冠词 ein 首元音连读，减弱喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Architekturbüro",
+          "neues",
+          "Wohnungsbauprojekt"
+        ],
+        "contour": "↘",
+        "note": "冠词与动词轻读，重点重读两个长复合名词与修饰形容词，句末降调。"
+      }
     },
     {
       "id": "c4",
@@ -59,7 +83,17 @@
           "type": "linking",
           "note": "名词尾音 t 与属格冠词 eines 首元音连读，使长定语衔接自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gebiet",
+          "ehemaligen",
+          "Tagebaus",
+          "Ruhrgebiet"
+        ],
+        "contour": "↗",
+        "note": "介词与冠词轻读连贯，四个核心实词依次重读，句末未完保持微扬。"
+      }
     },
     {
       "id": "c5",
@@ -75,7 +109,17 @@
           "type": "linking",
           "note": "werden 尾鼻音同化为成音节 n̩ 后与后续元音自然连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "ökologische",
+          "Wohnungen",
+          "Generationen",
+          "gebaut"
+        ],
+        "contour": "↘",
+        "note": "助动词与介词轻读压缩，形容词、名词与句末过去分词清晰重读降调。"
+      }
     },
     {
       "id": "c6",
@@ -91,7 +135,14 @@
           "type": "linking",
           "note": "主语 ich 尾音与动词 informiere 首元音连读，减少喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "informiere"
+        ],
+        "contour": "↘",
+        "note": "主语、反身代词与代副词轻读，重音集中在核心动词并自然降调收尾。"
+      }
     },
     {
       "id": "c7",
@@ -99,7 +150,14 @@
       "startTime": 26.8,
       "endTime": 28.36,
       "german": "– Tagebau?",
-      "chinese": "– 露天矿场？"
+      "chinese": "– 露天矿场？",
+      "rhythm": {
+        "stressed": [
+          "Tagebau"
+        ],
+        "contour": "↗",
+        "note": "重复不明白的专业复合名词，首音节重读，句末语调上扬表疑问。"
+      }
     },
     {
       "id": "c8",
@@ -115,7 +173,16 @@
           "type": "linking",
           "note": "属格词尾 -s 与介词 um 首元音连读，使时间状语过渡更流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "industriellen",
+          "Zeitalters",
+          "1800"
+        ],
+        "contour": "↗",
+        "note": "介词与冠词轻读带过，重读定语、名词与年份数字，分句未完微扬。"
+      }
     },
     {
       "id": "c9",
@@ -131,7 +198,17 @@
           "type": "linking",
           "note": "代词 man 尾鼻音 n 与介词 im 连读，听感紧凑如同一词。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "entdeckte",
+          "Ruhrgebiet",
+          "große",
+          "Kohlevorkommen"
+        ],
+        "contour": "↘",
+        "note": "代词与缩合介词轻读，动词、地名、形容词及句末复合词重读降调。"
+      }
     },
     {
       "id": "c10",
@@ -147,7 +224,16 @@
           "type": "linking",
           "note": "wurde 词尾弱元音 -e 与介词 im 首元音滑连，语流不停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ruhrgebiet",
+          "schweren",
+          "Arbeitsbedingungen"
+        ],
+        "contour": "↗",
+        "note": "时间词、助动词与介词轻读，重读地名、形容词与长名词，未完微扬。"
+      }
     },
     {
       "id": "c11",
@@ -155,7 +241,16 @@
       "startTime": 43.8,
       "endTime": 45.68,
       "german": "viel Bergbau betrieben.",
-      "chinese": "进行了大规模的采矿作业。"
+      "chinese": "进行了大规模的采矿作业。",
+      "rhythm": {
+        "stressed": [
+          "viel",
+          "Bergbau",
+          "betrieben"
+        ],
+        "contour": "↘",
+        "note": "程度词、核心名词与句末过去分词依次重读，构成完整被动结构降调。"
+      }
     },
     {
       "id": "c12",
@@ -171,7 +266,17 @@
           "type": "linking",
           "note": "定冠词 des 尾音 s 与后续名词首元音轻柔连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Region",
+          "Aufschwungs",
+          "sechs",
+          "Einwohner"
+        ],
+        "contour": "↘",
+        "note": "冠词、动词与介词轻读，重读核心名词与关键数量词，句末降调收尾。"
+      }
     },
     {
       "id": "c13",
@@ -187,7 +292,17 @@
           "type": "linking",
           "note": "词尾鼻音 n 与连词 und 首元音连读，und 尾音 d 常轻读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Heute",
+          "Nachfrage",
+          "Steinkohle",
+          "gesunken"
+        ],
+        "contour": "↗",
+        "note": "功能词轻读压缩，重读时间副词、主语、能源词与分词，未完微扬。"
+      }
     },
     {
       "id": "c14",
@@ -195,7 +310,17 @@
       "startTime": 52.68,
       "endTime": 55.4,
       "german": "und deshalb werden viele Bergwerke geschlossen.",
-      "chinese": "因此许多矿井都被关闭了。"
+      "chinese": "因此许多矿井都被关闭了。",
+      "rhythm": {
+        "stressed": [
+          "deshalb",
+          "viele",
+          "Bergwerke",
+          "geschlossen"
+        ],
+        "contour": "↘",
+        "note": "连词与助动词轻读，因果副词、数量词、名词与句末分词重读并降调。"
+      }
     },
     {
       "id": "c15",
@@ -217,7 +342,15 @@
           "type": "linking",
           "note": "介词 mit 尾音 t 与代词 ihnen 首元音连读，减弱喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Frage",
+          "macht"
+        ],
+        "contour": "↘",
+        "note": "前半句重读名词微停引出下文，后半句特殊疑问重读动词并降调收尾。"
+      }
     },
     {
       "id": "c16",
@@ -233,7 +366,17 @@
           "type": "linking",
           "note": "nicht 尾音 -t 常弱读脱落，由擦音直接与 überall 首元音连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schrebergärten",
+          "nicht",
+          "überall",
+          "bauen"
+        ],
+        "contour": "↘",
+        "note": "句首名词突出话题，情态动词与代词轻读，重读否定与末尾动词降调。"
+      }
     },
     {
       "id": "c17",
@@ -241,7 +384,14 @@
       "startTime": 62.0,
       "endTime": 63.52,
       "german": "Zufrieden?",
-      "chinese": "这下满意了吗？"
+      "chinese": "这下满意了吗？",
+      "rhythm": {
+        "stressed": [
+          "Zufrieden"
+        ],
+        "contour": "↗",
+        "note": "单形容词作一般疑问省问，重音在第二音节，句末语调明显上扬。"
+      }
     },
     {
       "id": "c18",
@@ -257,7 +407,16 @@
           "type": "linking",
           "note": "动词词尾弱音 -e 与介词 auf 首元音自然滑连，避免生硬断开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Selma",
+          "achte",
+          "Ton"
+        ],
+        "contour": "↘",
+        "note": "呼语略顿，重读祈使动词与句末名词，介词与物主代词轻读并降调。"
+      }
     },
     {
       "id": "c19",
@@ -272,8 +431,23 @@
           "spoken": "un [ʊn]",
           "type": "elision",
           "note": "在辅音 d 前 und 词尾 -d 常弱读脱落，轻读作 un。"
+        },
+        {
+          "phrase": "Vater",
+          "spoken": "Vata [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "musst",
+          "Vater",
+          "verstehen"
+        ],
+        "contour": "↘",
+        "note": "情态动词、核心名词与句末动词重读，代词、连词与物主词轻读降调。"
+      }
     },
     {
       "id": "c20",
@@ -281,7 +455,15 @@
       "startTime": 73.96,
       "endTime": 76.56,
       "german": "– Und wer versteht mich?",
-      "chinese": "– 那谁来理解我呢？"
+      "chinese": "– 那谁来理解我呢？",
+      "rhythm": {
+        "stressed": [
+          "wer",
+          "versteht"
+        ],
+        "contour": "↘",
+        "note": "连词轻读，反问重读疑问词与核心动词，句末人称代词轻读并降调。"
+      }
     },
     {
       "id": "c21",
@@ -297,7 +479,17 @@
           "type": "elision",
           "note": "日常口语中第一人称单数动词词尾 -e 常轻读脱落，听作 brauch。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hey",
+          "Lisa",
+          "brauche",
+          "Hilfe"
+        ],
+        "contour": "↘",
+        "note": "招呼与人名先重读，后句主语与物主代词轻读，重读动词与名词降调。"
+      }
     },
     {
       "id": "c22",
@@ -305,7 +497,16 @@
       "startTime": 103.36,
       "endTime": 105.56,
       "german": "Liebe Grüße, Selma.",
-      "chinese": "祝好，塞尔玛。"
+      "chinese": "祝好，塞尔玛。",
+      "rhythm": {
+        "stressed": [
+          "Liebe",
+          "Grüße",
+          "Selma"
+        ],
+        "contour": "↘",
+        "note": "书信落款短语重读核心词，末尾署名略顿并平缓降调收尾。"
+      }
     }
   ]
 }

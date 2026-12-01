@@ -19,7 +19,17 @@
           "type": "linking",
           "note": "时间短语快读时 heute 尾音 -e 常弱化并直接连向 Abend，过渡平滑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "heute",
+          "Abend",
+          "mehrere",
+          "Veranstaltungen"
+        ],
+        "contour": "↘",
+        "note": "时间词与核心名词重读，引导词与存现结构轻读；降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +45,15 @@
           "type": "contraction",
           "note": "gibt es 缩略为 gibt’s，口语中极其高频，b 清化且 t 常弱化近 gips。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Heimathaus",
+          "Volksmusik"
+        ],
+        "contour": "↗",
+        "note": "两个复合名词首节重读，介词及缩写动词轻读；句末悬念微扬"
+      }
     },
     {
       "id": "c3",
@@ -51,7 +69,15 @@
           "type": "assimilation",
           "note": "keinen 快读时词尾鼻音常缩合，整组否定短语连贯加重以表坚决拒绝。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "keinen",
+          "Fall"
+        ],
+        "contour": "↘",
+        "note": "否定词与名词强重读，介词轻读；感叹句干脆降调收尾"
+      }
     },
     {
       "id": "c4",
@@ -59,7 +85,24 @@
       "startTime": 18.76,
       "endTime": 21.32,
       "german": "– Dann hier … Rockmusik im Club.",
-      "chinese": "– 那看这个……俱乐部里有摇滚乐演出。"
+      "chinese": "– 那看这个……俱乐部里有摇滚乐演出。",
+      "liaisons": [
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "hier",
+          "Rockmusik",
+          "Club"
+        ],
+        "contour": "↘",
+        "note": "核心名词与指示词重读，介词冠词合并轻读；句末降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -67,7 +110,24 @@
       "startTime": 21.72,
       "endTime": 23.52,
       "german": "– Das hört sich schon besser an.",
-      "chinese": "– 这听起来好多了。"
+      "chinese": "– 这听起来好多了。",
+      "liaisons": [
+        {
+          "phrase": "besser",
+          "spoken": "bessa [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "hört",
+          "besser",
+          "an"
+        ],
+        "contour": "↘",
+        "note": "评价词与动词框架重读，代词与语气词轻读；句末降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -82,8 +142,23 @@
           "spoken": "is ziem-lich [ɪs ˈtsiːmlɪç]",
           "type": "elision",
           "note": "ist 在塞擦音 z 前常脱落词尾 t，弱读为 is，重音落在后面的程度词。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sängerin",
+          "ziemlich",
+          "populär"
+        ],
+        "contour": "↘",
+        "note": "主语名词与表语词组重读，连词冠词轻读带过；句末降调"
+      }
     },
     {
       "id": "c7",
@@ -99,7 +174,16 @@
           "type": "linking",
           "note": "sind 尾音与 ausverkauft 首元音连读，去掉喉塞停顿使句子更连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "denke",
+          "Tickets",
+          "ausverkauft"
+        ],
+        "contour": "↘",
+        "note": "主句动词与核心词重读，冠词系动词轻读压缩；降调收尾"
+      }
     },
     {
       "id": "c8",
@@ -118,10 +202,19 @@
         {
           "phrase": "an der",
           "spoken": "an-der [an dɛɐ̯]",
-          "type": "linking",
+          "type": "reduction",
           "note": "介词与冠词组合轻读连缀，der 尾音央化为 [ɐ]，轻带过即可。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "keine",
+          "Tickets",
+          "Abendkasse"
+        ],
+        "contour": "↗",
+        "note": "否定词与名词重读，介词冠词轻读；一般疑问句句末上扬"
+      }
     },
     {
       "id": "c9",
@@ -137,7 +230,15 @@
           "type": "elision",
           "note": "句末 nicht 在口语中常弱化省去尾音 t，以轻量擦音 [ç] 自然收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "glaube",
+          "nicht"
+        ],
+        "contour": "↗",
+        "note": "动词与否定词重读，主语代词轻读；省略号留白语调微扬"
+      }
     },
     {
       "id": "c10",
@@ -153,7 +254,16 @@
           "type": "contraction",
           "note": "gibt es 缩略成单音节 gibt’s，在疑问句中读得短促轻快。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schade",
+          "sonst",
+          "noch"
+        ],
+        "contour": "↘",
+        "note": "感叹词与疑问副词重读，小品词与缩写轻读；问句降调收尾"
+      }
     },
     {
       "id": "c11",
@@ -174,8 +284,24 @@
           "spoken": "ins [ɪns]",
           "type": "contraction",
           "note": "in + das 缩略为 ins，紧接名词连贯读出，避免拆成两个词。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Musical",
+          "können",
+          "Theater",
+          "gehen"
+        ],
+        "contour": "↘",
+        "note": "核心名词与动词重读，冠词介词连词轻读压缩；降调收尾"
+      }
     },
     {
       "id": "c12",
@@ -191,7 +317,16 @@
           "type": "linking",
           "note": "动词与形式主语 es 紧邻连读，实际口语中常趋近缩略音 gip-ts。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Theaterkasse",
+          "bestimmt",
+          "Tickets"
+        ],
+        "contour": "↘",
+        "note": "地点、副词与宾语名词重读，介词冠词轻读带过；降调收尾"
+      }
     },
     {
       "id": "c13",
@@ -199,7 +334,15 @@
       "startTime": 42.84,
       "endTime": 44.2,
       "german": "– Klingt gut.",
-      "chinese": "– 听起来不错。"
+      "chinese": "– 听起来不错。",
+      "rhythm": {
+        "stressed": [
+          "Klingt",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "动词与形容词紧凑重读，语气自然轻快；句末干脆降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -215,7 +358,17 @@
           "type": "contraction",
           "note": "Hast du 口语高频缩合，t 常弱化不爆破，du 轻读近 has-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lust",
+          "Neffen",
+          "Nico",
+          "kennenzulernen"
+        ],
+        "contour": "↗",
+        "note": "名词、人名与不定式动词重读，代词轻读；疑问句末上扬"
+      }
     },
     {
       "id": "c15",
@@ -223,7 +376,16 @@
       "startTime": 53.44,
       "endTime": 55.2,
       "german": "– Ja. Warum nicht?",
-      "chinese": "– 好啊，为什么不呢？"
+      "chinese": "– 好啊，为什么不呢？",
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "Warum",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "应答词与反问核心词依次重读，节奏干脆利落；句末降调"
+      }
     },
     {
       "id": "c16",
@@ -231,7 +393,15 @@
       "startTime": 68.36,
       "endTime": 71.08,
       "german": "– Sorry, sorry, sorry, sorry … – Lisa!",
-      "chinese": "– 抱歉，抱歉，真不好意思…… – 丽莎！"
+      "chinese": "– 抱歉，抱歉，真不好意思…… – 丽莎！",
+      "rhythm": {
+        "stressed": [
+          "Sorry",
+          "Lisa"
+        ],
+        "contour": "↘",
+        "note": "致歉词连读渐弱，句尾呼唤人名重读；呼告感叹降调收尾"
+      }
     },
     {
       "id": "c17",
@@ -239,7 +409,15 @@
       "startTime": 77.12,
       "endTime": 78.8,
       "german": "– Liebe Gäste, liebe Gäste,",
-      "chinese": "– 各位来宾，亲爱的朋友们，"
+      "chinese": "– 各位来宾，亲爱的朋友们，",
+      "rhythm": {
+        "stressed": [
+          "Liebe",
+          "Gäste"
+        ],
+        "contour": "↗",
+        "note": "称呼词组重复重读以吸引注意，逗号处微扬引出下文内容"
+      }
     },
     {
       "id": "c18",
@@ -261,7 +439,17 @@
           "type": "linking",
           "note": "jetzt 尾音与 ein 首元音直接连读，去掉喉塞停顿一气呵成。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "jetzt",
+          "kleines",
+          "Konzert",
+          "Freunden"
+        ],
+        "contour": "↗",
+        "note": "时间与名词词组重读，介词代词轻读；冒号处微扬引出人名"
+      }
     },
     {
       "id": "c19",
@@ -277,7 +465,16 @@
           "type": "elision",
           "note": "und 处于人名之间弱读，词尾 d 脱落为 un，轻带过并突出人名。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lisa",
+          "Sebastian",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "三位演出者姓名依次重读，连词轻读过渡；感叹降调收尾"
+      }
     },
     {
       "id": "c20",
@@ -285,7 +482,15 @@
       "startTime": 88.16,
       "endTime": 89.56,
       "german": "Viel Spaß!",
-      "chinese": "祝大家玩得开心！"
+      "chinese": "祝大家玩得开心！",
+      "rhythm": {
+        "stressed": [
+          "Viel",
+          "Spaß"
+        ],
+        "contour": "↘",
+        "note": "修饰词与核心名词饱满重读，祝愿语干脆有力；降调收尾"
+      }
     }
   ]
 }

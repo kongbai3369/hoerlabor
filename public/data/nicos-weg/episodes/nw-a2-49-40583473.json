@@ -19,7 +19,14 @@
           "type": "contraction",
           "note": "hat es 缩略成 Hat’s，t 与 s 连成清塞擦音 [ts]，收尾短促利落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "geschmeckt"
+        ],
+        "contour": "↗",
+        "note": "助动词与代词缩合轻读，重音落过去分词；句末升调询问"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +42,16 @@
           "type": "assimilation",
           "note": "vielen 词尾 -en 弱化为成音节鼻音 [n̩]，顺滑过渡到 Dank。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sehr",
+          "gut",
+          "Dank"
+        ],
+        "contour": "↘",
+        "note": "程度副词与核心名词重读，感叹语气自然；句末降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -57,7 +73,16 @@
           "type": "contraction",
           "note": "auf das 缩略为 aufs，介词与中性定冠词融合成单音节。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Passt",
+          "geht",
+          "Haus"
+        ],
+        "contour": "↘",
+        "note": "实义动词与名词重读，小品词与介冠缩合轻读；句末降调"
+      }
     },
     {
       "id": "c4",
@@ -73,7 +98,16 @@
           "type": "linking",
           "note": "Aber 词尾央元音 [ɐ] 在 fast 语速下带出轻 r 滑向 ich，减弱停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "böse",
+          "Bruder",
+          "vergessen"
+        ],
+        "contour": "↗",
+        "note": "前句定语与名词重读，后句重音落分词；句末升调反问"
+      }
     },
     {
       "id": "c5",
@@ -89,7 +123,16 @@
           "type": "elision",
           "note": "nicht 在日常口语中词尾的 -t 常弱读脱落，听起来接近 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "böser",
+          "Bruder"
+        ],
+        "contour": "↘",
+        "note": "否定词与形容词、名词重读，连词与物主词轻读；句末降调"
+      }
     },
     {
       "id": "c6",
@@ -97,7 +140,14 @@
       "startTime": 19.12,
       "endTime": 19.88,
       "german": "– Danke.",
-      "chinese": "– 谢谢。"
+      "chinese": "– 谢谢。",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "单词礼貌致谢重音落首音节，短促清晰；句末降调收尾"
+      }
     },
     {
       "id": "c7",
@@ -113,7 +163,16 @@
           "type": "assimilation",
           "note": "Konntest 词尾 -st 与 du 词首 d 顺滑同化，常连读成 konn-tes-du。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Konntest",
+          "Nico",
+          "reden"
+        ],
+        "contour": "↗",
+        "note": "专有名词与动词重读，人称、介词与小品词轻读；句末升调"
+      }
     },
     {
       "id": "c8",
@@ -135,7 +194,17 @@
           "type": "assimilation",
           "note": "haben 口语中词尾 -en 常同化为双唇鼻音 [m̩]，快读甚至近乎 ham。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mehr",
+          "weniger",
+          "kaum",
+          "Kontakt"
+        ],
+        "contour": "↘",
+        "note": "对比副词与核心名词重读，小品词ja与介词轻读；句末降调"
+      }
     },
     {
       "id": "c9",
@@ -150,8 +219,22 @@
           "spoken": "nich [nɪç]",
           "type": "elision",
           "note": "句尾 nicht 的 -t 在口语中常轻读甚至脱落，听感近乎 nich。"
+        },
+        {
+          "phrase": "eigentlich",
+          "spoken": "ei(g)n-tlich [ˈaɪ̯ɡn̩tlɪç]",
+          "type": "elision",
+          "note": "多音节词内部在快语速中常弱化中间音节并轻读 -t-，整体紧凑带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wieso",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "疑问词与否定词重读，语气副词轻滑过渡；特殊疑问句降调"
+      }
     },
     {
       "id": "c10",
@@ -173,7 +256,15 @@
           "type": "contraction",
           "note": "eine 在口语中截去词首 ei- 缩略为 ’ne，紧接前词轻读带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lange",
+          "Geschichte"
+        ],
+        "contour": "↘",
+        "note": "形容词与核心名词重读，指示代词与冠词缩合轻读；句末降调"
+      }
     },
     {
       "id": "c11",
@@ -181,7 +272,14 @@
       "startTime": 31.44,
       "endTime": 32.4,
       "german": "– Hm.",
-      "chinese": "– 嗯。"
+      "chinese": "– 嗯。",
+      "rhythm": {
+        "stressed": [
+          "Hm"
+        ],
+        "contour": "↘",
+        "note": "单音节应答词平稳拖长，传递倾听与思考；语气平稳收尾"
+      }
     },
     {
       "id": "c12",
@@ -197,7 +295,15 @@
           "type": "elision",
           "note": "第一人称动词 habe 词尾 -e 在口语中常脱落为 hab，节奏更紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hab",
+          "Zeit"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读，人称代词轻读且动词弱化；句末降调收尾"
+      }
     },
     {
       "id": "c13",
@@ -218,8 +324,24 @@
           "spoken": "ir-gn̩-wie [ˈɪʁɡn̩viː]",
           "type": "elision",
           "note": "irgendwie 中间的 d 在快速口语里常吞音，-en 弱化为成音节鼻音。"
+        },
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Älteste",
+          "immer",
+          "Lieblingssohn",
+          "Eltern"
+        ],
+        "contour": "↘",
+        "note": "名词化词与核心名词重读，系动词与冠词轻读压缩；句末降调"
+      }
     },
     {
       "id": "c14",
@@ -235,7 +357,17 @@
           "type": "linking",
           "note": "hab 省略词尾 -e 后，b 在元音 ich 前恢复浊音并与之连读成 ha-bich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schule",
+          "Gegensatz",
+          "Nico",
+          "studiert"
+        ],
+        "contour": "↗",
+        "note": "名词与动词分词重读，介词短语连读压缩；句末微扬待续"
+      }
     },
     {
       "id": "c15",
@@ -257,7 +389,17 @@
           "type": "assimilation",
           "note": "guten 词尾 -en 弱化为成音节 [n̩]，与 Note 词首鼻音 [n] 无缝衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Studium",
+          "guten",
+          "Note",
+          "abgeschlossen"
+        ],
+        "contour": "↘",
+        "note": "名词、形容词与可分动词分词重读，冠词缩合轻读；句末降调"
+      }
     },
     {
       "id": "c16",
@@ -272,8 +414,24 @@
           "spoken": "bi-nich [bɪn‿ɪç]",
           "type": "linking",
           "note": "bin 词尾 n 与 ich 词首元音跨词连读成 bi-nich，消解元音前喉塞音。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Deutschland",
+          "gegangen",
+          "Firma",
+          "gründen"
+        ],
+        "contour": "↘",
+        "note": "地名、名词与动词重读，助动词与不定式小词轻读；句末降调"
+      }
     },
     {
       "id": "c17",
@@ -281,7 +439,14 @@
       "startTime": 62.76,
       "endTime": 63.92,
       "german": "– Wow.",
-      "chinese": "– 哇。"
+      "chinese": "– 哇。",
+      "rhythm": {
+        "stressed": [
+          "Wow"
+        ],
+        "contour": "↘",
+        "note": "单音节感叹词重读，元音饱满表达惊叹；句末降调收尾"
+      }
     },
     {
       "id": "c18",
@@ -297,7 +462,16 @@
           "type": "elision",
           "note": "Unsere 中间非重读 e 常吞音缩成两音节 unsre，再顺滑连向 Eltern。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Eltern",
+          "sehr",
+          "stolz"
+        ],
+        "contour": "↗",
+        "note": "主语名词、程度副词与形容词重读，系动词轻读；句末微扬待续"
+      }
     },
     {
       "id": "c19",
@@ -318,8 +492,24 @@
           "spoken": "ha-bm̩ [ˈhaːbm̩]",
           "type": "assimilation",
           "note": "句尾 haben 发生双唇鼻音同化，读作闭口收尾的 ha-bm̩。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Arzt",
+          "Anwalt",
+          "Geschäftsführer",
+          "Familie"
+        ],
+        "contour": "↘",
+        "note": "并列职业名词与核心名词重读，连词与冠词轻读；句末降调"
+      }
     },
     {
       "id": "c20",
@@ -334,8 +524,23 @@
           "spoken": "ha-tim-mer [hat‿ˈɪmɐ]",
           "type": "linking",
           "note": "hat 词尾 t 与 immer 词首元音跨词连读成 ha-tim-mer，语流不断开。"
+        },
+        {
+          "phrase": "Vater",
+          "spoken": "Vata [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vater",
+          "immer",
+          "gesagt"
+        ],
+        "contour": "↗",
+        "note": "名词、频度副词与分词重读，物主与助动词轻读；句末微扬引述"
+      }
     },
     {
       "id": "c21",
@@ -343,7 +548,25 @@
       "startTime": 75.04,
       "endTime": 79.8,
       "german": "„Ihr müsst Medizin, Maschinenbau oder Jura studieren. Das hat Zukunft.“",
-      "chinese": "“你们得去学医、学机械制造或者学法律，那些专业才有前途。”"
+      "chinese": "“你们得去学医、学机械制造或者学法律，那些专业才有前途。”",
+      "liaisons": [
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Medizin",
+          "Maschinenbau",
+          "Jura",
+          "Zukunft"
+        ],
+        "contour": "↘",
+        "note": "三个专业名词与句末名词重读，情态动词与代词轻读；句末降调"
+      }
     },
     {
       "id": "c22",
@@ -359,7 +582,16 @@
           "type": "elision",
           "note": "句尾 nicht 词尾的 -t 在口语中常弱读脱落，收尾听感为 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "wollte",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "人名、情态动词与否定词重读，连词与代词轻读；句末降调"
+      }
     },
     {
       "id": "c23",
@@ -375,7 +607,16 @@
           "type": "elision",
           "note": "ist 在辅音 k 前词尾 -t 极易脱落，口语常读作短促的 is。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "kein",
+          "Akademiker"
+        ],
+        "contour": "↘",
+        "note": "人名、否定词与职业名词重读，系动词轻读压缩；句末降调"
+      }
     },
     {
       "id": "c24",
@@ -391,7 +632,17 @@
           "type": "elision",
           "note": "und 词尾 -d 在辅音 p 前常弱读脱落，简化为轻读的 un。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "anpacken",
+          "beruflich",
+          "privat"
+        ],
+        "contour": "↘",
+        "note": "人名、动词及并列副词重读，情态动词与连词轻读；句末降调"
+      }
     },
     {
       "id": "c25",
@@ -406,8 +657,23 @@
           "spoken": "n [n̩]",
           "type": "contraction",
           "note": "ein 在口语中常只保留鼻音缩略为 ’n，紧贴前词轻读。"
+        },
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "immer",
+          "Handwerk",
+          "lernen"
+        ],
+        "contour": "↘",
+        "note": "副词、名词与动词不定式重读，代词与冠词缩合轻读；句末降调"
+      }
     },
     {
       "id": "c26",
@@ -428,8 +694,24 @@
           "spoken": "doch nich [dɔx nɪç]",
           "type": "elision",
           "note": "nicht 在连贯语流中词尾 -t 常省略，与 doch 紧接轻快带过。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "verstehe",
+          "Grund",
+          "nicht",
+          "redet"
+        ],
+        "contour": "↘",
+        "note": "核心动词、名词与否定词重读，小品词doch轻读；句末降调"
+      }
     },
     {
       "id": "c27",
@@ -445,7 +727,17 @@
           "type": "elision",
           "note": "第一人称 hab 省略了词尾 -e，在句尾与 unterstützt 紧凑收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "Grund",
+          "nie",
+          "unterstützt"
+        ],
+        "contour": "↘",
+        "note": "否定应答、名词、副词与分词重读，代词与连词轻读；句末降调"
+      }
     },
     {
       "id": "c28",
@@ -467,7 +759,16 @@
           "type": "contraction",
           "note": "willst 与 du 在快语速中常融合同化，读作连贯的 willste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "jetzt",
+          "willst",
+          "wiedergutmachen"
+        ],
+        "contour": "↗",
+        "note": "时间副词与复合动词重读，代词快速轻读滑过；句末升调询问"
+      }
     },
     {
       "id": "c29",
@@ -483,7 +784,15 @@
           "type": "linking",
           "note": "Keine 词尾弱化元音 -e 与 Ahnung 词首长元音平滑过渡，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Keine",
+          "Ahnung"
+        ],
+        "contour": "↘",
+        "note": "否定词与名词重读，表示无奈思索；句末舒缓降调收尾"
+      }
     },
     {
       "id": "c30",
@@ -499,7 +808,17 @@
           "type": "elision",
           "note": "nicht 在辅音 v 前词尾 -t 常弱读脱落，读作 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vertrauen",
+          "entsteht",
+          "heute",
+          "morgen"
+        ],
+        "contour": "↘",
+        "note": "主语名词、动词与习语时间词重读，介词连读轻化；句末降调"
+      }
     },
     {
       "id": "c31",
@@ -507,7 +826,16 @@
       "startTime": 109.24,
       "endTime": 113.04,
       "german": "– Ich weiß. Ich kann warten.",
-      "chinese": "– 我知道。我可以等。"
+      "chinese": "– 我知道。我可以等。",
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "kann",
+          "warten"
+        ],
+        "contour": "↘",
+        "note": "动词与不定式重读，人称代词与情态词弱化轻读；句末降调"
+      }
     },
     {
       "id": "c32",
@@ -523,7 +851,16 @@
           "type": "elision",
           "note": "macht 词尾 t 在同部位浊音 die 前常合并脱落，听感连成 mach-die。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Firma",
+          "was",
+          "macht"
+        ],
+        "contour": "↘",
+        "note": "主题名词与疑问核心重读，小品词denn与so轻读；特殊疑问降调"
+      }
     },
     {
       "id": "c33",
@@ -545,7 +882,17 @@
           "type": "elision",
           "note": "句尾 ist 词尾 -t 在口语中常弱读脱落，收尾听感为 is。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "entwickeln",
+          "Apps",
+          "Prinzip",
+          "digital"
+        ],
+        "contour": "↘",
+        "note": "动词、名词与形容词重读，连词与系动词轻读压缩；句末降调"
+      }
     },
     {
       "id": "c34",
@@ -553,7 +900,14 @@
       "startTime": 123.84,
       "endTime": 124.68,
       "german": "– Echt?",
-      "chinese": "– 真的吗？"
+      "chinese": "– 真的吗？",
+      "rhythm": {
+        "stressed": [
+          "Echt"
+        ],
+        "contour": "↗",
+        "note": "单词重读表达惊讶求证，音高迅速拉起；句末明显升调"
+      }
     },
     {
       "id": "c35",
@@ -561,7 +915,15 @@
       "startTime": 124.72,
       "endTime": 127.4,
       "german": "– Ja. Wieso?",
-      "chinese": "– 是啊，怎么突然这么问？"
+      "chinese": "– 是啊，怎么突然这么问？",
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "Wieso"
+        ],
+        "contour": "↘",
+        "note": "肯定应答与疑问副词依次重读，语气干脆；特殊疑问降调"
+      }
     },
     {
       "id": "c36",
@@ -577,7 +939,15 @@
           "type": "elision",
           "note": "口语中 habe 省略词尾 -e 变成 hab，使句子开头更轻快紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lange",
+          "Idee"
+        ],
+        "contour": "↗",
+        "note": "时间副词与名词重读，功能词与小品词轻读；句末微扬留悬念"
+      }
     }
   ]
 }

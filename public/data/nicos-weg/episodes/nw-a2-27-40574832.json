@@ -25,7 +25,17 @@
           "type": "linking",
           "note": "einfach 词尾擦音滑向 ist，避免在 i 前顿挫。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "weiß",
+          "Papa",
+          "einfach"
+        ],
+        "contour": "↘",
+        "note": "人名、主句动词与表语形容词重读，连词代词轻读；降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -47,7 +57,17 @@
           "type": "linking",
           "note": "machst 词尾 -t 顺滑连读 immer，避免两词间出现明显停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weißt",
+          "nicht",
+          "immer",
+          "willst"
+        ],
+        "contour": "↘",
+        "note": "动词、否定词与时间副词重读，人称及指示代词轻读；降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -63,7 +83,17 @@
           "type": "linking",
           "note": "hat 词尾塞音 t 直接连入 eine 首元音，读作 ha-teine。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Problem",
+          "Pepe",
+          "Firma",
+          "Deutschland"
+        ],
+        "contour": "↗",
+        "note": "名词与人名、国名重读，冠词物主代词轻读；句末未完语调微扬"
+      }
     },
     {
       "id": "c4",
@@ -79,7 +109,17 @@
           "type": "linking",
           "note": "weißt 词尾 -t 连读弱化的 es，听感近似 weiß-tes。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "verdient",
+          "Geld",
+          "weißt",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "核心动宾与否定表达重读，连词代词轻读压缩；陈述句降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -101,7 +141,17 @@
           "type": "linking",
           "note": "hier 词尾与 auch 元音自然衔接，听感连贯如 hie-rauch。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Möchtest",
+          "eigene",
+          "Firma",
+          "gründen"
+        ],
+        "contour": "↗",
+        "note": "情态动词、形容词与动宾重读，代词冠词轻读；一般疑问句上扬"
+      }
     },
     {
       "id": "c6",
@@ -109,7 +159,23 @@
       "startTime": 21.44,
       "endTime": 24.12,
       "german": "Ich kann dir helfen! Ich kann dich unterstützen.",
-      "chinese": "我可以帮你的！我可以支持你。"
+      "chinese": "我可以帮你的！我可以支持你。",
+      "liaisons": [
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "helfen",
+          "unterstützen"
+        ],
+        "contour": "↘",
+        "note": "句末两个核心动词重读突出意愿，代词情态词轻读；陈述句降调"
+      }
     },
     {
       "id": "c7",
@@ -117,7 +183,15 @@
       "startTime": 24.72,
       "endTime": 26.0,
       "german": "– Nein danke.",
-      "chinese": "– 不用了，谢谢。"
+      "chinese": "– 不用了，谢谢。",
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "danke"
+        ],
+        "contour": "↘",
+        "note": "否定词与礼貌词先后重读，节奏干脆果断；拒绝对答降调收尾"
+      }
     },
     {
       "id": "c8",
@@ -133,7 +207,16 @@
           "type": "linking",
           "note": "deiner 词尾弱化音顺滑滑向 Entscheidung，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "Respekt",
+          "Entscheidung"
+        ],
+        "contour": "↘",
+        "note": "人名与抽象名词重读，代词、介词与冠词轻读连带；降调收尾"
+      }
     },
     {
       "id": "c9",
@@ -149,7 +232,16 @@
           "type": "linking",
           "note": "Aber 弱读词尾直接连读 ich，语流流畅如 Abe-rich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "glaube",
+          "funktioniert",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "主从句动词与否定词重读，连词代词轻读压缩；陈述句降调收尾"
+      }
     },
     {
       "id": "c10",
@@ -157,7 +249,15 @@
       "startTime": 30.28,
       "endTime": 31.28,
       "german": "– Warum nicht?",
-      "chinese": "– 为什么不行？"
+      "chinese": "– 为什么不行？",
+      "rhythm": {
+        "stressed": [
+          "Warum",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "疑问词与否定词共同重读，短促直接；特殊疑问句降调收尾"
+      }
     },
     {
       "id": "c11",
@@ -172,8 +272,22 @@
           "spoken": "nich vorstellen [nɪç ˈfoːɐ̯ʃtɛlən]",
           "type": "elision",
           "note": "nicht 在辅音 v 前常脱落词尾 -t，轻读作 nich vorstellen。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "vorstellen"
+        ],
+        "contour": "↗",
+        "note": "否定词与尾位动词重读，代词及情态词轻读；从句未完语调上扬"
+      }
     },
     {
       "id": "c12",
@@ -195,7 +309,17 @@
           "type": "elision",
           "note": "und 在双唇塞音 p 前省去尾音 -d，弱读为轻短的 un。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hilfe",
+          "Mama",
+          "Papa",
+          "schaffen"
+        ],
+        "contour": "↘",
+        "note": "名词与实义动词重读，连词、代词与介词轻读；陈述句降调收尾"
+      }
     },
     {
       "id": "c13",
@@ -216,8 +340,23 @@
           "spoken": "ich mach [ɪç max]",
           "type": "elision",
           "note": "口语中 mache 常省略词尾 -e，直接读为单音节 mach。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "mach",
+          "auch",
+          "Sorgen"
+        ],
+        "contour": "↘",
+        "note": "动词、副词与核心名词重读，连词代词轻读压缩；陈述句降调"
+      }
     },
     {
       "id": "c14",
@@ -239,7 +378,15 @@
           "type": "linking",
           "note": "ist 词尾 -t 连入重读的 egal，形成清晰的 is-tegal。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "egal",
+          "denkst"
+        ],
+        "contour": "↘",
+        "note": "表语形容词与从句动词重读，人称代词与系动词轻读；降调收尾"
+      }
     },
     {
       "id": "c15",
@@ -260,8 +407,24 @@
           "spoken": "glau-bauch [ɡlaʊ̯p‿aʊ̯x]",
           "type": "linking",
           "note": "glaub 省去 -e 后，词尾清化音 p 直接连入 auch 读成 glau-bauch。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "glaub",
+          "nicht",
+          "Sorgen",
+          "machst"
+        ],
+        "contour": "↘",
+        "note": "否定表达与核心动宾重读，连词代词轻读压缩；陈述句降调收尾"
+      }
     },
     {
       "id": "c16",
@@ -269,7 +432,15 @@
       "startTime": 41.76,
       "endTime": 42.8,
       "german": "– Doch, Nico.",
-      "chinese": "– 我是真的担心，尼科。"
+      "chinese": "– 我是真的担心，尼科。",
+      "rhythm": {
+        "stressed": [
+          "Doch",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "反驳应答词与人名呼语重读，语气坚定有力；陈述句降调收尾"
+      }
     },
     {
       "id": "c17",
@@ -285,7 +456,16 @@
           "type": "linking",
           "note": "willst 词尾 -t 顺滑连读 einfach 首元音，听感如 wills-teinfach。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "willst",
+          "Ruhe",
+          "haben"
+        ],
+        "contour": "↘",
+        "note": "情态动词与动宾短语重读，小品词与物主代词轻读；降调收尾"
+      }
     },
     {
       "id": "c18",
@@ -301,7 +481,16 @@
           "type": "linking",
           "note": "dass 词尾擦音 s 直接连向 ihr，弱化元音前喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "will",
+          "nicht",
+          "streitet"
+        ],
+        "contour": "↘",
+        "note": "意愿动词、否定词与从句动词重读，代词连词轻读；降调收尾"
+      }
     },
     {
       "id": "c19",
@@ -322,8 +511,21 @@
           "spoken": "etwa-süberlegt [ˈɛtvas‿yːbɐˈleːkt]",
           "type": "linking",
           "note": "etwas 词尾擦音 s 顺滑连读 überlegt，语流自然不停顿。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "überlegt"
+        ],
+        "contour": "↘",
+        "note": "句末过去分词重读，主语、助动词与代词轻读连带；降调收尾"
+      }
     },
     {
       "id": "c20",
@@ -331,7 +533,23 @@
       "startTime": 53.12,
       "endTime": 54.72,
       "german": "Ich bleibe hier.",
-      "chinese": "我留在这里。"
+      "chinese": "我留在这里。",
+      "liaisons": [
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "bleibe",
+          "hier"
+        ],
+        "contour": "↘",
+        "note": "动词与地点副词重读表明决定，人称代词轻读；陈述句降调收尾"
+      }
     },
     {
       "id": "c21",
@@ -339,7 +557,15 @@
       "startTime": 55.88,
       "endTime": 56.76,
       "german": "– Wie lange?",
-      "chinese": "– 留多久？"
+      "chinese": "– 留多久？",
+      "rhythm": {
+        "stressed": [
+          "Wie",
+          "lange"
+        ],
+        "contour": "↘",
+        "note": "疑问副词短语重读，重音落在长度副词上；特殊疑问降调收尾"
+      }
     },
     {
       "id": "c22",
@@ -354,8 +580,30 @@
           "spoken": "Ich helf [ɪç hɛlf]",
           "type": "elision",
           "note": "日常口语中 helfe 常省略第一人称词尾 -e，读作短促的 helf。"
+        },
+        {
+          "phrase": "Vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tage",
+          "Wochen",
+          "länger",
+          "helf"
+        ],
+        "contour": "↘",
+        "note": "时间名词、比较副词与动词重读，代词轻读压缩；陈述降调收尾"
+      }
     },
     {
       "id": "c23",
@@ -370,8 +618,23 @@
           "spoken": "überleg’s [yːbɐˈleːks]",
           "type": "contraction",
           "note": "überlege es 在口语中吞掉 -e 并把 es 缩略为 ’s，融成一词。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "nicht",
+          "überleg’s"
+        ],
+        "contour": "↘",
+        "note": "动词与否定词重读，代词及缩略代词附着轻读；陈述句降调收尾"
+      }
     },
     {
       "id": "c24",
@@ -387,7 +650,16 @@
           "type": "contraction",
           "note": "willst du 口语高频融合为 wills-te/wills-tu，代词弱读带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "wo",
+          "hin"
+        ],
+        "contour": "↘",
+        "note": "人名、疑问词与方向副词重读，情态代词轻读；特殊疑问降调"
+      }
     },
     {
       "id": "c25",
@@ -395,7 +667,14 @@
       "startTime": 73.4,
       "endTime": 75.04,
       "german": "– Nach Hause.",
-      "chinese": "– 回家。"
+      "chinese": "– 回家。",
+      "rhythm": {
+        "stressed": [
+          "Hause"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读，方向介词轻读压缩成短促前缀；简短答句降调"
+      }
     }
   ]
 }

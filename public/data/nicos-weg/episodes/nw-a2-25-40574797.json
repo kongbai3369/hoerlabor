@@ -19,7 +19,16 @@
           "type": "contraction",
           "note": "词尾 -t 与 du 相遇常发生清浊融合，听感接近 -stu，跟读时顺滑带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "was",
+          "interessierst"
+        ],
+        "contour": "↘",
+        "note": "人名、疑问词与动词重读，介词代词轻读；特殊疑问句句末降调"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +44,15 @@
           "type": "linking",
           "note": "Ich 词尾软腭擦音轻巧滑向后词元音 i，弱化喉塞音以保持语流连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "interessiere",
+          "Fußball"
+        ],
+        "contour": "↘",
+        "note": "动词与宾语名词重读，代词和介词轻读连带；陈述句降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -51,7 +68,17 @@
           "type": "linking",
           "note": "Noch 词尾小舌擦音直接连读 einer 的起始元音，不作停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "interessiert",
+          "Fußball",
+          "Noch",
+          "einer"
+        ],
+        "contour": "↘",
+        "note": "动词与足球重读，感叹句重音落于数量表达；整体句末降调收尾"
+      }
     },
     {
       "id": "c4",
@@ -59,7 +86,16 @@
       "startTime": 16.44,
       "endTime": 17.96,
       "german": "– Ja, sorry. Ich mag Fußball.",
-      "chinese": "– 是啊，抱歉。我喜欢足球。"
+      "chinese": "– 是啊，抱歉。我喜欢足球。",
+      "rhythm": {
+        "stressed": [
+          "sorry",
+          "mag",
+          "Fußball"
+        ],
+        "contour": "↘",
+        "note": "道歉词与核心动宾重读，人称代词轻读压缩；陈述句降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -67,7 +103,15 @@
       "startTime": 18.0,
       "endTime": 19.68,
       "german": "– Wie alle Männer.",
-      "chinese": "– 跟所有男人一样。"
+      "chinese": "– 跟所有男人一样。",
+      "rhythm": {
+        "stressed": [
+          "alle",
+          "Männer"
+        ],
+        "contour": "↘",
+        "note": "泛指词与名词重读突出范围，比较词轻读；简短感叹降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -83,7 +127,16 @@
           "type": "elision",
           "note": "kannst 夹在辅音间的词尾 -t 在快速口语中常弱化脱落，听感接近 kanns。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kannst",
+          "Nico",
+          "fragen"
+        ],
+        "contour": "↗",
+        "note": "人名与动词重读，人称代词和情态词轻读；未完悬念句末上扬"
+      }
     },
     {
       "id": "c7",
@@ -102,10 +155,19 @@
         {
           "phrase": "für andere",
           "spoken": "fü-randere [fyːɐ̯‿ˈandəʁə]",
-          "type": "linking",
+          "type": "reduction",
           "note": "für 卷舌音/元音化 r 轻柔过渡到 andere，保持词组一体感。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "andere",
+          "Dinge",
+          "interessiert"
+        ],
+        "contour": "↘",
+        "note": "形容词、名词与尾位动词重读，连词介词轻读；陈述句降调收尾"
+      }
     },
     {
       "id": "c8",
@@ -113,7 +175,14 @@
       "startTime": 25.56,
       "endTime": 27.08,
       "german": "– Okay.",
-      "chinese": "– 好的。"
+      "chinese": "– 好的。",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↘",
+        "note": "单核心应答词重读，语气简短平稳；陈述应答句末降调收尾"
+      }
     },
     {
       "id": "c9",
@@ -129,7 +198,14 @@
           "type": "contraction",
           "note": "动词二单尾音 -t 与 du 融合成轻短的 -tu/-te，跟读时不要刻意断开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Interessierst"
+        ],
+        "contour": "↗",
+        "note": "句首动词重读，代词与介词轻读压缩；话语未完悬念上扬"
+      }
     },
     {
       "id": "c10",
@@ -137,7 +213,14 @@
       "startTime": 32.0,
       "endTime": 33.08,
       "german": "Literatur?",
-      "chinese": "文学？"
+      "chinese": "文学？",
+      "rhythm": {
+        "stressed": [
+          "Literatur"
+        ],
+        "contour": "↗",
+        "note": "核心名词重读，重音在末尾音节；试探性疑问句末语调上扬"
+      }
     },
     {
       "id": "c11",
@@ -145,7 +228,14 @@
       "startTime": 33.96,
       "endTime": 35.24,
       "german": "– Literatur?",
-      "chinese": "– 文学？"
+      "chinese": "– 文学？",
+      "rhythm": {
+        "stressed": [
+          "Literatur"
+        ],
+        "contour": "↗",
+        "note": "复述名词尾音节重读，表达惊讶确认；回声疑问句末上扬"
+      }
     },
     {
       "id": "c12",
@@ -167,7 +257,17 @@
           "type": "contraction",
           "note": "日常高频疑问句中 hast du 常缩合为 has-te 或 has-tu，弱读流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Liest",
+          "gerne",
+          "viele",
+          "Bücher"
+        ],
+        "contour": "↗",
+        "note": "动词、副词及数量名词重读，代词连词轻读；一般疑问句上扬"
+      }
     },
     {
       "id": "c13",
@@ -175,7 +275,24 @@
       "startTime": 37.84,
       "endTime": 40.48,
       "german": "Zum Beispiel Romane oder Krimis …",
-      "chinese": "比如小说或者悬疑推理小说……"
+      "chinese": "比如小说或者悬疑推理小说……",
+      "liaisons": [
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Beispiel",
+          "Romane",
+          "Krimis"
+        ],
+        "contour": "↗",
+        "note": "例举名词重读突出对比，介词连词轻读；未完列举语调上扬"
+      }
     },
     {
       "id": "c14",
@@ -183,7 +300,22 @@
       "startTime": 40.56,
       "endTime": 41.92,
       "german": "– Natürlich.",
-      "chinese": "– 当然。"
+      "chinese": "– 当然。",
+      "liaisons": [
+        {
+          "phrase": "Natürlich",
+          "spoken": "natü-lich [naˈtyːɐ̯lɪç]",
+          "type": "elision",
+          "note": "快语速中 r 常弱化为轻滑音或与 l 连缀，听感像少了一拍。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Natürlich"
+        ],
+        "contour": "↘",
+        "note": "核心副词第二音节重读，语气肯定干脆；句末自然降调收尾"
+      }
     },
     {
       "id": "c15",
@@ -191,7 +323,14 @@
       "startTime": 42.56,
       "endTime": 44.24,
       "german": "Ich habe mich …",
-      "chinese": "我……"
+      "chinese": "我……",
+      "rhythm": {
+        "stressed": [
+          "habe"
+        ],
+        "contour": "↗",
+        "note": "助动词短暂重读停顿，人称与反身代词轻读；未完悬念上扬"
+      }
     },
     {
       "id": "c16",
@@ -207,7 +346,15 @@
           "type": "linking",
           "note": "schon 词尾鼻音 n 直接连读 immer，避免在 i 前加入生硬喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schon",
+          "immer"
+        ],
+        "contour": "↗",
+        "note": "时间副词组合重读引导接话，停顿留白；疑问接续句末上扬"
+      }
     },
     {
       "id": "c17",
@@ -223,7 +370,16 @@
           "type": "linking",
           "note": "schon 词尾 n 与 immer 首元音自然连音，语流连贯平顺。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "immer",
+          "Bücher",
+          "interessiert"
+        ],
+        "contour": "↘",
+        "note": "时间副词、名词与过去分词重读，助动词代词轻读；降调收尾"
+      }
     },
     {
       "id": "c18",
@@ -244,8 +400,24 @@
           "spoken": "siche-rauch [ˈzɪçɐ‿aʊ̯x]",
           "type": "linking",
           "note": "sicher 词尾弱化 r 与 auch 的元音直接过渡连读，喉塞音大幅减弱。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "beschäftigst",
+          "gerne",
+          "Politik",
+          "oder"
+        ],
+        "contour": "↗",
+        "note": "动词、副词与名词重读，代词介词轻读；附加疑问词上扬收尾"
+      }
     },
     {
       "id": "c19",
@@ -253,7 +425,15 @@
       "startTime": 53.0,
       "endTime": 54.4,
       "german": "– Politik? Ich? Warum?",
-      "chinese": "– 政治？我？为什么？"
+      "chinese": "– 政治？我？为什么？",
+      "rhythm": {
+        "stressed": [
+          "Politik",
+          "Warum"
+        ],
+        "contour": "↘",
+        "note": "名词与疑问词重读，前两问微扬，末句特殊疑问词降调收尾"
+      }
     },
     {
       "id": "c20",
@@ -269,7 +449,17 @@
           "type": "linking",
           "note": "weil 词尾舌侧音 l 顺滑带出 alle，将两词连成同一音步。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "alle",
+          "Politiker",
+          "viel",
+          "lügen"
+        ],
+        "contour": "↘",
+        "note": "范围词、主语、程度副词与尾动词重读，连词轻读；降调收尾"
+      }
     },
     {
       "id": "c21",
@@ -285,7 +475,17 @@
           "type": "contraction",
           "note": "kannst du 在口语中高频缩合为 kanns-te/kanns-tu，代词重音大幅弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Letzte",
+          "Frage",
+          "besonders",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "定语名词与程度副词短语重读，人称情态词轻读；特殊疑问降调"
+      }
     },
     {
       "id": "c22",
@@ -293,7 +493,14 @@
       "startTime": 63.92,
       "endTime": 65.24,
       "german": "– Hm …",
-      "chinese": "– 嗯……"
+      "chinese": "– 嗯……",
+      "rhythm": {
+        "stressed": [
+          "Hm"
+        ],
+        "contour": "↗",
+        "note": "思考叹词拉长轻缓发音，留出停顿余地；犹豫未完语调微扬"
+      }
     },
     {
       "id": "c23",
@@ -309,7 +516,16 @@
           "type": "contraction",
           "note": "疑问句首 Kannst du 常融合连读成 kanns-te，-t 与 d 合流。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kannst",
+          "Fahrrad",
+          "fahren"
+        ],
+        "contour": "↗",
+        "note": "情态动词与动宾搭配重读，人称代词轻读压缩；一般疑问上扬"
+      }
     },
     {
       "id": "c24",
@@ -325,7 +541,16 @@
           "type": "elision",
           "note": "日常口语中 nicht 在辅音前常省去词尾 -t 弱读为 nich，听感轻快。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "Fahrrad",
+          "fahren"
+        ],
+        "contour": "↘",
+        "note": "否定词与动宾短语重读，主语及情态词轻读；陈述句降调收尾"
+      }
     },
     {
       "id": "c25",
@@ -333,7 +558,14 @@
       "startTime": 70.16,
       "endTime": 70.96,
       "german": "– Wirklich?",
-      "chinese": "– 真的吗？"
+      "chinese": "– 真的吗？",
+      "rhythm": {
+        "stressed": [
+          "Wirklich"
+        ],
+        "contour": "↗",
+        "note": "副词首音节重读表惊讶确认，短促有力；一般疑问语调上扬"
+      }
     },
     {
       "id": "c26",
@@ -341,7 +573,14 @@
       "startTime": 71.4,
       "endTime": 72.0,
       "german": "– Ja.",
-      "chinese": "– 是的。"
+      "chinese": "– 是的。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单字肯定应答清晰重读，语气简短明确；陈述句降调收尾"
+      }
     },
     {
       "id": "c27",
@@ -363,7 +602,17 @@
           "type": "linking",
           "note": "fahren 词尾 -en 弱读为鼻音 n 后直接连向 alle，不作停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "geht",
+          "nicht",
+          "alle",
+          "Fahrrad"
+        ],
+        "contour": "↘",
+        "note": "否定核心与范围名词重读，连词代词轻读；感叹句句末降调"
+      }
     },
     {
       "id": "c28",
@@ -384,8 +633,23 @@
           "spoken": "versprech-es [fɛɐ̯ˈʃpʁɛçə‿əs]",
           "type": "linking",
           "note": "verspreche 词尾弱元音与 es 顺滑融合，es 弱读成轻声 -s。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bringe",
+          "bei",
+          "verspreche"
+        ],
+        "contour": "↘",
+        "note": "动词与可分前缀重读，两句人称代词连读轻化；句末降调收尾"
+      }
     },
     {
       "id": "c29",
@@ -401,7 +665,16 @@
           "type": "contraction",
           "note": "Hast du 口语常融合缩略为 has-te 或 has-tu，语调自然上扬。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hast",
+          "morgen",
+          "Zeit"
+        ],
+        "contour": "↗",
+        "note": "动词、时间副词与名词重读，代词轻读附着；一般疑问上扬"
+      }
     },
     {
       "id": "c30",
@@ -409,7 +682,14 @@
       "startTime": 80.24,
       "endTime": 81.16,
       "german": "– Okay …",
-      "chinese": "– 好吧……"
+      "chinese": "– 好吧……",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↗",
+        "note": "应答词第二音节重读且尾音略拖长，显露犹豫；未完语调上扬"
+      }
     },
     {
       "id": "c31",
@@ -417,7 +697,15 @@
       "startTime": 82.88,
       "endTime": 83.84,
       "german": "– Warte, Selma!",
-      "chinese": "– 等等，塞尔玛！"
+      "chinese": "– 等等，塞尔玛！",
+      "rhythm": {
+        "stressed": [
+          "Warte",
+          "Selma"
+        ],
+        "contour": "↘",
+        "note": "祈使动词与人名呼语重读，节奏紧凑明快；感叹句降调收尾"
+      }
     },
     {
       "id": "c32",
@@ -439,7 +727,17 @@
           "type": "elision",
           "note": "nicht 在辅音 g 前常脱落尾音 -t 读作 nich，使衔接更省力。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "sagen",
+          "nicht",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "主语、实义动词与否定副词重读，情态代词轻读；句末降调"
+      }
     },
     {
       "id": "c33",
@@ -455,7 +753,17 @@
           "type": "elision",
           "note": "nicht 在辅音前常吞去词尾 -t 弱读成 nich，跟读时轻带过即可。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "glaube",
+          "nicht",
+          "gut",
+          "singen"
+        ],
+        "contour": "↗",
+        "note": "主句动词与否定、核心动词重读，代词轻读；试探疑问上扬"
+      }
     },
     {
       "id": "c34",
@@ -477,7 +785,17 @@
           "type": "linking",
           "note": "uns 词尾 s 直接滑向不定冠词 ein，形成连音 un-sein。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gesagt",
+          "bringst",
+          "Weihnachtslied",
+          "bei"
+        ],
+        "contour": "↗",
+        "note": "动词、复合名词与可分前缀重读，冠词代词轻读；追问句末上扬"
+      }
     },
     {
       "id": "c35",
@@ -485,7 +803,14 @@
       "startTime": 95.04,
       "endTime": 96.08,
       "german": "– Ja …",
-      "chinese": "– 是啊……"
+      "chinese": "– 是啊……",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↗",
+        "note": "单字应答微弱拉长，带有迟疑留白感；未完悬念语调微扬"
+      }
     },
     {
       "id": "c36",
@@ -493,7 +818,14 @@
       "startTime": 96.12,
       "endTime": 97.04,
       "german": "– Na dann …",
-      "chinese": "– 那好吧……"
+      "chinese": "– 那好吧……",
+      "rhythm": {
+        "stressed": [
+          "dann"
+        ],
+        "contour": "↗",
+        "note": "小品词轻读带过，时间副词短暂重读拖尾；未完悬念上扬"
+      }
     }
   ]
 }

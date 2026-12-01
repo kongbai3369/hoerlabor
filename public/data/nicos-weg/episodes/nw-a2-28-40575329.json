@@ -18,8 +18,24 @@
           "spoken": "do-chaus [dɔx‿aʊ̯s]",
           "type": "linking",
           "note": "doch 词尾擦音直接滑向 aus，将修饰语与后词连成一体。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mädels",
+          "reicht",
+          "Wochen",
+          "Bad"
+        ],
+        "contour": "↘",
+        "note": "呼语、动词、时间与清洁对象重读，小品词冠词轻读；降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +43,16 @@
       "startTime": 15.2,
       "endTime": 16.76,
       "german": "– Alle zwei Wochen? – Ja!",
-      "chinese": "– 每两周一次？ – 是啊！"
+      "chinese": "– 每两周一次？ – 是啊！",
+      "rhythm": {
+        "stressed": [
+          "Alle",
+          "zwei",
+          "Wochen"
+        ],
+        "contour": "↘",
+        "note": "前句数量名词上扬反问，末尾肯定感叹词重读；整体降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +68,16 @@
           "type": "linking",
           "note": "Vergiss 词尾 s 直接连读弱化代词 es，听感近似 Vergis-ses。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vergiss",
+          "öfter",
+          "putzen"
+        ],
+        "contour": "↘",
+        "note": "祈使动词、比较副词与尾动词重读，代词情态词轻读；降调收尾"
+      }
     },
     {
       "id": "c4",
@@ -58,8 +92,24 @@
           "spoken": "no-cheinen [nɔx‿ˈaɪ̯nən]",
           "type": "linking",
           "note": "noch 词尾小舌擦音连入 einen 首元音，避免明显喉塞停顿。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lisa",
+          "gratuliere",
+          "noch",
+          "Job"
+        ],
+        "contour": "↘",
+        "note": "人名、动词与名词短语重读，代词与冠词轻读；陈述句降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -67,7 +117,16 @@
       "startTime": 21.16,
       "endTime": 22.92,
       "german": "Du kannst täglich das Bad putzen.",
-      "chinese": "你可以天天打扫浴室了。"
+      "chinese": "你可以天天打扫浴室了。",
+      "rhythm": {
+        "stressed": [
+          "täglich",
+          "Bad",
+          "putzen"
+        ],
+        "contour": "↘",
+        "note": "频率副词与动宾短语重读，代词情态词冠词轻读；陈述句降调"
+      }
     },
     {
       "id": "c6",
@@ -75,7 +134,14 @@
       "startTime": 23.0,
       "endTime": 23.6,
       "german": "– Witzig!",
-      "chinese": "– 真好笑！"
+      "chinese": "– 真好笑！",
+      "rhythm": {
+        "stressed": [
+          "Witzig"
+        ],
+        "contour": "↘",
+        "note": "反讽形容词首音节重读，语气略带讽刺感；简短感叹句降调"
+      }
     },
     {
       "id": "c7",
@@ -96,8 +162,24 @@
           "spoken": "gra(d) nich [ɡʁaːt nɪç]",
           "type": "elision",
           "note": "grad 为 gerade 的口语缩略，后续 nicht 亦常吞掉 -t 读作 nich。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hört",
+          "auf",
+          "nicht",
+          "schaffen"
+        ],
+        "contour": "↘",
+        "note": "动词及可分前缀、否定与尾动词重读，代词轻读；陈述降调收尾"
+      }
     },
     {
       "id": "c8",
@@ -105,7 +187,22 @@
       "startTime": 26.92,
       "endTime": 27.68,
       "german": "– Was denn?",
-      "chinese": "– 怎么了？"
+      "chinese": "– 怎么了？",
+      "liaisons": [
+        {
+          "phrase": "Was denn",
+          "spoken": "was’n [vasn̩]",
+          "type": "contraction",
+          "note": "口语中 denn 常缩略为 ’n 并紧接在 was 后，读作紧凑的 was’n。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was"
+        ],
+        "contour": "↘",
+        "note": "疑问代词重读突出追问焦点，语气小品词轻读；特殊疑问降调"
+      }
     },
     {
       "id": "c9",
@@ -113,7 +210,16 @@
       "startTime": 28.24,
       "endTime": 30.48,
       "german": "– Die Sprachkurse, die ehrenamtlichen Sachen.",
-      "chinese": "– 语言课，还有志愿者的那些活儿。"
+      "chinese": "– 语言课，还有志愿者的那些活儿。",
+      "rhythm": {
+        "stressed": [
+          "Sprachkurse",
+          "ehrenamtlichen",
+          "Sachen"
+        ],
+        "contour": "↘",
+        "note": "复合名词与定语形容词重读，定冠词轻读压缩；陈述列举降调"
+      }
     },
     {
       "id": "c10",
@@ -121,7 +227,25 @@
       "startTime": 30.52,
       "endTime": 32.84,
       "german": "Ich will mich ja weiter engagieren. Die Arbeit gefällt mir,",
-      "chinese": "我是真想继续做下去，我很喜欢这份工作，"
+      "chinese": "我是真想继续做下去，我很喜欢这份工作，",
+      "liaisons": [
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiter",
+          "engagieren",
+          "Arbeit",
+          "gefällt"
+        ],
+        "contour": "↗",
+        "note": "副词、名词与核心动词重读，小品词代词轻读；逗号未完微扬"
+      }
     },
     {
       "id": "c11",
@@ -136,8 +260,24 @@
           "spoken": "ha-bich [hap‿ɪç]",
           "type": "linking",
           "note": "hab 省去词尾 -e 后直接连读 ich，听感清晰如 ha-bich。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Job",
+          "keine",
+          "Zeit",
+          "mehr"
+        ],
+        "contour": "↘",
+        "note": "名词与否定时间短语重读，介词冠词连词轻读；陈述句降调收尾"
+      }
     },
     {
       "id": "c12",
@@ -153,7 +293,16 @@
           "type": "linking",
           "note": "bin 词尾鼻音 n 顺滑连入 etwas，弱化元音前的喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Entschuldigung",
+          "etwas",
+          "spät"
+        ],
+        "contour": "↘",
+        "note": "道歉名词与时间程度副词重读，系动词代词轻读；陈述句降调"
+      }
     },
     {
       "id": "c13",
@@ -174,8 +323,24 @@
           "spoken": "nix [nɪks]",
           "type": "elision",
           "note": "nix 是 nichts 在日常口语中的高频吞音缩略形式，省去词尾 -ts。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Problem",
+          "sowieso",
+          "nix",
+          "sagen"
+        ],
+        "contour": "↘",
+        "note": "名词、副词与核心动词重读，小品词代词轻读；讽刺陈述降调"
+      }
     },
     {
       "id": "c14",
@@ -183,7 +348,16 @@
       "startTime": 39.08,
       "endTime": 41.24,
       "german": "– Hier: der neue WG-Plan.",
-      "chinese": "– 给，这是新的合租值日表。"
+      "chinese": "– 给，这是新的合租值日表。",
+      "rhythm": {
+        "stressed": [
+          "Hier",
+          "neue",
+          "WG-Plan"
+        ],
+        "contour": "↘",
+        "note": "指示副词与形容词、复合名词重读，冠词轻读；陈述句降调收尾"
+      }
     },
     {
       "id": "c15",
@@ -191,7 +365,17 @@
       "startTime": 43.24,
       "endTime": 45.12,
       "german": "– Der Plan sieht fair aus.",
-      "chinese": "– 这份值日表看着挺公平的。"
+      "chinese": "– 这份值日表看着挺公平的。",
+      "rhythm": {
+        "stressed": [
+          "Plan",
+          "sieht",
+          "fair",
+          "aus"
+        ],
+        "contour": "↘",
+        "note": "名词、动词与评价词、可分前缀重读，冠词轻读；陈述句降调"
+      }
     },
     {
       "id": "c16",
@@ -207,7 +391,14 @@
           "type": "contraction",
           "note": "Siehst du 在口语中高频缩合为 Siehs-te/Siehs-tu，语调自然上扬。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Siehst"
+        ],
+        "contour": "↗",
+        "note": "句首动词重读询问认同，人称代词轻读附着；一般疑问句上扬"
+      }
     },
     {
       "id": "c17",
@@ -215,7 +406,24 @@
       "startTime": 49.56,
       "endTime": 51.2,
       "german": "Lisa, wie können wir dir helfen?",
-      "chinese": "丽莎，我们能怎么帮你呢？"
+      "chinese": "丽莎，我们能怎么帮你呢？",
+      "liaisons": [
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lisa",
+          "wie",
+          "helfen"
+        ],
+        "contour": "↘",
+        "note": "呼语、疑问词与尾位动词重读，情态与代词轻读；特殊疑问降调"
+      }
     },
     {
       "id": "c18",
@@ -223,7 +431,15 @@
       "startTime": 51.44,
       "endTime": 52.88,
       "german": "– Ich weiß nicht.",
-      "chinese": "– 我也不知道。"
+      "chinese": "– 我也不知道。",
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "动词与否定词先后重读，句首人称代词轻读；陈述句降调收尾"
+      }
     },
     {
       "id": "c19",
@@ -238,8 +454,30 @@
           "spoken": "ers-mal [eːɐ̯s maːl]",
           "type": "elision",
           "note": "erst mal 中间塞音 -t 在 m 前常弱读脱落，听感接近 ers-mal。"
+        },
+        {
+          "phrase": "vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "vielleicht",
+          "Aufgaben",
+          "WG",
+          "übernehmen"
+        ],
+        "contour": "↗",
+        "note": "副词、名词与尾位动词重读，小品词介词冠词轻读；未完微扬"
+      }
     },
     {
       "id": "c20",
@@ -247,7 +485,15 @@
       "startTime": 56.88,
       "endTime": 58.44,
       "german": "für die ersten Wochen.",
-      "chinese": "先替你干头几周。"
+      "chinese": "先替你干头几周。",
+      "rhythm": {
+        "stressed": [
+          "ersten",
+          "Wochen"
+        ],
+        "contour": "↘",
+        "note": "序数词与时间名词重读补充说明，介词冠词轻读；句末降调"
+      }
     },
     {
       "id": "c21",
@@ -255,7 +501,16 @@
       "startTime": 58.88,
       "endTime": 60.72,
       "german": "Sebastian kann für dich das Bad putzen.",
-      "chinese": "塞巴斯蒂安可以帮你打扫浴室。"
+      "chinese": "塞巴斯蒂安可以帮你打扫浴室。",
+      "rhythm": {
+        "stressed": [
+          "Sebastian",
+          "Bad",
+          "putzen"
+        ],
+        "contour": "↘",
+        "note": "人名与动宾名词重读，情态动词、介词与冠词轻读；降调收尾"
+      }
     },
     {
       "id": "c22",
@@ -263,7 +518,14 @@
       "startTime": 60.8,
       "endTime": 61.68,
       "german": "– Was?",
-      "chinese": "– 什么？"
+      "chinese": "– 什么？",
+      "rhythm": {
+        "stressed": [
+          "Was"
+        ],
+        "contour": "↗",
+        "note": "单个疑问代词陡然重读表震惊追问，短促有力；惊讶反问上扬"
+      }
     },
     {
       "id": "c23",
@@ -291,7 +553,17 @@
           "type": "linking",
           "note": "代词 du 滑向 auch 时弱化停顿，两词自然连贯成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "schaden",
+          "Übung",
+          "schneller"
+        ],
+        "contour": "↘",
+        "note": "否定、动词、名词与比较级重读，感叹词代词轻读；降调收尾"
+      }
     },
     {
       "id": "c24",
@@ -299,7 +571,15 @@
       "startTime": 64.68,
       "endTime": 65.84,
       "german": "– Sehr witzig!",
-      "chinese": "– 真是太好笑了！"
+      "chinese": "– 真是太好笑了！",
+      "rhythm": {
+        "stressed": [
+          "Sehr",
+          "witzig"
+        ],
+        "contour": "↘",
+        "note": "程度副词与反讽形容词重读，语气略带无奈；感叹句降调收尾"
+      }
     },
     {
       "id": "c25",
@@ -315,7 +595,16 @@
           "type": "contraction",
           "note": "sagst du 口语常缩合为 sags-te/sags-tu，-t 与 d 融合弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "was",
+          "sagst"
+        ],
+        "contour": "↘",
+        "note": "人名、疑问词与动词重读，代词及指示副词轻读；特殊疑问降调"
+      }
     },
     {
       "id": "c26",
@@ -323,7 +612,15 @@
       "startTime": 67.64,
       "endTime": 68.88,
       "german": "– Ja! Klar!",
-      "chinese": "– 好啊！当然没问题！"
+      "chinese": "– 好啊！当然没问题！",
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "Klar"
+        ],
+        "contour": "↘",
+        "note": "两个肯定词依次重读，语气爽快干脆；双重感叹句降调收尾"
+      }
     },
     {
       "id": "c27",
@@ -331,7 +628,15 @@
       "startTime": 68.96,
       "endTime": 70.96,
       "german": "– Nico, warum ...?",
-      "chinese": "– 尼科，你怎么……？"
+      "chinese": "– 尼科，你怎么……？",
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "warum"
+        ],
+        "contour": "↗",
+        "note": "呼语与疑问词重读后戛然而止，留白追问；未完疑问语调上扬"
+      }
     },
     {
       "id": "c28",
@@ -353,7 +658,17 @@
           "type": "contraction",
           "note": "ein 在口语中缩略为 ’n 并紧附于介词 für 之后，读作 für’n。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "Leute",
+          "paar",
+          "Wochen"
+        ],
+        "contour": "↘",
+        "note": "感谢词、呼语与时间短语重读，缩略冠词轻读；陈述句降调收尾"
+      }
     },
     {
       "id": "c29",
@@ -368,8 +683,23 @@
           "spoken": "Ich mach [ɪç max]",
           "type": "elision",
           "note": "第一人称 mache 口语中常吞掉词尾 -e，直接读作单音节 mach。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "mach",
+          "wieder",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "动词与副词、形容词重读表达承诺，代词轻读；陈述句降调收尾"
+      }
     },
     {
       "id": "c30",
@@ -377,7 +707,14 @@
       "startTime": 74.48,
       "endTime": 75.48,
       "german": "– Gerne!",
-      "chinese": "– 不客气！"
+      "chinese": "– 不客气！",
+      "rhythm": {
+        "stressed": [
+          "Gerne"
+        ],
+        "contour": "↘",
+        "note": "礼貌副词首音节重读，语气热情友好；简短感叹句降调收尾"
+      }
     }
   ]
 }

@@ -19,7 +19,16 @@
           "type": "linking",
           "note": "hast 词尾 -t 与 auch 词首元音弱化喉塞音后连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Selma",
+          "Fotos",
+          "mitgebracht"
+        ],
+        "contour": "↘",
+        "note": "人名、名词与可分动词重读，代词与助动词轻读，降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +44,17 @@
           "type": "assimilation",
           "note": "动词词尾 -en 弱读为成音节鼻音 n̩，与前面的 g 顺滑连缀。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fotos",
+          "zeigen",
+          "Heimatstadt",
+          "Syrien"
+        ],
+        "contour": "↘",
+        "note": "核心名词、动词与地名重读，话语词与冠词轻读，降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -56,8 +75,22 @@
           "spoken": "gewohnt ha-bm̩ [ɡəˈvoːnt ˈhaːbm̩]",
           "type": "assimilation",
           "note": "haben 口语常同化缩读为 ha-bm̩ 甚至 ham，轻快收尾带过。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Straße",
+          "gewohnt"
+        ],
+        "contour": "↘",
+        "note": "名词与实义动词重读，指示与关系代词及助动词轻读，降调"
+      }
     },
     {
       "id": "c4",
@@ -85,7 +118,17 @@
           "type": "linking",
           "note": "词尾爆破音 t 与介词 an 词首元音自然跨词连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schön",
+          "sehe",
+          "sofort",
+          "Urlaub"
+        ],
+        "contour": "↘",
+        "note": "形容词、动词、副词与名词重读，连词代词轻读，句末降调"
+      }
     },
     {
       "id": "c5",
@@ -101,7 +144,17 @@
           "type": "linking",
           "note": "动词词尾 -t 与人称代词 ihr 元音连读，保持语气连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Selma",
+          "spricht",
+          "Notizen",
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "人名、动词与核心名词重读，连词与情态动词轻读，降调"
+      }
     },
     {
       "id": "c6",
@@ -117,7 +170,16 @@
           "type": "assimilation",
           "note": "名词词尾 -en 在鼻音前省略元音，直接由 d 过渡到成音节鼻音 n̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "viele",
+          "Touristen",
+          "Frieden"
+        ],
+        "contour": "↘",
+        "note": "形容词与核心名词重读，形式主语、动词与连词轻读，降调"
+      }
     },
     {
       "id": "c7",
@@ -139,7 +201,15 @@
           "type": "linking",
           "note": "ist 尾音 t 与 alles 词首元音连读，流畅不卡顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "jetzt",
+          "anders"
+        ],
+        "contour": "↘",
+        "note": "时间副词与表语副词重读，连词、系动词与代词轻读，降调"
+      }
     },
     {
       "id": "c8",
@@ -147,7 +217,16 @@
       "startTime": 30.84,
       "endTime": 33.28,
       "german": "Viele Häuser und Wohnungen sind zerstört.",
-      "chinese": "许多房屋和公寓都被毁了。"
+      "chinese": "许多房屋和公寓都被毁了。",
+      "rhythm": {
+        "stressed": [
+          "Häuser",
+          "Wohnungen",
+          "zerstört"
+        ],
+        "contour": "↘",
+        "note": "主语并列名词与表语分词重读，系动词轻读压缩，句末降调"
+      }
     },
     {
       "id": "c9",
@@ -155,7 +234,16 @@
       "startTime": 33.36,
       "endTime": 35.8,
       "german": "Sehr viele Menschen sind vor dem Krieg geflohen,",
-      "chinese": "大批民众因为战争而逃离，"
+      "chinese": "大批民众因为战争而逃离，",
+      "rhythm": {
+        "stressed": [
+          "Menschen",
+          "Krieg",
+          "geflohen"
+        ],
+        "contour": "↗",
+        "note": "名词与过去分词重读，助动词与介冠词轻读，逗号未完微升"
+      }
     },
     {
       "id": "c10",
@@ -170,8 +258,23 @@
           "spoken": "un-des [ʊnt‿əs]",
           "type": "linking",
           "note": "und 词尾辅音与弱读代词 es 跨词连读，整体轻快带过。"
+        },
+        {
+          "phrase": "natürlich",
+          "spoken": "natü-lich [naˈtyːɐ̯lɪç]",
+          "type": "elision",
+          "note": "快语速中 r 常弱化为轻滑音或与 l 连缀，听感像少了一拍。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kommen",
+          "lange",
+          "Touristen"
+        ],
+        "contour": "↘",
+        "note": "动词、时间副词与名词重读，连词及语气小品词轻读，降调"
+      }
     },
     {
       "id": "c11",
@@ -199,7 +302,17 @@
           "type": "linking",
           "note": "副词 oft 尾音 t 与介词 an 词首元音自然跨词连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zurück",
+          "Denkst",
+          "oft",
+          "Heimat"
+        ],
+        "contour": "↗",
+        "note": "核心动词、频率副词与名词重读，情态动词轻读，一般疑问升调"
+      }
     },
     {
       "id": "c12",
@@ -215,7 +328,17 @@
           "type": "linking",
           "note": "oft 词尾 t 与介词 an 词首元音跨词连读，喉塞音弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "denke",
+          "sehr",
+          "oft",
+          "Heimat"
+        ],
+        "contour": "↘",
+        "note": "动词、副词短语与名词重读，代词与介词轻读，陈述降调"
+      }
     },
     {
       "id": "c13",
@@ -243,7 +366,17 @@
           "type": "linking",
           "note": "口语快读时 Hause 词首 h 常弱化，与前面 nach 顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schön",
+          "gerne",
+          "zurück",
+          "Hause"
+        ],
+        "contour": "↘",
+        "note": "形容词与方向副词、名词重读，代词与情态动词轻读，降调"
+      }
     },
     {
       "id": "c14",
@@ -259,7 +392,15 @@
           "type": "elision",
           "note": "nicht 在双唇音 m 前词尾 -t 常吞音弱读成 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Moment",
+          "möglich"
+        ],
+        "contour": "↘",
+        "note": "时间名词与核心形容词重读，连词、系动词与否定词轻读降调"
+      }
     },
     {
       "id": "c15",
@@ -281,7 +422,17 @@
           "type": "linking",
           "note": "hier 尾音与不定冠词 ein 元音顺滑连读，语流自然不停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "versuchen",
+          "neues",
+          "Leben",
+          "beginnen"
+        ],
+        "contour": "↘",
+        "note": "实义动词、形容词与名词重读，不定式小品词zu轻读，降调"
+      }
     },
     {
       "id": "c16",
@@ -289,7 +440,15 @@
       "startTime": 55.36,
       "endTime": 57.28,
       "german": "– Schicke Krone.",
-      "chinese": "– 这顶皇冠真好看。"
+      "chinese": "– 这顶皇冠真好看。",
+      "rhythm": {
+        "stressed": [
+          "Schicke",
+          "Krone"
+        ],
+        "contour": "↘",
+        "note": "形容词与名词双核重读，赞叹语气自然饱满，句末降调收尾"
+      }
     },
     {
       "id": "c17",
@@ -297,7 +456,15 @@
       "startTime": 58.92,
       "endTime": 62.08,
       "german": "– Ja, das war mein sechzehnter Geburtstag.",
-      "chinese": "– 是的，那是我十六岁生日的时候。"
+      "chinese": "– 是的，那是我十六岁生日的时候。",
+      "rhythm": {
+        "stressed": [
+          "sechzehnter",
+          "Geburtstag"
+        ],
+        "contour": "↘",
+        "note": "序数词与核心名词重读，代词、系动词与物主代词轻读，降调"
+      }
     },
     {
       "id": "c18",
@@ -319,7 +486,17 @@
           "type": "assimilation",
           "note": "助动词 haben 在语流中常同化缩读为 ha-bm̩ 甚至 ham。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "erinner",
+          "gut",
+          "toll",
+          "gefeiert"
+        ],
+        "contour": "↘",
+        "note": "核心动词与评价副词重读，缩合与人称代词、助动词轻读降调"
+      }
     },
     {
       "id": "c19",
@@ -341,7 +518,17 @@
           "type": "linking",
           "note": "介词 am 鼻音 m 与 Abend 词首元音直接连读，不另作停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "viel",
+          "essen",
+          "Abend",
+          "schlecht"
+        ],
+        "contour": "↘",
+        "note": "量词、不定式、名词与形容词重读，功能词连读轻化，降调"
+      }
     },
     {
       "id": "c20",
@@ -357,7 +544,14 @@
           "type": "linking",
           "note": "das 尾音 s 与 Ihre 元音跨词连读，同时将重音落在 Ihre 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Familie"
+        ],
+        "contour": "↗",
+        "note": "句末名词单核重读，系动词与尊称代词轻读，一般疑问升调"
+      }
     },
     {
       "id": "c21",
@@ -379,7 +573,17 @@
           "type": "linking",
           "note": "动词 bin 尾音 n 与主语 ich 消除喉塞音直接连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "genau",
+          "Familie",
+          "kleine",
+          "Mädchen"
+        ],
+        "contour": "↘",
+        "note": "副词、名词与定语形容词重读，指示代词与系动词轻读，降调"
+      }
     },
     {
       "id": "c22",
@@ -395,7 +599,15 @@
           "type": "linking",
           "note": "代词 mich 尾音 ch 与不定冠词 ein 连读，顺滑不卡顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "besonderer",
+          "Tag"
+        ],
+        "contour": "↗",
+        "note": "形容词与名词重读，代词、介词与系动词轻读，逗号未完微升"
+      }
     },
     {
       "id": "c23",
@@ -411,7 +623,17 @@
           "type": "linking",
           "note": "连词 weil 尾音 l 与代词 ich 连读，喉塞音弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "erste",
+          "neues",
+          "Kleid",
+          "anhatte"
+        ],
+        "contour": "↘",
+        "note": "序数词、形容词、名词与动词重读，连词与代词轻读，降调"
+      }
     },
     {
       "id": "c24",
@@ -433,7 +655,17 @@
           "type": "elision",
           "note": "nicht 在擦音 s 前词尾 -t 常弱读脱落，令衔接更省力流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Besonderes",
+          "Eltern",
+          "Geld",
+          "damals"
+        ],
+        "contour": "↘",
+        "note": "核心名词与时间副词重读，代词与动词轻读压缩，句末降调"
+      }
     },
     {
       "id": "c25",
@@ -455,7 +687,17 @@
           "type": "elision",
           "note": "und 在辅音 d 前词尾 -d 常弱读脱落或同化合并。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Dank",
+          "tollen",
+          "Geschichten",
+          "Fotos"
+        ],
+        "contour": "↘",
+        "note": "核心名词与形容词重读，介词、冠词与连词轻读，致谢降调"
+      }
     },
     {
       "id": "c26",
@@ -476,8 +718,22 @@
           "spoken": "war-sauch [vaːɐ̯s‿aʊ̯x]",
           "type": "linking",
           "note": "缩略后的 s 尾音紧接着与 auch 词首元音跨词连读。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "war’s",
+          "wieder"
+        ],
+        "contour": "↘",
+        "note": "缩合动词与时间副词重读，语气小品词轻读带过，句末降调"
+      }
     },
     {
       "id": "c27",
@@ -505,7 +761,16 @@
           "type": "linking",
           "note": "noch 尾音 ch 与不定冠词 ein 连读，避免逐词生硬停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Selma",
+          "Foto",
+          "machen"
+        ],
+        "contour": "↗",
+        "note": "人名、名词与实义动词重读，情态动词与介词轻读，疑问升调"
+      }
     },
     {
       "id": "c28",
@@ -513,7 +778,14 @@
       "startTime": 96.08,
       "endTime": 97.12,
       "german": "– Klar.",
-      "chinese": "– 当然可以。"
+      "chinese": "– 当然可以。",
+      "rhythm": {
+        "stressed": [
+          "Klar"
+        ],
+        "contour": "↘",
+        "note": "肯定副词单核重读，干脆爽快不拖音，句末降调收尾"
+      }
     }
   ]
 }

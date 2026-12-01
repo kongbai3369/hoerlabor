@@ -19,7 +19,17 @@
           "type": "linking",
           "note": "词尾辅音 t 与后词首元音因喉塞音弱化而直接连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Beschreiben",
+          "Worten",
+          "Partnersuche",
+          "erleichtern"
+        ],
+        "contour": "↘",
+        "note": "核心动词与名词重读，代词介词轻读连贯；句末降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +37,15 @@
       "startTime": 13.76,
       "endTime": 21.04,
       "german": "Mein Name ist … Milan.",
-      "chinese": "我叫……米兰。"
+      "chinese": "我叫……米兰。",
+      "rhythm": {
+        "stressed": [
+          "Name",
+          "Milan"
+        ],
+        "contour": "↘",
+        "note": "主语名词与人名重读，系动词与物主代词轻读；句末降调"
+      }
     },
     {
       "id": "c3",
@@ -48,8 +66,24 @@
           "spoken": "seh-raktiv [zeːɐ̯‿akˈtiːf]",
           "type": "linking",
           "note": "弱化的 r 音与后词首元音直接连缀，语流更连贯。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "75",
+          "Jahre",
+          "trotzdem",
+          "aktiv"
+        ],
+        "contour": "↘",
+        "note": "年龄名词、转折副词及形容词重读，系动词轻读；句末降调"
+      }
     },
     {
       "id": "c4",
@@ -65,7 +99,15 @@
           "type": "linking",
           "note": "词尾清擦音 s 与后词首元音 o 跨词连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "alles",
+          "offen"
+        ],
+        "contour": "↘",
+        "note": "核心不定代词与形容词重读，系动词及介词轻读；降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -81,7 +123,14 @@
           "type": "linking",
           "note": "词尾鼻音 n 与不定冠词首元音直接拼读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bin"
+        ],
+        "contour": "↗",
+        "note": "动词短暂撑起节奏，主语代词与冠词轻读；未完悬念上扬"
+      }
     },
     {
       "id": "c6",
@@ -89,7 +138,16 @@
       "startTime": 42.44,
       "endTime": 47.44,
       "german": "humorvoller, loyaler Mann",
-      "chinese": "幽默、忠诚的男人"
+      "chinese": "幽默、忠诚的男人",
+      "rhythm": {
+        "stressed": [
+          "humorvoller",
+          "loyaler",
+          "Mann"
+        ],
+        "contour": "↗",
+        "note": "并列形容词与核心名词依次重读，节奏清晰；语调微扬延续"
+      }
     },
     {
       "id": "c7",
@@ -105,7 +163,17 @@
           "type": "linking",
           "note": "口语中动词词尾 -e 弱化并与后面的不定冠词连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "suche",
+          "sportliche",
+          "charmante",
+          "Frau"
+        ],
+        "contour": "↗",
+        "note": "动词及修饰形容词与名词重读，连词冠词轻读；尾音未完上扬"
+      }
     },
     {
       "id": "c8",
@@ -113,7 +181,14 @@
       "startTime": 59.28,
       "endTime": 60.08,
       "german": "– Jacques?",
-      "chinese": "– 雅克？"
+      "chinese": "– 雅克？",
+      "rhythm": {
+        "stressed": [
+          "Jacques"
+        ],
+        "contour": "↗",
+        "note": "呼唤人名重读，音高由低向高探询；疑问语气明显上扬"
+      }
     },
     {
       "id": "c9",
@@ -121,7 +196,14 @@
       "startTime": 60.12,
       "endTime": 61.08,
       "german": "– Inge!",
-      "chinese": "– 英格！"
+      "chinese": "– 英格！",
+      "rhythm": {
+        "stressed": [
+          "Inge"
+        ],
+        "contour": "↘",
+        "note": "人名重读突出惊喜感，音节干脆有力；感叹句末降调收尾"
+      }
     },
     {
       "id": "c10",
@@ -137,7 +219,15 @@
           "type": "contraction",
           "note": "第二人称变位词尾 t 与人称代词 du 在快读中缩略连读，d 趋于清化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Warst",
+          "Bank"
+        ],
+        "contour": "↗",
+        "note": "句首动词与句末名词重读，代词介词冠词轻读；一般疑问上扬"
+      }
     },
     {
       "id": "c11",
@@ -145,7 +235,15 @@
       "startTime": 64.24,
       "endTime": 66.16,
       "german": "– Ja, ich war bei der Bank.",
-      "chinese": "– 去了，我去过银行了。"
+      "chinese": "– 去了，我去过银行了。",
+      "rhythm": {
+        "stressed": [
+          "war",
+          "Bank"
+        ],
+        "contour": "↘",
+        "note": "动词与地点名词重读，应答词及代词介词轻读；陈述句末降调"
+      }
     },
     {
       "id": "c12",
@@ -153,7 +251,14 @@
       "startTime": 66.24,
       "endTime": 67.28,
       "german": "– Und?",
-      "chinese": "– 怎么样？"
+      "chinese": "– 怎么样？",
+      "rhythm": {
+        "stressed": [
+          "Und"
+        ],
+        "contour": "↗",
+        "note": "唯一连词承载追问重音，短促清晰；探询语气明显上扬"
+      }
     },
     {
       "id": "c13",
@@ -168,8 +273,23 @@
           "spoken": "no-chirgendein [nɔx‿ˈɪʁɡn̩taɪ̯n]",
           "type": "linking",
           "note": "小舌擦音 ch 与后词首元音 i 弱化喉塞音并连读。"
+        },
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gibt",
+          "immer",
+          "Problem"
+        ],
+        "contour": "↘",
+        "note": "动词、时间副词与名词重读，虚主语与不定代词轻读；降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -185,7 +305,14 @@
           "type": "contraction",
           "note": "日常口语高频缩略，hast 与 du 常紧缩读作 has-te 或 has-tu。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hast"
+        ],
+        "contour": "↗",
+        "note": "句首助动词重读起势，主语代词轻读弱化；未完问句语调上扬"
+      }
     },
     {
       "id": "c15",
@@ -201,7 +328,16 @@
           "type": "linking",
           "note": "口语快读时 habe 词尾 -e 弱化，与后词 alle 顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wichtigen",
+          "Formulare",
+          "ausgefüllt"
+        ],
+        "contour": "↗",
+        "note": "形容词、名词与过去分词重读，助动词与代词轻读；逗号微扬延续"
+      }
     },
     {
       "id": "c16",
@@ -223,7 +359,17 @@
           "type": "elision",
           "note": "日常口语中 nicht 词尾的 -t 常弱读脱落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schaffen",
+          "nicht",
+          "Überweisung",
+          "bearbeiten"
+        ],
+        "contour": "↘",
+        "note": "动词、否定副词、核心名词与不定式重读，代词轻读；句末降调"
+      }
     },
     {
       "id": "c17",
@@ -239,7 +385,16 @@
           "type": "elision",
           "note": "句末 nicht 在自然语速中常省略尾音 -t。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "verstehe",
+          "wirklich",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "动词、程度副词与否定词重读，代词轻读带过；感叹句降调收尾"
+      }
     },
     {
       "id": "c18",
@@ -261,7 +416,17 @@
           "type": "elision",
           "note": "und 的词尾 -d 在辅音 d 前同化合并，弱读为 un-die。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Übernachtung",
+          "Fahrt",
+          "heute",
+          "bezahlen"
+        ],
+        "contour": "↘",
+        "note": "并列名词、时间副词与动词重读，小品词doch轻读；句末降调"
+      }
     },
     {
       "id": "c19",
@@ -269,7 +434,14 @@
       "startTime": 86.4,
       "endTime": 88.36,
       "german": "– Ich weiß, ich weiß.",
-      "chinese": "– 我知道，我知道。"
+      "chinese": "– 我知道，我知道。",
+      "rhythm": {
+        "stressed": [
+          "weiß"
+        ],
+        "contour": "↘",
+        "note": "重复动词重读表达认同，主语代词轻读弱化；句末干脆降调"
+      }
     },
     {
       "id": "c20",
@@ -277,7 +449,24 @@
       "startTime": 88.76,
       "endTime": 90.64,
       "german": "Es tut mir leid, Inge.",
-      "chinese": "对不起，英格。"
+      "chinese": "对不起，英格。",
+      "liaisons": [
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "tut",
+          "leid",
+          "Inge"
+        ],
+        "contour": "↘",
+        "note": "核心动词、表语与呼语重读，代词轻读压缩；歉意陈述句末降调"
+      }
     },
     {
       "id": "c21",
@@ -305,7 +494,17 @@
           "type": "linking",
           "note": "代词尾辅音 ch 与后词首双元音连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "peinlich",
+          "Erst",
+          "lade",
+          "ein"
+        ],
+        "contour": "↗",
+        "note": "形容词、序数副词与可分动词重读，代词连词轻读；未完悬念上扬"
+      }
     },
     {
       "id": "c22",
@@ -327,7 +526,15 @@
           "type": "contraction",
           "note": "口语中常把 so etwas 缩略连读为 sowas。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "dann",
+          "passiert"
+        ],
+        "contour": "↘",
+        "note": "时间副词与核心动词重读，连词及模糊代词轻读；句末降调收尾"
+      }
     },
     {
       "id": "c23",
@@ -342,8 +549,24 @@
           "spoken": "nich [nɪç]",
           "type": "elision",
           "note": "辅音前的 nicht 在口语中常吞掉词尾 -t。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bank",
+          "Problem",
+          "lösen",
+          "stornieren"
+        ],
+        "contour": "↘",
+        "note": "主从句名词与核心动词重读，情态动词与冠词代词轻读；降调收尾"
+      }
     },
     {
       "id": "c24",
@@ -351,7 +574,14 @@
       "startTime": 100.4,
       "endTime": 102.64,
       "german": "– Auf keinen Fall!",
-      "chinese": "– 绝对不行！"
+      "chinese": "– 绝对不行！",
+      "rhythm": {
+        "stressed": [
+          "Fall"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读凸显坚决否定，介词轻读紧密衔接；感叹降调收尾"
+      }
     },
     {
       "id": "c25",
@@ -366,8 +596,30 @@
           "spoken": "eim paar [aɪ̯m paːɐ̯]",
           "type": "assimilation",
           "note": "受后词双唇音 p 影响，ein 的鼻音 n 常逆向同化为 m。"
+        },
+        {
+          "phrase": "vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Probleme",
+          "Bank",
+          "fahren",
+          "weg"
+        ],
+        "contour": "↘",
+        "note": "名词与可分动词重读，代词、介词及助动词轻读；句末降调收尾"
+      }
     },
     {
       "id": "c26",
@@ -383,7 +635,16 @@
           "type": "linking",
           "note": "词尾 s 与 ist 首元音顺滑连读，减少喉塞停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Reise",
+          "bezahlen",
+          "Problem"
+        ],
+        "contour": "↘",
+        "note": "名词与动词重读，小品词doch、冠词及系动词轻读；感叹降调"
+      }
     },
     {
       "id": "c27",
@@ -391,7 +652,14 @@
       "startTime": 112.08,
       "endTime": 113.6,
       "german": "– Auf keinen Fall!",
-      "chinese": "– 绝对不行！"
+      "chinese": "– 绝对不行！",
+      "rhythm": {
+        "stressed": [
+          "Fall"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读表达强硬拒绝，介词与否定词轻读紧凑；降调收尾"
+      }
     },
     {
       "id": "c28",
@@ -399,7 +667,15 @@
       "startTime": 113.76,
       "endTime": 115.2,
       "german": "– Ach, Jacques!",
-      "chinese": "– 哎呀，雅克！"
+      "chinese": "– 哎呀，雅克！",
+      "rhythm": {
+        "stressed": [
+          "Ach",
+          "Jacques"
+        ],
+        "contour": "↘",
+        "note": "感叹词与人名重读，语气略带无奈劝慰；感叹句末降调收尾"
+      }
     },
     {
       "id": "c29",
@@ -415,7 +691,15 @@
           "type": "linking",
           "note": "冠词尾鼻音 m 与后续外来词首元音自然连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fremder",
+          "Internet"
+        ],
+        "contour": "↘",
+        "note": "表语名词与介宾名词重读，代词、系动词与介词轻读；句末降调"
+      }
     },
     {
       "id": "c30",
@@ -437,7 +721,16 @@
           "type": "linking",
           "note": "介词尾鼻音 n 与后词首元音跨词连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "Partnerportal",
+          "kennengelernt"
+        ],
+        "contour": "↘",
+        "note": "否定词、复合名词与分词重读，助动词与介词轻读；句末降调"
+      }
     },
     {
       "id": "c31",
@@ -445,7 +738,25 @@
       "startTime": 121.44,
       "endTime": 125.12,
       "german": "Ich kenne dich lange genug. Ich vertraue dir.",
-      "chinese": "我认识你这么久了，我信任你。"
+      "chinese": "我认识你这么久了，我信任你。",
+      "liaisons": [
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "kenne",
+          "lange",
+          "genug",
+          "vertraue"
+        ],
+        "contour": "↘",
+        "note": "核心动词与程度副词重读，人称代词轻读压缩；陈述句末降调"
+      }
     },
     {
       "id": "c32",
@@ -453,7 +764,22 @@
       "startTime": 125.24,
       "endTime": 127.04,
       "german": "– Natürlich …",
-      "chinese": "– 那当然……"
+      "chinese": "– 那当然……",
+      "liaisons": [
+        {
+          "phrase": "Natürlich",
+          "spoken": "natü-lich [naˈtyːɐ̯lɪç]",
+          "type": "elision",
+          "note": "快语速中 r 常弱化为轻滑音或与 l 连缀，听感像少了一拍。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Natürlich"
+        ],
+        "contour": "↗",
+        "note": "唯一副词重读，语调因欲言又止而拖长微扬；未完悬念上扬"
+      }
     },
     {
       "id": "c33",
@@ -461,7 +787,14 @@
       "startTime": 127.52,
       "endTime": 128.56,
       "german": "– Also,",
-      "chinese": "– 好啦，"
+      "chinese": "– 好啦，",
+      "rhythm": {
+        "stressed": [
+          "Also"
+        ],
+        "contour": "↗",
+        "note": "话语标记词重读起承转合，停顿前语调微扬；引出下文陈述"
+      }
     },
     {
       "id": "c34",
@@ -469,7 +802,16 @@
       "startTime": 128.68,
       "endTime": 131.36,
       "german": "ich bezahle die Reise. Keine Diskussionen.",
-      "chinese": "旅费我来出，没得商量。"
+      "chinese": "旅费我来出，没得商量。",
+      "rhythm": {
+        "stressed": [
+          "bezahle",
+          "Reise",
+          "Diskussionen"
+        ],
+        "contour": "↘",
+        "note": "动词与核心名词重读，代词、冠词及否定词轻读；果断降调收尾"
+      }
     },
     {
       "id": "c35",
@@ -490,8 +832,24 @@
           "spoken": "zurück-gebm̩ [t͡suˈʁʏkˌɡeːbm̩]",
           "type": "assimilation",
           "note": "词尾 -en 受前面双唇音 b 影响同化为成音节 m。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "unbedingt",
+          "willst",
+          "Geld",
+          "zurückgeben"
+        ],
+        "contour": "↗",
+        "note": "副词、实义动词与名词重读，情态动词与代词轻读；逗号微扬"
+      }
     },
     {
       "id": "c36",
@@ -507,7 +865,17 @@
           "type": "linking",
           "note": "前词尾 t 与弱读的 h- 顺滑连缀，弱化了喉部送气停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Probleme",
+          "Bank",
+          "gelöst",
+          "Einverstanden"
+        ],
+        "contour": "↗",
+        "note": "名词、分词与末尾确认词重读，介词助动词轻读；一般疑问上扬"
+      }
     },
     {
       "id": "c37",
@@ -515,7 +883,14 @@
       "startTime": 142.84,
       "endTime": 144.68,
       "german": "– Einverstanden.",
-      "chinese": "– 好，说定了。"
+      "chinese": "– 好，说定了。",
+      "rhythm": {
+        "stressed": [
+          "Einverstanden"
+        ],
+        "contour": "↘",
+        "note": "核心形容词重读干脆作答，次重音在第三音节；句末降调收尾"
+      }
     }
   ]
 }

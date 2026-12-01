@@ -25,7 +25,17 @@
           "type": "elision",
           "note": "快语速中 ç 与 s 之间的 t 常脱落，听感接近“nichs”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nichts",
+          "Schöneres",
+          "Radfahren",
+          "Freiheit"
+        ],
+        "contour": "↘",
+        "note": "比较级名词、动名词与感叹名词重读，小品词轻读；降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -33,7 +43,15 @@
       "startTime": 11.04,
       "endTime": 12.28,
       "german": "– Pure Leidenschaft!",
-      "chinese": "– 纯粹的激情！"
+      "chinese": "– 纯粹的激情！",
+      "rhythm": {
+        "stressed": [
+          "Pure",
+          "Leidenschaft"
+        ],
+        "contour": "↘",
+        "note": "形容词与抽象名词重读呼应前句，情绪饱满；感叹句降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -41,7 +59,15 @@
       "startTime": 12.32,
       "endTime": 13.92,
       "german": "– Pure Körperkraft!",
-      "chinese": "– 纯粹的体力！"
+      "chinese": "– 纯粹的体力！",
+      "rhythm": {
+        "stressed": [
+          "Pure",
+          "Körperkraft"
+        ],
+        "contour": "↘",
+        "note": "形容词与复合名词首音节重读，气势递进；感叹句降调收尾"
+      }
     },
     {
       "id": "c4",
@@ -49,7 +75,15 @@
       "startTime": 13.96,
       "endTime": 14.68,
       "german": "– Pure Körperkraft!",
-      "chinese": "– 纯粹的体力！"
+      "chinese": "– 纯粹的体力！",
+      "rhythm": {
+        "stressed": [
+          "Pure",
+          "Körperkraft"
+        ],
+        "contour": "↘",
+        "note": "形容词与复合名词再次重读跟唱，节奏明快；感叹句降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -57,7 +91,15 @@
       "startTime": 14.72,
       "endTime": 16.16,
       "german": "– Ah! – Ah … Ha?",
-      "chinese": "– 啊！ – 啊……哈？"
+      "chinese": "– 啊！ – 啊……哈？",
+      "rhythm": {
+        "stressed": [
+          "Ah",
+          "Ha"
+        ],
+        "contour": "↗",
+        "note": "惊呼叹词短暂重读，随后疑惑反问突转；句末疑问语调上扬"
+      }
     },
     {
       "id": "c6",
@@ -79,7 +121,17 @@
           "type": "elision",
           "note": "口语常省去中间的 t 音，读成轻快的“nichs”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schöneres",
+          "Radfahren",
+          "Pure",
+          "Freiheit"
+        ],
+        "contour": "↘",
+        "note": "核心名词与形容词重读，停顿后接感叹词；陈述感叹降调收尾"
+      }
     },
     {
       "id": "c7",
@@ -87,7 +139,15 @@
       "startTime": 21.2,
       "endTime": 23.08,
       "german": "– Pure Leidenschaft!",
-      "chinese": "– 纯粹的激情！"
+      "chinese": "– 纯粹的激情！",
+      "rhythm": {
+        "stressed": [
+          "Pure",
+          "Leidenschaft"
+        ],
+        "contour": "↘",
+        "note": "形容词与名词重读接力喊出，节奏感强；感叹句句末降调收尾"
+      }
     },
     {
       "id": "c8",
@@ -109,7 +169,17 @@
           "type": "elision",
           "note": "快语速中 t 在擦音之间脱落，读作“nichs”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nichts",
+          "Schöneres",
+          "Radfahren",
+          "Freiheit"
+        ],
+        "contour": "↘",
+        "note": "比较结构与末尾感叹名词重读，小品词虚词轻读；降调收尾"
+      }
     },
     {
       "id": "c9",
@@ -117,7 +187,15 @@
       "startTime": 28.2,
       "endTime": 29.44,
       "german": "– Pure Leidenschaft!",
-      "chinese": "– 纯粹的激情！"
+      "chinese": "– 纯粹的激情！",
+      "rhythm": {
+        "stressed": [
+          "Pure",
+          "Leidenschaft"
+        ],
+        "contour": "↘",
+        "note": "形容词与复合词首音节重读，声音高亢有力；感叹句降调收尾"
+      }
     },
     {
       "id": "c10",
@@ -125,7 +203,15 @@
       "startTime": 29.48,
       "endTime": 30.68,
       "german": "– Pure Körperkraft!",
-      "chinese": "– 纯粹的体力！"
+      "chinese": "– 纯粹的体力！",
+      "rhythm": {
+        "stressed": [
+          "Pure",
+          "Körperkraft"
+        ],
+        "contour": "↘",
+        "note": "形容词与名词短语重读，尾音节落稳；简短感叹句降调收尾"
+      }
     },
     {
       "id": "c11",
@@ -133,7 +219,16 @@
       "startTime": 30.92,
       "endTime": 32.84,
       "german": "– Pure Körperkraft! – Ah!",
-      "chinese": "– 纯粹的体力！ – 啊！"
+      "chinese": "– 纯粹的体力！ – 啊！",
+      "rhythm": {
+        "stressed": [
+          "Pure",
+          "Körperkraft",
+          "Ah"
+        ],
+        "contour": "↘",
+        "note": "形容词与复合名词重读，紧接突发惊呼；感叹句句末降调收尾"
+      }
     },
     {
       "id": "c12",
@@ -149,7 +244,15 @@
           "type": "elision",
           "note": "ist 在辅音 d 前常吞掉词尾 -t，连读成“is-dir”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nein",
+          "passiert"
+        ],
+        "contour": "↗",
+        "note": "叹词短促切入，句末过去分词重读，代词轻读；一般疑问上扬"
+      }
     },
     {
       "id": "c13",
@@ -164,8 +267,23 @@
           "spoken": "nich [nɪç]",
           "type": "elision",
           "note": "日常口语及句尾处 nicht 常弱读吞掉 -t，听起来像“nich”。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nee",
+          "nicht",
+          "Fahrrad"
+        ],
+        "contour": "↗",
+        "note": "否定词与核心名词重读，连词与物主代词轻读；未完悬念上扬"
+      }
     },
     {
       "id": "c14",
@@ -173,7 +291,14 @@
       "startTime": 38.92,
       "endTime": 40.2,
       "german": "– Oh nein!",
-      "chinese": "– 哦不！"
+      "chinese": "– 哦不！",
+      "rhythm": {
+        "stressed": [
+          "nein"
+        ],
+        "contour": "↘",
+        "note": "感叹叹词轻带，核心否定词重读表惋惜；简短感叹降调收尾"
+      }
     },
     {
       "id": "c15",
@@ -188,8 +313,23 @@
           "spoken": "mus-sich [mʊs‿ɪç]",
           "type": "linking",
           "note": "词尾 ss 与代词 ich 直接连音，读起来像一个词“mus-sich”。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Muss",
+          "Fahrrad",
+          "reparieren"
+        ],
+        "contour": "↗",
+        "note": "情态动词与动宾搭配重读，小品词冠词轻读；一般疑问句上扬"
+      }
     },
     {
       "id": "c16",
@@ -197,7 +337,15 @@
       "startTime": 46.32,
       "endTime": 48.12,
       "german": "– Wahnsinn! Yara ist …",
-      "chinese": "– 太牛了！雅拉简直是……"
+      "chinese": "– 太牛了！雅拉简直是……",
+      "rhythm": {
+        "stressed": [
+          "Wahnsinn",
+          "Yara"
+        ],
+        "contour": "↗",
+        "note": "感叹名词与人名重读铺垫，系动词后停顿留白；未完语调上扬"
+      }
     },
     {
       "id": "c17",
@@ -205,7 +353,14 @@
       "startTime": 48.24,
       "endTime": 51.0,
       "german": "– … die Fahrradspezialistin!",
-      "chinese": "– ……自行车专家！"
+      "chinese": "– ……自行车专家！",
+      "rhythm": {
+        "stressed": [
+          "Fahrradspezialistin"
+        ],
+        "contour": "↘",
+        "note": "长复合名词多处次重音配合主重音，定冠词轻读；感叹降调"
+      }
     },
     {
       "id": "c18",
@@ -221,7 +376,15 @@
           "type": "linking",
           "note": "词尾 -l 与 ich 顺滑连读，不带喉塞音，听感接近“wei-lich”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fahrräder",
+          "liebe"
+        ],
+        "contour": "↘",
+        "note": "宾语名词与尾位动词重读，连词和人称代词轻读；陈述降调"
+      }
     },
     {
       "id": "c19",
@@ -237,7 +400,15 @@
           "type": "assimilation",
           "note": "词尾 -t 与后面的 d 同化融合为一个齿龈塞音，连读成“gefäll-dir”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gefällt",
+          "was"
+        ],
+        "contour": "↗",
+        "note": "情感动词重读，代词与小品词轻读；句末反意疑问词上扬收尾"
+      }
     },
     {
       "id": "c20",
@@ -245,7 +416,14 @@
       "startTime": 57.96,
       "endTime": 59.12,
       "german": "– Ja!",
-      "chinese": "– 是的！"
+      "chinese": "– 是的！",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单个肯定感叹词饱满重读，语气积极响亮；感叹句降调收尾"
+      }
     },
     {
       "id": "c21",
@@ -253,7 +431,17 @@
       "startTime": 59.4,
       "endTime": 63.36,
       "german": "Repariere alte Fahrräder, kaputte Bremsen, defektes Licht, platte Reifen,",
-      "chinese": "修理旧自行车、失灵的刹车、坏掉的车灯、漏气的轮胎，"
+      "chinese": "修理旧自行车、失灵的刹车、坏掉的车灯、漏气的轮胎，",
+      "rhythm": {
+        "stressed": [
+          "Repariere",
+          "Fahrräder",
+          "Bremsen",
+          "Reifen"
+        ],
+        "contour": "↗",
+        "note": "动词与并列修车名词依次重读，韵律工整；逗号未完语调微扬"
+      }
     },
     {
       "id": "c22",
@@ -261,7 +449,15 @@
       "startTime": 63.4,
       "endTime": 64.68,
       "german": "gebrochene Herzen.",
-      "chinese": "还有破碎的心。"
+      "chinese": "还有破碎的心。",
+      "rhythm": {
+        "stressed": [
+          "gebrochene",
+          "Herzen"
+        ],
+        "contour": "↘",
+        "note": "分词定语与名词幽默重读收束列举，节奏放缓；陈述句降调"
+      }
     },
     {
       "id": "c23",
@@ -274,7 +470,7 @@
         {
           "phrase": "Hör auf",
           "spoken": "hö-rauf [høːɐ̯‿aʊ̯f]",
-          "type": "linking",
+          "type": "reduction",
           "note": "元音化的词尾 -r 顺滑滑入 auf，不要在两词间生硬断开。"
         },
         {
@@ -283,7 +479,17 @@
           "type": "linking",
           "note": "高频三词连读，das 的 -s 连入 ist，ist 的 -t 再连入 ein。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hör",
+          "auf",
+          "furchtbarer",
+          "Text"
+        ],
+        "contour": "↘",
+        "note": "祈使动词、可分前缀与评价短语重读，冠词轻读；句末降调"
+      }
     },
     {
       "id": "c24",
@@ -305,7 +511,17 @@
           "type": "elision",
           "note": "处于 -gs 和 d- 之间的 -t 在快语速中常脱落，顺滑过渡为“sags-doch”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "nicht",
+          "brauchst",
+          "Werbung"
+        ],
+        "contour": "↘",
+        "note": "否定表达与核心动宾重读，小品词与代词轻读压缩；降调收尾"
+      }
     },
     {
       "id": "c25",
@@ -313,7 +529,17 @@
       "startTime": 70.6,
       "endTime": 73.84,
       "german": "– Ja. Ich brauche gute, fantasievolle Werbung.",
-      "chinese": "– 对。我需要好的、有创意的广告。"
+      "chinese": "– 对。我需要好的、有创意的广告。",
+      "rhythm": {
+        "stressed": [
+          "brauche",
+          "gute",
+          "fantasievolle",
+          "Werbung"
+        ],
+        "contour": "↘",
+        "note": "动词、双形容词与名词依次重读，代词轻读；陈述句降调收尾"
+      }
     },
     {
       "id": "c26",
@@ -329,7 +555,17 @@
           "type": "elision",
           "note": "口语中第一人称词尾 -e 常脱落，直接将 ch 与 ich 连读为“brauch-ich”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Friese",
+          "erhöht",
+          "Miete",
+          "Kunden"
+        ],
+        "contour": "↘",
+        "note": "人名、动词与核心名词重读突出因果，冠词连词轻读；降调收尾"
+      }
     },
     {
       "id": "c27",
@@ -351,7 +587,16 @@
           "type": "linking",
           "note": "词尾 ss 直接连入 ich 的首元音，连读成“mus-sich”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sonst",
+          "Laden",
+          "schließen"
+        ],
+        "contour": "↘",
+        "note": "条件副词与动宾短语重读，情态动词冠词轻读；陈述句降调"
+      }
     },
     {
       "id": "c28",
@@ -366,8 +611,23 @@
           "spoken": "'ne [nə]",
           "type": "contraction",
           "note": "不定冠词 eine 在日常口语中常缩略为非重读的 'ne，轻巧带过即可。"
+        },
+        {
+          "phrase": "vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "vielleicht",
+          "Werbeagentur",
+          "beauftragen"
+        ],
+        "contour": "↘",
+        "note": "副词、复合名词与尾动词重读，缩略冠词轻读压缩；陈述降调"
+      }
     },
     {
       "id": "c29",
@@ -389,7 +649,17 @@
           "type": "linking",
           "note": "高频短语连读，-s 与 ist 无缝衔接，且 ist 词尾 -t 常弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Weißt",
+          "kostet",
+          "viel",
+          "teuer"
+        ],
+        "contour": "↘",
+        "note": "前问动词上扬过渡，后句程度副词与形容词重读；句末降调"
+      }
     },
     {
       "id": "c30",
@@ -397,7 +667,16 @@
       "startTime": 84.76,
       "endTime": 86.36,
       "german": "Ich mache das lieber selbst.",
-      "chinese": "我还是自己来做吧。"
+      "chinese": "我还是自己来做吧。",
+      "rhythm": {
+        "stressed": [
+          "mache",
+          "lieber",
+          "selbst"
+        ],
+        "contour": "↘",
+        "note": "动词与偏好、强调副词重读，代词轻读连带；陈述句降调收尾"
+      }
     },
     {
       "id": "c31",
@@ -405,7 +684,17 @@
       "startTime": 86.64,
       "endTime": 90.44,
       "german": "Ich brauche ... zehn Prozent mehr Kunden.",
-      "chinese": "我需要……多出百分之十的顾客。"
+      "chinese": "我需要……多出百分之十的顾客。",
+      "rhythm": {
+        "stressed": [
+          "brauche",
+          "zehn",
+          "Prozent",
+          "Kunden"
+        ],
+        "contour": "↘",
+        "note": "动词停顿后接具体数字与名词重读，代词轻读；陈述句降调"
+      }
     },
     {
       "id": "c32",
@@ -427,7 +716,16 @@
           "type": "linking",
           "note": "词尾 -n 顺滑连入 aber 的首元音，避免明显喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sehr",
+          "viele",
+          "oder"
+        ],
+        "contour": "↗",
+        "note": "程度副词与数量词重读，连词代词轻读；反意疑问词上扬收尾"
+      }
     },
     {
       "id": "c33",
@@ -443,7 +741,17 @@
           "type": "elision",
           "note": "连词 und 在辅音 w 前常弱读脱落词尾 -d，听感接近“un-wo”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Genau",
+          "wo",
+          "erreicht",
+          "Menschen"
+        ],
+        "contour": "↘",
+        "note": "肯定副词后接疑问词、动词与名词重读；特殊疑问句降调收尾"
+      }
     },
     {
       "id": "c34",
@@ -459,7 +767,14 @@
           "type": "linking",
           "note": "介词缩略 im 的尾音 -m 与 Internet 连音，读作“i-mInternet”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Internet"
+        ],
+        "contour": "↘",
+        "note": "缩合介词轻读带过，核心名词首音节重读；简短感叹降调收尾"
+      }
     },
     {
       "id": "c35",
@@ -467,7 +782,14 @@
       "startTime": 97.56,
       "endTime": 98.56,
       "german": "– Ja!",
-      "chinese": "– 是的！"
+      "chinese": "– 是的！",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单个感叹词干脆重读表示赞同，语气肯定；感叹句降调收尾"
+      }
     }
   ]
 }

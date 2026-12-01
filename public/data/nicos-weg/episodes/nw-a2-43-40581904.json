@@ -19,7 +19,16 @@
           "type": "assimilation",
           "note": "keinen 词尾 -en 同化为成音节鼻音 [n̩]，顺势重读后面的 Fall。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "gar",
+          "Fall"
+        ],
+        "contour": "↘",
+        "note": "疑问词与核心名词重读，否定冠词轻读，感叹句降调收尾。"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +50,17 @@
           "type": "elision",
           "note": "brauche 词尾 -e 在口语中省音脱落，直接读单音节 brauch。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "alleine",
+          "Job",
+          "Hilfe",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "人称代词与冠词轻读，核心动词名词及否定副词重读降调。"
+      }
     },
     {
       "id": "c3",
@@ -57,7 +76,16 @@
           "type": "assimilation",
           "note": "stellen 词尾 -en 弱化为成音节 [n̩]，迅速带出轻读的 wir。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wohin",
+          "stellen",
+          "Regal"
+        ],
+        "contour": "↘",
+        "note": "特殊疑问词与名词重读，代词与定冠词轻读，句末降调。"
+      }
     },
     {
       "id": "c4",
@@ -79,7 +107,17 @@
           "type": "linking",
           "note": "hinten 鼻音尾音与 auf 起始元音连读，弱化 auf 前喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Regal",
+          "hinten",
+          "Ladefläche",
+          "stellen"
+        ],
+        "contour": "↘",
+        "note": "方位副词与复合名词重读，情态动词与介词冠词轻读降调。"
+      }
     },
     {
       "id": "c5",
@@ -95,7 +133,16 @@
           "type": "assimilation",
           "note": "legen 词尾 -en 鼻音同化为 [ɡn̩]，与轻读 wir 顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "legen",
+          "Matratzen",
+          "Regal"
+        ],
+        "contour": "↘",
+        "note": "动词与两个核心名词重读，连接词、代词与冠词介词轻读降调。"
+      }
     },
     {
       "id": "c6",
@@ -117,7 +164,16 @@
           "type": "assimilation",
           "note": "词尾 -en 常并入单音节 gehn，中间 t 轻微停顿不重爆破。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wohin",
+          "Kisten",
+          "kaputtgehen"
+        ],
+        "contour": "↗",
+        "note": "前句特殊疑问句小品词denn轻读，后句一般疑问句末上扬。"
+      }
     },
     {
       "id": "c7",
@@ -132,8 +188,24 @@
           "spoken": "kön-n̩-auch [ˈkœnn̩‿aʊ̯x]",
           "type": "linking",
           "note": "können 鼻音词尾与 auch 起始双元音连读，省去喉塞音。"
+        },
+        {
+          "phrase": "eigentlich",
+          "spoken": "ei(g)n-tlich [ˈaɪ̯ɡn̩tlɪç]",
+          "type": "elision",
+          "note": "多音节词内部在快语速中常弱化中间音节并轻读 -t-，整体紧凑带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "eigentlich",
+          "nicht",
+          "Kisten",
+          "hinten"
+        ],
+        "contour": "↘",
+        "note": "副词与否定词构成语气缓冲，名词与方位词重读后降调收尾。"
+      }
     },
     {
       "id": "c8",
@@ -155,7 +227,17 @@
           "type": "linking",
           "note": "Regal 尾音 l 与 auf 起始元音连读，衔接自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "stellen",
+          "einfach",
+          "Regal",
+          "Boden"
+        ],
+        "contour": "↘",
+        "note": "动词、副词及地点名词重读，代词与双介词短语功能词轻读。"
+      }
     },
     {
       "id": "c9",
@@ -177,7 +259,17 @@
           "type": "linking",
           "note": "Sachen 鼻音尾音直接连向 an，弱化 an 前喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "legen",
+          "kleinen",
+          "Sachen",
+          "Seite"
+        ],
+        "contour": "↘",
+        "note": "动词与形容词修饰的名词重读，代词、冠词及介词连读轻化。"
+      }
     },
     {
       "id": "c10",
@@ -185,7 +277,15 @@
       "startTime": 48.68,
       "endTime": 49.4,
       "german": "– Hey, Selma!",
-      "chinese": "– 嗨，塞尔玛！"
+      "chinese": "– 嗨，塞尔玛！",
+      "rhythm": {
+        "stressed": [
+          "Hey",
+          "Selma"
+        ],
+        "contour": "↘",
+        "note": "呼唤语与人名清晰重读，语气直接干脆，句末自然降调收尾。"
+      }
     },
     {
       "id": "c11",
@@ -200,8 +300,23 @@
           "spoken": "machs-tu / machs-te [ˈmaxstu / ˈmaxstə]",
           "type": "contraction",
           "note": "machst 与 du 融合连读，日常口语常弱读为 machs-te。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "machst",
+          "hier"
+        ],
+        "contour": "↘",
+        "note": "人名与特殊疑问核心词重读，人称代词du轻读并降调收尾。"
+      }
     },
     {
       "id": "c12",
@@ -217,7 +332,17 @@
           "type": "linking",
           "note": "Treffen 鼻音尾音与 abgesagt 首元音直接衔接，不作硬断。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wissen",
+          "warum",
+          "Treffen",
+          "abgesagt"
+        ],
+        "contour": "↘",
+        "note": "主句实义动词与从句名词分词重读，助动词与代词轻读降调。"
+      }
     },
     {
       "id": "c13",
@@ -232,8 +357,24 @@
           "spoken": "nich-tap-ɡə-zaːkt [nɪçt‿ˈapɡəzaːkt]",
           "type": "linking",
           "note": "nicht 尾音 t 与 abgesagt 首元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "Mutter",
+          "spoken": "Mutta [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Treffen",
+          "nicht",
+          "abgesagt",
+          "Mutter"
+        ],
+        "contour": "↘",
+        "note": "否定词、过去分词与对比名词重读，助动词与物主代词轻读。"
+      }
     },
     {
       "id": "c14",
@@ -241,7 +382,22 @@
       "startTime": 57.64,
       "endTime": 58.56,
       "german": "– Deine Mutter?",
-      "chinese": "– 你妈妈？"
+      "chinese": "– 你妈妈？",
+      "liaisons": [
+        {
+          "phrase": "Mutter",
+          "spoken": "Mutta [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mutter"
+        ],
+        "contour": "↗",
+        "note": "物主代词轻读带过，核心名词重读且疑问语调明显上扬。"
+      }
     },
     {
       "id": "c15",
@@ -249,7 +405,14 @@
       "startTime": 58.6,
       "endTime": 59.72,
       "german": "– Ja!",
-      "chinese": "– 对！"
+      "chinese": "– 对！",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单音节肯定感叹词饱满重读，干脆利落并以明确降调收尾。"
+      }
     },
     {
       "id": "c16",
@@ -264,8 +427,23 @@
           "spoken": "woll-tich [ˈvɔltə‿ɪç]",
           "type": "linking",
           "note": "wollte 词尾 -e 弱读甚至脱落，与 ich 连成 woll-tich。"
+        },
+        {
+          "phrase": "Natürlich",
+          "spoken": "natü-lich [naˈtyːɐ̯lɪç]",
+          "type": "elision",
+          "note": "快语速中 r 常弱化为轻滑音或与 l 连缀，听感像少了一拍。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Natürlich",
+          "wollte",
+          "treffen"
+        ],
+        "contour": "↘",
+        "note": "句首态度副词与句末不定式动词重读，情态动词及代词轻读。"
+      }
     },
     {
       "id": "c17",
@@ -281,7 +459,16 @@
           "type": "linking",
           "note": "wohin 尾音 n 与 ich 首元音连读，省去 ich 前喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gefragt",
+          "wohin",
+          "gehe"
+        ],
+        "contour": "↘",
+        "note": "主从句核心动词与疑问副词重读，连接词、代词与助动词轻读。"
+      }
     },
     {
       "id": "c18",
@@ -303,7 +490,15 @@
           "type": "linking",
           "note": "dass、ich、im 连成一串，元音前不作硬停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gesagt",
+          "Deutschunterricht"
+        ],
+        "contour": "↘",
+        "note": "过去分词与复合名词强重读，连词、缩写代词与系动词轻压缩。"
+      }
     },
     {
       "id": "c19",
@@ -325,7 +520,15 @@
           "type": "linking",
           "note": "Lügen 鼻音尾音直接连向 erwischt，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lügen",
+          "erwischt"
+        ],
+        "contour": "↘",
+        "note": "动名词与句末过去分词双峰重读，代词、助动词与缩合介词轻读。"
+      }
     },
     {
       "id": "c20",
@@ -333,7 +536,15 @@
       "startTime": 66.96,
       "endTime": 68.64,
       "german": "– Was? Aber wieso?",
-      "chinese": "– 什么？可为什么呀？"
+      "chinese": "– 什么？可为什么呀？",
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "wieso"
+        ],
+        "contour": "↘",
+        "note": "连词轻读过渡，两个疑问词短暂有力重读，特殊疑问句降调收尾。"
+      }
     },
     {
       "id": "c21",
@@ -348,8 +559,24 @@
           "spoken": "nich-ter-klä-rn̩ [nɪçt‿ɛɐ̯ˈklɛːʁən]",
           "type": "linking",
           "note": "nicht 尾音 t 与 erklären 首元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "jetzt",
+          "nicht",
+          "erklären"
+        ],
+        "contour": "↘",
+        "note": "人名后微顿，时间、否定词与动词重读，代词情态动词轻读。"
+      }
     },
     {
       "id": "c22",
@@ -371,7 +598,16 @@
           "type": "linking",
           "note": "meinen 鼻音尾音直接连向 Eltern 首元音，衔接顺滑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Menge",
+          "Ärger",
+          "Eltern"
+        ],
+        "contour": "↗",
+        "note": "名词短语与父母重读，后接并列分句未完待续，句末语调微扬。"
+      }
     },
     {
       "id": "c23",
@@ -387,7 +623,16 @@
           "type": "elision",
           "note": "nicht 词尾 t 在 m 前常弱读脱落，直接连向 mit。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "Fremden",
+          "treffen"
+        ],
+        "contour": "↘",
+        "note": "连词、情态动词与代词轻读，否定词、对象及动词重读降调。"
+      }
     },
     {
       "id": "c24",
@@ -409,7 +654,15 @@
           "type": "assimilation",
           "note": "鼻音 n 与 doch 平滑连缀，重音落在后面的 doch。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "fremd"
+        ],
+        "contour": "↘",
+        "note": "小品词doch与系动词轻读带过，否定词与形容词重读降调反驳。"
+      }
     },
     {
       "id": "c25",
@@ -430,8 +683,24 @@
           "spoken": "nich sehn [nɪç ˈzeːən]",
           "type": "elision",
           "note": "nicht 词尾 t 在 s 前易脱落，sehen 缩近单音节 sehn。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Eltern",
+          "schon",
+          "hier",
+          "sehen"
+        ],
+        "contour": "↘",
+        "note": "对比名词与schon形成重音落点，后句否定与动词重读降调。"
+      }
     },
     {
       "id": "c26",
@@ -439,7 +708,14 @@
       "startTime": 78.68,
       "endTime": 79.88,
       "german": "– Selma?",
-      "chinese": "– 塞尔玛？"
+      "chinese": "– 塞尔玛？",
+      "rhythm": {
+        "stressed": [
+          "Selma"
+        ],
+        "contour": "↗",
+        "note": "人名单独成句，试探询问语气使重音落在首音节并上扬收尾。"
+      }
     },
     {
       "id": "c27",
@@ -447,7 +723,23 @@
       "startTime": 80.68,
       "endTime": 82.08,
       "german": "– Nein! Mein Vater!",
-      "chinese": "– 糟了！是我爸爸！"
+      "chinese": "– 糟了！是我爸爸！",
+      "liaisons": [
+        {
+          "phrase": "Vater",
+          "spoken": "Vata [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "Vater"
+        ],
+        "contour": "↘",
+        "note": "感叹否定词与核心名词短促重读，物主代词轻读，惊慌降调收尾。"
+      }
     }
   ]
 }

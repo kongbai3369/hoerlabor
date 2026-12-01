@@ -18,8 +18,24 @@
           "spoken": "geh-tes [ɡeːt‿əs]",
           "type": "linking",
           "note": "动词词尾 -t 与代词 es 弱化喉塞音直接连读，听感接近 geht’s，跟读时一气呵成。"
+        },
+        {
+          "phrase": "Vater",
+          "spoken": "Vata [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Selma",
+          "schreibt",
+          "Vater",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "人名、动词与表语重读，物主代词轻读，句末降调"
+      }
     },
     {
       "id": "c2",
@@ -34,8 +50,23 @@
           "spoken": "na-chause [naːx‿ˈhaʊ̯zə]",
           "type": "linking",
           "note": "快语速中 nach 词尾软腭擦音 [x] 常顺滑带出 Hause，词首 h 弱化，注意两词连贯不断开。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "morgen",
+          "Hause",
+          "Selma"
+        ],
+        "contour": "↘",
+        "note": "时间副词、地点名词与落款重读，情态动词和介词轻读"
+      }
     },
     {
       "id": "c3",
@@ -51,7 +82,14 @@
           "type": "contraction",
           "note": "介词 zu 与冠词 dem 融合缩略为 zum，是高频固定缩合词，重音落在后面的 Glück 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Glück"
+        ],
+        "contour": "↗",
+        "note": "核心名词重读，介词缩合轻读；省略号处语调悬停微扬"
+      }
     },
     {
       "id": "c4",
@@ -59,7 +97,14 @@
       "startTime": 22.36,
       "endTime": 23.6,
       "german": "– Hi.",
-      "chinese": "– 嗨。"
+      "chinese": "– 嗨。",
+      "rhythm": {
+        "stressed": [
+          "Hi"
+        ],
+        "contour": "↘",
+        "note": "单音节问候词清晰重读，短促降调自然收尾"
+      }
     },
     {
       "id": "c5",
@@ -67,7 +112,15 @@
       "startTime": 23.96,
       "endTime": 24.8,
       "german": "– Hey. – Hallo.",
-      "chinese": "– 嘿。 – 你好。"
+      "chinese": "– 嘿。 – 你好。",
+      "rhythm": {
+        "stressed": [
+          "Hey",
+          "Hallo"
+        ],
+        "contour": "↘",
+        "note": "两句问候词依次重读，语气平稳微降收尾"
+      }
     },
     {
       "id": "c6",
@@ -83,7 +136,16 @@
           "type": "elision",
           "note": "双音节动词词尾 -en 前的弱读 e 在口语中常脱落，常听作单音节 sehn，跟读时无需刻意分两拍。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "schön",
+          "sehen"
+        ],
+        "contour": "↘",
+        "note": "呼语、形容词与句末不定式动词重读，代词及zu轻读"
+      }
     },
     {
       "id": "c7",
@@ -104,8 +166,23 @@
           "spoken": "is-das [ɪs‿das]",
           "type": "elision",
           "note": "快语速中 ist 词尾 -t 在 das 前常弱读脱落，听感接近 is das，节奏紧凑。"
+        },
+        {
+          "phrase": "eigentlich",
+          "spoken": "ei(g)n-tlich [ˈaɪ̯ɡn̩tlɪç]",
+          "type": "elision",
+          "note": "多音节词内部在快语速中常弱化中间音节并轻读 -t-，整体紧凑带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sag",
+          "Ernst",
+          "eigentlich"
+        ],
+        "contour": "↗",
+        "note": "动词与核心名词重读，小品词mal及代词轻读，疑问升调"
+      }
     },
     {
       "id": "c8",
@@ -113,7 +190,22 @@
       "startTime": 28.76,
       "endTime": 30.0,
       "german": "– Was denn?",
-      "chinese": "– 怎么了？"
+      "chinese": "– 怎么了？",
+      "liaisons": [
+        {
+          "phrase": "Was denn",
+          "spoken": "was’n [vasn̩]",
+          "type": "contraction",
+          "note": "口语中 denn 常缩略为 ’n 并紧接在 was 后，读作紧凑的 was’n。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was"
+        ],
+        "contour": "↘",
+        "note": "疑问词重读突出追问，小品词denn轻读，降调收尾"
+      }
     },
     {
       "id": "c9",
@@ -121,7 +213,14 @@
       "startTime": 30.08,
       "endTime": 32.16,
       "german": "– Na das! Das Chaos.",
-      "chinese": "– 你看这儿啊！乱成这样。"
+      "chinese": "– 你看这儿啊！乱成这样。",
+      "rhythm": {
+        "stressed": [
+          "Chaos"
+        ],
+        "contour": "↘",
+        "note": "核心名词Chaos重读强调，感叹词与冠词轻读，降调收尾"
+      }
     },
     {
       "id": "c10",
@@ -142,8 +241,23 @@
           "spoken": "spä-te-raufräumen [ˈʃpɛːtɐ‿ˈaʊ̯fʁɔɪ̯mən]",
           "type": "linking",
           "note": "später 词尾 -er 呈央元音，快读时顺滑连向元音开头的 aufräumen，避免生硬停顿。"
+        },
+        {
+          "phrase": "vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "vielleicht",
+          "später",
+          "aufräumen"
+        ],
+        "contour": "↗",
+        "note": "时间副词与可分动词重读，情态动词和主语轻读，句末升调"
+      }
     },
     {
       "id": "c11",
@@ -159,7 +273,14 @@
           "type": "linking",
           "note": "介词 in 词尾 -n 直接连读后面的元音开头冠词 einem，喉塞音弱化，听起来像一个整体词。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Monat"
+        ],
+        "contour": "↗",
+        "note": "句末名词重读表反问讽刺，介词与冠词轻读，语调上扬"
+      }
     },
     {
       "id": "c12",
@@ -181,7 +302,16 @@
           "type": "assimilation",
           "note": "两个语气词连用时连缀平滑，doch 尾音轻滑过渡到轻读的 mal，整体语调自然缓和。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Jetzt",
+          "bleib",
+          "ruhig"
+        ],
+        "contour": "↘",
+        "note": "副词、动词与形容词重读，小品词doch mal轻读压缩"
+      }
     },
     {
       "id": "c13",
@@ -203,7 +333,17 @@
           "type": "elision",
           "note": "nichts 在快语速口语中中间的 t 常弱化脱落，听感接近 nix，随后顺滑衔接 davon。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nee",
+          "Wochen",
+          "saugen",
+          "nichts"
+        ],
+        "contour": "↘",
+        "note": "感叹、时间名词与动词重读，代词和介词轻读，降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -224,8 +364,24 @@
           "spoken": "nich rausgebracht [nɪç ˈʁaʊ̯sɡəˌbʁaxt]",
           "type": "elision",
           "note": "nicht 在辅音 r 前常吞掉词尾 -t，弱读为 nich，重音顺势落在后面的动词前缀 raus 上。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Müll",
+          "nicht",
+          "rausgebracht",
+          "Leute"
+        ],
+        "contour": "↘",
+        "note": "宾语、否定词、分词及呼语重读，助动词与副词串轻读"
+      }
     },
     {
       "id": "c15",
@@ -241,7 +397,15 @@
           "type": "linking",
           "note": "habe 省去词尾 -e 缩略为 hab，紧接着词尾辅音直接连读元音开头的 euch，听感紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gestern",
+          "gesagt"
+        ],
+        "contour": "↗",
+        "note": "时间副词与分词重读，代词和助动词轻读；冒号前语调微扬"
+      }
     },
     {
       "id": "c16",
@@ -263,7 +427,17 @@
           "type": "elision",
           "note": "putzt 在后面的 das 前简化末尾 -t，与 das 词首 d- 顺滑衔接，避免多余停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Müll",
+          "räumt",
+          "putzt",
+          "Badezimmer"
+        ],
+        "contour": "↘",
+        "note": "三组祈使动词与宾语名词重读，冠词轻读，句末降调收尾"
+      }
     },
     {
       "id": "c17",
@@ -279,7 +453,15 @@
           "type": "assimilation",
           "note": "复合词中 Pfand 的尾音 d 在 f 前弱化脱落，同时词尾 -en 变为成音节鼻音 [n̩]。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Pfandflaschen",
+          "wegbringen"
+        ],
+        "contour": "↘",
+        "note": "复合名词与句末动词重读，不定代词和情态动词轻读，降调"
+      }
     },
     {
       "id": "c18",
@@ -295,7 +477,17 @@
           "type": "linking",
           "note": "情态动词 kann 词尾 -n 直接连读后面的 ich，喉塞音弱化，是口语最高频的连音之一。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nein",
+          "alles",
+          "machen",
+          "Ding"
+        ],
+        "contour": "↘",
+        "note": "否定词、主要动词与名词重读，小品词ja和代词轻读，降调"
+      }
     },
     {
       "id": "c19",
@@ -317,7 +509,17 @@
           "type": "assimilation",
           "note": "词尾 -en 吞掉弱读元音 e 变为成音节鼻音 [n̩]，听起来接近两拍轻收。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nina",
+          "leid",
+          "keine",
+          "Zeit"
+        ],
+        "contour": "↘",
+        "note": "呼语、表语与名词词组重读，人称代词与动词轻读，降调收尾"
+      }
     },
     {
       "id": "c20",
@@ -333,7 +535,14 @@
           "type": "linking",
           "note": "kann 词尾 -n 顺滑连向代词 ich，注意将重音放在后面的 helfen 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "helfen"
+        ],
+        "contour": "↗",
+        "note": "句末实义动词重读，情态动词与主语代词轻读，一般疑问升调"
+      }
     },
     {
       "id": "c21",
@@ -352,10 +561,26 @@
         {
           "phrase": "wir schon",
           "spoken": "wia-schon [viːɐ̯ ʃoːn]",
-          "type": "elision",
+          "type": "reduction",
           "note": "代词 wir 词尾 r 央化为 [ɐ]，快语速中轻滑带向 schon，自身不占重音。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "wohnen",
+          "schaffen",
+          "selber"
+        ],
+        "contour": "↘",
+        "note": "否定、核心动词与强调副词重读，代词和小品词schon轻读"
+      }
     },
     {
       "id": "c22",
@@ -376,8 +601,22 @@
           "spoken": "au-chein [aʊ̯x‿aɪ̯n]",
           "type": "linking",
           "note": "auch 词尾摩擦音 -ch 直接连读元音开头的 ein，喉塞音弱化，听感自然顺滑。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zimmer",
+          "frei"
+        ],
+        "contour": "↗",
+        "note": "核心名词与形容词重读，功能词轻读，句末反问oder上扬"
+      }
     },
     {
       "id": "c23",
@@ -399,7 +638,15 @@
           "type": "contraction",
           "note": "不定冠词 eine 在口语中高频缩略为 ’ne，轻读带过并直接依附在后面的 gute 前。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gute",
+          "Idee"
+        ],
+        "contour": "↘",
+        "note": "形容词与核心名词重读，系动词和缩约冠词'ne轻读，降调"
+      }
     },
     {
       "id": "c24",
@@ -407,7 +654,14 @@
       "startTime": 77.4,
       "endTime": 78.56,
       "german": "– Was ist?",
-      "chinese": "– 怎么了？"
+      "chinese": "– 怎么了？",
+      "rhythm": {
+        "stressed": [
+          "Was"
+        ],
+        "contour": "↘",
+        "note": "疑问代词重读突出关切，系动词轻读，特殊疑问句降调收尾"
+      }
     },
     {
       "id": "c25",
@@ -429,7 +683,15 @@
           "type": "linking",
           "note": "双元音 ei 结尾顺滑过渡到元音开头的 uns，中间省去生硬的喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "einziehen"
+        ],
+        "contour": "↗",
+        "note": "呼语与句末可分动词重读，情态动词、代词和介词轻读，升调"
+      }
     }
   ]
 }

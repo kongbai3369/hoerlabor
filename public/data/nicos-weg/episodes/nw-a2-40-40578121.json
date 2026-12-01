@@ -19,7 +19,16 @@
           "type": "contraction",
           "note": "zu dem 的标准缩略形式，跟读时轻短带过即可。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lisa",
+          "offiziell",
+          "Restaurant"
+        ],
+        "contour": "↘",
+        "note": "人名、副词与名词重读，连接词、动词和介冠词轻读，降调收尾。"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +36,14 @@
       "startTime": 10.76,
       "endTime": 11.24,
       "german": "– Yeah!",
-      "chinese": "– 耶！"
+      "chinese": "– 耶！",
+      "rhythm": {
+        "stressed": [
+          "Yeah"
+        ],
+        "contour": "↘",
+        "note": "单核心欢呼感叹词重读，情绪饱满高昂，感叹落音降调收尾。"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +51,14 @@
       "startTime": 11.28,
       "endTime": 13.44,
       "german": "– Auf Lisa!",
-      "chinese": "– 为丽莎干杯！"
+      "chinese": "– 为丽莎干杯！",
+      "rhythm": {
+        "stressed": [
+          "Lisa"
+        ],
+        "contour": "↘",
+        "note": "人名“Lisa”核心重读，介词轻读快速起调，祝酒降调收尾。"
+      }
     },
     {
       "id": "c4",
@@ -51,7 +74,17 @@
           "type": "linking",
           "note": "sind 尾音清化为 [t]，弱化喉塞音后与 aber 连读为 zin-ta-ber。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "viele",
+          "neue",
+          "Fotos",
+          "jetzt"
+        ],
+        "contour": "↘",
+        "note": "修饰词、名词与副词重读，语气词“aber”及代词轻读，降调。"
+      }
     },
     {
       "id": "c5",
@@ -72,8 +105,22 @@
           "spoken": "bis-çn̩ [ˈbɪsçn̩]",
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音 [n̩]，注意前接擦音 [ç] 轻滑过渡。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wand",
+          "erweitert"
+        ],
+        "contour": "↘",
+        "note": "名词“Wand”与过去分词重读，语气词和冠词轻读，降调收尾。"
+      }
     },
     {
       "id": "c6",
@@ -94,8 +141,23 @@
           "spoken": "gip-ts [ɡiːpts]",
           "type": "contraction",
           "note": "gibt es 口语缩略为 gibt's，音节紧凑，爆破与擦音连续发出。"
+        },
+        {
+          "phrase": "eigentlich",
+          "spoken": "ei(g)n-tlich [ˈaɪ̯ɡn̩tlɪç]",
+          "type": "elision",
+          "note": "多音节词内部在快语速中常弱化中间音节并轻读 -t-，整体紧凑带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wie",
+          "lange",
+          "Restaurant"
+        ],
+        "contour": "↘",
+        "note": "疑问词与名词重读，小品词“mal”及缩略词轻读，特问降调。"
+      }
     },
     {
       "id": "c7",
@@ -111,7 +173,16 @@
           "type": "elision",
           "note": "快语速中 jetzt 词尾 -t 常弱读脱落，听感近 jetz。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "müssten",
+          "zehn",
+          "Jahre"
+        ],
+        "contour": "↘",
+        "note": "推测动词与数量时间词重读，感叹词、代词与副词轻读，降调收尾。"
+      }
     },
     {
       "id": "c8",
@@ -127,7 +198,16 @@
           "type": "assimilation",
           "note": "相邻擦音 [s] 与 [z] 顺滑合并连缀，不需中间停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "genau",
+          "zehn",
+          "Jahre"
+        ],
+        "contour": "↘",
+        "note": "副词“genau”与年份词组重读，语气词和系动词轻读，降调。"
+      }
     },
     {
       "id": "c9",
@@ -148,8 +228,23 @@
           "spoken": "ha-bm̩ [ˈhaːbm̩]",
           "type": "assimilation",
           "note": "词尾 -en 在 b 后同化为成音节鼻音 [m̩]，轻读带过。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wahnsinn",
+          "zehnjähriges",
+          "Jubiläum"
+        ],
+        "contour": "↘",
+        "note": "感叹名词与纪念词组重读，连接短语、代词和动词轻读，降调收尾。"
+      }
     },
     {
       "id": "c10",
@@ -170,8 +265,24 @@
           "spoken": "ha-bm̩ [ˈhaːbm̩]",
           "type": "assimilation",
           "note": "词尾 -en 同化为成音节鼻音 [m̩]，助动词在此轻读。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Jubiläum",
+          "beide",
+          "fast",
+          "vergessen"
+        ],
+        "contour": "↘",
+        "note": "名词、数词、副词与分词重读，指示短语和助动词轻读，感叹降调。"
+      }
     },
     {
       "id": "c11",
@@ -187,7 +298,17 @@
           "type": "elision",
           "note": "口语中 nicht 词尾 -t 常弱读脱落，读作 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Heiratet",
+          "nicht",
+          "bestimmt",
+          "Hochzeitstag"
+        ],
+        "contour": "↘",
+        "note": "祈使动词、否定词与复合名词重读，语气词和代词轻读，降调收尾。"
+      }
     },
     {
       "id": "c12",
@@ -209,7 +330,16 @@
           "type": "contraction",
           "note": "zu dem 的缩略形式，跟读时轻短处理。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "wünscht",
+          "Jubiläum"
+        ],
+        "contour": "↘",
+        "note": "疑问词、动词与名词重读，小品词“denn”轻读，特问降调收尾。"
+      }
     },
     {
       "id": "c13",
@@ -225,7 +355,15 @@
           "type": "linking",
           "note": "keine 尾元音与 Ahnung 首元音间喉塞音弱化，顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "keine",
+          "Ahnung"
+        ],
+        "contour": "↘",
+        "note": "否定词与名词“Ahnung”重读，叹词轻引快速过渡，句末降调。"
+      }
     },
     {
       "id": "c14",
@@ -241,7 +379,17 @@
           "type": "linking",
           "note": "mir 与 ein 之间弱化喉塞音，顺滑连读过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wünsche",
+          "Fest",
+          "Gästen",
+          "Musik"
+        ],
+        "contour": "↘",
+        "note": "动词与三个并列名词重读，反驳词“Doch”独立轻顿，降调收尾。"
+      }
     },
     {
       "id": "c15",
@@ -257,7 +405,16 @@
           "type": "linking",
           "note": "gut 尾音 [t] 与 an 首元音跨词连读，合成 gu-tan。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hört",
+          "gut",
+          "an"
+        ],
+        "contour": "↘",
+        "note": "动词、形容词与前缀重读，叹词与反身代词轻读，句末降调收尾。"
+      }
     },
     {
       "id": "c16",
@@ -265,7 +422,14 @@
       "startTime": 59.08,
       "endTime": 60.04,
       "german": "Hey,",
-      "chinese": "嘿，"
+      "chinese": "嘿，",
+      "rhythm": {
+        "stressed": [
+          "Hey"
+        ],
+        "contour": "↗",
+        "note": "唤起词“Hey”轻重发音，逗号停顿话语未完，语调微升引出下文。"
+      }
     },
     {
       "id": "c17",
@@ -280,8 +444,22 @@
           "spoken": "ha-bm̩ [ˈhaːbm̩]",
           "type": "assimilation",
           "note": "词尾 -en 在 b 后同化为成音节鼻音 [m̩]，助动词轻读带过。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hier",
+          "vergessen"
+        ],
+        "contour": "↘",
+        "note": "地点副词与过去分词重读，代词、助动词与虚词轻读，降调收尾。"
+      }
     },
     {
       "id": "c18",
@@ -289,7 +467,15 @@
       "startTime": 62.0,
       "endTime": 65.16,
       "german": "Ein Foto von unserem Fußballhelden.",
-      "chinese": "一张我们足球英雄的照片。"
+      "chinese": "一张我们足球英雄的照片。",
+      "rhythm": {
+        "stressed": [
+          "Foto",
+          "Fußballhelden"
+        ],
+        "contour": "↘",
+        "note": "两个核心名词重读突出，冠词、介词与物主代词轻读，降调收尾。"
+      }
     },
     {
       "id": "c19",
@@ -311,7 +497,15 @@
           "type": "elision",
           "note": "nicht 尾音 -t 在辅音前常弱读脱落，读作 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "schlimm"
+        ],
+        "contour": "↗",
+        "note": "否定词与形容词重读，系动词轻读略过，话语未尽微升含蓄留白。"
+      }
     },
     {
       "id": "c20",
@@ -326,8 +520,22 @@
           "spoken": "nich [nɪç]",
           "type": "elision",
           "note": "口语中 nicht 词尾 -t 常弱读吞音，听感近 nich。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "meinen",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "动词与否定词重读，叹词与主语代词轻读，澄清语气降调收尾。"
+      }
     },
     {
       "id": "c21",
@@ -335,7 +543,14 @@
       "startTime": 68.96,
       "endTime": 69.96,
       "german": "– Oh …",
-      "chinese": "– 哦……"
+      "chinese": "– 哦……",
+      "rhythm": {
+        "stressed": [
+          "Oh"
+        ],
+        "contour": "↗",
+        "note": "单叹词拉长微重，表达失落或意外，句尾悬念微升留白。"
+      }
     },
     {
       "id": "c22",
@@ -350,8 +565,29 @@
           "spoken": "mei-n̩ [ˈmaɪ̯nən]",
           "type": "assimilation",
           "note": "词尾 -en 在鼻音 n 后弱化融合，轻读顺滑收尾。"
+        },
+        {
+          "phrase": "Natürlich",
+          "spoken": "natü-lich [naˈtyːɐ̯lɪç]",
+          "type": "elision",
+          "note": "快语速中 r 常弱化为轻滑音或与 l 连缀，听感像少了一拍。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Natürlich",
+          "meinen",
+          "Inge"
+        ],
+        "contour": "↘",
+        "note": "副词、动词与呼语人名重读，人称代词轻读带过，句末降调收尾。"
+      }
     },
     {
       "id": "c23",
@@ -379,7 +615,16 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音 [n̩]，注意不要把尾音读重。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Foto",
+          "dreien",
+          "machen"
+        ],
+        "contour": "↗",
+        "note": "名词、数词与不定式重读，情态动词与代词轻读，一般疑问句上扬。"
+      }
     },
     {
       "id": "c24",
@@ -387,7 +632,14 @@
       "startTime": 74.12,
       "endTime": 74.72,
       "german": "– Klar!",
-      "chinese": "– 当然可以！"
+      "chinese": "– 当然可以！",
+      "rhythm": {
+        "stressed": [
+          "Klar"
+        ],
+        "contour": "↘",
+        "note": "单核心形容词重读，干脆爽快应答，感叹语气降调收尾。"
+      }
     },
     {
       "id": "c25",
@@ -403,7 +655,15 @@
           "type": "linking",
           "note": "komm 尾双唇鼻音 [m] 与 in 首元音跨词连读，合成 kom-min。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Komm",
+          "Mitte"
+        ],
+        "contour": "↘",
+        "note": "祈使动词与名词重读，介词和定冠词轻读滑过，句末降调收尾。"
+      }
     },
     {
       "id": "c26",
@@ -411,7 +671,14 @@
       "startTime": 79.44,
       "endTime": 81.48,
       "german": "– Ja, ja, ja, ja, ja.",
-      "chinese": "– 好好好，来啦来啦。"
+      "chinese": "– 好好好，来啦来啦。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "重复应答词连续轻快点读，重音递减收敛，句末自然降调收尾。"
+      }
     }
   ]
 }

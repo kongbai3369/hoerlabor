@@ -19,7 +19,16 @@
           "type": "elision",
           "note": "sind 在辅音 s 前常省去词尾 -d，使 sind so 过渡自然不生硬。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "viele",
+          "Stellenanzeigen",
+          "Praktika"
+        ],
+        "contour": "↘",
+        "note": "数量词与两名词重读，代词、系动词与介词轻读；感叹降调。"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +44,16 @@
           "type": "elision",
           "note": "nicht 在快语速口语中常吞掉词尾 -t，轻读作 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gar",
+          "nicht",
+          "entscheiden"
+        ],
+        "contour": "↘",
+        "note": "强调副词、否定词与动词重读，代词与情态动词轻读；降调。"
+      }
     },
     {
       "id": "c3",
@@ -51,7 +69,16 @@
           "type": "linking",
           "note": "entscheide 词尾弱读音节与 ich 连读，中间的 -e 几乎与 ich 融为一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "entscheide",
+          "Lies",
+          "vor"
+        ],
+        "contour": "↘",
+        "note": "动词与可分前缀vor重读，dann与ich轻读；祈使句降调。"
+      }
     },
     {
       "id": "c4",
@@ -66,8 +93,23 @@
           "spoken": "zum [t͡sʊm]",
           "type": "contraction",
           "note": "zu + dem 的标准口语与书面缩略形式，合读为一个音节 zum。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Okay",
+          "Beispiel",
+          "hier"
+        ],
+        "contour": "↘",
+        "note": "Okay、名词与hier重读，介词缩合zum轻读；冒号前微降。"
+      }
     },
     {
       "id": "c5",
@@ -83,7 +125,17 @@
           "type": "elision",
           "note": "连词 und 在辅音 f 前弱读脱落词尾 -d，听感轻快。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zuverlässige",
+          "zielorientierte",
+          "Praktikanten",
+          "Grafikdesign"
+        ],
+        "contour": "↘",
+        "note": "形容词与核心名词重读，连词与介词缩合im轻读；朗读降调。"
+      }
     },
     {
       "id": "c6",
@@ -91,7 +143,17 @@
       "startTime": 19.88,
       "endTime": 22.32,
       "german": "Junges, motiviertes Team sucht Verstärkung.",
-      "chinese": "年轻而充满干劲的团队正在招募新成员。"
+      "chinese": "年轻而充满干劲的团队正在招募新成员。",
+      "rhythm": {
+        "stressed": [
+          "Junges",
+          "motiviertes",
+          "Team",
+          "Verstärkung"
+        ],
+        "contour": "↘",
+        "note": "形容词与核心名词重读，动词sucht平稳衔接；广告朗读降调。"
+      }
     },
     {
       "id": "c7",
@@ -113,7 +175,17 @@
           "type": "linking",
           "note": "hast 词尾的 t 与 Interesse 首元音跨词连音，喉塞音弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Erfahrungen",
+          "sammeln",
+          "Interesse",
+          "Design"
+        ],
+        "contour": "↗",
+        "note": "两对名词与动词重读，代词、助动词与介词轻读；疑问句上扬。"
+      }
     },
     {
       "id": "c8",
@@ -135,7 +207,16 @@
           "type": "elision",
           "note": "und 词尾 -d 在辅音 s 前常弱读脱落，这是固定短语的常见念法。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schick",
+          "Bewerbung",
+          "weiter"
+        ],
+        "contour": "↘",
+        "note": "动词与名词重读，代词介词轻读，结尾略读迅速降调收尾。"
+      }
     },
     {
       "id": "c9",
@@ -157,7 +238,16 @@
           "type": "linking",
           "note": "nicht 词尾 t 与 alles 首元音连读，同时日常语速中常有轻微弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "alles",
+          "verstanden"
+        ],
+        "contour": "↘",
+        "note": "否定词、alles与分词重读，代词与助动词轻读；句末降调。"
+      }
     },
     {
       "id": "c10",
@@ -179,7 +269,16 @@
           "type": "linking",
           "note": "介词 für 与不定冠词 ein 顺滑连音，消除词间停顿感。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Anzeige",
+          "Praktikum",
+          "Grafikdesign"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读，代词、系动词、冠词与介词快速轻读；降调。"
+      }
     },
     {
       "id": "c11",
@@ -195,7 +294,15 @@
           "type": "contraction",
           "note": "in + dem 的典型缩略融合形式，读作单音节 im。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "macht",
+          "Praktikum"
+        ],
+        "contour": "↘",
+        "note": "动词与名词重读，连词、疑问词与man、da轻读；特疑降调。"
+      }
     },
     {
       "id": "c12",
@@ -217,7 +324,17 @@
           "type": "linking",
           "note": "gut 词尾的 t 与 anhört 首元音连读，重音落在 an 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "genau",
+          "gut",
+          "anhört"
+        ],
+        "contour": "↘",
+        "note": "动词与副词形容词重读，代词、连词与反身代词轻读；降调。"
+      }
     },
     {
       "id": "c13",
@@ -233,7 +350,14 @@
           "type": "contraction",
           "note": "第二人称动词 hast 与主语 du 在倒装中常融合为 has-tu 或弱读的 has-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "noch"
+        ],
+        "contour": "↘",
+        "note": "副词noch重读表追加询问，疑问词、助动词与代词轻读；降调。"
+      }
     },
     {
       "id": "c14",
@@ -249,7 +373,15 @@
           "type": "linking",
           "note": "von 词尾 n 与 einem 首元音跨词连音，几乎没有喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Stellenanzeige",
+          "Architekturbüro"
+        ],
+        "contour": "↘",
+        "note": "两长复合名词重读，冠词与介词von轻读压缩；句末降调收尾。"
+      }
     },
     {
       "id": "c15",
@@ -265,7 +397,15 @@
           "type": "assimilation",
           "note": "suchen 词尾同化为成音节鼻音 -n̩ 并与后词 auch 首元音顺滑相接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "suchen",
+          "Praktikanten"
+        ],
+        "contour": "↘",
+        "note": "动词与名词重读，代词die与副词auch轻读压缩；句末降调。"
+      }
     },
     {
       "id": "c16",
@@ -281,7 +421,17 @@
           "type": "linking",
           "note": "nach 词尾小舌擦音与 einem 首元音自然连读，语流流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Architekt",
+          "klingt",
+          "Beruf",
+          "Spaß"
+        ],
+        "contour": "↘",
+        "note": "名词与动词重读，介词、冠词与关系代词轻读压缩；句末降调。"
+      }
     },
     {
       "id": "c17",
@@ -296,8 +446,24 @@
           "spoken": "o-bich [ɔp‿ɪç]",
           "type": "linking",
           "note": "ob 词尾清化辅音 [p] 与 ich 首元音连音，是常见连读组合。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "nicht",
+          "kann",
+          "Hier"
+        ],
+        "contour": "↘",
+        "note": "动词、否定与结尾Hier重读，连词与代词轻读；冒号前微降。"
+      }
     },
     {
       "id": "c18",
@@ -305,7 +471,16 @@
       "startTime": 54.0,
       "endTime": 57.12,
       "german": "„Zuverlässige, kreative Praktikantin im …“",
-      "chinese": "“诚聘工作可靠、富有创意的女实习生，方向为……”"
+      "chinese": "“诚聘工作可靠、富有创意的女实习生，方向为……”",
+      "rhythm": {
+        "stressed": [
+          "Zuverlässige",
+          "kreative",
+          "Praktikantin"
+        ],
+        "contour": "↗",
+        "note": "两形容词与名词重读，介词缩合im后被打断，语调悬停微扬。"
+      }
     },
     {
       "id": "c19",
@@ -321,7 +496,14 @@
           "type": "contraction",
           "note": "动词 sprichst 与代词 du 在问句中缩略融合，口语常听作 sprichs-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sprichst"
+        ],
+        "contour": "↘",
+        "note": "主要动词重读，介词、疑问代词与主语轻读；特殊疑问降调。"
+      }
     },
     {
       "id": "c20",
@@ -337,7 +519,16 @@
           "type": "linking",
           "note": "für 与 ein 跨词连读，语速快时元音前几乎无喉塞停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "übe",
+          "Sätze",
+          "Bewerbungsgespräch"
+        ],
+        "contour": "↘",
+        "note": "动词与核心名词重读，叹词、代词与虚词轻读；解释句降调。"
+      }
     },
     {
       "id": "c21",
@@ -358,8 +549,23 @@
           "spoken": "beim [baɪ̯m]",
           "type": "contraction",
           "note": "bei + dem 的缩略融合，直接读作单音节 beim。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schaffst",
+          "Hilfst",
+          "Essen"
+        ],
+        "contour": "↗",
+        "note": "动词与名词重读，代词与介词缩合beim轻读；一般疑问上扬。"
+      }
     },
     {
       "id": "c22",
@@ -375,7 +581,15 @@
           "type": "elision",
           "note": "komme 在口语中省去词尾 -e，直接读作单音节 komm。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "komm",
+          "gleich"
+        ],
+        "contour": "↘",
+        "note": "动词与副词gleich重读，ja与代词轻读压缩；爽快应答降调。"
+      }
     },
     {
       "id": "c23",
@@ -391,7 +605,15 @@
           "type": "assimilation",
           "note": "muss 词尾 s 与 Schluss 词首 sch 同化融合，避免双嘶音重复停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schluss",
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "名词Schluss与动词重读，代词与情态动词轻读；句末降调。"
+      }
     },
     {
       "id": "c24",
@@ -399,7 +621,16 @@
       "startTime": 76.4,
       "endTime": 79.76,
       "german": "– Okay. Du schreibst die Bewerbung für das Architekturbüro!",
-      "chinese": "– 好的。你来写给建筑师事务所的求职信！"
+      "chinese": "– 好的。你来写给建筑师事务所的求职信！",
+      "rhythm": {
+        "stressed": [
+          "schreibst",
+          "Bewerbung",
+          "Architekturbüro"
+        ],
+        "contour": "↘",
+        "note": "动词与两名词重读，代词、冠词与介词轻读；决定感叹降调。"
+      }
     },
     {
       "id": "c25",
@@ -415,7 +646,16 @@
           "type": "elision",
           "note": "und 词尾 -d 在同音辅音 d 前吞音合并，只保留一个 d 的发音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schreibst",
+          "Bewerbung",
+          "Schauspielschule"
+        ],
+        "contour": "↘",
+        "note": "动词与对应名词重读，连词、代词与虚词轻读；感叹句降调。"
+      }
     },
     {
       "id": "c26",
@@ -431,7 +671,15 @@
           "type": "elision",
           "note": "句尾 nicht 在日常口语中常弱读省去词尾 -t，听感接近 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "动词与否定词nicht重读，代词ich轻读；犹豫语气句末降调。"
+      }
     },
     {
       "id": "c27",
@@ -447,7 +695,16 @@
           "type": "contraction",
           "note": "zu + dem 缩略融合为一个音节 zum。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wollte",
+          "Ausbildung",
+          "Zweirad"
+        ],
+        "contour": "↗",
+        "note": "情态动词与两名词重读，小品词doch轻读；词尾截断微扬。"
+      }
     },
     {
       "id": "c28",
@@ -469,7 +726,16 @@
           "type": "linking",
           "note": "sollst 词尾 t 与非重读代词 es 跨词连读，过渡紧密。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "trotzdem",
+          "wenigstens",
+          "versuchen"
+        ],
+        "contour": "↘",
+        "note": "副词与实义动词重读，情态动词、代词与ja轻读；劝勉降调。"
+      }
     },
     {
       "id": "c29",
@@ -477,7 +743,14 @@
       "startTime": 91.04,
       "endTime": 91.92,
       "german": "– Okay.",
-      "chinese": "– 好吧。"
+      "chinese": "– 好吧。",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↘",
+        "note": "单字应答重读第二音节，语调轻缓降落，表示无奈妥协接受。"
+      }
     },
     {
       "id": "c30",
@@ -485,7 +758,15 @@
       "startTime": 92.24,
       "endTime": 94.4,
       "german": "– Okay. Tschüss!",
-      "chinese": "– 好的，拜拜！"
+      "chinese": "– 好的，拜拜！",
+      "rhythm": {
+        "stressed": [
+          "Okay",
+          "Tschüss"
+        ],
+        "contour": "↘",
+        "note": "两词均清晰重读，节奏简明轻快，道别句末干脆降调收尾。"
+      }
     }
   ]
 }

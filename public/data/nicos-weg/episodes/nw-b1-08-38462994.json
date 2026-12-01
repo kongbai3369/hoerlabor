@@ -19,7 +19,15 @@
           "type": "assimilation",
           "note": "词尾 -en 的 e 脱落，两个 n 融合成延长的鼻音，强调否定语气时尤其明显。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gar",
+          "Fall"
+        ],
+        "contour": "↘",
+        "note": "强调副词与名词重读，介词及否定冠词轻读压缩，降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +49,16 @@
           "type": "elision",
           "note": "nicht 词尾 t 在辅音 s 前常脱落，仅保留 ch 并顺势滑向 so。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wieso",
+          "Risiko",
+          "hoch"
+        ],
+        "contour": "↘",
+        "note": "疑问副词、名词与形容词重读，功能词轻读，句末降调"
+      }
     },
     {
       "id": "c3",
@@ -63,7 +80,17 @@
           "type": "linking",
           "note": "两个连续元音间的喉塞音在快语速中弱化，由 du 直接滑入弱读的 uns。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Pepe",
+          "weiß",
+          "richtig",
+          "verstanden"
+        ],
+        "contour": "↗",
+        "note": "人名、动词与副词重读，人称代词与助动词轻读，未完微升"
+      }
     },
     {
       "id": "c4",
@@ -76,10 +103,19 @@
         {
           "phrase": "aber es",
           "spoken": "a-be-res [ˈaːbɐ‿ɛs]",
-          "type": "linking",
+          "type": "reduction",
           "note": "aber 词尾元音化 r 与弱读代词 es 自然连读，听感接近“a-ber-es”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gibt",
+          "Risiko",
+          "mehr"
+        ],
+        "contour": "↗",
+        "note": "动词、名词与副词重读，连词与形式主语轻读，逗号未完微升"
+      }
     },
     {
       "id": "c5",
@@ -95,7 +131,16 @@
           "type": "linking",
           "note": "连词 weil 尾音 l 与弱读代词 es 跨词连读，喉塞音弱化，听感似“wei-les”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Deal",
+          "mehr",
+          "gibt"
+        ],
+        "contour": "↘",
+        "note": "核心名词与句末动词重读，连词与小品词轻读压缩，降调"
+      }
     },
     {
       "id": "c6",
@@ -117,7 +162,16 @@
           "type": "contraction",
           "note": "口语中不定冠词 eine 常省略词首 ei- 缩略为轻短的 ’ne，贴紧后词读出。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "gute",
+          "Idee"
+        ],
+        "contour": "↘",
+        "note": "主要动词、形容词与名词重读，缩略冠词与系动词轻读降调"
+      }
     },
     {
       "id": "c7",
@@ -139,7 +193,17 @@
           "type": "assimilation",
           "note": "句末动词词尾 -en 脱落，b 同化鼻音为双唇音 m，口语中常收尾为 ham。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Geld",
+          "50",
+          "Prozent",
+          "Geschäft"
+        ],
+        "contour": "↘",
+        "note": "数字百分比与核心名词重读，情态动词与介词轻读，降调"
+      }
     },
     {
       "id": "c8",
@@ -155,7 +219,14 @@
           "type": "linking",
           "note": "常见起句连读，das 尾音 s 与 ist 首元音连成一片，弱化中间停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "viel"
+        ],
+        "contour": "↘",
+        "note": "核心程度副词重读强调，指示代词与系动词轻读，感叹降调"
+      }
     },
     {
       "id": "c9",
@@ -171,7 +242,17 @@
           "type": "linking",
           "note": "nicht 尾音 t 与 einfach 首元音跨词连读，消除喉塞音断开感，连读更紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "klar",
+          "viel",
+          "Geld",
+          "gibt"
+        ],
+        "contour": "↘",
+        "note": "形容词、名词与动词重读，小品词doch及代词轻读，降调"
+      }
     },
     {
       "id": "c10",
@@ -187,7 +268,15 @@
           "type": "elision",
           "note": "nicht 词尾 t 在辅音 k 前常弱化脱落，避免连续爆破，只发 ch 后接 klar。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "klar"
+        ],
+        "contour": "↘",
+        "note": "否定词与表语形容词重读，系动词与指示代词轻读，降调"
+      }
     },
     {
       "id": "c11",
@@ -209,7 +298,15 @@
           "type": "linking",
           "note": "连词 dass 词尾 s 与代词 er 跨词连读，听感接近“das-ser”，代词轻读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gedacht",
+          "Geschäftspartner"
+        ],
+        "contour": "↗",
+        "note": "实义动词与复合名词重读，虚拟助动词与代词轻读，未完微升"
+      }
     },
     {
       "id": "c12",
@@ -225,7 +322,16 @@
           "type": "elision",
           "note": "连词 und 在辅音 f 前词尾 d 常弱读脱落，直接读成 un 后接数字。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "50",
+          "Prozent",
+          "fordert"
+        ],
+        "contour": "↘",
+        "note": "数字、名词与句末动词重读，连词轻读自然衔接，降调收尾"
+      }
     },
     {
       "id": "c13",
@@ -246,8 +352,23 @@
           "spoken": "brau-chn̩-ihn [ˈbʁaʊ̯xn̩‿iːn]",
           "type": "linking",
           "note": "brauchen 词尾缩减为成音节 n 后，直接与弱读代词 ihn 连读，中间不停顿。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bekommt",
+          "sicher",
+          "brauchen"
+        ],
+        "contour": "↘",
+        "note": "动词与核心副词重读，代词与连词轻读压缩，句末降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -263,7 +384,16 @@
           "type": "linking",
           "note": "nicht 尾音 t 与 umsonst 首元音连读，听感接近“nich-tumsonst”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "arbeite",
+          "jedenfalls",
+          "umsonst"
+        ],
+        "contour": "↘",
+        "note": "动词与关键副词重读，句首人称代词轻读弱化，句末降调"
+      }
     },
     {
       "id": "c15",
@@ -285,7 +415,15 @@
           "type": "linking",
           "note": "两个元音相遇时喉塞音弱化，口语中直接由 u 滑向 auch，保持语流不断。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sollst",
+          "auch"
+        ],
+        "contour": "↘",
+        "note": "省略句情态动词与副词重读，代词轻读快速带过，句末降调"
+      }
     },
     {
       "id": "c16",
@@ -293,7 +431,17 @@
       "startTime": 35.76,
       "endTime": 37.92,
       "german": "Mir war die ganze Sache sowieso viel zu riskant!",
-      "chinese": "反正整件事在我看来本来就太冒险了！"
+      "chinese": "反正整件事在我看来本来就太冒险了！",
+      "rhythm": {
+        "stressed": [
+          "ganze",
+          "Sache",
+          "viel",
+          "riskant"
+        ],
+        "contour": "↘",
+        "note": "名词与强调形容词重读，代词系动词与副词轻读，感叹降调"
+      }
     },
     {
       "id": "c17",
@@ -301,7 +449,14 @@
       "startTime": 37.96,
       "endTime": 38.6,
       "german": "– Tarek …",
-      "chinese": "– 塔里克……"
+      "chinese": "– 塔里克……",
+      "rhythm": {
+        "stressed": [
+          "Tarek"
+        ],
+        "contour": "↗",
+        "note": "呼唤人名重读拉长，语尾省略未完留出悬念，句末微升调"
+      }
     },
     {
       "id": "c18",
@@ -309,7 +464,22 @@
       "startTime": 38.64,
       "endTime": 39.84,
       "german": "– Was denn?",
-      "chinese": "– 怎么了？"
+      "chinese": "– 怎么了？",
+      "liaisons": [
+        {
+          "phrase": "Was denn",
+          "spoken": "was’n [vasn̩]",
+          "type": "contraction",
+          "note": "口语中 denn 常缩略为 ’n 并紧接在 was 后，读作紧凑的 was’n。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was"
+        ],
+        "contour": "↘",
+        "note": "特殊疑问词单核重读，语气小品词denn轻读附着，降调"
+      }
     },
     {
       "id": "c19",
@@ -331,7 +501,17 @@
           "type": "assimilation",
           "note": "词尾 -en 的 e 脱落，ch 后直接接成音节鼻音 n，发音省力且地道。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wundert",
+          "Restaurant",
+          "größer",
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "核心动词、名词与比较级重读，代词与情态动词轻读，降调"
+      }
     },
     {
       "id": "c20",
@@ -347,7 +527,14 @@
           "type": "contraction",
           "note": "疑问句中 bist 与 du 融合缩读，d 被 t 同化吸收，口语中常听成 biste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "unzufrieden"
+        ],
+        "contour": "↗",
+        "note": "表语形容词单核重读，句首系动词与代词轻读，一般疑问升调"
+      }
     },
     {
       "id": "c21",
@@ -355,7 +542,14 @@
       "startTime": 44.12,
       "endTime": 45.32,
       "german": "– Nein.",
-      "chinese": "– 没有。"
+      "chinese": "– 没有。",
+      "rhythm": {
+        "stressed": [
+          "Nein"
+        ],
+        "contour": "↘",
+        "note": "否定应答词单核重读，干脆利落不拖沓，句末降调收尾"
+      }
     },
     {
       "id": "c22",
@@ -371,7 +565,16 @@
           "type": "linking",
           "note": "疑问词 Was 尾音 s 与 ist 首元音连读，口语快读时常合并为“wa-sist”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Max",
+          "Was",
+          "Plan"
+        ],
+        "contour": "↘",
+        "note": "人名呼唤与疑问词、名词重读，系动词与冠词轻读，降调"
+      }
     },
     {
       "id": "c23",
@@ -379,7 +582,25 @@
       "startTime": 52.2,
       "endTime": 54.56,
       "german": "– Es tut mir leid, Pepe. Tarek hat recht.",
-      "chinese": "– 抱歉，佩佩。塔里克说得对。"
+      "chinese": "– 抱歉，佩佩。塔里克说得对。",
+      "liaisons": [
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "leid",
+          "Pepe",
+          "Tarek",
+          "recht"
+        ],
+        "contour": "↘",
+        "note": "核心短语重词与人名重读，功能代词与助动词轻读，降调"
+      }
     },
     {
       "id": "c24",
@@ -401,7 +622,16 @@
           "type": "linking",
           "note": "keinen 尾音 n 与 Investor 首元音 i 跨词连读，减弱喉塞音硬起音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Restaurant",
+          "wollen",
+          "Investor"
+        ],
+        "contour": "↘",
+        "note": "核心名词与情态动词重读，代词与否定冠词轻读，句末降调"
+      }
     }
   ]
 }

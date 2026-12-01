@@ -18,8 +18,22 @@
           "spoken": "fü-reuch [fyːɐ̯‿ɔʏ̯ç]",
           "type": "linking",
           "note": "für 词尾 r 与 euch 词首元音顺滑连读，注意圆唇过渡。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lieben",
+          "Heute"
+        ],
+        "contour": "↗",
+        "note": "呼语与时间副词重读，助动词与人称代词轻读；语调上扬待续"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +41,17 @@
       "startTime": 16.6,
       "endTime": 18.92,
       "german": "unser erstes verrückt klingendes Gericht kochen.",
-      "chinese": "做我们第一道名字听起来很奇特的菜。"
+      "chinese": "做我们第一道名字听起来很奇特的菜。",
+      "rhythm": {
+        "stressed": [
+          "verrückt",
+          "klingendes",
+          "Gericht",
+          "kochen"
+        ],
+        "contour": "↘",
+        "note": "修饰语、核心名词与句末动词重读，物主代词轻读；降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -42,8 +66,24 @@
           "spoken": "lass-te-suns [last‿əs‿ʊns]",
           "type": "linking",
           "note": "三词连续连音，两个代词轻读依附于动词后。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ideen",
+          "Fragen",
+          "Anregungen",
+          "wissen"
+        ],
+        "contour": "↘",
+        "note": "三个并列名词与句末动词重读，连词代词轻读；祈使句降调"
+      }
     },
     {
       "id": "c4",
@@ -51,7 +91,15 @@
       "startTime": 22.88,
       "endTime": 24.24,
       "german": "– Das ganze Rezept",
-      "chinese": "– 完整的食谱"
+      "chinese": "– 完整的食谱",
+      "rhythm": {
+        "stressed": [
+          "ganze",
+          "Rezept"
+        ],
+        "contour": "↗",
+        "note": "定语形容词与核心名词重读，定冠词轻读；短语未完微扬"
+      }
     },
     {
       "id": "c5",
@@ -66,8 +114,23 @@
           "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
           "type": "assimilation",
           "note": "词尾 -en 在 b 后同化为鼻音成音节，快读常作 ham。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zutaten",
+          "Beschreibung",
+          "geschrieben"
+        ],
+        "contour": "↘",
+        "note": "核心名词与过去分词重读，连词助动词及代词轻读；降调"
+      }
     },
     {
       "id": "c6",
@@ -82,8 +145,23 @@
           "spoken": "da-salles [das‿ˈaləs]",
           "type": "linking",
           "note": "词尾 s 与 alles 词首元音连读，避免生硬断开。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zubereitet",
+          "zeigen",
+          "Video"
+        ],
+        "contour": "↘",
+        "note": "分词、主句动词与名词重读，连词代词及介词轻读；降调"
+      }
     },
     {
       "id": "c7",
@@ -99,7 +177,16 @@
           "type": "linking",
           "note": "词尾 t 与 es 连读，日常口语常缩略为 gibt’s。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mal",
+          "Himmel",
+          "Erde"
+        ],
+        "contour": "↘",
+        "note": "时间名词与菜名核心词重读，指示代词与动词轻读；降调"
+      }
     },
     {
       "id": "c8",
@@ -115,7 +202,16 @@
           "type": "linking",
           "note": "三词连续连音，注意前两个 s 保持清音不浊化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gericht",
+          "westfälischen",
+          "Region"
+        ],
+        "contour": "↗",
+        "note": "名词与地区形容词重读，指示代词系动词及介词轻读；微扬"
+      }
     },
     {
       "id": "c9",
@@ -123,7 +219,15 @@
       "startTime": 37.32,
       "endTime": 38.6,
       "german": "im Westen Deutschlands.",
-      "chinese": "位于德国西部。"
+      "chinese": "位于德国西部。",
+      "rhythm": {
+        "stressed": [
+          "Westen",
+          "Deutschlands"
+        ],
+        "contour": "↘",
+        "note": "方位名词与国名重读，缩合介词轻读弱化；句末降调收尾"
+      }
     },
     {
       "id": "c10",
@@ -131,7 +235,14 @@
       "startTime": 40.64,
       "endTime": 41.64,
       "german": "– Dazu",
-      "chinese": "– 做这道菜时，"
+      "chinese": "– 做这道菜时，",
+      "rhythm": {
+        "stressed": [
+          "Dazu"
+        ],
+        "contour": "↗",
+        "note": "衔接副词单独成句重读，语调微扬以引出后续操作步骤"
+      }
     },
     {
       "id": "c11",
@@ -139,7 +250,16 @@
       "startTime": 42.16,
       "endTime": 44.8,
       "german": "werden zuerst die Kartoffeln geschält,",
-      "chinese": "要先给土豆削皮、"
+      "chinese": "要先给土豆削皮、",
+      "rhythm": {
+        "stressed": [
+          "zuerst",
+          "Kartoffeln",
+          "geschält"
+        ],
+        "contour": "↗",
+        "note": "顺序副词、主语名词与分词重读，助动词冠词轻读；逗号微扬"
+      }
     },
     {
       "id": "c12",
@@ -147,7 +267,14 @@
       "startTime": 45.52,
       "endTime": 46.48,
       "german": "gewaschen",
-      "chinese": "洗净，"
+      "chinese": "洗净，",
+      "rhythm": {
+        "stressed": [
+          "gewaschen"
+        ],
+        "contour": "↗",
+        "note": "单个并列分词重读，承接前句列举节奏；句尾保持上扬待续"
+      }
     },
     {
       "id": "c13",
@@ -163,7 +290,15 @@
           "type": "linking",
           "note": "词尾 d 清化后与 ein 连读，整体轻快带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "klein",
+          "geschnitten"
+        ],
+        "contour": "↘",
+        "note": "结果形容词与分词重读，连词及程度短语轻读；列举结束降调"
+      }
     },
     {
       "id": "c14",
@@ -171,7 +306,14 @@
       "startTime": 49.68,
       "endTime": 50.8,
       "german": "– Übrigens:",
-      "chinese": "– 顺便一提："
+      "chinese": "– 顺便一提：",
+      "rhythm": {
+        "stressed": [
+          "Übrigens"
+        ],
+        "contour": "↗",
+        "note": "话语过渡副词重读，重音在首音节；冒号前语调微扬提示"
+      }
     },
     {
       "id": "c15",
@@ -187,7 +329,17 @@
           "type": "elision",
           "note": "nicht 词尾 t 在辅音前弱读脱落，轻读为 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "alt",
+          "traditionell",
+          "Gericht",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "并列形容词、名词与否定词重读，情态动词与小品词轻读；降调"
+      }
     },
     {
       "id": "c16",
@@ -195,7 +347,14 @@
       "startTime": 53.56,
       "endTime": 54.28,
       "german": "Denn:",
-      "chinese": "因为："
+      "chinese": "因为：",
+      "rhythm": {
+        "stressed": [
+          "Denn"
+        ],
+        "contour": "↗",
+        "note": "解释连词单独重读，冒号前微扬停顿以引出下文原因"
+      }
     },
     {
       "id": "c17",
@@ -203,7 +362,17 @@
       "startTime": 54.6,
       "endTime": 56.48,
       "german": "Die Kartoffel ist zwar mittlerweile „typisch deutsch“,",
-      "chinese": "土豆如今虽然成了“典型的德国代表”，"
+      "chinese": "土豆如今虽然成了“典型的德国代表”，",
+      "rhythm": {
+        "stressed": [
+          "Kartoffel",
+          "mittlerweile",
+          "typisch",
+          "deutsch"
+        ],
+        "contour": "↗",
+        "note": "主语、副词与形容词短语重读，让步词zwar轻读；上扬待续"
+      }
     },
     {
       "id": "c18",
@@ -218,8 +387,24 @@
           "spoken": "nich-tin [nɪçt‿ɪn]",
           "type": "linking",
           "note": "词尾 t 与 in 词首元音连读，喉塞音弱化。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ursprung",
+          "liegt",
+          "nicht",
+          "Deutschland"
+        ],
+        "contour": "↘",
+        "note": "名词、动词、否定词与国名重读，连词及小品词gar轻读；降调"
+      }
     },
     {
       "id": "c19",
@@ -235,7 +420,16 @@
           "type": "elision",
           "note": "ist 词尾 t 在 d 前常弱读脱落，口语常读作 is das。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ist",
+          "so",
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "一般疑问句部分上扬，随后回答词Ja重读并以下降调收尾"
+      }
     },
     {
       "id": "c20",
@@ -243,7 +437,16 @@
       "startTime": 61.08,
       "endTime": 63.48,
       "german": "Ursprünglich kommt die Kartoffel aus Südamerika,",
-      "chinese": "土豆最初源自南美洲，"
+      "chinese": "土豆最初源自南美洲，",
+      "rhythm": {
+        "stressed": [
+          "Ursprünglich",
+          "Kartoffel",
+          "Südamerika"
+        ],
+        "contour": "↗",
+        "note": "句首副词、主语与地名重读，动词与介词冠词轻读；上扬待续"
+      }
     },
     {
       "id": "c21",
@@ -258,8 +461,29 @@
           "spoken": "gib-tes [ɡiːpt‿əs]",
           "type": "linking",
           "note": "词尾 t 与 es 连读，跟读时把 es 轻附于后。"
+        },
+        {
+          "phrase": "natürlich",
+          "spoken": "natü-lich [naˈtyːɐ̯lɪç]",
+          "type": "elision",
+          "note": "快语速中 r 常弱化为轻滑音或与 l 连缀，听感像少了一拍。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "mittlerweile",
+          "natürlich",
+          "Gewächshaus"
+        ],
+        "contour": "↗",
+        "note": "时间与语气副词及名词重读，连词代词及介词轻读；上扬待续"
+      }
     },
     {
       "id": "c22",
@@ -275,7 +499,14 @@
           "type": "linking",
           "note": "词尾 d 清化为 t 后与 in 词首元音连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Supermarkt"
+        ],
+        "contour": "↘",
+        "note": "句末核心名词重读，连词、介词与限定词轻读弱化；降调收尾"
+      }
     },
     {
       "id": "c23",
@@ -291,7 +522,17 @@
           "type": "linking",
           "note": "词尾 r 与 alle 词首元音连读，过渡自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gut",
+          "Himmel",
+          "Erde",
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "形容词、菜名与实义动词重读，介词代词及情态动词轻读；降调"
+      }
     },
     {
       "id": "c24",
@@ -307,7 +548,15 @@
           "type": "elision",
           "note": "Entschuldigung 词首非重读音节 Ent- 脱落，极为常见的口语省音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "’tschuldigung"
+        ],
+        "contour": "↘",
+        "note": "招呼语与省略道歉词重读，音节紧凑连贯；句末感叹降调收尾"
+      }
     },
     {
       "id": "c25",
@@ -335,7 +584,15 @@
           "type": "assimilation",
           "note": "两词在口语中常顺滑连缀，快读时 ch 弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Jetzt",
+          "erzählen"
+        ],
+        "contour": "↘",
+        "note": "句首时间副词与句末动词重读，情态动词、代词与小品词轻读"
+      }
     },
     {
       "id": "c26",
@@ -351,7 +608,16 @@
           "type": "linking",
           "note": "词尾 s 与 interessiert 词首元音连读，一气呵成。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "interessiert",
+          "sowieso",
+          "niemanden"
+        ],
+        "contour": "↘",
+        "note": "动词、副词与否定词重读，指示代词及小品词doch轻读；降调"
+      }
     },
     {
       "id": "c27",
@@ -367,7 +633,16 @@
           "type": "linking",
           "note": "词尾 s 与 ist 词首元音连读，整体轻快紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Doch",
+          "total",
+          "spannend"
+        ],
+        "contour": "↘",
+        "note": "反驳词Doch、程度副词与形容词重读，代词系动词轻读；降调"
+      }
     },
     {
       "id": "c28",
@@ -375,7 +650,14 @@
       "startTime": 79.2,
       "endTime": 80.04,
       "german": "– Sicher …",
-      "chinese": "– 对对对……"
+      "chinese": "– 对对对……",
+      "rhythm": {
+        "stressed": [
+          "Sicher"
+        ],
+        "contour": "↗",
+        "note": "单副词重读拉长，省略号处语调微扬悬停以表怀疑语气"
+      }
     },
     {
       "id": "c29",
@@ -391,7 +673,16 @@
           "type": "elision",
           "note": "nicht 词尾 t 在辅音前弱读脱落，读成 nich stören。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Entschuldigung",
+          "nicht",
+          "stören"
+        ],
+        "contour": "↘",
+        "note": "道歉名词、否定词与句末动词重读，代词与过去式助动词轻读"
+      }
     },
     {
       "id": "c30",
@@ -399,7 +690,14 @@
       "startTime": 82.4,
       "endTime": 83.72,
       "german": "– Ja, zu spät.",
-      "chinese": "– 嗯，已经晚了。"
+      "chinese": "– 嗯，已经晚了。",
+      "rhythm": {
+        "stressed": [
+          "spät"
+        ],
+        "contour": "↘",
+        "note": "句末形容词重读，应答词Ja与程度词zu轻读弱化；降调收尾"
+      }
     },
     {
       "id": "c31",
@@ -407,7 +705,14 @@
       "startTime": 83.8,
       "endTime": 84.56,
       "german": "Was …",
-      "chinese": "您……"
+      "chinese": "您……",
+      "rhythm": {
+        "stressed": [
+          "Was"
+        ],
+        "contour": "↗",
+        "note": "疑问词重读后突然中断，语调保持微扬悬停以衔接下句"
+      }
     },
     {
       "id": "c32",
@@ -415,7 +720,23 @@
       "startTime": 85.04,
       "endTime": 86.6,
       "german": "was wollen Sie hier?",
-      "chinese": "您来这儿干什么？"
+      "chinese": "您来这儿干什么？",
+      "liaisons": [
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "wollen",
+          "hier"
+        ],
+        "contour": "↘",
+        "note": "情态动词与地点副词重读，疑问词及尊称代词轻读；句末降调"
+      }
     },
     {
       "id": "c33",
@@ -423,7 +744,17 @@
       "startTime": 88.8,
       "endTime": 92.12,
       "german": "– Ich weiß, Sie mögen mich nicht, weil ich Inge belogen habe.",
-      "chinese": "– 我知道您不喜欢我，因为我对英格撒了谎。"
+      "chinese": "– 我知道您不喜欢我，因为我对英格撒了谎。",
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "mögen",
+          "Inge",
+          "belogen"
+        ],
+        "contour": "↘",
+        "note": "核心动词与人名重读，人称代词、连词及助动词轻读；降调"
+      }
     },
     {
       "id": "c34",
@@ -431,7 +762,14 @@
       "startTime": 92.76,
       "endTime": 93.8,
       "german": "Aber",
-      "chinese": "但是"
+      "chinese": "但是",
+      "rhythm": {
+        "stressed": [
+          "Aber"
+        ],
+        "contour": "↗",
+        "note": "转折连词单独重读，语调微扬停顿以引出下文请求"
+      }
     },
     {
       "id": "c35",
@@ -447,7 +785,15 @@
           "type": "linking",
           "note": "长元音与非重读 es 顺滑过渡，弱化词首喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lassen",
+          "wiedergutmachen"
+        ],
+        "contour": "↘",
+        "note": "祈使动词与复合动词重读，尊称代词与宾语代词连读压缩"
+      }
     },
     {
       "id": "c36",
@@ -455,7 +801,15 @@
       "startTime": 96.56,
       "endTime": 97.96,
       "german": "Ich liebe Inge –",
-      "chinese": "我爱英格——"
+      "chinese": "我爱英格——",
+      "rhythm": {
+        "stressed": [
+          "liebe",
+          "Inge"
+        ],
+        "contour": "↗",
+        "note": "动词与人名重读，人称代词轻读；破折号处语调微扬待续"
+      }
     },
     {
       "id": "c37",
@@ -463,7 +817,15 @@
       "startTime": 98.28,
       "endTime": 99.56,
       "german": "von ganzem Herzen.",
-      "chinese": "我是真心爱她的。"
+      "chinese": "我是真心爱她的。",
+      "rhythm": {
+        "stressed": [
+          "ganzem",
+          "Herzen"
+        ],
+        "contour": "↘",
+        "note": "形容词与名词重读，介词von轻读弱化；句末深沉降调收尾"
+      }
     },
     {
       "id": "c38",
@@ -479,7 +841,15 @@
           "type": "linking",
           "note": "长元音 iː 与 ihr 顺滑连读，代词轻快衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "dann",
+          "sagen"
+        ],
+        "contour": "↘",
+        "note": "时间副词与祈使动词重读，语气词Na及代词轻读；降调"
+      }
     },
     {
       "id": "c39",
@@ -494,8 +864,23 @@
           "spoken": "nich zu [nɪç tsuː]",
           "type": "elision",
           "note": "nicht 词尾 t 在塞擦音 z 前弱读脱落，仅留 nich。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hört",
+          "nicht",
+          "zu"
+        ],
+        "contour": "↘",
+        "note": "动词、否定词与句末可分前缀重读，人称代词轻读；降调"
+      }
     },
     {
       "id": "c40",
@@ -503,7 +888,16 @@
       "startTime": 103.68,
       "endTime": 105.72,
       "german": "– Wir lassen die ganze Zeit laufen.",
-      "chinese": "– 我们一直都开着机录着呢。"
+      "chinese": "– 我们一直都开着机录着呢。",
+      "rhythm": {
+        "stressed": [
+          "ganze",
+          "Zeit",
+          "laufen"
+        ],
+        "contour": "↘",
+        "note": "形容词、名词与句末不定式动词重读，代词冠词轻读；降调"
+      }
     },
     {
       "id": "c41",
@@ -519,7 +913,14 @@
           "type": "linking",
           "note": "词尾 s 与 ist 词首元音连读，日常高频连音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Pech"
+        ],
+        "contour": "↘",
+        "note": "句末表语名词重读，指示代词与系动词轻读弱化；降调收尾"
+      }
     },
     {
       "id": "c42",
@@ -527,7 +928,23 @@
       "startTime": 108.56,
       "endTime": 110.92,
       "german": "– Vielleicht wird sie Ihnen zuhören.",
-      "chinese": "– 也许她愿意听您的呢。"
+      "chinese": "– 也许她愿意听您的呢。",
+      "liaisons": [
+        {
+          "phrase": "Vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vielleicht",
+          "zuhören"
+        ],
+        "contour": "↘",
+        "note": "副词与句末可分动词重读，助动词及尊称代词轻读；降调"
+      }
     },
     {
       "id": "c43",
@@ -542,8 +959,23 @@
           "spoken": "Si-ean [ziː‿ˈan]",
           "type": "linking",
           "note": "长元音与可分前缀 an 顺滑连读，重音落在 an 上。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "flehe",
+          "an",
+          "Helfen"
+        ],
+        "contour": "↘",
+        "note": "核心动词、可分前缀与祈使动词重读，人称代词轻读；降调"
+      }
     }
   ]
 }

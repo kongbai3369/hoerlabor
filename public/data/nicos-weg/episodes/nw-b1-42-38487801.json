@@ -11,7 +11,14 @@
       "startTime": 9.08,
       "endTime": 10.16,
       "german": "– Hallo!",
-      "chinese": "– 嗨，你好！"
+      "chinese": "– 嗨，你好！",
+      "rhythm": {
+        "stressed": [
+          "Hallo"
+        ],
+        "contour": "↘",
+        "note": "热情招呼词第二音节重读，语气明亮上扬后降调收尾。"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +26,14 @@
       "startTime": 10.2,
       "endTime": 12.04,
       "german": "– Inge!",
-      "chinese": "– 英格！"
+      "chinese": "– 英格！",
+      "rhythm": {
+        "stressed": [
+          "Inge"
+        ],
+        "contour": "↘",
+        "note": "人名首音节强重读表达惊喜重逢，热情干脆降调收尾。"
+      }
     },
     {
       "id": "c3",
@@ -41,7 +55,16 @@
           "type": "elision",
           "note": "辅音 n 前 nicht 词尾 t 常脱落弱读为 nich，顺滑接上 nur。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gerne",
+          "Mittagsmenü",
+          "Bohnen"
+        ],
+        "contour": "↗",
+        "note": "意愿副词与两个菜品名词重读，未完并列结构句末微升。"
+      }
     },
     {
       "id": "c4",
@@ -57,7 +80,15 @@
           "type": "linking",
           "note": "sondern 词尾 n 与 auch 首元音连读，中间不加生硬停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "auch",
+          "Karotten"
+        ],
+        "contour": "↘",
+        "note": "递进副词与句末名词重读呼应前句，连词轻读，降调收尾。"
+      }
     },
     {
       "id": "c5",
@@ -65,7 +96,16 @@
       "startTime": 17.4,
       "endTime": 19.56,
       "german": "– Inge, schön, dich zu sehen!",
-      "chinese": "– 英格，真高兴见到你！"
+      "chinese": "– 英格，真高兴见到你！",
+      "rhythm": {
+        "stressed": [
+          "Inge",
+          "schön",
+          "sehen"
+        ],
+        "contour": "↘",
+        "note": "人名、评价形容词与不定式动词重读，小词轻读，感叹降调。"
+      }
     },
     {
       "id": "c6",
@@ -73,7 +113,15 @@
       "startTime": 20.0,
       "endTime": 21.96,
       "german": "– Du wirkst mindestens",
-      "chinese": "– 你看起来至少"
+      "chinese": "– 你看起来至少",
+      "rhythm": {
+        "stressed": [
+          "wirkst",
+          "mindestens"
+        ],
+        "contour": "↗",
+        "note": "感官动词与程度副词重读铺垫夸赞，主语轻读，未完微升。"
+      }
     },
     {
       "id": "c7",
@@ -81,7 +129,16 @@
       "startTime": 22.32,
       "endTime": 24.36,
       "german": "zehn Jahre jünger.",
-      "chinese": "年轻了十岁。"
+      "chinese": "年轻了十岁。",
+      "rhythm": {
+        "stressed": [
+          "zehn",
+          "Jahre",
+          "jünger"
+        ],
+        "contour": "↘",
+        "note": "数词、时间名词与比较级重读落足赞美，整体流畅降调收尾。"
+      }
     },
     {
       "id": "c8",
@@ -97,7 +154,16 @@
           "type": "linking",
           "note": "war 尾音弱化 r 连向 offenbar 首元音，使句中语流更连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Urlaub",
+          "sehr",
+          "entspannend"
+        ],
+        "contour": "↘",
+        "note": "主语名词、程度副词与形容词重读，系词冠词轻读，降调收尾。"
+      }
     },
     {
       "id": "c9",
@@ -113,7 +179,15 @@
           "type": "linking",
           "note": "词尾 t 直接连读后面的代词 euch，消除元音前的喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Macht",
+          "lustig"
+        ],
+        "contour": "↘",
+        "note": "祈使动词与核心形容词重读，代词与小品词nur轻读，降调。"
+      }
     },
     {
       "id": "c10",
@@ -121,7 +195,16 @@
       "startTime": 29.16,
       "endTime": 31.28,
       "german": "Ich erfreue mich bester Gesundheit.",
-      "chinese": "我身子骨硬朗着呢。"
+      "chinese": "我身子骨硬朗着呢。",
+      "rhythm": {
+        "stressed": [
+          "erfreue",
+          "bester",
+          "Gesundheit"
+        ],
+        "contour": "↘",
+        "note": "书面动词、最高级与抽象名词重读，代词轻读，陈述降调收尾。"
+      }
     },
     {
       "id": "c11",
@@ -137,7 +220,15 @@
           "type": "linking",
           "note": "ist 词尾 t 与 eine 首元音连读，保持句中流畅轻快的节奏。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Alter",
+          "Krankheit"
+        ],
+        "contour": "↘",
+        "note": "对比两个核心名词重读幽默收尾，连接短语轻读，降调收尾。"
+      }
     },
     {
       "id": "c12",
@@ -153,7 +244,16 @@
           "type": "elision",
           "note": "heißt 词尾 t 在浊辅音 d 前常被同化吞掉，避免生硬的双重爆破。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Heißt",
+          "Urlaub",
+          "anstrengend"
+        ],
+        "contour": "↗",
+        "note": "动词与后句主表语重读，小品词etwa轻读，一般疑问上扬。"
+      }
     },
     {
       "id": "c13",
@@ -161,7 +261,15 @@
       "startTime": 36.0,
       "endTime": 38.68,
       "german": "– Ach, der Urlaub war toll.",
-      "chinese": "– 哎呀，度假本身倒是很棒。"
+      "chinese": "– 哎呀，度假本身倒是很棒。",
+      "rhythm": {
+        "stressed": [
+          "Urlaub",
+          "toll"
+        ],
+        "contour": "↘",
+        "note": "名词与评价形容词重读，感叹词与冠词系动词轻读，降调收尾。"
+      }
     },
     {
       "id": "c14",
@@ -169,7 +277,15 @@
       "startTime": 39.04,
       "endTime": 41.0,
       "german": "Das Problem war das Wetter.",
-      "chinese": "问题出在天气上。"
+      "chinese": "问题出在天气上。",
+      "rhythm": {
+        "stressed": [
+          "Problem",
+          "Wetter"
+        ],
+        "contour": "↘",
+        "note": "主语与表语核心名词重读点出原因，冠词系动词轻读，降调。"
+      }
     },
     {
       "id": "c15",
@@ -177,7 +293,15 @@
       "startTime": 41.04,
       "endTime": 43.92,
       "german": "Je größer die Temperaturschwankungen sind,",
-      "chinese": "温差波动越大，"
+      "chinese": "温差波动越大，",
+      "rhythm": {
+        "stressed": [
+          "größer",
+          "Temperaturschwankungen"
+        ],
+        "contour": "↗",
+        "note": "比较级与长复合名词重读，系词轻读，关联句前半未完微升。"
+      }
     },
     {
       "id": "c16",
@@ -193,7 +317,16 @@
           "type": "elision",
           "note": "动词词尾 -e 在快速口语中常弱化脱落，r 直接连读 ich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "stärker",
+          "spüre",
+          "Knochen"
+        ],
+        "contour": "↘",
+        "note": "比较级、感官动词与名词重读呼应前句，代词轻读，降调收尾。"
+      }
     },
     {
       "id": "c17",
@@ -214,8 +347,23 @@
           "spoken": "ma-lei-nen [maːl‿aɪ̯nən]",
           "type": "linking",
           "note": "mal 词尾 l 直接滑向 einen 首元音，口语快读常弱化为 ma ’nen。"
+        },
+        {
+          "phrase": "besser",
+          "spoken": "bessa [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tee",
+          "Beschwerden",
+          "besser"
+        ],
+        "contour": "↘",
+        "note": "核心名词与比较级重读，erst mal轻读压缩，降调收尾。"
+      }
     },
     {
       "id": "c18",
@@ -231,7 +379,15 @@
           "type": "linking",
           "note": "das 尾音 s 与 ist 连读，且口语中 ist 词尾 t 常弱读脱落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lieb",
+          "danke"
+        ],
+        "contour": "↘",
+        "note": "评价形容词与致谢词重读，感叹词与主系词轻读，降调收尾。"
+      }
     },
     {
       "id": "c19",
@@ -247,7 +403,16 @@
           "type": "linking",
           "note": "动词变位词尾 t 直接连读代词 ihr，跳过喉塞音顺滑过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Inge",
+          "wo",
+          "wart"
+        ],
+        "contour": "↘",
+        "note": "人名与疑问词动词重读，noch gleich轻读带过，降调。"
+      }
     },
     {
       "id": "c20",
@@ -263,7 +428,14 @@
           "type": "linking",
           "note": "介词 in 尾音 n 直接连读专有名词首元音，同时词尾 -en 弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ägypten"
+        ],
+        "contour": "↘",
+        "note": "国名重读第二音节，前置介词轻短带过，简短回答降调收尾。"
+      }
     },
     {
       "id": "c21",
@@ -279,7 +451,14 @@
           "type": "linking",
           "note": "in 尾音 n 与 Ägypten 首元音连读，感叹句中衔接自然不停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ägypten"
+        ],
+        "contour": "↘",
+        "note": "国名强重读重复确认表惊叹，介词轻读，感叹句降调收尾。"
+      }
     },
     {
       "id": "c22",
@@ -287,7 +466,14 @@
       "startTime": 54.88,
       "endTime": 55.84,
       "german": "– Schön!",
-      "chinese": "– 真棒啊！"
+      "chinese": "– 真棒啊！",
+      "rhythm": {
+        "stressed": [
+          "Schön"
+        ],
+        "contour": "↘",
+        "note": "单音节形容词饱满重读赞叹，发音圆润，句末降调收尾。"
+      }
     },
     {
       "id": "c23",
@@ -295,7 +481,14 @@
       "startTime": 57.08,
       "endTime": 57.6,
       "german": "– Ach!",
-      "chinese": "– 哎呀！"
+      "chinese": "– 哎呀！",
+      "rhythm": {
+        "stressed": [
+          "Ach"
+        ],
+        "contour": "↘",
+        "note": "单音节语气感叹词短促重读表达羡慕，句末干脆降调收尾。"
+      }
     },
     {
       "id": "c24",
@@ -317,7 +510,16 @@
           "type": "linking",
           "note": "sondern 词尾 n 与 auch 首元音连读，保持整句流畅衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hoffe",
+          "Hotel",
+          "Landesinneren"
+        ],
+        "contour": "↗",
+        "note": "动词与对比地点名词重读，功能词轻读，推测性疑问句上扬。"
+      }
     },
     {
       "id": "c25",
@@ -333,7 +535,15 @@
           "type": "linking",
           "note": "war 尾音 r 与介词 im 首元音连读，自然滑入不切音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hotel",
+          "Landesinneren"
+        ],
+        "contour": "↘",
+        "note": "主语与地点名词重读幽默回应，物主代词介词轻读，降调收尾。"
+      }
     },
     {
       "id": "c26",
@@ -341,7 +551,14 @@
       "startTime": 64.4,
       "endTime": 64.92,
       "german": "– Inge!",
-      "chinese": "– 英格！"
+      "chinese": "– 英格！",
+      "rhythm": {
+        "stressed": [
+          "Inge"
+        ],
+        "contour": "↘",
+        "note": "呼语人名拉长重读表达哭笑不得，尾音略微下沉降调收尾。"
+      }
     },
     {
       "id": "c27",
@@ -362,8 +579,23 @@
           "spoken": "wie-runs [viːɐ̯‿ʊns]",
           "type": "linking",
           "note": "词尾弱化 r 与 uns 首元音连读，避免中间出现生硬停顿。"
+        },
+        {
+          "phrase": "natürlich",
+          "spoken": "natü-lich [naˈtyːɐ̯lɪç]",
+          "type": "elision",
+          "note": "快语速中 r 常弱化为轻滑音或与 l 连缀，听感像少了一拍。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "natürlich",
+          "Sehenswürdigkeiten",
+          "angeschaut"
+        ],
+        "contour": "↘",
+        "note": "副词、长复合名词与分词重读，功能词轻读，冒号前微顿降调。"
+      }
     },
     {
       "id": "c28",
@@ -371,7 +603,17 @@
       "startTime": 68.64,
       "endTime": 73.4,
       "german": "das Tal der Könige, Gizeh, die Pyramiden …",
-      "chinese": "帝王谷、吉萨、金字塔……"
+      "chinese": "帝王谷、吉萨、金字塔……",
+      "rhythm": {
+        "stressed": [
+          "Tal",
+          "Könige",
+          "Gizeh",
+          "Pyramiden"
+        ],
+        "contour": "↗",
+        "note": "列举景点专有名词依次重读，冠词轻读，省略号留白语调微扬。"
+      }
     },
     {
       "id": "c29",
@@ -379,7 +621,14 @@
       "startTime": 73.44,
       "endTime": 74.44,
       "german": "– Toll!",
-      "chinese": "– 太棒了！"
+      "chinese": "– 太棒了！",
+      "rhythm": {
+        "stressed": [
+          "Toll"
+        ],
+        "contour": "↘",
+        "note": "单音节赞美形容词短促有力重读，饱满清晰，降调收尾。"
+      }
     },
     {
       "id": "c30",
@@ -387,7 +636,15 @@
       "startTime": 74.48,
       "endTime": 77.68,
       "german": "– Ja. Aber diese vielen Touristen!",
-      "chinese": "– 是啊，就是游客实在太多了！"
+      "chinese": "– 是啊，就是游客实在太多了！",
+      "rhythm": {
+        "stressed": [
+          "vielen",
+          "Touristen"
+        ],
+        "contour": "↘",
+        "note": "数量形容词与复数名词重读表达抱怨，功能词轻读，降调收尾。"
+      }
     },
     {
       "id": "c31",
@@ -395,7 +652,14 @@
       "startTime": 77.76,
       "endTime": 79.2,
       "german": "Das war furchtbar!",
-      "chinese": "简直太糟了！"
+      "chinese": "简直太糟了！",
+      "rhythm": {
+        "stressed": [
+          "furchtbar"
+        ],
+        "contour": "↘",
+        "note": "句末评价形容词强重读，主语与过去式系词轻读，感叹降调。"
+      }
     },
     {
       "id": "c32",
@@ -411,7 +675,17 @@
           "type": "linking",
           "note": "sich 尾音 [ç] 顺滑连读介词 im，跟读时不要刻意断开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "alten",
+          "Pharaonen",
+          "Grabe",
+          "umdrehen"
+        ],
+        "contour": "↘",
+        "note": "修饰名词与固定搭配核心词重读，助动词与代词轻读，降调。"
+      }
     },
     {
       "id": "c33",
@@ -427,7 +701,15 @@
           "type": "linking",
           "note": "动词词尾 t 直接连读代词 ihr，消除元音前的喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Selfie-Stick",
+          "gekauft"
+        ],
+        "contour": "↗",
+        "note": "复合名词与分词重读，小品词etwa轻读，一般疑问上扬。"
+      }
     },
     {
       "id": "c34",
@@ -435,7 +717,15 @@
       "startTime": 84.64,
       "endTime": 87.08,
       "german": "– Haha. Jacques wollte.",
-      "chinese": "– 哈哈，雅克倒是想买来着。"
+      "chinese": "– 哈哈，雅克倒是想买来着。",
+      "rhythm": {
+        "stressed": [
+          "Jacques",
+          "wollte"
+        ],
+        "contour": "↘",
+        "note": "人名与情态动词重读点明人物态度，笑声轻带，降调收尾。"
+      }
     },
     {
       "id": "c35",
@@ -451,7 +741,16 @@
           "type": "assimilation",
           "note": "词尾 -en 吞掉弱读 e，直接在 d 后形成鼻音成音节 [n̩]。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Männer",
+          "nie",
+          "erwachsen"
+        ],
+        "contour": "↘",
+        "note": "主语、否定时间副词与形容词重读，einfach轻读，降调。"
+      }
     },
     {
       "id": "c36",
@@ -459,7 +758,14 @@
       "startTime": 91.04,
       "endTime": 92.8,
       "german": "Ach, danke!",
-      "chinese": "哎呀，谢谢啦！"
+      "chinese": "哎呀，谢谢啦！",
+      "rhythm": {
+        "stressed": [
+          "danke"
+        ],
+        "contour": "↘",
+        "note": "致谢核心词清晰重读，句首语气词Ach轻带，自然降调收尾。"
+      }
     },
     {
       "id": "c37",
@@ -467,7 +773,15 @@
       "startTime": 93.0,
       "endTime": 97.56,
       "german": "Ach! Nee, Jungs, nee.",
-      "chinese": "哎呀，算了算了，小伙子们。"
+      "chinese": "哎呀，算了算了，小伙子们。",
+      "rhythm": {
+        "stressed": [
+          "Nee",
+          "Jungs"
+        ],
+        "contour": "↘",
+        "note": "口语否定词与呼语重读表达无奈嗔怪，节奏连贯降调收尾。"
+      }
     }
   ]
 }

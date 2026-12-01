@@ -11,7 +11,14 @@
       "startTime": 19.2,
       "endTime": 20.52,
       "german": "– Hallo?",
-      "chinese": "– 喂？"
+      "chinese": "– 喂？",
+      "rhythm": {
+        "stressed": [
+          "Hallo"
+        ],
+        "contour": "↗",
+        "note": "接听电话的问候词重读第一音节，句末语调清晰上扬。"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +34,14 @@
           "type": "assimilation",
           "note": "词尾 -em 在自然语速中弱化同化，直接收成双唇鼻音 m，一带而过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sprachkurs"
+        ],
+        "contour": "↘",
+        "note": "焦点信息名词重读，代词系动词介词整体轻读降调。"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +57,14 @@
           "type": "contraction",
           "note": "weißt 的词尾 t 与 du 的 d 融合，避免二次爆破，轻快滑出。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weißt"
+        ],
+        "contour": "↘",
+        "note": "核心动词重读突出，小品词doch与代词轻读降调。"
+      }
     },
     {
       "id": "c4",
@@ -59,7 +80,14 @@
           "type": "linking",
           "note": "mache 省略词尾 -e，ch 与 ich 首元音直接连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "mach"
+        ],
+        "contour": "↘",
+        "note": "实义动词清晰重读，肯定词与代词轻读附着，降调收尾。"
+      }
     },
     {
       "id": "c5",
@@ -67,7 +95,14 @@
       "startTime": 29.68,
       "endTime": 31.64,
       "german": "Tschüss!",
-      "chinese": "再见！"
+      "chinese": "再见！",
+      "rhythm": {
+        "stressed": [
+          "Tschüss"
+        ],
+        "contour": "↘",
+        "note": "单字告别语清晰重读，语气利落干脆，句末降调收尾。"
+      }
     },
     {
       "id": "c6",
@@ -82,8 +117,22 @@
           "spoken": "has-tu / has-te [ˈhastə]",
           "type": "contraction",
           "note": "口语高频融合，hast 与 du 连成一体，常弱读为轻快的 haste。"
+        },
+        {
+          "phrase": "Vater",
+          "spoken": "Vata [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vater",
+          "telefoniert"
+        ],
+        "contour": "↗",
+        "note": "宾语名词与过去分词重读，助动词介词代词轻读上扬。"
+      }
     },
     {
       "id": "c7",
@@ -91,7 +140,23 @@
       "startTime": 34.52,
       "endTime": 35.76,
       "german": "– Nein, das war meine Mutter.",
-      "chinese": "– 不是，是我妈妈。"
+      "chinese": "– 不是，是我妈妈。",
+      "liaisons": [
+        {
+          "phrase": "Mutter",
+          "spoken": "Mutta [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "Mutter"
+        ],
+        "contour": "↘",
+        "note": "否定词与对比名词重读，指示代词与系动词轻读降调。"
+      }
     },
     {
       "id": "c8",
@@ -113,7 +178,16 @@
           "type": "elision",
           "note": "日常口语中 nicht 词尾的 t 常弱读脱落，听感更像 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sorgen",
+          "nicht",
+          "angerufen"
+        ],
+        "contour": "↘",
+        "note": "核心名词、否定词与分词重读，代词连词助动词轻读降调。"
+      }
     },
     {
       "id": "c9",
@@ -134,8 +208,22 @@
           "spoken": "das-sich [ˈdas‿ɪç]",
           "type": "linking",
           "note": "dass 词尾 s 直接滑入 ich，两个短词连成一个节奏单元。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gesagt",
+          "Sprachkurs"
+        ],
+        "contour": "↘",
+        "note": "主从句关键动词与名词重读，aber与功能词轻读降调。"
+      }
     },
     {
       "id": "c10",
@@ -156,8 +244,23 @@
           "spoken": "ver-ges-sn̩ [fɛɐ̯ˈɡɛsn̩]",
           "type": "assimilation",
           "note": "词尾 -en 弱化脱落中间元音，s 直接接成音节鼻音 n。"
+        },
+        {
+          "phrase": "Vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vielleicht",
+          "nur",
+          "vergessen"
+        ],
+        "contour": "↘",
+        "note": "情态副词与分词重读，ja与助动词代词轻读压缩降调。"
+      }
     },
     {
       "id": "c11",
@@ -173,7 +276,15 @@
           "type": "contraction",
           "note": "介词 zu 与定冠词 dem 融合缩略为 zum，发音短促饱满。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hundertsten",
+          "Mal"
+        ],
+        "contour": "↘",
+        "note": "夸张序数词与名词重读，介冠词缩合与肯定词轻读降调。"
+      }
     },
     {
       "id": "c12",
@@ -195,7 +306,17 @@
           "type": "linking",
           "note": "mir 词尾弱化为央元音后与 auch 连读，不必在词间断开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kenne",
+          "Eltern",
+          "nie",
+          "zu"
+        ],
+        "contour": "↘",
+        "note": "名词、否定频度词与可分前缀重读，代词轻读降调。"
+      }
     },
     {
       "id": "c13",
@@ -217,7 +338,15 @@
           "type": "linking",
           "note": "was 词尾 s 与 ich 连成一体，轻读带过即可。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "egal",
+          "denke"
+        ],
+        "contour": "↘",
+        "note": "表语形容词与从句动词重读，代词与系动词轻读降调。"
+      }
     },
     {
       "id": "c14",
@@ -233,7 +362,15 @@
           "type": "linking",
           "note": "allein 词尾鼻音 n 顺滑连入介词 in，避免中间生硬停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "allein",
+          "Deutschland"
+        ],
+        "contour": "↘",
+        "note": "状态副词与国名重读，连词代词与介词轻读，降调收尾。"
+      }
     },
     {
       "id": "c15",
@@ -241,7 +378,14 @@
       "startTime": 58.48,
       "endTime": 60.08,
       "german": "– Ich bin abgehauen.",
-      "chinese": "– 我是偷跑出来的。"
+      "chinese": "– 我是偷跑出来的。",
+      "rhythm": {
+        "stressed": [
+          "abgehauen"
+        ],
+        "contour": "↘",
+        "note": "过去分词重读且首前缀最强，代词与系动词轻读降调。"
+      }
     },
     {
       "id": "c16",
@@ -263,7 +407,17 @@
           "type": "assimilation",
           "note": "词尾 -en 脱落中间元音，直接同化为成音节鼻音 n。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Außerdem",
+          "erwachsen",
+          "sein",
+          "will"
+        ],
+        "contour": "↘",
+        "note": "接续副词、表语与从句动词重读，代词系动词轻读降调。"
+      }
     },
     {
       "id": "c17",
@@ -279,7 +433,14 @@
           "type": "linking",
           "note": "doch 词尾小舌擦音直接过渡到 auch，省略元音前喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "auch"
+        ],
+        "contour": "↘",
+        "note": "句末副词重读突出对比，人称代词与doch轻读降调。"
+      }
     },
     {
       "id": "c18",
@@ -295,7 +456,16 @@
           "type": "assimilation",
           "note": "词尾 -en 在口语中弱化为成音节鼻音 n，尾音收得轻巧。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Familie",
+          "nie",
+          "verlassen"
+        ],
+        "contour": "↘",
+        "note": "名词、否定词与不定式重读，助动词与代词轻读降调。"
+      }
     },
     {
       "id": "c19",
@@ -303,7 +473,14 @@
       "startTime": 71.56,
       "endTime": 72.92,
       "german": "– Okay …",
-      "chinese": "– 好吧……"
+      "chinese": "– 好吧……",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↗",
+        "note": "单字重读第一音节，语气略带迟疑保留，尾音轻微上扬。"
+      }
     }
   ]
 }

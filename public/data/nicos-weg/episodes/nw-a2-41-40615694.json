@@ -25,7 +25,16 @@
           "type": "assimilation",
           "note": "词尾 -en 在口语中常弱化为成音节鼻音 [n̩]，收尾轻柔连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gerne",
+          "Kaffee",
+          "Mitnehmen"
+        ],
+        "contour": "↘",
+        "note": "副词、名词与动名词重读，代词、虚拟动词及介词轻读，降调收尾。"
+      }
     },
     {
       "id": "c2",
@@ -47,7 +56,15 @@
           "type": "elision",
           "note": "ist 词尾 t 在鼻音 m 前常弱读脱落，听感类似 is mir，跟读时轻带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "laut",
+          "hier"
+        ],
+        "contour": "↘",
+        "note": "程度形容词与地点副词重读，代词和系动词轻读压缩，降调收尾。"
+      }
     },
     {
       "id": "c3",
@@ -75,7 +92,17 @@
           "type": "linking",
           "note": "mach 尾音 ch 与 Ihnen 首元音直接连读，语流顺滑无硬断。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "verstehe",
+          "Kaffee",
+          "gleich",
+          "fertig"
+        ],
+        "contour": "↘",
+        "note": "实义动词、名词与结果词重读，代词及冠词轻读连缀，降调收尾。"
+      }
     },
     {
       "id": "c4",
@@ -90,8 +117,24 @@
           "spoken": "wills-tu / wills-te [ˈvɪlstu / ˈvɪlstə]",
           "type": "contraction",
           "note": "willst 与 du 融合连读，日常语速下 du 常弱化为 -te，听感近 wills-te。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Stadt",
+          "wahnsinnig",
+          "Was",
+          "willst"
+        ],
+        "contour": "↘",
+        "note": "名词、形容词与疑问词重读，连接词和代词轻读，特问降调收尾。"
+      }
     },
     {
       "id": "c5",
@@ -106,8 +149,22 @@
           "spoken": "ich hap [ɪç hap]",
           "type": "elision",
           "note": "habe 口语省去词尾 -e 读作 hab，句中 b 轻微清化近似 p。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Blumen",
+          "mitgebracht"
+        ],
+        "contour": "↘",
+        "note": "宾语名词与过去分词重读，代词与助动词轻读带过，降调收尾。"
+      }
     },
     {
       "id": "c6",
@@ -123,7 +180,15 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音 [n̩]，e 几乎听不到，舌尖抵住上齿龈收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schlechtes",
+          "Gewissen"
+        ],
+        "contour": "↗",
+        "note": "形容词与名词重读，连词、代词与助动词轻读，疑问句尾上扬。"
+      }
     },
     {
       "id": "c7",
@@ -138,8 +203,23 @@
           "spoken": "nich mehr [nɪç meːɐ̯]",
           "type": "elision",
           "note": "nicht 词尾 t 在鼻音 m 前极易脱落，直接平滑过渡到 mehr。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "mehr",
+          "streiten"
+        ],
+        "contour": "↘",
+        "note": "否定词组与实义动词重读，连词、代词及情态动词轻读，降调收尾。"
+      }
     },
     {
       "id": "c8",
@@ -147,7 +227,14 @@
       "startTime": 24.36,
       "endTime": 25.24,
       "german": "– Aha …",
-      "chinese": "– 哦……"
+      "chinese": "– 哦……",
+      "rhythm": {
+        "stressed": [
+          "Aha"
+        ],
+        "contour": "↗",
+        "note": "单叹词第二音节拉长微重，表达若有所思，句尾微升留有余韵。"
+      }
     },
     {
       "id": "c9",
@@ -163,7 +250,16 @@
           "type": "contraction",
           "note": "läuft es 口语缩略为 läuft's，es 失去元音并入词尾清擦音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wie",
+          "läuft's",
+          "sonst"
+        ],
+        "contour": "↘",
+        "note": "疑问词、动词与副词重读，连词“Und”微顿后小品词轻读，降调。"
+      }
     },
     {
       "id": "c10",
@@ -185,7 +281,16 @@
           "type": "elision",
           "note": "jetzt 词尾 t 在 sch 前常弱读脱落，只留 ts 后直接接 schon。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "mehr",
+          "Kunden",
+          "habe"
+        ],
+        "contour": "↗",
+        "note": "比较词、名词与从句动词重读，连接词和代词轻读，句末未完微升。"
+      }
     },
     {
       "id": "c11",
@@ -207,7 +312,17 @@
           "type": "elision",
           "note": "nicht 词尾 t 在 m 前常弱读吞音，跟读时轻带而过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bekomme",
+          "Lärm",
+          "nicht",
+          "mehr"
+        ],
+        "contour": "↘",
+        "note": "动词、名词与否定词组重读，代词、介词和指示词轻读，降调收尾。"
+      }
     },
     {
       "id": "c12",
@@ -228,8 +343,23 @@
           "spoken": "au-feiner [aʊ̯f‿aɪ̯nɐ]",
           "type": "linking",
           "note": "介词 auf 尾音 f 与 einer 首元音跨词连读，不定冠词轻读。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hier",
+          "laut",
+          "Autobahn"
+        ],
+        "contour": "↘",
+        "note": "地点词、形容词与复合名词重读，系动词和比较介词轻读，降调。"
+      }
     },
     {
       "id": "c13",
@@ -251,7 +381,16 @@
           "type": "linking",
           "note": "auf 尾音 f 直接连向 einem 起始元音，不定冠词弱读带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "laut",
+          "Flughafen"
+        ],
+        "contour": "↘",
+        "note": "否定词、形容词与复合名词重读，系动词和介词短语轻读，降调。"
+      }
     },
     {
       "id": "c14",
@@ -267,7 +406,16 @@
           "type": "contraction",
           "note": "auf das 缩略为 aufs，整体轻读，重音落在后面的 Land 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "glaube",
+          "ziehe",
+          "Land"
+        ],
+        "contour": "↘",
+        "note": "两个动词与名词“Land”重读，代词与介词缩写轻读，降调收尾。"
+      }
     },
     {
       "id": "c15",
@@ -288,8 +436,23 @@
           "spoken": "güns-ti-ge-rals [ˈɡʏnstɪɡɐ‿als]",
           "type": "linking",
           "note": "词尾 -er 央元音自然滑向 als，省去 als 前喉塞音。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mieten",
+          "günstiger",
+          "hier"
+        ],
+        "contour": "↘",
+        "note": "名词、比较级形容词与副词重读，系动词和连接词轻读，降调收尾。"
+      }
     },
     {
       "id": "c16",
@@ -305,7 +468,15 @@
           "type": "contraction",
           "note": "meinst 词尾 t 与 du 融合连读，常弱读成 meins-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Meinst",
+          "ernst"
+        ],
+        "contour": "↗",
+        "note": "动词与副词“ernst”重读，人称与指示代词轻读，疑问句上扬。"
+      }
     },
     {
       "id": "c17",
@@ -327,7 +498,17 @@
           "type": "linking",
           "note": "weil 尾音 l 与弱读代词 es 自然连读，不作中断。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schöner",
+          "Land",
+          "weniger",
+          "Verkehr"
+        ],
+        "contour": "↘",
+        "note": "比较级词与两个核心名词重读，代词、介词及连词轻读，降调收尾。"
+      }
     },
     {
       "id": "c18",
@@ -348,8 +529,24 @@
           "spoken": "lei-se-rals [ˈlaɪ̯zɐ‿als]",
           "type": "linking",
           "note": "比较级词尾 -er 与 als 连读衔接，顺滑过渡不卡顿。"
+        },
+        {
+          "phrase": "besser",
+          "spoken": "bessa [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Luft",
+          "besser",
+          "Sicherheit",
+          "leiser"
+        ],
+        "contour": "↘",
+        "note": "两个名词与比较级形容词重读，系动词及介词轻读压缩，降调收尾。"
+      }
     },
     {
       "id": "c19",
@@ -357,7 +554,15 @@
       "startTime": 56.8,
       "endTime": 58.6,
       "german": "Keine Baustellen, kein Stau …",
-      "chinese": "没有施工工地，也不堵车……"
+      "chinese": "没有施工工地，也不堵车……",
+      "rhythm": {
+        "stressed": [
+          "Baustellen",
+          "Stau"
+        ],
+        "contour": "↗",
+        "note": "两个核心名词重读，否定冠词轻读带过，列举未尽句尾微升留白。"
+      }
     },
     {
       "id": "c20",
@@ -379,7 +584,17 @@
           "type": "linking",
           "note": "Stadt 尾音 t 与 als 连读，顺势带出后面的对比短语。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "leb",
+          "lieber",
+          "Stadt",
+          "Land"
+        ],
+        "contour": "↘",
+        "note": "动词、比较词与地点名词重读，小品词“doch”轻读，降调收尾。"
+      }
     },
     {
       "id": "c21",
@@ -401,7 +616,17 @@
           "type": "linking",
           "note": "连词 dass 尾音 s 直接连向 ich，弱化 ich 前喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wichtig",
+          "abends",
+          "schnell",
+          "rausgehen"
+        ],
+        "contour": "↗",
+        "note": "形容词、副词与不定式重读，小品词“mal”轻读，分句未完微升。"
+      }
     },
     {
       "id": "c22",
@@ -422,8 +647,24 @@
           "spoken": "ge-hn̩ / gen [ˈɡeːən / ɡeːn]",
           "type": "assimilation",
           "note": "词尾 -en 在口语中常弱化合并，听感接近单音节 gehn。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Freunde",
+          "treffen",
+          "Kino",
+          "gehen"
+        ],
+        "contour": "↘",
+        "note": "名词与实义动词依次重读，连词、缩合介词和情态动词轻读，降调。"
+      }
     },
     {
       "id": "c23",
@@ -439,7 +680,16 @@
           "type": "linking",
           "note": "Das、ist、ein 三个高频词连续跨词连读，几乎合为一串。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "klarer",
+          "Vorteil",
+          "Stadt"
+        ],
+        "contour": "↘",
+        "note": "形容词与两个名词重读，代词、系动词和冠词轻读压缩，降调收尾。"
+      }
     },
     {
       "id": "c24",
@@ -460,8 +710,24 @@
           "spoken": "in-der [ɪn dɐ]",
           "type": "assimilation",
           "note": "介词短语 in der 快速弱读连缀，重音留在后面的 Stadt。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Land",
+          "genauso",
+          "weggehen",
+          "Stadt"
+        ],
+        "contour": "↘",
+        "note": "地点名词、副词与动词重读，情态动词与介词短语轻读，降调收尾。"
+      }
     },
     {
       "id": "c25",
@@ -477,7 +743,15 @@
           "type": "contraction",
           "note": "gehst 词尾 t 与 du 融合，日常口语常弱读为 gehs-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gehst",
+          "Nachbarn"
+        ],
+        "contour": "↘",
+        "note": "动词与名词“Nachbarn”重读，小品词“eben”轻读降调。"
+      }
     },
     {
       "id": "c26",
@@ -499,7 +773,17 @@
           "type": "elision",
           "note": "nicht 句末词尾 t 常弱读或脱落，收尾轻柔不刻意爆破。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kenn",
+          "Nachbarn",
+          "gar",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "动词、名词与否定词组重读，小品词“doch”和代词轻读，降调。"
+      }
     },
     {
       "id": "c27",
@@ -514,8 +798,24 @@
           "spoken": "hie-rin [hiːɐ̯‿ɪn]",
           "type": "linking",
           "note": "hier 尾音与 in 连读，省去 in 前喉塞音，顺滑带过。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Stadt",
+          "nicht",
+          "Land",
+          "kennt"
+        ],
+        "contour": "↘",
+        "note": "地点名词、否定词与动词重读，语气词“Ja”和介词轻读，降调。"
+      }
     },
     {
       "id": "c28",
@@ -537,7 +837,17 @@
           "type": "elision",
           "note": "und 词尾 d 在 k 前弱读脱落，听感类似 un 后接 keine。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Land",
+          "Kinos",
+          "Theater",
+          "Bars"
+        ],
+        "contour": "↗",
+        "note": "四个场所名词依次重读，连词介词及动词缩写轻读，列举未完微升。"
+      }
     },
     {
       "id": "c29",
@@ -545,7 +855,14 @@
       "startTime": 84.52,
       "endTime": 85.96,
       "german": "– Ja, ja …",
-      "chinese": "– 行啦行啦……"
+      "chinese": "– 行啦行啦……",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↗",
+        "note": "敷衍应答词连续轻快点读，句尾拖长未完呈微升悬念留白。"
+      }
     },
     {
       "id": "c30",
@@ -553,7 +870,16 @@
       "startTime": 90.48,
       "endTime": 92.44,
       "german": "2,30 Euro bitte.",
-      "chinese": "请付 2.30 欧元。"
+      "chinese": "请付 2.30 欧元。",
+      "rhythm": {
+        "stressed": [
+          "2,30",
+          "Euro",
+          "bitte"
+        ],
+        "contour": "↘",
+        "note": "金额数字、货币单位与礼貌词重读，收银提示简洁明了降调收尾。"
+      }
     }
   ]
 }

@@ -19,7 +19,15 @@
           "type": "assimilation",
           "note": "fandest 尾音 t 遇 d 时常同化不爆破，与 du 顺滑连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "fandest",
+          "Ausstellung"
+        ],
+        "contour": "↘",
+        "note": "疑问核心动词与名词重读，代词与冠词轻读；句末降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +35,16 @@
       "startTime": 9.36,
       "endTime": 11.6,
       "german": "– Es geht. Das Stadtschloss war beeindruckend,",
-      "chinese": "– 还行吧。城市宫殿确实挺令人震撼的，"
+      "chinese": "– 还行吧。城市宫殿确实挺令人震撼的，",
+      "rhythm": {
+        "stressed": [
+          "geht",
+          "Stadtschloss",
+          "beeindruckend"
+        ],
+        "contour": "↗",
+        "note": "实词与复合名词首节重读，系动词轻读；逗号处微扬接下文"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +52,24 @@
       "startTime": 11.64,
       "endTime": 14.4,
       "german": "aber die Ausstellung war relativ uninteressant.",
-      "chinese": "但那个展览相对来说没什么意思。"
+      "chinese": "但那个展览相对来说没什么意思。",
+      "liaisons": [
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ausstellung",
+          "relativ",
+          "uninteressant"
+        ],
+        "contour": "↘",
+        "note": "名词与程度副词、否定形容词重读，连词轻读；句末降调"
+      }
     },
     {
       "id": "c4",
@@ -50,8 +84,24 @@
           "spoken": "un-de-sist [ʊnt‿ɛs‿ɪst]",
           "type": "linking",
           "note": "und、es、ist 连续弱读并跨词连音，消除喉塞音后一气呵成。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kaum",
+          "vier",
+          "Stunden",
+          "früher"
+        ],
+        "contour": "↗",
+        "note": "数量时间词与副词重读，代词和系动词轻读压缩；逗号微扬"
+      }
     },
     {
       "id": "c5",
@@ -64,10 +114,23 @@
         {
           "phrase": "in der",
           "spoken": "in-der [ɪn dɛɐ̯]",
-          "type": "linking",
+          "type": "reduction",
           "note": "介词与定冠词非重读连读，der 词尾央化为 [ɐ]，轻快带过即可。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ausbildung"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读，连词、介词冠词及句尾助动词轻读；降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -75,7 +138,14 @@
       "startTime": 18.76,
       "endTime": 20.08,
       "german": "– Stimmt!",
-      "chinese": "– 确实是啊！"
+      "chinese": "– 确实是啊！",
+      "rhythm": {
+        "stressed": [
+          "Stimmt"
+        ],
+        "contour": "↘",
+        "note": "单个核心动词干脆重读，不拖音；感叹句短促降调收尾"
+      }
     },
     {
       "id": "c7",
@@ -90,8 +160,22 @@
           "spoken": "bleibs-du / bleibs-te [blaɪ̯psdu]",
           "type": "assimilation",
           "note": "bleibst 尾音 t 在 d 前同化弱化，常连读作 bleibs-du。"
+        },
+        {
+          "phrase": "eigentlich",
+          "spoken": "ei(g)n-tlich [ˈaɪ̯ɡn̩tlɪç]",
+          "type": "elision",
+          "note": "多音节词内部在快语速中常弱化中间音节并轻读 -t-，整体紧凑带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lange",
+          "bleibst"
+        ],
+        "contour": "↘",
+        "note": "时长与动词重读，语气词轻读快速带过；特殊疑问句降调"
+      }
     },
     {
       "id": "c8",
@@ -99,7 +183,15 @@
       "startTime": 22.32,
       "endTime": 23.2,
       "german": "– Nicht lange.",
-      "chinese": "– 待不了多久。"
+      "chinese": "– 待不了多久。",
+      "rhythm": {
+        "stressed": [
+          "Nicht",
+          "lange"
+        ],
+        "contour": "↘",
+        "note": "否定副词与时长副词重读，形成清晰对比；句末干脆降调"
+      }
     },
     {
       "id": "c9",
@@ -121,7 +213,17 @@
           "type": "assimilation",
           "note": "und 尾音 d 与 dachte 首音 d 相遇同化合并，只需发一次 d 音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "reise",
+          "herum",
+          "besuchen",
+          "Hallo"
+        ],
+        "contour": "↘",
+        "note": "关键动词与问候词重读，代词连词连贯轻读；句末降调收尾"
+      }
     },
     {
       "id": "c10",
@@ -136,8 +238,30 @@
           "spoken": "das-ses [das‿ɛs]",
           "type": "linking",
           "note": "连词 dass 尾音 s 直接连向人称代词 es，减弱停顿，轻读流畅。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schön",
+          "wieder",
+          "besser",
+          "geht"
+        ],
+        "contour": "↘",
+        "note": "句首评价词与表语副词重读，从句功能词轻读；降调收尾"
+      }
     },
     {
       "id": "c11",
@@ -145,7 +269,24 @@
       "startTime": 32.36,
       "endTime": 34.64,
       "german": "– Ich vermisse meinen Vater sehr, Yara.",
-      "chinese": "– 雅拉，我真的很想念我父亲。"
+      "chinese": "– 雅拉，我真的很想念我父亲。",
+      "liaisons": [
+        {
+          "phrase": "Vater",
+          "spoken": "Vata [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "vermisse",
+          "Vater",
+          "sehr"
+        ],
+        "contour": "↘",
+        "note": "动词、名词与程度副词重读，代词物主词轻读；降调收尾"
+      }
     },
     {
       "id": "c12",
@@ -166,8 +307,24 @@
           "spoken": "ma-chi-ches / ma-chichs [max‿ɪç‿ɛs]",
           "type": "linking",
           "note": "mache 省去 -e 后与 ich、es 连续连音，语速稍快常缩为 ma-chichs。"
+        },
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "immer",
+          "Welt",
+          "sehe",
+          "mach"
+        ],
+        "contour": "↘",
+        "note": "动词与核心名词重读，代词冠词轻读弱化；全句降调收尾"
+      }
     },
     {
       "id": "c13",
@@ -175,7 +332,16 @@
       "startTime": 42.84,
       "endTime": 45.04,
       "german": "Danke für die letzten Wochen.",
-      "chinese": "谢谢你这几周的陪伴。"
+      "chinese": "谢谢你这几周的陪伴。",
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "letzten",
+          "Wochen"
+        ],
+        "contour": "↘",
+        "note": "致谢词与定语名词重读，介词与冠词轻读连带；降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -191,7 +357,16 @@
           "type": "assimilation",
           "note": "dass 与 du 紧邻，快读时常轻短带过主从句衔接，重音落在 da。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "froh",
+          "da",
+          "warst"
+        ],
+        "contour": "↘",
+        "note": "情感形容词与地点副词重读，代词系动词轻读；句末降调"
+      }
     },
     {
       "id": "c15",
@@ -206,8 +381,23 @@
           "spoken": "jetz-tan [jɛtst‿an]",
           "type": "linking",
           "note": "jetzt 尾音 t 顺滑连向可分动词前缀 an，重音仍落在 an 上。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schauen",
+          "jetzt",
+          "an"
+        ],
+        "contour": "↘",
+        "note": "动词、时间词与可分前缀重读，代词轻读压缩；句末降调"
+      }
     },
     {
       "id": "c16",
@@ -223,7 +413,17 @@
           "type": "linking",
           "note": "gibt 与 hier 连读时 h 声门擦音常弱化，听感靠近 gip-tier。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kleines",
+          "Museum",
+          "gut",
+          "gefällt"
+        ],
+        "contour": "↘",
+        "note": "定语名词与谓语核心重读，冠词关系代词轻读；降调收尾"
+      }
     },
     {
       "id": "c17",
@@ -239,7 +439,17 @@
           "type": "linking",
           "note": "Komponist 尾音 t 直接连向介词 aus 的双元音，减少词间停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bekannter",
+          "Komponist",
+          "Stadt",
+          "gelebt"
+        ],
+        "contour": "↘",
+        "note": "主语名词词组与句末过去分词重读，介词助动词轻读；降调"
+      }
     },
     {
       "id": "c18",
@@ -255,7 +465,17 @@
           "type": "elision",
           "note": "und 在辅音 K 前常脱落词尾 d，轻读为 un 并迅速滑向 Klavier。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schrieb",
+          "Stücke",
+          "Geige",
+          "Klavier"
+        ],
+        "contour": "↗",
+        "note": "动词与乐器名词重读，介词连词轻读；句未完保持平扬"
+      }
     },
     {
       "id": "c19",
@@ -277,7 +497,16 @@
           "type": "linking",
           "note": "er 与 ist 连读时弱化喉塞音，并常略去 ist 尾音 t，顺滑带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "paar",
+          "Jahren",
+          "gestorben"
+        ],
+        "contour": "↘",
+        "note": "时间名词与分词重读，缩写冠词与介词轻读粘连；降调收尾"
+      }
     },
     {
       "id": "c20",
@@ -292,8 +521,23 @@
           "spoken": "ma-lan-schau-en [maːl‿ˈanʃaʊ̯ən]",
           "type": "linking",
           "note": "mal 尾音 l 与动词重读前缀 an 直接连读，去掉喉塞停顿一气带出。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nie",
+          "Sollen",
+          "anschauen"
+        ],
+        "contour": "↗",
+        "note": "否定副词与核心动词重读，小品词及代词轻读；问句末上扬"
+      }
     },
     {
       "id": "c21",
@@ -301,7 +545,15 @@
       "startTime": 67.2,
       "endTime": 68.88,
       "german": "– Ja, okay.",
-      "chinese": "– 好呀。"
+      "chinese": "– 好呀。",
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "okay"
+        ],
+        "contour": "↘",
+        "note": "应答词轻松重读，第二词微降收尾，体现自然口语节奏"
+      }
     }
   ]
 }

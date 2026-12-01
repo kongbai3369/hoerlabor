@@ -25,7 +25,17 @@
           "type": "linking",
           "note": "动词 hält 尾音 /t/ 与介词 am 首元音连读，am 轻读带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Welche",
+          "Linie",
+          "hält",
+          "Krankenhaus"
+        ],
+        "contour": "↘",
+        "note": "致歉后接特殊疑问，核心名词与动词重读，介词轻读降调。"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +51,16 @@
           "type": "linking",
           "note": "动词 hält 尾音 /t/ 与弱读介词 am 跨词连读，语流不断。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "66",
+          "hält",
+          "Krankenhaus"
+        ],
+        "contour": "↘",
+        "note": "陈述回答，线路数字、动词与地点名词重读，冠词介词轻读降调。"
+      }
     },
     {
       "id": "c3",
@@ -57,7 +76,14 @@
           "type": "elision",
           "note": "sind 词尾 -d 在辅音前常弱读脱落，由 /n/ 直接滑向 Sie。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "krank"
+        ],
+        "contour": "↗",
+        "note": "一般疑问句，助动词与代词轻读，表语形容词重读并升调。"
+      }
     },
     {
       "id": "c4",
@@ -79,7 +105,16 @@
           "type": "assimilation",
           "note": "动词词尾 -en 弱化为成音节鼻音 /n̩/，上齿轻触下唇后转鼻腔。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lieber",
+          "Taxi",
+          "rufen"
+        ],
+        "contour": "↗",
+        "note": "一般疑问句，副词、宾语与动词重读，冠词轻读，句末升调。"
+      }
     },
     {
       "id": "c5",
@@ -95,7 +130,15 @@
           "type": "assimilation",
           "note": "vielen 词尾 -en 成音节鼻音化，由 /n̩/ 顺滑过渡到浊塞音 /d/。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vielen",
+          "Dank"
+        ],
+        "contour": "↗",
+        "note": "礼貌道谢后接转折，核心词重读，逗号未完语调微扬。"
+      }
     },
     {
       "id": "c6",
@@ -116,8 +159,23 @@
           "spoken": "ver-ges-sn̩ [fɛɐ̯ˈɡɛsn̩]",
           "type": "assimilation",
           "note": "词尾 -en 弱读为成音节鼻音 /n̩/，由 /s/ 直接过渡到鼻音。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "dort",
+          "Ausweis",
+          "vergessen"
+        ],
+        "contour": "↘",
+        "note": "转折陈述，地点副词、名词与动词重读，小品词nur轻读降调。"
+      }
     },
     {
       "id": "c7",
@@ -125,7 +183,14 @@
       "startTime": 22.48,
       "endTime": 23.6,
       "german": "– Ärgerlich!",
-      "chinese": "– 那可真够烦人的！"
+      "chinese": "– 那可真够烦人的！",
+      "rhythm": {
+        "stressed": [
+          "Ärgerlich"
+        ],
+        "contour": "↘",
+        "note": "单形容词感叹，首音节强重读，句末降调收尾。"
+      }
     },
     {
       "id": "c8",
@@ -141,7 +206,16 @@
           "type": "linking",
           "note": "动词尾音 /t/ 与 auch 首元音连读，衔接后方的 am 形成紧凑节奏。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "64",
+          "auch",
+          "Krankenhaus"
+        ],
+        "contour": "↗",
+        "note": "陈述语序确认提问，数字、auch与地点重读，句末升调。"
+      }
     },
     {
       "id": "c9",
@@ -163,7 +237,17 @@
           "type": "contraction",
           "note": "介词 zu 与定冠词 dem 融合缩略为单音节，标准高频口语用法。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "64",
+          "andere",
+          "Richtung",
+          "Flughafen"
+        ],
+        "contour": "↘",
+        "note": "陈述纠正，数字、对比形容词与终点名词重读，介词轻读降调。"
+      }
     },
     {
       "id": "c10",
@@ -185,7 +269,16 @@
           "type": "elision",
           "note": "nicht 词尾 -t 在后续辅音前弱读脱落，听感更轻快顺滑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hilft",
+          "nicht",
+          "weiter"
+        ],
+        "contour": "↘",
+        "note": "否定陈述，动词、否定词与可分前缀重读，代词轻读降调。"
+      }
     },
     {
       "id": "c11",
@@ -193,7 +286,14 @@
       "startTime": 32.6,
       "endTime": 33.64,
       "german": "– Okay.",
-      "chinese": "– 好的。"
+      "chinese": "– 好的。",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↘",
+        "note": "简短应答接受信息，常规降调收尾。"
+      }
     },
     {
       "id": "c12",
@@ -215,7 +315,17 @@
           "type": "assimilation",
           "note": "wissen 词尾 -en 弱读为成音节鼻音 /n̩/，无缝衔接 Sie。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "reicht",
+          "normaler",
+          "Fahrschein",
+          "Wissen"
+        ],
+        "contour": "↗",
+        "note": "连续一般疑问句，核心动词与名词重读，冠词代词轻读升调。"
+      }
     },
     {
       "id": "c13",
@@ -237,7 +347,17 @@
           "type": "assimilation",
           "note": "brauchen 词尾 -en 同化为成音节鼻音，直接带出尊称代词 Sie。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Krankenhaus",
+          "Ticket",
+          "3,80",
+          "Euro"
+        ],
+        "contour": "↘",
+        "note": "陈述票价与路线，地点、票据与金额重读，介词轻读降调。"
+      }
     },
     {
       "id": "c14",
@@ -253,7 +373,15 @@
           "type": "linking",
           "note": "动词词尾弱读元音与 Ihnen 首元音滑音连读，消除喉塞停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Moment",
+          "helfe"
+        ],
+        "contour": "↘",
+        "note": "先招呼再提供帮助，Moment与主要动词重读，代词轻读降调。"
+      }
     },
     {
       "id": "c15",
@@ -269,7 +397,17 @@
           "type": "linking",
           "note": "noch 尾音 /x/ 与 eine 首双元音连读，eine 可略微轻读带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gibt",
+          "schnellere",
+          "Verbindung",
+          "16"
+        ],
+        "contour": "↘",
+        "note": "介绍更快线路，比较级形容词、名词与数字重读，功能词轻读降调。"
+      }
     },
     {
       "id": "c16",
@@ -284,8 +422,24 @@
           "spoken": "ein-ma-lum-stei-gn̩ [ˈaɪ̯nmaːl‿ˈʊmʃtaɪ̯ɡn̩]",
           "type": "linking",
           "note": "einmal 尾音 /l/ 与 umsteigen 首元音连读，末尾 -en 鼻音化。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Strecke",
+          "kürzer",
+          "einmal",
+          "umsteigen"
+        ],
+        "contour": "↘",
+        "note": "对比转折陈述，核心名词、比较级与换乘动词重读，降调收尾。"
+      }
     },
     {
       "id": "c17",
@@ -301,7 +455,17 @@
           "type": "linking",
           "note": "ohne 词尾元音与 Umsteigen 首元音平滑过渡，末尾 -en 鼻音化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lange",
+          "dauert",
+          "Fahrt",
+          "Umsteigen"
+        ],
+        "contour": "↘",
+        "note": "特殊疑问句，疑问核心与动词、名词重读，介词轻读降调。"
+      }
     },
     {
       "id": "c18",
@@ -317,7 +481,16 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音 /n̩/，舌尖抵住上齿龈鼻腔出气。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "15",
+          "Minuten",
+          "länger"
+        ],
+        "contour": "↘",
+        "note": "简短回答时间差，数字、单位与比较级重读，降调收尾。"
+      }
     },
     {
       "id": "c19",
@@ -333,7 +506,15 @@
           "type": "linking",
           "note": "ohne 词尾元音与 Umsteigen 首元音平滑过渡，末尾 -en 鼻音化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Dann",
+          "Umsteigen"
+        ],
+        "contour": "↘",
+        "note": "明确选择，副词与核心名词重读，介词ohne轻读，降调收尾。"
+      }
     },
     {
       "id": "c20",
@@ -341,7 +522,15 @@
       "startTime": 63.4,
       "endTime": 64.48,
       "german": "– Bitte schön.",
-      "chinese": "– 好了，请您拿好。"
+      "chinese": "– 好了，请您拿好。",
+      "rhythm": {
+        "stressed": [
+          "Bitte",
+          "schön"
+        ],
+        "contour": "↘",
+        "note": "礼貌递物套语，核心词平稳重读，降调收尾。"
+      }
     },
     {
       "id": "c21",
@@ -357,7 +546,15 @@
           "type": "assimilation",
           "note": "vielen 词尾 -en 成音节鼻音化，顺滑过渡到 Dank 的词首浊塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vielen",
+          "Dank"
+        ],
+        "contour": "↘",
+        "note": "礼貌致谢感叹，修饰语与名词自然重读，降调收尾。"
+      }
     },
     {
       "id": "c22",
@@ -379,7 +576,16 @@
           "type": "linking",
           "note": "noch 尾音 /x/ 与 einen 首元音连读，后词轻读顺势接出。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wünsche",
+          "schönen",
+          "Abend"
+        ],
+        "contour": "↘",
+        "note": "祝福陈述，动词、形容词与名词重读，代词与noch轻读降调。"
+      }
     },
     {
       "id": "c23",
@@ -395,7 +601,16 @@
           "type": "linking",
           "note": "Ihnen 尾音 /n/ 与 auch 首双元音跨词连读，语调上扬收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bitte",
+          "schön",
+          "auch"
+        ],
+        "contour": "↘",
+        "note": "礼貌回祝，套语后焦点落副词auch，自然降调收尾。"
+      }
     }
   ]
 }

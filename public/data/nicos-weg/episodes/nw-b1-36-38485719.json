@@ -11,7 +11,15 @@
       "startTime": 7.56,
       "endTime": 10.28,
       "german": "– Und welcher Beruf ist das?",
-      "chinese": "– 那这是什么职业？"
+      "chinese": "– 那这是什么职业？",
+      "rhythm": {
+        "stressed": [
+          "welcher",
+          "Beruf"
+        ],
+        "contour": "↘",
+        "note": "疑问词与核心名词Beruf重读，连词系词与代词轻读；降调"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +27,14 @@
       "startTime": 10.36,
       "endTime": 11.36,
       "german": "– Bauarbeiter.",
-      "chinese": "– 建筑工人。"
+      "chinese": "– 建筑工人。",
+      "rhythm": {
+        "stressed": [
+          "Bauarbeiter"
+        ],
+        "contour": "↘",
+        "note": "复合职业名词重读，重音落在首词根Bau上；干脆降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -27,7 +42,16 @@
       "startTime": 11.84,
       "endTime": 13.92,
       "german": "– Im ganzen Satz bitte!",
-      "chinese": "– 请用完整的句子回答！"
+      "chinese": "– 请用完整的句子回答！",
+      "rhythm": {
+        "stressed": [
+          "ganzen",
+          "Satz",
+          "bitte"
+        ],
+        "contour": "↘",
+        "note": "定语名词与礼貌词bitte重读，缩合介冠词Im轻读；降调"
+      }
     },
     {
       "id": "c4",
@@ -43,7 +67,17 @@
           "type": "linking",
           "note": "“ist”与“eine”直接跨词连音，喉塞音弱化，连读接近“is-tei-ne”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Frau",
+          "Helm",
+          "trägt",
+          "Bauarbeiter"
+        ],
+        "contour": "↗",
+        "note": "核心名词与动词重读，关系代词与冠词轻读压缩；试探提问升调"
+      }
     },
     {
       "id": "c5",
@@ -51,7 +85,14 @@
       "startTime": 23.04,
       "endTime": 26.0,
       "german": "– Bauarbeiter-r-r-r…?",
-      "chinese": "– 是“女”建筑工……？"
+      "chinese": "– 是“女”建筑工……？",
+      "rhythm": {
+        "stressed": [
+          "Bauarbeiter"
+        ],
+        "contour": "↗",
+        "note": "词尾刻意拉长引出阴性后缀，诱导学生补全词形；疑问提示升调"
+      }
     },
     {
       "id": "c6",
@@ -59,7 +100,14 @@
       "startTime": 26.32,
       "endTime": 27.0,
       "german": "– …rin?",
-      "chinese": "– ……女建筑工人？"
+      "chinese": "– ……女建筑工人？",
+      "rhythm": {
+        "stressed": [
+          "rin"
+        ],
+        "contour": "↗",
+        "note": "阴性词尾rin单音节试探重读，等待老师确认；句末明显升调"
+      }
     },
     {
       "id": "c7",
@@ -67,7 +115,15 @@
       "startTime": 27.04,
       "endTime": 28.56,
       "german": "– Sehr gut!",
-      "chinese": "– 非常好！"
+      "chinese": "– 非常好！",
+      "rhythm": {
+        "stressed": [
+          "Sehr",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "程度副词与形容词共同重读，表扬语气饱满；干脆利落降调收尾"
+      }
     },
     {
       "id": "c8",
@@ -95,7 +151,17 @@
           "type": "linking",
           "note": "“ich”尾音[ç]直接连入“euch”的双元音，跳过喉塞音读作“i-cheuch”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "Besondere",
+          "Fotos",
+          "gezeigt"
+        ],
+        "contour": "↘",
+        "note": "疑问词名词与分词重读，介冠词及小品词eben轻读；疑问降调"
+      }
     },
     {
       "id": "c9",
@@ -103,7 +169,15 @@
       "startTime": 34.32,
       "endTime": 36.08,
       "german": "– Alle sind verkleidet?",
-      "chinese": "– 大家都是特意装扮的吗？"
+      "chinese": "– 大家都是特意装扮的吗？",
+      "rhythm": {
+        "stressed": [
+          "Alle",
+          "verkleidet"
+        ],
+        "contour": "↗",
+        "note": "泛指代词与表语分词重读，系词sind轻读带过；猜测升调"
+      }
     },
     {
       "id": "c10",
@@ -111,7 +185,14 @@
       "startTime": 36.52,
       "endTime": 37.6,
       "german": "– Wieso?",
-      "chinese": "– 为什么这么说？"
+      "chinese": "– 为什么这么说？",
+      "rhythm": {
+        "stressed": [
+          "Wieso"
+        ],
+        "contour": "↘",
+        "note": "单字特殊疑问词Wieso重读，重心在第二音节；疑问降调收尾"
+      }
     },
     {
       "id": "c11",
@@ -127,7 +208,16 @@
           "type": "linking",
           "note": "“ist”尾音[t]与不定冠词“ein”直接连音，读作“is-tein”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bauarbeiter",
+          "Beruf",
+          "Männer"
+        ],
+        "contour": "↗",
+        "note": "核心名词依次重读，引词Na ja与系冠介词轻读；未完升调"
+      }
     },
     {
       "id": "c12",
@@ -149,7 +239,17 @@
           "type": "assimilation",
           "note": "“-ten”同化弱读为[tn̩]，中间元音省略，听感短促利落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kindergarten",
+          "arbeiten",
+          "meistens",
+          "Frauen"
+        ],
+        "contour": "↘",
+        "note": "地点名词动词副词与主语重读，连词介词与nur轻读；降调"
+      }
     },
     {
       "id": "c13",
@@ -157,7 +257,15 @@
       "startTime": 46.0,
       "endTime": 47.44,
       "german": "– Nicht ganz.",
-      "chinese": "– 也不全是这样。"
+      "chinese": "– 也不全是这样。",
+      "rhythm": {
+        "stressed": [
+          "Nicht",
+          "ganz"
+        ],
+        "contour": "↘",
+        "note": "否定词与副词ganz共同重读，重心落在ganz；句末降调"
+      }
     },
     {
       "id": "c14",
@@ -165,7 +273,17 @@
       "startTime": 47.48,
       "endTime": 51.76,
       "german": "Viele Männer sind Bauarbeiter. Und viele Frauen sind Kindergärtnerinnen.",
-      "chinese": "确实有很多男性是建筑工人，也有很多女性是幼儿园老师。"
+      "chinese": "确实有很多男性是建筑工人，也有很多女性是幼儿园老师。",
+      "rhythm": {
+        "stressed": [
+          "Männer",
+          "Bauarbeiter",
+          "Frauen",
+          "Kindergärtnerinnen"
+        ],
+        "contour": "↘",
+        "note": "两组对比主语与职业名词重读，系词与连词轻读压缩；降调"
+      }
     },
     {
       "id": "c15",
@@ -181,7 +299,17 @@
           "type": "assimilation",
           "note": "词尾“-en”同化为鼻音成音节，“r”弱化为元音，顺滑收作“ler-nn̩”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Berufe",
+          "Prinzip",
+          "jeder",
+          "lernen"
+        ],
+        "contour": "↘",
+        "note": "主从句名词不定代词与动词重读，连词系词与助动词轻读；降调"
+      }
     },
     {
       "id": "c16",
@@ -197,7 +325,17 @@
           "type": "assimilation",
           "note": "“-den”在快语速中同化弱读为[dn̩]，省去元音“e”，收音自然紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zora",
+          "Bauarbeiterin",
+          "gerne",
+          "möchtest"
+        ],
+        "contour": "↗",
+        "note": "人名职业名词与副词动词重读，代词情态动词轻读；分句升调"
+      }
     },
     {
       "id": "c17",
@@ -219,7 +357,17 @@
           "type": "assimilation",
           "note": "词尾“-ten”同化弱读成清塞音加鼻音成音节[tn̩]，轻收尾音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Alan",
+          "Erzieher",
+          "Kindergarten",
+          "willst"
+        ],
+        "contour": "↘",
+        "note": "人名职业与地点名词重读，代词情态动词与介冠词轻读；降调"
+      }
     },
     {
       "id": "c18",
@@ -235,7 +383,16 @@
           "type": "assimilation",
           "note": "词尾“-en”弱化为鼻音成音节[n̩]，重音集中在前音节，收尾轻快。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Berufe",
+          "lernen",
+          "interessieren"
+        ],
+        "contour": "↗",
+        "note": "核心名词与动词重读，代词情态动词与定冠词轻读；未完升调"
+      }
     },
     {
       "id": "c19",
@@ -251,7 +408,15 @@
           "type": "assimilation",
           "note": "词尾“-en”在[x]后弱化为鼻音成音节[n̩]，读作“ma-chn̩”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Spaß",
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "核心名词Spaß与动词machen重读，连词代词轻读；降调"
+      }
     },
     {
       "id": "c20",
@@ -267,7 +432,15 @@
           "type": "linking",
           "note": "三词连读时“s”与后词元音直接串联，省去喉塞音，读作“wa-se-sist”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Egal",
+          "ist"
+        ],
+        "contour": "↘",
+        "note": "形容词Egal重读突出，从句疑问代词轻读带过；句末降调收尾"
+      }
     },
     {
       "id": "c21",
@@ -283,7 +456,16 @@
           "type": "linking",
           "note": "两个紧邻前高元音直接滑连，省去“ich”前的喉塞音，连成“di-ich”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schaut",
+          "Arbeitsblätter",
+          "ausgeteilt"
+        ],
+        "contour": "↘",
+        "note": "动词复合名词与分词重读，引词介冠词与助动词轻读；降调"
+      }
     }
   ]
 }

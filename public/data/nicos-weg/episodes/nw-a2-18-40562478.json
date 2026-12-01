@@ -25,7 +25,16 @@
           "type": "linking",
           "note": "情态动词尾音 /n/ 与 ich 首元音直接跨词连读，代词 ich 轻读带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Abend",
+          "was",
+          "tun"
+        ],
+        "contour": "↘",
+        "note": "问候名词、疑问词与实义动词重读，情态动词和介词代词轻读"
+      }
     },
     {
       "id": "c2",
@@ -47,7 +56,15 @@
           "type": "linking",
           "note": "noch 尾音 /x/ 与不定冠词 ein 弱化喉塞音后连读，ein 可略微轻读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zimmer",
+          "frei"
+        ],
+        "contour": "↗",
+        "note": "核心名词与形容词重读，助动词、代词与冠词轻读，疑问升调"
+      }
     },
     {
       "id": "c3",
@@ -62,8 +79,24 @@
           "spoken": "fü-rei-ne [fyːɐ̯‿ˈaɪ̯nə]",
           "type": "linking",
           "note": "介词 für 尾音与 eine 词首双元音自然连读，减弱中间喉塞停顿。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zimmer",
+          "Nacht",
+          "mehrere",
+          "Nächte"
+        ],
+        "contour": "↗",
+        "note": "名词与对比数量词重读，动词、代词与介词轻读，礼貌疑问升调"
+      }
     },
     {
       "id": "c4",
@@ -84,8 +117,24 @@
           "spoken": "blei-be-ich [ˈblaɪ̯bə‿ɪç]",
           "type": "linking",
           "note": "动词词尾 -e 弱读甚至轻落，与后接代词 ich 顺滑连读成一拍。"
+        },
+        {
+          "phrase": "Vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "einmal",
+          "Nacht",
+          "Vielleicht",
+          "länger"
+        ],
+        "contour": "↘",
+        "note": "数量时间词、副词与比较级重读，介词与动词轻读，降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -113,7 +162,16 @@
           "type": "elision",
           "note": "句首系动词 ist 词尾 -t 在辅音前弱读脱落，轻快引出后面的疑问。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nehme",
+          "Einzelzimmer",
+          "richtig"
+        ],
+        "contour": "↗",
+        "note": "动词与核心复合名词重读，功能词轻读，句末确认疑问升调"
+      }
     },
     {
       "id": "c6",
@@ -129,7 +187,15 @@
           "type": "linking",
           "note": "不定冠词 ein 尾音 /n/ 与复合名词首元音跨词连读，重心落在 Ein-。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bitte",
+          "Einzelzimmer"
+        ],
+        "contour": "↘",
+        "note": "礼貌词与复合名词重读确认，肯定词与不定冠词轻读，降调"
+      }
     },
     {
       "id": "c7",
@@ -145,7 +211,15 @@
           "type": "linking",
           "note": "介词 mit 尾音 /t/ 与 oder 词首元音跨词连读，听起来自然流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zimmer",
+          "Frühstück"
+        ],
+        "contour": "↗",
+        "note": "名词重读，对比介词mit与ohne需清晰重音，礼貌疑问升调"
+      }
     },
     {
       "id": "c8",
@@ -167,7 +241,17 @@
           "type": "linking",
           "note": "Preis 尾音 /s/ 与 in- 首元音连读，末尾 -en 弱化成鼻音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Frühstück",
+          "nicht",
+          "Preis",
+          "inbegriffen"
+        ],
+        "contour": "↘",
+        "note": "主语、否定词、名词与分词重读，系词及缩合介词轻读，降调"
+      }
     },
     {
       "id": "c9",
@@ -175,7 +259,15 @@
       "startTime": 38.56,
       "endTime": 40.08,
       "german": "– Ohne Frühstück bitte.",
-      "chinese": "– 不要早餐，谢谢。"
+      "chinese": "– 不要早餐，谢谢。",
+      "rhythm": {
+        "stressed": [
+          "Frühstück",
+          "bitte"
+        ],
+        "contour": "↘",
+        "note": "核心名词与礼貌词重读，介词Ohne需清晰带出，降调收尾"
+      }
     },
     {
       "id": "c10",
@@ -196,8 +288,23 @@
           "spoken": "no-chIh-rn̩ [nɔx‿ˈiːʁən]",
           "type": "linking",
           "note": "noch 尾音 /x/ 与 Ihren 首元音弱化喉塞音后顺滑连读。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "benötige",
+          "Ausweis",
+          "Reisepass"
+        ],
+        "contour": "↘",
+        "note": "实义动词与并列证件名词重读，副词、代词与连词轻读，降调"
+      }
     },
     {
       "id": "c11",
@@ -219,7 +326,16 @@
           "type": "linking",
           "note": "vierten 词尾成音节鼻音化并与 Etage 首元音自然衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zimmer",
+          "vierten",
+          "Etage"
+        ],
+        "contour": "↘",
+        "note": "主语、序数词与楼层名词重读，系词、介词与冠词轻读，降调"
+      }
     },
     {
       "id": "c12",
@@ -235,7 +351,17 @@
           "type": "linking",
           "note": "介词 für 尾音与 eine 首双元音减弱喉塞音后连读，语流顺畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "139",
+          "Euro",
+          "Übernachtung",
+          "Frühstück"
+        ],
+        "contour": "↘",
+        "note": "金额数字、货币与两个名词重读，动词与介词冠词轻读，降调"
+      }
     },
     {
       "id": "c13",
@@ -250,8 +376,23 @@
           "spoken": "zah-ln̩ Sie [ˈt͡saːln̩ ziː]",
           "type": "assimilation",
           "note": "zahlen 词尾 -en 弱化为成音节鼻音 /n̩/，舌尖顺势衔接 Sie。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zahlen",
+          "bar",
+          "Kreditkarte"
+        ],
+        "contour": "↗",
+        "note": "动词与两种付款方式重读，人称代词和连词介词轻读，疑问升调"
+      }
     },
     {
       "id": "c14",
@@ -267,7 +408,15 @@
           "type": "elision",
           "note": "动词省略第一人称词尾 -e（原形 zahle），是日常口语的典型缩略。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zahl",
+          "Karte"
+        ],
+        "contour": "↘",
+        "note": "动词与句末名词重读，主语代词与介词轻读压缩，降调收尾"
+      }
     },
     {
       "id": "c15",
@@ -288,8 +437,24 @@
           "spoken": "nich-tak-zep-tiert [nɪçt‿akt͡sɛpˈtiːɐ̯t]",
           "type": "linking",
           "note": "nicht 尾音 /t/ 与 akzeptiert 首元音跨词连读，消除喉塞音。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Entschuldigen",
+          "Karte",
+          "nicht",
+          "akzeptiert"
+        ],
+        "contour": "↘",
+        "note": "致歉动词、名词、否定词与分词重读，助动词与代词轻读，降调"
+      }
     },
     {
       "id": "c16",
@@ -297,7 +462,14 @@
       "startTime": 83.16,
       "endTime": 84.36,
       "german": "Danke.",
-      "chinese": "谢谢。"
+      "chinese": "谢谢。",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "单字礼貌致谢词重读第一音节，语气客气自然降调收尾"
+      }
     },
     {
       "id": "c17",
@@ -313,7 +485,15 @@
           "type": "assimilation",
           "note": "动词词尾 -en 弱化同化为成音节鼻音 /n̩/，衔接后面的 Sie。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Entschuldigen",
+          "Umstände"
+        ],
+        "contour": "↘",
+        "note": "动词与句末名词重读，尊称代词与定冠词轻读，平稳降调收尾"
+      }
     },
     {
       "id": "c18",
@@ -341,7 +521,17 @@
           "type": "assimilation",
           "note": "finden 词尾 -en 同化为成音节鼻音 /n̩/，省略央元音直连 Sie。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "vierten",
+          "Etage",
+          "Aufzug",
+          "rechts"
+        ],
+        "contour": "↘",
+        "note": "楼层、电梯与方位词重读，代词、介词与冠词轻读压缩，降调"
+      }
     },
     {
       "id": "c19",
@@ -363,7 +553,16 @@
           "type": "linking",
           "note": "einen 尾音与 angenehmen 首元音连读，结尾鼻音轻化带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wünsche",
+          "angenehmen",
+          "Aufenthalt"
+        ],
+        "contour": "↘",
+        "note": "动词、形容词与句末名词重读，代词与不定冠词轻读，降调"
+      }
     },
     {
       "id": "c20",
@@ -379,7 +578,15 @@
           "type": "linking",
           "note": "mir 尾音与重读词 auch 首双元音减弱喉塞音后连读，节奏轻快。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "danke",
+          "auch"
+        ],
+        "contour": "↘",
+        "note": "致谢词与句末副词auch重读带出幽默感，代词轻读，降调"
+      }
     }
   ]
 }

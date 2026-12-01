@@ -19,7 +19,14 @@
           "type": "linking",
           "note": "so 尾长元音直接滑向 ein，感叹语气连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Idiot"
+        ],
+        "contour": "↘",
+        "note": "情绪化感叹短句，前面修饰词轻带，重音落Idiot并降调。"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +42,16 @@
           "type": "elision",
           "note": "nicht 词尾 -t 在双唇音 m 前常吞音脱落，听感接近 nich mich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "meinen",
+          "hoffentlich",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "委婉猜测陈述，动词、副词与否定词重读，代词轻读降调。"
+      }
     },
     {
       "id": "c3",
@@ -51,7 +67,15 @@
           "type": "assimilation",
           "note": "tut 尾音不完全爆破并紧接 mir，使道歉短语节奏更顺滑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nein",
+          "leid"
+        ],
+        "contour": "↘",
+        "note": "连忙道歉，否定词与核心词leid重读，叹词轻读降调。"
+      }
     },
     {
       "id": "c4",
@@ -67,7 +91,16 @@
           "type": "assimilation",
           "note": "haben 词尾 -en 弱化同化为成音节鼻音 m，快速带出敬称 Sie。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Herrn",
+          "Murz",
+          "gesprochen"
+        ],
+        "contour": "↗",
+        "note": "一般疑问句，称谓人名与过去分词重读，功能词轻读升调。"
+      }
     },
     {
       "id": "c5",
@@ -83,7 +116,16 @@
           "type": "linking",
           "note": "mich 尾擦音直接连读 immer，语气流畅紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "ärgere",
+          "wieder",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "被打断后安抚收尾，核心实词重读，重复词ja轻读降调。"
+      }
     },
     {
       "id": "c6",
@@ -105,7 +147,17 @@
           "type": "linking",
           "note": "jetzt 尾音直接连读不定冠词 einen，减少喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Frau",
+          "González",
+          "Moment",
+          "Zeit"
+        ],
+        "contour": "↗",
+        "note": "称呼后接一般疑问句，人名与时间名词重读，句末升调。"
+      }
     },
     {
       "id": "c7",
@@ -121,7 +173,16 @@
           "type": "linking",
           "note": "mit 尾音 t 与敬称 Ihnen 首元音连读，非常自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wollte",
+          "etwas",
+          "besprechen"
+        ],
+        "contour": "↘",
+        "note": "陈述来意，小品词doch与介词代词轻读，动词不定代词重读降调。"
+      }
     },
     {
       "id": "c8",
@@ -129,7 +190,14 @@
       "startTime": 24.48,
       "endTime": 24.96,
       "german": "– Ja!",
-      "chinese": "– 好吧！"
+      "chinese": "– 好吧！",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "简短干脆回应，单音节重读清晰，降调收尾。"
+      }
     },
     {
       "id": "c9",
@@ -151,7 +219,17 @@
           "type": "linking",
           "note": "wird 尾音清化为 t 并直接连入 ab，听感如 wirtab。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nächsten",
+          "Mieterhöhung",
+          "Januar",
+          "teurer"
+        ],
+        "contour": "↘",
+        "note": "正式通知涨租，关键时间、核心名词与比较级重读，降调收尾。"
+      }
     },
     {
       "id": "c10",
@@ -167,7 +245,16 @@
           "type": "linking",
           "note": "nicht 保留尾音 t 并直接连读重读词 ernst，加强质疑语气。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "meinen",
+          "nicht",
+          "ernst"
+        ],
+        "contour": "↘",
+        "note": "表示不可置信，动词、否定词与副词ernst重读，代词轻读降调。"
+      }
     },
     {
       "id": "c11",
@@ -189,7 +276,17 @@
           "type": "linking",
           "note": "für 尾化央元音顺滑连入 immer，减少词间断句。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Glauben",
+          "immer",
+          "gleichen",
+          "Preis"
+        ],
+        "contour": "↗",
+        "note": "反诘一般疑问句，核心动词与价格表达重读，etwa轻读升调。"
+      }
     },
     {
       "id": "c12",
@@ -205,7 +302,17 @@
           "type": "linking",
           "note": "Preise 尾央元音平滑过渡到 auch，减弱喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Markt",
+          "verändert",
+          "Preise",
+          "auch"
+        ],
+        "contour": "↘",
+        "note": "对仗陈述，两个核心名词与动词、副词auch重读，降调收尾。"
+      }
     },
     {
       "id": "c13",
@@ -213,7 +320,15 @@
       "startTime": 39.92,
       "endTime": 41.24,
       "german": "– Ich zahle genug.",
-      "chinese": "– 我交的房租已经够多了。"
+      "chinese": "– 我交的房租已经够多了。",
+      "rhythm": {
+        "stressed": [
+          "zahle",
+          "genug"
+        ],
+        "contour": "↘",
+        "note": "简短有力反驳，动词与程度副词genug重读，降调收尾。"
+      }
     },
     {
       "id": "c14",
@@ -229,7 +344,17 @@
           "type": "linking",
           "note": "前词尾央元音与 erhöht 轻读前缀相连，加快语速。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zwei",
+          "Jahren",
+          "Miete",
+          "erhöht"
+        ],
+        "contour": "↘",
+        "note": "陈述反驳，数字时间、名词与句末分词重读，功能词轻读降调。"
+      }
     },
     {
       "id": "c15",
@@ -245,7 +370,15 @@
           "type": "assimilation",
           "note": "dass 尾音 s 与 Sie 首音 z 同部位擦音紧连，过渡顺滑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "verstehen",
+          "nicht"
+        ],
+        "contour": "↗",
+        "note": "从句拆行未完，不定式与否定词nicht重读，悬念微升。"
+      }
     },
     {
       "id": "c16",
@@ -253,7 +386,25 @@
       "startTime": 45.32,
       "endTime": 48.04,
       "german": "über die Mieterhöhung freuen, Frau González, aber …",
-      "chinese": "并不高兴，冈萨雷斯女士，但是……"
+      "chinese": "并不高兴，冈萨雷斯女士，但是……",
+      "liaisons": [
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mieterhöhung",
+          "freuen",
+          "Frau",
+          "González"
+        ],
+        "contour": "↗",
+        "note": "句末aber带省略号未完，核心名词、动词与人名重读微升。"
+      }
     },
     {
       "id": "c17",
@@ -275,7 +426,15 @@
           "type": "linking",
           "note": "mit 尾音 t 与敬称 Ihnen 首元音连读，衔接自然流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "diskutiere",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "干脆拒绝收尾，动词与否定词nicht重读，代词轻读降调。"
+      }
     },
     {
       "id": "c18",
@@ -290,8 +449,24 @@
           "spoken": "wis-sn̩ Sie [vɪsn̩ ziː]",
           "type": "assimilation",
           "note": "wissen 词尾弱化为成音节 n，直接滑向后面的 Sie。"
+        },
+        {
+          "phrase": "eigentlich",
+          "spoken": "ei(g)n-tlich [ˈaɪ̯ɡn̩tlɪç]",
+          "type": "elision",
+          "note": "多音节词内部在快语速中常弱化中间音节并轻读 -t-，整体紧凑带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wissen",
+          "viele",
+          "kleine",
+          "Ladenbesitzer"
+        ],
+        "contour": "↗",
+        "note": "一般疑问句前半部分未完，动词与核心名词短语重读微升。"
+      }
     },
     {
       "id": "c19",
@@ -307,7 +482,17 @@
           "type": "linking",
           "note": "Mieten 成音节鼻音 n 与 immer 首元音连读，语速连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Geschäfte",
+          "schließen",
+          "Mieten",
+          "teurer"
+        ],
+        "contour": "↗",
+        "note": "完成上句一般疑问，核心名词动词与比较级重读，句末升调。"
+      }
     },
     {
       "id": "c20",
@@ -329,7 +514,16 @@
           "type": "linking",
           "note": "es 尾音 s 直接连入 interessiert 首元音，省去喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "tragisch",
+          "interessiert",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "冷漠回应，表语形容词、动词与否定词重读，代词轻读降调。"
+      }
     },
     {
       "id": "c21",
@@ -337,7 +531,15 @@
       "startTime": 60.48,
       "endTime": 62.6,
       "german": "– Ja, das wundert mich nicht.",
-      "chinese": "– 是啊，我一点儿也不意外。"
+      "chinese": "– 是啊，我一点儿也不意外。",
+      "rhythm": {
+        "stressed": [
+          "wundert",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "讽刺回应，小品词Ja轻读，核心动词与否定词重读降调。"
+      }
     },
     {
       "id": "c22",
@@ -353,7 +555,16 @@
           "type": "linking",
           "note": "Sie 长元音直接连读 interessieren，省去硬性喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Menschen",
+          "interessieren",
+          "selbst"
+        ],
+        "contour": "↘",
+        "note": "指责陈述，核心名词、动词与强调词selbst重读，介词轻读降调。"
+      }
     },
     {
       "id": "c23",
@@ -369,7 +580,17 @@
           "type": "assimilation",
           "note": "固定短语整体连读，keinen 缩减为延长鼻音顺滑过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "keinen",
+          "Fall",
+          "Miete",
+          "bezahlen"
+        ],
+        "contour": "↘",
+        "note": "强烈表态感叹，否定词组、名词与动词重读，助动词轻读降调。"
+      }
     },
     {
       "id": "c24",
@@ -385,7 +606,14 @@
           "type": "assimilation",
           "note": "klären 尾鼻音直接滑向弱读代词 wir，节奏紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "klären"
+        ],
+        "contour": "↘",
+        "note": "简短冷硬收场，核心动词klären重读，其余轻读降调。"
+      }
     },
     {
       "id": "c25",
@@ -401,7 +629,17 @@
           "type": "assimilation",
           "note": "schönen 词尾 -en 弱化为双鼻音连读，常听作 schönn Tag。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schönen",
+          "Tag",
+          "Frau",
+          "González"
+        ],
+        "contour": "↘",
+        "note": "礼貌告别感叹，祝福名词组与人名自然重读，降调收尾。"
+      }
     }
   ]
 }

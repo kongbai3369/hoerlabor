@@ -25,7 +25,17 @@
           "type": "contraction",
           "note": "eine 口语缩略为 ’ne，非重读轻读带过，重音在后面名词。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Suchst",
+          "wirklich",
+          "neue",
+          "Wohnung"
+        ],
+        "contour": "↗",
+        "note": "动词、副词与名词词组重读，缩略冠词和代词轻读，疑问句尾上扬。"
+      }
     },
     {
       "id": "c2",
@@ -33,7 +43,23 @@
       "startTime": 11.92,
       "endTime": 12.96,
       "german": "– Natürlich nicht.",
-      "chinese": "– 当然不是。"
+      "chinese": "– 当然不是。",
+      "liaisons": [
+        {
+          "phrase": "Natürlich",
+          "spoken": "natü-lich [naˈtyːɐ̯lɪç]",
+          "type": "elision",
+          "note": "快语速中 r 常弱化为轻滑音或与 l 连缀，听感像少了一拍。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Natürlich",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "副词与否定词双词重读，重音突出坚决否认态度，句末降调收尾。"
+      }
     },
     {
       "id": "c3",
@@ -49,7 +75,15 @@
           "type": "linking",
           "note": "aber 尾音与 ich 首元音连读，省去 ich 前喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "interessiere",
+          "Angebote"
+        ],
+        "contour": "↘",
+        "note": "实义动词与名词重读，连词、代词、介词和冠词轻读，降调收尾。"
+      }
     },
     {
       "id": "c4",
@@ -65,7 +99,15 @@
           "type": "linking",
           "note": "was 尾音 s 与弱读代词 es 连读，中间无停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schauen",
+          "gibt"
+        ],
+        "contour": "↘",
+        "note": "两个实义动词重读，小品词“Mal”与代词轻读带过，降调收尾。"
+      }
     },
     {
       "id": "c5",
@@ -81,7 +123,14 @@
           "type": "elision",
           "note": "ist 词尾 t 在 d 前常弱读脱落，只留 is 平滑接 doch。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schön"
+        ],
+        "contour": "↘",
+        "note": "核心形容词“schön”重读，小品词与代词轻读，句末降调收尾。"
+      }
     },
     {
       "id": "c6",
@@ -97,7 +146,14 @@
           "type": "contraction",
           "note": "findest 词尾 t 与 du 融合，口语常听作 fin-des-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Findest"
+        ],
+        "contour": "↗",
+        "note": "核心动词“Findest”重读，代词轻读滑过，一般疑问句尾上扬。"
+      }
     },
     {
       "id": "c7",
@@ -113,7 +169,16 @@
           "type": "assimilation",
           "note": "kostet 词尾 t 与 die 首音 d 相邻同化，爆破音合并一次释放。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "kostet",
+          "Wohnung"
+        ],
+        "contour": "↘",
+        "note": "疑问词、动词与名词重读，定冠词“die”轻读压缩，特问降调。"
+      }
     },
     {
       "id": "c8",
@@ -121,7 +186,16 @@
       "startTime": 23.88,
       "endTime": 26.6,
       "german": "– 1200 Euro Kaltmiete.",
-      "chinese": "– 冷租 1200 欧元。"
+      "chinese": "– 冷租 1200 欧元。",
+      "rhythm": {
+        "stressed": [
+          "1200",
+          "Euro",
+          "Kaltmiete"
+        ],
+        "contour": "↘",
+        "note": "数词、货币单位与复合名词依次重读，报数节奏紧凑，降调收尾。"
+      }
     },
     {
       "id": "c9",
@@ -137,7 +211,17 @@
           "type": "assimilation",
           "note": "sind 词尾 d 与 das 首音 d 同化合并，只发一次 d 音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nebenkosten",
+          "bestimmt",
+          "1500",
+          "Euro"
+        ],
+        "contour": "↘",
+        "note": "名词、副词与金额重读，介词与系动词轻读带过，句末降调收尾。"
+      }
     },
     {
       "id": "c10",
@@ -153,7 +237,16 @@
           "type": "assimilation",
           "note": "liegt 词尾 t 在 d 前同化弱化，直接平滑过渡到 die。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "Wo",
+          "liegt"
+        ],
+        "contour": "↘",
+        "note": "两个疑问词与动词重读，小品词“denn”和代词轻读，特问降调。"
+      }
     },
     {
       "id": "c11",
@@ -175,7 +268,17 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音 [n̩]，整体念得紧凑自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vorort",
+          "ruhige",
+          "Lage",
+          "Bauernhöfe"
+        ],
+        "contour": "↗",
+        "note": "名词与修饰形容词重读，介词与冠词轻读压缩，列举未完微升留白。"
+      }
     },
     {
       "id": "c12",
@@ -191,7 +294,14 @@
           "type": "contraction",
           "note": "stinkt es 缩略为 stinkt’s，es 央元音脱落并入词尾清擦音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "stinkt’s"
+        ],
+        "contour": "↘",
+        "note": "动词缩略形式重读，连词“Also”轻读起调，结论语气降调收尾。"
+      }
     },
     {
       "id": "c13",
@@ -207,7 +317,15 @@
           "type": "linking",
           "note": "stinkt 尾音 t 与弱读代词 es 直接连读，尾音轻收。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Stadt",
+          "stinkt"
+        ],
+        "contour": "↘",
+        "note": "地点名词与动词重读反驳，介词、冠词及代词轻读，句末降调收尾。"
+      }
     },
     {
       "id": "c14",
@@ -223,7 +341,15 @@
           "type": "elision",
           "note": "ist 词尾 t 在 d 前弱读脱落，顺滑连向后面的 doch。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wohnung",
+          "süß"
+        ],
+        "contour": "↘",
+        "note": "名词与形容词重读，小品词“doch”和系动词轻读，降调引出下文。"
+      }
     },
     {
       "id": "c15",
@@ -231,7 +357,17 @@
       "startTime": 43.12,
       "endTime": 47.24,
       "german": "Dachgeschoss, teilweise möbliert, 60 Quadratmeter.",
-      "chinese": "顶楼，带部分家具，60 平方米。"
+      "chinese": "顶楼，带部分家具，60 平方米。",
+      "rhythm": {
+        "stressed": [
+          "Dachgeschoss",
+          "möbliert",
+          "60",
+          "Quadratmeter"
+        ],
+        "contour": "↘",
+        "note": "三个并列核心信息词重读，副词轻衬，罗列完毕句末降调收尾。"
+      }
     },
     {
       "id": "c16",
@@ -239,7 +375,14 @@
       "startTime": 47.28,
       "endTime": 47.76,
       "german": "– Preis?",
-      "chinese": "– 价格呢？"
+      "chinese": "– 价格呢？",
+      "rhythm": {
+        "stressed": [
+          "Preis"
+        ],
+        "contour": "↗",
+        "note": "单核心名词重读，省略疑问句式表达简洁询价，句尾明显上扬。"
+      }
     },
     {
       "id": "c17",
@@ -247,7 +390,16 @@
       "startTime": 47.8,
       "endTime": 49.92,
       "german": "– 550 Euro Warmmiete.",
-      "chinese": "– 暖租 550 欧元。"
+      "chinese": "– 暖租 550 欧元。",
+      "rhythm": {
+        "stressed": [
+          "550",
+          "Euro",
+          "Warmmiete"
+        ],
+        "contour": "↘",
+        "note": "数字、货币单位与复合名词依次重读，报价清晰干脆，降调收尾。"
+      }
     },
     {
       "id": "c18",
@@ -255,7 +407,15 @@
       "startTime": 49.96,
       "endTime": 51.76,
       "german": "– Muss man denn Kaution bezahlen?",
-      "chinese": "– 那需要交押金吗？"
+      "chinese": "– 那需要交押金吗？",
+      "rhythm": {
+        "stressed": [
+          "Kaution",
+          "bezahlen"
+        ],
+        "contour": "↗",
+        "note": "名词与动词重读，小品词“denn”与情态动词轻读，疑问句上扬。"
+      }
     },
     {
       "id": "c19",
@@ -263,7 +423,16 @@
       "startTime": 51.84,
       "endTime": 54.24,
       "german": "– Sicher. Zwei Kaltmieten.",
-      "chinese": "– 当然了，两个月冷租。"
+      "chinese": "– 当然了，两个月冷租。",
+      "rhythm": {
+        "stressed": [
+          "Sicher",
+          "Zwei",
+          "Kaltmieten"
+        ],
+        "contour": "↘",
+        "note": "肯定副词、数词与复合名词依次重读，肯定答复语气坚定，降调。"
+      }
     },
     {
       "id": "c20",
@@ -285,7 +454,17 @@
           "type": "contraction",
           "note": "eine 口语缩略为 ’ne，轻读带出后面的 Besichtigung。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "klingt",
+          "gut",
+          "Besichtigung",
+          "vereinbaren"
+        ],
+        "contour": "↗",
+        "note": "前句评述词与后句动宾词组重读，缩略冠词轻读，疑问句尾上扬。"
+      }
     },
     {
       "id": "c21",
@@ -307,7 +486,17 @@
           "type": "linking",
           "note": "dass 尾音 s 与 ich 首元音连读，弱化 ich 前喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "gesagt",
+          "nur",
+          "schaue"
+        ],
+        "contour": "↘",
+        "note": "否定词、动词与副词重读，小品词“doch”与代词轻读，降调收尾。"
+      }
     },
     {
       "id": "c22",
@@ -323,7 +512,16 @@
           "type": "linking",
           "note": "Gelegenheit 尾音 t 与 ergreifen 首元音连读，不作硬断。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Manchmal",
+          "Gelegenheit",
+          "ergreifen"
+        ],
+        "contour": "↘",
+        "note": "频度副词、名词与不定式重读，情态动词和泛指代词轻读，降调。"
+      }
     },
     {
       "id": "c23",
@@ -345,7 +543,15 @@
           "type": "linking",
           "note": "词尾 t 与 auch 起始双元音连读，语流连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "manchmal",
+          "Gelegenheit"
+        ],
+        "contour": "↗",
+        "note": "副词与名词重读，连词和提示动词轻读带过，引语未出微升停顿。"
+      }
     },
     {
       "id": "c24",
@@ -366,8 +572,24 @@
           "spoken": "nich wich-tig [nɪç ˈvɪçtɪç]",
           "type": "elision",
           "note": "nicht 词尾 t 在 w 前常弱读脱落，直接顺接 wichtig。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "erstelle",
+          "Webseite",
+          "nicht",
+          "wichtig"
+        ],
+        "contour": "↘",
+        "note": "动词、名词与否定形容词重读，代词、连词与系动词轻读，降调收尾。"
+      }
     },
     {
       "id": "c25",
@@ -383,7 +605,15 @@
           "type": "elision",
           "note": "ist 词尾 t 在鼻音 m 前常脱落，读成 is mir 更自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Familie",
+          "wichtig"
+        ],
+        "contour": "↘",
+        "note": "主语名词与表语形容词重读，系动词和代词轻读，感叹降调收尾。"
+      }
     },
     {
       "id": "c26",
@@ -391,7 +621,15 @@
       "startTime": 71.28,
       "endTime": 72.32,
       "german": "– Ach ja?",
-      "chinese": "– 哦，是吗？"
+      "chinese": "– 哦，是吗？",
+      "rhythm": {
+        "stressed": [
+          "Ach",
+          "ja"
+        ],
+        "contour": "↗",
+        "note": "反问短语重音落“ja”并拉长，表达质疑追问，句尾明显上扬。"
+      }
     },
     {
       "id": "c27",
@@ -412,8 +650,21 @@
           "spoken": "kanns [kant͡s]",
           "type": "contraction",
           "note": "kann es 缩略为 kann’s，es 失去元音并入词尾 s。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "beweisen"
+        ],
+        "contour": "↘",
+        "note": "句尾实义动词核心重读，语气词、情态动词与代词轻读，降调收尾。"
+      }
     },
     {
       "id": "c28",
@@ -421,7 +672,14 @@
       "startTime": 74.44,
       "endTime": 75.2,
       "german": "– Wie denn?",
-      "chinese": "– 怎么证明？"
+      "chinese": "– 怎么证明？",
+      "rhythm": {
+        "stressed": [
+          "Wie"
+        ],
+        "contour": "↘",
+        "note": "疑问词“Wie”重读，小品词“denn”轻读滑过，特问降调。"
+      }
     },
     {
       "id": "c29",
@@ -437,7 +695,15 @@
           "type": "linking",
           "note": "habe 词尾 -e 弱读与 einen 融合连读，常听作 hab‿ein’n。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Job",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "名词与人名“Nico”重读，破折号微顿，虚词轻读降调收尾。"
+      }
     },
     {
       "id": "c30",
@@ -445,7 +711,14 @@
       "startTime": 78.04,
       "endTime": 79.28,
       "german": "– Einen Job?",
-      "chinese": "– 一份工作？"
+      "chinese": "– 一份工作？",
+      "rhythm": {
+        "stressed": [
+          "Job"
+        ],
+        "contour": "↗",
+        "note": "核心名词“Job”重读，不定冠词轻读带过，惊讶复述问句尾上扬。"
+      }
     },
     {
       "id": "c31",
@@ -467,7 +740,15 @@
           "type": "assimilation",
           "note": "ob 词尾清化 p 与 du 紧密连缀，弱化隔断感。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wollte",
+          "fragen"
+        ],
+        "contour": "↗",
+        "note": "情态动词与实义动词重读，后接连词重复与吞吐，句尾悬念微升调。"
+      }
     },
     {
       "id": "c32",
@@ -483,7 +764,14 @@
           "type": "linking",
           "note": "连续四个短词跨词连音，元音前喉塞音全部弱化，听感一气呵成。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sage"
+        ],
+        "contour": "↗",
+        "note": "句尾实义动词重读，连词与一串人称代词高度轻读压缩，句尾上扬。"
+      }
     },
     {
       "id": "c33",
@@ -491,7 +779,14 @@
       "startTime": 87.24,
       "endTime": 87.96,
       "german": "– Ja.",
-      "chinese": "– 对。"
+      "chinese": "– 对。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单核心肯定词重读，发音简短明确，确认语气降调收尾。"
+      }
     },
     {
       "id": "c34",
@@ -507,7 +802,15 @@
           "type": "assimilation",
           "note": "keinen 词尾 -en 弱化为成音节鼻音 [n̩]，迅速带出重读的 Fall。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "keinen",
+          "Fall"
+        ],
+        "contour": "↘",
+        "note": "否定词与名词“Fall”重读，介词轻读起调，坚决降调收尾。"
+      }
     },
     {
       "id": "c35",
@@ -520,7 +823,7 @@
         {
           "phrase": "mag er",
           "spoken": "ma-ger [maːk‿eːɐ̯]",
-          "type": "linking",
+          "type": "reduction",
           "note": "mag 尾音与 er 连读，代词 er 轻读略带央化。"
         },
         {
@@ -529,7 +832,17 @@
           "type": "linking",
           "note": "hört 尾音 t 与弱读人称代词 er 连读，语速紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "mag",
+          "hört",
+          "nicht",
+          "zu"
+        ],
+        "contour": "↘",
+        "note": "动词、否定词与可分前缀重读，句首对比人称重读带出，降调收尾。"
+      }
     },
     {
       "id": "c36",
@@ -551,7 +864,16 @@
           "type": "linking",
           "note": "du 与弱读 es 平滑滑音连读，常接近 du’s 的听感。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "finde",
+          "selbst",
+          "versuchen"
+        ],
+        "contour": "↘",
+        "note": "主句动词、反身强调词与不定式重读，连词代词轻读，降调收尾。"
+      }
     },
     {
       "id": "c37",
@@ -579,7 +901,16 @@
           "type": "linking",
           "note": "wird 尾音 t 与弱读 er 连读，er 轻读带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "guter",
+          "Job",
+          "zuhören"
+        ],
+        "contour": "↘",
+        "note": "形容词、名词与可分动词重读，条件句助词与代词轻读，降调收尾。"
+      }
     }
   ]
 }

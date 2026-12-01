@@ -25,7 +25,17 @@
           "type": "linking",
           "note": "rund 尾音清化为 [t] 后直接与 um 的元音连读，喉塞音弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gar",
+          "nicht",
+          "arbeite",
+          "Uhr"
+        ],
+        "contour": "↗",
+        "note": "否定词、动词与名词重读，小品词doch与介词短语轻读；逗号微扬"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +51,17 @@
           "type": "contraction",
           "note": "an dem 缩略为 am，与后面的 Ende 紧凑连读成 a-mEnde。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ende",
+          "Hälfte",
+          "Gehalts",
+          "bekommen"
+        ],
+        "contour": "↘",
+        "note": "核心名词与不定式动词重读，介词、冠词与物主代词轻读；感叹降调"
+      }
     },
     {
       "id": "c3",
@@ -49,7 +69,14 @@
       "startTime": 12.04,
       "endTime": 13.24,
       "german": "Die spinnen doch!",
-      "chinese": "他们简直疯了！"
+      "chinese": "他们简直疯了！",
+      "rhythm": {
+        "stressed": [
+          "spinnen"
+        ],
+        "contour": "↘",
+        "note": "核心动词重读宣泄不满，句首代词与小品词doch轻读；感叹降调"
+      }
     },
     {
       "id": "c4",
@@ -57,7 +84,14 @@
       "startTime": 13.28,
       "endTime": 14.64,
       "german": "Oh, sorry.",
-      "chinese": "哦，抱歉。"
+      "chinese": "哦，抱歉。",
+      "rhythm": {
+        "stressed": [
+          "sorry"
+        ],
+        "contour": "↘",
+        "note": "感叹词轻带，道歉词首音节重读显真诚；短句末尾平稳降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -65,7 +99,15 @@
       "startTime": 14.68,
       "endTime": 16.4,
       "german": "– Kein Problem. Ich kenne das.",
-      "chinese": "– 没关系，这种事我见多了。"
+      "chinese": "– 没关系，这种事我见多了。",
+      "rhythm": {
+        "stressed": [
+          "Problem",
+          "kenne"
+        ],
+        "contour": "↘",
+        "note": "核心名词与实义动词重读，否定冠词与人称代词轻读；陈述降调"
+      }
     },
     {
       "id": "c6",
@@ -73,7 +115,16 @@
       "startTime": 16.44,
       "endTime": 18.44,
       "german": "Nach Abzug der Steuer und der Versicherungen",
-      "chinese": "扣完税和各种保险之后，"
+      "chinese": "扣完税和各种保险之后，",
+      "rhythm": {
+        "stressed": [
+          "Abzug",
+          "Steuer",
+          "Versicherungen"
+        ],
+        "contour": "↗",
+        "note": "三个核心名词依次重读，介词、冠词与连词轻读压缩；未完微扬"
+      }
     },
     {
       "id": "c7",
@@ -95,7 +146,17 @@
           "type": "elision",
           "note": "口语中 nicht 词尾 t 在辅音 s 前常脱落，弱读为 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bruttogehalt",
+          "nicht",
+          "viel",
+          "übrig"
+        ],
+        "contour": "↘",
+        "note": "复合名词、否定词与可分前缀重读，动词与介词轻读；句末降调"
+      }
     },
     {
       "id": "c8",
@@ -117,7 +178,16 @@
           "type": "linking",
           "note": "快语速中 ob 与 alles 喉塞音弱化后滑接，连成一气。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schauen",
+          "alles",
+          "stimmt"
+        ],
+        "contour": "↗",
+        "note": "实义动词与不定代词重读，情态动词、小品词mal轻读；疑问上扬"
+      }
     },
     {
       "id": "c9",
@@ -125,7 +195,14 @@
       "startTime": 23.76,
       "endTime": 24.84,
       "german": "– Mhm.",
-      "chinese": "– 嗯。"
+      "chinese": "– 嗯。",
+      "rhythm": {
+        "stressed": [
+          "Mhm"
+        ],
+        "contour": "↘",
+        "note": "鼻音应答词平缓发音表同意，无复杂重音；句末自然降调收尾"
+      }
     },
     {
       "id": "c10",
@@ -141,7 +218,16 @@
           "type": "linking",
           "note": "连读时 hier 首音 h 常轻化，das 与 hier 快速连成平滑过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hier",
+          "Abzüge",
+          "Einkommenssteuer"
+        ],
+        "contour": "↘",
+        "note": "指示副词、名词与复合名词重读，连词、冠词与系动词轻读；降调"
+      }
     },
     {
       "id": "c11",
@@ -156,8 +242,23 @@
           "spoken": "is [ɪs]",
           "type": "elision",
           "note": "快语速中 ist 词尾 t 在辅音 d 前常脱落弱读为 is。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hier",
+          "Krankenversicherung",
+          "Rentenversicherung"
+        ],
+        "contour": "↗",
+        "note": "指示副词与长复合名词重读，代词、系动词与冠词轻读；列举微扬"
+      }
     },
     {
       "id": "c12",
@@ -173,7 +274,14 @@
           "type": "elision",
           "note": "und 词尾 d 在同部位辅音 d 前脱落合并，顺滑连读为 un-die。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Arbeitslosenversicherung"
+        ],
+        "contour": "↘",
+        "note": "长复合名词主要词干重读收束列举，连词与冠词轻读；句末降调"
+      }
     },
     {
       "id": "c13",
@@ -189,7 +297,14 @@
           "type": "elision",
           "note": "und 词尾 d 与 die 的 d 同部位合并脱落，读作 un-die。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kirchensteuer"
+        ],
+        "contour": "↘",
+        "note": "复合名词首词干重读补充说明，连词与冠词轻读带过；陈述降调"
+      }
     },
     {
       "id": "c14",
@@ -197,7 +312,15 @@
       "startTime": 36.24,
       "endTime": 37.36,
       "german": "– Was, die Kirchensteuer?",
-      "chinese": "– 什么，教会税？"
+      "chinese": "– 什么，教会税？",
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "Kirchensteuer"
+        ],
+        "contour": "↗",
+        "note": "疑问词与复合名词重读表惊愕确认，冠词轻读压缩；反问语调上扬"
+      }
     },
     {
       "id": "c15",
@@ -205,7 +328,14 @@
       "startTime": 37.4,
       "endTime": 37.88,
       "german": "– Mhm.",
-      "chinese": "– 嗯。"
+      "chinese": "– 嗯。",
+      "rhythm": {
+        "stressed": [
+          "Mhm"
+        ],
+        "contour": "↘",
+        "note": "简短鼻音应答确认事实，音高略微下沉；陈述语气平稳降调收尾"
+      }
     },
     {
       "id": "c16",
@@ -213,7 +343,16 @@
       "startTime": 37.92,
       "endTime": 40.32,
       "german": "– Aber ich bin doch schon vor Jahren aus der Kirche ausgetreten.",
-      "chinese": "– 可我好多年前就已经退出教会了呀。"
+      "chinese": "– 可我好多年前就已经退出教会了呀。",
+      "rhythm": {
+        "stressed": [
+          "Jahren",
+          "Kirche",
+          "ausgetreten"
+        ],
+        "contour": "↘",
+        "note": "时间与地点名词及分词重读，小品词doch、介词与助动词轻读；降调"
+      }
     },
     {
       "id": "c17",
@@ -221,7 +360,15 @@
       "startTime": 40.36,
       "endTime": 43.0,
       "german": "– Also, wenn du ausgetreten bist, dann …",
-      "chinese": "– 那好吧，如果你已经退出了，那……"
+      "chinese": "– 那好吧，如果你已经退出了，那……",
+      "rhythm": {
+        "stressed": [
+          "ausgetreten",
+          "dann"
+        ],
+        "contour": "↗",
+        "note": "过去分词与结果副词重读，话语词、代词与助动词轻读；悬念上扬"
+      }
     },
     {
       "id": "c18",
@@ -237,7 +384,16 @@
           "type": "assimilation",
           "note": "词尾 st 与 du 的 d 相邻时发生同化简化，读成紧凑的 mus-tu。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "auch",
+          "Kirchensteuer",
+          "bezahlen"
+        ],
+        "contour": "↘",
+        "note": "核心副词、复合名词与动词重读，情态动词与否定冠词轻读；降调"
+      }
     },
     {
       "id": "c19",
@@ -253,7 +409,17 @@
           "type": "linking",
           "note": "mal 尾音 l 与重读前缀 an 滑接，喉塞音弱化为 ma-lan。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ruf",
+          "an",
+          "frage",
+          "nach"
+        ],
+        "contour": "↘",
+        "note": "两组可分动词词干与前缀重读，小品词mal与连词轻读；祈使降调"
+      }
     },
     {
       "id": "c20",
@@ -269,7 +435,15 @@
           "type": "linking",
           "note": "动词省去 -e 后，词尾小舌擦音直接滑向代词 ich，连成 ma-chich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "mach"
+        ],
+        "contour": "↘",
+        "note": "致谢词与实义动词重读干脆回应，人称代词ich轻读；陈述降调"
+      }
     },
     {
       "id": "c21",
@@ -285,7 +459,16 @@
           "type": "elision",
           "note": "ist 词尾 t 在齿龈音 d 前常弱化脱落，连读为轻快的 is-das。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "neue",
+          "Website",
+          "Fahrradladen"
+        ],
+        "contour": "↗",
+        "note": "形容词、核心名词与复合名词重读，系动词、介词与代词轻读；上扬"
+      }
     },
     {
       "id": "c22",
@@ -293,7 +476,14 @@
       "startTime": 52.8,
       "endTime": 53.92,
       "german": "– Ja.",
-      "chinese": "– 对。"
+      "chinese": "– 对。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "肯定应答词单音节清晰重读，语气平实肯定；陈述句末降调收尾"
+      }
     },
     {
       "id": "c23",
@@ -309,7 +499,15 @@
           "type": "linking",
           "note": "darf 尾音 f 与代词 ich 跨词连读，喉塞音弱化为 dar-fich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Cool",
+          "Darf"
+        ],
+        "contour": "↗",
+        "note": "赞叹词与句首情态动词重读，主语代词轻读带过；末尾问句语调上扬"
+      }
     },
     {
       "id": "c24",
@@ -317,7 +515,16 @@
       "startTime": 56.92,
       "endTime": 59.0,
       "german": "– Die Website hat schon viel verändert.",
-      "chinese": "– 这个网站确实带来了很大改变。"
+      "chinese": "– 这个网站确实带来了很大改变。",
+      "rhythm": {
+        "stressed": [
+          "Website",
+          "viel",
+          "verändert"
+        ],
+        "contour": "↘",
+        "note": "主语名词、程度词与过去分词重读，冠词与助动词轻读；句末降调"
+      }
     },
     {
       "id": "c25",
@@ -339,7 +546,17 @@
           "type": "elision",
           "note": "fast 词尾 t 在爆破音 d 前常弱化不送气甚至脱落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "online",
+          "fast",
+          "doppelt",
+          "Kunden"
+        ],
+        "contour": "↘",
+        "note": "副词、倍数词与核心名词重读，连词、代词与助动词轻读；降调"
+      }
     },
     {
       "id": "c26",
@@ -355,7 +572,14 @@
           "type": "contraction",
           "note": "in dem 缩略为 im，在句中弱读紧贴后面的重读名词 Ernst。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ernst"
+        ],
+        "contour": "↗",
+        "note": "核心名词重读表惊讶求证，缩合介词im轻读带过；一般疑问上扬"
+      }
     },
     {
       "id": "c27",
@@ -371,7 +595,17 @@
           "type": "elision",
           "note": "nicht 词尾 t 在鼻音 m 前常脱落，弱读为 nich，与 mehr 紧连。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Problem",
+          "schaffe",
+          "nicht",
+          "alleine"
+        ],
+        "contour": "↘",
+        "note": "名词、动词、否定词与副词重读，系动词与代词轻读压缩；降调"
+      }
     },
     {
       "id": "c28",
@@ -393,7 +627,16 @@
           "type": "linking",
           "note": "und 尾音与介词 in 跨词连读，快语速下喉塞音弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hilfe",
+          "Laden",
+          "Werkstatt"
+        ],
+        "contour": "↗",
+        "note": "核心名词与并列地点名词重读，动词、代词与介词轻读；逗号微扬"
+      }
     },
     {
       "id": "c29",
@@ -409,7 +652,16 @@
           "type": "elision",
           "note": "nicht 词尾 t 常脱落弱读为 nich，顺滑过渡到 mehr。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kunden",
+          "nicht",
+          "verlieren"
+        ],
+        "contour": "↘",
+        "note": "宾语名词、否定词与不定式动词重读，介词冠词轻读；句末降调"
+      }
     },
     {
       "id": "c30",
@@ -431,7 +683,17 @@
           "type": "contraction",
           "note": "口语高频融合，hast du 的 st 与 d 合并弱读为 has-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Warum",
+          "guckst",
+          "Was",
+          "vor"
+        ],
+        "contour": "↘",
+        "note": "疑问词与可分动词重读，人称代词与助动词轻读；特殊疑问降调"
+      }
     },
     {
       "id": "c31",
@@ -446,8 +708,23 @@
           "spoken": "nen [nən]",
           "type": "elision",
           "note": "不定冠词 einen 在口语快速连读中首音节常弱化，接近轻短的 nen。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "will",
+          "Vorschlag",
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "情态动词、核心名词与实义动词重读，代词与冠词轻读；句末降调"
+      }
     },
     {
       "id": "c32",
@@ -455,7 +732,14 @@
       "startTime": 80.08,
       "endTime": 81.24,
       "german": "– Hm.",
-      "chinese": "– 嗯？"
+      "chinese": "– 嗯？",
+      "rhythm": {
+        "stressed": [
+          "Hm"
+        ],
+        "contour": "↘",
+        "note": "鼻音思考词平缓发声表倾听，语气若有所思；自然微降收尾"
+      }
     }
   ]
 }

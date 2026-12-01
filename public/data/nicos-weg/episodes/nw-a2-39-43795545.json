@@ -19,7 +19,15 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音 [n̩]，避免把末尾音节念满。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Inge",
+          "antworten"
+        ],
+        "contour": "↘",
+        "note": "呼语人名与实义动词重读，人称代词和情态动词轻读，降调收尾。"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +43,15 @@
           "type": "elision",
           "note": "句尾 nicht 在日常口语中常吞掉 -t，读作轻短的 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "nicht"
+        ],
+        "contour": "↗",
+        "note": "动词与否定词重读，感叹词与代词轻读带过，犹豫未完微升调。"
+      }
     },
     {
       "id": "c3",
@@ -51,7 +67,17 @@
           "type": "linking",
           "note": "ist 尾音 [t] 与不定冠词 ein 首元音跨词连读，减弱喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gesagt",
+          "Jacques",
+          "charmanter",
+          "Mann"
+        ],
+        "contour": "↘",
+        "note": "实词与修饰语重读，小品词“doch”及助动词轻读，降调收尾。"
+      }
     },
     {
       "id": "c4",
@@ -67,7 +93,14 @@
           "type": "linking",
           "note": "auch 尾音 [x] 与 alles 首元音连读，注意擦音向元音平滑过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "stimmt"
+        ],
+        "contour": "↘",
+        "note": "核心动词“stimmt”重读，语气词与代词轻读，句末降调收尾。"
+      }
     },
     {
       "id": "c5",
@@ -88,8 +121,23 @@
           "spoken": "wun-der-ba-rn̩‿A-bent [ˈvʊndɐbaːʁən‿ˈaːbn̩t]",
           "type": "linking",
           "note": "wunderbaren 词尾 -n 与 Abend 首元音跨词连读，声门塞音弱化。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wunderbaren",
+          "Abend",
+          "zusammen"
+        ],
+        "contour": "↘",
+        "note": "形容词、名词与副词重读，连词、代词与冠词轻读压缩，降调收尾。"
+      }
     },
     {
       "id": "c6",
@@ -97,7 +145,14 @@
       "startTime": 21.0,
       "endTime": 22.04,
       "german": "– Also?",
-      "chinese": "– 那怎么了？"
+      "chinese": "– 那怎么了？",
+      "rhythm": {
+        "stressed": [
+          "Also"
+        ],
+        "contour": "↗",
+        "note": "单连接副词重读追问，尾音随催促语气明显上扬，等待回应。"
+      }
     },
     {
       "id": "c7",
@@ -113,7 +168,16 @@
           "type": "linking",
           "note": "so 与 an 两个元音间喉塞音弱化，顺滑连读过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Jacques",
+          "erinnert",
+          "Günther"
+        ],
+        "contour": "↘",
+        "note": "两个人名与实义动词重读，代词、副词和介词轻读，降调收尾。"
+      }
     },
     {
       "id": "c8",
@@ -129,7 +193,15 @@
           "type": "linking",
           "note": "dich 尾辅音 [ç] 与 an 首元音跨词连读，听感近似 di-chan。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "erinnert",
+          "Ehemann"
+        ],
+        "contour": "↗",
+        "note": "动词与名词“Ehemann”重读，代词介词轻读，疑问句尾上扬。"
+      }
     },
     {
       "id": "c9",
@@ -151,7 +223,17 @@
           "type": "linking",
           "note": "war 尾音与 auch 首元音弱化喉塞音后连读，听感柔和连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Günther",
+          "Ehemann",
+          "bester",
+          "Freund"
+        ],
+        "contour": "↘",
+        "note": "人名、名词与最高级形容词重读，系动词与物主代词轻读，降调。"
+      }
     },
     {
       "id": "c10",
@@ -166,8 +248,23 @@
           "spoken": "ha-bm̩ [ˈhaːbm̩]",
           "type": "assimilation",
           "note": "词尾 -en 在双唇音 b 后同化为成音节鼻音 [m̩]，常读作 ha-bm̩。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zuerst",
+          "Freundschaft",
+          "geschlossen"
+        ],
+        "contour": "↗",
+        "note": "时间副词、名词与分词重读，助动词与代词轻读，分句未完微升。"
+      }
     },
     {
       "id": "c11",
@@ -188,8 +285,22 @@
           "spoken": "ha-bm̩ [ˈhaːbm̩]",
           "type": "assimilation",
           "note": "词尾 -en 在 b 后同化为成音节鼻音 [m̩]，自然口语中常轻读带过。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "dann",
+          "verliebt"
+        ],
+        "contour": "↘",
+        "note": "时间副词与分词重读，连词、助动词与代词轻读，句末降调收尾。"
+      }
     },
     {
       "id": "c12",
@@ -204,8 +315,23 @@
           "spoken": "hat-tn̩‿ei-ne [ˈhatn̩‿ˈaɪ̯nə]",
           "type": "linking",
           "note": "hatten 鼻音成音节与 eine 首元音连读，语流连贯不停顿。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wunderbare",
+          "gemeinsame",
+          "Zeit"
+        ],
+        "contour": "↘",
+        "note": "形容词与名词“Zeit”重读，连词、代词与冠词轻读，降调收尾。"
+      }
     },
     {
       "id": "c13",
@@ -221,7 +347,15 @@
           "type": "linking",
           "note": "habt 尾音 [pt] 与 ihr 弱化喉塞音后连读，听感近似 hap-tihr。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wann",
+          "geheiratet"
+        ],
+        "contour": "↘",
+        "note": "疑问词与过去分词重读，助动词与人称代词轻读，特殊疑问句降调。"
+      }
     },
     {
       "id": "c14",
@@ -229,7 +363,15 @@
       "startTime": 43.04,
       "endTime": 44.12,
       "german": "– Ziemlich spät.",
-      "chinese": "– 结得挺晚的。"
+      "chinese": "– 结得挺晚的。",
+      "rhythm": {
+        "stressed": [
+          "Ziemlich",
+          "spät"
+        ],
+        "contour": "↘",
+        "note": "程度副词修饰时间副词，重音落“spät”，陈述回忆降调收尾。"
+      }
     },
     {
       "id": "c15",
@@ -237,7 +379,15 @@
       "startTime": 44.16,
       "endTime": 46.12,
       "german": "Wir waren sehr lange verlobt.",
-      "chinese": "我们订婚了很长时间。"
+      "chinese": "我们订婚了很长时间。",
+      "rhythm": {
+        "stressed": [
+          "lange",
+          "verlobt"
+        ],
+        "contour": "↘",
+        "note": "时间副词与表语形容词重读，代词和系动词轻读带过，降调收尾。"
+      }
     },
     {
       "id": "c16",
@@ -252,8 +402,22 @@
           "spoken": "ha-bm̩ [ˈhaːbm̩]",
           "type": "assimilation",
           "note": "词尾 -en 在 b 后同化为成音节 [m̩]，助动词此处需轻读。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Geheiratet",
+          "1993"
+        ],
+        "contour": "↘",
+        "note": "句首分词与年份数字重读突出，助动词和代词轻读，句末降调收尾。"
+      }
     },
     {
       "id": "c17",
@@ -261,7 +425,14 @@
       "startTime": 49.32,
       "endTime": 50.76,
       "german": "– 93?",
-      "chinese": "– 93年？"
+      "chinese": "– 93年？",
+      "rhythm": {
+        "stressed": [
+          "93"
+        ],
+        "contour": "↗",
+        "note": "核心年份数字重读，表达惊讶复述确认，一般疑问句尾显著上扬。"
+      }
     },
     {
       "id": "c18",
@@ -289,7 +460,16 @@
           "type": "contraction",
           "note": "daran 的口语缩略形式，跳过第一个元音，重音落在后半。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "trag",
+          "Ehering",
+          "gewöhnt"
+        ],
+        "contour": "↘",
+        "note": "实义动词与复合名词重读，副词代词轻读连缀，怀旧降调收尾。"
+      }
     },
     {
       "id": "c19",
@@ -305,7 +485,15 @@
           "type": "elision",
           "note": "快语速中 ist 词尾 -t 常弱读脱落，直接过渡到 mit。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "Jacques"
+        ],
+        "contour": "↘",
+        "note": "疑问词“Was”与人名重读，系动词和介词轻读压缩，特问降调。"
+      }
     },
     {
       "id": "c20",
@@ -327,7 +515,16 @@
           "type": "linking",
           "note": "ihn 词首 h 不发音，hat 尾音 [t] 直接与长元音 i 连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "geschieden",
+          "Frau",
+          "verlassen"
+        ],
+        "contour": "↘",
+        "note": "表语、名词与句尾动词重读，代词和助动词轻读带过，降调收尾。"
+      }
     },
     {
       "id": "c21",
@@ -343,7 +540,15 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音 [n̩]，避免念出多余的元音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "viel",
+          "Streit"
+        ],
+        "contour": "↘",
+        "note": "程度词与名词“Streit”重读，代词和动词轻读，句末降调收尾。"
+      }
     },
     {
       "id": "c22",
@@ -371,7 +576,17 @@
           "type": "assimilation",
           "note": "词尾 -en 在双唇音 b 后同化为成音节鼻音 [m̩]，读作 Le-bm̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "allein",
+          "Inge",
+          "Leben",
+          "weiter"
+        ],
+        "contour": "↘",
+        "note": "状态词、人名、名词与可分副词重读，系动词冠词轻读，降调收尾。"
+      }
     },
     {
       "id": "c23",
@@ -387,7 +602,16 @@
           "type": "linking",
           "note": "auch 尾辅音 [x] 与 immer 首元音跨词连读，听感近似 au-chim-mer。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Günther",
+          "immer",
+          "gesagt"
+        ],
+        "contour": "↘",
+        "note": "人名、频度副词与分词重读，指示代词和助动词轻读，降调收尾。"
+      }
     },
     {
       "id": "c24",
@@ -395,7 +619,14 @@
       "startTime": 75.76,
       "endTime": 77.2,
       "german": "– Na also!",
-      "chinese": "– 这不就对了嘛！"
+      "chinese": "– 这不就对了嘛！",
+      "rhythm": {
+        "stressed": [
+          "also"
+        ],
+        "contour": "↘",
+        "note": "核心词“also”重读，“Na”轻引带过，感叹总结果断降调收尾。"
+      }
     }
   ]
 }

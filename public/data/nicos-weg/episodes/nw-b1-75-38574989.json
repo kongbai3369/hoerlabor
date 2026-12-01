@@ -11,7 +11,17 @@
       "startTime": 14.08,
       "endTime": 17.32,
       "german": "– Ich habe den Wettbewerb der jungen Architekten gewonnen!",
-      "chinese": "– 我赢了青年建筑师大赛！"
+      "chinese": "– 我赢了青年建筑师大赛！",
+      "rhythm": {
+        "stressed": [
+          "Wettbewerb",
+          "jungen",
+          "Architekten",
+          "gewonnen"
+        ],
+        "contour": "↘",
+        "note": "核心名词、形容词与句末分词重读，助动词与冠词轻读；降调"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +37,16 @@
           "type": "linking",
           "note": "词尾 z [ts] 与 auf 词首元音连读，喉塞音弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Selma",
+          "sehr",
+          "stolz"
+        ],
+        "contour": "↘",
+        "note": "人名、程度副词与形容词重读，系动词与介词代词轻读；降调"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +62,15 @@
           "type": "elision",
           "note": "hast 词尾 t 在 d 前常弱读脱落，听感如 has dich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Favoriten",
+          "durchgesetzt"
+        ],
+        "contour": "↘",
+        "note": "宾语名词与句末可分分词重读，助动词、代词与介词轻读"
+      }
     },
     {
       "id": "c4",
@@ -59,7 +86,15 @@
           "type": "elision",
           "note": "口语中 habe 常省去词尾弱读 -e，读作 hab。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Chef",
+          "gesprochen"
+        ],
+        "contour": "↘",
+        "note": "名词与句末分词重读，助动词、介词及物主代词轻读；降调"
+      }
     },
     {
       "id": "c5",
@@ -75,7 +110,15 @@
           "type": "elision",
           "note": "hast 词尾 t 在辅音 m 前弱读脱落，顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Chef",
+          "gesprochen"
+        ],
+        "contour": "↗",
+        "note": "名词与分词重读，人称物主代词及介词轻读；回声疑问上扬"
+      }
     },
     {
       "id": "c6",
@@ -83,7 +126,16 @@
       "startTime": 27.52,
       "endTime": 31.4,
       "german": "– Ja, diesem Herrn mit der tiefen Stimme.",
-      "chinese": "– 是啊，就是那位声音低沉的先生。"
+      "chinese": "– 是啊，就是那位声音低沉的先生。",
+      "rhythm": {
+        "stressed": [
+          "Herrn",
+          "tiefen",
+          "Stimme"
+        ],
+        "contour": "↘",
+        "note": "名词与定语形容词重读，应答词Ja、指示代词与介词轻读"
+      }
     },
     {
       "id": "c7",
@@ -91,7 +143,16 @@
       "startTime": 31.84,
       "endTime": 34.88,
       "german": "Er meinte, der Zulassungsbescheid für die Universität",
-      "chinese": "他说，拿到大学的录取通知书"
+      "chinese": "他说，拿到大学的录取通知书",
+      "rhythm": {
+        "stressed": [
+          "meinte",
+          "Zulassungsbescheid",
+          "Universität"
+        ],
+        "contour": "↗",
+        "note": "动词与两个长名词重读，代词、冠词及介词轻读；上扬待续"
+      }
     },
     {
       "id": "c8",
@@ -99,7 +160,15 @@
       "startTime": 34.96,
       "endTime": 38.2,
       "german": "wäre mit diesem Preis kein Problem.",
-      "chinese": "凭着这个奖项应该不成问题。"
+      "chinese": "凭着这个奖项应该不成问题。",
+      "rhythm": {
+        "stressed": [
+          "Preis",
+          "Problem"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读，虚拟式系动词、介词及否定词轻读；降调"
+      }
     },
     {
       "id": "c9",
@@ -107,7 +176,24 @@
       "startTime": 40.2,
       "endTime": 42.48,
       "german": "Du kannst hier studieren, Selma.",
-      "chinese": "塞尔玛，你可以在这里上大学了。"
+      "chinese": "塞尔玛，你可以在这里上大学了。",
+      "liaisons": [
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "hier",
+          "studieren",
+          "Selma"
+        ],
+        "contour": "↘",
+        "note": "地点副词、动词与人名重读，人称与情态动词轻读；降调"
+      }
     },
     {
       "id": "c10",
@@ -123,7 +209,17 @@
           "type": "linking",
           "note": "词尾 s 与 eröffnen 词首元音连读，注意 s 保持清音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kredit",
+          "bekommen",
+          "Praxis",
+          "eröffnen"
+        ],
+        "contour": "↘",
+        "note": "两个宾语名词与实义动词重读，连词、助动词与代词轻读"
+      }
     },
     {
       "id": "c11",
@@ -131,7 +227,15 @@
       "startTime": 46.84,
       "endTime": 48.28,
       "german": "– Du bekommst einen Kredit?",
-      "chinese": "– 你能拿到贷款？"
+      "chinese": "– 你能拿到贷款？",
+      "rhythm": {
+        "stressed": [
+          "bekommst",
+          "Kredit"
+        ],
+        "contour": "↗",
+        "note": "核心动词与宾语名词重读，代词冠词轻读；惊讶疑问句上扬"
+      }
     },
     {
       "id": "c12",
@@ -139,7 +243,15 @@
       "startTime": 48.32,
       "endTime": 51.2,
       "german": "– Ja. Pepe bürgt für mich.",
-      "chinese": "– 是的，佩佩给我做担保。"
+      "chinese": "– 是的，佩佩给我做担保。",
+      "rhythm": {
+        "stressed": [
+          "Pepe",
+          "bürgt"
+        ],
+        "contour": "↘",
+        "note": "主语人名与核心动词重读，应答词Ja及介词代词轻读；降调"
+      }
     },
     {
       "id": "c13",
@@ -155,7 +267,17 @@
           "type": "elision",
           "note": "ist 词尾 t 在辅音 d 前常弱读脱落，读成 is die。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "plötzlich",
+          "Familie",
+          "González",
+          "Schande"
+        ],
+        "contour": "↘",
+        "note": "副词、名词与姓氏重读，感叹词Ach、系动词及否定词轻读"
+      }
     },
     {
       "id": "c14",
@@ -170,8 +292,23 @@
           "spoken": "un-setwas [ʊns‿ˈɛtvas]",
           "type": "linking",
           "note": "词尾 s 与 etwas 词首元音连读，避免生硬断句。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bauen",
+          "hier",
+          "auf"
+        ],
+        "contour": "↘",
+        "note": "动词、地点副词与句末可分前缀重读，代词轻读；感叹降调"
+      }
     },
     {
       "id": "c15",
@@ -179,7 +316,16 @@
       "startTime": 60.92,
       "endTime": 63.2,
       "german": "Unser Leben geht weiter, Schatz.",
-      "chinese": "我们的生活还要继续，宝贝。"
+      "chinese": "我们的生活还要继续，宝贝。",
+      "rhythm": {
+        "stressed": [
+          "Leben",
+          "weiter",
+          "Schatz"
+        ],
+        "contour": "↘",
+        "note": "名词、副词前缀与呼语重读，物主代词与动词轻读；降调"
+      }
     },
     {
       "id": "c16",
@@ -194,8 +340,23 @@
           "spoken": "Un-des [ʊnt‿əs]",
           "type": "linking",
           "note": "词尾 d 清化后与 es 词首元音连读，轻松带过。"
+        },
+        {
+          "phrase": "besser",
+          "spoken": "bessa [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "besser",
+          "jemals",
+          "zuvor"
+        ],
+        "contour": "↘",
+        "note": "比较级形容词与时间副词重读，连词代词及系动词轻读；降调"
+      }
     },
     {
       "id": "c17",
@@ -203,7 +364,23 @@
       "startTime": 66.84,
       "endTime": 68.36,
       "german": "– Ja, was immer ihr sagt.",
-      "chinese": "– 行吧，随你们怎么说。"
+      "chinese": "– 行吧，随你们怎么说。",
+      "liaisons": [
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "immer",
+          "sagt"
+        ],
+        "contour": "↘",
+        "note": "让步副词与句末动词重读，应答词Ja与代词轻读；降调收尾"
+      }
     },
     {
       "id": "c18",
@@ -218,8 +395,22 @@
           "spoken": "no-chetwas [nɔx‿ˈɛtvas]",
           "type": "linking",
           "note": "词尾 ch 与 etwas 词首元音顺滑连读，语流连贯。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Selma",
+          "sagen"
+        ],
+        "contour": "↘",
+        "note": "呼语人名与句末实义动词重读，情态动词与代词轻读；降调"
+      }
     }
   ]
 }

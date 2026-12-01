@@ -25,7 +25,17 @@
           "type": "elision",
           "note": "句中否定词“nicht”在快语速下常吞掉词尾“-t”，轻读为“nich”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lisa",
+          "leid",
+          "nicht",
+          "stören"
+        ],
+        "contour": "↘",
+        "note": "人名短语核心词与否定动词重读，代词与情态动词轻读；降调"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +51,16 @@
           "type": "linking",
           "note": "“es”与“ist”之间省去喉塞音直接连读，听感接近“e-sist”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Arbeitsplan",
+          "total",
+          "verrückt"
+        ],
+        "contour": "↘",
+        "note": "主语复合名词与程度形容词重读，系词代词与nur轻读；降调"
+      }
     },
     {
       "id": "c3",
@@ -63,7 +82,17 @@
           "type": "linking",
           "note": "“das”尾音[s]直接连入“alles”的元音[a]，连读为“da-salles”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "nicht",
+          "alles",
+          "schaffen"
+        ],
+        "contour": "↘",
+        "note": "主从句实义动词与否定词重读，代词与助动词轻读；句末降调"
+      }
     },
     {
       "id": "c4",
@@ -85,7 +114,16 @@
           "type": "contraction",
           "note": "“ein”在“ein paar”中常缩略成单个鼻音“’n”，紧贴前面的“nicht”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sprachkurse",
+          "absagen",
+          "Privatstunden"
+        ],
+        "contour": "↗",
+        "note": "复合名词与可分动词重读，情态动词与缩略冠词轻读；疑问升调"
+      }
     },
     {
       "id": "c5",
@@ -107,7 +145,17 @@
           "type": "linking",
           "note": "“jedem”尾音[m]与“Einzelnen”首元音直接连读，听感像“je-de-mEin-zel-nen”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "unglaublich",
+          "stressig",
+          "Einzelnen",
+          "hinmusst"
+        ],
+        "contour": "↘",
+        "note": "副词形容词与从句动词重读，系词及小品词doch轻读；降调"
+      }
     },
     {
       "id": "c6",
@@ -126,10 +174,20 @@
         {
           "phrase": "lernen",
           "spoken": "ler-nn̩ [ˈlɛʁnən]",
-          "type": "assimilation",
+          "type": "reduction",
           "note": "词尾“-en”同化为鼻音成音节，“r”元音化，整体顺滑读作“ler-nn̩”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Stress",
+          "wem",
+          "sonst",
+          "lernen"
+        ],
+        "contour": "↘",
+        "note": "名词疑问词与核心动词重读，系词与小品词denn轻读；降调"
+      }
     },
     {
       "id": "c7",
@@ -145,7 +203,15 @@
           "type": "contraction",
           "note": "“einer”在口语中缩略为“’ner”，与前词“In”的鼻音衔接成一个紧密音群。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gruppe",
+          "zweit"
+        ],
+        "contour": "↗",
+        "note": "核心名词与数词短语重读，介词与缩略冠词轻读；提议疑问升调"
+      }
     },
     {
       "id": "c8",
@@ -166,8 +232,24 @@
           "spoken": "ins [ɪns]",
           "type": "contraction",
           "note": "介词“in”与定冠词“das”的标准口语缩略融合，合成单音节“ins”。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bibliothek",
+          "treffen",
+          "Café",
+          "gehen"
+        ],
+        "contour": "↘",
+        "note": "地点名词与核心动词重读，情态动词反身代词与介冠词轻读；降调"
+      }
     },
     {
       "id": "c9",
@@ -183,7 +265,16 @@
           "type": "linking",
           "note": "“muss”尾音[s]直接滑向“irgendwas”的元音[ɪ]，连读成“mus-sir-gend-was”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "irgendwas",
+          "reduzieren"
+        ],
+        "contour": "↗",
+        "note": "核心动词与不定代词重读，人称代词与情态动词轻读；未完微升调"
+      }
     },
     {
       "id": "c10",
@@ -205,7 +296,16 @@
           "type": "assimilation",
           "note": "词尾“-en”在[s]后弱化为鼻音成音节[n̩]，听感轻巧短促。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "niemanden",
+          "Stich",
+          "lassen"
+        ],
+        "contour": "↘",
+        "note": "否定词固定搭配名词与动词重读，主语与情态动词轻读；降调"
+      }
     },
     {
       "id": "c11",
@@ -213,7 +313,14 @@
       "startTime": 43.12,
       "endTime": 44.52,
       "german": "– Lisa …",
-      "chinese": "– 丽莎……"
+      "chinese": "– 丽莎……",
+      "rhythm": {
+        "stressed": [
+          "Lisa"
+        ],
+        "contour": "↗",
+        "note": "人名Lisa重读拉长，语气关切而话未说完；句末保持微升调"
+      }
     },
     {
       "id": "c12",
@@ -235,7 +342,16 @@
           "type": "contraction",
           "note": "“darüber”在日常口语中常省去中间非重读音节缩略成“drüber”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "denk",
+          "nach"
+        ],
+        "contour": "↘",
+        "note": "实义动词与可分前缀nach重读，代词与drüber轻读；降调"
+      }
     },
     {
       "id": "c13",
@@ -263,7 +379,16 @@
           "type": "elision",
           "note": "“erst”词尾“-t”在辅音[m]前脱落，直接顺滑连向“mal”，读作“ers-mal”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "jetzt",
+          "neues",
+          "Material"
+        ],
+        "contour": "↗",
+        "note": "时间词定语与名词重读，情态动词与mal轻读；未完升调"
+      }
     },
     {
       "id": "c14",
@@ -279,7 +404,16 @@
           "type": "assimilation",
           "note": "词尾“-en”在[x]后同化弱读为鼻音成音节[n̩]，收尾不必刻意读出“e”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nächste",
+          "Förderstunde",
+          "zusammensuchen"
+        ],
+        "contour": "↘",
+        "note": "序数定语复合名词与不定式重读，介词与定冠词轻读；句末降调"
+      }
     },
     {
       "id": "c15",
@@ -295,7 +429,15 @@
           "type": "linking",
           "note": "“Was”尾音[s]与“ist”连读，弱化元音前喉塞音，听感类似“wa-sist”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "Thema"
+        ],
+        "contour": "↘",
+        "note": "疑问词与核心名词Thema重读，系词与冠词轻读；疑问降调"
+      }
     },
     {
       "id": "c16",
@@ -317,7 +459,16 @@
           "type": "elision",
           "note": "“jetzt”词尾“-t”在快语速中常吞音脱落，听感接近“jetz”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Berufe",
+          "wo",
+          "Notizen"
+        ],
+        "contour": "↘",
+        "note": "核心名词与疑问词wo重读，固定结构与物主代词轻读；降调"
+      }
     },
     {
       "id": "c17",
@@ -338,8 +489,22 @@
           "spoken": "ge-le-gn̩ [ɡəˈleːɡn̩]",
           "type": "assimilation",
           "note": "词尾“-en”受[ɡ]后同化为鼻音成音节[n̩]，尾音短促轻收。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hier",
+          "gelegen"
+        ],
+        "contour": "↘",
+        "note": "地点词与分词重读，助动词与小品词轻读；句末降调收尾"
+      }
     },
     {
       "id": "c18",
@@ -361,7 +526,16 @@
           "type": "assimilation",
           "note": "两个词尾“-en”分别同化为鼻音成音节[n̩]，双词连缀时节奏轻快连续。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Küche",
+          "liegen",
+          "lassen"
+        ],
+        "contour": "↗",
+        "note": "地点名词与动词短语重读，助动词代词与介冠词轻读；疑问升调"
+      }
     },
     {
       "id": "c19",
@@ -374,7 +548,7 @@
         {
           "phrase": "Hör auf",
           "spoken": "hö-rauf [ˈhøːɐ̯‿aʊ̯f]",
-          "type": "linking",
+          "type": "reduction",
           "note": "“Hör”尾音r元音化为[ɐ]，直接滑入“auf”的双元音，连读为“hö-rauf”。"
         },
         {
@@ -383,7 +557,17 @@
           "type": "contraction",
           "note": "“eine”在口语中缩略成“’ne”，轻读为[nə]，重音留在后面的“Idee”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hör",
+          "auf",
+          "suchen",
+          "Idee"
+        ],
+        "contour": "↘",
+        "note": "祈使动词前缀不定式与名词重读，代词与缩略冠词轻读；降调"
+      }
     }
   ]
 }

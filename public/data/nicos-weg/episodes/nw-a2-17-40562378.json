@@ -11,7 +11,15 @@
       "startTime": 6.84,
       "endTime": 7.92,
       "german": "– Ven, Nico.",
-      "chinese": "– 过来，尼科。"
+      "chinese": "– 过来，尼科。",
+      "rhythm": {
+        "stressed": [
+          "Ven",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "祈使动词与呼语人名重读，语气简短命令感强，降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +27,24 @@
       "startTime": 7.96,
       "endTime": 10.4,
       "german": "– Ich spreche hier kein Spanisch.",
-      "chinese": "– 我在这儿不说西班牙语。"
+      "chinese": "– 我在这儿不说西班牙语。",
+      "liaisons": [
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "spreche",
+          "kein",
+          "Spanisch"
+        ],
+        "contour": "↘",
+        "note": "动词、否定冠词与语言名词重读，主语和副词轻读，降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -41,7 +66,17 @@
           "type": "assimilation",
           "note": "词尾 -en 弱读并同化为成音节鼻音，省略中间央元音，收尾轻柔带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "willst",
+          "Komm",
+          "fliegen",
+          "Spanien"
+        ],
+        "contour": "↘",
+        "note": "动词与地名重读推动节奏，人称代词和介词轻读，降调收尾"
+      }
     },
     {
       "id": "c4",
@@ -63,7 +98,17 @@
           "type": "linking",
           "note": "hier 尾音与 in 词首元音减弱喉塞音后自然连读，听感顺滑不断开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "nicht",
+          "bleibe",
+          "Deutschland"
+        ],
+        "contour": "↘",
+        "note": "否定词、主要动词与国家名重读表坚决，介词代词轻读，降调"
+      }
     },
     {
       "id": "c5",
@@ -85,7 +130,16 @@
           "type": "assimilation",
           "note": "词尾 -en 被前面的 /m/ 同化为成音节鼻音，双唇闭合直接发鼻音收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "extra",
+          "München",
+          "gekommen"
+        ],
+        "contour": "↘",
+        "note": "副词、地名与过去分词重读，代词、助动词与介词轻读，降调"
+      }
     },
     {
       "id": "c6",
@@ -106,8 +160,24 @@
           "spoken": "is-taus-ge-falln̩ [ɪst‿ˈaʊ̯sɡəfaln̩]",
           "type": "linking",
           "note": "ist 尾音与 ausgefallen 首元音跨词连读，末尾 -en 弱化成鼻音。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zuerst",
+          "fliegen",
+          "Flug",
+          "ausgefallen"
+        ],
+        "contour": "↘",
+        "note": "时间词、动词、名词与分词重读，连词和冠词轻读，降调收尾"
+      }
     },
     {
       "id": "c7",
@@ -135,7 +205,17 @@
           "type": "elision",
           "note": "nicht 尾音 -t 在擦音前脱落，且 schlafen 尾音弱化为成音节鼻音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bus",
+          "hierherfahren",
+          "nicht",
+          "schlafen"
+        ],
+        "contour": "↘",
+        "note": "名词、复合动词、否定词与动词原形重读，情态动词和介词轻读"
+      }
     },
     {
       "id": "c8",
@@ -157,7 +237,17 @@
           "type": "elision",
           "note": "双音节词尾 -en 在口语中常紧缩为单音节，央元音脱落，轻快利落收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "ziemlich",
+          "müde",
+          "einfach",
+          "gehen"
+        ],
+        "contour": "↘",
+        "note": "程度副词、形容词与动词重读，代词和礼貌词轻读，降调收尾"
+      }
     },
     {
       "id": "c9",
@@ -179,7 +269,17 @@
           "type": "elision",
           "note": "第一人称现在时 hab 省略词尾 -e，已是口语高频缩略形式。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "gerne",
+          "Papa",
+          "telefoniert"
+        ],
+        "contour": "↘",
+        "note": "否定、副词、名词与句末分词重读，助动词与schon轻读"
+      }
     },
     {
       "id": "c10",
@@ -192,10 +292,19 @@
         {
           "phrase": "verstehst es",
           "spoken": "ver-stehs-tes [fɛɐ̯ˈʃteːst‿əs]",
-          "type": "linking",
+          "type": "reduction",
           "note": "动词词尾 -st 与弱读代词 es 跨词连读，es 央元音化并轻读依附。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "glaube",
+          "verstehst",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "主从句动词与句末否定词重读，人称代词轻读压缩，降调收尾"
+      }
     },
     {
       "id": "c11",
@@ -216,8 +325,23 @@
           "spoken": "zu-rück-holn̩ [t͡suˈʁʏkˌhoːln̩]",
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音 /n̩/，舌尖抵齿龈直接由 /l/ 滑向 /n/。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Papa",
+          "gesagt",
+          "zurückholen"
+        ],
+        "contour": "↘",
+        "note": "主语、分词与从句核心动词重读，助动词、代词和连词轻读"
+      }
     },
     {
       "id": "c12",
@@ -239,7 +363,17 @@
           "type": "assimilation",
           "note": "词尾 -en 同化为成音节鼻音，发音时先发浊软腭音 /ɡ/ 再直接鼻腔爆破。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wahrscheinlich",
+          "nächste",
+          "Flug",
+          "Vormittag"
+        ],
+        "contour": "↗",
+        "note": "副词、名词与时间词重读，动词与冠词轻读，未完句尾微扬"
+      }
     },
     {
       "id": "c13",
@@ -247,7 +381,25 @@
       "startTime": 38.44,
       "endTime": 41.96,
       "german": "über Madrid oder Barcelona nach Sevilla. Also?",
-      "chinese": "经马德里或巴塞罗那飞往塞维利亚。怎么样？"
+      "chinese": "经马德里或巴塞罗那飞往塞维利亚。怎么样？",
+      "liaisons": [
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Madrid",
+          "Barcelona",
+          "Sevilla",
+          "Also"
+        ],
+        "contour": "↗",
+        "note": "三个地名依次重读，介词连词轻读；句末Also追问上扬"
+      }
     },
     {
       "id": "c14",
@@ -263,7 +415,15 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音 /n̩/，舌尖不离开上齿龈直接鼻腔出气。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Guten",
+          "Flug"
+        ],
+        "contour": "↘",
+        "note": "祝福词组核心重读冷淡回应，Also略停轻引，句末降调"
+      }
     },
     {
       "id": "c15",
@@ -279,7 +439,17 @@
           "type": "linking",
           "note": "mir 尾音与 ist 首元音减弱喉塞音后顺滑连读，ist 词尾 -t 可轻读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hör",
+          "völlig",
+          "egal",
+          "machst"
+        ],
+        "contour": "↘",
+        "note": "祈使动词、副词、表语与从句动词重读，代词轻读，怒气降调"
+      }
     },
     {
       "id": "c16",
@@ -301,7 +471,16 @@
           "type": "assimilation",
           "note": "词尾 -en 弱读为成音节鼻音 /n̩/，由小舌擦音 /x/ 直接带出鼻音收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Eltern",
+          "machen",
+          "Sorgen"
+        ],
+        "contour": "↘",
+        "note": "主语名词、动词与宾语重读，连词、物主和反身代词轻读"
+      }
     },
     {
       "id": "c17",
@@ -317,7 +496,16 @@
           "type": "linking",
           "note": "动词词尾 -st 与 immer 首元音跨词连读，消除喉塞停顿使节奏紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "immer",
+          "Probleme",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "频率副词、名词与呼语重读指责，代词与小品词nur轻读"
+      }
     },
     {
       "id": "c18",
@@ -339,7 +527,16 @@
           "type": "elision",
           "note": "动词词尾 -en 弱读紧缩为单音节，不刻意分开发两个元音，语调干脆。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bitte",
+          "jetzt",
+          "gehen"
+        ],
+        "contour": "↘",
+        "note": "动词、时间副词与不定式重读，人称代词和zu轻读，冷峻降调"
+      }
     },
     {
       "id": "c19",
@@ -361,7 +558,15 @@
           "type": "assimilation",
           "note": "词尾 -en 同化为成音节鼻音，发音时先发 /ɡ/ 再顺势转入鼻腔共鸣。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "klären",
+          "morgen"
+        ],
+        "contour": "↘",
+        "note": "动词与时间副词重读表最后通牒，人称指示代词轻读，降调"
+      }
     },
     {
       "id": "c20",
@@ -377,7 +582,14 @@
           "type": "linking",
           "note": "前词尾塞擦音 /t͡s/ 与 allem 首元音连读，弱化喉塞音使短语整体紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "prost"
+        ],
+        "contour": "↘",
+        "note": "句末祝酒词核心重读，前面让步短语稍作强调后停顿，降调"
+      }
     }
   ]
 }

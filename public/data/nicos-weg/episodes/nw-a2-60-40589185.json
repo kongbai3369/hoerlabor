@@ -25,7 +25,17 @@
           "type": "assimilation",
           "note": "Abend 口语中 -en 常弱化并与 b 同化为双唇鼻音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "beste",
+          "Abend",
+          "langer",
+          "Zeit"
+        ],
+        "contour": "↘",
+        "note": "最高级定语与时间名词重读，代词冠词介词轻读；降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +51,15 @@
           "type": "elision",
           "note": "日常口语中 finde 词尾 -e 常脱落，与 ich 连读作 fin-dich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "finde",
+          "auch"
+        ],
+        "contour": "↘",
+        "note": "动词与呼应副词重读，指示代词与人称代词轻读；降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -63,7 +81,17 @@
           "type": "linking",
           "note": "noch 尾音 x 与介词 an 首元音连读，跳过喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Erinnerst",
+          "tollen",
+          "Partys",
+          "damals"
+        ],
+        "contour": "↗",
+        "note": "句首动词与名词词组重读，代词介词冠词轻读；问句末上扬"
+      }
     },
     {
       "id": "c4",
@@ -71,7 +99,14 @@
       "startTime": 17.16,
       "endTime": 18.08,
       "german": "– Oh ja.",
-      "chinese": "– 哦，当然记得。"
+      "chinese": "– 哦，当然记得。",
+      "rhythm": {
+        "stressed": [
+          "ja"
+        ],
+        "contour": "↘",
+        "note": "感叹衬词轻带而过，核心肯定词饱满重读；句末平稳降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -87,7 +122,16 @@
           "type": "assimilation",
           "note": "haben 同化为成音节鼻音，再顺滑连读后面的 einiges。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nachbarn",
+          "einiges",
+          "mitgemacht"
+        ],
+        "contour": "↘",
+        "note": "主语名词、代词宾语与分词重读，助动词轻读；句末降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -103,7 +147,17 @@
           "type": "linking",
           "note": "selten 词尾弱化为成音节鼻音后，直接滑向元音 über。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Glück",
+          "selten",
+          "Musik",
+          "aufgeregt"
+        ],
+        "contour": "↘",
+        "note": "核心名词、频率副词与分词重读，介词代词轻读；降调收尾"
+      }
     },
     {
       "id": "c7",
@@ -125,7 +179,16 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音 tn̩，不必刻意发出 e 音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Partys",
+          "Pudelclub",
+          "tollsten"
+        ],
+        "contour": "↘",
+        "note": "核心名词、地名与句尾最高级重读，冠词系动词轻读；降调"
+      }
     },
     {
       "id": "c8",
@@ -147,7 +210,17 @@
           "type": "assimilation",
           "note": "快语速中 Hause 词首 h 常弱化，与 nach 尾音顺滑连缀。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nie",
+          "Sonnenaufgang",
+          "Hause",
+          "gegangen"
+        ],
+        "contour": "↘",
+        "note": "否定副词、复合名词与动宾重读，介词助动词轻读；降调收尾"
+      }
     },
     {
       "id": "c9",
@@ -175,7 +248,17 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音 tn̩，收尾轻快干脆。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Feier",
+          "nie",
+          "alleine",
+          "gegangen"
+        ],
+        "contour": "↘",
+        "note": "名词、否定副词与状态副词重读，不定代词介词轻读；降调"
+      }
     },
     {
       "id": "c10",
@@ -190,8 +273,24 @@
           "spoken": "wa-rimmer [vaːɐ̯‿ˈɪmɐ]",
           "type": "linking",
           "note": "war 词尾弱化 r 与 immer 首元音连读，避免生硬停顿。"
+        },
+        {
+          "phrase": "vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "vielleicht",
+          "nicht",
+          "immer",
+          "brav"
+        ],
+        "contour": "↘",
+        "note": "副词否定词与表语形容词重读，人称代词轻读；陈述降调收尾"
+      }
     },
     {
       "id": "c11",
@@ -207,7 +306,16 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化脱落，变为成音节鼻音 tn̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "vermisse",
+          "alten",
+          "Zeiten"
+        ],
+        "contour": "↘",
+        "note": "动词与定语名词词组重读，代词与定冠词轻读压缩；降调收尾"
+      }
     },
     {
       "id": "c12",
@@ -229,7 +337,16 @@
           "type": "linking",
           "note": "manches 尾音 s 与 auch 首元音连读，听感如连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "manches",
+          "vermisse",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "对比词、动词与否定词重读，代词与连词轻读带过；降调收尾"
+      }
     },
     {
       "id": "c13",
@@ -245,7 +362,15 @@
           "type": "contraction",
           "note": "高频疑问连读，meinst 与 du 融合成 mein-stu 或 meins-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "meinst"
+        ],
+        "contour": "↘",
+        "note": "疑问词与动词紧凑重读，句末人称代词轻读弱化；问句降调"
+      }
     },
     {
       "id": "c14",
@@ -253,7 +378,14 @@
       "startTime": 45.4,
       "endTime": 46.92,
       "german": "– Na ja, ich bin doch glücklich.",
-      "chinese": "– 哎呀，我现在过得挺幸福的呀。"
+      "chinese": "– 哎呀，我现在过得挺幸福的呀。",
+      "rhythm": {
+        "stressed": [
+          "glücklich"
+        ],
+        "contour": "↘",
+        "note": "句首过渡词与小品词轻读，核心形容词重读收束；句末降调"
+      }
     },
     {
       "id": "c15",
@@ -275,7 +407,16 @@
           "type": "linking",
           "note": "etwas 尾音 s 与 anderes 首元音连读，长句节奏更顺。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wieso",
+          "anderes",
+          "vermissen"
+        ],
+        "contour": "↘",
+        "note": "疑问副词、修饰词与动词重读，情态代词连词轻读；问句降调"
+      }
     },
     {
       "id": "c16",
@@ -291,7 +432,16 @@
           "type": "linking",
           "note": "元音相邻弱化喉塞音，从 du 顺滑过渡到 etwas。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nur",
+          "glücklich",
+          "vermissen"
+        ],
+        "contour": "↘",
+        "note": "限制副词、形容词与核心动词重读，功能词轻读；降调收尾"
+      }
     },
     {
       "id": "c17",
@@ -306,8 +456,23 @@
           "spoken": "fo-nuns [fɔn‿ʊns]",
           "type": "linking",
           "note": "介词 von 尾音 n 与代词 uns 首元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "immer",
+          "Klügere",
+          "beiden"
+        ],
+        "contour": "↘",
+        "note": "时间副词与核心评价词重读，介词代词与冠词轻读；降调收尾"
+      }
     },
     {
       "id": "c18",
@@ -315,7 +480,14 @@
       "startTime": 57.16,
       "endTime": 58.52,
       "german": "– Blödsinn.",
-      "chinese": "– 胡说。"
+      "chinese": "– 胡说。",
+      "rhythm": {
+        "stressed": [
+          "Blödsinn"
+        ],
+        "contour": "↘",
+        "note": "单个名词首音节干脆重读，第二音节轻落收束；句末降调"
+      }
     },
     {
       "id": "c19",
@@ -331,7 +503,15 @@
           "type": "elision",
           "note": "快语速下 deinen 词尾常弱化合并，读感接近单音节 dein。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "mag",
+          "Laden"
+        ],
+        "contour": "↘",
+        "note": "动词与句末名词清晰重读，人称物主代词轻读；陈述降调收尾"
+      }
     },
     {
       "id": "c20",
@@ -347,7 +527,14 @@
           "type": "linking",
           "note": "ich 尾音与 auch 首元音直接连读，是日常高频短句连音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "auch"
+        ],
+        "contour": "↘",
+        "note": "句首代词轻读带过，句末副词清晰重读表达附和；降调收尾"
+      }
     },
     {
       "id": "c21",
@@ -363,7 +550,15 @@
           "type": "contraction",
           "note": "mach es 缩略融合为单音节 mach’s，道别时轻快干脆。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mach",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "动词与形容词紧凑重读，缩写代词轻读粘连；告别语降调收尾"
+      }
     }
   ]
 }

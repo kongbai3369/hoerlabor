@@ -19,7 +19,17 @@
           "type": "contraction",
           "note": "aus dem 的日常口语缩略融合，介词与定冠词连成单音节 ausm。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Inge",
+          "Urlaub",
+          "zurück"
+        ],
+        "contour": "↘",
+        "note": "称呼与核心实词重读，系动词及ausm连读轻读；句末降调"
+      }
     },
     {
       "id": "c2",
@@ -40,8 +50,23 @@
           "spoken": "gips [ɡɪps]",
           "type": "contraction",
           "note": "gibt es 的口语缩略，快速连读中 t 常弱化脱落，听感接近 gips。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "Neues",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "答语与核心实词重读，疑问句中功能词轻读快带；句末降调"
+      }
     },
     {
       "id": "c3",
@@ -57,7 +82,17 @@
           "type": "linking",
           "note": "eine 词尾 -e 与元音开头的 Ausbildung 连读，口语常缩为 ’ne Ausbildung。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "Yara",
+          "Fahrradladen",
+          "Ausbildung"
+        ],
+        "contour": "↘",
+        "note": "专名、地点与宾语名词重读，助动词与介词轻读；句末降调"
+      }
     },
     {
       "id": "c4",
@@ -73,7 +108,15 @@
           "type": "linking",
           "note": "das 尾音 s 直接连读 ist，且 ist 词尾 t 在口语中常弱读脱落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wirklich",
+          "toll"
+        ],
+        "contour": "↘",
+        "note": "感叹焦点词重读，小品词ja与系动词轻读弱化；句末降调"
+      }
     },
     {
       "id": "c5",
@@ -95,7 +138,17 @@
           "type": "contraction",
           "note": "动词第二人称词尾 -st 与倒装代词 du 融合，听感近似 weiß-tu。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "harte",
+          "Zeit",
+          "weißt",
+          "hoffentlich"
+        ],
+        "contour": "↘",
+        "note": "形容词、名词与核心动词副词重读，代词冠词轻读；句末降调"
+      }
     },
     {
       "id": "c6",
@@ -103,7 +156,14 @@
       "startTime": 27.28,
       "endTime": 28.36,
       "german": "– Wieso?",
-      "chinese": "– 为什么呀？"
+      "chinese": "– 为什么呀？",
+      "rhythm": {
+        "stressed": [
+          "Wieso"
+        ],
+        "contour": "↘",
+        "note": "单字特殊疑问词直接重读，语气干脆利落；句末降调收尾"
+      }
     },
     {
       "id": "c7",
@@ -125,7 +185,17 @@
           "type": "elision",
           "note": "固定搭配中 und 词尾 d 常脱落，并与前词尾音连读为 Ta-gun-Nacht。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Chefin",
+          "Tag",
+          "Nacht",
+          "arbeiten"
+        ],
+        "contour": "↘",
+        "note": "核心名词与实义动词重读，冠词助动词及und轻读；句末降调"
+      }
     },
     {
       "id": "c8",
@@ -133,7 +203,15 @@
       "startTime": 32.36,
       "endTime": 34.04,
       "german": "– Bei uns wäre das anders gewesen.",
-      "chinese": "– 要是在我们这儿干，那可就不一样了。"
+      "chinese": "– 要是在我们这儿干，那可就不一样了。",
+      "rhythm": {
+        "stressed": [
+          "anders",
+          "gewesen"
+        ],
+        "contour": "↘",
+        "note": "副词anders主重读，介词代词与虚拟助动词轻读；句末降调"
+      }
     },
     {
       "id": "c9",
@@ -149,7 +227,16 @@
           "type": "linking",
           "note": "动词变位词尾 st 与介词 im 首元音连读，衔接紧凑流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Restaurant",
+          "Zeit",
+          "Lebens"
+        ],
+        "contour": "↘",
+        "note": "地点与核心名词重读，情态助动词及介词冠词轻读；句末降调"
+      }
     },
     {
       "id": "c10",
@@ -164,8 +251,23 @@
           "spoken": "nich-sein-re-dn̩ [nɪçts‿ˈaɪ̯nʁeːdn̩]",
           "type": "elision",
           "note": "口语中 nichts 词尾 t 常弱化略过，近 nichs 并直接连读 einreden。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lass",
+          "nichts",
+          "einreden"
+        ],
+        "contour": "↘",
+        "note": "祈使动词、否定词与可分动词重读，代词dir轻读；句末降调"
+      }
     },
     {
       "id": "c11",
@@ -181,7 +283,16 @@
           "type": "linking",
           "note": "词尾 t 连向介词 im 首元音，消除中间停顿，念作 zu-min-des-tim。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "stimmt",
+          "Zumindest",
+          "Winter"
+        ],
+        "contour": "↘",
+        "note": "实义动词与时间限制词重读，代词冠词与介词轻读；句末降调"
+      }
     },
     {
       "id": "c12",
@@ -197,7 +308,17 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化吞掉 e 形成鼻音 [n̩]，顺滑接续后面的 Gäste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sommer",
+          "Gäste",
+          "draußen",
+          "Betrieb"
+        ],
+        "contour": "↘",
+        "note": "季节、人物与场所名词副词重读，介词冠词轻读；句末降调"
+      }
     },
     {
       "id": "c13",
@@ -213,7 +334,16 @@
           "type": "linking",
           "note": "连续三个短词无缝连读，t 连 es、s 连 im，一气呵成。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Winter",
+          "Fahrradladen",
+          "ruhiger"
+        ],
+        "contour": "↗",
+        "note": "时间、地点与比较级重读，小品词ja与介词轻读；未完微升"
+      }
     },
     {
       "id": "c14",
@@ -229,7 +359,17 @@
           "type": "elision",
           "note": "辅音 n 前 fast 词尾 t 常脱落弱读，口语轻读作 fas。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wetters",
+          "fährt",
+          "niemand",
+          "Fahrrad"
+        ],
+        "contour": "↘",
+        "note": "名词、动词与否定词重读，小品词ja与介词冠词轻读；句末降调"
+      }
     },
     {
       "id": "c15",
@@ -237,7 +377,14 @@
       "startTime": 49.76,
       "endTime": 50.96,
       "german": "– Du wirst dich wundern!",
-      "chinese": "– 那你可要大吃一惊了！"
+      "chinese": "– 那你可要大吃一惊了！",
+      "rhythm": {
+        "stressed": [
+          "wundern"
+        ],
+        "contour": "↘",
+        "note": "句尾实义动词重读突出，人称反身代词与助动词轻读；句末降调"
+      }
     },
     {
       "id": "c16",
@@ -259,7 +406,17 @@
           "type": "assimilation",
           "note": "口语快读时介词 mit 与冠词 dem 常同化缩略为 mit-m̩ 或 mim。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "fahren",
+          "Schnee",
+          "Eis",
+          "Fahrrad"
+        ],
+        "contour": "↘",
+        "note": "动词与天气交通名词重读，代词介词与连词轻读；句末降调"
+      }
     },
     {
       "id": "c17",
@@ -280,8 +437,24 @@
           "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
           "type": "assimilation",
           "note": "词尾 -en 吞音并受双唇音 b 影响同化为鼻音 m̩，快读近 ham。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "leid",
+          "Nico",
+          "nie",
+          "Freizeit"
+        ],
+        "contour": "↘",
+        "note": "核心情感词、否定副词与名词重读，代词助动词轻读；句末降调"
+      }
     },
     {
       "id": "c18",
@@ -297,7 +470,17 @@
           "type": "linking",
           "note": "gibt 与 es、im 连续跨词连音，口语快读常缩成 gip-sim。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sommer",
+          "Hitze",
+          "Mittag",
+          "Siesta"
+        ],
+        "contour": "↘",
+        "note": "时间与核心名词重读，存在句虚词及介词冠词轻读；句末降调"
+      }
     },
     {
       "id": "c19",
@@ -305,7 +488,23 @@
       "startTime": 60.92,
       "endTime": 63.64,
       "german": "– Hahaha. In Spanien vielleicht.",
-      "chinese": "– 哈哈哈，也就西班牙才这样吧。"
+      "chinese": "– 哈哈哈，也就西班牙才这样吧。",
+      "liaisons": [
+        {
+          "phrase": "vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Spanien",
+          "vielleicht"
+        ],
+        "contour": "↘",
+        "note": "国名与语气副词重读，介词In轻读并与后词连读；句末降调"
+      }
     },
     {
       "id": "c20",
@@ -321,7 +520,15 @@
           "type": "assimilation",
           "note": "词尾 -en 吞掉弱读 e，直接在双唇音后形成鼻音成音节 [n̩]。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gewohnheiten",
+          "ändern"
+        ],
+        "contour": "↘",
+        "note": "宾语名词与实义动词重读，代词及双助动词轻读；句末降调"
+      }
     },
     {
       "id": "c21",
@@ -337,7 +544,16 @@
           "type": "elision",
           "note": "原句即体现第一人称动词词尾 -e 脱落（finde → find），短促自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "find",
+          "Siesta",
+          "super"
+        ],
+        "contour": "↘",
+        "note": "动词、名词与评价词重读，话语标记与代词轻读；句末降调"
+      }
     },
     {
       "id": "c22",
@@ -352,8 +568,23 @@
           "spoken": "wie-rei-ne [viːɐ̯‿aɪ̯nə]",
           "type": "linking",
           "note": "词尾弱化 r 直接连读 eine 首元音，口语中常进一步弱成 wir ’ne。"
+        },
+        {
+          "phrase": "vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "vielleicht",
+          "machen",
+          "Siesta"
+        ],
+        "contour": "↘",
+        "note": "副词、动词与核心名词重读，代词wir与冠词轻读；句末降调"
+      }
     },
     {
       "id": "c23",
@@ -374,8 +605,24 @@
           "spoken": "ar-bei-tn̩ [ˈaʁbaɪ̯tn̩]",
           "type": "assimilation",
           "note": "词尾 -en 吞掉弱读 e，鼻音 n 直接在 t 后成音节。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "Fahrradladen",
+          "besuchen",
+          "arbeiten"
+        ],
+        "contour": "↘",
+        "note": "专名、地点与核心动词重读，连词代词及情态词轻读；句末降调"
+      }
     },
     {
       "id": "c24",
@@ -397,7 +644,17 @@
           "type": "linking",
           "note": "los 尾音 s 与 ist 连读，且 ist 词尾 t 在口语中常弱读脱落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "nicht",
+          "heute",
+          "los"
+        ],
+        "contour": "↘",
+        "note": "认知动词、否定词与时间副词重读，介词代词轻读；句末降调"
+      }
     },
     {
       "id": "c25",
@@ -413,7 +670,15 @@
           "type": "linking",
           "note": "viel 词尾 l 直接滑向 Arbeit 首元音，避免生硬切音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "viel",
+          "Arbeit"
+        ],
+        "contour": "↘",
+        "note": "数量词与核心名词重读，程度副词zu轻读弱化；句末降调收尾"
+      }
     }
   ]
 }

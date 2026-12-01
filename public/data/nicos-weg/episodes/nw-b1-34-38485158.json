@@ -11,7 +11,24 @@
       "startTime": 6.8,
       "endTime": 9.68,
       "german": "– Und ich könnte nach der Ausbildung wirklich bei dir arbeiten?",
-      "chinese": "– 那我完成职业培训后，真的能在你这儿工作吗？"
+      "chinese": "– 那我完成职业培训后，真的能在你这儿工作吗？",
+      "liaisons": [
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ausbildung",
+          "wirklich",
+          "arbeiten"
+        ],
+        "contour": "↗",
+        "note": "名词副词与实义动词重读，连词介词与代词轻读；确认升调"
+      }
     },
     {
       "id": "c2",
@@ -33,7 +50,16 @@
           "type": "assimilation",
           "note": "“und”词尾“-d”与“du”词首“d-”同化合并，不作两次爆破，连读成“un-du”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Angebot",
+          "wollen",
+          "arbeiten"
+        ],
+        "contour": "↘",
+        "note": "名词与核心不定式重读，代词情态动词与nur轻读；句末降调"
+      }
     },
     {
       "id": "c3",
@@ -55,7 +81,17 @@
           "type": "contraction",
           "note": "“geht es”口语常缩略成单音节“geht's”，结尾读作清塞擦音[ts]。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Okay",
+          "will",
+          "wie",
+          "weiter"
+        ],
+        "contour": "↘",
+        "note": "意愿动词疑问词与weiter重读，代词及引词轻读；降调"
+      }
     },
     {
       "id": "c4",
@@ -71,7 +107,17 @@
           "type": "assimilation",
           "note": "词尾“-en”受[s]后弱读成鼻音成音节[n̩]，听感短促，不必把“e”读得饱满。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zuerst",
+          "spanischen",
+          "Zeugnisse",
+          "übersetzen"
+        ],
+        "contour": "↘",
+        "note": "序数副词定语名词与不定式重读，情态动词与代词轻读；降调"
+      }
     },
     {
       "id": "c5",
@@ -87,7 +133,15 @@
           "type": "linking",
           "note": "“Platz”结尾塞擦音[ts]直接滑入“an”的元音[a]，连读为“plat-zan”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Platz",
+          "Berufsschule"
+        ],
+        "contour": "↗",
+        "note": "地点与目标名词重读，连词介词冠词及助动词轻读；未完升调"
+      }
     },
     {
       "id": "c6",
@@ -109,7 +163,15 @@
           "type": "assimilation",
           "note": "词尾“-en”弱读为鼻音成音节[n̩]，与前面的[n]顺滑延长收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ausbildung",
+          "beginnen"
+        ],
+        "contour": "↘",
+        "note": "核心名词与实义动词重读，情态动词代词与介冠词轻读；降调"
+      }
     },
     {
       "id": "c7",
@@ -117,7 +179,24 @@
       "startTime": 26.52,
       "endTime": 28.52,
       "german": "– Und ich kann die Ausbildung wirklich bei dir machen?",
-      "chinese": "– 而且我真的可以在你这儿接受职业培训吗？"
+      "chinese": "– 而且我真的可以在你这儿接受职业培训吗？",
+      "liaisons": [
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ausbildung",
+          "wirklich",
+          "machen"
+        ],
+        "contour": "↗",
+        "note": "名词副词与动词重读，连词情态动词与介词轻读；疑问升调"
+      }
     },
     {
       "id": "c8",
@@ -139,7 +218,16 @@
           "type": "assimilation",
           "note": "“-den”在快语速中同化弱读成[dn̩]，省去中间元音“e”，收音紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fahrradladen",
+          "Meisterbetrieb",
+          "ausbilden"
+        ],
+        "contour": "↘",
+        "note": "复合名词与实义动词重读，系词冠词与auch轻读；句末降调"
+      }
     },
     {
       "id": "c9",
@@ -147,7 +235,17 @@
       "startTime": 34.24,
       "endTime": 36.72,
       "german": "– Und ich wäre nach drei Jahren mit der Ausbildung fertig?",
-      "chinese": "– 那我三年后就能完成培训了吗？"
+      "chinese": "– 那我三年后就能完成培训了吗？",
+      "rhythm": {
+        "stressed": [
+          "drei",
+          "Jahren",
+          "Ausbildung",
+          "fertig"
+        ],
+        "contour": "↗",
+        "note": "数词名词与形容词fertig重读，系词介冠词轻读；疑问升调"
+      }
     },
     {
       "id": "c10",
@@ -163,7 +261,16 @@
           "type": "linking",
           "note": "“und”尾音清化为[t]并与后词“ich”连读，听感类似“un-tich”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Genau",
+          "top",
+          "Mitarbeiter"
+        ],
+        "contour": "↘",
+        "note": "确认词与核心名词短语重读，连词代词助动词与冠词轻读；降调"
+      }
     },
     {
       "id": "c11",
@@ -185,7 +292,16 @@
           "type": "assimilation",
           "note": "“-ten”同化为清塞音[t]加鼻音成音节[n̩]，避免重读词尾“en”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Übersetzung",
+          "Zeugnisse",
+          "beachten"
+        ],
+        "contour": "↗",
+        "note": "核心名词与实义动词重读，介冠词及irgendwas轻读；升调"
+      }
     },
     {
       "id": "c12",
@@ -193,7 +309,14 @@
       "startTime": 44.72,
       "endTime": 46.08,
       "german": "Ich meine:",
-      "chinese": "我的意思是："
+      "chinese": "我的意思是：",
+      "rhythm": {
+        "stressed": [
+          "meine"
+        ],
+        "contour": "↗",
+        "note": "动词meine轻重读衔接，人称代词Ich弱化；冒号停顿微升调"
+      }
     },
     {
       "id": "c13",
@@ -209,7 +332,17 @@
           "type": "linking",
           "note": "“anders”尾音[s]与“als”首元音连读，跳过喉塞音读作“an-der-sals”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "deutschen",
+          "Schulabschlüsse",
+          "anders",
+          "Spanien"
+        ],
+        "contour": "↗",
+        "note": "对比名词定语与anders重读，系词冠词与介词轻读；升调"
+      }
     },
     {
       "id": "c14",
@@ -217,7 +350,14 @@
       "startTime": 51.28,
       "endTime": 53.2,
       "german": "– Etwas anders schon.",
-      "chinese": "– 确实有点不一样。"
+      "chinese": "– 确实有点不一样。",
+      "rhythm": {
+        "stressed": [
+          "anders"
+        ],
+        "contour": "↘",
+        "note": "副词anders重读突出，修饰语及schon轻读；句末降调"
+      }
     },
     {
       "id": "c15",
@@ -233,7 +373,16 @@
           "type": "elision",
           "note": "“und”在辅音“d”前词尾“-d”常脱落或与后词合并，轻读为“un das”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hauptschulabschluss",
+          "Realschulabschluss",
+          "Abitur"
+        ],
+        "contour": "↘",
+        "note": "三项学历名词依次重读，es gibt与定冠词轻读；降调"
+      }
     },
     {
       "id": "c16",
@@ -255,7 +404,15 @@
           "type": "assimilation",
           "note": "“auf dem”在自然口语中常同化缩并，听感接近“auf-m̩”，介词与冠词连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gymnasium",
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "学校名词与动词重读，代词情态动词与介冠词轻读；句末降调"
+      }
     },
     {
       "id": "c17",
@@ -263,7 +420,24 @@
       "startTime": 59.56,
       "endTime": 62.6,
       "german": "– Aber ich könnte mit meinem spanischen Abschluss hier studieren?",
-      "chinese": "– 不过我凭西班牙的毕业证书也能在这里上大学吗？"
+      "chinese": "– 不过我凭西班牙的毕业证书也能在这里上大学吗？",
+      "liaisons": [
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "spanischen",
+          "Abschluss",
+          "studieren"
+        ],
+        "contour": "↗",
+        "note": "定语名词与动词重读，连词情态动词与介词轻读；确认升调"
+      }
     },
     {
       "id": "c18",
@@ -279,7 +453,14 @@
           "type": "linking",
           "note": "“das”尾音[s]直接连向“ist”，省去元音前喉塞音，常听作“da-sist”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Problem"
+        ],
+        "contour": "↘",
+        "note": "核心名词Problem重读，主系词与否定冠词kein轻读；降调"
+      }
     },
     {
       "id": "c19",
@@ -295,7 +476,16 @@
           "type": "assimilation",
           "note": "“noch”与轻读的“mal”连缀成紧凑短语，中间不停顿，重音落在“noch”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "frag",
+          "lieber",
+          "nach"
+        ],
+        "contour": "↘",
+        "note": "祈使动词副词与可分前缀重读，小品词mal轻读；句末降调"
+      }
     },
     {
       "id": "c20",
@@ -303,7 +493,17 @@
       "startTime": 66.96,
       "endTime": 71.68,
       "german": "– Okay. Ich erkundige mich, ob das mit meinem spanischen Abschluss funktioniert.",
-      "chinese": "– 好的，我去打听一下凭我的西班牙毕业证书行不行。"
+      "chinese": "– 好的，我去打听一下凭我的西班牙毕业证书行不行。",
+      "rhythm": {
+        "stressed": [
+          "erkundige",
+          "spanischen",
+          "Abschluss",
+          "funktioniert"
+        ],
+        "contour": "↘",
+        "note": "主从句实义动词与核心名词重读，反身代词与连介词轻读；降调"
+      }
     },
     {
       "id": "c21",
@@ -325,7 +525,17 @@
           "type": "linking",
           "note": "“Nachweis”尾音[s]与介词“über”首元音直接连读，形成“Nach-wei-sü-ber”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "steht",
+          "Nachweis",
+          "Deutschkenntnisse",
+          "brauche"
+        ],
+        "contour": "↘",
+        "note": "核心动词与复合名词重读，连词冠词代词与noch轻读；降调"
+      }
     },
     {
       "id": "c22",
@@ -341,7 +551,15 @@
           "type": "assimilation",
           "note": "词尾“-en”在[x]后弱化为鼻音成音节[n̩]，听起来像“ma-chn̩”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "B1-Prüfung",
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "复合名词与实义动词重读，代词情态动词与定冠词轻读；降调"
+      }
     },
     {
       "id": "c23",
@@ -369,7 +587,16 @@
           "type": "contraction",
           "note": "不定冠词“eine”在口语中缩略为“’ne”，只保留鼻音和弱读央元音[nə]。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fall",
+          "Menge",
+          "lernen"
+        ],
+        "contour": "↗",
+        "note": "核心名词与不定式重读，副词助动词与冠词轻读；未完微升调"
+      }
     },
     {
       "id": "c24",
@@ -385,7 +612,15 @@
           "type": "contraction",
           "note": "“Glaubst du”在口语提问中常融合为“glaubste”，省去“du”的强爆破。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Glaubst",
+          "schaffen"
+        ],
+        "contour": "↗",
+        "note": "问句核心动词与不定式重读，代词与情态动词轻读；疑问升调"
+      }
     },
     {
       "id": "c25",
@@ -401,7 +636,14 @@
           "type": "assimilation",
           "note": "“auf”尾音连向“jeden”，“jeden”弱读成成音节鼻音[dn̩]，三词如同一词。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fall"
+        ],
+        "contour": "↘",
+        "note": "核心名词Fall重读肯定，介词与修饰词快速连读；句末降调"
+      }
     },
     {
       "id": "c26",
@@ -417,7 +659,14 @@
           "type": "linking",
           "note": "“stolz”结尾[ts]与介词“auf”元音连读，中间无喉塞顿挫，读作“stol-zauf”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "stolz"
+        ],
+        "contour": "↘",
+        "note": "核心形容词stolz重读，系词介词与人称代词轻读；句末降调"
+      }
     }
   ]
 }

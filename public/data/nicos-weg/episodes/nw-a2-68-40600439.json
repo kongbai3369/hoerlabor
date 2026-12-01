@@ -11,7 +11,14 @@
       "startTime": 14.56,
       "endTime": 15.92,
       "german": "– Für das Fahrrad.",
-      "chinese": "– 这是买自行车的钱。"
+      "chinese": "– 这是买自行车的钱。",
+      "rhythm": {
+        "stressed": [
+          "Fahrrad"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读，介词与定冠词轻读压缩，句末降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +34,15 @@
           "type": "elision",
           "note": "hast 词尾 -t 在 deinen 的 /d/ 前常弱化，deinen 也常轻读略缩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lohn",
+          "bekommen"
+        ],
+        "contour": "↘",
+        "note": "宾语名词与过去分词重读，代词和助动词轻读；句末降调"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +58,16 @@
           "type": "linking",
           "note": "und 尾音清化为 /t/ 直接连向 ein 首元音，口语中轻快带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sehr",
+          "gutes",
+          "Praktikumszeugnis"
+        ],
+        "contour": "↘",
+        "note": "副词、形容词与长复合名词重读，冠词与连词轻读降调"
+      }
     },
     {
       "id": "c4",
@@ -51,7 +75,15 @@
       "startTime": 21.32,
       "endTime": 23.28,
       "german": "– Wow. Glückwunsch!",
-      "chinese": "– 哇，恭喜你！"
+      "chinese": "– 哇，恭喜你！",
+      "rhythm": {
+        "stressed": [
+          "Wow",
+          "Glückwunsch"
+        ],
+        "contour": "↘",
+        "note": "感叹词与祝贺名词双核重读，情绪饱满后干脆降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -59,7 +91,15 @@
       "startTime": 23.64,
       "endTime": 25.08,
       "german": "Gut gemacht!",
-      "chinese": "干得漂亮！"
+      "chinese": "干得漂亮！",
+      "rhythm": {
+        "stressed": [
+          "Gut",
+          "gemacht"
+        ],
+        "contour": "↘",
+        "note": "赞赏副词与分词紧实重读，节奏明快有力，句末降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -67,7 +107,14 @@
       "startTime": 25.4,
       "endTime": 26.8,
       "german": "– Danke.",
-      "chinese": "– 谢谢。"
+      "chinese": "– 谢谢。",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "礼貌致谢词重读首音节，语调自然下沉，简短收尾"
+      }
     },
     {
       "id": "c7",
@@ -83,7 +130,17 @@
           "type": "elision",
           "note": "口语中 habe 常省去尾音 -e 缩读为 hab，与 mir 快速衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "überlegt",
+          "weiter",
+          "Film",
+          "arbeiten"
+        ],
+        "contour": "↘",
+        "note": "核心动词、副词与名词重读，代词、助动词与介冠词轻读"
+      }
     },
     {
       "id": "c8",
@@ -91,7 +148,14 @@
       "startTime": 32.68,
       "endTime": 33.36,
       "german": "– Okay.",
-      "chinese": "– 好的。"
+      "chinese": "– 好的。",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↘",
+        "note": "回应词重读第二音节，语气平稳接受，句末微降收尾"
+      }
     },
     {
       "id": "c9",
@@ -99,7 +163,15 @@
       "startTime": 33.84,
       "endTime": 35.04,
       "german": "– Ich könnte Schauspieler werden.",
-      "chinese": "– 我可以去当一名演员。"
+      "chinese": "– 我可以去当一名演员。",
+      "rhythm": {
+        "stressed": [
+          "Schauspieler",
+          "werden"
+        ],
+        "contour": "↘",
+        "note": "职业名词与表语动词重读，代词与情态动词轻读；降调"
+      }
     },
     {
       "id": "c10",
@@ -115,7 +187,17 @@
           "type": "linking",
           "note": "hier 尾音 r 弱化后与介词 in 的首元音连读，衔接平滑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "ziemlich",
+          "gute",
+          "Schauspielschulen",
+          "Deutschland"
+        ],
+        "contour": "↘",
+        "note": "修饰语与核心名词重读，形式主语及介词轻读压缩；降调"
+      }
     },
     {
       "id": "c11",
@@ -131,7 +213,14 @@
           "type": "assimilation",
           "note": "stopp 尾音 /p/ 与 mal 的鼻音 /m/ 同为双唇音，不完全爆破直接顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Stopp"
+        ],
+        "contour": "↘",
+        "note": "祈使词干脆重读，小品词mal轻读附着，句末降调收尾"
+      }
     },
     {
       "id": "c12",
@@ -146,8 +235,22 @@
           "spoken": "has-tu / has-te [ˈhast‿duː]",
           "type": "contraction",
           "note": "hast du 是高频融合组合，词尾 /t/ 与 /d/ 合并读作紧凑的 has-tu。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gut",
+          "überlegt"
+        ],
+        "contour": "↗",
+        "note": "副词与过去分词重读，助动词与代词轻读；一般疑问上扬"
+      }
     },
     {
       "id": "c13",
@@ -155,7 +258,14 @@
       "startTime": 45.2,
       "endTime": 46.96,
       "german": "– Na ja, es …",
-      "chinese": "– 嗯，其实……"
+      "chinese": "– 嗯，其实……",
+      "rhythm": {
+        "stressed": [
+          "ja"
+        ],
+        "contour": "↗",
+        "note": "犹豫过渡语调拖长微扬，显示话未说完的思考停顿"
+      }
     },
     {
       "id": "c14",
@@ -171,7 +281,15 @@
           "type": "assimilation",
           "note": "macht 词尾 /t/ 在鼻音 /m/ 前常弱化不送气，与轻读的 mir 快速连缀。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "macht",
+          "Spaß"
+        ],
+        "contour": "↘",
+        "note": "动词与核心名词重读，人称代词es与mir轻读；降调"
+      }
     },
     {
       "id": "c15",
@@ -187,7 +305,15 @@
           "type": "elision",
           "note": "habe 词尾 -e 弱读脱落并与 einen 连读，einen 口语常轻读缩略。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Freund",
+          "Schauspieler"
+        ],
+        "contour": "↘",
+        "note": "核心名词与表语名词重读，冠词、关系代词与系动词轻读"
+      }
     },
     {
       "id": "c16",
@@ -203,7 +329,16 @@
           "type": "linking",
           "note": "er 尾音弱化后直接连向 ist，句首代词与系动词合为一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sogar",
+          "ziemlich",
+          "berühmt"
+        ],
+        "contour": "↗",
+        "note": "副词与表语形容词重读，主系动词轻读；未完句语调微扬"
+      }
     },
     {
       "id": "c17",
@@ -225,7 +360,16 @@
           "type": "elision",
           "note": "口语中 mal 后接 einen 时，einen 常弱读成轻短的 -nen。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Rolle",
+          "Filmpreis",
+          "gewonnen"
+        ],
+        "contour": "↘",
+        "note": "名词与分词重读，介冠词、助动词与小品词mal轻读降调"
+      }
     },
     {
       "id": "c18",
@@ -233,7 +377,15 @@
       "startTime": 56.04,
       "endTime": 57.32,
       "german": "– Wow, echt?",
-      "chinese": "– 哇，真的吗？"
+      "chinese": "– 哇，真的吗？",
+      "rhythm": {
+        "stressed": [
+          "Wow",
+          "echt"
+        ],
+        "contour": "↗",
+        "note": "感叹词与疑问形容词重读，表达惊奇求证，句末明显上扬"
+      }
     },
     {
       "id": "c19",
@@ -255,7 +407,17 @@
           "type": "linking",
           "note": "hat 词尾 /t/ 与轻读代词 er 连成一音，节奏十分紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "Jahr",
+          "keine",
+          "Aufträge"
+        ],
+        "contour": "↘",
+        "note": "核心名词与否定词重读，介冠词、助动词与代词轻读降调"
+      }
     },
     {
       "id": "c20",
@@ -263,7 +425,14 @@
       "startTime": 62.68,
       "endTime": 63.8,
       "german": "– Was?",
-      "chinese": "– 什么？"
+      "chinese": "– 什么？",
+      "rhythm": {
+        "stressed": [
+          "Was"
+        ],
+        "contour": "↗",
+        "note": "单字惊愕反问词重读并快速上扬，传达出强烈的意外感"
+      }
     },
     {
       "id": "c21",
@@ -271,7 +440,17 @@
       "startTime": 63.84,
       "endTime": 65.96,
       "german": "– Die meisten Schauspieler verdienen so wenig Geld,",
-      "chinese": "– 大多数演员赚得很少，"
+      "chinese": "– 大多数演员赚得很少，",
+      "rhythm": {
+        "stressed": [
+          "meisten",
+          "Schauspieler",
+          "verdienen",
+          "Geld"
+        ],
+        "contour": "↗",
+        "note": "主语、动词与宾语重读，冠词与程度词轻读；逗号处微扬"
+      }
     },
     {
       "id": "c22",
@@ -287,7 +466,16 @@
           "type": "assimilation",
           "note": "动词不定式词尾 -en 均缩略为成音节鼻音，两词连读节奏利落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "mehrere",
+          "Jobs",
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "数量词、名词与实义动词重读，连词代词及情态词轻读"
+      }
     },
     {
       "id": "c23",
@@ -295,7 +483,15 @@
       "startTime": 70.04,
       "endTime": 71.72,
       "german": "Ich unterstütze dich, Nico.",
-      "chinese": "我支持你，尼科。"
+      "chinese": "我支持你，尼科。",
+      "rhythm": {
+        "stressed": [
+          "unterstütze",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "实义动词与呼语人名重读，代词ich与dich轻读降调"
+      }
     },
     {
       "id": "c24",
@@ -311,7 +507,14 @@
           "type": "linking",
           "note": "wenn es 口语常轻读缩略，das 与 ist 连读且 ist 尾音 /t/ 常弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "willst"
+        ],
+        "contour": "↗",
+        "note": "核心意愿动词重读，条件连词与代词轻读；省略号悬念上扬"
+      }
     },
     {
       "id": "c25",
@@ -327,7 +530,15 @@
           "type": "assimilation",
           "note": "kriegen 词尾鼻音化，wir 在句中极度轻读为 wa，整句连贯顺滑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kriegen",
+          "hin"
+        ],
+        "contour": "↘",
+        "note": "可分动词前后重读形成框架，代词wir与das轻读降调"
+      }
     },
     {
       "id": "c26",
@@ -343,7 +554,15 @@
           "type": "linking",
           "note": "倒装疑问句中 ist 尾音 /t/ 直接连向弱读的 es，轻快自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "ist",
+          "willst"
+        ],
+        "contour": "↗",
+        "note": "句首动词与意愿动词重读，代词轻读；一般疑问句末上扬"
+      }
     }
   ]
 }

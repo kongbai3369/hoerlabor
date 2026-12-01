@@ -25,7 +25,17 @@
           "type": "linking",
           "note": "连词 ob 尾音清化为 p 并与代词 ich 首元音连读，听感接近 o-bich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "nicht",
+          "gut",
+          "genug"
+        ],
+        "contour": "↘",
+        "note": "主句动词与否定词重读，从句重读核心形容词和副词，功能词轻读降调。"
+      }
     },
     {
       "id": "c2",
@@ -33,7 +43,17 @@
       "startTime": 11.12,
       "endTime": 12.68,
       "german": "– Keine falsche Bescheidenheit, Bruderherz!",
-      "chinese": "– 别太谦虚了，老弟！"
+      "chinese": "– 别太谦虚了，老弟！",
+      "rhythm": {
+        "stressed": [
+          "Keine",
+          "falsche",
+          "Bescheidenheit",
+          "Bruderherz"
+        ],
+        "contour": "↘",
+        "note": "否定词、形容词与核心名词依次重读，呼语亲切饱满，句末降调收尾。"
+      }
     },
     {
       "id": "c3",
@@ -41,7 +61,15 @@
       "startTime": 12.72,
       "endTime": 14.0,
       "german": "Du sprichst großartig.",
-      "chinese": "你说得棒极了。"
+      "chinese": "你说得棒极了。",
+      "rhythm": {
+        "stressed": [
+          "sprichst",
+          "großartig"
+        ],
+        "contour": "↘",
+        "note": "主语代词轻读，谓语动词与句末评价副词清晰重读，语气肯定降调。"
+      }
     },
     {
       "id": "c4",
@@ -49,7 +77,15 @@
       "startTime": 14.04,
       "endTime": 15.68,
       "german": "Du kannst die Regeln.",
-      "chinese": "规则你也全都掌握了。"
+      "chinese": "规则你也全都掌握了。",
+      "rhythm": {
+        "stressed": [
+          "kannst",
+          "Regeln"
+        ],
+        "contour": "↘",
+        "note": "人称代词与定冠词轻读压缩，重读实义动词与核心名词，句末降调。"
+      }
     },
     {
       "id": "c5",
@@ -65,7 +101,15 @@
           "type": "linking",
           "note": "einfach 尾音与 entspannt 首元音顺滑连读，避免词间生硬切分。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sei",
+          "entspannt"
+        ],
+        "contour": "↘",
+        "note": "祈使动词与表语形容词重读，小品词轻读带过，语气舒缓降调收尾。"
+      }
     },
     {
       "id": "c6",
@@ -73,7 +117,16 @@
       "startTime": 18.6,
       "endTime": 20.2,
       "german": "– Hey, Pepe. – Hi!",
-      "chinese": "– 嘿，佩佩。 – 嗨！"
+      "chinese": "– 嘿，佩佩。 – 嗨！",
+      "rhythm": {
+        "stressed": [
+          "Hey",
+          "Pepe",
+          "Hi"
+        ],
+        "contour": "↘",
+        "note": "两组招呼语与人名各自干脆重读，对话交替节奏明快，句末降调。"
+      }
     },
     {
       "id": "c7",
@@ -89,7 +142,17 @@
           "type": "elision",
           "note": "日常口语常吞掉首个非重读元音 e，快速读作单音节起头的 grade。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "lernt",
+          "gerade",
+          "Sprachprüfung"
+        ],
+        "contour": "↗",
+        "note": "人称代词与介冠词轻读，重读动词与考试名词，句末转折词微扬悬停。"
+      }
     },
     {
       "id": "c8",
@@ -104,8 +167,23 @@
           "spoken": "kanns-tu / kannste [kanst‿duː / ˈkanstə]",
           "type": "contraction",
           "note": "高频口语缩合，kannst 词尾 -t 与 du 融合弱读为 kanns-tu 或 kannste。"
+        },
+        {
+          "phrase": "vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kurz",
+          "Steuererklärung",
+          "schauen"
+        ],
+        "contour": "↗",
+        "note": "小品词与介词代词轻读压缩，副词、复合名词与句末动词重读并上扬。"
+      }
     },
     {
       "id": "c9",
@@ -133,7 +211,17 @@
           "type": "elision",
           "note": "口语省略 habe 词尾 -e，直接轻快读作 ich hab。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "mach",
+          "ersten",
+          "Mal",
+          "hab"
+        ],
+        "contour": "↗",
+        "note": "功能词轻读连贯，重读核心动词与序数短语，句末未完保持上扬衔接。"
+      }
     },
     {
       "id": "c10",
@@ -149,7 +237,15 @@
           "type": "elision",
           "note": "口语中 nicht 词尾 -t 常弱化脱落，读作 noch nich 更流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "Gelassenheit"
+        ],
+        "contour": "↘",
+        "note": "否定词突出重读，定冠词与副词轻读压缩，焦点落于句末名词并降调。"
+      }
     },
     {
       "id": "c11",
@@ -165,7 +261,16 @@
           "type": "linking",
           "note": "省略 komme 词尾 -e 后，尾音 -m 与 alleine 首元音顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "komm",
+          "alleine",
+          "klar"
+        ],
+        "contour": "↘",
+        "note": "主语代词轻读，动词、方式副词与可分前缀依次重读，句末降调收尾。"
+      }
     },
     {
       "id": "c12",
@@ -181,7 +286,16 @@
           "type": "contraction",
           "note": "高频疑问倒装缩略，词尾 -t 与主语 du 融合读作 bis-tu 或 biste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bist",
+          "sicher",
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "问句重读形容词并上扬，末尾应答词独立重读，整体以肯定降调收尾。"
+      }
     },
     {
       "id": "c13",
@@ -196,8 +310,22 @@
           "spoken": "hel-fich [hɛlf‿ɪç]",
           "type": "linking",
           "note": "省略 helfe 词尾 -e 后，尾音 -f 与代词 ich 紧密连读为 hel-fich。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Dann",
+          "helf"
+        ],
+        "contour": "↘",
+        "note": "连接副词与实义动词重读，两个代词快速轻读压缩，句末降调收尾。"
+      }
     },
     {
       "id": "c14",
@@ -219,7 +347,17 @@
           "type": "linking",
           "note": "省略 habe 词尾 -e 后，与 ich、ein 连续弱化连读为 ha-bi-chein。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "vielen",
+          "Dank",
+          "Jetzt",
+          "Klarheit"
+        ],
+        "contour": "↘",
+        "note": "重复形容词强化谢意，后句重读时间副词与核心名词，句末降调收尾。"
+      }
     },
     {
       "id": "c15",
@@ -235,7 +373,17 @@
           "type": "linking",
           "note": "连词 dass 尾音与代词 ich 跨词连读，减弱停顿，读作 da-ssich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wusste",
+          "nicht",
+          "Fahrtkosten",
+          "ehrenamtlichen"
+        ],
+        "contour": "↗",
+        "note": "主句重读动词与否定词，从句重读复合名词与修饰语，句末未完微扬。"
+      }
     },
     {
       "id": "c16",
@@ -251,7 +399,16 @@
           "type": "linking",
           "note": "复数词尾 -n 与后续元音开头的 absetzen 弱化喉塞音后连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tätigkeiten",
+          "absetzen",
+          "kann"
+        ],
+        "contour": "↘",
+        "note": "接续前文的名词与不定式动词清晰重读，情态动词次重，句末降调。"
+      }
     },
     {
       "id": "c17",
@@ -267,7 +424,16 @@
           "type": "contraction",
           "note": "geht es 的口语标准缩略，es 弱化并入动词词尾 -ts。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Manchmal",
+          "geht’s",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "两组对比分句，前扬后抑，重读时间副词与句末否定词并降调收尾。"
+      }
     },
     {
       "id": "c18",
@@ -289,7 +455,17 @@
           "type": "assimilation",
           "note": "jeden 非重读 e 脱落成鼻音节，整个固定短语如单一意群流畅带出。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "solltest",
+          "jeden",
+          "Fall",
+          "probieren"
+        ],
+        "contour": "↘",
+        "note": "代词与小品词轻读，情态动词、固定短语及句末实义动词重读并降调。"
+      }
     },
     {
       "id": "c19",
@@ -305,7 +481,17 @@
           "type": "linking",
           "note": "词尾鼻音 -n 与 überhaupt 首元音顺滑连读，减少喉塞停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wundert",
+          "ganzen",
+          "Sachen",
+          "schaffst"
+        ],
+        "contour": "↘",
+        "note": "主句重读动词，从句突出形容词、名词与句末动词，小品词轻读降调。"
+      }
     },
     {
       "id": "c20",
@@ -321,7 +507,14 @@
           "type": "linking",
           "note": "短促应答中 ich 尾音与 auch 首元音连读，弱化词间停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "auch"
+        ],
+        "contour": "↘",
+        "note": "代词轻读或次重，焦点重音落于呼应副词上，语气自然降调收尾。"
+      }
     },
     {
       "id": "c21",
@@ -337,7 +530,15 @@
           "type": "contraction",
           "note": "动词词尾 -st 与主语 du 融合，口语常缩读为 machs-tu 或 machste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Machst",
+          "Sport"
+        ],
+        "contour": "↗",
+        "note": "人称代词轻读夹在中间，动词与末尾名词重读，一般疑问句明显上扬。"
+      }
     },
     {
       "id": "c22",
@@ -359,7 +560,16 @@
           "type": "elision",
           "note": "口语常省略 habe 词尾 -e，直接轻读作单音节 hab。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "meine",
+          "viel",
+          "tun"
+        ],
+        "contour": "↗",
+        "note": "功能词轻读压缩，重读关键程度词与动词，条件从句未完句末上扬。"
+      }
     },
     {
       "id": "c23",
@@ -381,7 +591,16 @@
           "type": "linking",
           "note": "词尾 -n 与 Ausgleich 首元音自然过渡连读，减少顿挫。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "brauch",
+          "immer",
+          "Ausgleich"
+        ],
+        "contour": "↘",
+        "note": "动词、频度副词与句末核心名词重读，代词与不定冠词轻读后降调。"
+      }
     },
     {
       "id": "c24",
@@ -403,7 +622,16 @@
           "type": "contraction",
           "note": "动词尾音与 du 缩合弱读，口语常说成 machs-tu 或 machste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "nicht",
+          "machst"
+        ],
+        "contour": "↘",
+        "note": "否定词清晰重读后降调，后接特殊疑问句重读核心动词，同样降调。"
+      }
     },
     {
       "id": "c25",
@@ -425,7 +653,17 @@
           "type": "linking",
           "note": "词尾弱化 r 与 abreagieren 首元音连读，使长动词接入更流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Boxen",
+          "anstrengend",
+          "super",
+          "abreagieren"
+        ],
+        "contour": "↘",
+        "note": "运动名词独立重读，后句重读形容词、副词与反身动词，功能词轻读。"
+      }
     },
     {
       "id": "c26",
@@ -446,8 +684,22 @@
           "spoken": "nich [nɪç]",
           "type": "elision",
           "note": "日常快语速中 nicht 词尾 -t 常弱化脱落，读作 nich。"
+        },
+        {
+          "phrase": "vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "Richtige"
+        ],
+        "contour": "↘",
+        "note": "连词、代词、小品词与介词轻读，重读否定词与名词化形容词并降调。"
+      }
     },
     {
       "id": "c27",
@@ -463,7 +715,15 @@
           "type": "linking",
           "note": "介词 um 尾音与 ehrlich 首元音顺滑连读，减少词间断顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "ehrlich",
+          "sein"
+        ],
+        "contour": "↗",
+        "note": "过渡词与不定式小词轻读，重读形容词与动词，未完插入语微扬停顿。"
+      }
     },
     {
       "id": "c28",
@@ -484,8 +744,23 @@
           "spoken": "ma-lausprobieren [maːl‿ˈaʊ̯spʁoˌbiːʁən]",
           "type": "linking",
           "note": "语气词 mal 尾音 -l 与后续元音开头的动词连读为 ma-lausprobieren。"
+        },
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wollte",
+          "immer",
+          "ausprobieren"
+        ],
+        "contour": "↘",
+        "note": "代词与小品词轻读压缩，情态动词、时间副词与可分动词重读后降调。"
+      }
     },
     {
       "id": "c29",
@@ -493,7 +768,15 @@
       "startTime": 89.64,
       "endTime": 91.72,
       "german": "– Okay. Wann?",
-      "chinese": "– 行啊，什么时候？"
+      "chinese": "– 行啊，什么时候？",
+      "rhythm": {
+        "stressed": [
+          "Okay",
+          "Wann"
+        ],
+        "contour": "↘",
+        "note": "确认词短促重读后停顿，特殊疑问副词独立重读，句末干脆降调。"
+      }
     },
     {
       "id": "c30",
@@ -501,7 +784,14 @@
       "startTime": 95.52,
       "endTime": 96.6,
       "german": "– Jetzt?",
-      "chinese": "– 现在？"
+      "chinese": "– 现在？",
+      "rhythm": {
+        "stressed": [
+          "Jetzt"
+        ],
+        "contour": "↗",
+        "note": "单一时间副词作确认反问，重读并伴随着清晰的句末上扬语调。"
+      }
     },
     {
       "id": "c31",
@@ -517,7 +807,15 @@
           "type": "elision",
           "note": "动词 gehen 词尾非重读音节在口语中常缩读为单音节 gehn，更显干脆。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Okay",
+          "gehen"
+        ],
+        "contour": "↘",
+        "note": "应答词重读后衔接自然，行动动词重读，代词轻读压缩并降调收尾。"
+      }
     },
     {
       "id": "c32",
@@ -525,7 +823,14 @@
       "startTime": 101.24,
       "endTime": 103.0,
       "german": "– Tschüss!",
-      "chinese": "– 拜拜！"
+      "chinese": "– 拜拜！",
+      "rhythm": {
+        "stressed": [
+          "Tschüss"
+        ],
+        "contour": "↘",
+        "note": "道别词干脆重读，元音略带弹性后快速降调收尾。"
+      }
     }
   ]
 }

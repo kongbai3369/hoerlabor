@@ -25,7 +25,17 @@
           "type": "linking",
           "note": "介词尾辅音 f 与后词首元音 a 弱化喉塞音连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wichtig",
+          "Menschen",
+          "Rücksicht",
+          "nehmen"
+        ],
+        "contour": "↘",
+        "note": "形容词、名词与动词短语重读，虚主语与介词轻读；句末降调"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +51,16 @@
           "type": "linking",
           "note": "词尾 s 与 ist 首元音顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wichtig",
+          "Versprechen",
+          "halten"
+        ],
+        "contour": "↘",
+        "note": "形容词、宾语名词与不定式动词重读，虚主语轻读；降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -49,7 +68,14 @@
       "startTime": 21.84,
       "endTime": 23.24,
       "german": "– Nico?",
-      "chinese": "– 尼科？"
+      "chinese": "– 尼科？",
+      "rhythm": {
+        "stressed": [
+          "Nico"
+        ],
+        "contour": "↗",
+        "note": "人名首音节重读呼唤对方，尾音轻抬带出探询；疑问语调上扬"
+      }
     },
     {
       "id": "c4",
@@ -57,7 +83,14 @@
       "startTime": 23.68,
       "endTime": 25.0,
       "german": "Nico?",
-      "chinese": "尼科？"
+      "chinese": "尼科？",
+      "rhythm": {
+        "stressed": [
+          "Nico"
+        ],
+        "contour": "↗",
+        "note": "再次呼唤人名加强重音，音高持续走高；疑问语气明显上扬"
+      }
     },
     {
       "id": "c5",
@@ -78,8 +111,23 @@
           "spoken": "bit-ten [ˈbɪtə n̩]",
           "type": "contraction",
           "note": "不定冠词 ein 缩略为成音节 ’n，依附于前词 bitte 末尾连读。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bitte",
+          "Putztuch",
+          "bringen"
+        ],
+        "contour": "↗",
+        "note": "礼貌副词、核心名词与动词重读，缩略冠词及代词轻读；问句上扬"
+      }
     },
     {
       "id": "c6",
@@ -101,7 +149,16 @@
           "type": "linking",
           "note": "小品词 zu 与后词首元音顺滑过渡，不强作喉塞停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sinnvoll",
+          "Putzplan",
+          "erstellen"
+        ],
+        "contour": "↘",
+        "note": "形容词、复合名词与动词重读，冠词及虚主语轻读；陈述降调"
+      }
     },
     {
       "id": "c7",
@@ -109,7 +166,14 @@
       "startTime": 32.92,
       "endTime": 34.52,
       "german": "– Nico!",
-      "chinese": "– 尼科！"
+      "chinese": "– 尼科！",
+      "rhythm": {
+        "stressed": [
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "人名重读加大音量催促，首音节饱满有力；感叹句末降调收尾"
+      }
     },
     {
       "id": "c8",
@@ -125,7 +189,15 @@
           "type": "contraction",
           "note": "brauche 吞掉词尾 -e 后与缩略冠词 ’n 紧缩连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "brauch",
+          "Putztuch"
+        ],
+        "contour": "↘",
+        "note": "核心动词与名词重读，代词与缩略冠词’n快速轻读；降调收尾"
+      }
     },
     {
       "id": "c9",
@@ -147,7 +219,14 @@
           "type": "linking",
           "note": "词尾 t 与不定冠词首元音直接拼读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Geschirrtuch"
+        ],
+        "contour": "↘",
+        "note": "核心复合名词重读纠偏，句首代词、系动词与冠词轻读；降调"
+      }
     },
     {
       "id": "c10",
@@ -162,8 +241,24 @@
           "spoken": "brau-chein [ˈbʁaʊ̯xə‿aɪ̯n]",
           "type": "linking",
           "note": "brauche 词尾 -e 弱化并与后面的 ein 顺滑连读。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "brauche",
+          "Putztuch",
+          "Wischtuch",
+          "Hier"
+        ],
+        "contour": "↘",
+        "note": "动词、对比名词与指示副词重读，冠词连词轻读；句末降调收尾"
+      }
     },
     {
       "id": "c11",
@@ -171,7 +266,14 @@
       "startTime": 47.68,
       "endTime": 48.76,
       "german": "Putztuch.",
-      "chinese": "清洁布。"
+      "chinese": "清洁布。",
+      "rhythm": {
+        "stressed": [
+          "Putztuch"
+        ],
+        "contour": "↘",
+        "note": "单一复合名词重读强调，首音节清晰有力；短促降调收尾"
+      }
     },
     {
       "id": "c12",
@@ -179,7 +281,16 @@
       "startTime": 48.8,
       "endTime": 51.28,
       "german": "– Hey! Ihr macht sauber?",
-      "chinese": "– 嘿！你们在打扫卫生啊？"
+      "chinese": "– 嘿！你们在打扫卫生啊？",
+      "rhythm": {
+        "stressed": [
+          "Hey",
+          "macht",
+          "sauber"
+        ],
+        "contour": "↗",
+        "note": "感叹词与动词短语重读，主语代词轻读带过；确认疑问句末上扬"
+      }
     },
     {
       "id": "c13",
@@ -200,8 +311,24 @@
           "spoken": "ma-chier [max‿hiːɐ̯]",
           "type": "linking",
           "note": "快读时 hier 词首 h- 弱化，与前词尾 ch 顺滑连读。"
+        },
+        {
+          "phrase": "eigentlich",
+          "spoken": "ei(g)n-tlich [ˈaɪ̯ɡn̩tlɪç]",
+          "type": "elision",
+          "note": "多音节词内部在快语速中常弱化中间音节并轻读 -t-，整体紧凑带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "eigentlich",
+          "Wochen",
+          "ständig",
+          "sauber"
+        ],
+        "contour": "↘",
+        "note": "副词、时间名词与可分动词重读，小品词与介词轻读；降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -223,7 +350,16 @@
           "type": "linking",
           "note": "词尾鼻音 n 与后词首双元音连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "eigentlich",
+          "Putzplan",
+          "geworden"
+        ],
+        "contour": "↘",
+        "note": "核心副词、名词与分词重读，小品词denn轻读；特殊疑问降调"
+      }
     },
     {
       "id": "c15",
@@ -245,7 +381,17 @@
           "type": "linking",
           "note": "前词长元音与后词首元音直接滑音衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Idee",
+          "super",
+          "Arbeit",
+          "aufzuteilen"
+        ],
+        "contour": "↗",
+        "note": "名词、形容词与不定式重读，代词、动词及冠词轻读；逗号微扬"
+      }
     },
     {
       "id": "c16",
@@ -267,7 +413,17 @@
           "type": "linking",
           "note": "ist 尾音 t 与后词首元音 ü 跨词连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schwangerschaft",
+          "Grund",
+          "nicht",
+          "mitzuhelfen"
+        ],
+        "contour": "↘",
+        "note": "名词、否定副词与不定式重读，连词、冠词及系动词轻读；降调"
+      }
     },
     {
       "id": "c17",
@@ -275,7 +431,15 @@
       "startTime": 67.8,
       "endTime": 68.96,
       "german": "– Ich finde schon.",
-      "chinese": "– 我觉得算。"
+      "chinese": "– 我觉得算。",
+      "rhythm": {
+        "stressed": [
+          "finde",
+          "schon"
+        ],
+        "contour": "↘",
+        "note": "动词与肯定重读词schon突出反驳，主语代词轻读；降调收尾"
+      }
     },
     {
       "id": "c18",
@@ -291,7 +455,15 @@
           "type": "elision",
           "note": "句末 nicht 在口语中常吞掉词尾的清塞音 -t。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "finde",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "动词与否定词重读针锋相对，主语代词轻读带过；陈述降调收尾"
+      }
     },
     {
       "id": "c19",
@@ -319,7 +491,17 @@
           "type": "assimilation",
           "note": "fast 词尾 -t 在 d- 前弱化脱落，听感更轻快。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "ganze",
+          "Arbeit",
+          "alleine"
+        ],
+        "contour": "↘",
+        "note": "人名、形容词、名词与副词重读，犹豫重复代词轻读；句末降调"
+      }
     },
     {
       "id": "c20",
@@ -341,7 +523,16 @@
           "type": "linking",
           "note": "nicht 尾音 t 与动词前缀首元音直接拼读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "darf",
+          "nicht",
+          "anstrengen"
+        ],
+        "contour": "↘",
+        "note": "情态动词、否定词与动词重读，反身代词与连词轻读；降调收尾"
+      }
     },
     {
       "id": "c21",
@@ -357,7 +548,15 @@
           "type": "assimilation",
           "note": "动词词尾 -en 弱化成音节，并与弱读的 wir 顺滑连缀。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kaufen",
+          "Saugroboter"
+        ],
+        "contour": "↘",
+        "note": "动词与核心复合名词重读，小品词doch与冠词轻读；句末降调"
+      }
     },
     {
       "id": "c22",
@@ -378,8 +577,24 @@
           "spoken": "zu‿erzählen [t͡suː‿ɛɐ̯ˈt͡sɛːlən]",
           "type": "linking",
           "note": "zu 与后词首元音流畅过渡，弱化喉塞音。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "fang",
+          "nicht",
+          "Roboter",
+          "erzählen"
+        ],
+        "contour": "↘",
+        "note": "动词、否定词与核心名词重读，时间副词与介词轻读；祈使降调"
+      }
     },
     {
       "id": "c23",
@@ -395,7 +610,16 @@
           "type": "linking",
           "note": "词尾 s 与后词首元音 o 跨词连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "alles",
+          "okay"
+        ],
+        "contour": "↗",
+        "note": "呼语、不定代词与表语形容词重读，节奏简短；一般疑问上扬"
+      }
     },
     {
       "id": "c24",
@@ -423,7 +647,17 @@
           "type": "elision",
           "note": "nicht 在辅音 m- 前常弱读脱落词尾 -t，读成 nich mehr。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ahnung",
+          "antwortet",
+          "gestern",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "名词、动词、时间词与否定词重读，介词与否定冠词轻读；降调"
+      }
     }
   ]
 }

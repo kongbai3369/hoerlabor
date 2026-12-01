@@ -11,7 +11,14 @@
       "startTime": 8.56,
       "endTime": 9.56,
       "german": "– Inge!",
-      "chinese": "– 英格！"
+      "chinese": "– 英格！",
+      "rhythm": {
+        "stressed": [
+          "Inge"
+        ],
+        "contour": "↘",
+        "note": "人名首音节重读，语气焦急追赶，以强烈明确的降调呼喊收尾。"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +26,15 @@
       "startTime": 9.72,
       "endTime": 11.04,
       "german": "Inge, bitte!",
-      "chinese": "英格，求你了！"
+      "chinese": "英格，求你了！",
+      "rhythm": {
+        "stressed": [
+          "Inge",
+          "bitte"
+        ],
+        "contour": "↘",
+        "note": "人名与恳求词bitte双双重读，尾音轻收，表达挽留以低降调结束。"
+      }
     },
     {
       "id": "c3",
@@ -27,7 +42,15 @@
       "startTime": 11.16,
       "endTime": 12.24,
       "german": "Ich weiß, du bist wütend,",
-      "chinese": "我知道你很生气，"
+      "chinese": "我知道你很生气，",
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "wütend"
+        ],
+        "contour": "↗",
+        "note": "动词与表语形容词重读，代词与系动词轻读；逗号未完呈延续微升调。"
+      }
     },
     {
       "id": "c4",
@@ -43,7 +66,16 @@
           "type": "elision",
           "note": "und 在同位辅音 d 前脱落尾音，与 du 合并读作 un-du，轻快带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "jedes",
+          "Recht",
+          "gelogen"
+        ],
+        "contour": "↘",
+        "note": "停顿后重读名词Recht与分词gelogen，连词助动词轻读；降调。"
+      }
     },
     {
       "id": "c5",
@@ -51,7 +83,15 @@
       "startTime": 17.16,
       "endTime": 18.32,
       "german": "Ich bin nicht Jacques,",
-      "chinese": "我不是雅克，"
+      "chinese": "我不是雅克，",
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "Jacques"
+        ],
+        "contour": "↗",
+        "note": "否定词与人名重读，主语系动词轻读压低；逗号列举未完保持平微升调。"
+      }
     },
     {
       "id": "c6",
@@ -59,7 +99,15 @@
       "startTime": 18.36,
       "endTime": 20.32,
       "german": "ich habe keine Restaurants und …",
-      "chinese": "我没有餐厅，而且……"
+      "chinese": "我没有餐厅，而且……",
+      "rhythm": {
+        "stressed": [
+          "keine",
+          "Restaurants"
+        ],
+        "contour": "↗",
+        "note": "否定词与复数名词重读，代词动词轻读；连词后停顿留白，悬念微升调。"
+      }
     },
     {
       "id": "c7",
@@ -81,7 +129,15 @@
           "type": "linking",
           "note": "nicht 尾音 t 与 aus 首元音连读，减弱喉塞音，听感像 nich-taus。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "Frankreich"
+        ],
+        "contour": "↘",
+        "note": "否定词与国名重读完成坦白，连词、代词、动词与介词轻读；句末降调。"
+      }
     },
     {
       "id": "c8",
@@ -97,7 +153,16 @@
           "type": "contraction",
           "note": "ging es 缩略为 Ging’s，尾音 s 顺势与 immer 连读，听感像 ging-simmer。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ging’s",
+          "immer",
+          "Geld"
+        ],
+        "contour": "↗",
+        "note": "句首缩略动词、副词与名词重读，介词冠词缩略ums轻读；疑问升调。"
+      }
     },
     {
       "id": "c9",
@@ -113,7 +178,16 @@
           "type": "contraction",
           "note": "介词 zu 与定冠词 dem 缩略融合成 zum，在动名词前轻短读过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Geld",
+          "Kaufen",
+          "Champagners"
+        ],
+        "contour": "↗",
+        "note": "三个核心名词性成分重读，冠词与介词缩略轻读压缩；排比未完微升调。"
+      }
     },
     {
       "id": "c10",
@@ -129,7 +203,16 @@
           "type": "contraction",
           "note": "介词 zu 与定冠词 dem 缩略合并为 zum，口语中轻读不重音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Geld",
+          "Bezahlen",
+          "Urlaubs"
+        ],
+        "contour": "↗",
+        "note": "名词与动名词重读延续质问，冠词介词轻读；省略号未尽带悲愤悬念升。"
+      }
     },
     {
       "id": "c11",
@@ -144,8 +227,23 @@
           "spoken": "be-komms-tal-les [bəˈkɔmst‿aləs]",
           "type": "linking",
           "note": "bekommst 尾音 t 与 alles 首元音跨词连读，减弱喉塞音，听感近 bekomms-talles。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bekommst",
+          "alles",
+          "wieder"
+        ],
+        "contour": "↘",
+        "note": "核心动词、不定代词与前缀wieder重读承诺，主语轻读；坚定降调。"
+      }
     },
     {
       "id": "c12",
@@ -153,7 +251,16 @@
       "startTime": 32.76,
       "endTime": 35.0,
       "german": "– Ich will nichts zurück, Jacques!",
-      "chinese": "– 我什么都不要你还，雅克！"
+      "chinese": "– 我什么都不要你还，雅克！",
+      "rhythm": {
+        "stressed": [
+          "nichts",
+          "zurück",
+          "Jacques"
+        ],
+        "contour": "↘",
+        "note": "否定词、副词与人名强重读拒绝，代词与情态动词轻读；愤怒降调收尾。"
+      }
     },
     {
       "id": "c13",
@@ -169,7 +276,16 @@
           "type": "contraction",
           "note": "kannst 与 du 融合连读，辅音群简化并轻读 du，常听作 kanns-tu 或 kanns-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kannst",
+          "nicht",
+          "verstehen"
+        ],
+        "contour": "↗",
+        "note": "情态动词、否定词与句末动词重读质问，人称代词轻读；一般疑问升调。"
+      }
     },
     {
       "id": "c14",
@@ -185,7 +301,15 @@
           "type": "linking",
           "note": "Geld 尾音清化为 t 后与 egal 首元音连读，听感接近 gel-tegal。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Geld",
+          "egal"
+        ],
+        "contour": "↘",
+        "note": "名词Geld与形容词egal强重读，代词、系动词与冠词轻读；降调。"
+      }
     },
     {
       "id": "c15",
@@ -201,7 +325,16 @@
           "type": "contraction",
           "note": "zu 与 dem 缩略融合成 zum，轻读带入后面的名词化动词。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "brauche",
+          "Glücklichsein",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "动词、动名词与句末否定词重读，代词与缩略介词zum轻读；句末降调。"
+      }
     },
     {
       "id": "c16",
@@ -217,7 +350,15 @@
           "type": "linking",
           "note": "war 弱化尾音与 irgendetwas 首元音滑连，减弱喉塞音，语流连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "irgendetwas",
+          "wahr"
+        ],
+        "contour": "↗",
+        "note": "不定代词与表语形容词重读追问，句首系动词轻读压缩；一般疑问升调。"
+      }
     },
     {
       "id": "c17",
@@ -233,7 +374,15 @@
           "type": "contraction",
           "note": "meinst 与 du 齿音融合，t 与 d 合并，日常口语常读作 meins-tu 或 meins-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "meinst"
+        ],
+        "contour": "↘",
+        "note": "疑问词与实义动词重读，人称代词du轻读弱化；特殊疑问自然降调。"
+      }
     },
     {
       "id": "c18",
@@ -255,7 +404,16 @@
           "type": "linking",
           "note": "助动词 hast 弱读紧贴分词 gesagt，语速快时首音 h 轻化带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "irgendetwas",
+          "wahr",
+          "gesagt"
+        ],
+        "contour": "↗",
+        "note": "质问核心落于wahr与从句分词，代词、介词与助动词轻读；疑问升调。"
+      }
     },
     {
       "id": "c19",
@@ -263,7 +421,14 @@
       "startTime": 50.92,
       "endTime": 52.24,
       "german": "Und bitte …",
-      "chinese": "还有，求你了……"
+      "chinese": "还有，求你了……",
+      "rhythm": {
+        "stressed": [
+          "bitte"
+        ],
+        "contour": "↗",
+        "note": "连词轻读，恳求词bitte重读后停顿拉长，声音微弱呈悬念上扬。"
+      }
     },
     {
       "id": "c20",
@@ -279,7 +444,17 @@
           "type": "linking",
           "note": "nicht 尾音 t 与 an 首元音连读，重音落在 an 上，听感接近 nich-tan。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bitte",
+          "Lüg",
+          "nicht",
+          "an"
+        ],
+        "contour": "↘",
+        "note": "恳求词、祈使动词、否定词与前缀an重读，限定词与代词轻读；降调。"
+      }
     },
     {
       "id": "c21",
@@ -301,7 +476,15 @@
           "type": "linking",
           "note": "mich 尾音 ch 与弱读的 ist 连读，语流顺畅自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Alles",
+          "gelogen"
+        ],
+        "contour": "↗",
+        "note": "句首与句末过去分词重读坦白，介词、代词与系动词轻读；省略号微升。"
+      }
     },
     {
       "id": "c22",
@@ -309,7 +492,14 @@
       "startTime": 61.68,
       "endTime": 62.32,
       "german": "– Ha!",
-      "chinese": "– 哈！"
+      "chinese": "– 哈！",
+      "rhythm": {
+        "stressed": [
+          "Ha"
+        ],
+        "contour": "↘",
+        "note": "单音节冷笑叹词短促有力重读，表达讽刺与失望，随气息快速降调。"
+      }
     },
     {
       "id": "c23",
@@ -324,8 +514,24 @@
           "spoken": "sei-tun-se-rem [zaɪ̯t‿ˈʊnzəʁəm]",
           "type": "linking",
           "note": "seit 尾音 t 与 unserem 首元音连读，减弱喉塞音，听感像 sei-tunserem。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Urlaub",
+          "plötzlich",
+          "alles",
+          "wahr"
+        ],
+        "contour": "↘",
+        "note": "多次停顿转折后，名词、副词与形容词重读转折，助动词轻读；降调。"
+      }
     },
     {
       "id": "c24",
@@ -340,8 +546,22 @@
           "spoken": "wil-lai-nen [vɪl‿aɪ̯nən]",
           "type": "linking",
           "note": "will 尾音 l 与 einen 首元音平滑连读，减弱喉塞音，听感像 wil-leinen。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "will",
+          "Neuanfang"
+        ],
+        "contour": "↘",
+        "note": "情态动词表达决心，复合名词为主重音，代词介词冠词轻读；句末降调。"
+      }
     },
     {
       "id": "c25",
@@ -357,7 +577,16 @@
           "type": "linking",
           "note": "und 与 ich 跨词连读，口语中 d 常轻化带过，衔接自然不停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "glaube",
+          "alles",
+          "funktionieren"
+        ],
+        "contour": "↘",
+        "note": "主句动词与从句不定式重读，连词、代词与句末情态动词轻读；降调。"
+      }
     },
     {
       "id": "c26",
@@ -379,7 +608,16 @@
           "type": "assimilation",
           "note": "-en 在双唇音 b 后同化为成音节鼻音 m̩，省去元音 e，读如 habm。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "furchtbares",
+          "Gefühlschaos"
+        ],
+        "contour": "↗",
+        "note": "动词与情绪复合词组重读，代词、冠词及情态动词轻读；逗号未完微升。"
+      }
     },
     {
       "id": "c27",
@@ -401,7 +639,15 @@
           "type": "linking",
           "note": "dass 尾音 s 与 ich 首元音连读，听感顺滑作 das-sich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "schuld"
+        ],
+        "contour": "↘",
+        "note": "动词与核心表语schuld重读承责，连词、代词及系动词轻读；降调。"
+      }
     },
     {
       "id": "c28",
@@ -409,7 +655,24 @@
       "startTime": 82.28,
       "endTime": 87.36,
       "german": "Aber ... mein Herz und mein Verstand sagen mir …",
-      "chinese": "但是……我的心和我的理智都告诉我……"
+      "chinese": "但是……我的心和我的理智都告诉我……",
+      "liaisons": [
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Herz",
+          "Verstand",
+          "sagen"
+        ],
+        "contour": "↗",
+        "note": "名词与动词重读，物主代词、连词与宾语轻读；省略号悬念升调。"
+      }
     },
     {
       "id": "c29",
@@ -425,7 +688,17 @@
           "type": "linking",
           "note": "nicht 尾音 t 与 an 首元音连读，重音落在 an 上，听感像 nich-tan。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "Herz",
+          "Verstand",
+          "sprechen"
+        ],
+        "contour": "↘",
+        "note": "否定词、借用名词与动词重读反击，小品词bloß及介词轻读；降调。"
+      }
     },
     {
       "id": "c30",
@@ -441,7 +714,15 @@
           "type": "contraction",
           "note": "hast 与 du 融合连读，齿音 t 与 d 合并，日常常读作 has-tu 或 has-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Beides",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "句首代词与句末否定词两端重读，动词与人称代词轻读压缩；句末降调。"
+      }
     },
     {
       "id": "c31",
@@ -462,8 +743,23 @@
           "spoken": "kei-nein-zi-ges [kaɪ̯n‿ˈaɪ̯nt͡sɪɡəs]",
           "type": "linking",
           "note": "kein 尾音 n 与 einziges 首元音连读，听感接近 kei-neinziges。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "glaube",
+          "einziges",
+          "Wort"
+        ],
+        "contour": "↘",
+        "note": "动词与强调名词短语重读，连词、代词与副词mehr轻读；决绝降调。"
+      }
     },
     {
       "id": "c32",
@@ -471,7 +767,16 @@
       "startTime": 96.76,
       "endTime": 99.0,
       "german": "Ich will dich nie mehr wiedersehen ...",
-      "chinese": "我再也不想见到你了……"
+      "chinese": "我再也不想见到你了……",
+      "rhythm": {
+        "stressed": [
+          "nie",
+          "mehr",
+          "wiedersehen"
+        ],
+        "contour": "↗",
+        "note": "否定副词与长不定式重读，代词与情态动词轻读；省略号留白微悬念升。"
+      }
     },
     {
       "id": "c33",
@@ -479,7 +784,14 @@
       "startTime": 99.56,
       "endTime": 101.24,
       "german": "Jacques!",
-      "chinese": "雅克！"
+      "chinese": "雅克！",
+      "rhythm": {
+        "stressed": [
+          "Jacques"
+        ],
+        "contour": "↘",
+        "note": "单音节法语人名重读，带着讽刺冷漠点破假名，情绪沉重以低降调收尾。"
+      }
     }
   ]
 }

@@ -11,7 +11,15 @@
       "startTime": 12.2,
       "endTime": 13.44,
       "german": "– Oh! Oh, Verzeihung!",
-      "chinese": "– 哎呀！哦，真不好意思！"
+      "chinese": "– 哎呀！哦，真不好意思！",
+      "rhythm": {
+        "stressed": [
+          "Oh",
+          "Verzeihung"
+        ],
+        "contour": "↘",
+        "note": "惊呼词与道歉名词重读第二音节，语气急促，降调收尾。"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +27,14 @@
       "startTime": 13.48,
       "endTime": 14.12,
       "german": "– Entschuldigung.",
-      "chinese": "– 抱歉。"
+      "chinese": "– 抱歉。",
+      "rhythm": {
+        "stressed": [
+          "Entschuldigung"
+        ],
+        "contour": "↘",
+        "note": "礼貌道歉长词重读第二音节，其余音节轻读，降调收尾。"
+      }
     },
     {
       "id": "c3",
@@ -34,8 +49,23 @@
           "spoken": "ken-n̩-uns [ˈkɛnn̩‿ʊns]",
           "type": "linking",
           "note": "kennen 词尾鼻音化后与 uns 连读，省略元音前的喉塞音。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mensch",
+          "Mädchen",
+          "kennen"
+        ],
+        "contour": "↗",
+        "note": "感叹词与核心动词重读，doch与代词轻读，句尾上扬。"
+      }
     },
     {
       "id": "c4",
@@ -43,7 +73,15 @@
       "startTime": 17.72,
       "endTime": 18.24,
       "german": "– Frau Kohlhaas?",
-      "chinese": "– 科尔哈斯女士？"
+      "chinese": "– 科尔哈斯女士？",
+      "rhythm": {
+        "stressed": [
+          "Frau",
+          "Kohlhaas"
+        ],
+        "contour": "↗",
+        "note": "称谓与姓氏依次重读，惊喜认出对方，句末语调上扬。"
+      }
     },
     {
       "id": "c5",
@@ -51,7 +89,15 @@
       "startTime": 18.36,
       "endTime": 19.6,
       "german": "– Ach, Inge!",
-      "chinese": "– 哎呀，叫我英格就行！"
+      "chinese": "– 哎呀，叫我英格就行！",
+      "rhythm": {
+        "stressed": [
+          "Ach",
+          "Inge"
+        ],
+        "contour": "↘",
+        "note": "感叹词与人名重读，语气亲切惊喜，自然降调收尾。"
+      }
     },
     {
       "id": "c6",
@@ -67,7 +113,16 @@
           "type": "contraction",
           "note": "geht es 缩略为 geht’s，尾音 ts 与 dir 顺滑相接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wie",
+          "geht’s",
+          "Liebes"
+        ],
+        "contour": "↘",
+        "note": "疑问词、动词与亲昵称呼重读，代词轻读，降调收尾。"
+      }
     },
     {
       "id": "c7",
@@ -88,8 +143,24 @@
           "spoken": "hat-te-einen [ˈhatə‿ˈaɪ̯nən]",
           "type": "linking",
           "note": "hatte 尾元音与 einen 平滑过渡，不必在词间强行断音。"
+        },
+        {
+          "phrase": "Vater",
+          "spoken": "Vata [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nicht",
+          "gut",
+          "Vater",
+          "Zusammenbruch"
+        ],
+        "contour": "↘",
+        "note": "否定评价与后句名词重读，代词动词冠词轻读降调收尾。"
+      }
     },
     {
       "id": "c8",
@@ -105,7 +176,15 @@
           "type": "linking",
           "note": "das 词尾 s 与 ist 直接连音，重音落在 ist 或后续形容词上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ach",
+          "schrecklich"
+        ],
+        "contour": "↘",
+        "note": "感叹词与评价形容词重读，ja与指示代词轻读降调。"
+      }
     },
     {
       "id": "c9",
@@ -120,8 +199,24 @@
           "spoken": "e-sihm [əs‿ˈiːm]",
           "type": "linking",
           "note": "es 词尾 s 与 ihm 首元音连读，两代词在从句中轻读带过。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hoffe",
+          "bald",
+          "gut",
+          "geht"
+        ],
+        "contour": "↘",
+        "note": "主句动词与从句副词形容词重读，代词连词轻读降调。"
+      }
     },
     {
       "id": "c10",
@@ -129,7 +224,16 @@
       "startTime": 27.36,
       "endTime": 29.44,
       "german": "– Ich hoffe. Er hatte zu viel Stress.",
-      "chinese": "– 希望如此吧。他压力太大了。"
+      "chinese": "– 希望如此吧。他压力太大了。",
+      "rhythm": {
+        "stressed": [
+          "hoffe",
+          "viel",
+          "Stress"
+        ],
+        "contour": "↘",
+        "note": "核心动词、程度词与名词重读，人称代词轻读降调收尾。"
+      }
     },
     {
       "id": "c11",
@@ -145,7 +249,15 @@
           "type": "linking",
           "note": "jetzt 词尾 t 顺滑连入 ausruhen，使语流更加连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "jetzt",
+          "ausruhen"
+        ],
+        "contour": "↘",
+        "note": "时间副词与可分动词重读，代词与情态动词轻读降调。"
+      }
     },
     {
       "id": "c12",
@@ -161,7 +273,15 @@
           "type": "linking",
           "note": "geht 尾音 t 与弱读代词 es 连读，口语听感近乎 geht’s。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wie",
+          "geht"
+        ],
+        "contour": "↘",
+        "note": "特殊疑问词与动词重读，连词与代词轻读，句末降调收尾。"
+      }
     },
     {
       "id": "c13",
@@ -169,7 +289,14 @@
       "startTime": 32.96,
       "endTime": 34.24,
       "german": "– Blendend!",
-      "chinese": "– 棒极了！"
+      "chinese": "– 棒极了！",
+      "rhythm": {
+        "stressed": [
+          "Blendend"
+        ],
+        "contour": "↘",
+        "note": "双音节形容词重读首音节，语气饱满爽朗，降调收尾。"
+      }
     },
     {
       "id": "c14",
@@ -191,7 +318,16 @@
           "type": "contraction",
           "note": "介词 bei 与定冠词 dem 标准缩略为 beim，读作单音节。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gerade",
+          "Arzt",
+          "Kleinigkeiten"
+        ],
+        "contour": "↗",
+        "note": "时间副词与名词重读，功能词轻读，省略处轻描微扬。"
+      }
     },
     {
       "id": "c15",
@@ -213,7 +349,16 @@
           "type": "linking",
           "note": "wie 与 ein 两个单元音自然滑音相连，不加生硬停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "finde",
+          "fit",
+          "Turnschuh"
+        ],
+        "contour": "↘",
+        "note": "主句动词、形容词与比喻名词重读，功能词轻读降调。"
+      }
     },
     {
       "id": "c16",
@@ -221,7 +366,16 @@
       "startTime": 39.52,
       "endTime": 40.8,
       "german": "Und was macht mein Sohn?",
-      "chinese": "可你猜我儿子在干嘛？"
+      "chinese": "可你猜我儿子在干嘛？",
+      "rhythm": {
+        "stressed": [
+          "was",
+          "macht",
+          "Sohn"
+        ],
+        "contour": "↘",
+        "note": "疑问词、动词与名词重读，连词与物主代词轻读降调。"
+      }
     },
     {
       "id": "c17",
@@ -229,7 +383,16 @@
       "startTime": 41.12,
       "endTime": 42.36,
       "german": "– Was macht Ihr Sohn denn?",
-      "chinese": "– 您儿子在干嘛呢？"
+      "chinese": "– 您儿子在干嘛呢？",
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "macht",
+          "Sohn"
+        ],
+        "contour": "↘",
+        "note": "疑问词、动词与名词重读，denn与物主代词轻读降调。"
+      }
     },
     {
       "id": "c18",
@@ -245,7 +408,17 @@
           "type": "linking",
           "note": "mich 词尾擦音与句末 ist 连读，语尾衔接自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sucht",
+          "Altenheimen",
+          "denkt",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "核心动词、名词与表语重读，介词连词与代词轻读降调。"
+      }
     },
     {
       "id": "c19",
@@ -267,7 +440,16 @@
           "type": "linking",
           "note": "dass 词尾 s 与 ich 连读，在快语速中常听作一个音节。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "macht",
+          "glaubt",
+          "einsam"
+        ],
+        "contour": "↘",
+        "note": "各分句动词与核心表语重读，代词连词系动词轻读降调。"
+      }
     },
     {
       "id": "c20",
@@ -283,7 +465,16 @@
           "type": "linking",
           "note": "nicht 尾音 t 直接连入 einsam 首元音，保持句意连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Quatsch",
+          "nicht",
+          "einsam"
+        ],
+        "contour": "↘",
+        "note": "感叹名词、否定词与形容词重读，doch与代词轻读降调。"
+      }
     },
     {
       "id": "c21",
@@ -299,7 +490,16 @@
           "type": "linking",
           "note": "meint 词尾 t 与弱读代词 es 连读，轻快滑出即可。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "meint",
+          "bestimmt",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "动词、情态副词与评价副词重读，代词轻读，降调收尾。"
+      }
     },
     {
       "id": "c22",
@@ -307,7 +507,14 @@
       "startTime": 53.84,
       "endTime": 55.0,
       "german": "– Na …",
-      "chinese": "– 呃……"
+      "chinese": "– 呃……",
+      "rhythm": {
+        "stressed": [
+          "Na"
+        ],
+        "contour": "↗",
+        "note": "单字语气词拖长微扬，流露欲言又止的不以为然神态。"
+      }
     },
     {
       "id": "c23",
@@ -315,7 +522,16 @@
       "startTime": 55.28,
       "endTime": 57.32,
       "german": "– Frau … Inge, Entschuldigung …",
-      "chinese": "– 女士……英格，不好意思……"
+      "chinese": "– 女士……英格，不好意思……",
+      "rhythm": {
+        "stressed": [
+          "Frau",
+          "Inge",
+          "Entschuldigung"
+        ],
+        "contour": "↗",
+        "note": "改口呼名重读后迅速致歉，急于告别，句末略微上扬。"
+      }
     },
     {
       "id": "c24",
@@ -330,8 +546,29 @@
           "spoken": "dei-nm̩ [ˈdaɪ̯nm̩]",
           "type": "assimilation",
           "note": "deinem 词尾 -em 在快速口语中同化为成音节双唇鼻音 m。"
+        },
+        {
+          "phrase": "Natürlich",
+          "spoken": "natü-lich [naˈtyːɐ̯lɪç]",
+          "type": "elision",
+          "note": "快语速中 r 常弱化为轻滑音或与 l 连缀，听感像少了一拍。"
+        },
+        {
+          "phrase": "Vater",
+          "spoken": "Vata [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Natürlich",
+          "willst",
+          "Vater"
+        ],
+        "contour": "↘",
+        "note": "肯定副词、动词与名词重读，代词与介词轻读降调收尾。"
+      }
     },
     {
       "id": "c25",
@@ -347,7 +584,16 @@
           "type": "linking",
           "note": "geht 尾音 t 与 es 连读成一气，口语中常接近 geht’s。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gut",
+          "Problem",
+          "los"
+        ],
+        "contour": "↘",
+        "note": "核心表语、名词与催促副词重读，功能词轻读降调收尾。"
+      }
     },
     {
       "id": "c26",
@@ -355,7 +601,14 @@
       "startTime": 62.8,
       "endTime": 64.08,
       "german": "– Danke!",
-      "chinese": "– 谢谢您！"
+      "chinese": "– 谢谢您！",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "单字致谢重读第一音节，语气真诚简洁，句末降调收尾。"
+      }
     }
   ]
 }

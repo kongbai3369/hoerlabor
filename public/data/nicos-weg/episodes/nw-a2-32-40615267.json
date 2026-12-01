@@ -11,7 +11,15 @@
       "startTime": 8.52,
       "endTime": 11.16,
       "german": "– Mailbox: speichern.",
-      "chinese": "– 语音信箱：保存。"
+      "chinese": "– 语音信箱：保存。",
+      "rhythm": {
+        "stressed": [
+          "Mailbox",
+          "speichern"
+        ],
+        "contour": "↘",
+        "note": "语音信箱名词与操作动词先后重读，节奏干脆，句末降调。"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +27,14 @@
       "startTime": 13.96,
       "endTime": 17.56,
       "german": "So, der Nächste ...",
-      "chinese": "好了，下一个……"
+      "chinese": "好了，下一个……",
+      "rhythm": {
+        "stressed": [
+          "Nächste"
+        ],
+        "contour": "↗",
+        "note": "话语标记与定冠词轻读，名词化形容词重读，未完悬念升调。"
+      }
     },
     {
       "id": "c3",
@@ -27,7 +42,14 @@
       "startTime": 24.84,
       "endTime": 25.68,
       "german": "– Ja?",
-      "chinese": "– 喂？"
+      "chinese": "– 喂？",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↗",
+        "note": "电话应答短问，单音节重读并迅速上扬，句末呈升调。"
+      }
     },
     {
       "id": "c4",
@@ -42,8 +64,24 @@
           "spoken": "gu-tn̩ Tak [ˈɡuːtn̩ taːk]",
           "type": "assimilation",
           "note": "guten 尾音 -en 弱化为成音节 -n̩，与 Tag 连贯读作“gu-tn̩ Tak”。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Guten",
+          "Tag",
+          "González",
+          "hier"
+        ],
+        "contour": "↗",
+        "note": "问候语与姓氏重读，尾音留白待对方接话，语调微升延续。"
+      }
     },
     {
       "id": "c5",
@@ -65,7 +103,17 @@
           "type": "linking",
           "note": "oft 尾音 -t 直接连入 ich，不带明显喉塞音，读作“of-tich”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "endlich",
+          "Wissen",
+          "oft",
+          "angerufen"
+        ],
+        "contour": "↗",
+        "note": "感叹副词、主句动词与从句核心词重读，功能词轻读，句末升调。"
+      }
     },
     {
       "id": "c6",
@@ -73,7 +121,15 @@
       "startTime": 31.6,
       "endTime": 33.6,
       "german": "– Entschuldigung, ich war beschäftigt.",
-      "chinese": "– 抱歉，我刚才一直在忙。"
+      "chinese": "– 抱歉，我刚才一直在忙。",
+      "rhythm": {
+        "stressed": [
+          "Entschuldigung",
+          "beschäftigt"
+        ],
+        "contour": "↘",
+        "note": "代词与系动词轻读，道歉词与表语形容词重读，句末降调。"
+      }
     },
     {
       "id": "c7",
@@ -89,7 +145,15 @@
           "type": "elision",
           "note": "动词词尾 -e 在 ich 前常脱落，与 ff 连读为“hoff-ich”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hoffe",
+          "beschweren"
+        ],
+        "contour": "↘",
+        "note": "代词与情态动词轻读，实义动词重读形成重心，句末降调。"
+      }
     },
     {
       "id": "c8",
@@ -105,7 +169,15 @@
           "type": "assimilation",
           "note": "haben 弱化为双唇鼻音“ha-bm̩ / ham”，再与 Sie 顺滑衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mail",
+          "geschrieben"
+        ],
+        "contour": "↘",
+        "note": "助动词、代词、介词与冠词轻读，名词和分词重读降调。"
+      }
     },
     {
       "id": "c9",
@@ -113,7 +185,15 @@
       "startTime": 38.76,
       "endTime": 40.64,
       "german": "– Ich bin extrem unzufrieden.",
-      "chinese": "– 我极其不满意。"
+      "chinese": "– 我极其不满意。",
+      "rhythm": {
+        "stressed": [
+          "extrem",
+          "unzufrieden"
+        ],
+        "contour": "↘",
+        "note": "主语与系动词轻读弱化，程度副词和形容词重读降调收尾。"
+      }
     },
     {
       "id": "c10",
@@ -129,7 +209,17 @@
           "type": "elision",
           "note": "句尾 nicht 常吞掉 -t，口语听感接近“nich”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "App",
+          "funktioniert",
+          "Website",
+          "unübersichtlich"
+        ],
+        "contour": "↘",
+        "note": "冠词、系动词和程度词轻读，两个主语与谓语核心重读降调。"
+      }
     },
     {
       "id": "c11",
@@ -145,7 +235,15 @@
           "type": "linking",
           "note": "noch 尾音 -ch 直接连入 orientieren，弱化元音前喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wie",
+          "orientieren"
+        ],
+        "contour": "↘",
+        "note": "情态动词、代词与小品词轻读压缩，疑问词和动词重读降调。"
+      }
     },
     {
       "id": "c12",
@@ -161,7 +259,15 @@
           "type": "elision",
           "note": "verstehe 词尾 -e 在元音 Ihr 前常省去或融并，顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "verstehe",
+          "Problem"
+        ],
+        "contour": "↘",
+        "note": "人称代词与物主代词轻读，主要动词与宾语名词重读降调。"
+      }
     },
     {
       "id": "c13",
@@ -177,7 +283,16 @@
           "type": "linking",
           "note": "nach 尾音 -ch 与 Ihren 首元音连读，听感接近“na-chIhren”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Website",
+          "Wünschen",
+          "ändern"
+        ],
+        "contour": "↘",
+        "note": "代词、情态动词与介词轻读，核心名词与句末动词重读降调。"
+      }
     },
     {
       "id": "c14",
@@ -199,7 +314,17 @@
           "type": "elision",
           "note": "在辅音 b 前，ist 词尾 -t 常弱读脱落，连成“is-beendet”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "ändern",
+          "nichts",
+          "Zusammenarbeit",
+          "beendet"
+        ],
+        "contour": "↘",
+        "note": "代词与系动词轻读，否定核心、主语名词及分词重读降调。"
+      }
     },
     {
       "id": "c15",
@@ -207,7 +332,15 @@
       "startTime": 54.12,
       "endTime": 55.32,
       "german": "– Aber Herr Troyzig …",
-      "chinese": "– 可是特洛伊齐格先生……"
+      "chinese": "– 可是特洛伊齐格先生……",
+      "rhythm": {
+        "stressed": [
+          "Herr",
+          "Troyzig"
+        ],
+        "contour": "↗",
+        "note": "转折连词轻读，称呼与姓氏重读，话语被打断呈未完升调。"
+      }
     },
     {
       "id": "c16",
@@ -229,7 +362,16 @@
           "type": "assimilation",
           "note": "词尾 -en 受到 b 影响同化为双唇鼻音 -m̩，口语常读如“ha-bm̩ / ham”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tablets",
+          "empfohlen",
+          "Mist"
+        ],
+        "contour": "↘",
+        "note": "关系代词与助动词轻读，核心名词与动词重读，句末干脆降调。"
+      }
     },
     {
       "id": "c17",
@@ -245,7 +387,15 @@
           "type": "elision",
           "note": "在辅音 v 前，sind 词尾 -d 常弱读脱落，听作“sin”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "langsam",
+          "umtauschen"
+        ],
+        "contour": "↘",
+        "note": "代词、系动词与情态动词轻读，形容词与实义动词重读降调。"
+      }
     },
     {
       "id": "c18",
@@ -261,7 +411,15 @@
           "type": "linking",
           "note": "hab 尾音直接连入 ich，快语速下读作“ha-bich”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Rechnung",
+          "noch"
+        ],
+        "contour": "↘",
+        "note": "冠词与主语代词轻读，前置名词和副词重读突出，句末降调。"
+      }
     },
     {
       "id": "c19",
@@ -283,7 +441,15 @@
           "type": "linking",
           "note": "ist 尾音 -t 连入 Ihr，弱化喉塞音读作“is-tIhr”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gutes",
+          "Recht"
+        ],
+        "contour": "↗",
+        "note": "代词、系动词与物主代词轻读，形容词和名词重读留悬念升调。"
+      }
     },
     {
       "id": "c20",
@@ -298,8 +464,24 @@
           "spoken": "gel-doch [ɡɛldɔx]",
           "type": "assimilation",
           "note": "词尾清化的 -d 与后面的 d 同化合并，连读成“gel-doch”。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "heißen",
+          "Geld",
+          "zurück"
+        ],
+        "contour": "↗",
+        "note": "功能词与小品词轻读，核心动词与名词重读，反问尾词升调。"
+      }
     },
     {
       "id": "c21",
@@ -315,7 +497,15 @@
           "type": "elision",
           "note": "口语中常省略 habe 词尾 -e，弱读成“ich hab”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "habe",
+          "Rückgabegarantie"
+        ],
+        "contour": "↘",
+        "note": "代词、小品词与冠词轻读压缩，复合长名词重读，句末降调。"
+      }
     },
     {
       "id": "c22",
@@ -337,7 +527,17 @@
           "type": "elision",
           "note": "在辅音 m 前，nicht 词尾 -t 常弱读脱落，听作“nich”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "leider",
+          "nicht",
+          "möglich",
+          "Troyzig"
+        ],
+        "contour": "↘",
+        "note": "指示代词与系动词轻读，否定副词、形容词和姓氏重读降调。"
+      }
     },
     {
       "id": "c23",
@@ -353,7 +553,16 @@
           "type": "assimilation",
           "note": "werden 词尾弱化为成音节 -n̩，甚至缩为“wern-wir”，与 wir 顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nicht",
+          "möglich",
+          "sehen"
+        ],
+        "contour": "↘",
+        "note": "代词、助动词与小品词轻读，否定形容词和句末动词重读降调。"
+      }
     },
     {
       "id": "c24",
@@ -361,7 +570,14 @@
       "startTime": 86.12,
       "endTime": 87.52,
       "german": "– Der Nächste …",
-      "chinese": "– 下一个……"
+      "chinese": "– 下一个……",
+      "rhythm": {
+        "stressed": [
+          "Nächste"
+        ],
+        "contour": "↗",
+        "note": "定冠词轻读弱化，名词化形容词重读，呼唤下位语调微升。"
+      }
     }
   ]
 }

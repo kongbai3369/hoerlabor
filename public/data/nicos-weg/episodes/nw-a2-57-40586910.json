@@ -25,7 +25,17 @@
           "type": "linking",
           "note": "动词尾音与 und 首元音连读，跳过喉塞音使节奏连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Geh",
+          "Weg",
+          "Sag",
+          "kommst"
+        ],
+        "contour": "↗",
+        "note": "祈使动词与核心名词重读，代词轻读；未完连词处上扬悬念"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +51,17 @@
           "type": "elision",
           "note": "ist 词尾 -t 在辅音 d 前常脱落弱读，与 dein 连成一片。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wohin",
+          "gehst",
+          "Wo",
+          "Weg"
+        ],
+        "contour": "↘",
+        "note": "疑问词、动词与名词重读，人称物主代词轻读；句末降调"
+      }
     },
     {
       "id": "c3",
@@ -49,7 +69,25 @@
       "startTime": 18.6,
       "endTime": 21.48,
       "german": "– Geh deinen Weg. Sag mir, woher du",
-      "chinese": "– 走你的路。告诉我你从何而来"
+      "chinese": "– 走你的路。告诉我你从何而来",
+      "liaisons": [
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Geh",
+          "Weg",
+          "Sag",
+          "woher"
+        ],
+        "contour": "↗",
+        "note": "动词、名词与疑问副词重读，代词轻读；句末未完保持微扬"
+      }
     },
     {
       "id": "c4",
@@ -65,7 +103,16 @@
           "type": "linking",
           "note": "前词尾辅音与 und 元音直接连读，避免生硬停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kommst",
+          "wohin",
+          "gehst"
+        ],
+        "contour": "↘",
+        "note": "动词与方向疑问词重读，连词与代词轻读连接；降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -87,7 +134,15 @@
           "type": "elision",
           "note": "ist 词尾 -t 在辅音 d 前常弱读脱落，口语听感更自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "Ziel"
+        ],
+        "contour": "↘",
+        "note": "疑问词与句尾名词重读，系动词与物主词轻读；句末降调"
+      }
     },
     {
       "id": "c6",
@@ -109,7 +164,15 @@
           "type": "elision",
           "note": "ist 词尾 -t 在 d 前常省略，两词顺滑连缀为 is-dein。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "Ziel"
+        ],
+        "contour": "↘",
+        "note": "重复问句保持疑问词与名词重读，功能词轻读；句末降调"
+      }
     },
     {
       "id": "c7",
@@ -117,7 +180,15 @@
       "startTime": 58.88,
       "endTime": 60.4,
       "german": "– Nico, das war großartig!",
-      "chinese": "– 尼科，太棒了！"
+      "chinese": "– 尼科，太棒了！",
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "großartig"
+        ],
+        "contour": "↘",
+        "note": "呼唤人名与赞叹形容词重读，代词与系动词轻读；降调收尾"
+      }
     },
     {
       "id": "c8",
@@ -125,7 +196,16 @@
       "startTime": 60.44,
       "endTime": 62.08,
       "german": "– Super, ganz toll, wirklich!",
-      "chinese": "– 超赞的，太厉害了，真的！"
+      "chinese": "– 超赞的，太厉害了，真的！",
+      "rhythm": {
+        "stressed": [
+          "Super",
+          "toll",
+          "wirklich"
+        ],
+        "contour": "↘",
+        "note": "三个赞美形容词与副词依次重读，节奏明快；感叹降调收尾"
+      }
     },
     {
       "id": "c9",
@@ -133,7 +213,14 @@
       "startTime": 62.12,
       "endTime": 63.0,
       "german": "– Danke!",
-      "chinese": "– 谢谢！"
+      "chinese": "– 谢谢！",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "核心致谢词饱满重读，重音落于首音节；感叹句降调收尾"
+      }
     },
     {
       "id": "c10",
@@ -149,7 +236,15 @@
           "type": "linking",
           "note": "das 尾音 s 直接连读 ist 元音，日常对话最高频连音之一。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "Sarah"
+        ],
+        "contour": "↘",
+        "note": "前后两个人名清晰重读，指示代词与系动词轻读；降调收尾"
+      }
     },
     {
       "id": "c11",
@@ -157,7 +252,16 @@
       "startTime": 64.72,
       "endTime": 67.12,
       "german": "Ich war bei Sarah in Zürich, als du mich gesucht hast.",
-      "chinese": "你找我那会儿，我和莎拉在苏黎世呢。"
+      "chinese": "你找我那会儿，我和莎拉在苏黎世呢。",
+      "rhythm": {
+        "stressed": [
+          "Sarah",
+          "Zürich",
+          "gesucht"
+        ],
+        "contour": "↘",
+        "note": "人名、地名与过去分词重读，介词代词助动词轻读；降调"
+      }
     },
     {
       "id": "c12",
@@ -165,7 +269,16 @@
       "startTime": 67.16,
       "endTime": 69.64,
       "german": "– Oh, okay. Freut mich, dich kennenzulernen.",
-      "chinese": "– 哦，好呀。很高兴认识你。"
+      "chinese": "– 哦，好呀。很高兴认识你。",
+      "rhythm": {
+        "stressed": [
+          "okay",
+          "Freut",
+          "kennenzulernen"
+        ],
+        "contour": "↘",
+        "note": "动词与不定式核心重读，宾格代词轻读连带；句末降调收尾"
+      }
     },
     {
       "id": "c13",
@@ -181,7 +294,17 @@
           "type": "elision",
           "note": "日常口语中 jetzt 词尾 -t 常弱读脱落，听感近 jetz。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "häufiger",
+          "kleine",
+          "Partys",
+          "feiern"
+        ],
+        "contour": "↘",
+        "note": "频率副词、名词与动词重读，情态动词与代词轻读；降调"
+      }
     },
     {
       "id": "c14",
@@ -189,7 +312,17 @@
       "startTime": 73.6,
       "endTime": 75.4,
       "german": "Zum Beispiel nächstes Jahr zu Halloween.",
-      "chinese": "比如明年万圣节的时候。"
+      "chinese": "比如明年万圣节的时候。",
+      "rhythm": {
+        "stressed": [
+          "Beispiel",
+          "nächstes",
+          "Jahr",
+          "Halloween"
+        ],
+        "contour": "↘",
+        "note": "时间词组与节日名词重读，介词冠词轻读压缩；降调收尾"
+      }
     },
     {
       "id": "c15",
@@ -211,7 +344,16 @@
           "type": "contraction",
           "note": "不定冠词 eine 口语缩略为 ’ne，轻读并紧贴前后词。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Menge",
+          "Kürbisse",
+          "besorgen"
+        ],
+        "contour": "↗",
+        "note": "量词、名词与动词重读，缩写冠词轻读粘连；省略号微扬"
+      }
     },
     {
       "id": "c16",
@@ -219,7 +361,14 @@
       "startTime": 77.16,
       "endTime": 77.56,
       "german": "- Ja.",
-      "chinese": "– 对啊。"
+      "chinese": "– 对啊。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单个肯定应答词干脆重读，不拖长尾音；句末降调收尾"
+      }
     },
     {
       "id": "c17",
@@ -227,7 +376,25 @@
       "startTime": 77.6,
       "endTime": 80.12,
       "german": "... weil Halloween ohne Kürbisse kein Halloween ist, oder?",
-      "chinese": "……因为没有南瓜的万圣节就不算万圣节了，对吧？"
+      "chinese": "……因为没有南瓜的万圣节就不算万圣节了，对吧？",
+      "liaisons": [
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Halloween",
+          "Kürbisse",
+          "kein",
+          "oder"
+        ],
+        "contour": "↗",
+        "note": "核心名词与否定词重读，介词轻读；句尾确认问词显著上扬"
+      }
     },
     {
       "id": "c18",
@@ -248,8 +415,24 @@
           "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
           "type": "assimilation",
           "note": "词尾 -en 弱化并与 b 同化为双唇鼻音，常听感近 ham。"
+        },
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "erinner",
+          "damals",
+          "Herbst",
+          "immer"
+        ],
+        "contour": "↗",
+        "note": "动词与时间状语重读，代词介词助动词轻读；句末未完微扬"
+      }
     },
     {
       "id": "c19",
@@ -257,7 +440,17 @@
       "startTime": 82.52,
       "endTime": 84.48,
       "german": "ganz viele Gerichte aus Kürbissen gemacht.",
-      "chinese": "用南瓜做各种各样的菜。"
+      "chinese": "用南瓜做各种各样的菜。",
+      "rhythm": {
+        "stressed": [
+          "viele",
+          "Gerichte",
+          "Kürbissen",
+          "gemacht"
+        ],
+        "contour": "↘",
+        "note": "修饰词、名词与分词重读，介词轻读带过；陈述句降调收尾"
+      }
     },
     {
       "id": "c20",
@@ -265,7 +458,16 @@
       "startTime": 84.52,
       "endTime": 89.16,
       "german": "Also, zum Beispiel Kürbissuppe, Kürbiskuchen, Kürbismarmelade,",
-      "chinese": "比如说南瓜汤、南瓜蛋糕、南瓜酱、"
+      "chinese": "比如说南瓜汤、南瓜蛋糕、南瓜酱、",
+      "rhythm": {
+        "stressed": [
+          "Kürbissuppe",
+          "Kürbiskuchen",
+          "Kürbismarmelade"
+        ],
+        "contour": "↗",
+        "note": "列举复合名词首节重读，每项节奏匀称；逗号处上扬待续"
+      }
     },
     {
       "id": "c21",
@@ -273,7 +475,17 @@
       "startTime": 89.2,
       "endTime": 92.08,
       "german": "Kürbismuffins, Kürbisbrot, Kürbisbier, Kürbis…",
-      "chinese": "南瓜玛芬、南瓜面包、南瓜啤酒、南瓜……"
+      "chinese": "南瓜玛芬、南瓜面包、南瓜啤酒、南瓜……",
+      "rhythm": {
+        "stressed": [
+          "Kürbismuffins",
+          "Kürbisbrot",
+          "Kürbisbier",
+          "Kürbis"
+        ],
+        "contour": "↗",
+        "note": "连续复合名词首节重读，末尾省略号拉长微扬表列举未尽"
+      }
     },
     {
       "id": "c22",
@@ -288,8 +500,23 @@
           "spoken": "mit-dn̩ [mɪt‿dn̩]",
           "type": "assimilation",
           "note": "mit 尾音与定冠词连缀，den 常弱化为成音节鼻音 dn̩。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kriegen",
+          "hin",
+          "Kürbissen"
+        ],
+        "contour": "↘",
+        "note": "动词、可分前缀与名词重读，小品词与介冠词轻读；降调"
+      }
     },
     {
       "id": "c23",
@@ -305,7 +532,17 @@
           "type": "linking",
           "note": "词尾清化辅音 t 与 ihr 首元音连读，跳过喉塞音更流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wo",
+          "Jahr",
+          "Halloween",
+          "gefeiert"
+        ],
+        "contour": "↘",
+        "note": "疑问词、时间与核心事件重读，小品词与代词轻读；降调"
+      }
     },
     {
       "id": "c24",
@@ -321,7 +558,17 @@
           "type": "assimilation",
           "note": "口语中 haben 常同化缩读为 ha-bm̩ 或 ham，轻快带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Jahr",
+          "überhaupt",
+          "kein",
+          "gefeiert"
+        ],
+        "contour": "↘",
+        "note": "强调副词与否定词重读突出对比，功能词轻读；句末降调"
+      }
     },
     {
       "id": "c25",
@@ -329,7 +576,14 @@
       "startTime": 99.92,
       "endTime": 100.36,
       "german": "– Nee.",
-      "chinese": "– 没过。"
+      "chinese": "– 没过。",
+      "rhythm": {
+        "stressed": [
+          "Nee"
+        ],
+        "contour": "↘",
+        "note": "口语否定词简短重读，语气平实利落；句末自然降调收尾"
+      }
     },
     {
       "id": "c26",
@@ -344,8 +598,24 @@
           "spoken": "feier-tihr [ˈfaɪ̯ɐt‿iːɐ̯]",
           "type": "linking",
           "note": "动词词尾 -t 与 ihr 首元音直接拼读，避免词间生硬停顿。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nächstes",
+          "Jahr",
+          "feiert",
+          "hier"
+        ],
+        "contour": "↘",
+        "note": "时间词、动词与地点副词重读，代词轻读；感叹句降调收尾"
+      }
     },
     {
       "id": "c27",
@@ -353,7 +623,24 @@
       "startTime": 102.56,
       "endTime": 104.2,
       "german": "– Ja! – Außerdem wollen wir noch",
-      "chinese": "– 好啊！ – 另外我们还想"
+      "chinese": "– 好啊！ – 另外我们还想",
+      "liaisons": [
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "Außerdem",
+          "wollen"
+        ],
+        "contour": "↗",
+        "note": "肯定词与连接副词重读，代词轻读；句尾未完微扬接下句"
+      }
     },
     {
       "id": "c28",
@@ -369,7 +656,16 @@
           "type": "linking",
           "note": "词尾鼻音 n 与 und 首元音连读，und 常弱化为 un。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Patrick’s",
+          "feiern",
+          "Valentinstag"
+        ],
+        "contour": "↘",
+        "note": "两个节日名词与动词重读，连词轻读带过；句末降调收尾"
+      }
     },
     {
       "id": "c29",
@@ -385,7 +681,16 @@
           "type": "linking",
           "note": "口语中 finde 省去词尾 -e，并与 ich 连读成 fin-dich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Valentinstag",
+          "ganz",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "句首话题名词与评价词重读，动词与代词轻读；降调收尾"
+      }
     },
     {
       "id": "c30",
@@ -401,7 +706,16 @@
           "type": "contraction",
           "note": "willst 与 du 在快语速下常融合成 will-stu 或 wills-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wem",
+          "Valentinstag",
+          "feiern"
+        ],
+        "contour": "↘",
+        "note": "疑问代词、名词与动词重读，小品词与介词轻读；句末降调"
+      }
     },
     {
       "id": "c31",
@@ -417,7 +731,15 @@
           "type": "linking",
           "note": "wem 尾音 m 与 ich 首元音连读，弱化喉塞音使反问更紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wem",
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "疑问核心重读后微扬停顿，句末肯定应答词干脆降调收尾"
+      }
     },
     {
       "id": "c32",
@@ -433,7 +755,14 @@
           "type": "elision",
           "note": "mal 尾音 l 常弱化，sehen 缩读为鼻音，听感如 ma-sehn。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sehen"
+        ],
+        "contour": "↘",
+        "note": "小品词轻读带过，核心动词重读且语调缓落；句末降调收尾"
+      }
     },
     {
       "id": "c33",
@@ -441,7 +770,14 @@
       "startTime": 116.28,
       "endTime": 118.08,
       "german": "– Aha …",
-      "chinese": "– 哦……"
+      "chinese": "– 哦……",
+      "rhythm": {
+        "stressed": [
+          "Aha"
+        ],
+        "contour": "↗",
+        "note": "感叹词第二音节轻重拉长，省略号留白处语调微扬表玩味"
+      }
     }
   ]
 }

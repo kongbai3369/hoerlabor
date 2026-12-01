@@ -11,7 +11,14 @@
       "startTime": 8.04,
       "endTime": 9.44,
       "german": "– Nico!",
-      "chinese": "– 尼科！"
+      "chinese": "– 尼科！",
+      "rhythm": {
+        "stressed": [
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "呼唤人名重音在第一音节，发音清晰亲切，随后语调自然降落。"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +26,14 @@
       "startTime": 10.4,
       "endTime": 11.92,
       "german": "– Selma!",
-      "chinese": "– 塞尔玛！"
+      "chinese": "– 塞尔玛！",
+      "rhythm": {
+        "stressed": [
+          "Selma"
+        ],
+        "contour": "↘",
+        "note": "双音节人名首音节重读，惊喜呼唤语气饱满，句末平稳降调收尾。"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +49,16 @@
           "type": "elision",
           "note": "willst 在辅音 w 前常吞掉词尾 t，读如 wills wohl，跟读时直接滑向 wohl 即可。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "heute",
+          "Abend",
+          "feiern"
+        ],
+        "contour": "↗",
+        "note": "时间词与不定式动词重读，小品词wohl轻读；陈述式猜想疑问升调。"
+      }
     },
     {
       "id": "c4",
@@ -51,7 +74,16 @@
           "type": "linking",
           "note": "und 尾音与 ich 首元音连读，快语速中 d 常轻化或弱化，听感近 un-ich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Yara",
+          "besteht",
+          "Pepe"
+        ],
+        "contour": "↗",
+        "note": "人名与核心动词重读，小品词与连词轻读；从句未完停顿呈悬念升调。"
+      }
     },
     {
       "id": "c5",
@@ -67,7 +99,16 @@
           "type": "linking",
           "note": "auf 尾音 f 直接滑入 unseren 首元音，弱化喉塞音，听感连成 au-funseren。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "neuen",
+          "Lebensabschnitt",
+          "anstoßen"
+        ],
+        "contour": "↘",
+        "note": "形容词、复合名词与动词重读，介词与物主代词轻读；句末降调。"
+      }
     },
     {
       "id": "c6",
@@ -75,7 +116,15 @@
       "startTime": 23.2,
       "endTime": 25.04,
       "german": "– Neuen Lebensabschnitt?",
-      "chinese": "– 人生的新阶段？"
+      "chinese": "– 人生的新阶段？",
+      "rhythm": {
+        "stressed": [
+          "Neuen",
+          "Lebensabschnitt"
+        ],
+        "contour": "↗",
+        "note": "重复对方核心名词短语并重读复合词首音节，表反问确认，句末升调。"
+      }
     },
     {
       "id": "c7",
@@ -91,7 +140,16 @@
           "type": "linking",
           "note": "wir 弱化尾音与 alle 首元音平滑衔接，减弱元音前喉塞音，听感像 wi-ralle。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "alle",
+          "Deutschland",
+          "bleiben"
+        ],
+        "contour": "↗",
+        "note": "国名与句末动词重读，小品词与连词代词轻读；话语未尽微升调。"
+      }
     },
     {
       "id": "c8",
@@ -113,7 +171,17 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化省去元音 e，由舌尖鼻音 n̩ 直接承接 t，读得轻短干脆。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hoffentlich",
+          "Yaras",
+          "Laden",
+          "arbeiten"
+        ],
+        "contour": "↘",
+        "note": "副词、名词短语与不定式重读，连词介词及助词zu轻读；句末降调。"
+      }
     },
     {
       "id": "c9",
@@ -129,7 +197,16 @@
           "type": "linking",
           "note": "das 尾音 s 与 ist 连读，且口语中 ist 词尾 t 常弱读脱落，听感近 da-sis。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "toll",
+          "Nico",
+          "Wirklich"
+        ],
+        "contour": "↘",
+        "note": "形容词、人名与确认副词分别重读，代词系动词轻读；诚挚降调收尾。"
+      }
     },
     {
       "id": "c10",
@@ -157,7 +234,17 @@
           "type": "elision",
           "note": "高频否定词 nicht 在辅音前常吞掉词尾 t，轻快读作 nich 再接 bekommen。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "fast",
+          "Sekt",
+          "Wein",
+          "bekommen"
+        ],
+        "contour": "↘",
+        "note": "副词、名词与过去分词重读，时间副词eben及冠词轻读；句末降调。"
+      }
     },
     {
       "id": "c11",
@@ -172,8 +259,24 @@
           "spoken": "nich ver-kau-fen [nɪç fɛɐ̯ˈkaʊ̯fn̩]",
           "type": "elision",
           "note": "nicht 在辅音 f 前常弱读吞掉词尾 t，听感直接从 nich 滑向 verkaufen。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Verkäuferin",
+          "Flaschen",
+          "nicht",
+          "verkaufen"
+        ],
+        "contour": "↗",
+        "note": "名词、否定词与动词重读，冠词、代词与情态动词轻读；逗号未完微升。"
+      }
     },
     {
       "id": "c12",
@@ -189,7 +292,16 @@
           "type": "linking",
           "note": "nicht 尾音 t 与 ohne 首元音跨词连读，减弱喉塞音，听感接近 nich-tohne。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zumindest",
+          "nicht",
+          "Personalausweis"
+        ],
+        "contour": "↘",
+        "note": "限定副词、否定词与复合名词重读，介词ohne轻读；句末降调收尾。"
+      }
     },
     {
       "id": "c13",
@@ -210,8 +322,23 @@
           "spoken": "nich ge-glaubt [nɪç ɡəˈɡlaʊ̯pt]",
           "type": "elision",
           "note": "nicht 在辅音 g 前常脱落词尾 t，读如 nich geglaubt，避免把 t 发得过重。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "geglaubt",
+          "volljährig"
+        ],
+        "contour": "↗",
+        "note": "否定词、分词与从句表语重读，助动词代词轻读压缩；一般疑问升调。"
+      }
     },
     {
       "id": "c14",
@@ -219,7 +346,15 @@
       "startTime": 45.72,
       "endTime": 47.32,
       "german": "– Mal ganz ehrlich:",
-      "chinese": "– 说实话："
+      "chinese": "– 说实话：",
+      "rhythm": {
+        "stressed": [
+          "ganz",
+          "ehrlich"
+        ],
+        "contour": "↗",
+        "note": "小品词mal轻短带过，核心副词重读，冒号引出下文略微停顿上扬。"
+      }
     },
     {
       "id": "c15",
@@ -241,7 +376,16 @@
           "type": "linking",
           "note": "ich 尾音 ch 直接连入 aus 首元音，减弱喉塞音，听感连成 i-chaus。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Seh",
+          "aus",
+          "siebzehn"
+        ],
+        "contour": "↗",
+        "note": "动词与可分前缀及数词重读，代词ich与wie轻读；一般疑问升调。"
+      }
     },
     {
       "id": "c16",
@@ -263,7 +407,16 @@
           "type": "linking",
           "note": "gefragt 尾音 t 与弱读的 hat 衔接紧密，重音落在 fragt 上，hat 轻声带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kompliment",
+          "Ausweis",
+          "gefragt"
+        ],
+        "contour": "↘",
+        "note": "核心名词与过去分词重读，冠词、介词、代词与助动词轻读；句末降调。"
+      }
     },
     {
       "id": "c17",
@@ -279,7 +432,16 @@
           "type": "linking",
           "note": "siehst 尾音 t 与 eben 首元音跨词连读，减弱喉塞音，听感接近 siehs-teben。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "jünger",
+          "aus",
+          "bist"
+        ],
+        "contour": "↘",
+        "note": "比较级形容词jünger为主重音，小品词eben轻读；句末降调。"
+      }
     },
     {
       "id": "c18",
@@ -287,7 +449,14 @@
       "startTime": 55.08,
       "endTime": 56.28,
       "german": "– Danke.",
-      "chinese": "– 谢谢。"
+      "chinese": "– 谢谢。",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "双音节词首音节重读，尾音轻柔带过，表达感谢以平稳降调收尾。"
+      }
     },
     {
       "id": "c19",
@@ -300,10 +469,19 @@
         {
           "phrase": "war ein",
           "spoken": "wa-rein [vaːɐ̯‿aɪ̯n]",
-          "type": "linking",
+          "type": "reduction",
           "note": "war 弱化元音化尾音与 ein 平滑连读，省去硬停顿，听感像 wa-rein。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schöner",
+          "Abend",
+          "gestern"
+        ],
+        "contour": "↘",
+        "note": "形容词、名词与时间副词重读，代词冠词及系动词轻读；句末降调。"
+      }
     },
     {
       "id": "c20",
@@ -319,7 +497,15 @@
           "type": "linking",
           "note": "fand、ich、auch 三词连续跨词连读，前词尾音分别自然带入后词首元音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "fand",
+          "auch"
+        ],
+        "contour": "↘",
+        "note": "核心动词与焦点副词auch重读，代词与肯定词轻读；句末降调收尾。"
+      }
     },
     {
       "id": "c21",
@@ -327,7 +513,15 @@
       "startTime": 64.28,
       "endTime": 66.12,
       "german": "– Ich vermisse dich, Nico.",
-      "chinese": "– 我想你，尼科。"
+      "chinese": "– 我想你，尼科。",
+      "rhythm": {
+        "stressed": [
+          "vermisse",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "实义动词与人名重读抒情，主宾代词轻读压缩；温柔陈述降调收尾。"
+      }
     },
     {
       "id": "c22",
@@ -343,7 +537,16 @@
           "type": "linking",
           "note": "wir 尾音与 uns 首元音顺滑连读，减弱喉塞音，听感自然连成 wi-runs。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "treffen",
+          "morgen",
+          "kurz"
+        ],
+        "contour": "↘",
+        "note": "动词、时间与副词重读，代词及限定词轻读；两句均果断降调收尾。"
+      }
     },
     {
       "id": "c23",
@@ -365,7 +568,17 @@
           "type": "elision",
           "note": "口语中双音节 sehen 常吞掉中间非重读 e，缩略读作单音节 sehn。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Egal",
+          "wie",
+          "muss",
+          "sehen"
+        ],
+        "contour": "↗",
+        "note": "前半句陈述降调强调必须见面，句末加上征询词Hm明显上扬收尾。"
+      }
     },
     {
       "id": "c24",
@@ -373,7 +586,22 @@
       "startTime": 73.88,
       "endTime": 76.44,
       "german": "– Ich schreibe dir.",
-      "chinese": "– 我会给你发消息的。"
+      "chinese": "– 我会给你发消息的。",
+      "liaisons": [
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "schreibe"
+        ],
+        "contour": "↘",
+        "note": "仅中心动词schreibe重读，主语与第三格代词轻读；句末降调。"
+      }
     }
   ]
 }

@@ -19,7 +19,16 @@
           "type": "elision",
           "note": "und 在辅音前弱读脱落词尾 -d，与缩略词 zum 顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schluss",
+          "Leute",
+          "bestellen"
+        ],
+        "contour": "↘",
+        "note": "名词与句末动词重读，语气词与nur noch轻读；句末降调。"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +44,17 @@
           "type": "linking",
           "note": "eine 词尾非重读 -e 弱化后与元音开头的 App 顺滑衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "entwickelt",
+          "Firma",
+          "App",
+          "Angebot"
+        ],
+        "contour": "↘",
+        "note": "动词与核心名词重读，物主代词与介词轻读压缩；句末降调。"
+      }
     },
     {
       "id": "c3",
@@ -50,8 +69,24 @@
           "spoken": "un-deine [ʊnt‿aɪ̯nə]",
           "type": "linking",
           "note": "und 词尾辅音与 eine 首元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Richtig",
+          "Flyer",
+          "Website",
+          "erstellen"
+        ],
+        "contour": "↘",
+        "note": "副词、名词与不定式重读，助动词与冠词轻读；句末降调。"
+      }
     },
     {
       "id": "c4",
@@ -67,7 +102,17 @@
           "type": "assimilation",
           "note": "von 的鼻音与 den 顺滑同化连读，词尾 -en 弱化成鼻音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gerichte",
+          "Kunden",
+          "App",
+          "bestellt"
+        ],
+        "contour": "↘",
+        "note": "核心名词与过去分词重读，停顿词与介词轻读；句末降调。"
+      }
     },
     {
       "id": "c5",
@@ -75,7 +120,16 @@
       "startTime": 21.36,
       "endTime": 23.2,
       "german": "– Okay. Die Leute bestellen über die App",
-      "chinese": "– 好。大家通过应用程序下单，"
+      "chinese": "– 好。大家通过应用程序下单，",
+      "rhythm": {
+        "stressed": [
+          "Leute",
+          "bestellen",
+          "App"
+        ],
+        "contour": "↗",
+        "note": "主语、动词与名词重读，介词短语轻读；句意未完微扬衔接。"
+      }
     },
     {
       "id": "c6",
@@ -97,7 +151,16 @@
           "type": "linking",
           "note": "wird 词尾辅音与弱读代词 es 跨词连读，过渡流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Yaras",
+          "Fahrrädern",
+          "ausgeliefert"
+        ],
+        "contour": "↘",
+        "note": "专有名词、名词与分词重读，助动词与代词轻读；句末降调。"
+      }
     },
     {
       "id": "c7",
@@ -113,7 +176,15 @@
           "type": "elision",
           "note": "ist 在辅音 das 前常弱读脱落词尾 -t，连成 is das。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Prinzip",
+          "richtig"
+        ],
+        "contour": "↘",
+        "note": "名词与形容词重读，介词与系动词轻读带过；句末降调。"
+      }
     },
     {
       "id": "c8",
@@ -121,7 +192,14 @@
       "startTime": 27.72,
       "endTime": 28.72,
       "german": "– Aber das Besondere ist:",
-      "chinese": "– 不过特别之处在于："
+      "chinese": "– 不过特别之处在于：",
+      "rhythm": {
+        "stressed": [
+          "Besondere"
+        ],
+        "contour": "↗",
+        "note": "名词化形容词重读，连词与系动词轻读；引出下文语调微扬。"
+      }
     },
     {
       "id": "c9",
@@ -137,7 +215,17 @@
           "type": "linking",
           "note": "两个元音词尾与词首之间弱化喉塞音，气流不断顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wählen",
+          "fertige",
+          "Mahlzeit",
+          "bestellen"
+        ],
+        "contour": "↗",
+        "note": "动词与修饰名词短语重读，虚词轻读；选择从句未完语调微扬。"
+      }
     },
     {
       "id": "c10",
@@ -145,7 +233,23 @@
       "startTime": 31.28,
       "endTime": 32.6,
       "german": "oder nur die Zutaten.",
-      "chinese": "或者只买食材。"
+      "chinese": "或者只买食材。",
+      "liaisons": [
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "nur",
+          "Zutaten"
+        ],
+        "contour": "↘",
+        "note": "对比副词与名词重读，连词与定冠词轻读；选择句末降调。"
+      }
     },
     {
       "id": "c11",
@@ -161,7 +265,17 @@
           "type": "contraction",
           "note": "动词词尾 -t 与 du 融合并伴随弱读，口语常缩读作 meinste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Meinst",
+          "wirklich",
+          "Angebot",
+          "angenommen"
+        ],
+        "contour": "↗",
+        "note": "动词、副词与名词分词重读，虚词轻读；一般疑问句末上扬。"
+      }
     },
     {
       "id": "c12",
@@ -169,7 +283,14 @@
       "startTime": 34.88,
       "endTime": 36.0,
       "german": "– Na klar.",
-      "chinese": "– 那当然。"
+      "chinese": "– 那当然。",
+      "rhythm": {
+        "stressed": [
+          "klar"
+        ],
+        "contour": "↘",
+        "note": "核心形容词重读，语气词na轻读压缩；肯定回答降调收尾。"
+      }
     },
     {
       "id": "c13",
@@ -184,8 +305,24 @@
           "spoken": "Ge-rich-tes [ɡəˈʁɪçtə‿əs]",
           "type": "linking",
           "note": "词尾弱读元音 -e 与代词 es 融合连读，减弱喉塞音。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "App",
+          "gezeigt",
+          "Vegetarier",
+          "Veganer"
+        ],
+        "contour": "↗",
+        "note": "核心名词与分词重读，功能词与介词轻读；列举未完语调微扬。"
+      }
     },
     {
       "id": "c14",
@@ -200,8 +337,23 @@
           "spoken": "da-nauch [dan‿aʊ̯x]",
           "type": "linking",
           "note": "前词鼻音 n 与 auch 首双元音跨词连读，顺滑带出元音。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Menschen",
+          "Laktoseintoleranz",
+          "geachtet"
+        ],
+        "contour": "↘",
+        "note": "长复合词与句末分词重读，介词副词轻读；陈述句末降调。"
+      }
     },
     {
       "id": "c15",
@@ -223,7 +375,16 @@
           "type": "elision",
           "note": "口语中 nicht 词尾 -t 常弱读脱落，念作 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wirklich",
+          "nicht",
+          "gesehen"
+        ],
+        "contour": "↘",
+        "note": "副词、否定词与分词重读，助动词与代词轻读；句末降调。"
+      }
     },
     {
       "id": "c16",
@@ -238,8 +399,24 @@
           "spoken": "da-sist [das‿ɪst]",
           "type": "linking",
           "note": "s 与 ist 首元音跨词连读，减弱喉塞音。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "super",
+          "wozu",
+          "brauchen",
+          "Investor"
+        ],
+        "contour": "↘",
+        "note": "形容词、疑问词与名词重读，虚词轻读；特殊疑问句末降调。"
+      }
     },
     {
       "id": "c17",
@@ -261,7 +438,16 @@
           "type": "elision",
           "note": "句末快语速中 nicht 常弱读脱落词尾 -t，收音轻短。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "teuer",
+          "Ganze",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "形容词、名词与否定词重读，doch与gar轻读；句末降调。"
+      }
     },
     {
       "id": "c18",
@@ -277,7 +463,17 @@
           "type": "linking",
           "note": "词尾 -en 弱化为成音节鼻音后，直接与 andere 首元音连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Konzept",
+          "funktioniert",
+          "Restaurants",
+          "einsteigen"
+        ],
+        "contour": "↘",
+        "note": "主从句名词与动词重读，冠词与助动词轻读；句末降调收尾。"
+      }
     },
     {
       "id": "c19",
@@ -292,8 +488,22 @@
           "spoken": "in-der / in-ner [ɪn dɛɐ̯]",
           "type": "assimilation",
           "note": "n 与齿龈音 d 同化连读，日常快读常听起来像 inner。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "ganzen",
+          "Stadt"
+        ],
+        "contour": "↗",
+        "note": "形容词与名词重读，助动词与介词短语轻读；句意未完微扬。"
+      }
     },
     {
       "id": "c20",
@@ -308,8 +518,24 @@
           "spoken": "un-dir-gend-wann [ʊnt‿ˈɪʁɡn̩tvan]",
           "type": "linking",
           "note": "und 词尾辅音与 irgendwann 首元音跨词连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "irgendwann",
+          "ganzen",
+          "Land",
+          "liefern"
+        ],
+        "contour": "↘",
+        "note": "时间副词、名词与动词重读，连词介词轻读；陈述句末降调。"
+      }
     },
     {
       "id": "c21",
@@ -325,7 +551,15 @@
           "type": "elision",
           "note": "犹豫停顿前 nicht 词尾 -t 常弱读脱落，念成 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "nicht"
+        ],
+        "contour": "↗",
+        "note": "动词与否定词重读，人称代词轻读；犹豫拖音语调微扬悬念。"
+      }
     },
     {
       "id": "c22",
@@ -347,7 +581,16 @@
           "type": "linking",
           "note": "s 与 ist 首元音连读，快语速中弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tarek",
+          "komm",
+          "Chance"
+        ],
+        "contour": "↘",
+        "note": "呼语、动词与名词重读，schon与虚词轻读；感叹句末降调。"
+      }
     },
     {
       "id": "c23",
@@ -355,7 +598,24 @@
       "startTime": 70.64,
       "endTime": 73.56,
       "german": "– Dieser Investor, wann können wir den treffen?",
-      "chinese": "– 你说的那位投资人，我们什么时候能跟他见面？"
+      "chinese": "– 你说的那位投资人，我们什么时候能跟他见面？",
+      "liaisons": [
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Investor",
+          "wann",
+          "treffen"
+        ],
+        "contour": "↘",
+        "note": "主题名词、疑问词与动词重读，代词轻读；特殊疑问句降调。"
+      }
     },
     {
       "id": "c24",
@@ -371,7 +631,16 @@
           "type": "elision",
           "note": "und 在辅音 z 前词尾 -d 常弱读脱落，直接连向 Zeit。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "willst",
+          "Zeit",
+          "sofort"
+        ],
+        "contour": "↘",
+        "note": "从句动词、名词与结尾副词重读，虚词轻读；句末干脆降调。"
+      }
     }
   ]
 }

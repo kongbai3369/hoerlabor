@@ -25,7 +25,16 @@
           "type": "elision",
           "note": "词尾 t 在辅音前常弱读脱落，听感接近 nich，跟读时不必重爆破。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Jugend",
+          "nicht",
+          "durchgekommen"
+        ],
+        "contour": "↘",
+        "note": "介词、物主代词与助动词轻读，名词、否定词及过去分词重读降调。"
+      }
     },
     {
       "id": "c2",
@@ -33,7 +42,16 @@
       "startTime": 13.24,
       "endTime": 15.56,
       "german": "– Was? Womit nicht?",
-      "chinese": "– 什么？指哪件事？"
+      "chinese": "– 什么？指哪件事？",
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "Womit",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "疑问词与否定词短促重读，情绪惊讶紧凑，特殊疑问降调收尾。"
+      }
     },
     {
       "id": "c3",
@@ -41,7 +59,14 @@
       "startTime": 15.72,
       "endTime": 18.0,
       "german": "– Na, mit dieser Handygeschichte.",
-      "chinese": "– 喏，就是手机那件事。"
+      "chinese": "– 喏，就是手机那件事。",
+      "rhythm": {
+        "stressed": [
+          "Handygeschichte"
+        ],
+        "contour": "↘",
+        "note": "感叹词、介词与指示代词轻读连带，复合长名词核心重读降调。"
+      }
     },
     {
       "id": "c4",
@@ -57,7 +82,15 @@
           "type": "linking",
           "note": "mich 尾音与 an 首元音平滑连读，喉塞音弱化，听感连成一词。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "froh",
+          "angerufen"
+        ],
+        "contour": "↘",
+        "note": "形容词与从句过去分词重读，代词、连词、系动词与助动词轻读。"
+      }
     },
     {
       "id": "c5",
@@ -79,7 +112,16 @@
           "type": "elision",
           "note": "快语速中词尾 t 常省略不爆破，听感直接收尾为 jetz。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Handy",
+          "jetzt",
+          "zurückbekommen"
+        ],
+        "contour": "↘",
+        "note": "句首应答词、连词与助动词轻读，名词、时间词与分词重读降调。"
+      }
     },
     {
       "id": "c6",
@@ -87,7 +129,15 @@
       "startTime": 25.8,
       "endTime": 27.72,
       "german": "– Aber vor 50 Jahren?",
-      "chinese": "– 不过50年前呢？"
+      "chinese": "– 不过50年前呢？",
+      "rhythm": {
+        "stressed": [
+          "50",
+          "Jahren"
+        ],
+        "contour": "↗",
+        "note": "连词与介词轻读过渡，数字与时间名词重读并伴随疑问上扬。"
+      }
     },
     {
       "id": "c7",
@@ -108,8 +158,23 @@
           "spoken": "wa-rn̩ [ˈvaːʁən]",
           "type": "assimilation",
           "note": "词尾 -en 的非重读 e 脱落，与 r 顺滑连缀成轻短鼻音。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Damals",
+          "jung",
+          "Handys"
+        ],
+        "contour": "↘",
+        "note": "时间副词、形容词与名词重读，系动词、连词与否定冠词轻读降调。"
+      }
     },
     {
       "id": "c8",
@@ -131,7 +196,17 @@
           "type": "linking",
           "note": "gab 尾音清化为 p 并与 auch 首元音连读，弱化元音前喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Früher",
+          "nicht",
+          "einfach",
+          "Telefone"
+        ],
+        "contour": "↘",
+        "note": "时间对比词、否定形容词与名词重读，连词、代词与小品词轻读。"
+      }
     },
     {
       "id": "c9",
@@ -153,7 +228,16 @@
           "type": "linking",
           "note": "wir 弱化尾音 r 轻带并与 auch 首元音连读，避免中间停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nachbarn",
+          "manchmal",
+          "benutzen"
+        ],
+        "contour": "↘",
+        "note": "名词、频率副词与实义动词重读，代词、情态动词与小品词轻读。"
+      }
     },
     {
       "id": "c10",
@@ -174,8 +258,24 @@
           "spoken": "nich-zu [nɪç‿tsuː]",
           "type": "elision",
           "note": "nicht 尾音 t 在辅音前常弱读脱落，口语听感接近 nich zu。"
+        },
+        {
+          "phrase": "Vater",
+          "spoken": "Vata [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vater",
+          "Apparat",
+          "Frankreich",
+          "anrufen"
+        ],
+        "contour": "↘",
+        "note": "核心名词与句末动词构成重音骨架，介词冠词、情态动词轻读压缩。"
+      }
     },
     {
       "id": "c11",
@@ -183,7 +283,15 @@
       "startTime": 52.96,
       "endTime": 54.8,
       "german": "Das war viel zu teuer.",
-      "chinese": "那样话费太贵了。"
+      "chinese": "那样话费太贵了。",
+      "rhythm": {
+        "stressed": [
+          "viel",
+          "teuer"
+        ],
+        "contour": "↘",
+        "note": "代词与系动词轻读带过，程度词与形容词构成对比重读并降调。"
+      }
     },
     {
       "id": "c12",
@@ -204,8 +312,24 @@
           "spoken": "un-Freunde [ʊn‿ˈfʁɔʏ̯ndə]",
           "type": "elision",
           "note": "und 在辅音前尾音 d 脱落，弱读为 un 后连向 Freunde。"
+        },
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Briefe",
+          "Familie",
+          "Freunde",
+          "schreiben"
+        ],
+        "contour": "↘",
+        "note": "名词群与句末动词重读，代词、情态动词与介词连词轻读压缩。"
+      }
     },
     {
       "id": "c13",
@@ -221,7 +345,17 @@
           "type": "linking",
           "note": "teurer 弱化尾音与 als 首元音自然连读，舌位顺滑衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Telefonieren",
+          "früher",
+          "teurer",
+          "heute"
+        ],
+        "contour": "↘",
+        "note": "主语动名词与时间对比词、比较级重读，系动词与比较连词轻读。"
+      }
     },
     {
       "id": "c14",
@@ -242,8 +376,22 @@
           "spoken": "wa-rn̩ [ˈvaːʁən]",
           "type": "assimilation",
           "note": "词尾 -en 弱化同化，口语中常轻读成短促鼻音收尾。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "anders",
+          "jung"
+        ],
+        "contour": "↘",
+        "note": "代词、连词与系动词轻读压缩，表语副词与形容词双峰重读降调。"
+      }
     },
     {
       "id": "c15",
@@ -264,8 +412,24 @@
           "spoken": "nich-so [nɪç‿zoː]",
           "type": "elision",
           "note": "nicht 尾音 t 在 s 前脱落，听感直接连成 nich-so。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Internet",
+          "nicht",
+          "viele",
+          "Autos"
+        ],
+        "contour": "↘",
+        "note": "应答词、代词与常见动词轻读，两个宾语名词与否定数量词重读。"
+      }
     },
     {
       "id": "c16",
@@ -281,7 +445,16 @@
           "type": "elision",
           "note": "und 尾音 d 在 d 前脱落同化，连读成短促的 un-die。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Leute",
+          "mehr",
+          "Zeit"
+        ],
+        "contour": "↘",
+        "note": "连词、冠词与小品词轻读带过，主语名词与比较量词时间重读降调。"
+      }
     },
     {
       "id": "c17",
@@ -303,7 +476,17 @@
           "type": "elision",
           "note": "句末 ist 在自然口语中尾音 t 常弱读脱落，读感接近 is。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Manchmal",
+          "schade",
+          "heute",
+          "schnell"
+        ],
+        "contour": "↘",
+        "note": "时间词、情感词与速度副词重读，代词、连词与系动词轻读压缩。"
+      }
     },
     {
       "id": "c18",
@@ -325,7 +508,17 @@
           "type": "linking",
           "note": "kommst 尾音 t 与 immer 首元音直接连读，语流更紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "immer",
+          "erreichbar",
+          "schnell",
+          "überallhin"
+        ],
+        "contour": "↘",
+        "note": "频度副词、形容词与方向副词重读，人称代词与连词轻读连带。"
+      }
     },
     {
       "id": "c19",
@@ -346,8 +539,24 @@
           "spoken": "in-dn̩ [ɪn‿deːn]",
           "type": "assimilation",
           "note": "两个相邻鼻音顺滑同化衔接，den 冠词常弱读轻带。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kind",
+          "Zug",
+          "Urlaub",
+          "gefahren"
+        ],
+        "contour": "↘",
+        "note": "从句名词与交通、度假名词及分词重读，冠词、介词与助动词轻读。"
+      }
     },
     {
       "id": "c20",
@@ -362,8 +571,24 @@
           "spoken": "nich [nɪç]",
           "type": "elision",
           "note": "nicht 在辅音前尾音 t 常弱读脱落，听感接近 nich。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Damals",
+          "nicht",
+          "geflogen",
+          "Zeiten"
+        ],
+        "contour": "↘",
+        "note": "时间词、否定词、分词及感叹名词重读，代词与助动词轻读降调。"
+      }
     },
     {
       "id": "c21",
@@ -379,7 +604,17 @@
           "type": "elision",
           "note": "nicht 尾音 t 在 s 前脱落，与 sehen 顺滑衔接成 nich-sehen。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "manchmal",
+          "jahrelang",
+          "nicht",
+          "sehen"
+        ],
+        "contour": "↘",
+        "note": "代词与情态动词轻读压缩，时间副词、否定词与动词重读降调。"
+      }
     },
     {
       "id": "c22",
@@ -395,7 +630,17 @@
           "type": "linking",
           "note": "war 轻带 r 音后直接连向 ein，避免生硬的喉塞停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "dann",
+          "Wiedersehen",
+          "ganz",
+          "Besonderes"
+        ],
+        "contour": "↘",
+        "note": "停顿蓄势后重逢名词与程度形容词重读，连词、冠词与系动词轻读。"
+      }
     },
     {
       "id": "c23",
@@ -410,8 +655,24 @@
           "spoken": "wün-schich [ˈvʏnʃ‿ɪç]",
           "type": "elision",
           "note": "wünsche 词尾 -e 在快语速中弱读脱落，与 ich 连成 wünsch-ich。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Manchmal",
+          "wünsche",
+          "alten",
+          "Zeiten"
+        ],
+        "contour": "↘",
+        "note": "时间词、动词与形容词名词重读，代词、冠词及句首应答词轻读。"
+      }
     },
     {
       "id": "c24",
@@ -419,7 +680,16 @@
       "startTime": 109.96,
       "endTime": 112.4,
       "german": "– Reichen 200 Jahre?",
-      "chinese": "– 200年够吗？"
+      "chinese": "– 200年够吗？",
+      "rhythm": {
+        "stressed": [
+          "Reichen",
+          "200",
+          "Jahre"
+        ],
+        "contour": "↗",
+        "note": "一般疑问句动词、数字与名词依次重读，句末语调明显上扬提问。"
+      }
     }
   ]
 }

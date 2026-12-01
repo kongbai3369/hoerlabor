@@ -19,7 +19,15 @@
           "type": "contraction",
           "note": "日常快语速中，动词与代词常融合弱读，听感接近 haste，连读时 t 与 d 合并。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kurz",
+          "Zeit"
+        ],
+        "contour": "↗",
+        "note": "修饰语与核心名词Zeit重读，助动词与代词du轻读；一般疑问上扬。"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +35,14 @@
       "startTime": 13.88,
       "endTime": 14.64,
       "german": "– Ja.",
-      "chinese": "– 有。"
+      "chinese": "– 有。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单音节肯定词重读，语气简洁自然；口语回应句末平稳降调收尾。"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +50,14 @@
       "startTime": 14.68,
       "endTime": 15.24,
       "german": "– Hey!",
-      "chinese": "– 嗨！"
+      "chinese": "– 嗨！",
+      "rhythm": {
+        "stressed": [
+          "Hey"
+        ],
+        "contour": "↘",
+        "note": "单音节打招呼词重读，语气轻快自然；呼唤问候句末降调收尾。"
+      }
     },
     {
       "id": "c4",
@@ -43,7 +65,14 @@
       "startTime": 15.28,
       "endTime": 15.88,
       "german": "– Hey!",
-      "chinese": "– 嗨！"
+      "chinese": "– 嗨！",
+      "rhythm": {
+        "stressed": [
+          "Hey"
+        ],
+        "contour": "↘",
+        "note": "单音节回应招呼重读，节奏简短明快；礼貌回应句末降调收尾。"
+      }
     },
     {
       "id": "c5",
@@ -59,7 +88,15 @@
           "type": "assimilation",
           "note": "词尾 -en 的 e 脱落，双唇音 b 将鼻音 n 同化为 m，常听成双唇音收尾的 ham。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Neuigkeiten",
+          "Investor"
+        ],
+        "contour": "↘",
+        "note": "两个核心消息名词重读，es gibt与代词冠词轻读；兴奋感叹降调。"
+      }
     },
     {
       "id": "c6",
@@ -67,7 +104,14 @@
       "startTime": 21.4,
       "endTime": 22.76,
       "german": "– Yes!",
-      "chinese": "– 太棒了！"
+      "chinese": "– 太棒了！",
+      "rhythm": {
+        "stressed": [
+          "Yes"
+        ],
+        "contour": "↘",
+        "note": "单音节英语感叹词重读，情绪激动饱满；欢呼感叹句末干脆降调收尾。"
+      }
     },
     {
       "id": "c7",
@@ -75,7 +119,15 @@
       "startTime": 23.84,
       "endTime": 26.48,
       "german": "– Was? Einfach so?",
-      "chinese": "– 什么？就这么成了？"
+      "chinese": "– 什么？就这么成了？",
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "Einfach"
+        ],
+        "contour": "↗",
+        "note": "疑问词与副词einfach重读，表达难以置信的追问；惊愕问句上扬。"
+      }
     },
     {
       "id": "c8",
@@ -97,7 +149,17 @@
           "type": "linking",
           "note": "gibt 词尾清辅音 t 与后词 uns 词首元音连读，喉塞音弱化，听起来像一个词。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nicht",
+          "ganz",
+          "vier",
+          "Wochen"
+        ],
+        "contour": "↘",
+        "note": "否定短语与数量时间名词重读，代词与动词gibt轻读带过；降调。"
+      }
     },
     {
       "id": "c9",
@@ -118,8 +180,23 @@
           "spoken": "i-nei-nem [ɪn‿ˈaɪ̯nəm]",
           "type": "linking",
           "note": "介词 in 的尾音 n 与 einem 首元音连读，喉塞音减弱，听起来像“i-neinem”。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lieferservice",
+          "Monat",
+          "starten"
+        ],
+        "contour": "↘",
+        "note": "核心名词与句末动词重读，引导短语、情态动词与介词轻读；降调。"
+      }
     },
     {
       "id": "c10",
@@ -135,7 +212,16 @@
           "type": "linking",
           "note": "介词 In 与 einem 跨词连音，词首元音喉塞音弱化，连成顺滑的“i-neinem”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Monat",
+          "Wozu",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "反问时间后，疑问词与形容词gut重读，小品词denn轻读；降调。"
+      }
     },
     {
       "id": "c11",
@@ -154,10 +240,20 @@
         {
           "phrase": "wir es",
           "spoken": "wie-res [viːɐ̯‿ɛs]",
-          "type": "linking",
+          "type": "reduction",
           "note": "wir 词尾元音化 r 与弱读代词 es 自然顺滑连读，语流中几乎没有停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sehen",
+          "wirklich",
+          "ernst",
+          "meinen"
+        ],
+        "contour": "↘",
+        "note": "动词、副词与从句核心重读，语气词、连词与代词轻读压缩；降调。"
+      }
     },
     {
       "id": "c12",
@@ -185,7 +281,17 @@
           "type": "elision",
           "note": "连词 und 在辅音 s 前词尾 d 常脱落，弱读为 un 并与 so 顺滑衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "ernst",
+          "brauchen",
+          "Zeit",
+          "Planen"
+        ],
+        "contour": "↘",
+        "note": "核心形容词、动词与名词重读，代词、连词及句尾und so轻读；降调。"
+      }
     },
     {
       "id": "c13",
@@ -200,8 +306,24 @@
           "spoken": "schaf-fn̩ [ˈʃafn̩]",
           "type": "assimilation",
           "note": "词尾 -en 的 e 脱落，f 后直接带出成音节鼻音 n，嘴型不松开直接鼻腔共鸣。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schaffen",
+          "nie",
+          "Leben",
+          "Wochen"
+        ],
+        "contour": "↘",
+        "note": "动词、强否定短语与时间名词重读，代词与介词轻读；感叹降调收尾。"
+      }
     },
     {
       "id": "c14",
@@ -217,7 +339,17 @@
           "type": "linking",
           "note": "wir 词尾弱化 r 与介词 am 词首元音连读，弱读不重停，形成顺滑的过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wozu",
+          "brauchen",
+          "meisten",
+          "Zeit"
+        ],
+        "contour": "↘",
+        "note": "疑问词、动词与名词重读，代词wir与介词轻读；特殊疑问降调。"
+      }
     },
     {
       "id": "c15",
@@ -232,8 +364,24 @@
           "spoken": "zu-maus-bau-n̩ [t͡sʊm‿ˈaʊ̯sbaʊ̯ən]",
           "type": "linking",
           "note": "缩略词 zum 词尾 m 与 Ausbauen 词首元音跨词连音，注意减弱喉塞音硬切。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bestimmt",
+          "Zeit",
+          "Ausbauen",
+          "Küche"
+        ],
+        "contour": "↘",
+        "note": "副词、时间与动名词短语重读，语气词、代词与冠词轻读；句末降调。"
+      }
     },
     {
       "id": "c16",
@@ -249,7 +397,17 @@
           "type": "linking",
           "note": "连词 wenn 尾音 n 与弱读代词 es 连读，听感接近“wen-nes”，带过即可。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "dauert",
+          "mindestens",
+          "drei",
+          "läuft"
+        ],
+        "contour": "↘",
+        "note": "动词、副词、数词与条件动词重读，代词与连词轻读带过；降调收尾。"
+      }
     },
     {
       "id": "c17",
@@ -264,8 +422,24 @@
           "spoken": "ein-zu-stel-ln̩ [ˈaɪ̯nt͡suʃtɛln̩]",
           "type": "assimilation",
           "note": "动词不定式词尾 -en 的 e 弱化脱落，l 后直接接成音节鼻音 n，发音干脆。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "brauchen",
+          "Wochen",
+          "Personal",
+          "einzustellen"
+        ],
+        "contour": "↘",
+        "note": "动词、时间与动宾短语重读，小品词noch与数量词轻读压缩；降调。"
+      }
     },
     {
       "id": "c18",
@@ -287,7 +461,16 @@
           "type": "elision",
           "note": "nicht 词尾 t 在辅音 s 前常弱读脱落，直接由 ch 滑向后面的 so。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "einfach",
+          "eingearbeitet"
+        ],
+        "contour": "↘",
+        "note": "否定词、形容词与分词重读，小品词ja/noch及助动词轻读；降调。"
+      }
     },
     {
       "id": "c19",
@@ -309,7 +492,15 @@
           "type": "contraction",
           "note": "第二人称动词词尾 -st 与 du 融合缩读，两个 t/d 合并，快语速常听成 muste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "疑问词与动词machen重读，代词、情态动词及noch轻读；降调。"
+      }
     },
     {
       "id": "c20",
@@ -331,7 +522,17 @@
           "type": "linking",
           "note": "und 词尾清化辅音 t 与后面元音 ü 跨词连读，减弱喉塞音，语流更自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "erstelle",
+          "App",
+          "Webseite",
+          "Businessplan"
+        ],
+        "contour": "↘",
+        "note": "动词与三个核心宾语重读，代词、冠词与连词轻读连贯；陈述降调收尾。"
+      }
     },
     {
       "id": "c21",
@@ -339,7 +540,15 @@
       "startTime": 68.12,
       "endTime": 69.84,
       "german": "Aber das geht relativ schnell.",
-      "chinese": "不过这些弄起来还算快。"
+      "chinese": "不过这些弄起来还算快。",
+      "rhythm": {
+        "stressed": [
+          "relativ",
+          "schnell"
+        ],
+        "contour": "↘",
+        "note": "程度副词与速度副词重读，连词、代词与动词geht轻读；句末降调。"
+      }
     },
     {
       "id": "c22",
@@ -354,8 +563,24 @@
           "spoken": "weiß-nich [vaɪ̯s‿nɪç]",
           "type": "elision",
           "note": "口语中 nicht 词尾的 t 常弱读脱落，与前面动词紧密衔接，听起来更轻快。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "stressig",
+          "weiß",
+          "nicht",
+          "schaffen"
+        ],
+        "contour": "↘",
+        "note": "形容词、动词与否定词重读，系动词、连词与代词轻读；担忧降调收尾。"
+      }
     },
     {
       "id": "c23",
@@ -377,7 +602,17 @@
           "type": "linking",
           "note": "nicht 尾音 t 与 einfach 首元音连读，喉塞音减弱，听感似 nich-teinfach。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Arbeit",
+          "Restaurant",
+          "nicht",
+          "schließen"
+        ],
+        "contour": "↘",
+        "note": "名词、否定词与动词重读，小品词ja与情态动词轻读；句末降调。"
+      }
     },
     {
       "id": "c24",
@@ -392,8 +627,23 @@
           "spoken": "kön-n̩ [ˈkœnən / kœnː]",
           "type": "assimilation",
           "note": "口语中双音节词尾 -en 弱化吞并，两个 n 融合为拉长的鼻音，只读一拍半。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Termin",
+          "nicht",
+          "verschieben"
+        ],
+        "contour": "↗",
+        "note": "名词、否定词与句末动词重读，情态动词、代词与冠词轻读；疑问上扬。"
+      }
     },
     {
       "id": "c25",
@@ -409,7 +659,15 @@
           "type": "linking",
           "note": "连词 Und 词尾辅音与弱读代词 es 连读，喉塞音几乎消失，听感接近“un-des”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "Bedingung"
+        ],
+        "contour": "↗",
+        "note": "否定词与核心名词Bedingung重读，小品词noch轻读；悬念上扬。"
+      }
     }
   ]
 }

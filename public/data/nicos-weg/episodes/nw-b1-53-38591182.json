@@ -19,7 +19,15 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音，注意不要把 e 读得太饱满。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "gerufen"
+        ],
+        "contour": "↘",
+        "note": "招呼词微扬试探，后句代词与助动词轻读，句末分词重读；降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +43,17 @@
           "type": "linking",
           "note": "快语速中 ist 与 uns 喉塞音弱化连读，t 常轻读一带而过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ganze",
+          "wirklich",
+          "unglaublich",
+          "peinlich"
+        ],
+        "contour": "↗",
+        "note": "代词与系动词轻读带过，程度副词与表语形容词重读；句末微扬待续"
+      }
     },
     {
       "id": "c3",
@@ -50,8 +68,23 @@
           "spoken": "u-mein [ʊm‿aɪ̯n]",
           "type": "linking",
           "note": "介词 um 尾音 m 与不定冠词 ein 连读，弱化首元音前的喉塞音。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "handelt",
+          "ärgerliches",
+          "Missverständnis"
+        ],
+        "contour": "↘",
+        "note": "连词、形式主语、反身代词及介词冠词轻读，核心实词重读；降调"
+      }
     },
     {
       "id": "c4",
@@ -59,7 +92,14 @@
       "startTime": 18.56,
       "endTime": 19.6,
       "german": "– Ein Missverständnis?",
-      "chinese": "– 误会？"
+      "chinese": "– 误会？",
+      "rhythm": {
+        "stressed": [
+          "Missverständnis"
+        ],
+        "contour": "↗",
+        "note": "不定冠词Ein短促轻读，复合名词重音落在第三音节；疑问句上扬"
+      }
     },
     {
       "id": "c5",
@@ -75,7 +115,15 @@
           "type": "linking",
           "note": "das 尾音 s 与 aber 首元音自然连读，不刻意停顿断开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "alles",
+          "erklären"
+        ],
+        "contour": "↘",
+        "note": "应答词、代词、情态动词与连词轻读压缩，突出句末动词；降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -83,7 +131,14 @@
       "startTime": 21.64,
       "endTime": 22.08,
       "german": "– Mhm.",
-      "chinese": "– 嗯。"
+      "chinese": "– 嗯。",
+      "rhythm": {
+        "stressed": [
+          "Mhm"
+        ],
+        "contour": "↘",
+        "note": "双音节哼声应答平稳轻吐，第二音节略加重；表示听取后语调收落"
+      }
     },
     {
       "id": "c7",
@@ -91,7 +146,14 @@
       "startTime": 22.12,
       "endTime": 22.84,
       "german": "– Max?",
-      "chinese": "– 马克斯？"
+      "chinese": "– 马克斯？",
+      "rhythm": {
+        "stressed": [
+          "Max"
+        ],
+        "contour": "↗",
+        "note": "单音节人名清晰点名重读，带有示意接话的呼唤语气；句末语调上扬"
+      }
     },
     {
       "id": "c8",
@@ -99,7 +161,14 @@
       "startTime": 22.88,
       "endTime": 23.84,
       "german": "– Ja.",
-      "chinese": "– 好的。"
+      "chinese": "– 好的。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单音节应答词简短有力重读，干脆回应对方示意；陈述语调平稳降落"
+      }
     },
     {
       "id": "c9",
@@ -107,7 +176,16 @@
       "startTime": 24.04,
       "endTime": 27.2,
       "german": "Es war normaler Betrieb zur Mittagszeit.",
-      "chinese": "当时正是午市时间，店里和平常一样正常营业。"
+      "chinese": "当时正是午市时间，店里和平常一样正常营业。",
+      "rhythm": {
+        "stressed": [
+          "normaler",
+          "Betrieb",
+          "Mittagszeit"
+        ],
+        "contour": "↘",
+        "note": "形式主语、系动词及缩合介词轻读，定语名词与时间词重读；降调"
+      }
     },
     {
       "id": "c10",
@@ -123,7 +201,17 @@
           "type": "linking",
           "note": "尾音 ß[s] 与介词 im 首元音连读，保持清擦音顺滑过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "saß",
+          "hinteren",
+          "Bereich"
+        ],
+        "contour": "↘",
+        "note": "缩合介词im弱读连贯，人名、动词与方位名词组依次重读；句末降调"
+      }
     },
     {
       "id": "c11",
@@ -139,7 +227,16 @@
           "type": "assimilation",
           "note": "und 尾音 d 在同部位辅音 d 前同化脱落，直接连成 un-dann。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "begann",
+          "Inge",
+          "husten"
+        ],
+        "contour": "↘",
+        "note": "应答词、连词、副词与zu轻读压缩，动词与人名动作重读；降调收尾"
+      }
     },
     {
       "id": "c12",
@@ -155,7 +252,16 @@
           "type": "linking",
           "note": "Alles 词尾 s 与介词 in 顺滑连读，弱化首元音前的喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Alles",
+          "Ordnung",
+          "Inge"
+        ],
+        "contour": "↗",
+        "note": "介词in短促弱读连贯，核心名词与关切呼语清晰重读；一般疑问上扬"
+      }
     },
     {
       "id": "c13",
@@ -163,7 +269,17 @@
       "startTime": 34.0,
       "endTime": 36.6,
       "german": "– Es klang richtig gefährlich. Sie wurde ganz rot.",
-      "chinese": "– 听起来真的挺危险的，她脸都憋红了。"
+      "chinese": "– 听起来真的挺危险的，她脸都憋红了。",
+      "rhythm": {
+        "stressed": [
+          "klang",
+          "richtig",
+          "gefährlich",
+          "rot"
+        ],
+        "contour": "↘",
+        "note": "代词与过去系动词wurde轻读，程度词与核心表语重读；句末降调"
+      }
     },
     {
       "id": "c14",
@@ -171,7 +287,15 @@
       "startTime": 36.84,
       "endTime": 39.0,
       "german": "– Hier, trink das! Trink das!",
-      "chinese": "– 来，喝这个！快喝下去！"
+      "chinese": "– 来，喝这个！快喝下去！",
+      "rhythm": {
+        "stressed": [
+          "Hier",
+          "trink"
+        ],
+        "contour": "↘",
+        "note": "指示代词das弱读带过，重复祈使动词节奏紧促重读；感叹句末降调"
+      }
     },
     {
       "id": "c15",
@@ -186,8 +310,24 @@
           "spoken": "un-der [ʊn‿deːɐ̯]",
           "type": "elision",
           "note": "und 词尾 d 在辅音 d 前弱化脱落，与定冠词 der 顺滑合并。"
+        },
+        {
+          "phrase": "besser",
+          "spoken": "bessa [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Inge",
+          "Wasser",
+          "Husten",
+          "besser"
+        ],
+        "contour": "↘",
+        "note": "冠词、连词与系动词轻读压缩，核心名词与比较级重读；句末降调"
+      }
     },
     {
       "id": "c16",
@@ -202,8 +342,24 @@
           "spoken": "gin-gaber [ɡɪŋ‿ˈaːbɐ]",
           "type": "linking",
           "note": "ging 鼻音尾音 [ŋ] 直接滑向 aber 首元音，不加生硬停顿。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Inge",
+          "lächelte",
+          "sofort",
+          "Toilette"
+        ],
+        "contour": "↗",
+        "note": "连词、副词与介词轻读压缩，人名、动词与地点名词重读；微扬待续"
+      }
     },
     {
       "id": "c17",
@@ -219,7 +375,15 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音，[x] 后直接收鼻音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "frisch",
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "目的连词、反身代词及不定式zu弱读，形容词与动词重读；句末降调"
+      }
     },
     {
       "id": "c18",
@@ -241,7 +405,17 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化同化为成音节鼻音，不必饱满发出 e。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "geh",
+          "schnell",
+          "frisch",
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "人称与反身代词轻读压缩，核心动词与状态副词依次重读；句末降调"
+      }
     },
     {
       "id": "c19",
@@ -257,7 +431,16 @@
           "type": "linking",
           "note": "zurück 尾音 k 与介词 in 首元音连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zurück",
+          "Küche",
+          "gegangen"
+        ],
+        "contour": "↗",
+        "note": "代词、助动词与介词冠词轻读，方向词、名词与分词重读；微扬待续"
+      }
     },
     {
       "id": "c20",
@@ -273,7 +456,17 @@
           "type": "elision",
           "note": "介词短语弱读，der 中的 r 弱化为央元音 [ɐ]，整体一气呵成。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "offenbar",
+          "mitbekam",
+          "Toilette"
+        ],
+        "contour": "↗",
+        "note": "连词与介词冠词轻读压缩，人名、副词动词与地点重读；尾音微扬待续"
+      }
     },
     {
       "id": "c21",
@@ -288,8 +481,23 @@
           "spoken": "ei-nn̩ [aɪ̯nən] → [aɪ̯n]",
           "type": "assimilation",
           "note": "口语常把 einen 弱缩成一个拉长的鼻音，跟读时轻带过。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wieder",
+          "Hustenanfall",
+          "bekam"
+        ],
+        "contour": "↘",
+        "note": "不定冠词einen弱读带过，副词、复合名词与动词重读；句末降调"
+      }
     },
     {
       "id": "c22",
@@ -310,8 +518,24 @@
           "spoken": "an-ge-brann-tist [ˈanɡəˌbʁant‿ɪst]",
           "type": "linking",
           "note": "词尾 t 与 ist 首元音连读，且 ist 尾音 t 在句末常轻读。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nichts",
+          "mitbekommen",
+          "Tiegelwurst",
+          "angebrannt"
+        ],
+        "contour": "↘",
+        "note": "代副词、助动词、连词与冠词轻读，核心名词与分词重读；句末降调"
+      }
     },
     {
       "id": "c23",
@@ -333,7 +557,15 @@
           "type": "elision",
           "note": "sehen 中的非重读音节弱化，口语常缩读为单音节 sehn。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Küche",
+          "gesehen"
+        ],
+        "contour": "↗",
+        "note": "连词、代词、介词冠词与助动词均轻读，地点名词与分词重读；微扬"
+      }
     },
     {
       "id": "c24",
@@ -349,7 +581,17 @@
           "type": "linking",
           "note": "动词尾音 f 与主语 ich 连读，听感接近“rie-fich”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "laut",
+          "Scheiße",
+          "Tote",
+          "Oma"
+        ],
+        "contour": "↘",
+        "note": "主语代词与冠词轻读，引言副词与引用感叹词加重强调；句末降调"
+      }
     }
   ]
 }

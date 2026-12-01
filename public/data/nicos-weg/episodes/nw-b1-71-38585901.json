@@ -18,8 +18,22 @@
           "spoken": "bis-tu / biste [ˈbɪstə]",
           "type": "contraction",
           "note": "bist 与 du 在快语速中常缩略融合成 bis-tu，词尾轻化时接近 biste。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bist",
+          "sicher"
+        ],
+        "contour": "↗",
+        "note": "一般疑问句核心为 sicher 与句首动词，代词轻读；句末上扬"
+      }
     },
     {
       "id": "c2",
@@ -34,8 +48,24 @@
           "spoken": "al-seinem [als‿ˈaɪ̯nəm]",
           "type": "linking",
           "note": "als 尾音 s 与 einem 首元音连读，消除喉塞停顿，读作 al-seinem。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "leben",
+          "hier",
+          "mehr",
+          "Jahr"
+        ],
+        "contour": "↘",
+        "note": "动词 leben、地点时间词重读，介冠代词轻读；句末降调"
+      }
     },
     {
       "id": "c3",
@@ -51,7 +81,17 @@
           "type": "linking",
           "note": "介词 in 尾音 n 与 unserer 首元音顺滑连读，听感接近 i-nunserer。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Krieg",
+          "Heimat",
+          "lange",
+          "dauern"
+        ],
+        "contour": "↘",
+        "note": "Krieg、Heimat 与 lange dauern 重读，虚词轻读；降调"
+      }
     },
     {
       "id": "c4",
@@ -59,7 +99,16 @@
       "startTime": 15.92,
       "endTime": 17.8,
       "german": "Meine Frau liebt dieses Land",
-      "chinese": "我妻子很喜欢这个国家，"
+      "chinese": "我妻子很喜欢这个国家，",
+      "rhythm": {
+        "stressed": [
+          "Frau",
+          "liebt",
+          "Land"
+        ],
+        "contour": "↗",
+        "note": "Frau、动词 liebt 与 Land 重读，限定词轻读；句末微扬衔接"
+      }
     },
     {
       "id": "c5",
@@ -74,8 +123,24 @@
           "spoken": "ha-die [hat‿diː]",
           "type": "assimilation",
           "note": "hat 尾音 t 与 die 首音 d 同化合并为延长停顿的齿龈塞音，听感接近 ha-die。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tochter",
+          "Chance",
+          "hier",
+          "studieren"
+        ],
+        "contour": "↘",
+        "note": "名词与不定式 studieren 重读，连词冠词与 zu 轻读；降调"
+      }
     },
     {
       "id": "c6",
@@ -90,8 +155,24 @@
           "spoken": "plan’-eine [ˈplaːnə‿aɪ̯nə]",
           "type": "elision",
           "note": "快语速中 plane 词尾 -e 常弱化并滑入后方的 eine，读作 plan’ eine。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "plane",
+          "Zukunft",
+          "hier",
+          "Pepe"
+        ],
+        "contour": "↘",
+        "note": "动词、Zukunft 与人名重读，代词与冠词轻读；句末降调"
+      }
     },
     {
       "id": "c7",
@@ -107,7 +188,16 @@
           "type": "elision",
           "note": "habe 词尾 -e 在日常口语中常弱化省略，读作 hab vor，节奏更干净。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "vor",
+          "gute",
+          "Zukunft"
+        ],
+        "contour": "↘",
+        "note": "可分前缀 vor 与 gute Zukunft 重读，功能词轻读；降调"
+      }
     },
     {
       "id": "c8",
@@ -122,8 +212,24 @@
           "spoken": "nich-tau-seinem [nɪçt‿aʊ̯s‿aɪ̯nəm]",
           "type": "linking",
           "note": "nicht、aus、einem 连续弱化喉塞音，辅音 t 与 s 顺滑连入后续元音。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fachmann",
+          "Ibrahim",
+          "kommst",
+          "EU-Land"
+        ],
+        "contour": "↘",
+        "note": "Fachmann、人名与 EU-Land 重读，虚词轻读；句末降调"
+      }
     },
     {
       "id": "c9",
@@ -145,7 +251,17 @@
           "type": "linking",
           "note": "nicht 尾音 t 与 einmal 首元音连读，喉塞音弱化，听感接近 nich-teinmal。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "glaube",
+          "Abschlüsse",
+          "einfach",
+          "anerkannt"
+        ],
+        "contour": "↘",
+        "note": "动词、Abschlüsse 与分词重读，功能词轻读；句末降调收尾"
+      }
     },
     {
       "id": "c10",
@@ -161,7 +277,14 @@
           "type": "linking",
           "note": "weiß 尾音 s 与代词 ich 连读，喉塞音弱化，顺滑读作 wei-ßich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß"
+        ],
+        "contour": "↘",
+        "note": "动词 weiß 强调重读，前后代词轻读带过；句末降调收尾"
+      }
     },
     {
       "id": "c11",
@@ -176,8 +299,24 @@
           "spoken": "wills-tu / willste [ˈvɪlstə]",
           "type": "contraction",
           "note": "willst 与 du 在口语中常缩略融合为 wills-tu，轻读时接近 willste。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "trotzdem",
+          "eigene",
+          "Praxis",
+          "eröffnen"
+        ],
+        "contour": "↗",
+        "note": "转折副词与 Praxis eröffnen 重读；一般疑问句句末上扬"
+      }
     },
     {
       "id": "c12",
@@ -192,8 +331,24 @@
           "spoken": "i-nein [ɪn‿aɪ̯n]",
           "type": "linking",
           "note": "in 与 ein 之间喉塞音弱化并顺滑连读，ein 常轻读为弱化音节。"
+        },
+        {
+          "phrase": "vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nicht",
+          "sofort",
+          "vielleicht",
+          "Jahren"
+        ],
+        "contour": "↘",
+        "note": "否定时间副词与 Jahren 重读，介词数量词轻读；句末降调"
+      }
     },
     {
       "id": "c13",
@@ -214,8 +369,24 @@
           "spoken": "verdien-teine [fɛɐ̯ˈdiːnt‿aɪ̯nə]",
           "type": "linking",
           "note": "verdient 尾音 t 与 eine 首元音连读，取消停顿，顺滑读作 verdien-teine。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gesagt",
+          "Familie",
+          "verdient",
+          "Zukunft"
+        ],
+        "contour": "↘",
+        "note": "动词与 Familie、Zukunft 重读，虚词轻读；句末降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -231,7 +402,14 @@
           "type": "assimilation",
           "note": "词尾 -en 弱读为鼻音成音节 n̩，与前面的唇音连缀收尾，不发饱满的 e。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kämpfen"
+        ],
+        "contour": "↘",
+        "note": "实义动词 kämpfen 坚定重读，代词助动词轻读；句末降调"
+      }
     },
     {
       "id": "c15",
@@ -253,7 +431,16 @@
           "type": "linking",
           "note": "介词 mit 尾音 t 与 einem 首元音连读，听感近似 mi-teinem。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "Job",
+          "Krankenhaus"
+        ],
+        "contour": "↘",
+        "note": "疑问词 Was 与 Job、Krankenhaus 重读，虚词轻读；降调"
+      }
     },
     {
       "id": "c16",
@@ -275,7 +462,16 @@
           "type": "assimilation",
           "note": "词尾 -en 弱读，元音 e 脱落，由鼻音 n 直接成音节收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Abschluss",
+          "anerkennen",
+          "lassen"
+        ],
+        "contour": "↗",
+        "note": "名词 Abschluss 与动词结构重读，功能词轻读；句末微扬"
+      }
     },
     {
       "id": "c17",
@@ -291,7 +487,15 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化，浊塞音 g 与鼻音 n 合并成音节收尾，读作 ab-le-gn̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sprachprüfungen",
+          "ablegen"
+        ],
+        "contour": "↗",
+        "note": "复合名词 Sprachprüfungen 与动词重读，连词轻读；微扬"
+      }
     },
     {
       "id": "c18",
@@ -307,7 +511,16 @@
           "type": "assimilation",
           "note": "词尾 -en 弱读成鼻音成音节，d 与 n 顺滑衔接，听感接近 wer-dn̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mediziner",
+          "neu",
+          "zugelassen"
+        ],
+        "contour": "↘",
+        "note": "Mediziner、neu 与分词重读，连词助动词轻读；句末降调"
+      }
     },
     {
       "id": "c19",
@@ -315,7 +528,14 @@
       "startTime": 56.24,
       "endTime": 57.48,
       "german": "– Verstehe.",
-      "chinese": "– 我明白了。"
+      "chinese": "– 我明白了。",
+      "rhythm": {
+        "stressed": [
+          "Verstehe"
+        ],
+        "contour": "↘",
+        "note": "单词动词 Verstehe 清晰重读，语气平缓；句末降调表示理解"
+      }
     },
     {
       "id": "c20",
@@ -331,7 +551,15 @@
           "type": "linking",
           "note": "Bedarf 尾音 f 与介词 in 首元音连读，喉塞音弱化，听感接近 Bedar-fin。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bedarf",
+          "Deutschland"
+        ],
+        "contour": "↘",
+        "note": "名词 Bedarf 与国名 Deutschland 重读，虚词轻读；降调"
+      }
     },
     {
       "id": "c21",
@@ -339,7 +567,16 @@
       "startTime": 60.4,
       "endTime": 62.84,
       "german": "Es gibt viel zu wenige Hausärzte.",
-      "chinese": "家庭医生实在太少了。"
+      "chinese": "家庭医生实在太少了。",
+      "rhythm": {
+        "stressed": [
+          "viel",
+          "wenige",
+          "Hausärzte"
+        ],
+        "contour": "↘",
+        "note": "程度副词、wenige 与 Hausärzte 重读，主谓轻读；降调"
+      }
     },
     {
       "id": "c22",
@@ -347,7 +584,15 @@
       "startTime": 62.88,
       "endTime": 65.32,
       "german": "Und ich hätte Zeit für meine Familie.",
-      "chinese": "而且那样我就有时间陪家人了。"
+      "chinese": "而且那样我就有时间陪家人了。",
+      "rhythm": {
+        "stressed": [
+          "Zeit",
+          "Familie"
+        ],
+        "contour": "↘",
+        "note": "两个名词 Zeit 与 Familie 重读，连代介词轻读；句末降调"
+      }
     },
     {
       "id": "c23",
@@ -363,7 +608,15 @@
           "type": "linking",
           "note": "als 尾音 s 与 Arzt 首元音连读，取消停顿，听感接近 al-sarzt。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Arzt",
+          "Krankenhaus"
+        ],
+        "contour": "↗",
+        "note": "两个名词 Arzt 与 Krankenhaus 重读，介词轻读；微扬停顿"
+      }
     },
     {
       "id": "c24",
@@ -379,7 +632,14 @@
           "type": "contraction",
           "note": "hast 与 du 在口语中常缩略融合成 has-tu，轻读时接近 haste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Überstunden"
+        ],
+        "contour": "↗",
+        "note": "复合名词 Überstunden 重读，主谓轻快带过；逗号处语调微扬"
+      }
     },
     {
       "id": "c25",
@@ -401,7 +661,16 @@
           "type": "linking",
           "note": "ist 尾音 t 与 anstrengend 首元音连读，消除喉塞停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nachtschichten",
+          "anstrengend",
+          "Pepe"
+        ],
+        "contour": "↘",
+        "note": "列举名词、形容词与人名重读，代词系动词轻读；句末降调"
+      }
     },
     {
       "id": "c26",
@@ -417,7 +686,14 @@
           "type": "linking",
           "note": "glaub（glaube 省音）尾音与 ich 连读，听感接近 glau-bich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "glaub"
+        ],
+        "contour": "↘",
+        "note": "动词 glaub 核心重读，前后代词 Das 与 ich 轻读；降调"
+      }
     },
     {
       "id": "c27",
@@ -433,7 +709,17 @@
           "type": "linking",
           "note": "mich 尾音 ç 与介词 um 首元音连读，取消喉塞音，听感接近 mi-chum。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sehr",
+          "viele",
+          "Dinge",
+          "kümmern"
+        ],
+        "contour": "↗",
+        "note": "修饰词、Dinge 与 kümmern 重读，虚词轻读；句末微扬未完"
+      }
     },
     {
       "id": "c28",
@@ -449,7 +735,16 @@
           "type": "assimilation",
           "note": "词尾 -en 的 e 弱读脱落，由鼻音 n 直接成音节，读作 hof-fn̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hoffen",
+          "Abschluss",
+          "anerkannt"
+        ],
+        "contour": "↘",
+        "note": "动词 hoffen、Abschluss 与分词重读，助动词轻读；降调"
+      }
     },
     {
       "id": "c29",
@@ -465,7 +760,15 @@
           "type": "linking",
           "note": "muss 尾音 s 与 ich 顺滑连读，取消停顿，听感接近 mus-sich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sprachprüfungen",
+          "ablegen"
+        ],
+        "contour": "↗",
+        "note": "Sprachprüfungen 与 ablegen 重读，句末连词 und 微扬"
+      }
     },
     {
       "id": "c30",
@@ -480,8 +783,24 @@
           "spoken": "Prü-fung-n̩ [ˈpʁyːfʊŋn̩]",
           "type": "assimilation",
           "note": "词尾 -en 弱读为鼻音成音节，与前面的 ŋ 紧密衔接，不额外发元音。"
+        },
+        {
+          "phrase": "vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "vielleicht",
+          "weitere",
+          "Prüfungen",
+          "absolvieren"
+        ],
+        "contour": "↘",
+        "note": "副词、形容词、名词与动词均实词重读，节奏紧凑；句末降调"
+      }
     },
     {
       "id": "c31",
@@ -497,7 +816,17 @@
           "type": "linking",
           "note": "Zeit 尾音 t 与 und 首元音连读，弱化停顿，听感接近 zei-tund。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kostet",
+          "viel",
+          "Zeit",
+          "Geld"
+        ],
+        "contour": "↘",
+        "note": "动词 kostet 与并列宾语 Zeit、Geld 重读，虚词轻读；降调"
+      }
     },
     {
       "id": "c32",
@@ -513,7 +842,14 @@
           "type": "linking",
           "note": "连词 und 尾音与介词 in 连读，喉塞音弱化，读作 un-din。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zeit"
+        ],
+        "contour": "↗",
+        "note": "时间核心词 Zeit 重读，连词介词指示词轻读；逗号处微扬"
+      }
     },
     {
       "id": "c33",
@@ -529,7 +865,15 @@
           "type": "linking",
           "note": "kann 尾音 n 与 ich 连读，取消停顿，听感接近 kan-nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kann",
+          "nicht"
+        ],
+        "contour": "↗",
+        "note": "情态动词 kann 与否定词 nicht 重读，其余轻读；微扬未完"
+      }
     },
     {
       "id": "c34",
@@ -545,7 +889,17 @@
           "type": "assimilation",
           "note": "词尾 -en 弱读，元音 e 脱落，由 t 直接衔接鼻音成音节 n̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "voll",
+          "arbeiten",
+          "Geld",
+          "verdienen"
+        ],
+        "contour": "↘",
+        "note": "副词、名词 Geld 与两个动词重读，功能词压缩；句末降调"
+      }
     },
     {
       "id": "c35",
@@ -561,7 +915,16 @@
           "type": "assimilation",
           "note": "词尾 -en 弱读成鼻音成音节，与前方的 d 顺滑过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Irgendwie",
+          "Miete",
+          "gezahlt"
+        ],
+        "contour": "↘",
+        "note": "句首副词、Miete 与分词 gezahlt 重读，助动词轻读；降调"
+      }
     },
     {
       "id": "c36",
@@ -577,7 +940,15 @@
           "type": "linking",
           "note": "ist 尾音 t 与 ein 首元音连读，取消喉塞停顿，读作 is-tein。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "brauchst",
+          "Kredit"
+        ],
+        "contour": "↘",
+        "note": "从句动词 brauchst 与表语 Kredit 重读，虚词轻读；降调"
+      }
     }
   ]
 }

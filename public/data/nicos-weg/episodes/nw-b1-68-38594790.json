@@ -25,7 +25,15 @@
           "type": "linking",
           "note": "连词 dass 尾音 s 与主语 ich 连读，减弱喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Entschuldigen",
+          "störe"
+        ],
+        "contour": "↘",
+        "note": "主从句核心动词重读，敬称代词与连词轻读；句末降调"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +49,15 @@
           "type": "assimilation",
           "note": "口语中 Guten 尾音 -en 同化为鼻音成音节 n̩，不可重读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Guten",
+          "Tag"
+        ],
+        "contour": "↘",
+        "note": "问候语重音落在名词 Tag 上，发音平稳；句末降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -49,7 +65,15 @@
       "startTime": 12.32,
       "endTime": 13.28,
       "german": "– Guten Tag.",
-      "chinese": "– 您好。"
+      "chinese": "– 您好。",
+      "rhythm": {
+        "stressed": [
+          "Guten",
+          "Tag"
+        ],
+        "contour": "↘",
+        "note": "回应问候语重心落在 Tag 上，清晰自然；句末降调收尾"
+      }
     },
     {
       "id": "c4",
@@ -65,7 +89,15 @@
           "type": "elision",
           "note": "句末 nicht 在自然口语中尾音 -t 常弱读或脱落，听作 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "stören",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "动词 stören 与否定词 nicht 重读，代词轻读；句末降调"
+      }
     },
     {
       "id": "c5",
@@ -73,7 +105,15 @@
       "startTime": 15.28,
       "endTime": 17.36,
       "german": "Bitte, setzen Sie sich.",
-      "chinese": "请坐吧。"
+      "chinese": "请坐吧。",
+      "rhythm": {
+        "stressed": [
+          "Bitte",
+          "setzen"
+        ],
+        "contour": "↘",
+        "note": "礼貌词 Bitte 与动词 setzen 重读，代词轻读；句末降调"
+      }
     },
     {
       "id": "c6",
@@ -95,7 +135,16 @@
           "type": "elision",
           "note": "nicht 词尾 -t 在辅音 v 前常弱读脱落，听感作 nich viel。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "leider",
+          "viel",
+          "Zeit"
+        ],
+        "contour": "↘",
+        "note": "副词 leider、viel 与 Zeit 重读，主谓轻读；句末降调"
+      }
     },
     {
       "id": "c7",
@@ -103,7 +152,16 @@
       "startTime": 20.44,
       "endTime": 22.52,
       "german": "Ich habe kurzfristig zwei Tickets",
-      "chinese": "我临时拿到了两张门票，"
+      "chinese": "我临时拿到了两张门票，",
+      "rhythm": {
+        "stressed": [
+          "kurzfristig",
+          "zwei",
+          "Tickets"
+        ],
+        "contour": "↗",
+        "note": "副词、数词与 Tickets 重读，助动词轻读；句末微扬衔接"
+      }
     },
     {
       "id": "c8",
@@ -125,7 +183,17 @@
           "type": "linking",
           "note": "长名词词尾鼻音与介词 in 首元音连读，保持语流不断开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "spannende",
+          "Kulturveranstaltung",
+          "Stadt",
+          "bekommen"
+        ],
+        "contour": "↘",
+        "note": "复合名词与分词重读，介词冠词连读压缩；句末降调收尾"
+      }
     },
     {
       "id": "c9",
@@ -141,7 +209,17 @@
           "type": "linking",
           "note": "助动词 wird 尾音清化为 t 后与 eine 首元音自然连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sehr",
+          "interessante",
+          "Ausstellung",
+          "geben"
+        ],
+        "contour": "↗",
+        "note": "修饰词与名词 Ausstellung 重读，助动词轻读；句末微扬"
+      }
     },
     {
       "id": "c10",
@@ -163,7 +241,16 @@
           "type": "linking",
           "note": "wird 尾音 t 与可分动词前缀 auf- 首元音连读，紧凑自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "neues",
+          "Theaterstück",
+          "aufgeführt"
+        ],
+        "contour": "↘",
+        "note": "名词 Theaterstück 与分词重读，虚词轻读；句末降调"
+      }
     },
     {
       "id": "c11",
@@ -185,7 +272,17 @@
           "type": "linking",
           "note": "noch 尾擦音与 einen 首元音顺滑连读，带过喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Danach",
+          "tollen",
+          "Film",
+          "Kino"
+        ],
+        "contour": "↘",
+        "note": "副词、形容词与名词重读，小品词 noch 轻读；句末降调"
+      }
     },
     {
       "id": "c12",
@@ -193,7 +290,15 @@
       "startTime": 35.4,
       "endTime": 37.72,
       "german": "– Das klingt interessant.",
-      "chinese": "– 听起来挺有意思的。"
+      "chinese": "– 听起来挺有意思的。",
+      "rhythm": {
+        "stressed": [
+          "klingt",
+          "interessant"
+        ],
+        "contour": "↘",
+        "note": "动词 klingt 与表语 interessant 重读，代词轻读；降调"
+      }
     },
     {
       "id": "c13",
@@ -209,7 +314,15 @@
           "type": "linking",
           "note": "三词连读：das 的 s 接 ist，ist 的 t 接 auch，喉塞音弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sehr",
+          "interessant"
+        ],
+        "contour": "↗",
+        "note": "sehr interessant 重读，ja 与连词 weil 悬停微扬"
+      }
     },
     {
       "id": "c14",
@@ -231,7 +344,17 @@
           "type": "assimilation",
           "note": "句末 haben 词尾 -en 常同化为双唇鼻音成音节 m̩ 或 ham。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ausstellungen",
+          "Thema",
+          "Flucht",
+          "Heimat"
+        ],
+        "contour": "↘",
+        "note": "主语与主题词 Flucht、Heimat 重读，冠词轻读；句末降调"
+      }
     },
     {
       "id": "c15",
@@ -247,7 +370,14 @@
           "type": "linking",
           "note": "连词 und 尾音 d/t 与代词 ich 首元音连读，减弱喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "dachte"
+        ],
+        "contour": "↗",
+        "note": "动词 dachte 重读，连词与代词轻读带过；逗号处微扬"
+      }
     },
     {
       "id": "c16",
@@ -255,7 +385,24 @@
       "startTime": 48.92,
       "endTime": 53.8,
       "german": "es wäre vielleicht schön, wenn Selma mich begleitet.",
-      "chinese": "要是塞尔玛能陪我一起去，那应该挺好的。"
+      "chinese": "要是塞尔玛能陪我一起去，那应该挺好的。",
+      "liaisons": [
+        {
+          "phrase": "vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "schön",
+          "Selma",
+          "begleitet"
+        ],
+        "contour": "↘",
+        "note": "表语 schön、人名与从句动词重读，功能词轻读；句末降调"
+      }
     },
     {
       "id": "c17",
@@ -263,7 +410,16 @@
       "startTime": 55.48,
       "endTime": 60.64,
       "german": "– Selma hat dafür leider keine Zeit.",
-      "chinese": "– 很遗憾，塞尔玛没空去。"
+      "chinese": "– 很遗憾，塞尔玛没空去。",
+      "rhythm": {
+        "stressed": [
+          "Selma",
+          "leider",
+          "Zeit"
+        ],
+        "contour": "↘",
+        "note": "人名、leider 与名词 Zeit 重读，介副词轻读；句末降调"
+      }
     },
     {
       "id": "c18",
@@ -279,7 +435,17 @@
           "type": "assimilation",
           "note": "口语中 gehen 常缩读为单音节 gehn，lassen 尾音同化为 n̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ibrahim",
+          "Selma",
+          "gehen",
+          "lassen"
+        ],
+        "contour": "↘",
+        "note": "双方人名与不定式动词重读，情态动词轻读；句末降调"
+      }
     },
     {
       "id": "c19",
@@ -294,8 +460,22 @@
           "spoken": "wo-bei‿ich [voˈbaɪ̯‿ɪç]",
           "type": "linking",
           "note": "wobei 双元音结尾自然滑向 ich，减弱两词间的停顿感。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "interessieren",
+          "helfen"
+        ],
+        "contour": "↗",
+        "note": "核心实义动词重读，also 与代词助动词轻读；句末微扬"
+      }
     },
     {
       "id": "c20",
@@ -317,7 +497,17 @@
           "type": "elision",
           "note": "日常口语中 gerade 首音节弱元音 e 常脱落，读作 grade。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Eltern",
+          "gerade",
+          "eiskalt",
+          "anlügen"
+        ],
+        "contour": "↘",
+        "note": "名词 Eltern 与副词动词重读，情态助动词轻读；降调"
+      }
     },
     {
       "id": "c21",
@@ -332,8 +522,23 @@
           "spoken": "wa-rei-ne [vaːɐ̯‿ˈaɪ̯nə]",
           "type": "linking",
           "note": "war 尾音与不定冠词 eine 首元音连读，语流衔接顺畅。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "tut",
+          "leid",
+          "Notlüge"
+        ],
+        "contour": "↘",
+        "note": "固定搭配 tut leid 与 Notlüge 重读，虚词轻读；降调"
+      }
     },
     {
       "id": "c22",
@@ -341,7 +546,15 @@
       "startTime": 78.68,
       "endTime": 79.72,
       "german": "Ich muss zu Nico!",
-      "chinese": "我得去找尼科！"
+      "chinese": "我得去找尼科！",
+      "rhythm": {
+        "stressed": [
+          "muss",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "情态动词 muss 与人名 Nico 急切重读，介词轻读；降调"
+      }
     },
     {
       "id": "c23",
@@ -363,7 +576,15 @@
           "type": "linking",
           "note": "代词 er 尾音与动词 ist 首元音连读，减弱喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Weißt",
+          "ist"
+        ],
+        "contour": "↗",
+        "note": "一般疑问句重音落在 Weißt 上，代词轻读；句末语调上扬"
+      }
     },
     {
       "id": "c24",
@@ -379,7 +600,16 @@
           "type": "linking",
           "note": "müssen 词尾同化为鼻音成音节 n̩ 后直接与 uns 首元音连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "komm",
+          "müssen",
+          "beeilen"
+        ],
+        "contour": "↘",
+        "note": "komm 与 beeilen 重读，ja 与代词轻读；急促降调收尾"
+      }
     }
   ]
 }

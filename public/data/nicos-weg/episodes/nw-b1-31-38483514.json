@@ -11,7 +11,15 @@
       "startTime": 15.76,
       "endTime": 18.12,
       "german": "– Danke, das geht schon.",
-      "chinese": "– 谢谢，我还好。"
+      "chinese": "– 谢谢，我还好。",
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "geht"
+        ],
+        "contour": "↘",
+        "note": "Danke与动词geht重读，代词与schon轻读；降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +35,16 @@
           "type": "linking",
           "note": "schon 尾音 n 与重读前缀 an- 跨词连读，注意鼻音平滑过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mann",
+          "Versicherung",
+          "angerufen"
+        ],
+        "contour": "↗",
+        "note": "主宾名词与分词重读，冠词介词及schon轻读；句末升调"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +52,15 @@
       "startTime": 27.16,
       "endTime": 28.64,
       "german": "– Nein, noch nicht.",
-      "chinese": "– 没有，还没有。"
+      "chinese": "– 没有，还没有。",
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "否定词Nein与nicht重读，noch轻快带过；降调收尾"
+      }
     },
     {
       "id": "c4",
@@ -51,7 +76,15 @@
           "type": "contraction",
           "note": "zu dem 缩略融合为 zum，与后面的动名词 Telefonieren 紧凑衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zeit",
+          "Telefonieren"
+        ],
+        "contour": "↘",
+        "note": "核心名词与动名词重读，代词连词介词轻读压缩；句末降调"
+      }
     },
     {
       "id": "c5",
@@ -72,8 +105,23 @@
           "spoken": "mal [maːl]",
           "type": "elision",
           "note": "快语速中 einmal 常弱读减音，音近简短的 mal。"
+        },
+        {
+          "phrase": "vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zeit",
+          "Unfallbericht",
+          "durchzulesen"
+        ],
+        "contour": "↗",
+        "note": "核心名词与动词重读，称呼及副词vielleicht轻读；升调"
+      }
     },
     {
       "id": "c6",
@@ -81,7 +129,14 @@
       "startTime": 35.08,
       "endTime": 36.68,
       "german": "– Na klar!",
-      "chinese": "– 当然没问题！"
+      "chinese": "– 当然没问题！",
+      "rhythm": {
+        "stressed": [
+          "klar"
+        ],
+        "contour": "↘",
+        "note": "核心形容词klar重读，感叹引词Na轻读连贯；降调收尾"
+      }
     },
     {
       "id": "c7",
@@ -89,7 +144,15 @@
       "startTime": 37.08,
       "endTime": 38.6,
       "german": "– Danke für Ihre Hilfe!",
-      "chinese": "– 非常感谢您的帮忙！"
+      "chinese": "– 非常感谢您的帮忙！",
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "Hilfe"
+        ],
+        "contour": "↘",
+        "note": "Danke与名词Hilfe重读，介词物主代词轻读；句末降调"
+      }
     },
     {
       "id": "c8",
@@ -105,7 +168,16 @@
           "type": "linking",
           "note": "mache 省去词尾 -e 后与 ich 跨词连读，顺滑过渡为 ma-chich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Problem",
+          "mach",
+          "gerne"
+        ],
+        "contour": "↘",
+        "note": "名词动词与gerne重读，代词及小品词doch轻读；降调"
+      }
     },
     {
       "id": "c9",
@@ -120,8 +192,29 @@
           "spoken": "bei-ei-ner [baɪ̯‿ˈaɪ̯nɐ]",
           "type": "linking",
           "note": "两个双元音 ei 相邻，快语速中连成滑音，einer 弱读为轻短音节。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tasse",
+          "Tee",
+          "machen"
+        ],
+        "contour": "↗",
+        "note": "名词与实义动词重读，功能词轻读压缩；句末oder反问升调"
+      }
     },
     {
       "id": "c10",
@@ -137,7 +230,17 @@
           "type": "linking",
           "note": "Sie 尾元音与 eine 首元音连读过渡，喉塞音明显弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Trinken",
+          "Tasse",
+          "mit",
+          "Brunner"
+        ],
+        "contour": "↗",
+        "note": "动词名词与姓氏重读，代词冠词轻读连贯；一般疑问句末升调"
+      }
     },
     {
       "id": "c11",
@@ -145,7 +248,14 @@
       "startTime": 49.0,
       "endTime": 50.08,
       "german": "– Gerne.",
-      "chinese": "– 好的，谢谢。"
+      "chinese": "– 好的，谢谢。",
+      "rhythm": {
+        "stressed": [
+          "Gerne"
+        ],
+        "contour": "↘",
+        "note": "核心副词Gerne单音节群重读，干脆利落；句末降调收尾"
+      }
     }
   ]
 }

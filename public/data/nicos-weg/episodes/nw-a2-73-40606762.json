@@ -19,7 +19,15 @@
           "type": "linking",
           "note": "动词词尾 -t 与后词首元音连读，弱化喉塞音，听感如一个词。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "vor"
+        ],
+        "contour": "↘",
+        "note": "疑问词与可分前缀重读，人称代词轻读；特殊疑问句末降调。"
+      }
     },
     {
       "id": "c2",
@@ -34,8 +42,23 @@
           "spoken": "da-sist [das‿ɪst]",
           "type": "linking",
           "note": "快语速中 s 与 ist 首元音连读，弱化元音前喉塞音，十分常见。"
+        },
+        {
+          "phrase": "eigentlich",
+          "spoken": "ei(g)n-tlich [ˈaɪ̯ɡn̩tlɪç]",
+          "type": "elision",
+          "note": "多音节词内部在快语速中常弱化中间音节并轻读 -t-，整体紧凑带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "einfach",
+          "wollen",
+          "Restaurant"
+        ],
+        "contour": "↗",
+        "note": "表语形容词与名词重读，小品词轻读；句意未完，语调微扬衔接。"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +66,15 @@
       "startTime": 13.24,
       "endTime": 14.8,
       "german": "einen Lieferservice anschließen.",
-      "chinese": "增设外卖配送服务。"
+      "chinese": "增设外卖配送服务。",
+      "rhythm": {
+        "stressed": [
+          "Lieferservice",
+          "anschließen"
+        ],
+        "contour": "↘",
+        "note": "复合名词与不定式重读，不定冠词轻读压缩；陈述句末降调。"
+      }
     },
     {
       "id": "c4",
@@ -59,7 +90,15 @@
           "type": "contraction",
           "note": "动词词尾 -t 弱化并与 du 融合，日常口语常连读缩略为 willste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "willst",
+          "lange"
+        ],
+        "contour": "↘",
+        "note": "动词与时间副词重读，doch与代词轻读；句末降调。"
+      }
     },
     {
       "id": "c5",
@@ -81,7 +120,16 @@
           "type": "linking",
           "note": "hab 脱落词尾 -e 后，辅音 b 与 ich 跨词顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "jetzt",
+          "gefunden",
+          "unterstützt"
+        ],
+        "contour": "↘",
+        "note": "时间副词与核心动词重读，连接词与代词弱化；句末降调。"
+      }
     },
     {
       "id": "c6",
@@ -89,7 +137,14 @@
       "startTime": 19.28,
       "endTime": 20.44,
       "german": "– Pepe.",
-      "chinese": "– 佩佩。"
+      "chinese": "– 佩佩。",
+      "rhythm": {
+        "stressed": [
+          "Pepe"
+        ],
+        "contour": "↘",
+        "note": "人名首音节重读，干脆利落；确认陈述句末降调收尾。"
+      }
     },
     {
       "id": "c7",
@@ -97,7 +152,14 @@
       "startTime": 21.72,
       "endTime": 22.4,
       "german": "Ernsthaft?",
-      "chinese": "认真的？"
+      "chinese": "认真的？",
+      "rhythm": {
+        "stressed": [
+          "Ernsthaft"
+        ],
+        "contour": "↗",
+        "note": "形容词首音节重读表惊讶，无助动词；反问语气句末上扬。"
+      }
     },
     {
       "id": "c8",
@@ -105,7 +167,15 @@
       "startTime": 22.44,
       "endTime": 24.24,
       "german": "– Das könnte sehr profitabel werden!",
-      "chinese": "– 这可能会很赚钱！"
+      "chinese": "– 这可能会很赚钱！",
+      "rhythm": {
+        "stressed": [
+          "sehr",
+          "profitabel"
+        ],
+        "contour": "↘",
+        "note": "程度副词与形容词重读，代词与助动词轻读；感叹句末降调。"
+      }
     },
     {
       "id": "c9",
@@ -121,7 +191,16 @@
           "type": "linking",
           "note": "词尾辅音 b 与后续代词 ich 跨词连读，减弱喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "verstehe",
+          "was",
+          "tun"
+        ],
+        "contour": "↘",
+        "note": "动词与疑问词重读，代词与介词短语弱读；句末降调收尾。"
+      }
     },
     {
       "id": "c10",
@@ -137,7 +216,16 @@
           "type": "elision",
           "note": "句末自然语流中 ist 的词尾 -t 常弱读或轻度脱落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "möchte",
+          "Lieferservice",
+          "umweltfreundlich"
+        ],
+        "contour": "↘",
+        "note": "主句动词与从句名词形容词重读，连词冠词轻读；句末降调。"
+      }
     },
     {
       "id": "c11",
@@ -152,8 +240,23 @@
           "spoken": "mi-tdem / mim [mɪt‿deːm]",
           "type": "assimilation",
           "note": "mit 的 -t 与 dem 的 d- 相邻同化，快读时顺滑合并甚至缩为 mim。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Deshalb",
+          "Fahrrad",
+          "liefern"
+        ],
+        "contour": "↘",
+        "note": "因果副词、名词与动词重读，介词冠词轻读压缩；句末降调。"
+      }
     },
     {
       "id": "c12",
@@ -175,7 +278,16 @@
           "type": "elision",
           "note": "连词 und 在辅音前词尾 -d 常弱读脱落，顺滑过渡到 spart。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "umweltfreundlich",
+          "spart",
+          "Benzinkosten"
+        ],
+        "contour": "↘",
+        "note": "形容词、动词与名词重读，功能词轻读压缩；句末降调。"
+      }
     },
     {
       "id": "c13",
@@ -196,8 +308,24 @@
           "spoken": "wen-nes [vɛn‿əs]",
           "type": "linking",
           "note": "前词鼻音 n 与代词 es 首元音连读，无需刻意停顿。"
+        },
+        {
+          "phrase": "eigentlich",
+          "spoken": "ei(g)n-tlich [ˈaɪ̯ɡn̩tlɪç]",
+          "type": "elision",
+          "note": "多音节词内部在快语速中常弱化中间音节并轻读 -t-，整体紧凑带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "geht",
+          "nicht",
+          "schneit",
+          "immer"
+        ],
+        "contour": "↘",
+        "note": "动词、否定词与immer重读，语气副词轻读；句末降调。"
+      }
     },
     {
       "id": "c14",
@@ -212,8 +340,22 @@
           "spoken": "un-tihr [ʊnt‿iːɐ̯]",
           "type": "linking",
           "note": "und 词尾辅音与 ihr 首元音连读，弱化元音前喉塞音。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wollt",
+          "Fahrräder"
+        ],
+        "contour": "↘",
+        "note": "动词与宾语名词重读，人称代词与介词轻读；陈述句末降调。"
+      }
     },
     {
       "id": "c15",
@@ -228,8 +370,22 @@
           "spoken": "nich [nɪç]",
           "type": "elision",
           "note": "在辅音 nur 前，nicht 的词尾 -t 常弱读脱落。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "Fahrräder"
+        ],
+        "contour": "↘",
+        "note": "否定焦点与名词重读，连词与副词轻读衔接；句末降调。"
+      }
     },
     {
       "id": "c16",
@@ -245,7 +401,16 @@
           "type": "linking",
           "note": "词尾摩擦音 ch 与 auch 首双元音跨词连读，过渡自然顺滑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Geschäft",
+          "sonst",
+          "lohnen"
+        ],
+        "contour": "↘",
+        "note": "主语名词、副词与动词重读，反身与介词短语轻读；句末降调。"
+      }
     },
     {
       "id": "c17",
@@ -253,7 +418,14 @@
       "startTime": 43.8,
       "endTime": 44.84,
       "german": "– Wie denn?",
-      "chinese": "– 具体怎么说？"
+      "chinese": "– 具体怎么说？",
+      "rhythm": {
+        "stressed": [
+          "Wie"
+        ],
+        "contour": "↘",
+        "note": "疑问词重读，小品词denn轻读弱化；特殊疑问句末降调。"
+      }
     },
     {
       "id": "c18",
@@ -269,7 +441,17 @@
           "type": "linking",
           "note": "介词 mit 词尾 -t 与 ein 首双元音跨词连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "steigst",
+          "Projekt",
+          "Geschäftspartnerin",
+          "ein"
+        ],
+        "contour": "↗",
+        "note": "名词与可分动词重读，功能词与前缀轻读；句意未完上扬。"
+      }
     },
     {
       "id": "c19",
@@ -285,7 +467,15 @@
           "type": "elision",
           "note": "wirst 的 -t 在齿龈音 d 前常弱读脱落，直接连向 dann。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gewinn",
+          "beteiligt"
+        ],
+        "contour": "↘",
+        "note": "名词与过去分词重读，助动词与介词缩合轻读；句末降调。"
+      }
     },
     {
       "id": "c20",
@@ -301,7 +491,16 @@
           "type": "linking",
           "note": "词尾辅音 ch 与 auch 跨词连读，减少词间停顿感。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Risiko",
+          "natürlich",
+          "geteilt"
+        ],
+        "contour": "↘",
+        "note": "名词、副词与分词重读，助动词与连词轻读；句末降调。"
+      }
     },
     {
       "id": "c21",
@@ -316,8 +515,22 @@
           "spoken": "is [ɪs]",
           "type": "elision",
           "note": "从句末尾停顿前 ist 常弱读脱落 -t，保持轻短收尾。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vorschlag",
+          "riskant"
+        ],
+        "contour": "↗",
+        "note": "名词与表语形容词重读，代词与冠词轻读；条件从句末上扬。"
+      }
     },
     {
       "id": "c22",
@@ -325,7 +538,23 @@
       "startTime": 56.24,
       "endTime": 58.2,
       "german": "dann mieten wir die Fahrräder einfach nur bei dir.",
-      "chinese": "那我们就只从你这里租自行车。"
+      "chinese": "那我们就只从你这里租自行车。",
+      "liaisons": [
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "mieten",
+          "Fahrräder"
+        ],
+        "contour": "↘",
+        "note": "动词与宾语名词重读，代词与语气词轻读压缩；句末降调。"
+      }
     },
     {
       "id": "c23",
@@ -341,7 +570,16 @@
           "type": "linking",
           "note": "und 词尾辅音与 auf 首双元音连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Flyer",
+          "App",
+          "Werbung"
+        ],
+        "contour": "↗",
+        "note": "三个核心名词重读，介词与助动词轻读；句意未完微扬衔接。"
+      }
     },
     {
       "id": "c24",
@@ -349,7 +587,15 @@
       "startTime": 60.56,
       "endTime": 61.96,
       "german": "für deinen Laden gemacht.",
-      "chinese": "为你的店打广告。"
+      "chinese": "为你的店打广告。",
+      "rhythm": {
+        "stressed": [
+          "Laden",
+          "gemacht"
+        ],
+        "contour": "↘",
+        "note": "名词与过去分词重读，介词与物主代词轻读；句末降调。"
+      }
     },
     {
       "id": "c25",
@@ -365,7 +611,15 @@
           "type": "elision",
           "note": "ist 在辅音 gut 前常弱读脱落词尾 -t，连读成 is gut。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Idee",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "名词与表语形容词重读，冠词与系动词轻读；句末降调。"
+      }
     },
     {
       "id": "c26",
@@ -381,7 +635,16 @@
           "type": "elision",
           "note": "快语速中 jetzt 的词尾 -t 常弱读脱落，念作 jetz。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "jetzt",
+          "Kredit",
+          "aufnehmen"
+        ],
+        "contour": "↘",
+        "note": "副词、名词与动词重读，代词与否定词连读；句末降调。"
+      }
     },
     {
       "id": "c27",
@@ -402,8 +665,23 @@
           "spoken": "nich [nɪç]",
           "type": "elision",
           "note": "辅音前 nicht 常弱读脱落词尾 -t，听感轻短。"
+        },
+        {
+          "phrase": "vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "vielleicht",
+          "nicht",
+          "nötig"
+        ],
+        "contour": "↘",
+        "note": "副词、否定词与形容词重读，代词与系动词轻读；句末降调。"
+      }
     },
     {
       "id": "c28",
@@ -411,7 +689,14 @@
       "startTime": 70.24,
       "endTime": 70.72,
       "german": "– Wieso?",
-      "chinese": "– 为什么？"
+      "chinese": "– 为什么？",
+      "rhythm": {
+        "stressed": [
+          "Wieso"
+        ],
+        "contour": "↘",
+        "note": "单个疑问副词重读在第二音节；特殊疑问句降调收尾。"
+      }
     },
     {
       "id": "c29",
@@ -427,7 +712,16 @@
           "type": "elision",
           "note": "kenne 词尾 -e 弱读脱落，直接与 einen 连读为 ken-neinen。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kenne",
+          "Investor",
+          "Interesse"
+        ],
+        "contour": "↘",
+        "note": "动词与两个名词重读，冠词与关系代词轻读；句末降调。"
+      }
     },
     {
       "id": "c30",
@@ -435,7 +729,14 @@
       "startTime": 74.28,
       "endTime": 75.96,
       "german": "– Einen Investor?",
-      "chinese": "– 投资人？"
+      "chinese": "– 投资人？",
+      "rhythm": {
+        "stressed": [
+          "Investor"
+        ],
+        "contour": "↗",
+        "note": "名词重音在第二音节，不定冠词轻读；反问核实语调上扬。"
+      }
     },
     {
       "id": "c31",
@@ -451,7 +752,17 @@
           "type": "assimilation",
           "note": "-t 与 d- 邻近辅音同化顺滑连读，快读时常缩略似 mim。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "groß",
+          "Geschäft",
+          "Lieferservice",
+          "werden"
+        ],
+        "contour": "↘",
+        "note": "形容词、名词与动词重读，denn等虚词轻读；句末降调。"
+      }
     },
     {
       "id": "c32",
@@ -467,7 +778,15 @@
           "type": "linking",
           "note": "groß 词尾擦音 ß 与非重读代词 es 跨词顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "groß",
+          "geht"
+        ],
+        "contour": "↘",
+        "note": "形容词与动词重读，语气词与代词轻读带过；句末降调。"
+      }
     }
   ]
 }

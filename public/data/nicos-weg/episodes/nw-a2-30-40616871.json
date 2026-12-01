@@ -11,7 +11,16 @@
       "startTime": 9.12,
       "endTime": 11.64,
       "german": "– Deine Firma erstellt doch Internetseiten.",
-      "chinese": "– 你们公司不是专门做网站的吗。"
+      "chinese": "– 你们公司不是专门做网站的吗。",
+      "rhythm": {
+        "stressed": [
+          "Firma",
+          "erstellt",
+          "Internetseiten"
+        ],
+        "contour": "↘",
+        "note": "主语、动词与复合宾语重读，物主代词与小品词轻读；降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +28,17 @@
       "startTime": 11.72,
       "endTime": 16.4,
       "german": "– Wir designen digitale Lösungen: Marketingkonzepte, Blogs …",
-      "chinese": "– 我们设计的是数字化解决方案：营销方案、博客……"
+      "chinese": "– 我们设计的是数字化解决方案：营销方案、博客……",
+      "rhythm": {
+        "stressed": [
+          "designen",
+          "Lösungen",
+          "Marketingkonzepte",
+          "Blogs"
+        ],
+        "contour": "↗",
+        "note": "动词与专业名词依次重读，人称代词轻读；未完列举语调上扬"
+      }
     },
     {
       "id": "c3",
@@ -34,8 +53,23 @@
           "spoken": "op-du [ɔpduː]",
           "type": "assimilation",
           "note": "ob 清化为 p 后顺滑并入 du，口语中紧凑连成“op-du”。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "okay",
+          "wissen",
+          "hilfst"
+        ],
+        "contour": "↘",
+        "note": "核心动词依次重读表明诉求，小品词与代词连词轻读；降调收尾"
+      }
     },
     {
       "id": "c4",
@@ -43,7 +77,16 @@
       "startTime": 19.48,
       "endTime": 21.0,
       "german": "Ich brauche mehr Kunden.",
-      "chinese": "我需要更多顾客。"
+      "chinese": "我需要更多顾客。",
+      "rhythm": {
+        "stressed": [
+          "brauche",
+          "mehr",
+          "Kunden"
+        ],
+        "contour": "↘",
+        "note": "动词、比较副词与名词重读，句首代词轻读压缩；陈述句降调"
+      }
     },
     {
       "id": "c5",
@@ -59,7 +102,16 @@
           "type": "linking",
           "note": "介词 mit 的尾音 -t 直接连入 einer 的首元音，读作“mi-teiner”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Funktioniert",
+          "neuen",
+          "Website"
+        ],
+        "contour": "↗",
+        "note": "句首动词与定语名词重读，代词介词冠词轻读；一般疑问上扬"
+      }
     },
     {
       "id": "c6",
@@ -75,7 +127,17 @@
           "type": "elision",
           "note": "句尾 nicht 在日常对话中常吞掉 -t，听感接近“nich”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Website",
+          "allein",
+          "reicht",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "名词、副词与否定动词重读，不定冠词轻读压缩；陈述句降调"
+      }
     },
     {
       "id": "c7",
@@ -97,7 +159,16 @@
           "type": "assimilation",
           "note": "非重读冠词 den 的元音弱化并同化到前面的 in 上，读作延长的“in-n̩”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sozialen",
+          "Netzwerken",
+          "aktiv"
+        ],
+        "contour": "↘",
+        "note": "定语、名词与形容词重读，情态词介词冠词轻读；陈述句降调"
+      }
     },
     {
       "id": "c8",
@@ -105,7 +176,16 @@
       "startTime": 29.8,
       "endTime": 32.6,
       "german": "Die Leute müssen deine Seiten liken.",
-      "chinese": "大家得给你的主页点赞才行。"
+      "chinese": "大家得给你的主页点赞才行。",
+      "rhythm": {
+        "stressed": [
+          "Leute",
+          "Seiten",
+          "liken"
+        ],
+        "contour": "↘",
+        "note": "主语名词、宾语与尾位动词重读，冠词情态词轻读；降调收尾"
+      }
     },
     {
       "id": "c9",
@@ -121,7 +201,15 @@
           "type": "assimilation",
           "note": "b 后的 -en 同化为双唇鼻音成音节 -m̩，日常快读甚至接近“ham”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Möglichkeit",
+          "posten"
+        ],
+        "contour": "↗",
+        "note": "核心名词与不定式动词重读，代词情态词轻读；冒号未完微扬"
+      }
     },
     {
       "id": "c10",
@@ -136,8 +224,24 @@
           "spoken": "un-düberall [ʊnt‿ˈyːbɐʔal]",
           "type": "linking",
           "note": "und 的尾音与 überall 的首元音相连，听作“un-düberall”。"
+        },
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Smartphone",
+          "Tablet",
+          "immer",
+          "überall"
+        ],
+        "contour": "↘",
+        "note": "并列设备名词与绝对副词重读，介词冠词轻读；陈述句降调收尾"
+      }
     },
     {
       "id": "c11",
@@ -159,7 +263,15 @@
           "type": "elision",
           "note": "非重读的 einen 常缩略弱读为 ’nen，并与 kleinen 紧凑相连。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kleinen",
+          "Fahrradladen"
+        ],
+        "contour": "↘",
+        "note": "形容词与复合名词重读突出规模小，冠词限制词轻读；降调收尾"
+      }
     },
     {
       "id": "c12",
@@ -175,7 +287,16 @@
           "type": "elision",
           "note": "erst 的尾音 -t 夹在 s 和 m 之间常脱落，听感接近“ers-mal”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "überarbeitete",
+          "Website",
+          "reicht"
+        ],
+        "contour": "↘",
+        "note": "分词定语、名词与动词重读，小品词与冠词轻读；陈述句降调"
+      }
     },
     {
       "id": "c13",
@@ -191,7 +312,17 @@
           "type": "elision",
           "note": "口语习惯省略第一人称动词词尾 -e，常读作“ich mein”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "benutze",
+          "nie",
+          "soziale",
+          "Netzwerke"
+        ],
+        "contour": "↘",
+        "note": "动词、否定时间词与名词短语重读，代词轻读；陈述句降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -206,8 +337,23 @@
           "spoken": "soll-tes-tu [ˈzɔltəstu]",
           "type": "contraction",
           "note": "动词词尾 -t 与 du 缩略融合，口语听作“soll-tes-tu”。"
+        },
+        {
+          "phrase": "vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "dann",
+          "vielleicht",
+          "anfangen"
+        ],
+        "contour": "↘",
+        "note": "副词与尾位可分动词重读，小品词与代词轻读；建议句降调收尾"
+      }
     },
     {
       "id": "c15",
@@ -229,7 +375,16 @@
           "type": "linking",
           "note": "damit 词尾 -t 顺滑连入 aus 的首元音，听感接近“da-mi-taus”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kennst",
+          "super",
+          "aus"
+        ],
+        "contour": "↘",
+        "note": "动词、程度副词与可分前缀重读，小品词代词轻读；陈述句降调"
+      }
     },
     {
       "id": "c16",
@@ -250,8 +405,24 @@
           "spoken": "nich ein-fach [nɪç ˈaɪ̯nfax]",
           "type": "elision",
           "note": "nicht 常省去 -t 读成“nich”，再与后面的 einfach 自然过渡。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kannst",
+          "nicht",
+          "Website",
+          "erstellen"
+        ],
+        "contour": "↗",
+        "note": "句首情态词、否定与动宾重读，代词小品词轻读；一般疑问上扬"
+      }
     },
     {
       "id": "c17",
@@ -259,7 +430,14 @@
       "startTime": 57.76,
       "endTime": 58.28,
       "german": "Pepe?",
-      "chinese": "佩佩？"
+      "chinese": "佩佩？",
+      "rhythm": {
+        "stressed": [
+          "Pepe"
+        ],
+        "contour": "↗",
+        "note": "双音节人名首音节重读并拉升尾音，唤起注意；呼唤疑问上扬"
+      }
     },
     {
       "id": "c18",
@@ -267,7 +445,14 @@
       "startTime": 58.32,
       "endTime": 59.04,
       "german": "– Was?",
-      "chinese": "– 什么？"
+      "chinese": "– 什么？",
+      "rhythm": {
+        "stressed": [
+          "Was"
+        ],
+        "contour": "↗",
+        "note": "单个疑问词简短重读回应呼唤，语气略带敷衍；反问语调上扬"
+      }
     },
     {
       "id": "c19",
@@ -289,7 +474,16 @@
           "type": "assimilation",
           "note": "ob 与 du 快速连缀，听起来像“op-du”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gefragt",
+          "Webseite",
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "主从句实义动词与名词重读，代词、介词与冠词轻读；降调收尾"
+      }
     },
     {
       "id": "c20",
@@ -305,7 +499,15 @@
           "type": "elision",
           "note": "口语直接省去 habe 词尾 -e，读作短促清晰的“ich hab”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hab",
+          "Mitarbeiter"
+        ],
+        "contour": "↘",
+        "note": "动词与复合名词重读，代词、介词与泛指词轻读；陈述句降调"
+      }
     },
     {
       "id": "c21",
@@ -321,7 +523,16 @@
           "type": "assimilation",
           "note": "前词尾 -s 与后词首 d 紧密衔接，不作停顿，读如“das-dann”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "können",
+          "dann",
+          "machen"
+        ],
+        "contour": "↗",
+        "note": "情态动词、副词与尾位动词重读，指示代词轻读；一般疑问上扬"
+      }
     },
     {
       "id": "c22",
@@ -336,8 +547,23 @@
           "spoken": "krie-gn̩-Aufträge [ˈkʁiːɡn̩‿ˈaʊ̯ftʁɛːɡə]",
           "type": "linking",
           "note": "kriegen 词尾弱化为成音节 -n̩，并顺滑连入 Aufträge。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Aufträge",
+          "riesigen",
+          "Firmen"
+        ],
+        "contour": "↘",
+        "note": "宾语名词与形容词短语重读，代词、动词与介词轻读；降调收尾"
+      }
     },
     {
       "id": "c23",
@@ -358,8 +584,24 @@
           "spoken": "nich [nɪç]",
           "type": "elision",
           "note": "句尾 nicht 常脱落 -t，听感接近“nich”。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Laden",
+          "klein",
+          "lohnt",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "名词、形容词与否定动词重读，代词与小品词轻读；降调收尾"
+      }
     },
     {
       "id": "c24",
@@ -381,7 +623,15 @@
           "type": "linking",
           "note": "und 的尾音直接连入 ich，不带喉塞音，听感接近“un-dich”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fahrradladen",
+          "Tante"
+        ],
+        "contour": "↘",
+        "note": "两个核心名词重读强调亲情归属，物主代词轻读；陈述句降调"
+      }
     },
     {
       "id": "c25",
@@ -402,8 +652,24 @@
           "spoken": "nich [nɪç]",
           "type": "elision",
           "note": "在辅音 f 前，nicht 词尾 -t 常省略，轻读为“nich”。"
+        },
+        {
+          "phrase": "Vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "recht",
+          "überhaupt",
+          "nicht",
+          "Familie"
+        ],
+        "contour": "↘",
+        "note": "核心表语、强化否定与名词重读，代词介词轻读；谴责降调收尾"
+      }
     },
     {
       "id": "c26",
@@ -411,7 +677,23 @@
       "startTime": 92.72,
       "endTime": 94.48,
       "german": "– Tut mir leid.",
-      "chinese": "– 抱歉。"
+      "chinese": "– 抱歉。",
+      "liaisons": [
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tut",
+          "leid"
+        ],
+        "contour": "↘",
+        "note": "动词与核心词重读表达歉意，人称代词夹在中间轻读；降调收尾"
+      }
     }
   ]
 }

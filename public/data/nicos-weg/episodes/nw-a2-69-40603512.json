@@ -11,7 +11,14 @@
       "startTime": 14.28,
       "endTime": 15.44,
       "german": "– Selma!",
-      "chinese": "– 塞尔玛！"
+      "chinese": "– 塞尔玛！",
+      "rhythm": {
+        "stressed": [
+          "Selma"
+        ],
+        "contour": "↘",
+        "note": "呼唤人名重读首音节，语气亲切急切，随后自然微降"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +34,17 @@
           "type": "linking",
           "note": "Was 尾音与 ist 首元音连读，弱化喉塞音，听起来像一个音节。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Nico",
+          "Was",
+          "los"
+        ],
+        "contour": "↘",
+        "note": "招呼语、人名与疑问核心重读，小品词denn轻读降调"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +52,25 @@
       "startTime": 18.44,
       "endTime": 21.64,
       "german": "Ich musste bei meinen Eltern schon wieder einen Sprachkurs vorschieben.",
-      "chinese": "我又不得不跟我爸妈拿去上语言课当借口了。"
+      "chinese": "我又不得不跟我爸妈拿去上语言课当借口了。",
+      "liaisons": [
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Eltern",
+          "wieder",
+          "Sprachkurs",
+          "vorschieben"
+        ],
+        "contour": "↘",
+        "note": "名词、副词与不定式重读，情态动词与介冠词轻读压缩"
+      }
     },
     {
       "id": "c4",
@@ -43,7 +78,23 @@
       "startTime": 21.76,
       "endTime": 22.96,
       "german": "– Das tut mir leid.",
-      "chinese": "– 真是难为你了。"
+      "chinese": "– 真是难为你了。",
+      "liaisons": [
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "tut",
+          "leid"
+        ],
+        "contour": "↘",
+        "note": "固定表达动词与核心词重读，代词das与mir轻读降调"
+      }
     },
     {
       "id": "c5",
@@ -51,7 +102,16 @@
       "startTime": 23.08,
       "endTime": 26.24,
       "german": "– Sie werden sehr wütend, wenn sie herausfinden, wo ich wirklich bin.",
-      "chinese": "– 要是他们发现我真正去了哪儿，肯定会气坏的。"
+      "chinese": "– 要是他们发现我真正去了哪儿，肯定会气坏的。",
+      "rhythm": {
+        "stressed": [
+          "wütend",
+          "herausfinden",
+          "wirklich"
+        ],
+        "contour": "↘",
+        "note": "形容词、可分动词与副词重读，代词、助动词与连词轻读"
+      }
     },
     {
       "id": "c6",
@@ -67,7 +127,16 @@
           "type": "assimilation",
           "note": "词尾 -en 在鼻音 m 后弱化同化，直接读成紧凑鼻音收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "froh",
+          "trotzdem",
+          "gekommen"
+        ],
+        "contour": "↘",
+        "note": "形容词、让步副词与分词重读，系词连词和助动词轻读"
+      }
     },
     {
       "id": "c7",
@@ -83,7 +152,16 @@
           "type": "elision",
           "note": "第一人称动词 freue 口语常吞掉词尾 -e，直接读作单音节 freu。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "freu",
+          "auch",
+          "sehen"
+        ],
+        "contour": "↘",
+        "note": "核心动词与副词重读，反身代词及不定式标记zu轻读降调"
+      }
     },
     {
       "id": "c8",
@@ -99,7 +177,16 @@
           "type": "elision",
           "note": "口语中 nicht 在辅音前常省去词尾 -t，听感接近短促的 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Moment",
+          "Nicht",
+          "bewegen"
+        ],
+        "contour": "↘",
+        "note": "名词、否定词与动词重读，冠词轻读；命令句干脆降调"
+      }
     },
     {
       "id": "c9",
@@ -115,7 +202,15 @@
           "type": "contraction",
           "note": "介词 zu 与定冠词 dem 缩合为 zum，日常口语固定连读短音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gute",
+          "Geburtstag"
+        ],
+        "contour": "↘",
+        "note": "祝福形容词与节日名词重读，缩略介词zum轻读；降调"
+      }
     },
     {
       "id": "c10",
@@ -123,7 +218,14 @@
       "startTime": 51.92,
       "endTime": 53.48,
       "german": "– Mein Gott!",
-      "chinese": "– 我的天哪！"
+      "chinese": "– 我的天哪！",
+      "rhythm": {
+        "stressed": [
+          "Gott"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读表达强烈惊喜，物主代词轻读，感叹降调"
+      }
     },
     {
       "id": "c11",
@@ -139,7 +241,15 @@
           "type": "linking",
           "note": "kannst 尾音 t 与弱读代词 es 连读，跟读时勿停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gefühl",
+          "brauchen"
+        ],
+        "contour": "↘",
+        "note": "抽象名词与实义动词重读，代词、冠词与情态动词轻读"
+      }
     },
     {
       "id": "c12",
@@ -147,7 +257,15 @@
       "startTime": 63.48,
       "endTime": 65.04,
       "german": "– Ich bin so glücklich!",
-      "chinese": "– 我太开心了！"
+      "chinese": "– 我太开心了！",
+      "rhythm": {
+        "stressed": [
+          "so",
+          "glücklich"
+        ],
+        "contour": "↘",
+        "note": "程度副词与形容词重读，主语代词与系动词轻读；降调"
+      }
     },
     {
       "id": "c13",
@@ -155,7 +273,15 @@
       "startTime": 65.08,
       "endTime": 66.72,
       "german": "So ein schönes Fahrrad!",
-      "chinese": "多漂亮的自行车啊！"
+      "chinese": "多漂亮的自行车啊！",
+      "rhythm": {
+        "stressed": [
+          "schönes",
+          "Fahrrad"
+        ],
+        "contour": "↘",
+        "note": "形容词与核心名词重读，不定冠词轻读压缩；感叹降调"
+      }
     },
     {
       "id": "c14",
@@ -171,7 +297,15 @@
           "type": "elision",
           "note": "Ist 词尾 -t 在浊辅音 d 前常被同化省去，快语速连成 is das。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wirklich",
+          "Mhm"
+        ],
+        "contour": "↘",
+        "note": "疑问部分副词重读上扬，随后肯定应答Mhm平稳降调收尾"
+      }
     },
     {
       "id": "c15",
@@ -187,7 +321,15 @@
           "type": "assimilation",
           "note": "前词尾 t 与后词首 t 同化合并，避免重复爆破，只发一个清晰 t。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fahrrad",
+          "toll"
+        ],
+        "contour": "↘",
+        "note": "主语名词与评价形容词重读，冠词与系动词轻读；降调"
+      }
     },
     {
       "id": "c16",
@@ -203,7 +345,16 @@
           "type": "linking",
           "note": "ich 尾音 ç 与弱读代词 es 跨词连读，自然滑向后一元音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Eltern",
+          "fragen",
+          "woher"
+        ],
+        "contour": "↗",
+        "note": "名词、动词与疑问副词重读，代词轻读；担忧设问末上扬"
+      }
     },
     {
       "id": "c17",
@@ -219,7 +370,16 @@
           "type": "assimilation",
           "note": "词尾 -en 在软腭音 g 后常发生鼻音同化，弱读成成音节鼻音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Eltern",
+          "fragen",
+          "woher"
+        ],
+        "contour": "↗",
+        "note": "复述条件从句重读主谓与疑问词，逗号未完保持语调上扬"
+      }
     },
     {
       "id": "c18",
@@ -241,7 +401,15 @@
           "type": "linking",
           "note": "es 尾音 s 与 ist 首元音连读，同时注意 ist 句中可轻读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sag",
+          "Lisa"
+        ],
+        "contour": "↘",
+        "note": "祈使动词与关键人名重读，小品词einfach与介词轻读"
+      }
     },
     {
       "id": "c19",
@@ -249,7 +417,16 @@
       "startTime": 80.36,
       "endTime": 83.36,
       "german": "– Aber wenn meine Eltern sich bei ihr für das Fahrrad bedanken,",
-      "chinese": "– 可要是我爸妈因为这辆自行车去谢她，"
+      "chinese": "– 可要是我爸妈因为这辆自行车去谢她，",
+      "rhythm": {
+        "stressed": [
+          "Eltern",
+          "Fahrrad",
+          "bedanken"
+        ],
+        "contour": "↗",
+        "note": "主语、名词与动词重读，介冠词与代词轻读；从句末微扬"
+      }
     },
     {
       "id": "c20",
@@ -257,7 +434,14 @@
       "startTime": 83.4,
       "endTime": 84.8,
       "german": "dann wird sie sich doch wundern.",
-      "chinese": "那她肯定会觉得莫名其妙啊。"
+      "chinese": "那她肯定会觉得莫名其妙啊。",
+      "rhythm": {
+        "stressed": [
+          "wundern"
+        ],
+        "contour": "↘",
+        "note": "句末核心动词重读，小品词doch、助动词与代词轻读降调"
+      }
     },
     {
       "id": "c21",
@@ -265,7 +449,16 @@
       "startTime": 84.84,
       "endTime": 86.08,
       "german": "– Lisa weiß Bescheid.",
-      "chinese": "– 丽莎事先知情。"
+      "chinese": "– 丽莎事先知情。",
+      "rhythm": {
+        "stressed": [
+          "Lisa",
+          "weiß",
+          "Bescheid"
+        ],
+        "contour": "↘",
+        "note": "人名与固定动宾搭配重读，音节紧凑，句末降调收尾"
+      }
     },
     {
       "id": "c22",
@@ -281,7 +474,14 @@
           "type": "linking",
           "note": "das 尾音 s 与 ist 首元音跨词连读，是德语口语高频连音组合。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "fantastisch"
+        ],
+        "contour": "↘",
+        "note": "赞叹形容词重读次音节，指示代词与系动词轻读；降调"
+      }
     },
     {
       "id": "c23",
@@ -303,7 +503,17 @@
           "type": "elision",
           "note": "动词不定式词尾 -en 在长元音后常吞音缩成单音节 gehn。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "heute",
+          "Nachmittag",
+          "eislaufen",
+          "cool"
+        ],
+        "contour": "↘",
+        "note": "时间词、运动动词与形容词重读，情态与系动词轻读降调"
+      }
     },
     {
       "id": "c24",
@@ -318,8 +528,22 @@
           "spoken": "da-serlaubt [das‿ɛɐ̯ˈlaʊ̯pt]",
           "type": "linking",
           "note": "das 尾音 s 与 erlaubt 首元音连读，跟读时把 s 带到下个音节。"
+        },
+        {
+          "phrase": "Vater",
+          "spoken": "Vata [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vater",
+          "erlaubt"
+        ],
+        "contour": "↗",
+        "note": "核心名词与过去分词重读，助动词轻读；惊讶求证句上扬"
+      }
     },
     {
       "id": "c25",
@@ -335,7 +559,16 @@
           "type": "linking",
           "note": "das 尾音 s 与 ist 首元音直接连读，整体轻快一气呵成。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "beste",
+          "Geburtstag",
+          "Langem"
+        ],
+        "contour": "↘",
+        "note": "最高级形容词与名词重读，冠词、系动词与介词轻读降调"
+      }
     }
   ]
 }

@@ -25,7 +25,16 @@
           "type": "contraction",
           "note": "介词 für 与定冠词 das 缩略合为一词，口语中轻读过渡到名词 Kommen。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Dank",
+          "Kommen"
+        ],
+        "contour": "↘",
+        "note": "问候语与核心名词重读，缩合介词轻读，句末降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -33,7 +42,15 @@
       "startTime": 14.24,
       "endTime": 15.52,
       "german": "– Sehr gerne.",
-      "chinese": "– 非常乐意。"
+      "chinese": "– 非常乐意。",
+      "rhythm": {
+        "stressed": [
+          "Sehr",
+          "gerne"
+        ],
+        "contour": "↘",
+        "note": "程度副词与核心副词重读，语气自然有力，句末降调"
+      }
     },
     {
       "id": "c3",
@@ -55,7 +72,14 @@
           "type": "linking",
           "note": "介词 in 与 Ordnung 首元音连读，弱化喉塞音，形成 i-nOrdnung 的连音感。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ordnung"
+        ],
+        "contour": "↗",
+        "note": "名词核心重读，系动词与介词短语连读轻化，句末升调"
+      }
     },
     {
       "id": "c4",
@@ -71,7 +95,16 @@
           "type": "assimilation",
           "note": "词尾 -en 的 e 脱落，双唇鼻音 m 直接拉长合并收尾，日常口语极其常见。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "rennen",
+          "spät",
+          "kommen"
+        ],
+        "contour": "↘",
+        "note": "实义动词与副词重读，小品词与不定式轻读，降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -87,7 +120,15 @@
           "type": "assimilation",
           "note": "介词 mit 的 t 与 dem 的 d 相邻合并同化，只做一次舌尖爆破，dem 可轻读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "beginnen",
+          "Unterricht"
+        ],
+        "contour": "↘",
+        "note": "动词与句末名词重读，人称代词及介冠词轻读压缩，降调"
+      }
     },
     {
       "id": "c6",
@@ -102,8 +143,23 @@
           "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
           "type": "assimilation",
           "note": "词尾 -en 弱化脱落 e，b 同化鼻音 n 为 m，常听感类似单音节 ham。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "heute",
+          "Gäste",
+          "hier"
+        ],
+        "contour": "↗",
+        "note": "时间地点副词与名词重读，助动词轻读，逗号未完微升"
+      }
     },
     {
       "id": "c7",
@@ -125,7 +181,16 @@
           "type": "linking",
           "note": "代词 uns 词尾 s 与 über 词首元音 ü 跨词连读，气息连续滑向下一词。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Thema",
+          "Flucht",
+          "sprechen"
+        ],
+        "contour": "↘",
+        "note": "核心名词与实义动词重读，关系代词与介词轻读，降调"
+      }
     },
     {
       "id": "c8",
@@ -133,7 +198,17 @@
       "startTime": 35.52,
       "endTime": 39.68,
       "german": "Inge Kohlhaas und Selma Al-Pascha.",
-      "chinese": "英格·科尔哈斯和塞尔玛·阿尔-帕夏。"
+      "chinese": "英格·科尔哈斯和塞尔玛·阿尔-帕夏。",
+      "rhythm": {
+        "stressed": [
+          "Inge",
+          "Kohlhaas",
+          "Selma",
+          "Al-Pascha"
+        ],
+        "contour": "↘",
+        "note": "两位嘉宾姓名为主重音，连词轻读过渡，句末降调收尾"
+      }
     },
     {
       "id": "c9",
@@ -155,7 +230,17 @@
           "type": "elision",
           "note": "多音节副词中非重读音节 -en- 常被压缩弱读，只保留清晰的辅音簇过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "spät",
+          "kommt",
+          "wenigstens",
+          "entschuldigen"
+        ],
+        "contour": "↘",
+        "note": "从句副词动词与主句动词重读，代词情态词轻读，降调"
+      }
     },
     {
       "id": "c10",
@@ -170,8 +255,23 @@
           "spoken": "wa-rn̩-al-le [ˈvaːʁən‿ˈalə]",
           "type": "linking",
           "note": "waren 词尾缩减后与 alle 词首元音连读，弱化停顿，句中节奏更加紧凑。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schließlich",
+          "pünktlich",
+          "da"
+        ],
+        "contour": "↗",
+        "note": "副词与形容词重读，代词轻读压缩，句末确认词上扬收尾"
+      }
     },
     {
       "id": "c11",
@@ -187,7 +287,14 @@
           "type": "elision",
           "note": "口语中常吞掉词首非重读的 Ent-，直接从 tsch 起音，道歉更显随性自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "’tschuldigung"
+        ],
+        "contour": "↘",
+        "note": "缩略致歉词单核重读，词首音节弱化吞音，句末降调收尾"
+      }
     },
     {
       "id": "c12",
@@ -195,7 +302,14 @@
       "startTime": 50.64,
       "endTime": 51.32,
       "german": "– Also,",
-      "chinese": "– 那么，"
+      "chinese": "– 那么，",
+      "rhythm": {
+        "stressed": [
+          "Also"
+        ],
+        "contour": "↗",
+        "note": "话语过渡词拉长重读，后接停顿未完待续，句末微升调"
+      }
     },
     {
       "id": "c13",
@@ -217,7 +331,16 @@
           "type": "elision",
           "note": "双音节动词中不发音的 h 两侧元音融合，口语常缩读为单音节 fliehn。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Familien",
+          "Heimat",
+          "fliehen"
+        ],
+        "contour": "↗",
+        "note": "名词与实义动词重读，情态动词与介词轻读，被打断微升"
+      }
     },
     {
       "id": "c14",
@@ -233,7 +356,14 @@
           "type": "linking",
           "note": "两个元音相连时喉塞音常弱化，口语中由 u 直接滑向复合元音 au，避免硬顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "auch"
+        ],
+        "contour": "↘",
+        "note": "副词核心重读，指代人称短促有力，句末降调收尾"
+      }
     },
     {
       "id": "c15",
@@ -255,7 +385,16 @@
           "type": "elision",
           "note": "动词词尾弱读 e 脱落并与后词 ich 连读，听感接近“entschuldig-ich”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "spät",
+          "komme",
+          "entschuldige"
+        ],
+        "contour": "↘",
+        "note": "条件从句重读迟到与来，主句重读道歉动词，降调收尾"
+      }
     },
     {
       "id": "c16",
@@ -277,7 +416,15 @@
           "type": "linking",
           "note": "代词 es 尾音 s 与介词 in 词首元音跨词连读，直接滑入，听感像“e-sin”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Findest",
+          "Ordnung"
+        ],
+        "contour": "↗",
+        "note": "句首动词与核心名词重读，代词介词轻读，逗号未完升调"
+      }
     },
     {
       "id": "c17",
@@ -298,8 +445,23 @@
           "spoken": "de-nUn-ter-richt [deːn‿ˈʊntɐʁɪçt]",
           "type": "linking",
           "note": "定冠词 den 尾音 n 与名词词首元音连读，减弱硬起音，过渡更流畅。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Unterricht",
+          "wieder",
+          "unterbrechen"
+        ],
+        "contour": "↗",
+        "note": "名词与实义动词重读，冠词代词与情态动词轻读，句末升调"
+      }
     },
     {
       "id": "c18",
@@ -315,7 +477,14 @@
           "type": "linking",
           "note": "动词 stört 尾音 t 与 alle 首元音连读，形成清晰的“stör-talle”连音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "stört"
+        ],
+        "contour": "↘",
+        "note": "核心动词重读突出，指示与泛指代词顺滑过渡，句末降调"
+      }
     },
     {
       "id": "c19",
@@ -323,7 +492,14 @@
       "startTime": 67.2,
       "endTime": 68.48,
       "german": "– Entschuldigung.",
-      "chinese": "– 对不起。"
+      "chinese": "– 对不起。",
+      "rhythm": {
+        "stressed": [
+          "Entschuldigung"
+        ],
+        "contour": "↘",
+        "note": "致歉名词单核重读，词干重音清晰平稳，句末降调收尾"
+      }
     },
     {
       "id": "c20",
@@ -338,8 +514,22 @@
           "spoken": "reichts [ʁaɪ̯çt͡s]",
           "type": "contraction",
           "note": "动词 reicht 与代词 es 缩略合并为单音节 reicht’s，末尾发清晰的 ts 音。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "reicht’s",
+          "langsam"
+        ],
+        "contour": "↗",
+        "note": "动词与副词重读，代词与句末确认词轻读上扬收尾"
+      }
     },
     {
       "id": "c21",
@@ -355,7 +545,17 @@
           "type": "linking",
           "note": "系动词 ist 尾音 t 与 absolut 首元音连读，减弱喉塞音，保持批判语气连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "ständige",
+          "Unpünktlichkeit",
+          "absolut",
+          "inakzeptabel"
+        ],
+        "contour": "↗",
+        "note": "定语名词与表语形容词重读，系动词轻读，未完悬停微升"
+      }
     },
     {
       "id": "c22",
@@ -377,7 +577,16 @@
           "type": "contraction",
           "note": "介词 zu 与定冠词 dem 融合缩略为单音节 zum，在口语中轻读带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "überhaupt",
+          "Grund",
+          "Grinsen"
+        ],
+        "contour": "↘",
+        "note": "加强副词与核心名词重读，连词与缩合介词轻读，降调收尾"
+      }
     },
     {
       "id": "c23",
@@ -385,7 +594,14 @@
       "startTime": 77.96,
       "endTime": 79.4,
       "german": "Setz dich!",
-      "chinese": "坐下！"
+      "chinese": "坐下！",
+      "rhythm": {
+        "stressed": [
+          "Setz"
+        ],
+        "contour": "↘",
+        "note": "祈使动词单核重读，反身代词轻读弱化，句末干脆降调"
+      }
     },
     {
       "id": "c24",
@@ -406,8 +622,22 @@
           "spoken": "jetz [jɛt͡s]",
           "type": "elision",
           "note": "口语中 jetzt 尾音 t 常被吞音省略，只发 tz，方便与后面的 w 连贯衔接。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "jetzt",
+          "weitermachen"
+        ],
+        "contour": "↗",
+        "note": "时间副词与分离动词重读，情态动词与代词轻读，句末升调"
+      }
     }
   ]
 }

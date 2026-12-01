@@ -11,7 +11,14 @@
       "startTime": 15.48,
       "endTime": 16.96,
       "german": "– Jetzt du!",
-      "chinese": "– 现在轮到你了！"
+      "chinese": "– 现在轮到你了！",
+      "rhythm": {
+        "stressed": [
+          "Jetzt"
+        ],
+        "contour": "↘",
+        "note": "时间副词干脆重读突出轮换，人称代词次重或轻带，句末降调收尾。"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +34,17 @@
           "type": "contraction",
           "note": "介词 zu 与定冠词 dem 的标准缩合，口语中轻读带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "dachte",
+          "boxt",
+          "ersten",
+          "Mal"
+        ],
+        "contour": "↘",
+        "note": "主句动词与从句动作及序数短语重读，代词与介词轻读，句末降调。"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +52,16 @@
       "startTime": 31.16,
       "endTime": 33.16,
       "german": "– Ich boxe auch zum ersten Mal.",
-      "chinese": "– 我也是第一次打拳击。"
+      "chinese": "– 我也是第一次打拳击。",
+      "rhythm": {
+        "stressed": [
+          "boxe",
+          "ersten",
+          "Mal"
+        ],
+        "contour": "↘",
+        "note": "动词与序数短语重读，连带副词微强调，主语与缩合介词轻读降调。"
+      }
     },
     {
       "id": "c4",
@@ -51,7 +77,17 @@
           "type": "linking",
           "note": "前词尾鼻音 n 与 aber 首元音连读，弱化喉塞音，语流更顺畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Säckchen",
+          "ganz",
+          "schön",
+          "einstecken"
+        ],
+        "contour": "↘",
+        "note": "代副词、情态动词与小品词轻读，重读主语、程度短语与句末动词降调。"
+      }
     },
     {
       "id": "c5",
@@ -73,7 +109,17 @@
           "type": "elision",
           "note": "口语里 nicht 词尾 -t 常弱读脱落，听感接近 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kindheit",
+          "nicht",
+          "Puppenhäuschen",
+          "gespielt"
+        ],
+        "contour": "↘",
+        "note": "助动词与介代词轻读，时间词、否定词、复合名词与分词重读降调。"
+      }
     },
     {
       "id": "c6",
@@ -95,7 +141,17 @@
           "type": "elision",
           "note": "日常语速中 nicht 尾音 -t 常脱落，轻读作 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Jungs",
+          "unterwegs",
+          "nicht",
+          "zimperlich"
+        ],
+        "contour": "↘",
+        "note": "两句功能词均轻读压缩，分别重读核心名词、副词与否定表语并降调。"
+      }
     },
     {
       "id": "c7",
@@ -117,7 +173,15 @@
           "type": "linking",
           "note": "denn 尾鼻音 n 与 auf- 首元音连读，减弱喉塞音使问句更流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wo",
+          "aufgewachsen"
+        ],
+        "contour": "↘",
+        "note": "疑问词与句末分词重读，系动词、代词及小品词轻读压缩，句末降调。"
+      }
     },
     {
       "id": "c8",
@@ -125,7 +189,14 @@
       "startTime": 44.96,
       "endTime": 46.8,
       "german": "– Im Ruhrpott.",
-      "chinese": "– 在鲁尔区。"
+      "chinese": "– 在鲁尔区。",
+      "rhythm": {
+        "stressed": [
+          "Ruhrpott"
+        ],
+        "contour": "↘",
+        "note": "缩合介词轻读，重音集中在地名复合词首音节，干脆降调收尾。"
+      }
     },
     {
       "id": "c9",
@@ -133,7 +204,25 @@
       "startTime": 47.08,
       "endTime": 49.72,
       "german": "– Da wurde viel Steinkohle für die Industrie abgebaut, oder?",
-      "chinese": "– 以前那儿为工业开采了不少硬煤，对吧？"
+      "chinese": "– 以前那儿为工业开采了不少硬煤，对吧？",
+      "liaisons": [
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "viel",
+          "Steinkohle",
+          "Industrie",
+          "abgebaut"
+        ],
+        "contour": "↗",
+        "note": "主干重读数量词、名词与句末分词，末尾反意疑问词明显上扬求确认。"
+      }
     },
     {
       "id": "c10",
@@ -149,7 +238,16 @@
           "type": "elision",
           "note": "ist 词尾 -t 在辅音 d 前常弱读脱落，听感紧凑如 is das。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gebiet",
+          "besonders",
+          "bekannt"
+        ],
+        "contour": "↘",
+        "note": "副词与系动词轻读过渡，重点重读名词、程度副词与句末形容词降调。"
+      }
     },
     {
       "id": "c11",
@@ -165,7 +263,15 @@
           "type": "linking",
           "note": "动词 hat 尾音 t 与弱读代词 es 连读，整体紧凑轻快。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Industrialisierung",
+          "angefangen"
+        ],
+        "contour": "↗",
+        "note": "介冠词轻读，重读长名词与句末分词，分句未完保持平缓或微扬过渡。"
+      }
     },
     {
       "id": "c12",
@@ -181,7 +287,17 @@
           "type": "linking",
           "note": "固定短语中 nach 与 und 跨词连读，und 尾音 d 常弱读脱落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "danach",
+          "verwandelten",
+          "kleinen",
+          "Städtchen"
+        ],
+        "contour": "↗",
+        "note": "代词冠词轻读压缩，重读时间、动词与修饰名词，句末未完保持微扬。"
+      }
     },
     {
       "id": "c13",
@@ -197,7 +313,16 @@
           "type": "linking",
           "note": "名词属格词尾 -s 与介词 in 首元音连读，减弱停顿感。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wirtschaftlichen",
+          "Umschwungs",
+          "Großstädte"
+        ],
+        "contour": "↘",
+        "note": "介词与二格冠词轻读连带，重读定语和两个核心名词，句末降调收尾。"
+      }
     },
     {
       "id": "c14",
@@ -205,7 +330,16 @@
       "startTime": 62.88,
       "endTime": 64.28,
       "german": "– Mehr Kraftwerke, mehr Arbeiter.",
-      "chinese": "– 发电厂更多，工人也更多。"
+      "chinese": "– 发电厂更多，工人也更多。",
+      "rhythm": {
+        "stressed": [
+          "Mehr",
+          "Kraftwerke",
+          "Arbeiter"
+        ],
+        "contour": "↘",
+        "note": "排比短语节奏对称，前项微扬对比、后项重读核心名词后降调收尾。"
+      }
     },
     {
       "id": "c15",
@@ -213,7 +347,15 @@
       "startTime": 64.32,
       "endTime": 65.72,
       "german": "– Ja. Und je mehr Arbeiter,",
-      "chinese": "– 是啊。而且工人越多，"
+      "chinese": "– 是啊。而且工人越多，",
+      "rhythm": {
+        "stressed": [
+          "mehr",
+          "Arbeiter"
+        ],
+        "contour": "↗",
+        "note": "应答词后略顿，前半句重读比较词与名词，句末未完明显上扬待续。"
+      }
     },
     {
       "id": "c16",
@@ -229,7 +371,17 @@
           "type": "assimilation",
           "note": "连续词尾 -en 在口语中同化为成音节鼻音 n̩，轻快省力。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "mehr",
+          "Arbeiterjungs",
+          "frech",
+          "werden"
+        ],
+        "contour": "↘",
+        "note": "连词与关系代词轻读，重读复合名词、形容词及核心动词并降调收尾。"
+      }
     },
     {
       "id": "c17",
@@ -245,7 +397,16 @@
           "type": "contraction",
           "note": "口语中 bist 与 du 常融合为 biste，t/d 合并为一音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wann",
+          "dort",
+          "weggezogen"
+        ],
+        "contour": "↘",
+        "note": "特殊疑问词、指示副词与句末分词重读，助动词与介词轻读，句末降调。"
+      }
     },
     {
       "id": "c18",
@@ -267,7 +428,15 @@
           "type": "linking",
           "note": "词尾双唇鼻音 m 与后续前缀 an- 首元音连读，语流不断开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Studium",
+          "angefangen"
+        ],
+        "contour": "↘",
+        "note": "从句连词、代词、介冠词及句末助动词均轻读，重读名词与分词降调。"
+      }
     },
     {
       "id": "c19",
@@ -283,7 +452,17 @@
           "type": "linking",
           "note": "aber 尾音轻央元音与弱读代词 es 连贯滑过，不必生硬停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ruhrgebiet",
+          "Charme",
+          "alles",
+          "Arbeiterstädte"
+        ],
+        "contour": "↘",
+        "note": "前半句重读地名与名词微扬转折，后半句焦点落于句末复合名词降调。"
+      }
     },
     {
       "id": "c20",
@@ -305,7 +484,16 @@
           "type": "elision",
           "note": "日常快语速中 nicht 词尾 -t 常弱读脱落，听作 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "besonders",
+          "schön"
+        ],
+        "contour": "↘",
+        "note": "句首功能词快速轻读，依次重读否定词、程度副词与句末形容词降调。"
+      }
     },
     {
       "id": "c21",
@@ -313,7 +501,24 @@
       "startTime": 82.64,
       "endTime": 84.56,
       "german": "– Ja, im Krieg wurde viel bombardiert, oder?",
-      "chinese": "– 是啊，战争期间那里经常遭到轰炸，对吧？"
+      "chinese": "– 是啊，战争期间那里经常遭到轰炸，对吧？",
+      "liaisons": [
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Krieg",
+          "viel",
+          "bombardiert"
+        ],
+        "contour": "↗",
+        "note": "介词与助动词轻读，重读名词、数量副词与分词，句末附加问句上扬。"
+      }
     },
     {
       "id": "c22",
@@ -335,7 +540,15 @@
           "type": "elision",
           "note": "句末 nicht 在口语中尾音 -t 常轻读或脱落，听作 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "beklage",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "代词与小品词轻读压缩，重音落于核心动词与句末否定词并降调收尾。"
+      }
     },
     {
       "id": "c23",
@@ -351,7 +564,17 @@
           "type": "linking",
           "note": "连词 dass 尾音 s 与弱读代词 es 紧密连读，宛如一词。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sage",
+          "schönere",
+          "Orte",
+          "gibt"
+        ],
+        "contour": "↘",
+        "note": "主句重读动词，从句突出比较级形容词、名词与句末动词并降调收尾。"
+      }
     },
     {
       "id": "c24",
@@ -373,7 +596,14 @@
           "type": "contraction",
           "note": "代词 wir 与 es 缩合为 wir’s，es 仅保留词尾 -s 音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "spät"
+        ],
+        "contour": "↘",
+        "note": "疑问短语重读形容词，句末动词与缩合代词轻读连带，特殊问句降调。"
+      }
     },
     {
       "id": "c25",
@@ -381,7 +611,15 @@
       "startTime": 94.8,
       "endTime": 96.36,
       "german": "– Keine Ahnung.",
-      "chinese": "– 不知道啊。"
+      "chinese": "– 不知道啊。",
+      "rhythm": {
+        "stressed": [
+          "Keine",
+          "Ahnung"
+        ],
+        "contour": "↘",
+        "note": "否定限定词与核心名词清晰重读，语气平淡随性，句末干脆降调收尾。"
+      }
     },
     {
       "id": "c26",
@@ -396,8 +634,22 @@
           "spoken": "kanns-te / kanns-tu [ˈkanstə]",
           "type": "contraction",
           "note": "口语中 kannst 与 du 常融合成 kannste，t/d 合并且元音弱化。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Auto",
+          "leihen"
+        ],
+        "contour": "↗",
+        "note": "情态动词与代词快速轻读连贯，宾语名词与句末动词重读并明显上扬。"
+      }
     },
     {
       "id": "c27",
@@ -405,7 +657,14 @@
       "startTime": 101.72,
       "endTime": 102.56,
       "german": "– Ja, klar.",
-      "chinese": "– 行啊，当然可以。"
+      "chinese": "– 行啊，当然可以。",
+      "rhythm": {
+        "stressed": [
+          "klar"
+        ],
+        "contour": "↘",
+        "note": "应答词轻顿，副词爽快重读，语气肯定自然，句末干脆降调收尾。"
+      }
     },
     {
       "id": "c28",
@@ -413,7 +672,14 @@
       "startTime": 102.6,
       "endTime": 103.6,
       "german": "– Ja? – Ja.",
-      "chinese": "– 真的吗？ – 真的。"
+      "chinese": "– 真的吗？ – 真的。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "前一个确认反问明显上扬，后一个肯定回答重读并干脆降调收尾。"
+      }
     },
     {
       "id": "c29",
@@ -421,7 +687,14 @@
       "startTime": 105.04,
       "endTime": 106.08,
       "german": "Warte!",
-      "chinese": "等一下！"
+      "chinese": "等一下！",
+      "rhythm": {
+        "stressed": [
+          "Warte"
+        ],
+        "contour": "↘",
+        "note": "单动词祈使句，首音节清晰重读，语气急促有力，句末降调收尾。"
+      }
     }
   ]
 }

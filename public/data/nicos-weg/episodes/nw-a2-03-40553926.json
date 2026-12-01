@@ -19,7 +19,16 @@
           "type": "elision",
           "note": "口语中 nicht 词尾 -t 常弱读脱落，听感接近 mich nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Eltern",
+          "verstehen",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "名词动词与句末否定词重读，物主与宾格代词轻读；降调"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +44,17 @@
           "type": "elision",
           "note": "nicht 在辅音 m 前常省去词尾 -t，顺滑过渡到 mehr。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiterstudieren",
+          "will",
+          "nicht",
+          "studieren"
+        ],
+        "contour": "↘",
+        "note": "对比动词与否定词重读，人称代词与连词轻读；句末降调"
+      }
     },
     {
       "id": "c3",
@@ -57,7 +76,16 @@
           "type": "linking",
           "note": "词尾弱读 -e 与元音开头的 alles 连缀，减少中间喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hasse",
+          "Jura",
+          "alles"
+        ],
+        "contour": "↘",
+        "note": "排比动词与宾语重点重读，主格与形式代词轻读；句末降调"
+      }
     },
     {
       "id": "c4",
@@ -79,7 +107,16 @@
           "type": "elision",
           "note": "nicht 词尾 -t 在 s 前极易弱读脱落，轻读作 nich so。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "perfekt",
+          "Bruder"
+        ],
+        "contour": "↗",
+        "note": "否定词形容词与名词重读，小品词与系词轻读；未完悬念升调"
+      }
     },
     {
       "id": "c5",
@@ -101,7 +138,15 @@
           "type": "linking",
           "note": "Händen 成音节 n 与 arbeiten 元音连读，衔接顺滑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Händen",
+          "arbeiten"
+        ],
+        "contour": "↘",
+        "note": "方式名词与句末动词重读，情态词介词与冠词轻读；降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -117,7 +162,14 @@
           "type": "elision",
           "note": "口语常弱化词尾 -e，直接将动词词干与 ich 连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "verstehe"
+        ],
+        "contour": "↘",
+        "note": "唯一重音落在实义动词上，前后代词均轻读压缩；句末降调"
+      }
     },
     {
       "id": "c7",
@@ -139,7 +191,17 @@
           "type": "elision",
           "note": "jetzt 词尾 -t 在辅音前常弱读脱落，轻读为 jetz。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "was",
+          "machen",
+          "Wo",
+          "wohnen"
+        ],
+        "contour": "↘",
+        "note": "疑问词与句末实义动词重读，情态词与代词轻读；特殊疑问降调"
+      }
     },
     {
       "id": "c8",
@@ -155,7 +217,16 @@
           "type": "contraction",
           "note": "动词词尾 -st 与 du 口语缩略融合，听感近 möchtes-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Geld",
+          "verdienen",
+          "leben"
+        ],
+        "contour": "↘",
+        "note": "宾语名词与并列动词重读，情态词与代词轻读；特殊疑问降调"
+      }
     },
     {
       "id": "c9",
@@ -177,7 +248,16 @@
           "type": "assimilation",
           "note": "keinen 尾音节同化压缩为成音节 n，整体节奏更紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fall",
+          "zurück",
+          "Spanien"
+        ],
+        "contour": "↘",
+        "note": "核心名词副词与地名重读，否定词介词情态词轻读；坚决降调"
+      }
     }
   ]
 }

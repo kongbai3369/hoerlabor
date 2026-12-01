@@ -19,7 +19,17 @@
           "type": "linking",
           "note": "动词词尾 -t 在元音开头的 ihr 前弱化喉塞音后连读，顺滑带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Woher",
+          "stammt",
+          "Familie",
+          "glaubt"
+        ],
+        "contour": "↘",
+        "note": "疑问词、动词与名词重读，人称代词轻读压缩，特殊疑问降调"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +45,15 @@
           "type": "linking",
           "note": "词尾弱读元音与轻读代词 es 衔接成一体，避免刻意断开停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wer",
+          "versuchen"
+        ],
+        "contour": "↘",
+        "note": "疑问代词与实义动词重读，语气词与情态动词轻读，降调"
+      }
     },
     {
       "id": "c3",
@@ -51,7 +69,16 @@
           "type": "assimilation",
           "note": "前词尾清擦音与后词首浊擦音同化合并为一个长擦音，切勿停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "glaube",
+          "Deutschland",
+          "kommt"
+        ],
+        "contour": "↘",
+        "note": "主从句动词与国名重读，代词、连词与介词轻读，句末降调"
+      }
     },
     {
       "id": "c4",
@@ -67,7 +94,15 @@
           "type": "elision",
           "note": "口语中 und 词尾 -d 在鼻音 n 前常弱读脱落，仅留鼻音衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "nein"
+        ],
+        "contour": "↘",
+        "note": "肯定与否定词对比重读，中间停顿转折明显，句末降调"
+      }
     },
     {
       "id": "c5",
@@ -83,7 +118,17 @@
           "type": "assimilation",
           "note": "介词 in 的鼻音受双唇音 p 影响，口语快读常顺势同化为 m。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ort",
+          "Familie",
+          "heute",
+          "Polen"
+        ],
+        "contour": "↘",
+        "note": "名词、时间副词与国名重读，关系代词与介词轻读，降调"
+      }
     },
     {
       "id": "c6",
@@ -105,7 +150,16 @@
           "type": "linking",
           "note": "动词词尾清化辅音与后接代词 er 的元音连读，过渡平顺。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Eltern",
+          "lebten",
+          "Deutschland"
+        ],
+        "contour": "↘",
+        "note": "主从句名词、动词与国名重读，连词与时间副词轻读，降调"
+      }
     },
     {
       "id": "c7",
@@ -127,7 +181,16 @@
           "type": "assimilation",
           "note": "词尾 -en 省略元音直接发成鼻音，舌根不离腭直接顺滑带出。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wer",
+          "sagen",
+          "wann"
+        ],
+        "contour": "↘",
+        "note": "疑问词与实义动词重读，情态动词与代词轻读，特殊疑问降调"
+      }
     },
     {
       "id": "c8",
@@ -143,7 +206,16 @@
           "type": "contraction",
           "note": "vor dem 的口语标准缩略形式，两词合为一音节轻快带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bestimmt",
+          "Zweiten",
+          "Weltkrieg"
+        ],
+        "contour": "↘",
+        "note": "副词与历史专有名词重读，系动词与缩合介词轻读，降调"
+      }
     },
     {
       "id": "c9",
@@ -151,7 +223,15 @@
       "startTime": 33.52,
       "endTime": 34.72,
       "german": "– Ganz genau.",
-      "chinese": "– 完全正确。"
+      "chinese": "– 完全正确。",
+      "rhythm": {
+        "stressed": [
+          "Ganz",
+          "genau"
+        ],
+        "contour": "↘",
+        "note": "程度副词与核心副词重读，表达完全赞同，句末降调收尾"
+      }
     },
     {
       "id": "c10",
@@ -167,7 +247,16 @@
           "type": "linking",
           "note": "und 词尾辅音与元音开头的 als 连读，口语中流畅带入后词。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Deutschland",
+          "Krieg",
+          "verloren"
+        ],
+        "contour": "↗",
+        "note": "国名、名词与过去分词重读，连词与助动词轻读，未完微升"
+      }
     },
     {
       "id": "c11",
@@ -183,7 +272,16 @@
           "type": "assimilation",
           "note": "动词词尾 -en 弱读为成音节鼻音 n̩，从 t 直接过渡到鼻音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Eltern",
+          "Heimat",
+          "verlassen"
+        ],
+        "contour": "↘",
+        "note": "名词与实义动词重读，情态动词与物主代词轻读，句末降调"
+      }
     },
     {
       "id": "c12",
@@ -205,7 +303,15 @@
           "type": "elision",
           "note": "日常口语高频词 nicht 在辅音前词尾 -t 常吞音弱读成 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Da",
+          "geboren"
+        ],
+        "contour": "↘",
+        "note": "时间副词与过去分词重读，系动词与否定词顺滑过渡，降调"
+      }
     },
     {
       "id": "c13",
@@ -221,7 +327,17 @@
           "type": "linking",
           "note": "动词 gab 词尾清化 p 与弱读 es 跨词连读，口语常近乎 gab’s。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "damals",
+          "viele",
+          "Flüchtlinge",
+          "heute"
+        ],
+        "contour": "↗",
+        "note": "对比时间副词与名词重读，形式主语及比较词轻读，疑问升调"
+      }
     },
     {
       "id": "c14",
@@ -229,7 +345,15 @@
       "startTime": 44.88,
       "endTime": 46.56,
       "german": "– Ha! Sogar mehr.",
-      "chinese": "– 哈！甚至比现在还要多。"
+      "chinese": "– 哈！甚至比现在还要多。",
+      "rhythm": {
+        "stressed": [
+          "Sogar",
+          "mehr"
+        ],
+        "contour": "↘",
+        "note": "加强副词与比较词重读，感叹词短促有力，句末降调收尾"
+      }
     },
     {
       "id": "c15",
@@ -251,7 +375,17 @@
           "type": "linking",
           "note": "介词 in 与不定冠词 ein 弱化喉塞音后自然连读成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Menschen",
+          "Land",
+          "viel",
+          "kaputt"
+        ],
+        "contour": "↘",
+        "note": "核心名词与形容词重读，冠词、介词与关系代词轻读，降调"
+      }
     },
     {
       "id": "c16",
@@ -267,7 +401,16 @@
           "type": "assimilation",
           "note": "动词词尾 -en 弱化为成音节鼻音 n̩，直接从 t 爆破过渡到鼻音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Immerhin",
+          "Sprache",
+          "verstehen"
+        ],
+        "contour": "↘",
+        "note": "句首副词、名词与动词重读，情态动词与代词轻读，降调"
+      }
     },
     {
       "id": "c17",
@@ -283,7 +426,16 @@
           "type": "assimilation",
           "note": "haben 口语常同化缩读为 ha-bm̩ 或 ham，再与 auch 元音连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hause",
+          "Deutsch",
+          "gesprochen"
+        ],
+        "contour": "↘",
+        "note": "地点名词、语言名与动词重读，连词与助动词轻读，降调"
+      }
     },
     {
       "id": "c18",
@@ -299,7 +451,16 @@
           "type": "linking",
           "note": "词尾弱化 r 与后词不定冠词 ein 元音顺滑过渡，避免生硬停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sicher",
+          "großer",
+          "Vorteil"
+        ],
+        "contour": "↘",
+        "note": "副词、形容词与名词重读，指示代词与系动词轻读，降调"
+      }
     },
     {
       "id": "c19",
@@ -321,7 +482,15 @@
           "type": "elision",
           "note": "nicht 词尾 -t 在擦音 s 前常脱落弱读，令语流更加顺畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Familie",
+          "leicht"
+        ],
+        "contour": "↘",
+        "note": "名词与形容词重读，代词、动词与否定词轻读压缩，降调"
+      }
     },
     {
       "id": "c20",
@@ -337,7 +506,15 @@
           "type": "linking",
           "note": "ist 尾音与 Ihre 词首元音连读，且日常语速中 ist 的 t 常略弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wo",
+          "Heimat"
+        ],
+        "contour": "↘",
+        "note": "疑问词与核心名词重读，系动词与尊称代词轻读，疑问降调"
+      }
     },
     {
       "id": "c21",
@@ -353,7 +530,17 @@
           "type": "linking",
           "note": "前词尾 r 音与后词 oder 词首元音自然过渡连读，不另起喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hier",
+          "Ort",
+          "Familie",
+          "stammt"
+        ],
+        "contour": "↗",
+        "note": "选择项副词、名词与动词重读，关系从句功能词轻读，尾音上扬"
+      }
     },
     {
       "id": "c22",
@@ -368,8 +555,24 @@
           "spoken": "is-tau-chein [ɪst‿aʊ̯x‿aɪ̯n]",
           "type": "linking",
           "note": "三个高频短词连续跨词连读，注意 ist 的 t 与 auch、ch 与 ein 衔接。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kleine",
+          "Dorf",
+          "Familie",
+          "Teil"
+        ],
+        "contour": "↘",
+        "note": "定语、中心名词与表语重读，关系代词与介词轻读，降调"
+      }
     },
     {
       "id": "c23",
@@ -390,8 +593,24 @@
           "spoken": "au-sihrer [aʊ̯s‿ˈiːʁɐ]",
           "type": "linking",
           "note": "介词 aus 尾音 s 与 ihrer 词首元音连读，喉塞音弱化。"
+        },
+        {
+          "phrase": "Mutter",
+          "spoken": "Mutta [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mutter",
+          "Geschichten",
+          "Jugend",
+          "erzählt"
+        ],
+        "contour": "↘",
+        "note": "主语、宾语名词与句末分词重读，代词与介词轻读，降调"
+      }
     },
     {
       "id": "c24",
@@ -407,7 +626,16 @@
           "type": "linking",
           "note": "noch 尾音 ch 与不定冠词 ein 连读，避免逐词生硬卡顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Eltern",
+          "Mal",
+          "gewesen"
+        ],
+        "contour": "↘",
+        "note": "名词与过去分词重读，代词、介词与时间短语轻读，降调"
+      }
     },
     {
       "id": "c25",
@@ -423,7 +651,16 @@
           "type": "elision",
           "note": "口语中 ist 的词尾 -t 在辅音 h 前常弱读脱落，轻带过 ist。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Heimat",
+          "hier",
+          "Deutschland"
+        ],
+        "contour": "↘",
+        "note": "核心名词、地点副词与国名重读，连词与系动词轻读，降调"
+      }
     }
   ]
 }

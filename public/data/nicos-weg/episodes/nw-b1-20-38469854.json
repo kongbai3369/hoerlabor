@@ -11,7 +11,16 @@
       "startTime": 8.96,
       "endTime": 11.4,
       "german": "– Mein Bruder hat sich total verändert.",
-      "chinese": "– 我哥完全变了个人。"
+      "chinese": "– 我哥完全变了个人。",
+      "rhythm": {
+        "stressed": [
+          "Bruder",
+          "total",
+          "verändert"
+        ],
+        "contour": "↘",
+        "note": "主语、程度副词与分词重读，代词与助动词轻读降调。"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +36,16 @@
           "type": "linking",
           "note": "介词 mit 词尾 t 与 ihm 首元音跨词连读，过渡顺滑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "letzten",
+          "Wochen",
+          "großartig"
+        ],
+        "contour": "↘",
+        "note": "时间名词与形容词重读，冠词、系动词与介词短语轻读。"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +53,15 @@
       "startTime": 18.48,
       "endTime": 21.36,
       "german": "– Apropos großartig:",
-      "chinese": "– 说到太棒了："
+      "chinese": "– 说到太棒了：",
+      "rhythm": {
+        "stressed": [
+          "Apropos",
+          "großartig"
+        ],
+        "contour": "↘",
+        "note": "转折话题词与形容词双词重读，句末略停降调引出下文。"
+      }
     },
     {
       "id": "c4",
@@ -57,7 +83,15 @@
           "type": "linking",
           "note": "hab 词尾与 ein 首元音跨词连读，省去喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gute",
+          "Tipps"
+        ],
+        "contour": "↗",
+        "note": "形容词与名词重读，代词、量词与介词短语轻读微扬。"
+      }
     },
     {
       "id": "c5",
@@ -73,7 +107,16 @@
           "type": "linking",
           "note": "gut 词尾 t 与 auf 首元音连读，注意声门不刻意停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gut",
+          "Bewerbungsgespräch",
+          "vorbereitet"
+        ],
+        "contour": "↘",
+        "note": "副词、长名词与分词重读，连词、代词与助动词轻读。"
+      }
     },
     {
       "id": "c6",
@@ -89,7 +132,15 @@
           "type": "contraction",
           "note": "meinst 与 du 在问句中常融合连读，du 弱化为 -te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wie",
+          "meinst"
+        ],
+        "contour": "↘",
+        "note": "疑问词与实义动词重读，人称与指示代词轻读降调。"
+      }
     },
     {
       "id": "c7",
@@ -111,7 +162,15 @@
           "type": "linking",
           "note": "hab 词尾与 eine 首元音顺滑连读，语流连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zusage",
+          "Praktikum"
+        ],
+        "contour": "↘",
+        "note": "两个核心名词重读表喜悦，冠词、介词与助动词轻读。"
+      }
     },
     {
       "id": "c8",
@@ -119,7 +178,16 @@
       "startTime": 34.2,
       "endTime": 35.96,
       "german": "– Wirklich? Wow! – Ja!",
-      "chinese": "– 真的吗？哇！ – 对呀！"
+      "chinese": "– 真的吗？哇！ – 对呀！",
+      "rhythm": {
+        "stressed": [
+          "Wirklich",
+          "Wow",
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "惊叹副词与感叹词依次重读，肯定回应降调收尾。"
+      }
     },
     {
       "id": "c9",
@@ -140,8 +208,24 @@
           "spoken": "gar nix [ɡaːɐ̯ nɪks]",
           "type": "elision",
           "note": "nichts 的典型口语缩略/吞音变体 nix，在日常对话中极为常见。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nix",
+          "erzählt",
+          "Wann",
+          "Bewerbungsgespräch"
+        ],
+        "contour": "↘",
+        "note": "否定词、动词与疑问词重读，denn与代词轻读降调。"
+      }
     },
     {
       "id": "c10",
@@ -149,7 +233,15 @@
       "startTime": 39.92,
       "endTime": 41.36,
       "german": "– Heute Vormittag.",
-      "chinese": "– 今天上午。"
+      "chinese": "– 今天上午。",
+      "rhythm": {
+        "stressed": [
+          "Heute",
+          "Vormittag"
+        ],
+        "contour": "↘",
+        "note": "两个时间实词并列重读，语气自然平稳降调收尾。"
+      }
     },
     {
       "id": "c11",
@@ -164,8 +256,23 @@
           "spoken": "nich so [nɪç zoː]",
           "type": "elision",
           "note": "nicht 在辅音 s 前常吞去词尾 -t，轻读作 nich so。"
+        },
+        {
+          "phrase": "eigentlich",
+          "spoken": "ei(g)n-tlich [ˈaɪ̯ɡn̩tlɪç]",
+          "type": "elision",
+          "note": "多音节词内部在快语速中常弱化中间音节并轻读 -t-，整体紧凑带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schlimm",
+          "ziemlich",
+          "angenehm"
+        ],
+        "contour": "↘",
+        "note": "对比形容词与程度副词重读，连词与系动词轻读降调。"
+      }
     },
     {
       "id": "c12",
@@ -181,7 +288,17 @@
           "type": "linking",
           "note": "war 词尾 r 音与 ich 首元音连读，衔接流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lisas",
+          "Hilfe",
+          "gut",
+          "vorbereitet"
+        ],
+        "contour": "↘",
+        "note": "名词、副词与分词重读，介词、系动词与代词轻读。"
+      }
     },
     {
       "id": "c13",
@@ -189,7 +306,24 @@
       "startTime": 47.6,
       "endTime": 51.0,
       "german": "Sie hat mir gesagt, um bei Bewerbungsgesprächen zu überzeugen,",
-      "chinese": "她告诉过我，要想在求职面试中给人留下好印象，"
+      "chinese": "她告诉过我，要想在求职面试中给人留下好印象，",
+      "liaisons": [
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "gesagt",
+          "Bewerbungsgesprächen",
+          "überzeugen"
+        ],
+        "contour": "↗",
+        "note": "动词与复合名词重读，代词与介词轻读，逗号未完微扬。"
+      }
     },
     {
       "id": "c14",
@@ -211,7 +345,15 @@
           "type": "assimilation",
           "note": "Sachen 词尾同化为成音节鼻音 -n̩，并与 achten 首元音顺滑相接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sachen",
+          "achten"
+        ],
+        "contour": "↘",
+        "note": "核心名词与动词重读，情态动词、man与介词轻读。"
+      }
     },
     {
       "id": "c15",
@@ -227,7 +369,14 @@
           "type": "contraction",
           "note": "zu + dem 的标准缩略形式，合为一个音节读出。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Beispiel"
+        ],
+        "contour": "↗",
+        "note": "核心名词重读，介词缩略词zum轻读，追问句末上扬。"
+      }
     },
     {
       "id": "c16",
@@ -243,7 +392,17 @@
           "type": "elision",
           "note": "und 在辅音 d 前吞音合并，只保留轻短的 un。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "vorher",
+          "Ausbildung",
+          "Schule",
+          "informieren"
+        ],
+        "contour": "↘",
+        "note": "时间副词、名词与动词重读，情态动词与介词冠词轻读。"
+      }
     },
     {
       "id": "c17",
@@ -271,7 +430,16 @@
           "type": "elision",
           "note": "nicht 在辅音 s 前省去词尾 -t，轻快连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gemacht",
+          "deshalb",
+          "aufgeregt"
+        ],
+        "contour": "↗",
+        "note": "动作与状态词重读，wohl与auch轻读，未完微扬。"
+      }
     },
     {
       "id": "c18",
@@ -293,7 +461,16 @@
           "type": "linking",
           "note": "habe 词尾非重读 -e 弱化并让 b 直接与 alle 首元音连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fragen",
+          "sofort",
+          "verstanden"
+        ],
+        "contour": "↘",
+        "note": "核心名词、副词与分词重读，连词与助动词轻读降调。"
+      }
     },
     {
       "id": "c19",
@@ -309,7 +486,14 @@
           "type": "linking",
           "note": "bist 词尾的 t 与 unglaublich 首元音连读，衔接自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "unglaublich"
+        ],
+        "contour": "↘",
+        "note": "赞叹形容词重读突出，主语代词与系动词轻读降调。"
+      }
     },
     {
       "id": "c20",
@@ -325,7 +509,15 @@
           "type": "assimilation",
           "note": "词尾 -en 受唇音 b 影响发生鼻音同化，读作成音节 -m̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sofort",
+          "zugesagt"
+        ],
+        "contour": "↘",
+        "note": "副词与过去分词重读，人称代词与助动词轻读降调。"
+      }
     },
     {
       "id": "c21",
@@ -347,7 +539,15 @@
           "type": "linking",
           "note": "noch 词尾小舌擦音与 ein 首元音跨词连音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Dokumente",
+          "schicken"
+        ],
+        "contour": "↗",
+        "note": "宾语名词与动词重读，nur noch轻读，未完微扬。"
+      }
     },
     {
       "id": "c22",
@@ -363,7 +563,15 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化同化为成音节鼻音 -n̩，紧接前面的软腭鼻音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schnell",
+          "anfangen"
+        ],
+        "contour": "↘",
+        "note": "副词与实义动词重读，不定式小词zu与情态动词轻读。"
+      }
     },
     {
       "id": "c23",
@@ -379,7 +587,15 @@
           "type": "assimilation",
           "note": "müssen 词尾弱读为成音节鼻音 -n̩，与 wir 顺滑衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "feiern",
+          "Hm"
+        ],
+        "contour": "↗",
+        "note": "实义动词重读，情态动词与代词轻读，句末Hm上扬询问。"
+      }
     },
     {
       "id": "c24",
@@ -387,7 +603,22 @@
       "startTime": 73.32,
       "endTime": 74.88,
       "german": "– Ich würde gerne, aber …",
-      "chinese": "– 我很想去，可是……"
+      "chinese": "– 我很想去，可是……",
+      "liaisons": [
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "gerne"
+        ],
+        "contour": "↗",
+        "note": "意愿副词清晰重读，句末省略停顿保留悬念微扬。"
+      }
     },
     {
       "id": "c25",
@@ -409,7 +640,17 @@
           "type": "linking",
           "note": "damit 词尾 t 与非重读代词 ich 连读，节奏紧密。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "jetzt",
+          "gehen",
+          "rechtzeitig",
+          "Hause"
+        ],
+        "contour": "↘",
+        "note": "时间、动作与地点词重读，情态动词与从句连词轻读。"
+      }
     },
     {
       "id": "c26",
@@ -425,7 +666,17 @@
           "type": "elision",
           "note": "nicht 词尾 -t 在鼻音 m 前常省去，弱读为 nich mehr。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wieso",
+          "Eltern",
+          "kontrollieren",
+          "sehr"
+        ],
+        "contour": "↘",
+        "note": "疑问词、主语、动词与程度词重读，其余虚词轻读降调。"
+      }
     },
     {
       "id": "c27",
@@ -447,7 +698,16 @@
           "type": "linking",
           "note": "jetzt 词尾 t 与 auch 首元音顺滑连读，减弱了元音前的喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "jetzt",
+          "bleiben"
+        ],
+        "contour": "↘",
+        "note": "肯定词、时间副词与实义动词重读，情态与虚词轻读。"
+      }
     },
     {
       "id": "c28",
@@ -463,7 +723,14 @@
           "type": "linking",
           "note": "sehen 词尾弱读音节与 uns 首元音连读，听感紧凑流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sehen"
+        ],
+        "contour": "↘",
+        "note": "核心动词重读突出，人称与反身代词轻读压缩降调。"
+      }
     },
     {
       "id": "c29",
@@ -471,7 +738,14 @@
       "startTime": 87.96,
       "endTime": 89.64,
       "german": "Bis dann!",
-      "chinese": "待会儿见！"
+      "chinese": "待会儿见！",
+      "rhythm": {
+        "stressed": [
+          "dann"
+        ],
+        "contour": "↘",
+        "note": "时间副词重读，介词bis轻读压缩，句末干脆降调。"
+      }
     }
   ]
 }

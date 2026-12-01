@@ -11,7 +11,15 @@
       "startTime": 8.72,
       "endTime": 12.72,
       "german": "– Juhu! Ja!",
-      "chinese": "– 耶！太棒了！"
+      "chinese": "– 耶！太棒了！",
+      "rhythm": {
+        "stressed": [
+          "Juhu",
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "欢呼感叹词与肯定词饱满重读，情绪高昂，句末干脆降调。"
+      }
     },
     {
       "id": "c2",
@@ -33,7 +41,15 @@
           "type": "assimilation",
           "note": "ist 尾音 t 与 denn 的声母 d 同化合并，快语速中 t 音弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "los"
+        ],
+        "contour": "↘",
+        "note": "疑问词与核心副词重读，系动词与小品词denn轻读，降调。"
+      }
     },
     {
       "id": "c3",
@@ -55,7 +71,15 @@
           "type": "linking",
           "note": "介词 in 尾鼻音顺滑连向 Ordnung 词首，两词紧密相连。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Alles",
+          "Ordnung"
+        ],
+        "contour": "↗",
+        "note": "不定代词与核心名词重读，介词轻读，省略动词的一般疑问上扬。"
+      }
     },
     {
       "id": "c4",
@@ -77,7 +101,16 @@
           "type": "linking",
           "note": "vor 尾音轻滑连向 euch 词首，省去明显的词间断档。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wisst",
+          "wer",
+          "steht"
+        ],
+        "contour": "↗",
+        "note": "句首动词与从句疑问词及动词重读，代词介词轻读，疑问上扬。"
+      }
     },
     {
       "id": "c5",
@@ -85,7 +118,17 @@
       "startTime": 19.52,
       "endTime": 21.88,
       "german": "– Ein Mann, der blöde Fragen stellt?",
-      "chinese": "– 一个爱问蠢问题的人？"
+      "chinese": "– 一个爱问蠢问题的人？",
+      "rhythm": {
+        "stressed": [
+          "Mann",
+          "blöde",
+          "Fragen",
+          "stellt"
+        ],
+        "contour": "↗",
+        "note": "核心名词与定语从句实义词重读，冠词轻读，调侃反问句上扬。"
+      }
     },
     {
       "id": "c6",
@@ -101,7 +144,17 @@
           "type": "assimilation",
           "note": "两个齿龈塞音相邻同化，mit 尾音 t 常与 dem 声母融合成一次爆破。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mann",
+          "besten",
+          "Abschluss",
+          "Jahrgang"
+        ],
+        "contour": "↘",
+        "note": "名词与最高级修饰语重读突出成就，介词冠词轻读，降调收尾。"
+      }
     },
     {
       "id": "c7",
@@ -109,7 +162,14 @@
       "startTime": 28.52,
       "endTime": 29.96,
       "german": "– Nein!",
-      "chinese": "– 不会吧！"
+      "chinese": "– 不会吧！",
+      "rhythm": {
+        "stressed": [
+          "Nein"
+        ],
+        "contour": "↘",
+        "note": "单字感叹否定词重读表惊喜，干脆有力，句末降调收尾。"
+      }
     },
     {
       "id": "c8",
@@ -117,7 +177,14 @@
       "startTime": 30.08,
       "endTime": 31.28,
       "german": "– Gratuliere!",
-      "chinese": "– 恭喜啊！"
+      "chinese": "– 恭喜啊！",
+      "rhythm": {
+        "stressed": [
+          "Gratuliere"
+        ],
+        "contour": "↘",
+        "note": "祝贺动词重音落在第四音节，热情饱满，感叹降调收尾。"
+      }
     },
     {
       "id": "c9",
@@ -125,7 +192,14 @@
       "startTime": 31.44,
       "endTime": 32.88,
       "german": "– Schön!",
-      "chinese": "– 真好！"
+      "chinese": "– 真好！",
+      "rhythm": {
+        "stressed": [
+          "Schön"
+        ],
+        "contour": "↘",
+        "note": "单音节赞叹形容词重读，圆唇清晰，感叹语气降调收尾。"
+      }
     },
     {
       "id": "c10",
@@ -141,7 +215,14 @@
           "type": "linking",
           "note": "das 尾音 s 与 ist 词首元音直接连读，读作 da-sist。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "toll"
+        ],
+        "contour": "↘",
+        "note": "句末评价形容词重读，主系词与小品词ja轻读压缩，降调。"
+      }
     },
     {
       "id": "c11",
@@ -157,7 +238,17 @@
           "type": "linking",
           "note": "ist 尾音 t 与 in 词首连读，注意 ist 轻读不重顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bedeutet",
+          "Ende",
+          "Studiengangs",
+          "Sicht"
+        ],
+        "contour": "↘",
+        "note": "动词、核心名词与固定短语名词重读，感叹词轻带，降调收尾。"
+      }
     },
     {
       "id": "c12",
@@ -173,7 +264,16 @@
           "type": "linking",
           "note": "ist 尾音 t 与 erst 词首元音连读，弱化元音前的喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Studium",
+          "erst",
+          "beendet"
+        ],
+        "contour": "↗",
+        "note": "主语名词、限定副词与分词重读，系动词轻读，逗号未完微升。"
+      }
     },
     {
       "id": "c13",
@@ -195,7 +295,15 @@
           "type": "linking",
           "note": "分词尾音 t 与弱化的 h 顺滑连读，听起来接近 -zahl-tast。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Studiengebühren",
+          "abbezahlt"
+        ],
+        "contour": "↘",
+        "note": "复合宾语名词与过去分词重读，助动词与代词轻读，降调收尾。"
+      }
     },
     {
       "id": "c14",
@@ -217,7 +325,15 @@
           "type": "elision",
           "note": "erst 词尾 t 在双唇音 m 前常弱读脱落，听作 ers-mal。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "arbeite",
+          "Problem"
+        ],
+        "contour": "↘",
+        "note": "从句动词与主句表语名词重读，小品词mal轻读，降调收尾。"
+      }
     },
     {
       "id": "c15",
@@ -245,7 +361,17 @@
           "type": "linking",
           "note": "hab 省去词尾 -e，同时前词尾音 t 与其弱化 h 顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fotos",
+          "erinnern",
+          "Zeitschrift",
+          "gemacht"
+        ],
+        "contour": "↗",
+        "note": "核心名词与动词重读，功能词快速轻读，一般疑问句句末上扬。"
+      }
     },
     {
       "id": "c16",
@@ -253,7 +379,14 @@
       "startTime": 51.24,
       "endTime": 52.12,
       "german": "– Mhm.",
-      "chinese": "– 嗯哼。"
+      "chinese": "– 嗯哼。",
+      "rhythm": {
+        "stressed": [
+          "Mhm"
+        ],
+        "contour": "↘",
+        "note": "应答语气词轻稳确认，双音节略降，表示认同并降调收尾。"
+      }
     },
     {
       "id": "c17",
@@ -261,7 +394,14 @@
       "startTime": 52.4,
       "endTime": 54.52,
       "german": "Die Berufsporträts?",
-      "chinese": "你是说那组职业肖像照？"
+      "chinese": "你是说那组职业肖像照？",
+      "rhythm": {
+        "stressed": [
+          "Berufsporträts"
+        ],
+        "contour": "↗",
+        "note": "复合名词主重音在后半词干，定冠词轻读，确认性疑问上扬。"
+      }
     },
     {
       "id": "c18",
@@ -283,7 +423,16 @@
           "type": "linking",
           "note": "Job 尾音清化为 p 并直接与 an- 词首元音连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Redakteurin",
+          "Job",
+          "angeboten"
+        ],
+        "contour": "↘",
+        "note": "主语、宾语名词与分词重读，助动词冠词代词轻读，降调收尾。"
+      }
     },
     {
       "id": "c19",
@@ -291,7 +440,14 @@
       "startTime": 58.68,
       "endTime": 59.56,
       "german": "– Krass!",
-      "chinese": "– 太牛了吧！"
+      "chinese": "– 太牛了吧！",
+      "rhythm": {
+        "stressed": [
+          "Krass"
+        ],
+        "contour": "↘",
+        "note": "单音节口语感叹词强重读，短促有力表达惊叹，降调收尾。"
+      }
     },
     {
       "id": "c20",
@@ -313,7 +469,15 @@
           "type": "linking",
           "note": "ihn 中 h 不发音，尾鼻音直接连向 an 词首元音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nimmst",
+          "an"
+        ],
+        "contour": "↗",
+        "note": "可分动词词干与句末前缀重读，代词连词轻读，一般疑问上扬。"
+      }
     },
     {
       "id": "c21",
@@ -335,7 +499,16 @@
           "type": "linking",
           "note": "wäre 省去词尾 -e 后，直接连向后面的 ich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "nicht",
+          "angestellt"
+        ],
+        "contour": "↘",
+        "note": "认知动词、否定词与末词分词重读，小品词ja轻读，降调。"
+      }
     },
     {
       "id": "c22",
@@ -357,7 +530,16 @@
           "type": "assimilation",
           "note": "willst 尾音 t 在 dich 前同化轻读，顺滑滑入 d 音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lieber",
+          "selbstständig",
+          "machen"
+        ],
+        "contour": "↗",
+        "note": "副词与核心形容词短语重读，代词情态动词轻读，疑问上扬。"
+      }
     },
     {
       "id": "c23",
@@ -365,7 +547,14 @@
       "startTime": 67.8,
       "endTime": 68.88,
       "german": "– Schon …",
-      "chinese": "– 算是吧……"
+      "chinese": "– 算是吧……",
+      "rhythm": {
+        "stressed": [
+          "Schon"
+        ],
+        "contour": "↗",
+        "note": "单独副词重读表勉强肯定，省略号保留犹豫余地，语调微扬。"
+      }
     },
     {
       "id": "c24",
@@ -373,7 +562,16 @@
       "startTime": 69.16,
       "endTime": 71.8,
       "german": "– Was bedeutet „selbstständig-machen“?",
-      "chinese": "– “自己单干”是什么意思？"
+      "chinese": "– “自己单干”是什么意思？",
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "bedeutet",
+          "selbstständig-machen"
+        ],
+        "contour": "↘",
+        "note": "疑问词、动词与引述短语重读，特殊疑问句句末降调收尾。"
+      }
     },
     {
       "id": "c25",
@@ -395,7 +593,17 @@
           "type": "linking",
           "note": "bin 尾鼻音直接与 ich 连读，是口语最高频连音之一。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "selbstständig",
+          "arbeite",
+          "eigener",
+          "Chef"
+        ],
+        "contour": "↘",
+        "note": "方式词、动词与表语名词短语重读，代词系动词轻读，降调。"
+      }
     },
     {
       "id": "c26",
@@ -417,7 +625,16 @@
           "type": "linking",
           "note": "kann 尾鼻音 n 与 entscheiden 词首元音直接连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "entscheiden",
+          "Aufträge",
+          "annehme"
+        ],
+        "contour": "↗",
+        "note": "主句动词与从句名词动词重读，功能词轻读，句子未完微升。"
+      }
     },
     {
       "id": "c27",
@@ -425,7 +642,15 @@
       "startTime": 79.04,
       "endTime": 80.32,
       "german": "und welche nicht.",
-      "chinese": "哪些不接。"
+      "chinese": "哪些不接。",
+      "rhythm": {
+        "stressed": [
+          "welche",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "对比疑问词与否定词重读形成反差，连词轻读，句末降调收尾。"
+      }
     },
     {
       "id": "c28",
@@ -453,7 +678,16 @@
           "type": "assimilation",
           "note": "dass 与 du 紧邻时发生清浊同化，连读接近 das-tu。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gar",
+          "Aufträge",
+          "bekommst"
+        ],
+        "contour": "↘",
+        "note": "否定副词、名词与句末动词重读，引导词与代词轻读，降调收尾。"
+      }
     },
     {
       "id": "c29",
@@ -461,7 +695,14 @@
       "startTime": 83.52,
       "endTime": 85.36,
       "german": "– So wie bei Pepe, hm?",
-      "chinese": "– 就像佩佩那样，是吧？"
+      "chinese": "– 就像佩佩那样，是吧？",
+      "rhythm": {
+        "stressed": [
+          "Pepe"
+        ],
+        "contour": "↗",
+        "note": "专有名词重读点出类比对象，连词介词轻读，尾音hm上扬。"
+      }
     },
     {
       "id": "c30",
@@ -483,7 +724,15 @@
           "type": "contraction",
           "note": "eben 同化为 bm̩ 后紧接缩略的 ’n，一路滑向 bisschen。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bisschen",
+          "unsicher"
+        ],
+        "contour": "↘",
+        "note": "程度副词与形容词重读，小品词eben与缩略词轻读，降调。"
+      }
     },
     {
       "id": "c31",
@@ -511,7 +760,16 @@
           "type": "linking",
           "note": "nicht 尾音 t 与 entscheiden 词首元音顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "jetzt",
+          "nicht",
+          "entscheiden"
+        ],
+        "contour": "↘",
+        "note": "时间副词、否定词与动词重读，小品词ja轻读，感叹降调。"
+      }
     },
     {
       "id": "c32",
@@ -519,7 +777,14 @@
       "startTime": 93.48,
       "endTime": 94.64,
       "german": "Später!",
-      "chinese": "以后再说吧！"
+      "chinese": "以后再说吧！",
+      "rhythm": {
+        "stressed": [
+          "Später"
+        ],
+        "contour": "↘",
+        "note": "单独时间副词重读首音节，表达延后决定，干脆降调收尾。"
+      }
     },
     {
       "id": "c33",
@@ -527,7 +792,14 @@
       "startTime": 96.04,
       "endTime": 97.68,
       "german": "– Cheese!",
-      "chinese": "– 茄子！"
+      "chinese": "– 茄子！",
+      "rhythm": {
+        "stressed": [
+          "Cheese"
+        ],
+        "contour": "↘",
+        "note": "拍照口令词重读拉长，语气明快活泼，尾音平稳降调收尾。"
+      }
     }
   ]
 }

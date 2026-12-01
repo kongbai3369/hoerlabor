@@ -25,7 +25,17 @@
           "type": "linking",
           "note": "nichts 尾音与 an 连读且口语 t 常弱化，跳过喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "halt",
+          "raus",
+          "überhaupt",
+          "nichts"
+        ],
+        "contour": "↘",
+        "note": "动词与强否定词重读，多个小品词轻读压缩；感叹降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +51,17 @@
           "type": "elision",
           "note": "口语中 nicht 词尾 -t 常弱读脱落，直接读成 nich raus。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bestimmt",
+          "nicht",
+          "raus",
+          "verantwortungslos"
+        ],
+        "contour": "↘",
+        "note": "强调否定与关键形容词重读，代词连词轻读；陈述降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -57,7 +77,16 @@
           "type": "linking",
           "note": "wenn 尾音 n 与 es 首元音自然连读，避免词间断层。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ach",
+          "Untersuchungen",
+          "begleiten"
+        ],
+        "contour": "↗",
+        "note": "感叹词与核心名词动词重读，功能词轻读；逗号微扬接下文"
+      }
     },
     {
       "id": "c4",
@@ -78,8 +107,24 @@
           "spoken": "has-gesagt [has‿ɡəˈzaːkt]",
           "type": "elision",
           "note": "助动词 hast 词尾 -t 在辅音 g 前常弱读脱落，语流轻快。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gerne",
+          "raus",
+          "gesagt",
+          "hilfst"
+        ],
+        "contour": "↘",
+        "note": "副词前缀与核心动词重读，代词助动词轻读；句末降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -95,7 +140,17 @@
           "type": "linking",
           "note": "habe 尾音 e 在口语中常弱化并直接连读 eine。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nina",
+          "Arbeit",
+          "keine",
+          "Zeit"
+        ],
+        "contour": "↘",
+        "note": "人名与两个宾语核心重读，代词与动词轻读；句末降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -116,8 +171,24 @@
           "spoken": "ha-bm̩-auch [ˈhaːbm̩‿aʊ̯x]",
           "type": "assimilation",
           "note": "haben 词尾缩读为双唇鼻音 bm̩，顺滑衔接后面的元音。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "vor",
+          "andere",
+          "Menschen",
+          "Berufe"
+        ],
+        "contour": "↘",
+        "note": "动词前缀与名词短语重读，代词与冠词轻读压缩；降调收尾"
+      }
     },
     {
       "id": "c7",
@@ -139,7 +210,17 @@
           "type": "elision",
           "note": "Und 在辅音 m 前常脱落词尾 d/t，弱读成短促的 un。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "arbeiten",
+          "trotzdem",
+          "Zeit",
+          "Kinder"
+        ],
+        "contour": "↘",
+        "note": "实义动词、转折副词与名词重读，连词轻读；陈述降调收尾"
+      }
     },
     {
       "id": "c8",
@@ -160,8 +241,24 @@
           "spoken": "beim [baɪ̯m]",
           "type": "contraction",
           "note": "介词 bei 与定冠词 dem 缩略融合成单音节 beim。"
+        },
+        {
+          "phrase": "besser",
+          "spoken": "bessa [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Menschen",
+          "Sex",
+          "besser",
+          "auf"
+        ],
+        "contour": "↗",
+        "note": "名词、副词与可分前缀重读，连词介词轻读；逗号处微扬待续"
+      }
     },
     {
       "id": "c9",
@@ -183,7 +280,17 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化脱落，变为成音节鼻音 sn̩ 轻快收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zeit",
+          "nicht",
+          "Frauenarzt",
+          "verbringen"
+        ],
+        "contour": "↘",
+        "note": "名词、否定词与动词重读，小品词及物主词轻读；降调收尾"
+      }
     },
     {
       "id": "c10",
@@ -191,7 +298,15 @@
       "startTime": 33.0,
       "endTime": 35.44,
       "german": "Entschuldigung, das war scheiße!",
-      "chinese": "对不起，我刚才说话太过分了！"
+      "chinese": "对不起，我刚才说话太过分了！",
+      "rhythm": {
+        "stressed": [
+          "Entschuldigung",
+          "scheiße"
+        ],
+        "contour": "↘",
+        "note": "道歉名词与句尾评价词重读，代词系动词轻读；感叹降调收尾"
+      }
     },
     {
       "id": "c11",
@@ -199,7 +314,14 @@
       "startTime": 38.16,
       "endTime": 40.6,
       "german": "– Nina … Nina, du ...",
-      "chinese": "– 尼娜……尼娜，你……"
+      "chinese": "– 尼娜……尼娜，你……",
+      "rhythm": {
+        "stressed": [
+          "Nina"
+        ],
+        "contour": "↗",
+        "note": "人名重复且语气迟疑停顿，代词轻读；句末悬念微扬接下句"
+      }
     },
     {
       "id": "c12",
@@ -207,7 +329,15 @@
       "startTime": 42.92,
       "endTime": 45.04,
       "german": "bist ... bist schwanger?",
-      "chinese": "你……你怀孕了？"
+      "chinese": "你……你怀孕了？",
+      "rhythm": {
+        "stressed": [
+          "bist",
+          "schwanger"
+        ],
+        "contour": "↗",
+        "note": "系动词结巴重复后核心形容词重读；惊讶确认问句句末上扬"
+      }
     },
     {
       "id": "c13",
@@ -215,7 +345,14 @@
       "startTime": 45.88,
       "endTime": 46.52,
       "german": "– Ja.",
-      "chinese": "– 是的。"
+      "chinese": "– 是的。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单个肯定应答词低沉重读，不带额外拖音；陈述句降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -231,7 +368,15 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化脱落，与 ç 同化为成音节鼻音，无需重读 e。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "herzlichen",
+          "Glückwunsch"
+        ],
+        "contour": "↘",
+        "note": "祝福形容词与名词饱满重读，句首功能词轻读；感叹降调收尾"
+      }
     },
     {
       "id": "c15",
@@ -247,7 +392,17 @@
           "type": "elision",
           "note": "jetzt 词尾 -t 在辅音 k 前常脱落，简化为 jetz。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "jetzt",
+          "kein",
+          "Kind",
+          "kriegen"
+        ],
+        "contour": "↘",
+        "note": "时间、否定词与动宾短语重读，代词情态动词轻读；降调收尾"
+      }
     },
     {
       "id": "c16",
@@ -255,7 +410,14 @@
       "startTime": 54.2,
       "endTime": 55.4,
       "german": "– Nina …",
-      "chinese": "– 尼娜……"
+      "chinese": "– 尼娜……",
+      "rhythm": {
+        "stressed": [
+          "Nina"
+        ],
+        "contour": "↗",
+        "note": "轻唤人名并略作延长，省略号留白处语调微扬表关切与安慰"
+      }
     },
     {
       "id": "c17",
@@ -271,7 +433,16 @@
           "type": "contraction",
           "note": "高频口语缩略，weißt 与 du 融合成 weiß-tu 或 weiß-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Weißt",
+          "Dario",
+          "verlassen"
+        ],
+        "contour": "↘",
+        "note": "问句核心与人名、分词重读，代词助动词轻读；感叹降调收尾"
+      }
     },
     {
       "id": "c18",
@@ -279,7 +450,14 @@
       "startTime": 59.12,
       "endTime": 59.44,
       "german": "– Was?",
-      "chinese": "– 什么？"
+      "chinese": "– 什么？",
+      "rhythm": {
+        "stressed": [
+          "Was"
+        ],
+        "contour": "↘",
+        "note": "单个疑问词短促重读表达震惊，不拖长音；短问句降调收尾"
+      }
     },
     {
       "id": "c19",
@@ -295,7 +473,16 @@
           "type": "assimilation",
           "note": "Leben 词尾同化为双唇鼻音 bm̩，轻快接入后续元音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wahnsinn",
+          "Leben",
+          "interessierst"
+        ],
+        "contour": "↘",
+        "note": "感叹名词与从句名词动词重读，介词代词轻读；句末降调收尾"
+      }
     },
     {
       "id": "c20",
@@ -303,7 +490,16 @@
       "startTime": 68.16,
       "endTime": 70.04,
       "german": "– Was bedeutet „schwanger“?",
-      "chinese": "– “怀孕”是什么意思？"
+      "chinese": "– “怀孕”是什么意思？",
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "bedeutet",
+          "schwanger"
+        ],
+        "contour": "↘",
+        "note": "疑问词、动词与询问核心词依次重读，节奏清晰；问句降调"
+      }
     }
   ]
 }

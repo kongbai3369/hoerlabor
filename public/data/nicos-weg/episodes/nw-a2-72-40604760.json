@@ -19,7 +19,17 @@
           "type": "assimilation",
           "note": "den 弱读并与前词尾音 g 相接，整体滑向鼻音 n̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "komm",
+          "Leg",
+          "Ball",
+          "rüber"
+        ],
+        "contour": "↘",
+        "note": "祈使动词与核心名词重读，定冠词den轻读；干脆降调"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +45,17 @@
           "type": "contraction",
           "note": "ein 缩略为 ’n 后与 absolut 首元音连读，发成 nabsolut。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Komm",
+          "absolut",
+          "großartiges",
+          "Spiel"
+        ],
+        "contour": "↘",
+        "note": "祈使词、修饰语与名词重读，缩略冠词与连词轻读降调"
+      }
     },
     {
       "id": "c3",
@@ -51,7 +71,17 @@
           "type": "linking",
           "note": "aber 尾音与 auch 首元音顺滑连接，减少中间停顿感。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Müller",
+          "total",
+          "gut",
+          "drauf"
+        ],
+        "contour": "↘",
+        "note": "人名、副词与状态短语重读，冠词、系词与小品词轻读"
+      }
     },
     {
       "id": "c4",
@@ -59,7 +89,16 @@
       "startTime": 17.52,
       "endTime": 19.32,
       "german": "Ja, komm, schieß! – Ja!",
-      "chinese": "对，快，射门！ – 好球！"
+      "chinese": "对，快，射门！ – 好球！",
+      "rhythm": {
+        "stressed": [
+          "komm",
+          "schieß",
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "连续祈使动词短促重读，随后欢呼肯定词降调有力收尾"
+      }
     },
     {
       "id": "c5",
@@ -67,7 +106,14 @@
       "startTime": 19.36,
       "endTime": 20.68,
       "german": "– Ah …",
-      "chinese": "– 哎呀……"
+      "chinese": "– 哎呀……",
+      "rhythm": {
+        "stressed": [
+          "Ah"
+        ],
+        "contour": "↘",
+        "note": "长叹词表达错失机会的惋惜，声调由平缓逐渐下降收尾"
+      }
     },
     {
       "id": "c6",
@@ -75,7 +121,15 @@
       "startTime": 20.84,
       "endTime": 22.08,
       "german": "– Mega Chance …",
-      "chinese": "– 绝佳机会……"
+      "chinese": "– 绝佳机会……",
+      "rhythm": {
+        "stressed": [
+          "Mega",
+          "Chance"
+        ],
+        "contour": "↘",
+        "note": "感叹修饰词与核心名词重读，遗憾感叹末尾自然降调"
+      }
     },
     {
       "id": "c7",
@@ -91,7 +145,17 @@
           "type": "assimilation",
           "note": "词尾 -en 在唇齿音 f 后同化为成音节鼻音 n̩，省去央元音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zurück",
+          "Komm",
+          "laufen",
+          "Jungs"
+        ],
+        "contour": "↘",
+        "note": "方向词、动词与呼语依次重读，语气急促有力，降调收尾"
+      }
     },
     {
       "id": "c8",
@@ -107,7 +171,16 @@
           "type": "assimilation",
           "note": "双写 n 后的 -en 同化并入鼻音收尾，只拖长鼻音即可。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "rennen",
+          "keine",
+          "Weltmeister"
+        ],
+        "contour": "↘",
+        "note": "动词、否定与复合名词重读，小品词doch轻读；感叹降调"
+      }
     },
     {
       "id": "c9",
@@ -129,7 +202,16 @@
           "type": "linking",
           "note": "nicht 吞掉尾音 t 成 nich，并与 aufgeben 首元音连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Jetzt",
+          "nicht",
+          "aufgeben"
+        ],
+        "contour": "↘",
+        "note": "时间副词、否定词与动词重读，节奏紧凑鼓励，句末降调"
+      }
     },
     {
       "id": "c10",
@@ -150,8 +232,24 @@
           "spoken": "mit-mir [mɪt mɪɐ̯]",
           "type": "assimilation",
           "note": "mit 尾音 t 在鼻音 m 前弱化顺滑过渡，快速带出 mir。"
+        },
+        {
+          "phrase": "Vater",
+          "spoken": "Vata [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vater",
+          "weiß",
+          "jetzt",
+          "trifft"
+        ],
+        "contour": "↘",
+        "note": "名词、核心动词与副词重读，连词、代词与介词轻读降调"
+      }
     },
     {
       "id": "c11",
@@ -167,7 +265,14 @@
           "type": "elision",
           "note": "ist 在浊辅音 d 前常吞掉词尾 -t，连成轻松的 is doch。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "erwachsen"
+        ],
+        "contour": "↘",
+        "note": "反问短语轻重对比，小品词doch轻读，形容词重读降调"
+      }
     },
     {
       "id": "c12",
@@ -188,8 +293,23 @@
           "spoken": "sei-tihr [zaɪ̯t‿iːɐ̯]",
           "type": "linking",
           "note": "seid 尾音清化后与 ihr 连读成 sei-tihr，弱化喉塞音。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "außerdem",
+          "nur",
+          "Freunde"
+        ],
+        "contour": "↗",
+        "note": "副词与核心名词重读，句末附加疑问词oder明显上扬"
+      }
     },
     {
       "id": "c13",
@@ -211,7 +331,17 @@
           "type": "elision",
           "note": "句末 nicht 照常省略词尾 -t，轻读收在 nich 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "einfach",
+          "nicht",
+          "Eltern",
+          "streng"
+        ],
+        "contour": "↘",
+        "note": "形容词、否定词与名词重读，系词及物主代词轻读降调"
+      }
     },
     {
       "id": "c14",
@@ -227,7 +357,15 @@
           "type": "assimilation",
           "note": "mit 尾音在双唇音 m 前不完全爆破，自然滑向 mir。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sauer",
+          "trifft"
+        ],
+        "contour": "↘",
+        "note": "核心形容词与从句动词重读，代词、系词与介词轻读降调"
+      }
     },
     {
       "id": "c15",
@@ -243,7 +381,17 @@
           "type": "elision",
           "note": "nicht 在小舌音 r 前常吞掉词尾 -t，连读成 nich rausgehen。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sauer",
+          "Selma",
+          "nicht",
+          "rausgehen"
+        ],
+        "contour": "↘",
+        "note": "形容词、人名、否定与动词重读，连词与情态词轻读降调"
+      }
     },
     {
       "id": "c16",
@@ -265,7 +413,17 @@
           "type": "elision",
           "note": "句尾 nicht 弱读吞掉末位 -t，听感接近 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Selma",
+          "rausgehen",
+          "seh",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "人名、动词与否定词重读，人称代词连读轻化；句末降调"
+      }
     },
     {
       "id": "c17",
@@ -273,7 +431,14 @@
       "startTime": 49.28,
       "endTime": 50.36,
       "german": "– Ah …",
-      "chinese": "– 哦……"
+      "chinese": "– 哦……",
+      "rhythm": {
+        "stressed": [
+          "Ah"
+        ],
+        "contour": "↘",
+        "note": "恍然大悟的短促叹词，语调微降表示逐渐理解对方处境"
+      }
     },
     {
       "id": "c18",
@@ -295,7 +460,17 @@
           "type": "elision",
           "note": "habe 口语省去词尾 -e 缩成 hab，轻快带出后面的 schon。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "siehst",
+          "schon",
+          "verstanden"
+        ],
+        "contour": "↘",
+        "note": "否定、实义动词与分词重读，代词与助动词轻读；降调"
+      }
     },
     {
       "id": "c19",
@@ -316,8 +491,24 @@
           "spoken": "wirs-tu / wirs-te [vɪʁstu / vɪʁstə]",
           "type": "contraction",
           "note": "wirst 与 du 同理常缩并连读，听感接近 wirs-tu 或 wirs-te。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Heute",
+          "verloren",
+          "morgen",
+          "gewinnen"
+        ],
+        "contour": "↗",
+        "note": "时间与反义动词对比重读，结尾确认词okay语调上扬"
+      }
     },
     {
       "id": "c20",
@@ -339,7 +530,17 @@
           "type": "linking",
           "note": "Und 尾音在元音前清晰并连读为 un-talles，一气呵成。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Eislaufen",
+          "fällt",
+          "andere",
+          "auch"
+        ],
+        "contour": "↘",
+        "note": "动名词、动词与焦点副词重读，连词轻读带过；失落降调"
+      }
     },
     {
       "id": "c21",
@@ -347,7 +548,15 @@
       "startTime": 67.64,
       "endTime": 68.92,
       "german": "Sorry, Nico.",
-      "chinese": "真抱歉，尼科。"
+      "chinese": "真抱歉，尼科。",
+      "rhythm": {
+        "stressed": [
+          "Sorry",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "致歉词与人名轻柔重读，语气诚恳同情，句末平缓降调"
+      }
     },
     {
       "id": "c22",
@@ -355,7 +564,14 @@
       "startTime": 69.04,
       "endTime": 70.76,
       "german": "– Tor!",
-      "chinese": "– 球进了！"
+      "chinese": "– 球进了！",
+      "rhythm": {
+        "stressed": [
+          "Tor"
+        ],
+        "contour": "↘",
+        "note": "单字进球欢呼强力重读，元音拉长饱满，随后高落降调"
+      }
     },
     {
       "id": "c23",
@@ -363,7 +579,14 @@
       "startTime": 71.36,
       "endTime": 73.8,
       "german": "Abseits, Abseits, Abseits, Abseits!",
-      "chinese": "越位，越位，越位，越位！"
+      "chinese": "越位，越位，越位，越位！",
+      "rhythm": {
+        "stressed": [
+          "Abseits"
+        ],
+        "contour": "↘",
+        "note": "越位呼喊重读首音节，连续重复节奏急促，末次降调收尾"
+      }
     }
   ]
 }

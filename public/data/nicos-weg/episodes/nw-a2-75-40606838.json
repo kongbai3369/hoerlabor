@@ -11,7 +11,14 @@
       "startTime": 8.68,
       "endTime": 10.32,
       "german": "– So!",
-      "chinese": "– 搞定！"
+      "chinese": "– 搞定！",
+      "rhythm": {
+        "stressed": [
+          "So"
+        ],
+        "contour": "↘",
+        "note": "单个感叹词饱满重读；表示段落告终，语调干脆降调。"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +34,15 @@
           "type": "contraction",
           "note": "-t 与 du 融合并弱化元音，日常口语常连读缩略成 biste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bist",
+          "fertig"
+        ],
+        "contour": "↗",
+        "note": "形容词与动词重读，代词与schon轻读；一般疑问句上扬。"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +50,14 @@
       "startTime": 11.68,
       "endTime": 12.52,
       "german": "– Jepp.",
-      "chinese": "– 嗯，对。"
+      "chinese": "– 嗯，对。",
+      "rhythm": {
+        "stressed": [
+          "Jepp"
+        ],
+        "contour": "↘",
+        "note": "口语肯定词短促重读；回答明确，句末降调收尾。"
+      }
     },
     {
       "id": "c4",
@@ -56,8 +78,24 @@
           "spoken": "n‿An-ge-bot [n̩‿ˈanɡəboːt]",
           "type": "contraction",
           "note": "ein 缩略为 ’n 后与元音开头的 Angebot 直接连读，无停顿。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "morgen",
+          "Druckerei",
+          "Angebot",
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "时间副词、名词与动词重读，缩略冠词’n等轻读；句末降调。"
+      }
     },
     {
       "id": "c5",
@@ -72,8 +110,23 @@
           "spoken": "kanns-te / kanns-tu [ˈkanstə]",
           "type": "contraction",
           "note": "-t 弱化并与 du 融合缩读为 kannste，口语极为常见。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Prima",
+          "morgen",
+          "putzen"
+        ],
+        "contour": "↘",
+        "note": "感叹词、时间副词与动词重读，虚词轻读压缩；句末降调。"
+      }
     },
     {
       "id": "c6",
@@ -95,7 +148,17 @@
           "type": "elision",
           "note": "在辅音 rechnen 前，nicht 常弱读脱落词尾 -t。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lisa",
+          "Jahr",
+          "nicht",
+          "rechnen"
+        ],
+        "contour": "↘",
+        "note": "人名、名词、否定词与动词重读，ja与介词轻读；句末降调。"
+      }
     },
     {
       "id": "c7",
@@ -116,8 +179,23 @@
           "spoken": "noch nich [nɔx nɪç]",
           "type": "elision",
           "note": "nicht 词尾 -t 在辅音前常弱读脱落，念作 nich。"
+        },
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "immer",
+          "nicht",
+          "versöhnt"
+        ],
+        "contour": "↗",
+        "note": "时间副词、否定词与分词重读，代词轻读；一般疑问句上扬。"
+      }
     },
     {
       "id": "c8",
@@ -125,7 +203,14 @@
       "startTime": 20.96,
       "endTime": 21.84,
       "german": "– Wie denn?",
-      "chinese": "– 这怎么和好啊？"
+      "chinese": "– 这怎么和好啊？",
+      "rhythm": {
+        "stressed": [
+          "Wie"
+        ],
+        "contour": "↘",
+        "note": "疑问词重读，小品词denn轻读弱化；特殊疑问句末降调。"
+      }
     },
     {
       "id": "c9",
@@ -147,7 +232,17 @@
           "type": "elision",
           "note": "在辅音 schön 前，jetzt 词尾 -t 常弱读脱落成 jetz。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "jetzt",
+          "schön",
+          "zusammen"
+        ],
+        "contour": "↘",
+        "note": "呼语、形容词与副词重读，小品词ja与系动词轻读；句末降调。"
+      }
     },
     {
       "id": "c10",
@@ -169,7 +264,15 @@
           "type": "contraction",
           "note": "不定冠词 einen 在日常口语中常弱读缩略为鼻音 ’n。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vorschlag",
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "核心名词与不定式重读，助动词与缩略冠词’n轻读；句末降调。"
+      }
     },
     {
       "id": "c11",
@@ -177,7 +280,16 @@
       "startTime": 26.96,
       "endTime": 28.8,
       "german": "– Ich muss Deutsch lernen.",
-      "chinese": "– 我得学德语去了。"
+      "chinese": "– 我得学德语去了。",
+      "rhythm": {
+        "stressed": [
+          "muss",
+          "Deutsch",
+          "lernen"
+        ],
+        "contour": "↘",
+        "note": "情态动词、宾语与不定式重读，人称代词轻读；句末降调。"
+      }
     },
     {
       "id": "c12",
@@ -192,8 +304,23 @@
           "spoken": "ei-ne-rin [ˈaɪ̯nɐ‿ɪn]",
           "type": "linking",
           "note": "词尾弱读音节 -er 与介词 in 跨词连读，气流保持连贯。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wunderbar",
+          "gleich",
+          "Luft"
+        ],
+        "contour": "↘",
+        "note": "感叹词、副词与习语名词重读，介词与代词轻读；句末降调。"
+      }
     },
     {
       "id": "c13",
@@ -209,7 +336,15 @@
           "type": "elision",
           "note": "ist 在辅音 denn 前常弱读脱落 -t，听感接近 is denn。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wie",
+          "Vorschlag"
+        ],
+        "contour": "↘",
+        "note": "疑问词与核心名词重读，denn与物主代词轻读；句末降调。"
+      }
     },
     {
       "id": "c14",
@@ -217,7 +352,16 @@
       "startTime": 35.72,
       "endTime": 39.28,
       "german": "– Also: Offensichtlich hat niemand Zeit für Hausarbeit.",
-      "chinese": "– 是这样的：显然大家都没有时间做家务。"
+      "chinese": "– 是这样的：显然大家都没有时间做家务。",
+      "rhythm": {
+        "stressed": [
+          "Offensichtlich",
+          "Zeit",
+          "Hausarbeit"
+        ],
+        "contour": "↘",
+        "note": "评价副词与两个名词重读，连接词与介词轻读；句末降调。"
+      }
     },
     {
       "id": "c15",
@@ -225,7 +369,14 @@
       "startTime": 39.32,
       "endTime": 40.04,
       "german": "– Niemand?",
-      "chinese": "– 谁都没有？"
+      "chinese": "– 谁都没有？",
+      "rhythm": {
+        "stressed": [
+          "Niemand"
+        ],
+        "contour": "↗",
+        "note": "单个词首音节重读表质疑；反问核实语气句末上扬。"
+      }
     },
     {
       "id": "c16",
@@ -241,7 +392,17 @@
           "type": "linking",
           "note": "nicht 词尾 -t 与后续元音开头的 alle 跨词连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zumindest",
+          "nicht",
+          "gleich",
+          "viel"
+        ],
+        "contour": "↘",
+        "note": "限定副词、否定词与数量词重读，虚词轻读带过；句末降调。"
+      }
     },
     {
       "id": "c17",
@@ -256,8 +417,24 @@
           "spoken": "un-sei-nen [ʊns‿ˈaɪ̯nən]",
           "type": "linking",
           "note": "词尾辅音 s 与 einen 首双元音连读，口语常顺带把 einen 弱化。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Saugroboter",
+          "kaufen",
+          "Arbeit",
+          "sparen"
+        ],
+        "contour": "↘",
+        "note": "核心名词与动词重读，代词、冠词与不定式小品词轻读；降调。"
+      }
     },
     {
       "id": "c18",
@@ -265,7 +442,14 @@
       "startTime": 47.6,
       "endTime": 48.84,
       "german": "– Einen Saugroboter?",
-      "chinese": "– 扫地机器人？"
+      "chinese": "– 扫地机器人？",
+      "rhythm": {
+        "stressed": [
+          "Saugroboter"
+        ],
+        "contour": "↗",
+        "note": "复合名词重音在首部，不定冠词轻读压缩；反问语调上扬。"
+      }
     },
     {
       "id": "c19",
@@ -286,8 +470,24 @@
           "spoken": "könn-dn̩ [ˈkœnn̩ deːn]",
           "type": "assimilation",
           "note": "können 词尾 -en 弱化成鼻音，与 den 顺滑同化连读。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wahnsinnig",
+          "teuer",
+          "Preis",
+          "teilen"
+        ],
+        "contour": "↘",
+        "note": "形容词、名词与动词重读，zwar与功能词轻读；句末降调。"
+      }
     },
     {
       "id": "c20",
@@ -302,8 +502,29 @@
           "spoken": "soll-tn̩‿in-ves-tie-ren [ˈzɔltn̩‿ɪnvɛsˈtiːʁən]",
           "type": "linking",
           "note": "词尾 -en 弱化鼻音直接与 investieren 首元音跨词连读。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "investieren",
+          "Stimmung",
+          "besser"
+        ],
+        "contour": "↘",
+        "note": "核心动词、名词与比较级重读，虚词与连词轻读；句末降调。"
+      }
     },
     {
       "id": "c21",
@@ -324,8 +545,23 @@
           "spoken": "in-der / in-ner [ɪn dɛɐ̯]",
           "type": "assimilation",
           "note": "n 与 d 同化连读，口语中常弱读如 inner。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "genug",
+          "Roboter",
+          "WG"
+        ],
+        "contour": "↘",
+        "note": "副词、名词与缩写词重读，schon与介词冠词轻读；降调。"
+      }
     },
     {
       "id": "c22",
@@ -333,7 +569,16 @@
       "startTime": 58.88,
       "endTime": 60.76,
       "german": "– Mann, Nina, es reicht!",
-      "chinese": "– 拜托，尼娜，够了啊！"
+      "chinese": "– 拜托，尼娜，够了啊！",
+      "rhythm": {
+        "stressed": [
+          "Mann",
+          "Nina",
+          "reicht"
+        ],
+        "contour": "↘",
+        "note": "感叹词、人名与动词重读，代词es弱化轻读；感叹句降调。"
+      }
     },
     {
       "id": "c23",
@@ -355,7 +600,17 @@
           "type": "linking",
           "note": "ist 词尾 -t 与 eine 首双元音跨词连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Saugroboter",
+          "total",
+          "blöde",
+          "Idee"
+        ],
+        "contour": "↘",
+        "note": "名词与评价形容词重读，连词介词与冠词轻读；句末降调。"
+      }
     },
     {
       "id": "c24",
@@ -376,8 +631,22 @@
           "spoken": "nich mal [nɪç maːl]",
           "type": "elision",
           "note": "在辅音 mal 前，nicht 词尾 -t 常弱读脱落成 nich。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "angeschaut"
+        ],
+        "contour": "↘",
+        "note": "否定词与可分分词重读，代词与mal等小品词轻读；降调。"
+      }
     },
     {
       "id": "c25",
@@ -385,7 +654,17 @@
       "startTime": 69.32,
       "endTime": 72.44,
       "german": "Dann mach doch bitte einen besseren Vorschlag, junge Frau.",
-      "chinese": "那你倒是提个更好的建议啊，小姑娘。"
+      "chinese": "那你倒是提个更好的建议啊，小姑娘。",
+      "rhythm": {
+        "stressed": [
+          "mach",
+          "besseren",
+          "Vorschlag",
+          "Frau"
+        ],
+        "contour": "↘",
+        "note": "祈使动词、形容词与名词重读，doch与冠词轻读；句末降调。"
+      }
     },
     {
       "id": "c26",
@@ -407,7 +686,17 @@
           "type": "assimilation",
           "note": "und 脱落 -d 并与 du 的词首 d- 同化合并，读作 un du。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vorschlag",
+          "Bad",
+          "putze",
+          "Küche"
+        ],
+        "contour": "↘",
+        "note": "对比名词与动词重读，物主代词与连接词轻读；句末降调。"
+      }
     },
     {
       "id": "c27",
@@ -422,8 +711,23 @@
           "spoken": "Dis-kus-sio-nüber [dɪskʊˈzi̯oːn‿yːbɐ]",
           "type": "linking",
           "note": "词尾鼻音 n 与 über 首元音跨词连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "offen",
+          "Diskussion",
+          "Wischroboter"
+        ],
+        "contour": "↗",
+        "note": "形容词与两个名词重读，denn与介词冠词轻读；疑问句上扬。"
+      }
     },
     {
       "id": "c28",
@@ -439,7 +743,14 @@
           "type": "linking",
           "note": "动词词尾 -t 与 ihr 首元音跨词连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Erwartet"
+        ],
+        "contour": "↗",
+        "note": "句首动词重读，人称代词与不定代词轻读；一般疑问句末上扬。"
+      }
     }
   ]
 }

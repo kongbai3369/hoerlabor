@@ -11,7 +11,14 @@
       "startTime": 7.8,
       "endTime": 9.72,
       "german": "– Ja, okay.",
-      "chinese": "– 嗯，好的。"
+      "chinese": "– 嗯，好的。",
+      "rhythm": {
+        "stressed": [
+          "okay"
+        ],
+        "contour": "↘",
+        "note": "核心词okay重读，语气引词Ja轻读带过；句末降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +34,15 @@
           "type": "assimilation",
           "note": "vielen 词尾 -en 弱化为成音节鼻音 [n̩]，并与 Dank 的首音连缀。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vielen",
+          "Dank"
+        ],
+        "contour": "↘",
+        "note": "修饰语与名词Dank重读，重心落在Dank；句末降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +50,14 @@
       "startTime": 13.4,
       "endTime": 14.88,
       "german": "Auf Wiederhören!",
-      "chinese": "再见！"
+      "chinese": "再见！",
+      "rhythm": {
+        "stressed": [
+          "Wiederhören"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读，介词Auf轻读压缩；礼貌道别句末降调收尾"
+      }
     },
     {
       "id": "c4",
@@ -43,7 +65,14 @@
       "startTime": 17.2,
       "endTime": 18.28,
       "german": "– Und?",
-      "chinese": "– 怎么样？"
+      "chinese": "– 怎么样？",
+      "rhythm": {
+        "stressed": [
+          "Und"
+        ],
+        "contour": "↗",
+        "note": "单字追问Und重读拉长，语气悬念上扬；句末升调收尾"
+      }
     },
     {
       "id": "c5",
@@ -59,7 +88,17 @@
           "type": "linking",
           "note": "und 尾音与弱读代词 es 跨词连读，喉塞音弱化，整体轻读带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gute",
+          "Nachrichten",
+          "schlechte",
+          "Nachrichten"
+        ],
+        "contour": "↘",
+        "note": "对比形容词与名词重读，引导词与es gibt轻读；降调"
+      }
     },
     {
       "id": "c6",
@@ -67,7 +106,14 @@
       "startTime": 23.48,
       "endTime": 24.88,
       "german": "Die gute:",
-      "chinese": "好消息是："
+      "chinese": "好消息是：",
+      "rhythm": {
+        "stressed": [
+          "gute"
+        ],
+        "contour": "↗",
+        "note": "形容词gute重读突出，定冠词Die轻读；冒号停顿微升调"
+      }
     },
     {
       "id": "c7",
@@ -83,7 +129,17 @@
           "type": "linking",
           "note": "wenn 尾音 n 与 eine 首元音跨词连读，喉塞音弱化为 wen-nei-ne。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Verordnung",
+          "vorliegt",
+          "Versicherung",
+          "Reha"
+        ],
+        "contour": "↘",
+        "note": "从句与主句核心名词动词重读，冠词连词轻读；句末降调收尾"
+      }
     },
     {
       "id": "c8",
@@ -99,7 +155,14 @@
           "type": "elision",
           "note": "口语中 ist 词尾 t 常脱落，das 与 is 连读成流畅的 da-sis。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "fantastisch"
+        ],
+        "contour": "↘",
+        "note": "表语形容词重读，主系词与小品词doch轻读；句末降调收尾"
+      }
     },
     {
       "id": "c9",
@@ -121,7 +184,17 @@
           "type": "assimilation",
           "note": "dass 尾音清擦音 [s] 与 Sie 首音浊擦音 [z] 相邻同化，连贯发出。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schlechte",
+          "Nachricht",
+          "Zeit",
+          "möglicherweise"
+        ],
+        "contour": "↗",
+        "note": "形容词名词与关键副词重读，连接词与介词轻读；未完升调"
+      }
     },
     {
       "id": "c10",
@@ -129,7 +202,15 @@
       "startTime": 35.68,
       "endTime": 36.8,
       "german": "kein Gehalt bekommen.",
-      "chinese": "拿不到工资。"
+      "chinese": "拿不到工资。",
+      "rhythm": {
+        "stressed": [
+          "Gehalt",
+          "bekommen"
+        ],
+        "contour": "↘",
+        "note": "核心名词与实义动词重读，否定冠词kein轻快衔接；降调"
+      }
     },
     {
       "id": "c11",
@@ -137,7 +218,14 @@
       "startTime": 36.84,
       "endTime": 37.6,
       "german": "– Was?",
-      "chinese": "– 什么？"
+      "chinese": "– 什么？",
+      "rhythm": {
+        "stressed": [
+          "Was"
+        ],
+        "contour": "↗",
+        "note": "单字疑问词惊讶重读，表示难以置信的追问；句末高升调"
+      }
     },
     {
       "id": "c12",
@@ -153,7 +241,15 @@
           "type": "elision",
           "note": "ist 词尾 t 在辅音 d 前常弱化脱落，与语气词 doch 紧凑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Papa",
+          "krankgeschrieben"
+        ],
+        "contour": "↘",
+        "note": "主语Papa与表语分词重读，连词及小品词doch轻读；降调"
+      }
     },
     {
       "id": "c13",
@@ -175,7 +271,16 @@
           "type": "assimilation",
           "note": "词尾 -en 在双唇音 b 后同化为成音节双唇鼻音 [m̩]，常听作 ha-bm。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Problem",
+          "befristeten",
+          "Arbeitsvertrag"
+        ],
+        "contour": "↗",
+        "note": "核心名词与定语形容词重读，系词连词轻读；未完待续微升调"
+      }
     },
     {
       "id": "c14",
@@ -183,7 +288,15 @@
       "startTime": 44.64,
       "endTime": 46.24,
       "german": "der diese Woche ausläuft.",
-      "chinese": "而且这周就要到期了。"
+      "chinese": "而且这周就要到期了。",
+      "rhythm": {
+        "stressed": [
+          "Woche",
+          "ausläuft"
+        ],
+        "contour": "↘",
+        "note": "时间名词与句末动词重读，关系代词与指示词轻读；句末降调"
+      }
     },
     {
       "id": "c15",
@@ -199,7 +312,15 @@
           "type": "elision",
           "note": "nicht 词尾 t 在口语中常弱化脱落为 nich，使节奏更自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "arbeiten"
+        ],
+        "contour": "↗",
+        "note": "否定词与动词重读，连词Wenn与代词Sie轻读；条件升调"
+      }
     },
     {
       "id": "c16",
@@ -215,7 +336,17 @@
           "type": "elision",
           "note": "nicht 词尾 t 在辅音 f 前常弱化脱落，读作 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Arbeitgeber",
+          "Vertrag",
+          "bestimmt",
+          "verlängern"
+        ],
+        "contour": "↘",
+        "note": "主宾名词与核心动词重读，助动词与冠词轻读压缩；句末降调"
+      }
     },
     {
       "id": "c17",
@@ -237,7 +368,16 @@
           "type": "elision",
           "note": "口语中 nicht 词尾 t 在半元音 w 前常轻化脱落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "weiter",
+          "bezahlen"
+        ],
+        "contour": "↘",
+        "note": "否定词与实义动词重读，连接词情态动词与代词轻读；降调"
+      }
     },
     {
       "id": "c18",
@@ -253,7 +393,17 @@
           "type": "linking",
           "note": "hat 尾音 t 与 immer 词首元音连读，喉塞音弱化，读作 ha-tim-mer。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Papa",
+          "gut",
+          "gearbeitet",
+          "Grund"
+        ],
+        "contour": "↗",
+        "note": "名词副词与分词重读，助动词与es gibt轻读；悬念升调"
+      }
     },
     {
       "id": "c19",
@@ -261,7 +411,14 @@
       "startTime": 55.92,
       "endTime": 56.84,
       "german": "– Selma …",
-      "chinese": "– 塞尔玛……"
+      "chinese": "– 塞尔玛……",
+      "rhythm": {
+        "stressed": [
+          "Selma"
+        ],
+        "contour": "↗",
+        "note": "呼唤人名Selma重读拉长，语气克制未完；句末微升调"
+      }
     },
     {
       "id": "c20",
@@ -277,7 +434,15 @@
           "type": "linking",
           "note": "das 尾音 s 与 ist 词首元音跨词连读成 da-sist，语速紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "ungerecht"
+        ],
+        "contour": "↘",
+        "note": "否定词与表语形容词重读，主系词das ist轻读；句末降调"
+      }
     },
     {
       "id": "c21",
@@ -285,7 +450,16 @@
       "startTime": 58.92,
       "endTime": 60.56,
       "german": "– Wir können da leider nichts machen.",
-      "chinese": "– 很遗憾，对此我们也无能为力。"
+      "chinese": "– 很遗憾，对此我们也无能为力。",
+      "rhythm": {
+        "stressed": [
+          "leider",
+          "nichts",
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "关键副词与实义动词重读，人称代词与情态动词轻读；降调"
+      }
     },
     {
       "id": "c22",
@@ -301,7 +475,15 @@
           "type": "linking",
           "note": "was 尾音 s 与 ist 词首元音连读，喉塞音弱化为 wa-sist。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "Unfallversicherung"
+        ],
+        "contour": "↘",
+        "note": "疑问词与复合名词重读，介词与冠词轻读压缩；特殊疑问降调"
+      }
     },
     {
       "id": "c23",
@@ -309,7 +491,24 @@
       "startTime": 62.28,
       "endTime": 64.8,
       "german": "Mein Vater hatte den Herzinfarkt doch während der Arbeit.",
-      "chinese": "我爸爸是在工作期间突发心肌梗死的呀。"
+      "chinese": "我爸爸是在工作期间突发心肌梗死的呀。",
+      "liaisons": [
+        {
+          "phrase": "Vater",
+          "spoken": "Vata [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vater",
+          "Herzinfarkt",
+          "Arbeit"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读突出，小品词doch与介词冠词轻读；句末降调"
+      }
     },
     {
       "id": "c24",
@@ -325,7 +524,15 @@
           "type": "linking",
           "note": "war 尾音 r 在元音前保持轻振或滑音，直接连读为 wa-ra-ber。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Selma",
+          "Arbeitsunfall"
+        ],
+        "contour": "↘",
+        "note": "人名与核心名词重读，系词及转折词aber轻读；句末降调"
+      }
     },
     {
       "id": "c25",
@@ -333,7 +540,24 @@
       "startTime": 68.68,
       "endTime": 71.2,
       "german": "– Und wie sollen wir unsere Miete bezahlen?",
-      "chinese": "– 那我们的房租该怎么付啊？"
+      "chinese": "– 那我们的房租该怎么付啊？",
+      "liaisons": [
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "wie",
+          "Miete",
+          "bezahlen"
+        ],
+        "contour": "↘",
+        "note": "疑问词名词与实义动词重读，情态动词与代词轻读；疑问降调"
+      }
     },
     {
       "id": "c26",
@@ -349,7 +573,15 @@
           "type": "assimilation",
           "note": "kriegen 词尾 -en 弱化为成音节鼻音，与后面的 wir 快速连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kriegen",
+          "hin"
+        ],
+        "contour": "↘",
+        "note": "动词与可分前缀hin重读，代词das与wir轻读；降调"
+      }
     },
     {
       "id": "c27",
@@ -365,7 +597,15 @@
           "type": "linking",
           "note": "werden 词尾成音节鼻音与 eine 弱化喉塞音后滑接，连贯自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lösung",
+          "finden"
+        ],
+        "contour": "↘",
+        "note": "核心名词与不定式重读，代词助动词与冠词轻读压缩；降调"
+      }
     }
   ]
 }

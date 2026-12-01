@@ -11,7 +11,25 @@
       "startTime": 13.08,
       "endTime": 15.52,
       "german": "– Du belügst deine Familie immer noch.",
-      "chinese": "– 你还在对你的家人撒谎。"
+      "chinese": "– 你还在对你的家人撒谎。",
+      "liaisons": [
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "belügst",
+          "Familie",
+          "immer",
+          "noch"
+        ],
+        "contour": "↘",
+        "note": "动词、名词与时间副词重读凸显指责，代词轻读；陈述句末降调收尾。"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +45,14 @@
           "type": "linking",
           "note": "mit 尾音 t 与 ihm 首元音跨词连读，减弱喉塞音，听感连贯作 mi-tihm。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "ihm"
+        ],
+        "contour": "↗",
+        "note": "介词mit轻读，重音落在对比代词ihm上表震惊追问，句末升调。"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +68,14 @@
           "type": "linking",
           "note": "das、ist、eine 三词跨词连读，语速快时 ist 与 eine 紧连，听感近 da-sis-teine。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schande"
+        ],
+        "contour": "↘",
+        "note": "核心名词Schande强重读表达愤慨，代词冠词轻读；感叹降调。"
+      }
     },
     {
       "id": "c4",
@@ -58,8 +90,24 @@
           "spoken": "has-tu / has-te [hast‿duː]",
           "type": "contraction",
           "note": "hast 与后接代词 du 齿音合并缩略，日常口语常读作 has-tu 或弱化为 has-te。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Syrien",
+          "lebten",
+          "nie",
+          "gelogen"
+        ],
+        "contour": "↘",
+        "note": "国名、从句动词、否定副词与分词重读，代词助动词轻读；句末降调。"
+      }
     },
     {
       "id": "c5",
@@ -81,7 +129,15 @@
           "type": "contraction",
           "note": "tust 与 du 相邻发生齿音融合，口语中常连读缩略为 tus-tu 或 tus-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "triffst",
+          "tust"
+        ],
+        "contour": "↘",
+        "note": "从句与主句动词核心重读，连词、介词与人称代词轻读；句末降调。"
+      }
     },
     {
       "id": "c6",
@@ -96,8 +152,23 @@
           "spoken": "ha-bm̩-uns / ham-uns [ˈhaːbm̩‿ʊns]",
           "type": "assimilation",
           "note": "haben 词尾 -en 同化为鼻音 m̩ 后直接连入 uns，听感接近 ham-uns。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Al-Pascha",
+          "zufällig",
+          "getroffen"
+        ],
+        "contour": "↘",
+        "note": "称呼、副词与过去分词重读解释，代词助动词与nur轻读；句末降调。"
+      }
     },
     {
       "id": "c7",
@@ -119,7 +190,15 @@
           "type": "linking",
           "note": "bin 尾音 n 与 ein 首元音跨词连读，减弱喉塞音，听感像 bi-nein。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Glaubst",
+          "Idiot"
+        ],
+        "contour": "↗",
+        "note": "句首动词与核心名词强重读表达怒气，代词系动词轻读；疑问升调。"
+      }
     },
     {
       "id": "c8",
@@ -135,7 +214,16 @@
           "type": "linking",
           "note": "mich 尾音 ch 与重读前缀 an 连读，减弱喉塞音，听感连贯作 mi-chan。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mann",
+          "lügt",
+          "an"
+        ],
+        "contour": "↘",
+        "note": "主语名词、动词及可分前缀an重读，指示代词与宾语轻读；降调。"
+      }
     },
     {
       "id": "c9",
@@ -143,7 +231,16 @@
       "startTime": 34.8,
       "endTime": 37.12,
       "german": "Er bringt dich dazu, zu lügen.",
-      "chinese": "他让你跟着一起撒谎。"
+      "chinese": "他让你跟着一起撒谎。",
+      "rhythm": {
+        "stressed": [
+          "bringt",
+          "dazu",
+          "lügen"
+        ],
+        "contour": "↘",
+        "note": "核心动词与不定式重读，人称代词及不定式小词zu轻读；句末降调。"
+      }
     },
     {
       "id": "c10",
@@ -151,7 +248,16 @@
       "startTime": 40.08,
       "endTime": 42.16,
       "german": "Ihr kauft sogar schon Alkohol!",
-      "chinese": "你们居然还买酒！"
+      "chinese": "你们居然还买酒！",
+      "rhythm": {
+        "stressed": [
+          "kauft",
+          "sogar",
+          "Alkohol"
+        ],
+        "contour": "↘",
+        "note": "动词、加强副词与名词重读，小品词schon与代词轻读；感叹降调。"
+      }
     },
     {
       "id": "c11",
@@ -167,7 +273,15 @@
           "type": "linking",
           "note": "er 与 ist 平滑连读，且口语中 ist 词尾 t 常弱读脱落，听感近 e-ris。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kein",
+          "Umgang"
+        ],
+        "contour": "↘",
+        "note": "否定词与名词Umgang重读，代词、系动词与介词轻读；感叹降调。"
+      }
     },
     {
       "id": "c12",
@@ -175,7 +289,14 @@
       "startTime": 45.24,
       "endTime": 46.24,
       "german": "– Hey!",
-      "chinese": "– 嘿！"
+      "chinese": "– 嘿！",
+      "rhythm": {
+        "stressed": [
+          "Hey"
+        ],
+        "contour": "↘",
+        "note": "单音节制止叹词强重读，短促有力表明不满，以果断降调收尾。"
+      }
     },
     {
       "id": "c13",
@@ -191,7 +312,15 @@
           "type": "linking",
           "note": "seht 尾音 t 与 ihr 首元音跨词连读，减弱喉塞音，听感接近 seh-tir。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wann",
+          "seht"
+        ],
+        "contour": "↘",
+        "note": "疑问词与核心动词重读，代词与小品词schon轻读；特殊疑问降调。"
+      }
     },
     {
       "id": "c14",
@@ -207,7 +336,17 @@
           "type": "linking",
           "note": "nichts 尾音 ts 与重读的 an 连读，弱化元音前喉塞音，听感像 nich-tsan。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "überhaupt",
+          "nichts",
+          "Tochter",
+          "sieht"
+        ],
+        "contour": "↘",
+        "note": "强化否定副词与从句名词动词重读，代词冠词轻读压缩；句末降调。"
+      }
     },
     {
       "id": "c15",
@@ -223,7 +362,15 @@
           "type": "linking",
           "note": "nichts 尾音 ts 与 an 首元音连读，句尾语调上扬，听感连贯作 nich-tsan。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nichts",
+          "an"
+        ],
+        "contour": "↗",
+        "note": "否定词与前缀强重读重复反问，代词与动词快速带过；惊怒升调收尾。"
+      }
     },
     {
       "id": "c16",
@@ -239,7 +386,17 @@
           "type": "linking",
           "note": "nichts 与 an 跨词连读，减弱喉塞音，重音落在动词前缀 an 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nichts",
+          "Tochter",
+          "Leben",
+          "wegwirft"
+        ],
+        "contour": "↗",
+        "note": "否定词、从句核心名词与动词重读，代词物主代词轻读；反问升调。"
+      }
     },
     {
       "id": "c17",
@@ -255,7 +412,16 @@
           "type": "assimilation",
           "note": "词尾 -en 在双唇音 b 后同化为成音节鼻音 m̩，省去元音 e，读感像 lebm。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "Erwartungen",
+          "Leben"
+        ],
+        "contour": "↘",
+        "note": "疑问词与两个核心名词重读，系动词、介词与代词轻读；特殊疑问降调。"
+      }
     },
     {
       "id": "c18",
@@ -263,7 +429,15 @@
       "startTime": 60.16,
       "endTime": 62.72,
       "german": "Was sind deine Perspektiven?",
-      "chinese": "你有什么前途可言？"
+      "chinese": "你有什么前途可言？",
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "Perspektiven"
+        ],
+        "contour": "↘",
+        "note": "疑问词与长名词重音清晰，系动词与物主代词轻读带过；特殊疑问降调。"
+      }
     },
     {
       "id": "c19",
@@ -271,7 +445,14 @@
       "startTime": 66.16,
       "endTime": 67.76,
       "german": "Du hast keine!",
-      "chinese": "你根本没有！"
+      "chinese": "你根本没有！",
+      "rhythm": {
+        "stressed": [
+          "keine"
+        ],
+        "contour": "↘",
+        "note": "否定代词keine承担全句重音，主语与动词轻读压低；感叹降调。"
+      }
     },
     {
       "id": "c20",
@@ -287,7 +468,16 @@
           "type": "contraction",
           "note": "willst 与 du 相连时辅音群简化融合，日常口语常读作 wills-tu 或 wills-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wie",
+          "Tochter",
+          "sorgen"
+        ],
+        "contour": "↘",
+        "note": "疑问词、名词与句末动词重读，情态动词代词介词轻读；特殊疑问降调。"
+      }
     },
     {
       "id": "c21",
@@ -303,7 +493,15 @@
           "type": "elision",
           "note": "快语速中 liebe 词尾 -e 常弱化，直接与后面的 ihn 滑音连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "liebe",
+          "Papa"
+        ],
+        "contour": "↘",
+        "note": "核心动词与称呼重读表坚定情感，主宾代词轻读带过；句末降调收尾。"
+      }
     },
     {
       "id": "c22",
@@ -319,7 +517,17 @@
           "type": "linking",
           "note": "dich 尾音 ch 与 auch 首元音连读，减弱喉塞音，听感顺滑作 di-chauch。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "auch",
+          "Selma",
+          "einzige",
+          "Tochter"
+        ],
+        "contour": "↘",
+        "note": "焦点副词auch、人名与唯一形容词重读，代词系动词轻读；降调。"
+      }
     },
     {
       "id": "c23",
@@ -334,8 +542,23 @@
           "spoken": "ver-bie-t’ich [fɛɐ̯ˈbiːt‿ɪç]",
           "type": "elision",
           "note": "verbiete 词尾非重读 -e 在元音前常脱落，并与 ich 连读成 verbiet-ich。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Deshalb",
+          "verbiete",
+          "sehen"
+        ],
+        "contour": "↘",
+        "note": "因果副词与两个动词重读语气强硬，代词与zu轻读；句末降调收尾。"
+      }
     },
     {
       "id": "c24",
@@ -343,7 +566,15 @@
       "startTime": 83.6,
       "endTime": 85.6,
       "german": "Zu deinem eigenen Wohl!",
-      "chinese": "这都是为了你好！"
+      "chinese": "这都是为了你好！",
+      "rhythm": {
+        "stressed": [
+          "eigenen",
+          "Wohl"
+        ],
+        "contour": "↘",
+        "note": "形容词与核心名词重读强调善意，介词与物主代词轻读；感叹降调。"
+      }
     },
     {
       "id": "c25",
@@ -359,7 +590,15 @@
           "type": "assimilation",
           "note": "können 词尾 -en 同化为鼻音 n̩ 并与前音合并，读如拉长鼻音 könn 再接 Sie。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "können",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "情态动词与句末否定词重读反抗，指示与尊称代词轻读；句末降调。"
+      }
     },
     {
       "id": "c26",
@@ -367,7 +606,14 @@
       "startTime": 91.6,
       "endTime": 93.08,
       "german": "– Selma!",
-      "chinese": "– 塞尔玛！"
+      "chinese": "– 塞尔玛！",
+      "rhythm": {
+        "stressed": [
+          "Selma"
+        ],
+        "contour": "↘",
+        "note": "双音节人名首音节重读高声呼喊，情绪急切，句末自然降调收尾。"
+      }
     }
   ]
 }

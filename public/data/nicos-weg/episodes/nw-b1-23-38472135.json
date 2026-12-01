@@ -19,7 +19,15 @@
           "type": "elision",
           "note": "guck 词尾清塞音后接轻读的 mal，口语中 mal 词尾 -l 常弱化脱落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hier",
+          "guck"
+        ],
+        "contour": "↘",
+        "note": "指示副词与祈使动词重读，小品词mal轻读降调收尾。"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +49,16 @@
           "type": "linking",
           "note": "von 词尾鼻音 -n 跨词连读 einer，弱化元音前喉塞音使词组浑然一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fotoauftrag",
+          "Frauenzeitschrift",
+          "bekommen"
+        ],
+        "contour": "↘",
+        "note": "两个复合名词与分词重读，冠词、介词与助动词轻读。"
+      }
     },
     {
       "id": "c3",
@@ -63,7 +80,16 @@
           "type": "linking",
           "note": "复合词结尾的 -t 与分离动词前缀 aus 跨词连读，注意重音落在 aus 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "eher",
+          "Männerzeitschrift",
+          "aus"
+        ],
+        "contour": "↘",
+        "note": "副词、名词与可分前缀重读，’ner与代词轻读降调。"
+      }
     },
     {
       "id": "c4",
@@ -79,7 +105,14 @@
           "type": "contraction",
           "note": "第二人称动词词尾 -st 与 du 在口语中常弱化融合，听感接近短促的 fin-des-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Findest"
+        ],
+        "contour": "↗",
+        "note": "句首动词重读，代词与未完副词停顿，疑问句末上扬。"
+      }
     },
     {
       "id": "c5",
@@ -95,7 +128,15 @@
           "type": "contraction",
           "note": "finde es 先省去 -e 再与 es 缩略为 find’s，词尾清化作 [ts] 收音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "find’s",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "动词缩写与评价形容词重读，主语轻读，句末降调收尾。"
+      }
     },
     {
       "id": "c6",
@@ -111,7 +152,15 @@
           "type": "contraction",
           "note": "geht es 口语缩略成单音节 geht’s，省略 es 的元音，使问句听起来更紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "worum",
+          "geht’s"
+        ],
+        "contour": "↘",
+        "note": "疑问词与核心动词重读，连词与小品词denn轻读降调。"
+      }
     },
     {
       "id": "c7",
@@ -119,7 +168,14 @@
       "startTime": 24.36,
       "endTime": 25.44,
       "german": "– Also,",
-      "chinese": "– 嗯，是这样的，"
+      "chinese": "– 嗯，是这样的，",
+      "rhythm": {
+        "stressed": [
+          "Also"
+        ],
+        "contour": "↗",
+        "note": "话语过渡词重读首音节，逗号停顿带起下文微微上扬。"
+      }
     },
     {
       "id": "c8",
@@ -135,7 +191,16 @@
           "type": "elision",
           "note": "并列结构中的 und 常轻读并吞掉词尾 -d，流畅连接前后两个职业话题词。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Thema",
+          "Frauen-",
+          "Männerberufe"
+        ],
+        "contour": "↘",
+        "note": "主题名词与复合词重读，冠词、系动词与连词轻读降调。"
+      }
     },
     {
       "id": "c9",
@@ -151,7 +216,17 @@
           "type": "linking",
           "note": "habe 省去词尾 -e 后词干尾音 b 与 ich 连音，构成德语口语超高频连读块 habich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Deshalb",
+          "Frau",
+          "typischen",
+          "Berufsbekleidung"
+        ],
+        "contour": "↗",
+        "note": "连词副词、名词与定语重读，虚词轻读，跨行未完微扬。"
+      }
     },
     {
       "id": "c10",
@@ -159,7 +234,15 @@
       "startTime": 32.08,
       "endTime": 33.36,
       "german": "eines Bauarbeiters dargestellt.",
-      "chinese": "打扮成建筑工人的样子来出镜。"
+      "chinese": "打扮成建筑工人的样子来出镜。",
+      "rhythm": {
+        "stressed": [
+          "Bauarbeiters",
+          "dargestellt"
+        ],
+        "contour": "↘",
+        "note": "属格名词与过去分词重读，不定冠词轻读，句末降调。"
+      }
     },
     {
       "id": "c11",
@@ -167,7 +250,15 @@
       "startTime": 33.44,
       "endTime": 35.64,
       "german": "– Okay. Also du möchtest Frauen",
-      "chinese": "– 懂了。所以你是想拍女性"
+      "chinese": "– 懂了。所以你是想拍女性",
+      "rhythm": {
+        "stressed": [
+          "Okay",
+          "Frauen"
+        ],
+        "contour": "↗",
+        "note": "回应词与宾语名词重读，情态动词轻读，句末未完微扬。"
+      }
     },
     {
       "id": "c12",
@@ -175,7 +266,16 @@
       "startTime": 35.68,
       "endTime": 37.56,
       "german": "in typischen Männerberufen fotografieren",
-      "chinese": "从事典型男性职业的样子，"
+      "chinese": "从事典型男性职业的样子，",
+      "rhythm": {
+        "stressed": [
+          "typischen",
+          "Männerberufen",
+          "fotografieren"
+        ],
+        "contour": "↗",
+        "note": "定语、复合名词与动词重读，介词in轻读，待续微扬。"
+      }
     },
     {
       "id": "c13",
@@ -191,7 +291,14 @@
           "type": "linking",
           "note": "oder 词尾弱化 -er 与 auch 首双元音跨词连读，减少词间停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "auch"
+        ],
+        "contour": "↗",
+        "note": "焦点副词清晰重读，选择连词轻读带起并列语调微扬。"
+      }
     },
     {
       "id": "c14",
@@ -207,7 +314,16 @@
           "type": "linking",
           "note": "Männer 词尾弱音与介词 in 流畅过渡，注意 in 在此处轻读带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Männer",
+          "typischen",
+          "Frauenberufen"
+        ],
+        "contour": "↗",
+        "note": "对比名词与定语重读，介词轻读，确认性问句句末上扬。"
+      }
     },
     {
       "id": "c15",
@@ -215,7 +331,14 @@
       "startTime": 40.04,
       "endTime": 40.96,
       "german": "– Beides.",
-      "chinese": "– 两种都拍。"
+      "chinese": "– 两种都拍。",
+      "rhythm": {
+        "stressed": [
+          "Beides"
+        ],
+        "contour": "↘",
+        "note": "单一总结代词清晰重读，肯定作答干脆降调收尾。"
+      }
     },
     {
       "id": "c16",
@@ -231,7 +354,15 @@
           "type": "linking",
           "note": "geht 词尾 -t 直接与介词 um 首元音跨词连读，整体读作 geh-tum。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "geht",
+          "Gleichberechtigung"
+        ],
+        "contour": "↗",
+        "note": "动词与核心长名词重读，代词与介词轻读，待续微扬。"
+      }
     },
     {
       "id": "c17",
@@ -247,7 +378,16 @@
           "type": "elision",
           "note": "und 处于非重读并列连词位，词尾 -d 弱化脱落，自然带向 Frauen。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gehaltsunterschiede",
+          "Männern",
+          "Frauen"
+        ],
+        "contour": "↘",
+        "note": "长复合名词与对比名词重读，连词与介词轻读降调。"
+      }
     },
     {
       "id": "c18",
@@ -255,7 +395,14 @@
       "startTime": 45.4,
       "endTime": 46.24,
       "german": "Ja.",
-      "chinese": "对。"
+      "chinese": "对。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单音节确认词重读，语气自然平稳降调收尾。"
+      }
     },
     {
       "id": "c19",
@@ -271,7 +418,17 @@
           "type": "linking",
           "note": "句首 Und 与 ich 连读成 un-dich，重音直接落到后面的动词 überlege 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "überlege",
+          "Berufe",
+          "typische",
+          "Männerberufe"
+        ],
+        "contour": "↘",
+        "note": "动词、名词与形容词重读，连词、代词与系动词轻读。"
+      }
     },
     {
       "id": "c20",
@@ -279,7 +436,23 @@
       "startTime": 52.76,
       "endTime": 55.12,
       "german": "– Na ja, die Handwerkerberufe, oder?",
-      "chinese": "– 嗯，像技工类职业吧，对不对？"
+      "chinese": "– 嗯，像技工类职业吧，对不对？",
+      "liaisons": [
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Handwerkerberufe",
+          "oder"
+        ],
+        "contour": "↗",
+        "note": "核心复合名词重读，语气词与冠词轻读，oder上扬。"
+      }
     },
     {
       "id": "c21",
@@ -287,7 +460,14 @@
       "startTime": 55.72,
       "endTime": 57.32,
       "german": "Lackierer,",
-      "chinese": "喷漆工、"
+      "chinese": "喷漆工、",
+      "rhythm": {
+        "stressed": [
+          "Lackierer"
+        ],
+        "contour": "↗",
+        "note": "列举职业名词重读第二音节，逗号停顿语调微微上扬。"
+      }
     },
     {
       "id": "c22",
@@ -295,7 +475,15 @@
       "startTime": 57.4,
       "endTime": 59.6,
       "german": "Maurer, Klempner,",
-      "chinese": "砌砖工、水暖工、"
+      "chinese": "砌砖工、水暖工、",
+      "rhythm": {
+        "stressed": [
+          "Maurer",
+          "Klempner"
+        ],
+        "contour": "↗",
+        "note": "两个职业名词依次重读，列举尚未结束句末微微上扬。"
+      }
     },
     {
       "id": "c23",
@@ -303,7 +491,14 @@
       "startTime": 59.68,
       "endTime": 60.92,
       "german": "Berufskraftfahrer ...",
-      "chinese": "职业货运司机……"
+      "chinese": "职业货运司机……",
+      "rhythm": {
+        "stressed": [
+          "Berufskraftfahrer"
+        ],
+        "contour": "↗",
+        "note": "复合职业名词重读，省略号延续列举感，句末微扬。"
+      }
     },
     {
       "id": "c24",
@@ -325,7 +520,15 @@
           "type": "assimilation",
           "note": "auch 词尾擦音与 schon 的齿龈后擦音顺畅衔接，口型提前准备发 sch。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "LKW-Fahrer",
+          "Liste"
+        ],
+        "contour": "↘",
+        "note": "首尾核心名词重读，助动词、代词与副词介词轻读降调。"
+      }
     },
     {
       "id": "c25",
@@ -341,7 +544,15 @@
           "type": "linking",
           "note": "快语速中 habe 词尾 -e 常弱化甚至脱落，与 ich 连读成 ha-bich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "typischen",
+          "Frauenberufen"
+        ],
+        "contour": "↗",
+        "note": "定语与核心名词重读，冒号前引出下文语调微微上扬。"
+      }
     },
     {
       "id": "c26",
@@ -349,7 +560,16 @@
       "startTime": 68.8,
       "endTime": 71.92,
       "german": "Friseurin, Erzieherin, Sekretärin",
-      "chinese": "美发师、幼教老师、秘书"
+      "chinese": "美发师、幼教老师、秘书",
+      "rhythm": {
+        "stressed": [
+          "Friseurin",
+          "Erzieherin",
+          "Sekretärin"
+        ],
+        "contour": "↗",
+        "note": "三个职业名词依次重读，列举进行中语调保持微扬。"
+      }
     },
     {
       "id": "c27",
@@ -365,7 +585,14 @@
           "type": "elision",
           "note": "连词 und 在清辅音 v [f] 前常吞掉 -d，轻快带过即可。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Verkäuferin"
+        ],
+        "contour": "↘",
+        "note": "最后一项名词重读收束列举，连词und轻读降调收尾。"
+      }
     },
     {
       "id": "c28",
@@ -387,7 +614,15 @@
           "type": "linking",
           "note": "aber 词尾弱化 -er 与 auch 的双元音滑音连读，节奏轻快。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "viele",
+          "Friseure"
+        ],
+        "contour": "↘",
+        "note": "数量词与名词重读突出反例，aber与auch轻读。"
+      }
     },
     {
       "id": "c29",
@@ -409,7 +644,16 @@
           "type": "linking",
           "note": "名词词尾清擦音 f 与句末系动词 ist 跨词连读，ist 轻读收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "typischer",
+          "Frauenberuf"
+        ],
+        "contour": "↘",
+        "note": "否定、定语与名词重读，缩略冠词’n与虚词轻读降调。"
+      }
     },
     {
       "id": "c30",
@@ -417,7 +661,15 @@
       "startTime": 79.36,
       "endTime": 82.24,
       "german": "– Apropos Beruf:",
-      "chinese": "– 说到工作："
+      "chinese": "– 说到工作：",
+      "rhythm": {
+        "stressed": [
+          "Apropos",
+          "Beruf"
+        ],
+        "contour": "↘",
+        "note": "话题转折词与名词双词重读，短暂停顿降调引出下文。"
+      }
     },
     {
       "id": "c31",
@@ -432,8 +684,22 @@
           "spoken": "wills-te [ˈvɪlstə]",
           "type": "contraction",
           "note": "willst 词尾 -st 与 du 发生口语高频融合，du 元音极度弱化，听起来像 willste。"
+        },
+        {
+          "phrase": "eigentlich",
+          "spoken": "ei(g)n-tlich [ˈaɪ̯ɡn̩tlɪç]",
+          "type": "elision",
+          "note": "多音节词内部在快语速中常弱化中间音节并轻读 -t-，整体紧凑带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lange",
+          "weitermachen"
+        ],
+        "contour": "↘",
+        "note": "疑问核心词与动词重读，denn与eigentlich轻读。"
+      }
     },
     {
       "id": "c32",
@@ -441,7 +707,14 @@
       "startTime": 85.84,
       "endTime": 87.12,
       "german": "– Wegen des Babys?",
-      "chinese": "– 你是说因为宝宝吗？"
+      "chinese": "– 你是说因为宝宝吗？",
+      "rhythm": {
+        "stressed": [
+          "Babys"
+        ],
+        "contour": "↗",
+        "note": "核心名词重读突出，介词与冠词轻读，确认问句上扬。"
+      }
     },
     {
       "id": "c33",
@@ -449,7 +722,14 @@
       "startTime": 87.2,
       "endTime": 88.28,
       "german": "– Mhm.",
-      "chinese": "– 嗯哼。"
+      "chinese": "– 嗯哼。",
+      "rhythm": {
+        "stressed": [
+          "Mhm"
+        ],
+        "contour": "↘",
+        "note": "鼻音应答词轻微重读，语气肯定自然降调收尾。"
+      }
     },
     {
       "id": "c34",
@@ -465,7 +745,14 @@
           "type": "linking",
           "note": "日常口头禅，keine 词尾弱元音轻滑连向 Ahnung 的重读长元音，语气自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ahnung"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读突出，否定冠词轻读带过，干脆降调收尾。"
+      }
     },
     {
       "id": "c35",
@@ -481,7 +768,15 @@
           "type": "linking",
           "note": "lange 词尾弱元音与弱读代词 es 在快速对话中常合流连读，省去中间停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lange",
+          "geht"
+        ],
+        "contour": "↘",
+        "note": "副词与实义动词重读，代词es轻读夹在中间降调收尾。"
+      }
     },
     {
       "id": "c36",
@@ -503,7 +798,17 @@
           "type": "linking",
           "note": "wird 词尾辅音与 eher 首元音连音，使长句前半段的语流保持连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Problem",
+          "eher",
+          "Zeit",
+          "Geburt"
+        ],
+        "contour": "↘",
+        "note": "核心名词与对比副词重读，引导语与冠词介词轻读降调。"
+      }
     },
     {
       "id": "c37",
@@ -511,7 +816,15 @@
       "startTime": 97.44,
       "endTime": 99.88,
       "german": "– Also, das heißt, du …",
-      "chinese": "– 那也就是说，你……"
+      "chinese": "– 那也就是说，你……",
+      "rhythm": {
+        "stressed": [
+          "Also",
+          "heißt"
+        ],
+        "contour": "↗",
+        "note": "引导词与动词重读，犹豫停顿未完待续，句末微微上扬。"
+      }
     },
     {
       "id": "c38",
@@ -527,7 +840,16 @@
           "type": "assimilation",
           "note": "高频固定搭配，auf 词尾 f 轻滑过渡到 jeden，jeden 词尾缩减为成音节鼻音 dn̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Baby",
+          "Fall",
+          "behalten"
+        ],
+        "contour": "↗",
+        "note": "名词与实义动词重读，代词与情态轻读，确认问句上扬。"
+      }
     },
     {
       "id": "c39",
@@ -535,7 +857,16 @@
       "startTime": 110.12,
       "endTime": 112.92,
       "german": "– Mitbewohner Nummer fünf!",
-      "chinese": "– 咱们的五号新室友嘛！"
+      "chinese": "– 咱们的五号新室友嘛！",
+      "rhythm": {
+        "stressed": [
+          "Mitbewohner",
+          "Nummer",
+          "fünf"
+        ],
+        "contour": "↘",
+        "note": "三个实词依次重读表达欣喜，数字重音收尾句末降调。"
+      }
     },
     {
       "id": "c40",
@@ -551,7 +882,15 @@
           "type": "elision",
           "note": "Ist 在 das 的齿龈塞音 d 前常省去词尾 -t，快速连成流畅的 is das。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ist",
+          "schön"
+        ],
+        "contour": "↘",
+        "note": "感叹句首系动词与形容词重读，代词das轻读降调。"
+      }
     }
   ]
 }

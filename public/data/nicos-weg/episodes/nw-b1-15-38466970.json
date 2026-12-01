@@ -19,7 +19,17 @@
           "type": "contraction",
           "note": "一般疑问句中 wartest 与 du 紧缩融合，听起来常像 war-tes-tu 或弱化为 war-tes-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Entschuldigung",
+          "Wartest",
+          "lange"
+        ],
+        "contour": "↗",
+        "note": "问候词、动词与lange重读，代词与schon轻读；疑问上扬。"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +45,16 @@
           "type": "assimilation",
           "note": "haben 在日常口语中词尾 -en 发生同化，常念作双唇闭气滑出的 ha-bm̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zeit",
+          "Warmen",
+          "Tee"
+        ],
+        "contour": "↗",
+        "note": "名词与形容词重读，前面代词动词与小词轻读；句末询问上扬。"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +62,15 @@
       "startTime": 15.76,
       "endTime": 17.36,
       "german": "– Oh, danke schön.",
-      "chinese": "– 哦，谢谢。"
+      "chinese": "– 哦，谢谢。",
+      "rhythm": {
+        "stressed": [
+          "danke",
+          "schön"
+        ],
+        "contour": "↘",
+        "note": "danke与schön重读，语气词oh轻读过渡；致谢降调收尾。"
+      }
     },
     {
       "id": "c4",
@@ -51,7 +78,17 @@
       "startTime": 17.4,
       "endTime": 21.36,
       "german": "Ich bin in letzter Zeit ziemlich gestresst, weil einige Kollegen krank sind.",
-      "chinese": "我最近压力挺大的，因为好几个同事都生病了。"
+      "chinese": "我最近压力挺大的，因为好几个同事都生病了。",
+      "rhythm": {
+        "stressed": [
+          "Zeit",
+          "gestresst",
+          "Kollegen",
+          "krank"
+        ],
+        "contour": "↘",
+        "note": "核心名词、分词与形容词重读，系动词与连词介词轻读；降调。"
+      }
     },
     {
       "id": "c5",
@@ -66,8 +103,24 @@
           "spoken": "wills-tu / wills-te [ˈvɪlst‿uː]",
           "type": "contraction",
           "note": "情态动词 willst 后接 du 时高度缩略融合，口语里常听成 wills-te 或 wills-tu。"
+        },
+        {
+          "phrase": "eigentlich",
+          "spoken": "ei(g)n-tlich [ˈaɪ̯ɡn̩tlɪç]",
+          "type": "elision",
+          "note": "多音节词内部在快语速中常弱化中间音节并轻读 -t-，整体紧凑带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wirklich",
+          "Zeit",
+          "lange",
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "实词与动词重读，eigentlich与代词轻读；特疑降调收尾。"
+      }
     },
     {
       "id": "c6",
@@ -75,7 +128,16 @@
       "startTime": 26.88,
       "endTime": 29.4,
       "german": "Ich finde, du solltest einfach mal weniger arbeiten.",
-      "chinese": "我觉得，你真该少干点活。"
+      "chinese": "我觉得，你真该少干点活。",
+      "rhythm": {
+        "stressed": [
+          "finde",
+          "weniger",
+          "arbeiten"
+        ],
+        "contour": "↘",
+        "note": "动词与副词重读，小品词einfach mal轻读压缩；句末降调。"
+      }
     },
     {
       "id": "c7",
@@ -83,7 +145,15 @@
       "startTime": 30.04,
       "endTime": 32.24,
       "german": "Du könntest auch mal Nein sagen. Hm?",
-      "chinese": "你也该学会说“不”啊，嗯？"
+      "chinese": "你也该学会说“不”啊，嗯？",
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "sagen"
+        ],
+        "contour": "↗",
+        "note": "Nein与sagen重读，情态动词与mal轻读；hm征询上扬。"
+      }
     },
     {
       "id": "c8",
@@ -91,7 +161,14 @@
       "startTime": 32.28,
       "endTime": 33.48,
       "german": "– Mhm.",
-      "chinese": "– 嗯。"
+      "chinese": "– 嗯。",
+      "rhythm": {
+        "stressed": [
+          "Mhm"
+        ],
+        "contour": "↘",
+        "note": "鼻音应答词重音略落第二拍，声调平稳微降，表示默许认同。"
+      }
     },
     {
       "id": "c9",
@@ -99,7 +176,16 @@
       "startTime": 34.92,
       "endTime": 37.88,
       "german": "– Ja, ich bin heute auch gestresst wegen dem Termin.",
-      "chinese": "– 是啊，我今天也因为这个预约紧张得不行。"
+      "chinese": "– 是啊，我今天也因为这个预约紧张得不行。",
+      "rhythm": {
+        "stressed": [
+          "heute",
+          "gestresst",
+          "Termin"
+        ],
+        "contour": "↘",
+        "note": "时间词、形容词与名词重读，代词、系动词与介词轻读；降调。"
+      }
     },
     {
       "id": "c10",
@@ -114,8 +200,24 @@
           "spoken": "o-bich [ɔp‿ɪç]",
           "type": "linking",
           "note": "引导词 ob 尾音与 ich 跨词连读，取消喉塞音，快读时顺滑带过。"
+        },
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "nicht",
+          "Kind",
+          "will"
+        ],
+        "contour": "↘",
+        "note": "动词、否定词与Kind重读，连词、代词与冠词轻读；句末降调。"
+      }
     },
     {
       "id": "c11",
@@ -123,7 +225,17 @@
       "startTime": 41.4,
       "endTime": 43.36,
       "german": "Sebastian meint, ich muss mich endlich entscheiden.",
-      "chinese": "塞巴斯蒂安觉得我得赶紧做决定了。"
+      "chinese": "塞巴斯蒂安觉得我得赶紧做决定了。",
+      "rhythm": {
+        "stressed": [
+          "Sebastian",
+          "meint",
+          "endlich",
+          "entscheiden"
+        ],
+        "contour": "↘",
+        "note": "人名、副词与主要动词重读，代词与情态动词轻读；句末降调。"
+      }
     },
     {
       "id": "c12",
@@ -131,7 +243,14 @@
       "startTime": 43.4,
       "endTime": 44.88,
       "german": "– Das stimmt.",
-      "chinese": "– 这倒是。"
+      "chinese": "– 这倒是。",
+      "rhythm": {
+        "stressed": [
+          "stimmt"
+        ],
+        "contour": "↘",
+        "note": "核心动词stimmt重读，指示代词das弱读带过；肯定降调。"
+      }
     },
     {
       "id": "c13",
@@ -153,7 +272,17 @@
           "type": "elision",
           "note": "schaffst 词尾的 -t 在同部位浊塞音 d 前容易脱落，直接衔接 das。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hundertsten",
+          "Mal",
+          "Nina",
+          "schaffst"
+        ],
+        "contour": "↘",
+        "note": "序数词、名词与动词重读，介词与代词轻读；鼓励感叹降调。"
+      }
     },
     {
       "id": "c14",
@@ -161,7 +290,31 @@
       "startTime": 49.0,
       "endTime": 52.92,
       "german": "Du kannst auch … du kannst auch eine Beratung machen. Vielleicht hilft dir das.",
-      "chinese": "你也可以……你也可以去做个咨询，说不定能帮到你。"
+      "chinese": "你也可以……你也可以去做个咨询，说不定能帮到你。",
+      "liaisons": [
+        {
+          "phrase": "Vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Beratung",
+          "machen",
+          "Vielleicht",
+          "hilft"
+        ],
+        "contour": "↘",
+        "note": "名词、动词与副词重读，重复情态词与代词轻读；句末降调。"
+      }
     },
     {
       "id": "c15",
@@ -169,7 +322,14 @@
       "startTime": 53.8,
       "endTime": 55.04,
       "german": "– Okay.",
-      "chinese": "– 好的。"
+      "chinese": "– 好的。",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↘",
+        "note": "应答词重读第二音节-kay，语气平稳略降，表示暂且同意。"
+      }
     },
     {
       "id": "c16",
@@ -185,7 +345,17 @@
           "type": "linking",
           "note": "介词 um 与元音开头的 etwas 连读过渡，弱化喉塞音，语流更连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nur",
+          "Yoga-Kurs",
+          "Stress",
+          "tun"
+        ],
+        "contour": "↘",
+        "note": "条件词nur与核心名词、动词重读，连词介词冠词轻读；降调。"
+      }
     },
     {
       "id": "c17",
@@ -193,7 +363,15 @@
       "startTime": 58.76,
       "endTime": 61.4,
       "german": "– Nur, wenn du mitkommst.",
-      "chinese": "– 除非你陪我一起去。"
+      "chinese": "– 除非你陪我一起去。",
+      "rhythm": {
+        "stressed": [
+          "Nur",
+          "mitkommst"
+        ],
+        "contour": "↘",
+        "note": "Nur与可分动词前缀mit-重读，连词与代词轻读；句末降调。"
+      }
     },
     {
       "id": "c18",
@@ -201,7 +379,17 @@
       "startTime": 63.0,
       "endTime": 66.2,
       "german": "– Lisa, du bist auch nur ein Mensch. Vergiss das nicht, ja?",
-      "chinese": "– 丽莎，你也是个普通人，别忘了这一点，好吗？"
+      "chinese": "– 丽莎，你也是个普通人，别忘了这一点，好吗？",
+      "rhythm": {
+        "stressed": [
+          "Lisa",
+          "Mensch",
+          "Vergiss",
+          "nicht"
+        ],
+        "contour": "↗",
+        "note": "人名、名词与祈使否定重读，系动词与冠词轻读；句末ja上扬。"
+      }
     },
     {
       "id": "c19",
@@ -209,7 +397,14 @@
       "startTime": 66.56,
       "endTime": 67.68,
       "german": "– Ja.",
-      "chinese": "– 嗯，好。"
+      "chinese": "– 嗯，好。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "简短肯定应答，单音节轻柔重读并迅速降调，表达心领神会。"
+      }
     },
     {
       "id": "c20",
@@ -225,7 +420,17 @@
           "type": "linking",
           "note": "动词 ist 与不定代词 einer 跨词连读，t 音搭上 ei- 音节，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mensch",
+          "Bauch",
+          "heute",
+          "untersucht"
+        ],
+        "contour": "↘",
+        "note": "两名词、heute与分词重读，关系代词与助动词轻读；降调。"
+      }
     },
     {
       "id": "c21",
@@ -233,7 +438,14 @@
       "startTime": 74.64,
       "endTime": 76.04,
       "german": "Oh, das …",
-      "chinese": "哎呀，那是……"
+      "chinese": "哎呀，那是……",
+      "rhythm": {
+        "stressed": [
+          "das"
+        ],
+        "contour": "↗",
+        "note": "感叹后代词das突然停顿，省略号处未完语调微扬悬停。"
+      }
     },
     {
       "id": "c22",
@@ -254,8 +466,24 @@
           "spoken": "las-suns [las‿ʊns]",
           "type": "linking",
           "note": "祈使句 Lass 与宾语 uns 连读成一串，跳过喉塞音，口语感十足。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "okay",
+          "reingehen",
+          "schauen",
+          "weiter"
+        ],
+        "contour": "↗",
+        "note": "形容词与核心动词重读，einfach、代词轻读；尾音ja上扬。"
+      }
     },
     {
       "id": "c23",
@@ -263,7 +491,15 @@
       "startTime": 78.96,
       "endTime": 81.24,
       "german": "– Ja. Ich … ich wollte nicht …",
-      "chinese": "– 嗯。我……我其实不是不想……"
+      "chinese": "– 嗯。我……我其实不是不想……",
+      "rhythm": {
+        "stressed": [
+          "wollte",
+          "nicht"
+        ],
+        "contour": "↗",
+        "note": "代词重复轻读，wollte与nicht重读；省略号未完微扬。"
+      }
     }
   ]
 }

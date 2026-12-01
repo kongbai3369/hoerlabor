@@ -25,7 +25,16 @@
           "type": "assimilation",
           "note": "mit 尾音 t 在双唇鼻音 m 前不完全爆破，顺滑过渡到 mir。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wollte",
+          "Kaffee",
+          "trinken"
+        ],
+        "contour": "↘",
+        "note": "连词、人称代词与介词短促轻读，突出核心动宾；句末降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -47,7 +56,16 @@
           "type": "elision",
           "note": "nicht 在辅音 g 前常脱落尾音 -t，读作 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wieso",
+          "nicht",
+          "gemacht"
+        ],
+        "contour": "↘",
+        "note": "助动词与缩略代词du’s轻快连读，疑问词与分词重读；句末降调"
+      }
     },
     {
       "id": "c3",
@@ -69,7 +87,16 @@
           "type": "linking",
           "note": "noch 尾音 [x] 与 auf 连读，听感接近“no-chauf”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bestimmt",
+          "Titelseite",
+          "gebracht"
+        ],
+        "contour": "↘",
+        "note": "虚拟助动词、代词及介词冠词轻读，副词与名词重读；感叹降调"
+      }
     },
     {
       "id": "c4",
@@ -91,7 +118,17 @@
           "type": "elision",
           "note": "jetzt 尾音 -t 在 schon 前常脱落，常读成 jetz schon。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hör",
+          "auf",
+          "schäme",
+          "jetzt"
+        ],
+        "contour": "↘",
+        "note": "反身代词与小品词schon轻读带过，可分动词与时间词重读；降调"
+      }
     },
     {
       "id": "c5",
@@ -99,7 +136,14 @@
       "startTime": 17.32,
       "endTime": 18.68,
       "german": "– Ach Quatsch!",
-      "chinese": "– 少瞎说了！"
+      "chinese": "– 少瞎说了！",
+      "rhythm": {
+        "stressed": [
+          "Quatsch"
+        ],
+        "contour": "↘",
+        "note": "感叹词Ach轻滑带过，核心名词短促重读；感叹句句末干脆降调"
+      }
     },
     {
       "id": "c6",
@@ -107,7 +151,17 @@
       "startTime": 18.76,
       "endTime": 22.08,
       "german": "Aber kein Wunder, dass heutzutage niemand mehr Zeitung liest.",
-      "chinese": "不过也难怪现在没人看报纸了。"
+      "chinese": "不过也难怪现在没人看报纸了。",
+      "rhythm": {
+        "stressed": [
+          "Wunder",
+          "heutzutage",
+          "Zeitung",
+          "liest"
+        ],
+        "contour": "↘",
+        "note": "连词与否定冠词轻读压缩，时间副词与动宾核心词重读；句末降调"
+      }
     },
     {
       "id": "c7",
@@ -122,8 +176,24 @@
           "spoken": "’n [n̩]",
           "type": "contraction",
           "note": "ein 在口语中高频缩略为 ’n，轻读黏附在后词前。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sorge",
+          "Annonce",
+          "Deal",
+          "helfen"
+        ],
+        "contour": "↘",
+        "note": "冠词、缩略词’n及代词助动词轻读，核心名词与动词重读；降调"
+      }
     },
     {
       "id": "c8",
@@ -131,7 +201,17 @@
       "startTime": 26.48,
       "endTime": 28.76,
       "german": "– Ich lese total gerne Zeitung.",
-      "chinese": "– 我就特别喜欢看报纸。"
+      "chinese": "– 我就特别喜欢看报纸。",
+      "rhythm": {
+        "stressed": [
+          "lese",
+          "total",
+          "gerne",
+          "Zeitung"
+        ],
+        "contour": "↘",
+        "note": "主语代词轻读带过，动词、副词与宾语名词重读；句末降调收尾"
+      }
     },
     {
       "id": "c9",
@@ -152,8 +232,23 @@
           "spoken": "nich die [nɪç diː]",
           "type": "elision",
           "note": "nicht 尾音 -t 在辅音 d 前常脱落，弱读为 nich die。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sicher",
+          "nicht",
+          "Einzige"
+        ],
+        "contour": "↘",
+        "note": "连词、代词及系动词轻读压缩，形容词、否定与名词重读；句末降调"
+      }
     },
     {
       "id": "c10",
@@ -169,7 +264,16 @@
           "type": "contraction",
           "note": "liest du 在口语中常融合读作 lieste，t 与 d 合并简化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wann",
+          "liest",
+          "Zeitung"
+        ],
+        "contour": "↘",
+        "note": "人称代词与小品词denn弱读，疑问词、动词与名词重读；句末降调"
+      }
     },
     {
       "id": "c11",
@@ -185,7 +289,16 @@
           "type": "linking",
           "note": "lese 词尾 -e 与 am 顺滑过渡，弱化元音间的喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lese",
+          "liebsten",
+          "morgens"
+        ],
+        "contour": "↘",
+        "note": "主语代词与介词am轻读，核心动词与最高级时间副词重读；降调"
+      }
     },
     {
       "id": "c12",
@@ -207,7 +320,16 @@
           "type": "linking",
           "note": "dann 尾音 [n] 直接连入 eine，听感像“dan-nei-ne”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "trinke",
+          "Tasse",
+          "Kaffee"
+        ],
+        "contour": "↘",
+        "note": "代词、时间词与不定冠词轻读带过，动词与量词名词重读；句末降调"
+      }
     },
     {
       "id": "c13",
@@ -215,7 +337,15 @@
       "startTime": 40.6,
       "endTime": 42.64,
       "german": "Oder abends vor dem Schlafengehen.",
-      "chinese": "或者晚上临睡前看。"
+      "chinese": "或者晚上临睡前看。",
+      "rhythm": {
+        "stressed": [
+          "abends",
+          "Schlafengehen"
+        ],
+        "contour": "↘",
+        "note": "连词与介词冠词短促轻读，时间副词与动名词重读；句末平稳降调"
+      }
     },
     {
       "id": "c14",
@@ -231,7 +361,17 @@
           "type": "linking",
           "note": "alles 尾音 [s] 与缩合介词 im 连读，听感类似“al-le-sim”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "liest",
+          "heutzutage",
+          "Handy",
+          "nach"
+        ],
+        "contour": "↘",
+        "note": "泛指代词与小品词doch轻读，可分前缀nach与实词重读；降调"
+      }
     },
     {
       "id": "c15",
@@ -253,7 +393,17 @@
           "type": "linking",
           "note": "und 尾音与 einfach 连读，听感接近“un-dein-fach”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zeitungen",
+          "unpraktisch",
+          "nicht",
+          "modern"
+        ],
+        "contour": "↘",
+        "note": "系动词与连词副词einfach轻读，主语与表语形容词重读；降调"
+      }
     },
     {
       "id": "c16",
@@ -275,7 +425,16 @@
           "type": "linking",
           "note": "noch 尾音 [x] 连入 extrem，语流顺畅不断裂。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Journalismus",
+          "extrem",
+          "wichtig"
+        ],
+        "contour": "↘",
+        "note": "系动词与连用副词轻读带过，主语与程度形容词重读；句末降调"
+      }
     },
     {
       "id": "c17",
@@ -297,7 +456,16 @@
           "type": "linking",
           "note": "auch 尾音 [x] 连入 immer，听感类似“au-chim-mer”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zeitungen",
+          "immer",
+          "wichtig"
+        ],
+        "contour": "↘",
+        "note": "连词与将来助动词werden sein轻读，核心实词重读；降调"
+      }
     },
     {
       "id": "c18",
@@ -313,7 +481,17 @@
           "type": "assimilation",
           "note": "词尾 -en 受双唇音 b 同化，口语中常连缀读作 ha-bm̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "meisten",
+          "Zeitungen",
+          "heutzutage",
+          "App"
+        ],
+        "contour": "↘",
+        "note": "冠词与动词haben轻读压缩，核心名词与时间副词重读；句末降调"
+      }
     },
     {
       "id": "c19",
@@ -328,8 +506,23 @@
           "spoken": "nich-t‿al-le [nɪçt‿ˈalə]",
           "type": "linking",
           "note": "nicht 尾音 [t] 与 alle 连读，听感接近“nich-tal-le”。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "meisten",
+          "nicht",
+          "alle"
+        ],
+        "contour": "↗",
+        "note": "冠词与连词轻读，对比限定词与否定词重读；结尾确认问词上扬"
+      }
     },
     {
       "id": "c20",
@@ -345,7 +538,15 @@
           "type": "contraction",
           "note": "meinst du 在口语中常融合为 meinste，省去重复齿音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "meinst"
+        ],
+        "contour": "↘",
+        "note": "人称代词du轻读带过，疑问词与实义动词重读；特殊疑问句降调"
+      }
     },
     {
       "id": "c21",
@@ -353,7 +554,16 @@
       "startTime": 66.84,
       "endTime": 68.72,
       "german": "– Ich begrüße Sie ganz herzlich.",
-      "chinese": "– 您好，谨向您致以最诚挚的问候。"
+      "chinese": "– 您好，谨向您致以最诚挚的问候。",
+      "rhythm": {
+        "stressed": [
+          "begrüße",
+          "ganz",
+          "herzlich"
+        ],
+        "contour": "↘",
+        "note": "人称代词轻读连贯，重音落在问候动词与副词短语；句末降调收尾"
+      }
     },
     {
       "id": "c22",
@@ -369,7 +579,17 @@
           "type": "linking",
           "note": "Name 尾音 -e 顺滑过渡到 ist，减少中间喉塞音切分。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Name",
+          "José",
+          "nennen",
+          "Pepe"
+        ],
+        "contour": "↘",
+        "note": "物主代词、系动词与人称代词轻读，姓名与动词重读；句末降调"
+      }
     },
     {
       "id": "c23",
@@ -391,7 +611,17 @@
           "type": "linking",
           "note": "für 尾音弱化后与 Ihre 连读，连接流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "präsentiere",
+          "digitale",
+          "Lösung",
+          "Zeitung"
+        ],
+        "contour": "↘",
+        "note": "代词、冠词与介词轻读压缩，演讲动词与核心名词重读；句末降调"
+      }
     },
     {
       "id": "c24",
@@ -413,7 +643,16 @@
           "type": "linking",
           "note": "und 尾音与 Internetseiten 连读，减少停顿感。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "entwickeln",
+          "Apps",
+          "Internetseiten"
+        ],
+        "contour": "↗",
+        "note": "代词、介词与关联词轻读，动词与并列名词重读；逗号语调微扬待续"
+      }
     },
     {
       "id": "c25",
@@ -428,8 +667,24 @@
           "spoken": "Ih-ne-n‿auch [ˈiːnən‿aʊ̯x]",
           "type": "linking",
           "note": "Ihnen 尾音 [n] 与 auch 连读，听感如同“Ih-ne-nauch”。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "stellen",
+          "Lösungen",
+          "Leserzahlen",
+          "vor"
+        ],
+        "contour": "↘",
+        "note": "人称代词与介词轻读压缩，名词与可分前缀vor重读；句末降调"
+      }
     },
     {
       "id": "c26",
@@ -437,7 +692,25 @@
       "startTime": 83.04,
       "endTime": 85.4,
       "german": "Die vielen Vorteile liegen natürlich auf der Hand.",
-      "chinese": "这其中的诸多优势自然是不言而喻的。"
+      "chinese": "这其中的诸多优势自然是不言而喻的。",
+      "liaisons": [
+        {
+          "phrase": "natürlich",
+          "spoken": "natü-lich [naˈtyːɐ̯lɪç]",
+          "type": "elision",
+          "note": "快语速中 r 常弱化为轻滑音或与 l 连缀，听感像少了一拍。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "vielen",
+          "Vorteile",
+          "natürlich",
+          "Hand"
+        ],
+        "contour": "↘",
+        "note": "冠词与介词短促轻读，固定搭配中心名词Hand重读；句末降调"
+      }
     },
     {
       "id": "c27",
@@ -453,7 +726,17 @@
           "type": "linking",
           "note": "neuen 尾音 [n] 与 App 连读，听感像“neu-e-nApp”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "App",
+          "Leute",
+          "Zeitung",
+          "lesen"
+        ],
+        "contour": "↘",
+        "note": "介词、冠词、助动词与物主代词弱读，核心名动词重读；降调收尾"
+      }
     },
     {
       "id": "c28",
@@ -469,7 +752,15 @@
           "type": "linking",
           "note": "für 尾音与 Ihre 顺滑连读，语调礼貌连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bedanke",
+          "Aufmerksamkeit"
+        ],
+        "contour": "↘",
+        "note": "主语、反身代词及介词物主词轻读，动词与长名词重读；降调收尾"
+      }
     }
   ]
 }

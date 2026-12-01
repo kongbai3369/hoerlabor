@@ -25,7 +25,16 @@
           "type": "elision",
           "note": "口语快读时 eine 常弱读略去首音节，听感接近轻读的 'ne。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schön",
+          "tolle",
+          "Idee"
+        ],
+        "contour": "↘",
+        "note": "指示代词、系动词与感叹短语虚词轻读，形容词与名词重读降调。"
+      }
     },
     {
       "id": "c2",
@@ -33,7 +42,16 @@
       "startTime": 17.04,
       "endTime": 19.92,
       "german": "– Unglaublich, wie die Stadt sich verändert hat.",
-      "chinese": "– 真不敢相信，这座城市变化这么大。"
+      "chinese": "– 真不敢相信，这座城市变化这么大。",
+      "rhythm": {
+        "stressed": [
+          "Unglaublich",
+          "Stadt",
+          "verändert"
+        ],
+        "contour": "↘",
+        "note": "感叹形容词与从句名词、过去分词重读，冠词、代词与助动词轻读。"
+      }
     },
     {
       "id": "c3",
@@ -48,8 +66,24 @@
           "spoken": "Jah-rn̩ [ˈjaːʁən]",
           "type": "assimilation",
           "note": "词尾 -en 弱化与前面 r 同化衔接，发成轻短鼻音收尾。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "40",
+          "Jahren",
+          "letzte",
+          "hier"
+        ],
+        "contour": "↘",
+        "note": "数字、时间名词与地点副词重读，代词、系动词与介词冠词轻读。"
+      }
     },
     {
       "id": "c4",
@@ -65,7 +99,17 @@
           "type": "linking",
           "note": "kleiner 弱化尾音 -er 与 als 首元音顺滑连读，不断开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zentrum",
+          "damals",
+          "kleiner",
+          "heute"
+        ],
+        "contour": "↘",
+        "note": "主语名词、时间对比词与比较级重读，冠词、系动词与连词轻读。"
+      }
     },
     {
       "id": "c5",
@@ -81,7 +125,17 @@
           "type": "linking",
           "note": "gab 尾音清化为 p 并连读 es，喉塞音弱化，听感如 ga-bes。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gott",
+          "Gab",
+          "neue",
+          "Rathaus"
+        ],
+        "contour": "↗",
+        "note": "感叹后接一般疑问句，动词与新市政厅重读，虚词轻读且句末上扬。"
+      }
     },
     {
       "id": "c6",
@@ -103,7 +157,17 @@
           "type": "elision",
           "note": "nicht 在快语速中尾音 t 常弱读脱落，听感接近 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sicher",
+          "nicht",
+          "Gebäude",
+          "renoviert"
+        ],
+        "contour": "↘",
+        "note": "肯定副词、否定词、名词与过去分词重读，系动词与小品词轻读。"
+      }
     },
     {
       "id": "c7",
@@ -111,7 +175,14 @@
       "startTime": 35.68,
       "endTime": 36.48,
       "german": "– Mhm.",
-      "chinese": "– 嗯。"
+      "chinese": "– 嗯。",
+      "rhythm": {
+        "stressed": [
+          "Mhm"
+        ],
+        "contour": "↘",
+        "note": "鼻音应答词短促发声并略微重读，表示倾听认同，语调平缓降收。"
+      }
     },
     {
       "id": "c8",
@@ -119,7 +190,17 @@
       "startTime": 37.92,
       "endTime": 39.36,
       "german": "– Die Stadt ist viel schöner heute.",
-      "chinese": "– 现在的城市比以前漂亮多了。"
+      "chinese": "– 现在的城市比以前漂亮多了。",
+      "rhythm": {
+        "stressed": [
+          "Stadt",
+          "viel",
+          "schöner",
+          "heute"
+        ],
+        "contour": "↘",
+        "note": "冠词与系动词轻读带过，名词、比较级与时间副词依次重读降调。"
+      }
     },
     {
       "id": "c9",
@@ -147,7 +228,17 @@
           "type": "elision",
           "note": "辅音前 nicht 尾音 t 常弱读脱落，听感为 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hässlichen",
+          "Orten",
+          "Kutschen",
+          "vorbei"
+        ],
+        "contour": "↘",
+        "note": "形容词、名词与句末可分前缀重读，介词、冠词与小品词轻读压缩。"
+      }
     },
     {
       "id": "c10",
@@ -155,7 +246,14 @@
       "startTime": 43.8,
       "endTime": 44.84,
       "german": "– Das stimmt.",
-      "chinese": "– 这倒是真的。"
+      "chinese": "– 这倒是真的。",
+      "rhythm": {
+        "stressed": [
+          "stimmt"
+        ],
+        "contour": "↘",
+        "note": "指示代词轻读带过，核心动词重读，表达肯定认同且降调收尾。"
+      }
     },
     {
       "id": "c11",
@@ -171,7 +269,16 @@
           "type": "linking",
           "note": "Aber 弱化尾音 -er 与 es 首元音跨词连读，听感更紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wirklich",
+          "viel",
+          "verändert"
+        ],
+        "contour": "↘",
+        "note": "连词、代词与助动词轻读压缩，程度副词与过去分词重读降调。"
+      }
     },
     {
       "id": "c12",
@@ -199,7 +306,17 @@
           "type": "linking",
           "note": "als 尾音 s 与 ich 首元音连读，弱化喉塞音，连成一气。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Einkaufsstraße",
+          "letzte",
+          "Mal",
+          "hier"
+        ],
+        "contour": "↘",
+        "note": "长复合名词作话题重读，后半句名词与地点副词重读，虚词轻读。"
+      }
     },
     {
       "id": "c13",
@@ -221,7 +338,16 @@
           "type": "linking",
           "note": "anders 尾音 s 与 aus 首元音平滑连读，听感接近 ander-saus。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sieht",
+          "komplett",
+          "anders"
+        ],
+        "contour": "↘",
+        "note": "停顿后连词代词轻读，程度副词、核心副词与可分前缀重读降调。"
+      }
     },
     {
       "id": "c14",
@@ -237,7 +363,17 @@
           "type": "linking",
           "note": "kleiner 弱化尾音 -er 与 als 首元音自然连读，节奏流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "früher",
+          "viel",
+          "kleiner",
+          "heute"
+        ],
+        "contour": "↘",
+        "note": "代词、系动词与比较连词轻读，时间副词与比较级形成重音对比。"
+      }
     },
     {
       "id": "c15",
@@ -258,8 +394,24 @@
           "spoken": "ge-falln̩ [ɡəˈfaln̩]",
           "type": "assimilation",
           "note": "词尾 -en 弱化同化为边音加鼻音的成音节 ln̩。"
+        },
+        {
+          "phrase": "besser",
+          "spoken": "bessa [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Früher",
+          "Geschäfte",
+          "gleich",
+          "besser"
+        ],
+        "contour": "↘",
+        "note": "时间词、名词、副词与比较级重读，冠词、代词与助动词轻读降调。"
+      }
     },
     {
       "id": "c16",
@@ -267,7 +419,15 @@
       "startTime": 67.32,
       "endTime": 69.24,
       "german": "– Ich weiß, was du meinst.",
-      "chinese": "– 我明白你的意思。"
+      "chinese": "– 我明白你的意思。",
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "meinst"
+        ],
+        "contour": "↘",
+        "note": "两个实义动词构成双峰重读，主从句人称代词与关系词轻读压缩。"
+      }
     },
     {
       "id": "c17",
@@ -289,7 +449,16 @@
           "type": "linking",
           "note": "nach 与 Hause 顺滑连缀，快语速下 h 常轻化带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schön",
+          "langsam",
+          "Hause"
+        ],
+        "contour": "↘",
+        "note": "前句形容词重读感叹，后句情态动词、介词与小品词mal轻读。"
+      }
     },
     {
       "id": "c18",
@@ -304,8 +473,23 @@
           "spoken": "bring [bʁɪŋ]",
           "type": "elision",
           "note": "口语中第一人称动词词尾 -e 常弱读或省略，听感接近 bring。"
+        },
+        {
+          "phrase": "Natürlich",
+          "spoken": "natü-lich [naˈtyːɐ̯lɪç]",
+          "type": "elision",
+          "note": "快语速中 r 常弱化为轻滑音或与 l 连缀，听感像少了一拍。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Natürlich",
+          "bringe",
+          "dann"
+        ],
+        "contour": "↘",
+        "note": "态度副词单独重读，后句主语与宾语代词轻读，动词与副词重读。"
+      }
     },
     {
       "id": "c19",
@@ -313,7 +497,14 @@
       "startTime": 80.8,
       "endTime": 82.08,
       "german": "– Ach was!",
-      "chinese": "– 哎呀，不用啦！"
+      "chinese": "– 哎呀，不用啦！",
+      "rhythm": {
+        "stressed": [
+          "was"
+        ],
+        "contour": "↘",
+        "note": "感叹语助词轻带过渡，核心词was短促重读并快速降调表示婉拒。"
+      }
     },
     {
       "id": "c20",
@@ -321,7 +512,14 @@
       "startTime": 83.08,
       "endTime": 84.68,
       "german": "– Wie du meinst.",
-      "chinese": "– 好吧，听你的。"
+      "chinese": "– 好吧，听你的。",
+      "rhythm": {
+        "stressed": [
+          "meinst"
+        ],
+        "contour": "↘",
+        "note": "疑问词与人称代词轻读带过，句末实义动词重读，随和降调收尾。"
+      }
     },
     {
       "id": "c21",
@@ -336,8 +534,28 @@
           "spoken": "Sehn [zeːn]",
           "type": "elision",
           "note": "日常口语中 sehen 常弱读缩成单音节 sehn，跟读时勿拖长。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sehen",
+          "wieder"
+        ],
+        "contour": "↗",
+        "note": "一般疑问句动词与时间副词重读，两个代词轻读压缩，句末上扬。"
+      }
     },
     {
       "id": "c22",
@@ -353,7 +571,15 @@
           "type": "linking",
           "note": "doch 尾音擦音直接连读 in 首元音，喉塞音弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wohnst",
+          "Frankreich"
+        ],
+        "contour": "↘",
+        "note": "语助词、代词、小品词doch与介词轻读，动词与国名重读降调。"
+      }
     },
     {
       "id": "c23",
@@ -375,7 +601,16 @@
           "type": "linking",
           "note": "Deutschland 尾音清化为 t 后连向 ein，连读成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Deutschland",
+          "Restaurant",
+          "eröffnen"
+        ],
+        "contour": "↘",
+        "note": "国名、名词与句末不定式动词重读，情态动词、介词与冠词轻读。"
+      }
     },
     {
       "id": "c24",
@@ -397,7 +632,16 @@
           "type": "elision",
           "note": "nicht 尾音 t 在 h 前常省略，听感轻快接近 nich-hier。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "warum",
+          "nicht",
+          "hier"
+        ],
+        "contour": "↘",
+        "note": "连词与小品词denn轻读压缩，疑问词、否定词与地点词重读降调。"
+      }
     },
     {
       "id": "c25",
@@ -413,7 +657,16 @@
           "type": "linking",
           "note": "mal 尾音 l 与 um 首元音跨词连读，听感连成 ma-lum。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schau",
+          "nächsten",
+          "Wochen"
+        ],
+        "contour": "↘",
+        "note": "动词、形容词名词及可分前缀重读，代词、冠词与小品词mal轻读。"
+      }
     },
     {
       "id": "c26",
@@ -429,7 +682,14 @@
           "type": "linking",
           "note": "In 尾音 n 直接连读 Ordnung 首元音，弱化元音前喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ordnung"
+        ],
+        "contour": "↘",
+        "note": "介词轻读连带，核心名词首音节重读，表达认同并平稳降调收尾。"
+      }
     },
     {
       "id": "c27",
@@ -437,7 +697,14 @@
       "startTime": 105.0,
       "endTime": 107.2,
       "german": "– Oh, entschuldige!",
-      "chinese": "– 哎呀，不好意思！"
+      "chinese": "– 哎呀，不好意思！",
+      "rhythm": {
+        "stressed": [
+          "entschuldige"
+        ],
+        "contour": "↘",
+        "note": "感叹词轻带起音，致歉动词重音落在中间音节，急促感叹降调。"
+      }
     }
   ]
 }

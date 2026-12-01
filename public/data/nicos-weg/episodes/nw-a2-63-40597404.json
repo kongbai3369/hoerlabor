@@ -19,7 +19,16 @@
           "type": "linking",
           "note": "kennst 尾音 -t 与 ihn 首元音连读，减弱喉塞音顺滑过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kennst",
+          "überhaupt",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "动词与加强否定副词重读，小品词doch与代词轻读，降调。"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +44,16 @@
           "type": "assimilation",
           "note": "seinen 词尾 -en 在口语中常同化为长鼻音 [n̩]，读作 sein’n。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "hasst",
+          "Bruder"
+        ],
+        "contour": "↘",
+        "note": "主语人名、动词与宾语名词重读，物主词seinen轻读，降调。"
+      }
     },
     {
       "id": "c3",
@@ -51,7 +69,16 @@
           "type": "elision",
           "note": "句末 nicht 在口语中词尾 -t 常弱读脱落成 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hasst",
+          "Bruder",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "动词、名词与句末否定词nicht突出重读，反驳前句，降调。"
+      }
     },
     {
       "id": "c4",
@@ -72,8 +99,24 @@
           "spoken": "is Pepe [ɪs ˈpeːpə]",
           "type": "elision",
           "note": "ist 在辅音 p 前词尾 -t 常弱化脱落，连说成 is Pepe。"
+        },
+        {
+          "phrase": "eigentlich",
+          "spoken": "ei(g)n-tlich [ˈaɪ̯ɡn̩tlɪç]",
+          "type": "elision",
+          "note": "多音节词内部在快语速中常弱化中间音节并轻读 -t-，整体紧凑带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kompliziert",
+          "eigentlich",
+          "Pepe",
+          "Ordnung"
+        ],
+        "contour": "↘",
+        "note": "形容词、人名与核心名词重读，连词介词及系动词轻读，降调。"
+      }
     },
     {
       "id": "c5",
@@ -81,7 +124,14 @@
       "startTime": 16.04,
       "endTime": 17.36,
       "german": "– Na klar …",
-      "chinese": "– 得了吧……"
+      "chinese": "– 得了吧……",
+      "rhythm": {
+        "stressed": [
+          "klar"
+        ],
+        "contour": "↘",
+        "note": "核心形容词klar重读，Na轻读，句尾拖长降调表怀疑。"
+      }
     },
     {
       "id": "c6",
@@ -103,7 +153,17 @@
           "type": "linking",
           "note": "das 与 ist 连读且 ist 尾音 -t 在 d 前常弱化，听作 da-sis。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kennt",
+          "aus",
+          "Gelegenheit",
+          "Idee"
+        ],
+        "contour": "↘",
+        "note": "可分动词与两个名词重读，代词冠词介词轻读压缩，降调。"
+      }
     },
     {
       "id": "c7",
@@ -119,7 +179,17 @@
           "type": "elision",
           "note": "nicht 词尾 -t 常脱落成 nich，随后顺滑衔接 überzeugt。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Genau",
+          "Idee",
+          "nicht",
+          "überzeugt"
+        ],
+        "contour": "↘",
+        "note": "副词、名词与否定分词重读，物主词与助动词轻读，降调。"
+      }
     },
     {
       "id": "c8",
@@ -135,7 +205,16 @@
           "type": "elision",
           "note": "brauche 词尾 -e 常弱化脱落，辅音 ch 直接顺滑衔接 eure。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Jungs",
+          "brauche",
+          "Hilfe"
+        ],
+        "contour": "↘",
+        "note": "呼语、动词与名词Hilfe重读，代词与物主词轻读，降调。"
+      }
     },
     {
       "id": "c9",
@@ -151,7 +230,16 @@
           "type": "elision",
           "note": "ist 在 denn 前词尾 -t 常同化脱落，口语常读作 is denn。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Inge",
+          "was",
+          "los"
+        ],
+        "contour": "↘",
+        "note": "呼语、疑问词与核心词los重读，小品词denn轻读，降调。"
+      }
     },
     {
       "id": "c10",
@@ -167,7 +255,15 @@
           "type": "linking",
           "note": "habe 词尾 -e 脱落，辅音 b 与 ein 连读成 ha-bein。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "großes",
+          "Problem"
+        ],
+        "contour": "↘",
+        "note": "形容词与名词Problem重读，叹词、代词与冠词轻读，降调。"
+      }
     },
     {
       "id": "c11",
@@ -189,7 +285,16 @@
           "type": "elision",
           "note": "erst 尾音 -t 在 mal 前常省略，连说成 ers-mal。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "jetzt",
+          "setz",
+          "hin"
+        ],
+        "contour": "↘",
+        "note": "时间副词与祈使动词及前缀重读，小品词mal与代词轻读，降调。"
+      }
     },
     {
       "id": "c12",
@@ -197,7 +302,15 @@
       "startTime": 33.92,
       "endTime": 36.44,
       "german": "– Ach. Ich bin mit Jacques verabredet.",
-      "chinese": "– 哎，我和雅克约好了。"
+      "chinese": "– 哎，我和雅克约好了。",
+      "rhythm": {
+        "stressed": [
+          "Jacques",
+          "verabredet"
+        ],
+        "contour": "↘",
+        "note": "人名与过去分词重读，系动词、介词及感叹词轻读，降调。"
+      }
     },
     {
       "id": "c13",
@@ -205,7 +318,14 @@
       "startTime": 36.48,
       "endTime": 37.2,
       "german": "– Oh …",
-      "chinese": "– 哦……"
+      "chinese": "– 哦……",
+      "rhythm": {
+        "stressed": [
+          "Oh"
+        ],
+        "contour": "↘",
+        "note": "单音节感叹词拖长，语调缓慢下沉表示惊讶与同情。"
+      }
     },
     {
       "id": "c14",
@@ -233,7 +353,17 @@
           "type": "assimilation",
           "note": "固定短语快说时 h 音常弱化，连缀听感接近 na-chause。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "lustig",
+          "Hause",
+          "eingeladen"
+        ],
+        "contour": "↘",
+        "note": "否定形容词与地点动词重读，助动词、代词与介词轻读，降调。"
+      }
     },
     {
       "id": "c15",
@@ -241,7 +371,14 @@
       "startTime": 42.6,
       "endTime": 43.24,
       "german": "– Ja und?",
-      "chinese": "– 然后呢？"
+      "chinese": "– 然后呢？",
+      "rhythm": {
+        "stressed": [
+          "und"
+        ],
+        "contour": "↗",
+        "note": "短促反问，重心落在und上并快速上扬催促下文。"
+      }
     },
     {
       "id": "c16",
@@ -257,7 +394,15 @@
           "type": "elision",
           "note": "口语中 habe 词尾 -e 常弱化脱落为 hab，轻快带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gesagt",
+          "koche"
+        ],
+        "contour": "↘",
+        "note": "两个实义动词重读，主语代词与助动词轻读压缩，句末降调。"
+      }
     },
     {
       "id": "c17",
@@ -265,7 +410,14 @@
       "startTime": 45.92,
       "endTime": 47.04,
       "german": "– Oh …",
-      "chinese": "– 哦……"
+      "chinese": "– 哦……",
+      "rhythm": {
+        "stressed": [
+          "Oh"
+        ],
+        "contour": "↘",
+        "note": "单音节感叹词拉长下沉，传递出理解状况后的担忧。"
+      }
     },
     {
       "id": "c18",
@@ -287,7 +439,17 @@
           "type": "linking",
           "note": "schlecht 尾音 -t 与 ich 首元音连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "nicht",
+          "schlecht",
+          "koche"
+        ],
+        "contour": "↘",
+        "note": "主句动词否定与从句副词动词重读，连接词与代词轻读，降调。"
+      }
     },
     {
       "id": "c19",
@@ -303,7 +465,14 @@
           "type": "elision",
           "note": "ist 词尾 -t 在 r 前常轻化脱落，与 er 顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Restaurantbesitzer"
+        ],
+        "contour": "↘",
+        "note": "长复合名词为主重音核心，主语代词与系动词轻读，降调。"
+      }
     },
     {
       "id": "c20",
@@ -325,7 +494,17 @@
           "type": "contraction",
           "note": "nach dem 在快语速中常弱读缩略，接近 nach’m。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sicher",
+          "Essen",
+          "nie",
+          "wiedersehen"
+        ],
+        "contour": "↘",
+        "note": "副词、名词与否定动词重读，情态动词与介词冠词轻读，降调。"
+      }
     },
     {
       "id": "c21",
@@ -341,7 +520,16 @@
           "type": "linking",
           "note": "ist 尾音 t 与弱读代词 er 连读，听感如 is-ter。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Inge",
+          "blöd",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "呼语、形容词与句末否定词重读，系动词与代词轻读，降调。"
+      }
     },
     {
       "id": "c22",
@@ -363,7 +551,17 @@
           "type": "assimilation",
           "note": "warm 尾音 m 与 machen 首音 m 合并拉长，中间不断开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Essen",
+          "warm",
+          "bereiten",
+          "vor"
+        ],
+        "contour": "↘",
+        "note": "名词、动词短语与可分前缀重读，情态动词与代词轻读，降调。"
+      }
     },
     {
       "id": "c23",
@@ -379,7 +577,16 @@
           "type": "elision",
           "note": "und 词尾 -d 在辅音 k 前常弱化脱落为 un，轻读带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Roulade",
+          "Rotkraut",
+          "Klößen"
+        ],
+        "contour": "↗",
+        "note": "三个菜名依次重读，介词连词轻读，确认提问句末上扬。"
+      }
     },
     {
       "id": "c24",
@@ -387,7 +594,15 @@
       "startTime": 69.8,
       "endTime": 72.04,
       "german": "– Ihr seid zwei Schätze!",
-      "chinese": "– 你们俩真是太棒了！"
+      "chinese": "– 你们俩真是太棒了！",
+      "rhythm": {
+        "stressed": [
+          "zwei",
+          "Schätze"
+        ],
+        "contour": "↘",
+        "note": "数词与名词Schätze重读，主语代词与系动词轻读，降调。"
+      }
     }
   ]
 }

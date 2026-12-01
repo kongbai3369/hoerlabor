@@ -11,7 +11,15 @@
       "startTime": 7.2,
       "endTime": 8.36,
       "german": "– „Die Tote Oma“?",
-      "chinese": "– “死奶奶”？"
+      "chinese": "– “死奶奶”？",
+      "rhythm": {
+        "stressed": [
+          "Tote",
+          "Oma"
+        ],
+        "contour": "↗",
+        "note": "定冠词Die轻读带过，引述词组两词依次重读；回声疑问语调上扬"
+      }
     },
     {
       "id": "c2",
@@ -26,8 +34,23 @@
           "spoken": "hat-tn̩ [ˈhatn̩]",
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音，t 后直接鼻爆破收音。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gericht",
+          "Tiegelwurst",
+          "genannt"
+        ],
+        "contour": "↘",
+        "note": "应答词、冠词、助动词与代词轻读压缩，菜名与分词重读；句末降调"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +66,14 @@
           "type": "linking",
           "note": "das 尾音 s 与 ist 首元音连读，ist 尾音 t 口语常弱读脱落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "umgangssprachlich"
+        ],
+        "contour": "↘",
+        "note": "指示代词与系动词轻读带过，长形容词重音在首音节；句末降调收尾"
+      }
     },
     {
       "id": "c4",
@@ -71,7 +101,17 @@
           "type": "elision",
           "note": "否定词 nicht 词尾 t 在自然口语中极易弱读脱落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "wörtlich",
+          "nicht",
+          "Deutschland"
+        ],
+        "contour": "↘",
+        "note": "代词、助动词、连词与介词轻读，字面词、否定与国名重读；降调"
+      }
     },
     {
       "id": "c5",
@@ -79,7 +119,24 @@
       "startTime": 19.76,
       "endTime": 21.2,
       "german": "– Es tut mir leid, ich war ängstlich.",
-      "chinese": "– 对不起，我当时太担心害怕了。"
+      "chinese": "– 对不起，我当时太担心害怕了。",
+      "liaisons": [
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "tut",
+          "leid",
+          "ängstlich"
+        ],
+        "contour": "↘",
+        "note": "人称代词与过去系动词轻读压缩，道歉短语与形容词重读；句末降调"
+      }
     },
     {
       "id": "c6",
@@ -87,7 +144,17 @@
       "startTime": 21.24,
       "endTime": 24.6,
       "german": "Ich dachte, Oma Inge wäre wirklich etwas passiert.",
-      "chinese": "我以为英格奶奶真的出什么事了。"
+      "chinese": "我以为英格奶奶真的出什么事了。",
+      "rhythm": {
+        "stressed": [
+          "dachte",
+          "Inge",
+          "wirklich",
+          "passiert"
+        ],
+        "contour": "↘",
+        "note": "代词、虚拟助动词与不定代词etwas轻读，实义词重读；句末降调"
+      }
     },
     {
       "id": "c7",
@@ -95,7 +162,15 @@
       "startTime": 24.64,
       "endTime": 27.4,
       "german": "– Du bist herrlich, Nico!",
-      "chinese": "– 你可真棒，尼科！"
+      "chinese": "– 你可真棒，尼科！",
+      "rhythm": {
+        "stressed": [
+          "herrlich",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "主语代词与系动词轻读连贯，赞美形容词与人名清晰重读；感叹降调"
+      }
     },
     {
       "id": "c8",
@@ -117,7 +192,17 @@
           "type": "linking",
           "note": "ist 尾音 t 与 uns 首元音连读，弱化喉塞音使语气更连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "alles",
+          "wirklich",
+          "sehr",
+          "peinlich"
+        ],
+        "contour": "↘",
+        "note": "应答词、代词与系动词轻读压缩，程度副词与形容词重读；句末降调"
+      }
     },
     {
       "id": "c9",
@@ -133,7 +218,16 @@
           "type": "assimilation",
           "note": "词尾 -en 在鼻音 m 后直接同化为成音节鼻音，轻收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bedauern",
+          "sehr",
+          "kommen"
+        ],
+        "contour": "↘",
+        "note": "人称代词、连词与句末情态动词弱读，道歉与来访动词重读；降调"
+      }
     },
     {
       "id": "c10",
@@ -141,7 +235,16 @@
       "startTime": 32.4,
       "endTime": 34.04,
       "german": "– Aber das war keine böse Absicht!",
-      "chinese": "– 不过这可不是出于恶意呀！"
+      "chinese": "– 不过这可不是出于恶意呀！",
+      "rhythm": {
+        "stressed": [
+          "keine",
+          "böse",
+          "Absicht"
+        ],
+        "contour": "↘",
+        "note": "连词、指示代词与系动词轻读带过，否定与动宾名词组重读；降调"
+      }
     },
     {
       "id": "c11",
@@ -157,7 +260,16 @@
           "type": "assimilation",
           "note": "连续两个动词不定式词尾 -en 均弱化为轻短鼻音收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "jedem",
+          "passieren"
+        ],
+        "contour": "↘",
+        "note": "虚拟助动词与情态动词轻读，否定词、不定代词与动词重读；降调"
+      }
     },
     {
       "id": "c12",
@@ -165,7 +277,14 @@
       "startTime": 35.52,
       "endTime": 35.92,
       "german": "– Ja",
-      "chinese": "– 是啊。"
+      "chinese": "– 是啊。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单音节肯定应答词干脆重读，不拖长音；表示赞同收尾时语调下降"
+      }
     },
     {
       "id": "c13",
@@ -181,7 +300,17 @@
           "type": "elision",
           "note": "否定词 nicht 尾音 t 在辅音 k 前常弱化省略，避免连续爆破。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "jedem",
+          "Sprache",
+          "nicht",
+          "kennt"
+        ],
+        "contour": "↘",
+        "note": "过渡词、关系代词与冠词轻读压缩，限定词与否定动宾重读；降调"
+      }
     },
     {
       "id": "c14",
@@ -196,8 +325,29 @@
           "spoken": "soll-tn̩ [ˈzɔltn̩]",
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音，与 t 连成鼻爆破音。"
+        },
+        {
+          "phrase": "Eigentlich",
+          "spoken": "ei(g)n-tlich [ˈaɪ̯ɡn̩tlɪç]",
+          "type": "elision",
+          "note": "多音节词内部在快语速中常弱化中间音节并轻读 -t-，整体紧凑带过。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Eigentlich",
+          "Nico",
+          "dankbar"
+        ],
+        "contour": "↘",
+        "note": "情态动词、代词与句末系动词弱读，副词、人名与形容词重读；降调"
+      }
     },
     {
       "id": "c15",
@@ -205,7 +355,15 @@
       "startTime": 40.88,
       "endTime": 42.44,
       "german": "Er hat Zivilcourage bewiesen!",
-      "chinese": "他展现出了见义勇为的公民勇气！"
+      "chinese": "他展现出了见义勇为的公民勇气！",
+      "rhythm": {
+        "stressed": [
+          "Zivilcourage",
+          "bewiesen"
+        ],
+        "contour": "↘",
+        "note": "主语代词与助动词轻读带过，复合名词与句末分词重读；感叹降调"
+      }
     },
     {
       "id": "c16",
@@ -213,7 +371,15 @@
       "startTime": 42.48,
       "endTime": 44.08,
       "german": "Er hatte sich Sorgen gemacht.",
-      "chinese": "他当时是真的非常担心。"
+      "chinese": "他当时是真的非常担心。",
+      "rhythm": {
+        "stressed": [
+          "Sorgen",
+          "gemacht"
+        ],
+        "contour": "↘",
+        "note": "代词、助动词与反身代词轻读压缩，核心名词与分词重读；句末降调"
+      }
     },
     {
       "id": "c17",
@@ -234,8 +400,24 @@
           "spoken": "gar nich [ɡaːɐ̯ nɪç]",
           "type": "elision",
           "note": "nicht 词尾 t 在句子收尾或快语速中常弱读脱落。"
+        },
+        {
+          "phrase": "Eigentlich",
+          "spoken": "ei(g)n-tlich [ˈaɪ̯ɡn̩tlɪç]",
+          "type": "elision",
+          "note": "多音节词内部在快语速中常弱化中间音节并轻读 -t-，整体紧凑带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Genau",
+          "Eigentlich",
+          "nicht",
+          "peinlich"
+        ],
+        "contour": "↗",
+        "note": "系动词、代词与gar轻读，肯定词、否定与形容词重读；微扬待续"
+      }
     },
     {
       "id": "c18",
@@ -251,7 +433,15 @@
           "type": "linking",
           "note": "jemand 尾音 d/t 与弱读代词 es 顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gut",
+          "meint"
+        ],
+        "contour": "↘",
+        "note": "连词与代词jemand、es轻读带过，副词与核心动词重读；感叹降调"
+      }
     },
     {
       "id": "c19",
@@ -272,8 +462,24 @@
           "spoken": "ma-lan-schau-n̩ [maːl‿ˈanʃaʊ̯ən]",
           "type": "linking",
           "note": "mal 尾音 l 与 anschauen 首元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hals",
+          "anschauen",
+          "junge",
+          "Frau"
+        ],
+        "contour": "↗",
+        "note": "小品词denn、mal与代词轻读，核心动宾与呼语重读；微扬待续"
+      }
     },
     {
       "id": "c20",
@@ -288,8 +494,22 @@
           "spoken": "scho-nein-mal [ʃoːn‿ˈaɪ̯nmaːl]",
           "type": "linking",
           "note": "schon 与 einmal 连读，日常口语中 einmal 也常缩略成 mal。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "einmal",
+          "hier"
+        ],
+        "contour": "↗",
+        "note": "连词、代词与schon、sind轻读，核心副词重读；一般疑问上扬"
+      }
     },
     {
       "id": "c21",
@@ -305,7 +525,17 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音，带出轻松随和的口语感。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Junge",
+          "Frau",
+          "ganz",
+          "verlegen"
+        ],
+        "contour": "↘",
+        "note": "呼语清晰重读，后句代词与动词轻读，程度副词与形容词重读；降调"
+      }
     },
     {
       "id": "c22",
@@ -321,7 +551,15 @@
           "type": "contraction",
           "note": "geht es 缩略为 geht’s，清辅音 ts 干脆收束。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "geht’s",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "句首人称代词Mir轻读带过，动词缩略与形容词gut重读；感叹降调"
+      }
     },
     {
       "id": "c23",
@@ -337,7 +575,15 @@
           "type": "assimilation",
           "note": "连续两个词尾 -en 均弱化为鼻音收尾，在快语速中轻巧连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schönen",
+          "Tag"
+        ],
+        "contour": "↘",
+        "note": "副词dann、冠词与句末noch轻读带过，祝愿核心词组重读；降调"
+      }
     },
     {
       "id": "c24",
@@ -353,7 +599,16 @@
           "type": "linking",
           "note": "Ihnen 尾音 n 与 auch 连读，弱化首元音前的喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "danke",
+          "auch",
+          "Dankeschön"
+        ],
+        "contour": "↘",
+        "note": "感叹词Ach与代词轻读，道谢词与回礼副词auch重读；句末降调"
+      }
     },
     {
       "id": "c25",
@@ -369,7 +624,17 @@
           "type": "assimilation",
           "note": "词尾 -en 同化为延长鼻音，口语寒暄中常轻快带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schönen",
+          "Tag",
+          "Danke",
+          "Wiedersehen"
+        ],
+        "contour": "↘",
+        "note": "句末小词noch轻读带过，祝福语、道谢与告别词清晰重读；降调收尾"
+      }
     },
     {
       "id": "c26",
@@ -385,7 +650,15 @@
           "type": "elision",
           "note": "口语第一人称省略词尾 -e，mache 简说为 mach，干脆利落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wiedersehen",
+          "mach"
+        ],
+        "contour": "↘",
+        "note": "人称代词与语气词schon轻读带过，告别词与动词重读；句末降调"
+      }
     },
     {
       "id": "c27",
@@ -393,7 +666,14 @@
       "startTime": 64.84,
       "endTime": 65.8,
       "german": "– Wiedersehen!",
-      "chinese": "– 再见！"
+      "chinese": "– 再见！",
+      "rhythm": {
+        "stressed": [
+          "Wiedersehen"
+        ],
+        "contour": "↘",
+        "note": "复合告别词核心重音落在首音节Wie，其余音节渐弱；感叹降调收尾"
+      }
     },
     {
       "id": "c28",
@@ -401,7 +681,14 @@
       "startTime": 65.84,
       "endTime": 67.24,
       "german": "– Wiedersehen!",
-      "chinese": "– 再见！"
+      "chinese": "– 再见！",
+      "rhythm": {
+        "stressed": [
+          "Wiedersehen"
+        ],
+        "contour": "↘",
+        "note": "礼貌回应告别词，首音节Wie重读，其余音节渐轻下沉；句末降调"
+      }
     }
   ]
 }
