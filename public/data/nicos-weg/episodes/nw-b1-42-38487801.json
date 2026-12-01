@@ -11,7 +11,7 @@
       "startTime": 9.08,
       "endTime": 10.16,
       "german": "– Hallo!",
-      "chinese": "- 你好！"
+      "chinese": "– 嗨，你好！"
     },
     {
       "id": "c2",
@@ -19,7 +19,7 @@
       "startTime": 10.2,
       "endTime": 12.04,
       "german": "– Inge!",
-      "chinese": "——英格！"
+      "chinese": "– 英格！"
     },
     {
       "id": "c3",
@@ -27,7 +27,21 @@
       "startTime": 12.52,
       "endTime": 15.72,
       "german": "– Ich hätte gerne das Mittagsmenü und ich möchte nicht nur Bohnen,",
-      "chinese": "– 我想要午餐菜单，而且我不只是想要豆子，"
+      "chinese": "– 我想点午间套餐，而且不光要豆角，",
+      "liaisons": [
+        {
+          "phrase": "und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "连词 und 尾音直接连读 ich，弱化喉塞音，念成顺滑的 un-dich。"
+        },
+        {
+          "phrase": "nicht nur",
+          "spoken": "nich nur [nɪç nuːɐ̯]",
+          "type": "elision",
+          "note": "辅音 n 前 nicht 词尾 t 常脱落弱读为 nich，顺滑接上 nur。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +49,15 @@
       "startTime": 15.76,
       "endTime": 17.36,
       "german": "sondern auch Karotten.",
-      "chinese": "还有胡萝卜。"
+      "chinese": "还要胡萝卜。",
+      "liaisons": [
+        {
+          "phrase": "sondern auch",
+          "spoken": "son-der-nauch [ˈzɔndɐn‿aʊ̯x]",
+          "type": "linking",
+          "note": "sondern 词尾 n 与 auch 首元音连读，中间不加生硬停顿。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +65,7 @@
       "startTime": 17.4,
       "endTime": 19.56,
       "german": "– Inge, schön, dich zu sehen!",
-      "chinese": "– 英格，很高兴见到你！"
+      "chinese": "– 英格，真高兴见到你！"
     },
     {
       "id": "c6",
@@ -51,7 +73,7 @@
       "startTime": 20.0,
       "endTime": 21.96,
       "german": "– Du wirkst mindestens",
-      "chinese": "– 至少你工作了"
+      "chinese": "– 你看起来至少"
     },
     {
       "id": "c7",
@@ -59,7 +81,7 @@
       "startTime": 22.32,
       "endTime": 24.36,
       "german": "zehn Jahre jünger.",
-      "chinese": "年轻十岁。"
+      "chinese": "年轻了十岁。"
     },
     {
       "id": "c8",
@@ -67,7 +89,15 @@
       "startTime": 24.48,
       "endTime": 27.12,
       "german": "– Der Urlaub war offenbar sehr entspannend.",
-      "chinese": "——这个假期显然是非常放松的。"
+      "chinese": "– 看来这次度假真是非常惬意啊。",
+      "liaisons": [
+        {
+          "phrase": "war offenbar",
+          "spoken": "wa-rof-fen-bar [vaːɐ̯‿ˈɔfn̩baːɐ̯]",
+          "type": "linking",
+          "note": "war 尾音弱化 r 连向 offenbar 首元音，使句中语流更连贯。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +105,15 @@
       "startTime": 27.2,
       "endTime": 29.08,
       "german": "– Macht euch nur lustig!",
-      "chinese": "– 只是玩得开心！"
+      "chinese": "– 你们就尽管打趣我吧！",
+      "liaisons": [
+        {
+          "phrase": "Macht euch",
+          "spoken": "mach-teuch [maxt‿ɔɪ̯ç]",
+          "type": "linking",
+          "note": "词尾 t 直接连读后面的代词 euch，消除元音前的喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +121,7 @@
       "startTime": 29.16,
       "endTime": 31.28,
       "german": "Ich erfreue mich bester Gesundheit.",
-      "chinese": "我身体健康。"
+      "chinese": "我身子骨硬朗着呢。"
     },
     {
       "id": "c11",
@@ -91,7 +129,15 @@
       "startTime": 31.32,
       "endTime": 34.16,
       "german": "Es sei denn, Alter ist eine Krankheit.",
-      "chinese": "除非老年是一种疾病。"
+      "chinese": "除非变老也算一种病。",
+      "liaisons": [
+        {
+          "phrase": "ist eine",
+          "spoken": "is-tei-ne [ɪst‿aɪ̯nə]",
+          "type": "linking",
+          "note": "ist 词尾 t 与 eine 首元音连读，保持句中流畅轻快的节奏。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +145,15 @@
       "startTime": 34.2,
       "endTime": 35.92,
       "german": "– Heißt das etwa, der Urlaub war anstrengend?",
-      "chinese": "– 这是否意味着假期压力很大？"
+      "chinese": "– 这么说，这趟度假还挺折腾的？",
+      "liaisons": [
+        {
+          "phrase": "Heißt das",
+          "spoken": "heiß-das [haɪ̯s‿das]",
+          "type": "elision",
+          "note": "heißt 词尾 t 在浊辅音 d 前常被同化吞掉，避免生硬的双重爆破。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +161,7 @@
       "startTime": 36.0,
       "endTime": 38.68,
       "german": "– Ach, der Urlaub war toll.",
-      "chinese": "– 哦，假期真棒。"
+      "chinese": "– 哎呀，度假本身倒是很棒。"
     },
     {
       "id": "c14",
@@ -115,7 +169,7 @@
       "startTime": 39.04,
       "endTime": 41.0,
       "german": "Das Problem war das Wetter.",
-      "chinese": "问题是天气。"
+      "chinese": "问题出在天气上。"
     },
     {
       "id": "c15",
@@ -123,7 +177,7 @@
       "startTime": 41.04,
       "endTime": 43.92,
       "german": "Je größer die Temperaturschwankungen sind,",
-      "chinese": "温度波动越大，"
+      "chinese": "温差波动越大，"
     },
     {
       "id": "c16",
@@ -131,7 +185,15 @@
       "startTime": 43.96,
       "endTime": 46.92,
       "german": "desto stärker spüre ich meine Knochen.",
-      "chinese": "我感觉自己的骨头越强壮。"
+      "chinese": "我这骨头就越觉得酸痛。",
+      "liaisons": [
+        {
+          "phrase": "spüre ich",
+          "spoken": "spü-rich [ˈʃpyːʁ‿ɪç]",
+          "type": "elision",
+          "note": "动词词尾 -e 在快速口语中常弱化脱落，r 直接连读 ich。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +201,21 @@
       "startTime": 47.4,
       "endTime": 49.72,
       "german": "– Ich mach dir erst mal einen Tee, dann werden die Beschwerden gleich besser.",
-      "chinese": "– 我先给你泡点茶，这样症状就会立刻好起来。"
+      "chinese": "– 我先给你泡杯茶，喝完很快就不难受了。",
+      "liaisons": [
+        {
+          "phrase": "Ich mach dir",
+          "spoken": "ich mach dir [ɪç max diːɐ̯]",
+          "type": "elision",
+          "note": "第一人称动词词尾 -e 脱落作 mach，口语中干净利落带出 dir。"
+        },
+        {
+          "phrase": "mal einen",
+          "spoken": "ma-lei-nen [maːl‿aɪ̯nən]",
+          "type": "linking",
+          "note": "mal 词尾 l 直接滑向 einen 首元音，口语快读常弱化为 ma ’nen。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +223,15 @@
       "startTime": 49.76,
       "endTime": 51.76,
       "german": "– Ach, das ist lieb, danke!",
-      "chinese": "– 噢，太好了，谢谢！"
+      "chinese": "– 哎呀，你真贴心，谢谢！",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sis [das‿ɪs]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 连读，且口语中 ist 词尾 t 常弱读脱落。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +239,15 @@
       "startTime": 51.8,
       "endTime": 53.12,
       "german": "– Inge, wo wart ihr noch gleich?",
-      "chinese": "– 英格，你在哪里？"
+      "chinese": "– 英格，你们之前是去哪儿来着？",
+      "liaisons": [
+        {
+          "phrase": "wart ihr",
+          "spoken": "war-tihr [vaːɐ̯t‿iːɐ̯]",
+          "type": "linking",
+          "note": "动词变位词尾 t 直接连读代词 ihr，跳过喉塞音顺滑过渡。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +255,15 @@
       "startTime": 53.16,
       "endTime": 53.84,
       "german": "– In Ägypten.",
-      "chinese": "– 在埃及。"
+      "chinese": "– 去的埃及。",
+      "liaisons": [
+        {
+          "phrase": "In Ägypten",
+          "spoken": "i-nÄ-gyp-tn̩ [ɪn‿ɛˈɡʏptn̩]",
+          "type": "linking",
+          "note": "介词 in 尾音 n 直接连读专有名词首元音，同时词尾 -en 弱化。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +271,15 @@
       "startTime": 53.88,
       "endTime": 54.84,
       "german": "– In Ägypten!",
-      "chinese": "– 在埃及！"
+      "chinese": "– 去的埃及啊！",
+      "liaisons": [
+        {
+          "phrase": "In Ägypten",
+          "spoken": "i-nÄ-gyp-tn̩ [ɪn‿ɛˈɡʏptn̩]",
+          "type": "linking",
+          "note": "in 尾音 n 与 Ägypten 首元音连读，感叹句中衔接自然不停顿。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +287,7 @@
       "startTime": 54.88,
       "endTime": 55.84,
       "german": "– Schön!",
-      "chinese": "- 好的！"
+      "chinese": "– 真棒啊！"
     },
     {
       "id": "c23",
@@ -187,7 +295,7 @@
       "startTime": 57.08,
       "endTime": 57.6,
       "german": "– Ach!",
-      "chinese": "- 哦！"
+      "chinese": "– 哎呀！"
     },
     {
       "id": "c24",
@@ -195,7 +303,21 @@
       "startTime": 57.64,
       "endTime": 61.24,
       "german": "– Ich hoffe, ihr wart nicht nur im Hotel, sondern auch im Landesinneren?",
-      "chinese": "– 我希望你不仅在酒店，还在内陆？"
+      "chinese": "– 希望你们不止待在酒店里，也去内陆逛了逛吧？",
+      "liaisons": [
+        {
+          "phrase": "nicht nur",
+          "spoken": "nich nur [nɪç nuːɐ̯]",
+          "type": "elision",
+          "note": "辅音 n 前 nicht 尾音 t 常脱落弱读为 nich，直接接 nur。"
+        },
+        {
+          "phrase": "sondern auch",
+          "spoken": "son-der-nauch [ˈzɔndɐn‿aʊ̯x]",
+          "type": "linking",
+          "note": "sondern 词尾 n 与 auch 首元音连读，保持整句流畅衔接。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +325,15 @@
       "startTime": 61.72,
       "endTime": 64.36,
       "german": "– Unser Hotel war im Landesinneren.",
-      "chinese": "– 我们的酒店位于内陆。"
+      "chinese": "– 我们的酒店就在内陆呢。",
+      "liaisons": [
+        {
+          "phrase": "war im",
+          "spoken": "wa-rim [vaːɐ̯‿ɪm]",
+          "type": "linking",
+          "note": "war 尾音 r 与介词 im 首元音连读，自然滑入不切音。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +341,7 @@
       "startTime": 64.4,
       "endTime": 64.92,
       "german": "– Inge!",
-      "chinese": "——英格！"
+      "chinese": "– 英格！"
     },
     {
       "id": "c27",
@@ -219,7 +349,21 @@
       "startTime": 64.96,
       "endTime": 68.6,
       "german": "– Aber natürlich haben wir uns auch die Sehenswürdigkeiten angeschaut:",
-      "chinese": "– 当然我们也看了景点："
+      "chinese": "– 不过我们当然也去看了各种名胜古迹：",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 吞音同化为双唇鼻音 m̩，口语快读常缩成 ham。"
+        },
+        {
+          "phrase": "wir uns",
+          "spoken": "wie-runs [viːɐ̯‿ʊns]",
+          "type": "linking",
+          "note": "词尾弱化 r 与 uns 首元音连读，避免中间出现生硬停顿。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -235,7 +379,7 @@
       "startTime": 73.44,
       "endTime": 74.44,
       "german": "– Toll!",
-      "chinese": "- 伟大的！"
+      "chinese": "– 太棒了！"
     },
     {
       "id": "c30",
@@ -243,7 +387,7 @@
       "startTime": 74.48,
       "endTime": 77.68,
       "german": "– Ja. Aber diese vielen Touristen!",
-      "chinese": "- 是的。但是所有这些游客！"
+      "chinese": "– 是啊，就是游客实在太多了！"
     },
     {
       "id": "c31",
@@ -251,7 +395,7 @@
       "startTime": 77.76,
       "endTime": 79.2,
       "german": "Das war furchtbar!",
-      "chinese": "太可怕了！"
+      "chinese": "简直太糟了！"
     },
     {
       "id": "c32",
@@ -259,7 +403,15 @@
       "startTime": 79.32,
       "endTime": 82.64,
       "german": "Die alten Pharaonen würden sich im Grabe umdrehen.",
-      "chinese": "古代法老们会在坟墓里翻身。"
+      "chinese": "古代法老们见了怕是都要在坟墓里气得翻身了。",
+      "liaisons": [
+        {
+          "phrase": "sich im",
+          "spoken": "si-chim [zɪç‿ɪm]",
+          "type": "linking",
+          "note": "sich 尾音 [ç] 顺滑连读介词 im，跟读时不要刻意断开。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +419,15 @@
       "startTime": 82.88,
       "endTime": 84.6,
       "german": "– Habt ihr etwa keinen Selfie-Stick gekauft?",
-      "chinese": "– 你没买自拍杆吗？"
+      "chinese": "– 你们该不会没买自拍杆吧？",
+      "liaisons": [
+        {
+          "phrase": "Habt ihr",
+          "spoken": "hab-tihr [haːpt‿iːɐ̯]",
+          "type": "linking",
+          "note": "动词词尾 t 直接连读代词 ihr，消除元音前的喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c34",
@@ -275,7 +435,7 @@
       "startTime": 84.64,
       "endTime": 87.08,
       "german": "– Haha. Jacques wollte.",
-      "chinese": "– 哈哈。雅克想要。"
+      "chinese": "– 哈哈，雅克倒是想买来着。"
     },
     {
       "id": "c35",
@@ -283,7 +443,15 @@
       "startTime": 87.6,
       "endTime": 90.36,
       "german": "Männer werden einfach nie erwachsen.",
-      "chinese": "男人永远不会长大。"
+      "chinese": "男人真是永远都长不大。",
+      "liaisons": [
+        {
+          "phrase": "werden",
+          "spoken": "wer-dn̩ [ˈveːɐ̯dn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 吞掉弱读 e，直接在 d 后形成鼻音成音节 [n̩]。"
+        }
+      ]
     },
     {
       "id": "c36",
@@ -291,7 +459,7 @@
       "startTime": 91.04,
       "endTime": 92.8,
       "german": "Ach, danke!",
-      "chinese": "哦，谢谢你！"
+      "chinese": "哎呀，谢谢啦！"
     },
     {
       "id": "c37",
@@ -299,7 +467,7 @@
       "startTime": 93.0,
       "endTime": 97.56,
       "german": "Ach! Nee, Jungs, nee.",
-      "chinese": "哦！不，孩子们，不。"
+      "chinese": "哎呀，算了算了，小伙子们。"
     }
   ]
 }

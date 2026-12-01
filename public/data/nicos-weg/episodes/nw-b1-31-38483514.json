@@ -11,7 +11,7 @@
       "startTime": 15.76,
       "endTime": 18.12,
       "german": "– Danke, das geht schon.",
-      "chinese": "– 谢谢，没关系。"
+      "chinese": "– 谢谢，我还好。"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 24.84,
       "endTime": 27.12,
       "german": "– Hat der Mann von der Versicherung schon angerufen?",
-      "chinese": "– 保险公司的人打电话了吗？"
+      "chinese": "– 保险公司的人打过电话来了吗？",
+      "liaisons": [
+        {
+          "phrase": "schon angerufen",
+          "spoken": "scho-nan-ge-ru-fen [ʃoːn‿ˈanɡəˌʁuːfn̩]",
+          "type": "linking",
+          "note": "schon 尾音 n 与重读前缀 an- 跨词连读，注意鼻音平滑过渡。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,7 @@
       "startTime": 27.16,
       "endTime": 28.64,
       "german": "– Nein, noch nicht.",
-      "chinese": "- 不，还没有。"
+      "chinese": "– 没有，还没有。"
     },
     {
       "id": "c4",
@@ -35,7 +43,15 @@
       "startTime": 28.68,
       "endTime": 31.6,
       "german": "Und ich hatte auch kein[e] Zeit zum Telefonieren.",
-      "chinese": "而且我也没有时间打电话。"
+      "chinese": "而且我也一直没抽出时间打电话。",
+      "liaisons": [
+        {
+          "phrase": "zum",
+          "spoken": "zum [tsʊm]",
+          "type": "contraction",
+          "note": "zu dem 缩略融合为 zum，与后面的动名词 Telefonieren 紧凑衔接。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +59,21 @@
       "startTime": 32.2,
       "endTime": 35.04,
       "german": "– Lisa, hast du vielleicht Zeit, den Unfallbericht einmal durchzulesen?",
-      "chinese": "– 丽莎，你也许有时间阅读事故报告吗？"
+      "chinese": "– 丽莎，你现在有空把这份事故报告看一遍吗？",
+      "liaisons": [
+        {
+          "phrase": "hast du",
+          "spoken": "has-tu / has-te [ˈhastə]",
+          "type": "contraction",
+          "note": "hast 与 du 在口语中高频融合，d 同化消失，常读作 has-te。"
+        },
+        {
+          "phrase": "einmal",
+          "spoken": "mal [maːl]",
+          "type": "elision",
+          "note": "快语速中 einmal 常弱读减音，音近简短的 mal。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +81,7 @@
       "startTime": 35.08,
       "endTime": 36.68,
       "german": "– Na klar!",
-      "chinese": "- 当然，当然！"
+      "chinese": "– 当然没问题！"
     },
     {
       "id": "c7",
@@ -59,7 +89,7 @@
       "startTime": 37.08,
       "endTime": 38.6,
       "german": "– Danke für Ihre Hilfe!",
-      "chinese": "- 感谢您的帮助！"
+      "chinese": "– 非常感谢您的帮忙！"
     },
     {
       "id": "c8",
@@ -67,7 +97,15 @@
       "startTime": 38.68,
       "endTime": 40.68,
       "german": "– Kein Problem. Das mach ich doch gerne.",
-      "chinese": "- 没问题。我很乐意这样做。"
+      "chinese": "– 别客气，我很乐意帮忙。",
+      "liaisons": [
+        {
+          "phrase": "mach ich",
+          "spoken": "ma-chich [max‿ɪç]",
+          "type": "linking",
+          "note": "mache 省去词尾 -e 后与 ich 跨词连读，顺滑过渡为 ma-chich。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +113,15 @@
       "startTime": 41.6,
       "endTime": 45.68,
       "german": "– Das könnten wir auch bei einer Tasse Tee machen, oder?",
-      "chinese": "– 我们可以用一杯茶做到这一点，对吗？"
+      "chinese": "– 我们也可以边喝茶边看，怎么样？",
+      "liaisons": [
+        {
+          "phrase": "bei einer",
+          "spoken": "bei-ei-ner [baɪ̯‿ˈaɪ̯nɐ]",
+          "type": "linking",
+          "note": "两个双元音 ei 相邻，快语速中连成滑音，einer 弱读为轻短音节。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +129,15 @@
       "startTime": 45.88,
       "endTime": 48.92,
       "german": "Trinken Sie eine Tasse mit, Frau Brunner?",
-      "chinese": "布伦纳女士，您想和我们一起喝一杯吗？"
+      "chinese": "布伦纳女士，您要不要也喝一杯？",
+      "liaisons": [
+        {
+          "phrase": "Sie eine",
+          "spoken": "Sie-ei-ne [ziː‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "Sie 尾元音与 eine 首元音连读过渡，喉塞音明显弱化。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +145,7 @@
       "startTime": 49.0,
       "endTime": 50.08,
       "german": "– Gerne.",
-      "chinese": "- 很高兴。"
+      "chinese": "– 好的，谢谢。"
     }
   ]
 }

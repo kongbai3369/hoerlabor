@@ -11,7 +11,15 @@
       "startTime": 7.0,
       "endTime": 8.68,
       "german": "– Jetzt mal ehrlich, Pepe:",
-      "chinese": "– 现在说实话，佩佩："
+      "chinese": "– 老实说吧，佩佩：",
+      "liaisons": [
+        {
+          "phrase": "Jetzt mal",
+          "spoken": "jetz mal [jɛts maːl]",
+          "type": "elision",
+          "note": "jetzt 在口语中常吞掉末尾 -t，与后面的语气词 mal 顺滑衔接。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 8.72,
       "endTime": 11.52,
       "german": "Wie soll ich dich denn ernst nehmen, wenn du dauernd deine Meinung änderst?",
-      "chinese": "如果你一直改变主意，我该如何认真对待你？"
+      "chinese": "你老是变来变去，叫我怎么把你的话当真？",
+      "liaisons": [
+        {
+          "phrase": "soll ich",
+          "spoken": "sol-lich [zɔl‿ɪç]",
+          "type": "linking",
+          "note": "情态动词 soll 与后置主语 ich 连读成一串，跳过喉塞音，疑问句中尤为典型。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,7 @@
       "startTime": 11.56,
       "endTime": 12.68,
       "german": "– Ja, ich weiß,",
-      "chinese": "- 是的，我知道，"
+      "chinese": "– 是的，我知道，"
     },
     {
       "id": "c4",
@@ -35,7 +51,15 @@
       "startTime": 12.72,
       "endTime": 14.08,
       "german": "ich hab dir vor ein paar Tagen gesagt,",
-      "chinese": "我几天前就告诉过你了"
+      "chinese": "我几天前是跟你说过，",
+      "liaisons": [
+        {
+          "phrase": "vor ein",
+          "spoken": "vo-rein [foːɐ̯‿aɪ̯n]",
+          "type": "linking",
+          "note": "介词 vor 与不定冠词 ein 之间喉塞音弱化，常连读成 vo-rein，且 ein 轻读。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +67,15 @@
       "startTime": 14.12,
       "endTime": 16.84,
       "german": "dass ich dir keine neue Website machen kann. Aber ...",
-      "chinese": "我无法为您创建一个新网站。但 ..."
+      "chinese": "我没法给你做新网站。不过……",
+      "liaisons": [
+        {
+          "phrase": "dass ich",
+          "spoken": "das-sich [das‿ɪç]",
+          "type": "linking",
+          "note": "从句连词 dass 与 ich 自然连读，ich 往往轻读带过，重点落在后面实词上。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +83,7 @@
       "startTime": 17.08,
       "endTime": 19.2,
       "german": "ich hab nachgedacht, und du hast recht:",
-      "chinese": "我想了一下，你是对的："
+      "chinese": "我想过了，你说得对："
     },
     {
       "id": "c7",
@@ -59,7 +91,15 @@
       "startTime": 19.24,
       "endTime": 20.36,
       "german": "Familie ist das Wichtigste,",
-      "chinese": "家庭是最重要的"
+      "chinese": "家人是最重要的，",
+      "liaisons": [
+        {
+          "phrase": "ist das",
+          "spoken": "is das [ɪs das]",
+          "type": "elision",
+          "note": "系动词 ist 在辅音开头的 das 前常弱读吞掉 -t，只留轻快的 is。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +107,7 @@
       "startTime": 20.4,
       "endTime": 22.4,
       "german": "und du gehörst zu meiner Familie.",
-      "chinese": "你是我家人的一部分。"
+      "chinese": "而你也是我的家人。"
     },
     {
       "id": "c9",
@@ -75,7 +115,15 @@
       "startTime": 22.44,
       "endTime": 24.0,
       "german": "Deswegen möchte ich dir helfen.",
-      "chinese": "这就是为什么我想帮助你。"
+      "chinese": "所以我想帮你。",
+      "liaisons": [
+        {
+          "phrase": "möchte ich",
+          "spoken": "möch-tich [ˈmœçt‿ɪç]",
+          "type": "linking",
+          "note": "快语速中 möchte 词尾 -e 弱化并直接连向 ich，整体听感接近 möch-tich。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +131,7 @@
       "startTime": 24.04,
       "endTime": 25.04,
       "german": "– Aha.",
-      "chinese": "– 啊。"
+      "chinese": "– 哦，这样啊。"
     },
     {
       "id": "c11",
@@ -91,7 +139,7 @@
       "startTime": 25.6,
       "endTime": 28.56,
       "german": "Soll das jetzt heißen, dass du doch eine Website für mich machst?",
-      "chinese": "这是否意味着您正在为我制作一个网站？"
+      "chinese": "这么说，你现在又愿意帮我做网站了？"
     },
     {
       "id": "c12",
@@ -99,7 +147,7 @@
       "startTime": 28.6,
       "endTime": 29.24,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 是的。"
     },
     {
       "id": "c13",
@@ -107,7 +155,15 @@
       "startTime": 29.28,
       "endTime": 31.32,
       "german": "Also natürlich müssen wir noch über den Preis sprechen,",
-      "chinese": "所以当然我们还是要谈价格，"
+      "chinese": "当然啦，价格方面我们还是得谈一谈，",
+      "liaisons": [
+        {
+          "phrase": "müssen",
+          "spoken": "müs-sn̩ [ˈmʏsn̩]",
+          "type": "assimilation",
+          "note": "müssen 词尾非重读元音 e 脱落，与鼻音融合发成同化鼻音成音节 -sn̩。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +171,15 @@
       "startTime": 31.36,
       "endTime": 33.84,
       "german": "aber ich mach dir da ’n faires Angebot –",
-      "chinese": "但我会给你一个公平的报价 -"
+      "chinese": "但我会给你一个公道的价格——",
+      "liaisons": [
+        {
+          "phrase": "’n",
+          "spoken": "n [n̩ / ən]",
+          "type": "contraction",
+          "note": "不定冠词 ein 在口语中缩略为成音节 ’n，轻附在前面的 da 后面快速带过。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +187,7 @@
       "startTime": 34.16,
       "endTime": 35.96,
       "german": "familienfair sozusagen …",
-      "chinese": "家庭博览会，可以这么说......"
+      "chinese": "算是个“亲情优惠价”吧……"
     },
     {
       "id": "c16",
@@ -131,7 +195,7 @@
       "startTime": 38.0,
       "endTime": 39.0,
       "german": "– Nein!",
-      "chinese": "- 不！"
+      "chinese": "– 不用！"
     },
     {
       "id": "c17",
@@ -139,7 +203,7 @@
       "startTime": 39.48,
       "endTime": 40.2,
       "german": "– Wie „nein“?",
-      "chinese": "– 就像“不”？"
+      "chinese": "– 什么叫“不用”？"
     },
     {
       "id": "c18",
@@ -147,7 +211,7 @@
       "startTime": 40.24,
       "endTime": 41.84,
       "german": "– Ich meine: nein.",
-      "chinese": "– 我的意思是：不。"
+      "chinese": "– 我的意思就是：不用。"
     },
     {
       "id": "c19",
@@ -155,7 +219,15 @@
       "startTime": 42.28,
       "endTime": 45.16,
       "german": "Das Geschäft mit Max und Tarek ist geplatzt,",
-      "chinese": "与马克斯和塔里克的交易失败了"
+      "chinese": "你跟马克斯和塔里克的生意黄了，",
+      "liaisons": [
+        {
+          "phrase": "und Tarek",
+          "spoken": "un Tarek [ʊn ˈtaːʁɛk]",
+          "type": "elision",
+          "note": "并列连词 und 在辅音开头的专有名词前极易弱读吞掉 d，只发轻短的 un。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +235,15 @@
       "startTime": 45.2,
       "endTime": 47.6,
       "german": "deshalb kommst du jetzt zu mir, oder?",
-      "chinese": "这就是你现在来找我的原因，对吗？"
+      "chinese": "所以你才来找我的，对吧？",
+      "liaisons": [
+        {
+          "phrase": "kommst du",
+          "spoken": "komms-tu / komms-te [ˈkɔmst‿uː]",
+          "type": "contraction",
+          "note": "动词第二人称词尾 -st 与倒装的 du 紧缩融合，口语常弱化为 komms-te 或 komms-tu。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +251,7 @@
       "startTime": 48.92,
       "endTime": 51.24,
       "german": "– Ich brauch den Auftrag, Yara.",
-      "chinese": "– 我需要订单，雅拉。"
+      "chinese": "– 雅拉，我真的需要这笔单子。"
     },
     {
       "id": "c22",
@@ -179,7 +259,7 @@
       "startTime": 52.76,
       "endTime": 53.8,
       "german": "– Warum?",
-      "chinese": "- 为什么？"
+      "chinese": "– 为什么？"
     },
     {
       "id": "c23",
@@ -187,7 +267,15 @@
       "startTime": 54.36,
       "endTime": 55.4,
       "german": "– Meiner Firma geht es schlecht.",
-      "chinese": "– 我的公司经营状况不佳。"
+      "chinese": "– 我的公司快撑不下去了。",
+      "liaisons": [
+        {
+          "phrase": "geht es",
+          "spoken": "geh-tes [ˈɡeːt‿əs]",
+          "type": "linking",
+          "note": "快读时 geht 与形式主语 es 发生连读，中间不加停顿，听感几乎等同于缩略的 geht’s。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +283,7 @@
       "startTime": 55.44,
       "endTime": 57.4,
       "german": "Ich hab … ich hab finanzielle Probleme.",
-      "chinese": "我……我有经济问题。"
+      "chinese": "我……我遇到财务问题了。"
     },
     {
       "id": "c25",
@@ -203,7 +291,7 @@
       "startTime": 57.44,
       "endTime": 58.76,
       "german": "Ich hab Schulden, Yara.",
-      "chinese": "我欠债了，亚拉。"
+      "chinese": "我欠债了，雅拉。"
     },
     {
       "id": "c26",
@@ -211,7 +299,15 @@
       "startTime": 59.08,
       "endTime": 60.32,
       "german": "Darum brauch ich die Aufträge.",
-      "chinese": "这就是为什么我需要订单。"
+      "chinese": "所以我才需要接单。",
+      "liaisons": [
+        {
+          "phrase": "brauch ich",
+          "spoken": "brau-chich [ˈbʁaʊ̯x‿ɪç]",
+          "type": "linking",
+          "note": "动词 brauche 吞掉 -e 后与 ich 紧密连读，ch 与元音 i 顺滑过渡。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +315,15 @@
       "startTime": 60.36,
       "endTime": 62.08,
       "german": "– Du hast kein Geld mehr, hm?",
-      "chinese": "– 你没钱了，是吗？"
+      "chinese": "– 你没钱了，是吗？",
+      "liaisons": [
+        {
+          "phrase": "hast kein",
+          "spoken": "has kein [has kaɪ̯n]",
+          "type": "elision",
+          "note": "hast 词尾 -t 在辅音 k 前经常脱落弱读，顺势直接带出后面的 kein。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +331,15 @@
       "startTime": 64.0,
       "endTime": 66.0,
       "german": "Weißt du, was unsere Eltern immer sagen?",
-      "chinese": "你知道我们的父母常说的话吗？"
+      "chinese": "你知道爸妈以前总怎么说吗？",
+      "liaisons": [
+        {
+          "phrase": "Weißt du",
+          "spoken": "weiß-tu / weiß-te [ˈvaɪ̯st‿uː]",
+          "type": "contraction",
+          "note": "疑问句中 weißt 与 du 紧缩连读，d 音受前面的 t 同化，整体轻快念成 weiß-tu/te。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +347,15 @@
       "startTime": 66.48,
       "endTime": 68.48,
       "german": "Nimm dir ein Beispiel an Pepe! Mach es wie er!",
-      "chinese": "以佩佩为例！像他一样做吧！"
+      "chinese": "“以佩佩为榜样！学学他！”",
+      "liaisons": [
+        {
+          "phrase": "Mach es",
+          "spoken": "ma-ches [ˈmax‿əs]",
+          "type": "linking",
+          "note": "祈使句 Mach 与代词 es 跨词连读，擦音 ch 直接滑向弱读的 es。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +363,7 @@
       "startTime": 68.52,
       "endTime": 70.6,
       "german": "Beende dein Studium und werde so erfolgreich wie Pepe!",
-      "chinese": "完成学业并像佩佩一样成功！"
+      "chinese": "“好好把大学念完，像佩佩一样有出息！”"
     },
     {
       "id": "c31",
@@ -251,7 +371,15 @@
       "startTime": 70.6,
       "endTime": 72.0,
       "german": "Und du hast kein Geld mehr?",
-      "chinese": "而且你已经没有钱了？"
+      "chinese": "结果你现在也没钱了？",
+      "liaisons": [
+        {
+          "phrase": "hast kein",
+          "spoken": "has kein [has kaɪ̯n]",
+          "type": "elision",
+          "note": "hast 在快读中省略词尾 -t，使 hast kein 听起来更连贯自然。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -275,7 +403,15 @@
       "startTime": 73.76,
       "endTime": 75.76,
       "german": "Ich wollte, dass unsere Eltern stolz auf mich sind.",
-      "chinese": "我希望我们的父母为我感到骄傲。"
+      "chinese": "我只是想让爸妈为我感到骄傲。",
+      "liaisons": [
+        {
+          "phrase": "stolz auf",
+          "spoken": "stol-zauf [ʃtɔlts‿aʊ̯f]",
+          "type": "linking",
+          "note": "stolz 尾音直接连读元音开头的 auf，取消喉塞音后语流一气呵成。"
+        }
+      ]
     },
     {
       "id": "c35",
@@ -283,7 +419,7 @@
       "startTime": 77.08,
       "endTime": 78.24,
       "german": "– Wahnsinn …",
-      "chinese": "- 疯狂……"
+      "chinese": "– 真是难以置信……"
     },
     {
       "id": "c36",
@@ -291,7 +427,15 @@
       "startTime": 78.52,
       "endTime": 80.36,
       "german": "– Was soll ich denn jetzt machen?",
-      "chinese": "– 我现在应该做什么？"
+      "chinese": "– 那我现在该怎么办啊？",
+      "liaisons": [
+        {
+          "phrase": "soll ich",
+          "spoken": "sol-lich [zɔl‿ɪç]",
+          "type": "linking",
+          "note": "soll 与 ich 在疑问句中快速连读，跟读时把两个词拼成一个节奏块。"
+        }
+      ]
     },
     {
       "id": "c37",
@@ -299,7 +443,7 @@
       "startTime": 82.4,
       "endTime": 83.92,
       "german": "– Du wirst die Wahrheit sagen.",
-      "chinese": "– 你会说实话。"
+      "chinese": "– 你去把实话说出来。"
     },
     {
       "id": "c38",
@@ -307,7 +451,7 @@
       "startTime": 84.88,
       "endTime": 86.36,
       "german": "Keine Show mehr.",
-      "chinese": "不再有表演了。"
+      "chinese": "别再演戏了。"
     },
     {
       "id": "c39",
@@ -315,7 +459,7 @@
       "startTime": 86.96,
       "endTime": 88.12,
       "german": "Keine teuren Autos,",
-      "chinese": "没有昂贵的汽车"
+      "chinese": "别再开豪车，"
     },
     {
       "id": "c40",
@@ -323,7 +467,7 @@
       "startTime": 88.16,
       "endTime": 89.48,
       "german": "keine teuren Hotels.",
-      "chinese": "没有昂贵的酒店。"
+      "chinese": "别再住高档酒店。"
     },
     {
       "id": "c41",
@@ -331,7 +475,15 @@
       "startTime": 89.52,
       "endTime": 91.08,
       "german": "Das muss alles aufhören.",
-      "chinese": "这一切必须停止。"
+      "chinese": "这一切都必须停下来。",
+      "liaisons": [
+        {
+          "phrase": "alles aufhören",
+          "spoken": "alle-saufhören [ˈaləs‿ˈaʊ̯fhøːʁən]",
+          "type": "linking",
+          "note": "alles 尾音 s 与可分动词前缀 auf- 跨词连读，避免中间生硬停顿。"
+        }
+      ]
     },
     {
       "id": "c42",
@@ -339,7 +491,7 @@
       "startTime": 91.12,
       "endTime": 93.08,
       "german": "Du musst ganz neu anfangen.",
-      "chinese": "你必须重新开始。"
+      "chinese": "你必须彻底重新开始。"
     },
     {
       "id": "c43",
@@ -347,7 +499,7 @@
       "startTime": 94.84,
       "endTime": 96.56,
       "german": "– Ich bekomm aber keine neuen Aufträge,",
-      "chinese": "– 但我没有收到任何新订单，"
+      "chinese": "– 可我接不到新订单的，"
     },
     {
       "id": "c44",
@@ -355,7 +507,7 @@
       "startTime": 96.56,
       "endTime": 98.4,
       "german": "wenn die Leute sehen, dass ich kein Geld hab.",
-      "chinese": "当人们看到我没有钱的时候。"
+      "chinese": "要是大家看到我没钱的话。"
     },
     {
       "id": "c45",
@@ -363,7 +515,7 @@
       "startTime": 98.52,
       "endTime": 100.68,
       "german": "– Du bekommst meine Website.",
-      "chinese": "– 你可以找到我的网站。"
+      "chinese": "– 我网站的项目交给你做。"
     },
     {
       "id": "c46",
@@ -371,7 +523,15 @@
       "startTime": 102.08,
       "endTime": 103.48,
       "german": "Mach was draus.",
-      "chinese": "发挥它的作用。"
+      "chinese": "好好把握，做出点样子来。",
+      "liaisons": [
+        {
+          "phrase": "draus",
+          "spoken": "draus [dʁaʊ̯s]",
+          "type": "contraction",
+          "note": "口语常见缩略词，由 daraus 省去非重读元音 a 而成，重音保持在后面。"
+        }
+      ]
     },
     {
       "id": "c47",
@@ -379,7 +539,7 @@
       "startTime": 105.56,
       "endTime": 106.76,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好的。"
     }
   ]
 }

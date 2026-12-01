@@ -11,7 +11,15 @@
       "startTime": 12.0,
       "endTime": 13.84,
       "german": "– Hallo, Inge! Du bist ausm Urlaub zurück.",
-      "chinese": "– 你好，英格！你度假回来了。"
+      "chinese": "– 嗨，英格！你度假回来啦。",
+      "liaisons": [
+        {
+          "phrase": "ausm",
+          "spoken": "ausm [ˈaʊ̯sm̩]",
+          "type": "contraction",
+          "note": "aus dem 的日常口语缩略融合，介词与定冠词连成单音节 ausm。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,21 @@
       "startTime": 13.88,
       "endTime": 17.68,
       "german": "– Ja. Und du? Was gibt’s bei dir Neues, Nico?",
-      "chinese": "- 是的。你呢？尼科，你有什么新鲜事吗？"
+      "chinese": "– 是啊。你呢，尼科？最近有什么新鲜事？",
+      "liaisons": [
+        {
+          "phrase": "Und du",
+          "spoken": "un du [ʊn duː]",
+          "type": "elision",
+          "note": "连词 und 在同部位辅音 d 前词尾 d 脱落合并，轻读作 un du。"
+        },
+        {
+          "phrase": "gibt’s",
+          "spoken": "gips [ɡɪps]",
+          "type": "contraction",
+          "note": "gibt es 的口语缩略，快速连读中 t 常弱化脱落，听感接近 gips。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,15 @@
       "startTime": 17.72,
       "endTime": 22.8,
       "german": "Nico wird bald bei Yara im Fahrradladen eine Ausbildung machen.",
-      "chinese": "尼科很快将在自行车店与雅拉一起训练。"
+      "chinese": "尼科很快就要在雅拉的自行车店开始职业培训了。",
+      "liaisons": [
+        {
+          "phrase": "eine Ausbildung",
+          "spoken": "ei-ne‿Aus-bil-dung [aɪ̯nə‿ˈaʊ̯sbɪldʊŋ]",
+          "type": "linking",
+          "note": "eine 词尾 -e 与元音开头的 Ausbildung 连读，口语常缩为 ’ne Ausbildung。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +65,15 @@
       "startTime": 22.84,
       "endTime": 24.84,
       "german": "– Wirklich? Das ist ja toll!",
-      "chinese": "- 真的吗？那太棒了！"
+      "chinese": "– 真的吗？那可太棒了！",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sis [das‿ɪs]",
+          "type": "linking",
+          "note": "das 尾音 s 直接连读 ist，且 ist 词尾 t 在口语中常弱读脱落。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +81,21 @@
       "startTime": 24.88,
       "endTime": 27.24,
       "german": "– Das wird eine harte Zeit, Nico. Das weißt du hoffentlich.",
-      "chinese": "– 这将是一段艰难的时期，尼科。希望你知道这一点。"
+      "chinese": "– 尼科，那可要吃苦头了，希望你心里有数。",
+      "liaisons": [
+        {
+          "phrase": "wird eine",
+          "spoken": "wir-dei-ne [vɪʁt‿aɪ̯nə]",
+          "type": "linking",
+          "note": "wird 词尾清化音 t 直接连向 eine，过渡顺滑不断音。"
+        },
+        {
+          "phrase": "weißt du",
+          "spoken": "weiß-tu [vaɪ̯st‿duː]",
+          "type": "contraction",
+          "note": "动词第二人称词尾 -st 与倒装代词 du 融合，听感近似 weiß-tu。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +103,7 @@
       "startTime": 27.28,
       "endTime": 28.36,
       "german": "– Wieso?",
-      "chinese": "- 怎么会？"
+      "chinese": "– 为什么呀？"
     },
     {
       "id": "c7",
@@ -59,7 +111,21 @@
       "startTime": 28.68,
       "endTime": 32.32,
       "german": "– Yara ist eine harte Chefin. Du wirst Tag und Nacht arbeiten müssen.",
-      "chinese": "– Yara 是个严厉的老板。你将不得不日夜工作。"
+      "chinese": "– 雅拉可是个严厉的女老板，你到时候得没日没夜地干活。",
+      "liaisons": [
+        {
+          "phrase": "ist eine",
+          "spoken": "is-tei-ne [ɪst‿aɪ̯nə]",
+          "type": "linking",
+          "note": "ist 尾音 t 直接连向 eine 首元音，消除中间喉塞音停顿。"
+        },
+        {
+          "phrase": "Tag und Nacht",
+          "spoken": "Ta-gun-Nacht [taːk‿ʊn naxt]",
+          "type": "elision",
+          "note": "固定搭配中 und 词尾 d 常脱落，并与前词尾音连读为 Ta-gun-Nacht。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +133,7 @@
       "startTime": 32.36,
       "endTime": 34.04,
       "german": "– Bei uns wäre das anders gewesen.",
-      "chinese": "– 这对我们来说会有所不同。"
+      "chinese": "– 要是在我们这儿干，那可就不一样了。"
     },
     {
       "id": "c9",
@@ -75,7 +141,15 @@
       "startTime": 34.08,
       "endTime": 36.4,
       "german": "Du hättest im Restaurant die Zeit deines Lebens haben können.",
-      "chinese": "您本可以在餐厅度过一生中最美好的时光。"
+      "chinese": "你在我们餐厅本来能过上这辈子最舒心的日子。",
+      "liaisons": [
+        {
+          "phrase": "hättest im",
+          "spoken": "hät-tes-tim [ˈhɛtəst‿ɪm]",
+          "type": "linking",
+          "note": "动词变位词尾 st 与介词 im 首元音连读，衔接紧凑流畅。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +157,15 @@
       "startTime": 36.44,
       "endTime": 39.16,
       "german": "– Lass dir nichts einreden!",
-      "chinese": "– 不要让任何人说服你做任何事情！"
+      "chinese": "– 别听他们胡扯！",
+      "liaisons": [
+        {
+          "phrase": "nichts einreden",
+          "spoken": "nich-sein-re-dn̩ [nɪçts‿ˈaɪ̯nʁeːdn̩]",
+          "type": "elision",
+          "note": "口语中 nichts 词尾 t 常弱化略过，近 nichs 并直接连读 einreden。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +173,15 @@
       "startTime": 39.88,
       "endTime": 42.36,
       "german": "– Das stimmt. Zumindest im Winter.",
-      "chinese": "- 没错。至少在冬天是这样。"
+      "chinese": "– 没错，至少冬天是这样。",
+      "liaisons": [
+        {
+          "phrase": "Zumindest im",
+          "spoken": "zu-min-des-tim [t͡suˈmɪndəst‿ɪm]",
+          "type": "linking",
+          "note": "词尾 t 连向介词 im 首元音，消除中间停顿，念作 zu-min-des-tim。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +189,15 @@
       "startTime": 42.4,
       "endTime": 45.16,
       "german": "– Im Sommer ist wegen der vielen Gäste draußen auch mehr Betrieb.",
-      "chinese": "– 夏季，由于外面的客人很多，因此活动也更多。"
+      "chinese": "– 夏天因为外面座上的客人多，店里也确实更忙。",
+      "liaisons": [
+        {
+          "phrase": "vielen",
+          "spoken": "vie-ln̩ [ˈfiːln̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化吞掉 e 形成鼻音 [n̩]，顺滑接续后面的 Gäste。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +205,15 @@
       "startTime": 45.24,
       "endTime": 47.6,
       "german": "– Aber im Winter ist es im Fahrradladen ja auch ruhiger:",
-      "chinese": "– 但冬天自行车店里比较安静："
+      "chinese": "– 不过冬天自行车店里也同样清闲呀：",
+      "liaisons": [
+        {
+          "phrase": "ist es im",
+          "spoken": "is-te-sim [ɪst‿əs‿ɪm]",
+          "type": "linking",
+          "note": "连续三个短词无缝连读，t 连 es、s 连 im，一气呵成。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +221,15 @@
       "startTime": 47.64,
       "endTime": 49.72,
       "german": "Wegen des Wetters fährt ja fast niemand Fahrrad.",
-      "chinese": "由于天气原因，几乎没有人骑自行车。"
+      "chinese": "由于天气原因，几乎没几个人骑自行车嘛。",
+      "liaisons": [
+        {
+          "phrase": "fast niemand",
+          "spoken": "fas nie-mand [fas ˈniːmant]",
+          "type": "elision",
+          "note": "辅音 n 前 fast 词尾 t 常脱落弱读，口语轻读作 fas。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +237,7 @@
       "startTime": 49.76,
       "endTime": 50.96,
       "german": "– Du wirst dich wundern!",
-      "chinese": "– 你会感到惊讶的！"
+      "chinese": "– 那你可要大吃一惊了！"
     },
     {
       "id": "c16",
@@ -131,7 +245,21 @@
       "startTime": 51.0,
       "endTime": 53.84,
       "german": "– Wir zumindest fahren bei Schnee und Eis mit dem Fahrrad.",
-      "chinese": "– 至少我们在冰雪中骑自行车。"
+      "chinese": "– 反正我们就算下雪结冰也照样骑车。",
+      "liaisons": [
+        {
+          "phrase": "und Eis",
+          "spoken": "un-dEis [ʊnt‿aɪ̯s]",
+          "type": "linking",
+          "note": "und 尾音与后面元音开头的 Eis 连读，中间不加生硬断音。"
+        },
+        {
+          "phrase": "mit dem",
+          "spoken": "mit-m̩ / mim [mɪtm̩]",
+          "type": "assimilation",
+          "note": "口语快读时介词 mit 与冠词 dem 常同化缩略为 mit-m̩ 或 mim。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +267,21 @@
       "startTime": 53.88,
       "endTime": 57.68,
       "german": "Es tut uns leid, Nico, aber ... du wirst nie wieder Freizeit haben.",
-      "chinese": "我们很抱歉，尼科，但是...你再也没有空闲时间了。"
+      "chinese": "抱歉啦，尼科，不过……你以后再也不会有空闲时间了。",
+      "liaisons": [
+        {
+          "phrase": "tut uns",
+          "spoken": "tu-tuns [tuːt‿ʊns]",
+          "type": "linking",
+          "note": "词尾 t 直接连读后面的代词 uns，弱化喉塞音使语气自然。"
+        },
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 吞音并受双唇音 b 影响同化为鼻音 m̩，快读近 ham。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +289,15 @@
       "startTime": 57.72,
       "endTime": 60.88,
       "german": "– Dafür gibt es im Sommer wegen der Hitze am Mittag eine Siesta.",
-      "chinese": "– 夏天，由于天气炎热，中午需要午睡。"
+      "chinese": "– 不过夏天因为中午天太热，会有午休时间。",
+      "liaisons": [
+        {
+          "phrase": "gibt es im",
+          "spoken": "gib-te-sim / gip-sim [ɡɪpt‿əs‿ɪm]",
+          "type": "linking",
+          "note": "gibt 与 es、im 连续跨词连音，口语快读常缩成 gip-sim。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +305,7 @@
       "startTime": 60.92,
       "endTime": 63.64,
       "german": "– Hahaha. In Spanien vielleicht.",
-      "chinese": "– 哈哈哈。也许在西班牙。"
+      "chinese": "– 哈哈哈，也就西班牙才这样吧。"
     },
     {
       "id": "c20",
@@ -163,7 +313,15 @@
       "startTime": 63.68,
       "endTime": 65.48,
       "german": "– Du wirst deine Gewohnheiten ändern müssen.",
-      "chinese": "– 你必须改变你的习惯。"
+      "chinese": "– 你可得改改自己的习惯咯。",
+      "liaisons": [
+        {
+          "phrase": "müssen",
+          "spoken": "müs-sn̩ [ˈmʏsn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 吞掉弱读 e，直接在双唇音后形成鼻音成音节 [n̩]。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +329,15 @@
       "startTime": 65.52,
       "endTime": 67.92,
       "german": "– Also, ich find Siesta super.",
-      "chinese": "– 嗯，我认为午睡很棒。"
+      "chinese": "– 话说回来，我觉得午休挺棒的。",
+      "liaisons": [
+        {
+          "phrase": "ich find",
+          "spoken": "ich find [ɪç fɪnt]",
+          "type": "elision",
+          "note": "原句即体现第一人称动词词尾 -e 脱落（finde → find），短促自然。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +345,15 @@
       "startTime": 68.04,
       "endTime": 71.24,
       "german": "– Ja, vielleicht machen wir eine Siesta.",
-      "chinese": "– 是的，也许我们会午睡。"
+      "chinese": "– 是啊，没准我们倒可以午休一下。",
+      "liaisons": [
+        {
+          "phrase": "wir eine",
+          "spoken": "wie-rei-ne [viːɐ̯‿aɪ̯nə]",
+          "type": "linking",
+          "note": "词尾弱化 r 直接连读 eine 首元音，口语中常进一步弱成 wir ’ne。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +361,21 @@
       "startTime": 71.28,
       "endTime": 75.64,
       "german": "Dann können wir Nico im Fahrradladen besuchen, denn er muss mittags arbeiten.",
-      "chinese": "然后我们可以去自行车店拜访尼科，因为他午餐时间要工作。"
+      "chinese": "到时候咱们还能去自行车店看尼科，因为他大中午还得干活呢。",
+      "liaisons": [
+        {
+          "phrase": "denn er",
+          "spoken": "den-ner [dɛn‿eːɐ̯]",
+          "type": "linking",
+          "note": "denn 尾音 n 直接连读人称代词 er，消除中间的喉塞音断层。"
+        },
+        {
+          "phrase": "arbeiten",
+          "spoken": "ar-bei-tn̩ [ˈaʁbaɪ̯tn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 吞掉弱读 e，鼻音 n 直接在 t 后成音节。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +383,21 @@
       "startTime": 76.04,
       "endTime": 79.28,
       "german": "– Ich weiß nicht, was mit denen heute los ist.",
-      "chinese": "– 我不知道他们今天发生了什么事。"
+      "chinese": "– 我真搞不懂他们今天怎么回事。",
+      "liaisons": [
+        {
+          "phrase": "weiß nicht",
+          "spoken": "weiß nich [vaɪ̯s nɪç]",
+          "type": "elision",
+          "note": "句中停顿前的 nicht 词尾 t 在口语中常轻化或脱落为 nich。"
+        },
+        {
+          "phrase": "los ist",
+          "spoken": "lo-sis [loːs‿ɪs]",
+          "type": "linking",
+          "note": "los 尾音 s 与 ist 连读，且 ist 词尾 t 在口语中常弱读脱落。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +405,15 @@
       "startTime": 79.32,
       "endTime": 80.8,
       "german": "– Zu viel Arbeit.",
-      "chinese": "– 太多的工作。"
+      "chinese": "– 活儿太多了呗。",
+      "liaisons": [
+        {
+          "phrase": "viel Arbeit",
+          "spoken": "vie-lAr-beit [fiːl‿ˈaʁbaɪ̯t]",
+          "type": "linking",
+          "note": "viel 词尾 l 直接滑向 Arbeit 首元音，避免生硬切音停顿。"
+        }
+      ]
     }
   ]
 }

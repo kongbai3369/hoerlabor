@@ -11,7 +11,21 @@
       "startTime": 14.24,
       "endTime": 17.84,
       "german": "– Ich habe meinen Terminplan verlegt. Hast du ihn gesehen?",
-      "chinese": "– 我改变了我的日程安排。你见过他吗？"
+      "chinese": "– 我把日程表放哪儿去了，你看见了吗？",
+      "liaisons": [
+        {
+          "phrase": "Hast du",
+          "spoken": "has-tu / has-te [ˈhastʊ / ˈhastə]",
+          "type": "contraction",
+          "note": "动词 hast 与代词 du 在问句中常融合连读，t 吸收 d 音，听感接近 haste。"
+        },
+        {
+          "phrase": "du ihn",
+          "spoken": "du-ihn / du’n [duː‿iːn]",
+          "type": "linking",
+          "note": "代词 du 与弱读代词 ihn 之间常不加停顿直接滑过，ihn 弱化并紧贴前词元音。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,7 @@
       "startTime": 18.16,
       "endTime": 19.0,
       "german": "– Nein.",
-      "chinese": "- 不。"
+      "chinese": "– 没看见。"
     },
     {
       "id": "c3",
@@ -27,7 +41,7 @@
       "startTime": 19.12,
       "endTime": 20.84,
       "german": "– Verdammt!",
-      "chinese": "- 该死的！"
+      "chinese": "– 糟了！"
     },
     {
       "id": "c4",
@@ -35,7 +49,15 @@
       "startTime": 21.76,
       "endTime": 24.84,
       "german": "Egal! Ich kann weitersuchen, während ich telefoniere.",
-      "chinese": "没关系！我可以在打电话时继续搜索。"
+      "chinese": "算了！我可以一边打电话一边继续找。",
+      "liaisons": [
+        {
+          "phrase": "während ich",
+          "spoken": "wäh-ren-dich [ˈvɛːʁənt‿ɪç]",
+          "type": "linking",
+          "note": "während 尾音 t 与 ich 连读，喉塞音弱化，听感接近 wäh-ren-dich。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +65,7 @@
       "startTime": 33.12,
       "endTime": 34.48,
       "german": "– Achtung!",
-      "chinese": "- 危险！"
+      "chinese": "– 小心！"
     },
     {
       "id": "c6",
@@ -51,7 +73,7 @@
       "startTime": 34.8,
       "endTime": 36.28,
       "german": "Frisch gewischt.",
-      "chinese": "刚擦过的。"
+      "chinese": "地刚拖过。"
     },
     {
       "id": "c7",
@@ -59,7 +81,7 @@
       "startTime": 36.32,
       "endTime": 37.56,
       "german": "– Cool!",
-      "chinese": "- 凉爽的！"
+      "chinese": "– 酷！"
     },
     {
       "id": "c8",
@@ -75,7 +97,7 @@
       "startTime": 39.64,
       "endTime": 41.24,
       "german": "– Was macht Lisa?",
-      "chinese": "– 丽莎在做什么？"
+      "chinese": "– 丽莎在干嘛呢？"
     },
     {
       "id": "c10",
@@ -83,7 +105,15 @@
       "startTime": 41.4,
       "endTime": 43.76,
       "german": "– Tja. Die macht wieder alles gleichzeitig.",
-      "chinese": "- 出色地。她再次同时做所有事情。"
+      "chinese": "– 唉，她又同时忙好几件事了。",
+      "liaisons": [
+        {
+          "phrase": "wieder alles",
+          "spoken": "wie-der-al-les [ˈviːdɐ‿ˈaləs]",
+          "type": "linking",
+          "note": "wieder 词尾元音化 r 与 alles 词首元音自然连读，减弱喉塞音硬顿，语流流畅。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +121,15 @@
       "startTime": 44.48,
       "endTime": 47.2,
       "german": "Die telefoniert, während sie die Sachen zusammenpackt.",
-      "chinese": "她一边收拾东西一边打电话。"
+      "chinese": "她一边收拾东西，一边还在打电话。",
+      "liaisons": [
+        {
+          "phrase": "Sachen",
+          "spoken": "Sa-chn̩ [ˈzaxn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 中非重读 e 脱落，ch 后直接接成音节鼻音 n，收尾紧凑干脆。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +137,27 @@
       "startTime": 47.24,
       "endTime": 49.76,
       "german": "Und es stört mich auch überhaupt nicht, dass sie hier ständig durch das",
-      "chinese": "他们在这里不断经历这些，我一点也不介意"
+      "chinese": "而且我也一点都不介意她老是跑过",
+      "liaisons": [
+        {
+          "phrase": "Und es",
+          "spoken": "Un-des [ʊnt‿əs]",
+          "type": "linking",
+          "note": "句首 Und 与弱读代词 es 跨词连读，词首喉塞音弱化，听感似“un-des”。"
+        },
+        {
+          "phrase": "mich auch",
+          "spoken": "mi-chauch [mɪç‿aʊ̯x]",
+          "type": "linking",
+          "note": "代词 mich 词尾清辅音 ch 与 auch 词首元音连读，保持气流不断直接滑入。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "快语速中 nicht 词尾 t 在句读停顿前常弱读脱落，仅以轻短的 ch 音收尾。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +165,15 @@
       "startTime": 49.84,
       "endTime": 52.76,
       "german": "frisch gewischte Wohnzimmer rennt, während sie telefoniert.",
-      "chinese": "当她打电话时，客厅刚刚擦干净。"
+      "chinese": "刚拖干净的客厅，还一边打着电话。",
+      "liaisons": [
+        {
+          "phrase": "während sie",
+          "spoken": "wäh-rn̩-sie [ˈvɛːʁən‿ziː]",
+          "type": "assimilation",
+          "note": "während 词尾 t 在辅音 s 前常被吞音同化，直接由 n 过渡到 sie，发音更省力。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +181,15 @@
       "startTime": 52.8,
       "endTime": 54.28,
       "german": "– Ach komm schon!",
-      "chinese": "– 哦来吧！"
+      "chinese": "– 哎呀，算了吧！",
+      "liaisons": [
+        {
+          "phrase": "komm schon",
+          "spoken": "komm-schon [kɔm‿ʃoːn]",
+          "type": "assimilation",
+          "note": "两词紧连构成口语劝慰固定搭配，komm 闭唇后直接送气发 schon，不留空隙。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +197,15 @@
       "startTime": 54.32,
       "endTime": 56.08,
       "german": "Du siehst doch, dass Lisa Stress hat.",
-      "chinese": "可见丽莎的压力很大。"
+      "chinese": "你明明看得出丽莎压力很大嘛。",
+      "liaisons": [
+        {
+          "phrase": "siehst doch",
+          "spoken": "siehs-doch [ziːst‿dɔx / ziːs‿dɔx]",
+          "type": "assimilation",
+          "note": "siehst 词尾 t 与 doch 词首 d 相邻同化，只做一次齿龈爆破或轻带过，读音连贯。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +213,27 @@
       "startTime": 58.8,
       "endTime": 60.56,
       "german": "– Bist du jetzt wieder auf ihrer Seite?",
-      "chinese": "– 你现在又站在她一边了吗？"
+      "chinese": "– 你现在又站她那边了？",
+      "liaisons": [
+        {
+          "phrase": "Bist du",
+          "spoken": "bis-tu / bis-te [ˈbɪstʊ / ˈbɪstə]",
+          "type": "contraction",
+          "note": "动词 bist 与 du 在问句中常融合缩读，d 被前音 t 同化吸收，听感像 biste。"
+        },
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛt͡s]",
+          "type": "elision",
+          "note": "口语中 jetzt 词尾的 t 常脱落，只保留塞擦音 tz，跟读时尾音不要过重。"
+        },
+        {
+          "phrase": "auf ihrer",
+          "spoken": "au-fih-rer [aʊ̯f‿ˈiːʁɐ]",
+          "type": "linking",
+          "note": "介词 auf 词尾 f 与 ihrer 首元音连读，减弱喉塞音，形成顺滑的“au-fihrer”。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +241,15 @@
       "startTime": 61.52,
       "endTime": 62.96,
       "german": "– Wir haben uns wieder vertragen, ja.",
-      "chinese": "– 我们又和好了，是的。"
+      "chinese": "– 是啊，我们和好了。",
+      "liaisons": [
+        {
+          "phrase": "haben uns",
+          "spoken": "ha-bm̩-uns / ha-muns [ˈhaːbm̩‿ʊns]",
+          "type": "linking",
+          "note": "haben 缩合为双唇鼻音收尾后，直接与 uns 词首元音连读，中间不停顿。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +257,21 @@
       "startTime": 63.2,
       "endTime": 67.68,
       "german": "Außerdem ist Streit auch ein Stressfaktor, und ich muss mich entspannen.",
-      "chinese": "此外，争论也是一个压力因素，我需要放松。"
+      "chinese": "再说吵架也是压力源，我得放松一下。",
+      "liaisons": [
+        {
+          "phrase": "und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "连词 und 词尾辅音与代词 ich 跨词连读，听感接近“un-dich”，语流轻快。"
+        },
+        {
+          "phrase": "mich entspannen",
+          "spoken": "mi-chent-span-nen [mɪç‿ɛntˈʃpanən]",
+          "type": "linking",
+          "note": "mich 词尾 ch 与 entspannen 词首元音直接连读，消除喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +279,21 @@
       "startTime": 68.16,
       "endTime": 69.8,
       "german": "– Warum musst du dich entspannen?",
-      "chinese": "– 为什么你需要放松？"
+      "chinese": "– 你干嘛要放松？",
+      "liaisons": [
+        {
+          "phrase": "musst du",
+          "spoken": "mus-tu / mus-te [ˈmʊstʊ / ˈmʊstə]",
+          "type": "contraction",
+          "note": "musst 与 du 在问句中常合并缩读，两个齿龈音融合，听感接近 muste。"
+        },
+        {
+          "phrase": "dich entspannen",
+          "spoken": "di-chent-span-nen [dɪç‿ɛntˈʃpanən]",
+          "type": "linking",
+          "note": "dich 词尾清辅音 ch 与 entspannen 词首元音连读，气息不断直接过渡。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +301,7 @@
       "startTime": 69.84,
       "endTime": 71.28,
       "german": "– Darum!",
-      "chinese": "- 所以！"
+      "chinese": "– 反正就是得放松！"
     },
     {
       "id": "c21",
@@ -171,7 +309,15 @@
       "startTime": 72.08,
       "endTime": 74.44,
       "german": "– Heißt das, du behältst das Baby?",
-      "chinese": "– 这是否意味着你要留下孩子？"
+      "chinese": "– 这么说，你决定留下这个宝宝了？",
+      "liaisons": [
+        {
+          "phrase": "Heißt das",
+          "spoken": "heiß-das [haɪ̯st‿das / haɪ̯s‿das]",
+          "type": "assimilation",
+          "note": "heißt 词尾 t 在后面 das 的 d 前常弱化或同化合并，不重复爆破。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +325,21 @@
       "startTime": 74.84,
       "endTime": 79.32,
       "german": "– Du, Nina, dein Termin beim Frauenarzt, der ist doch um halb vier, oder?",
-      "chinese": "– 你，尼娜，你和妇科医生的预约是在三点半，对吧？"
+      "chinese": "– 对了，尼娜，你约的妇科医生是三点半，对吧？",
+      "liaisons": [
+        {
+          "phrase": "beim",
+          "spoken": "beim [baɪ̯m]",
+          "type": "contraction",
+          "note": "介词 bei 与冠词 dem 融合缩略为单音节词 beim，在口语中弱读过渡。"
+        },
+        {
+          "phrase": "ist doch",
+          "spoken": "is-doch [ɪs‿dɔx]",
+          "type": "elision",
+          "note": "ist 词尾 t 在辅音 d 前常弱化脱落，直接由 s 滑向 doch，听起来更自然。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +347,15 @@
       "startTime": 79.36,
       "endTime": 81.68,
       "german": "– Ja. Aber ich kann auch alleine hingehen.",
-      "chinese": "- 是的。但我也可以一个人去。"
+      "chinese": "– 对。不过我自己去也行。",
+      "liaisons": [
+        {
+          "phrase": "kann auch",
+          "spoken": "kan-nauch [kan‿aʊ̯x]",
+          "type": "linking",
+          "note": "情态动词 kann 词尾 n 与 auch 词首元音跨词连读，减弱喉塞音硬顿。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +363,21 @@
       "startTime": 81.76,
       "endTime": 84.04,
       "german": "– Das kommt gar nicht in Frage. Ich hab’s dir doch versprochen.",
-      "chinese": "——那是不可能的。我答应过你的。"
+      "chinese": "– 那绝对不行。我可是答应过你的。",
+      "liaisons": [
+        {
+          "phrase": "nicht in",
+          "spoken": "nich-tin [nɪçt‿ɪn]",
+          "type": "linking",
+          "note": "nicht 词尾清辅音 t 与介词 in 词首元音连读，听感类似“nich-tin”。"
+        },
+        {
+          "phrase": "hab’s",
+          "spoken": "habs [haps]",
+          "type": "contraction",
+          "note": "habe 与 es 缩略融合为单音节 hab’s，口语中省去中间元音，节奏紧凑。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +385,21 @@
       "startTime": 84.52,
       "endTime": 86.76,
       "german": "Während wir beim Arzt sind, kann ich auch noch ’n bisschen",
-      "chinese": "当我们去看医生时，我可以做一些事情"
+      "chinese": "陪你去看医生的时候，我还能顺便",
+      "liaisons": [
+        {
+          "phrase": "kann ich",
+          "spoken": "kan-nich [kan‿ɪç]",
+          "type": "linking",
+          "note": "动词 kann 尾音 n 与代词 ich 首元音连读，是德语日常最高频的跨词连音之一。"
+        },
+        {
+          "phrase": "’n bisschen",
+          "spoken": "’n bis-schen [n̩ ˈbɪsçən]",
+          "type": "contraction",
+          "note": "不定冠词 ein 缩略为轻短鼻音 ’n，直接附着在 bisschen 前一起念出。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +407,15 @@
       "startTime": 86.8,
       "endTime": 89.8,
       "german": "auf meinem Laptop arbeiten. Wir sehen uns in der Praxis, ja?",
-      "chinese": "在我的笔记本电脑上工作。练习赛见，好吗？"
+      "chinese": "用笔记本电脑干点活。一会儿诊所见，好吗？",
+      "liaisons": [
+        {
+          "phrase": "sehen uns",
+          "spoken": "sehn-uns [ˈzeːn‿ʊns]",
+          "type": "elision",
+          "note": "sehen 常吞去非重读 e 读成单音节 sehn，再顺势与代词 uns 连读。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +423,7 @@
       "startTime": 89.88,
       "endTime": 90.4,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好的。"
     },
     {
       "id": "c28",
@@ -227,7 +431,7 @@
       "startTime": 90.44,
       "endTime": 91.88,
       "german": "– Okay! Tschüss!",
-      "chinese": "- 好的！再见！"
+      "chinese": "– 好的！拜拜！"
     },
     {
       "id": "c29",
@@ -235,7 +439,21 @@
       "startTime": 94.32,
       "endTime": 95.92,
       "german": "– Sag mal, hast du Toilettenpapier gekauft?",
-      "chinese": "– 告诉我，你买卫生纸了吗？"
+      "chinese": "– 对了，你买卫生纸了吗？",
+      "liaisons": [
+        {
+          "phrase": "Sag mal",
+          "spoken": "sag-mal / sa-ma [zaːk‿maːl]",
+          "type": "assimilation",
+          "note": "祈使口语固定搭配，sag 词尾清化辅音 k 常弱化，快速带出后面的 mal。"
+        },
+        {
+          "phrase": "hast du",
+          "spoken": "has-tu / has-te [ˈhastʊ / ˈhastə]",
+          "type": "contraction",
+          "note": "一般疑问句中 hast 与 du 融合缩读，d 音被吸收，听感像 haste。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +461,7 @@
       "startTime": 96.0,
       "endTime": 97.32,
       "german": "– Toilettenpapier?",
-      "chinese": "- 卫生纸？"
+      "chinese": "– 卫生纸？"
     },
     {
       "id": "c31",
@@ -251,7 +469,15 @@
       "startTime": 97.8,
       "endTime": 102.56,
       "german": "Das ist ... sind Stressfaktoren, überall Stressfaktoren …",
-      "chinese": "那是……压力因素，压力因素无处不在……"
+      "chinese": "这简直……全都是压力源，到处都是压力源……",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "Da-sist / Da-sis [das‿ɪst]",
+          "type": "linking",
+          "note": "高频起句搭配，das 词尾 s 与 ist 词首元音连读，ist 尾音 t 常轻读。"
+        }
+      ]
     }
   ]
 }

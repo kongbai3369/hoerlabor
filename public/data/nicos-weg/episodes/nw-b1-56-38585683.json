@@ -11,7 +11,7 @@
       "startTime": 11.64,
       "endTime": 13.32,
       "german": "– Nachtisch.",
-      "chinese": "- 甜点。"
+      "chinese": "– 甜点来啦。"
     },
     {
       "id": "c2",
@@ -19,7 +19,7 @@
       "startTime": 13.4,
       "endTime": 14.68,
       "german": "– Sieht toll aus!",
-      "chinese": "– 看起来很棒！"
+      "chinese": "– 看起来真诱人！"
     },
     {
       "id": "c3",
@@ -27,7 +27,15 @@
       "startTime": 14.76,
       "endTime": 16.32,
       "german": "– Vielen Dank!",
-      "chinese": "- 谢谢你！"
+      "chinese": "– 非常感谢！",
+      "liaisons": [
+        {
+          "phrase": "Vielen Dank",
+          "spoken": "vie-ln̩ Dank",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音，日常道谢时轻快带过。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +43,7 @@
       "startTime": 16.44,
       "endTime": 17.48,
       "german": "– Bitte!",
-      "chinese": "- 请！"
+      "chinese": "– 不客气！"
     },
     {
       "id": "c5",
@@ -43,7 +51,21 @@
       "startTime": 18.2,
       "endTime": 20.84,
       "german": "Ich möchte nicht, dass du hungrig nach Hause gehst.",
-      "chinese": "我不想让你饿着肚子回家。"
+      "chinese": "我可不想让你饿着肚子回家。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "否定词 nicht 词尾 t 在逗号停顿前常轻读弱化。"
+        },
+        {
+          "phrase": "nach Hause",
+          "spoken": "na-chHau-se",
+          "type": "linking",
+          "note": "nach 尾音 [x] 与 Hause 顺滑衔接，声母 h 轻读带过。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +73,7 @@
       "startTime": 21.0,
       "endTime": 22.56,
       "german": "Du musst probieren!",
-      "chinese": "你一定要尝试一下！"
+      "chinese": "你一定要尝尝看！"
     },
     {
       "id": "c7",
@@ -59,7 +81,15 @@
       "startTime": 23.52,
       "endTime": 26.68,
       "german": "– Sind in Syrien alle Menschen so gastfreundlich?",
-      "chinese": "– 叙利亚人都这么好客吗？"
+      "chinese": "– 叙利亚人全都这么热情好客吗？",
+      "liaisons": [
+        {
+          "phrase": "Sind in",
+          "spoken": "sin-din [zɪnt‿ɪn]",
+          "type": "linking",
+          "note": "sind 尾音 d/t 与介词 in 连读，弱化首元音前的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +97,7 @@
       "startTime": 26.76,
       "endTime": 27.96,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 是啊。"
     },
     {
       "id": "c9",
@@ -75,7 +105,7 @@
       "startTime": 28.16,
       "endTime": 31.4,
       "german": "Aber ... in Deutschland auch.",
-      "chinese": "但是……在德国也是如此。"
+      "chinese": "不过……在德国也一样呀。"
     },
     {
       "id": "c10",
@@ -83,7 +113,21 @@
       "startTime": 32.0,
       "endTime": 36.88,
       "german": "Ich hab den Eindruck, dass viele Verhaltensregeln sehr ähnlich sind.",
-      "chinese": "我的印象是，许多行为规则都非常相似。"
+      "chinese": "我感觉很多礼仪习惯其实都挺相似的。",
+      "liaisons": [
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "口语中 habe 省略词尾 -e 简说成 hab，节奏更自然。"
+        },
+        {
+          "phrase": "hab den",
+          "spoken": "hab-dn̩",
+          "type": "assimilation",
+          "note": "hab 与弱读定冠词 den 相连，den 缩为轻短鼻音收尾。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +135,21 @@
       "startTime": 37.16,
       "endTime": 39.4,
       "german": "– Da musst du Nico fragen, er ist der Experte.",
-      "chinese": "– 你必须问尼科，他是专家。"
+      "chinese": "– 这你得问尼科，他才是这方面的行家。",
+      "liaisons": [
+        {
+          "phrase": "musst du",
+          "spoken": "muss-tu / muss-te [ˈmʊstə]",
+          "type": "contraction",
+          "note": "助动词尾音 st 与代词 du 在口语中常合读为 musstu。"
+        },
+        {
+          "phrase": "er ist",
+          "spoken": "e-rist [eːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "er 与 ist 顺滑连读，减弱 ist 首元音前的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +157,7 @@
       "startTime": 39.44,
       "endTime": 40.48,
       "german": "– Hm?",
-      "chinese": "- 唔？"
+      "chinese": "– 嗯？"
     },
     {
       "id": "c13",
@@ -107,7 +165,15 @@
       "startTime": 41.96,
       "endTime": 45.64,
       "german": "– Ich verstehe. Darum die Frage nach der Familie.",
-      "chinese": "- 我明白。因此，关于家庭的问题。"
+      "chinese": "– 我明白了，难怪你刚才问起家里人呢。",
+      "liaisons": [
+        {
+          "phrase": "nach der",
+          "spoken": "nach-dɐ [naːx‿dɐ]",
+          "type": "elision",
+          "note": "介词短语中的定冠词 der 弱读，r 变为轻短央元音 [ɐ]。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +181,21 @@
       "startTime": 45.8,
       "endTime": 50.12,
       "german": "– Ich habe gelesen, dass es höflich ist, zu fragen, wie es der Familie geht.",
-      "chinese": "– 我读到询问家人过得怎么样是有礼貌的。"
+      "chinese": "– 我之前读到说，问候对方家人的近况比较有礼貌。",
+      "liaisons": [
+        {
+          "phrase": "dass es",
+          "spoken": "da-ses [das‿əs]",
+          "type": "linking",
+          "note": "dass 尾音 s 与弱读代词 es 连读，听感如同“da-ses”。"
+        },
+        {
+          "phrase": "wie es",
+          "spoken": "wie-es / wies",
+          "type": "linking",
+          "note": "wie 与弱读的 es 连成一体，es 常弱化接近单音节。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +203,7 @@
       "startTime": 50.28,
       "endTime": 54.0,
       "german": "– Wenn man die Familie kennt, ja.",
-      "chinese": "– 如果你认识这个家庭，是的。"
+      "chinese": "– 要是本来就认识对方家人，那是挺礼貌的。"
     },
     {
       "id": "c16",
@@ -131,7 +211,15 @@
       "startTime": 56.64,
       "endTime": 60.84,
       "german": "Aber es ist toll, dass du dich informiert hast.",
-      "chinese": "但很高兴您了解情况。"
+      "chinese": "不过你能提前做功课了解一下，真的很棒。",
+      "liaisons": [
+        {
+          "phrase": "es ist",
+          "spoken": "e-sist [əs‿ɪst]",
+          "type": "linking",
+          "note": "代词 es 与动词 ist 连读，喉塞音弱化后顺滑过渡。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +227,7 @@
       "startTime": 62.08,
       "endTime": 64.08,
       "german": "– Auf Wiedersehen!",
-      "chinese": "- 再见！"
+      "chinese": "– 再见！"
     },
     {
       "id": "c18",
@@ -147,7 +235,15 @@
       "startTime": 66.32,
       "endTime": 69.16,
       "german": "– Tschüss! Und vielen Dank für das tolle Essen.",
-      "chinese": "- 再见！并感谢您提供的美味佳肴。"
+      "chinese": "– 拜拜！谢谢你们准备这么美味的饭菜！",
+      "liaisons": [
+        {
+          "phrase": "vielen Dank",
+          "spoken": "vie-ln̩ Dank",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音，连向 Dank 更显自然。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +251,7 @@
       "startTime": 70.44,
       "endTime": 71.44,
       "german": "– Bis bald!",
-      "chinese": "- 再见！"
+      "chinese": "– 回头见！"
     },
     {
       "id": "c20",
@@ -163,7 +259,7 @@
       "startTime": 71.48,
       "endTime": 72.92,
       "german": "– Danke.",
-      "chinese": "- 谢谢。"
+      "chinese": "– 谢谢。"
     },
     {
       "id": "c21",
@@ -171,7 +267,15 @@
       "startTime": 75.56,
       "endTime": 79.08,
       "german": "– Selma und du – das ist ja wohl glasklar.",
-      "chinese": "– 塞尔玛和你 – 这是非常清楚的。"
+      "chinese": "– 你和塞尔玛嘛——这不明摆着嘛。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 首元音连读，ist 尾音 t 常轻读。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +283,21 @@
       "startTime": 79.64,
       "endTime": 83.32,
       "german": "– Leider nicht. Es ist sogar ziemlich kompliziert …",
-      "chinese": "- 不幸的是没有。其实是相当复杂的..."
+      "chinese": "– 可惜并不是。其实情况相当复杂……",
+      "liaisons": [
+        {
+          "phrase": "Leider nicht",
+          "spoken": "lei-der nich [ˈlaɪ̯dɐ nɪç]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在句末弱读脱落，整体语气显出无奈。"
+        },
+        {
+          "phrase": "Es ist",
+          "spoken": "e-sist [əs‿ɪst]",
+          "type": "linking",
+          "note": "es 与 ist 顺滑连读，不刻意加喉塞音停顿。"
+        }
+      ]
     }
   ]
 }

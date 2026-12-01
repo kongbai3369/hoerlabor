@@ -11,7 +11,7 @@
       "startTime": 16.8,
       "endTime": 19.0,
       "german": "– Also, das gibt maximal die Note Vier.",
-      "chinese": "– 嗯，最高等级为四。"
+      "chinese": "– 嗯，这最多只能得四分。"
     },
     {
       "id": "c2",
@@ -19,7 +19,7 @@
       "startTime": 19.04,
       "endTime": 21.52,
       "german": "– Pff! Ich will dich mal sehen …",
-      "chinese": "——噗！我要见你..."
+      "chinese": "– 切！我倒想看看你来做……"
     },
     {
       "id": "c3",
@@ -27,7 +27,7 @@
       "startTime": 23.24,
       "endTime": 25.04,
       "german": "– Kein Problem.",
-      "chinese": "- 没问题。"
+      "chinese": "– 没问题。"
     },
     {
       "id": "c4",
@@ -35,7 +35,15 @@
       "startTime": 25.88,
       "endTime": 27.4,
       "german": "Pass auf!",
-      "chinese": "当心！"
+      "chinese": "看好了！",
+      "liaisons": [
+        {
+          "phrase": "Pass auf",
+          "spoken": "pas-sauf [pas‿aʊ̯f]",
+          "type": "linking",
+          "note": "“Pass”尾音[s]与后词元音[aʊ̯]直接连读，喉塞音弱化，连成“pas-sauf”。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +51,15 @@
       "startTime": 30.64,
       "endTime": 32.68,
       "german": "– Ja, und runter!",
-      "chinese": "– 是的，向下！"
+      "chinese": "– 好，往下压！",
+      "liaisons": [
+        {
+          "phrase": "und runter",
+          "spoken": "un runter [ʊn ˈʁʊntɐ]",
+          "type": "elision",
+          "note": "“und”在辅音“r”前常吞掉词尾“-d”，轻读作“un”，再顺滑带出“runter”。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +67,15 @@
       "startTime": 33.2,
       "endTime": 34.92,
       "german": "– Ich krieg das nicht so gut hin.",
-      "chinese": "– 我做得不太好。"
+      "chinese": "– 我不太做得来。",
+      "liaisons": [
+        {
+          "phrase": "nicht so",
+          "spoken": "nich so [nɪç zoː]",
+          "type": "elision",
+          "note": "日常快语速中“nicht”词尾“-t”常脱落，听感接近“nich”，再衔接“so”。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +83,15 @@
       "startTime": 34.96,
       "endTime": 36.72,
       "german": "Wahrscheinlich, weil ich lange keinen Sport mehr gemacht hab.",
-      "chinese": "可能是因为我已经很久没有运动了。"
+      "chinese": "大概是因为我很久没做运动了。",
+      "liaisons": [
+        {
+          "phrase": "gemacht hab",
+          "spoken": "ge-macht-hab [ɡəˈmaxt‿ap]",
+          "type": "elision",
+          "note": "口语中“habe”省去词尾“-e”作“hab”，弱读时首音[h]也常弱化并与前词连读。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +99,7 @@
       "startTime": 36.76,
       "endTime": 38.4,
       "german": "Sport war früher mein Lieblingsfach.",
-      "chinese": "体育曾经是我最喜欢的科目。"
+      "chinese": "体育以前是我最喜欢的科目。"
     },
     {
       "id": "c9",
@@ -75,7 +107,7 @@
       "startTime": 38.44,
       "endTime": 38.96,
       "german": "– Ernsthaft?",
-      "chinese": "- 严重地？"
+      "chinese": "– 认真的吗？"
     },
     {
       "id": "c10",
@@ -83,7 +115,7 @@
       "startTime": 39.0,
       "endTime": 40.08,
       "german": "– Mhm, deins nicht?",
-      "chinese": "– 嗯，不是你的？"
+      "chinese": "– 嗯，你的不是吗？"
     },
     {
       "id": "c11",
@@ -91,7 +123,7 @@
       "startTime": 40.12,
       "endTime": 41.08,
       "german": "– Ne!",
-      "chinese": "- 不！"
+      "chinese": "– 不是！"
     },
     {
       "id": "c12",
@@ -99,7 +131,15 @@
       "startTime": 41.4,
       "endTime": 44.4,
       "german": "Meine Lieblingsfächer waren Deutsch und Geschichte.",
-      "chinese": "我最喜欢的科目是德语和历史。"
+      "chinese": "我最喜欢的科目是德语和历史。",
+      "liaisons": [
+        {
+          "phrase": "und Geschichte",
+          "spoken": "un Ge-schich-te [ʊn ɡəˈʃɪçtə]",
+          "type": "elision",
+          "note": "“und”在辅音“G”前常脱落词尾“-d”而弱读为“un”，让句中节奏更流畅。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +147,7 @@
       "startTime": 44.44,
       "endTime": 45.72,
       "german": "– Oh Gott!",
-      "chinese": "- 天啊！"
+      "chinese": "– 天哪！"
     },
     {
       "id": "c14",
@@ -115,7 +155,21 @@
       "startTime": 45.8,
       "endTime": 47.64,
       "german": "Die mochte ich überhaupt nicht.",
-      "chinese": "我一点也不喜欢他们。"
+      "chinese": "这两门课我以前一点也不喜欢。",
+      "liaisons": [
+        {
+          "phrase": "mochte ich",
+          "spoken": "moch-te-ich [ˈmɔxtə‿ɪç]",
+          "type": "linking",
+          "note": "“mochte”弱读词尾“-e”后顺滑连向“ich”，听起来像连成“moch-te-ich”。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "“nicht”在口语中常吞掉词尾“-t”，轻读为“nich”，注意不要漏听否定含义。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +177,15 @@
       "startTime": 47.76,
       "endTime": 52.8,
       "german": "Wahrscheinlich, weil meine Lehrerin mir immer schlechte Noten gegeben hat.",
-      "chinese": "可能是因为我的老师总是给我不好的成绩。"
+      "chinese": "大概是因为我以前的女老师总是给我打低分。",
+      "liaisons": [
+        {
+          "phrase": "gegeben",
+          "spoken": "ge-ge-bm̩ [ɡəˈɡeːbm̩]",
+          "type": "assimilation",
+          "note": "“gegeben”词尾“-en”同化为双唇成音节鼻音[m̩]，快读时常听作“ge-ge-bm̩”。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +193,15 @@
       "startTime": 53.0,
       "endTime": 54.6,
       "german": "– Wahrscheinlich hat sie dir schlechte Noten gegeben,",
-      "chinese": "– 她可能给你的成绩很差，"
+      "chinese": "– 她大概给你打低分，",
+      "liaisons": [
+        {
+          "phrase": "gegeben",
+          "spoken": "ge-ge-bm̩ [ɡəˈɡeːbm̩]",
+          "type": "assimilation",
+          "note": "词尾“-en”受前面双唇音[b]同化，弱读成成音节鼻音[m̩]，收音短促自然。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +209,7 @@
       "startTime": 54.68,
       "endTime": 56.32,
       "german": "weil du schlecht warst.",
-      "chinese": "因为你很糟糕。"
+      "chinese": "是因为你当时太差了。"
     },
     {
       "id": "c18",
@@ -147,7 +217,7 @@
       "startTime": 56.68,
       "endTime": 59.2,
       "german": "– Ich konnte Naturwissenschaften immer ziemlich gut:",
-      "chinese": "– 我一直很擅长科学："
+      "chinese": "– 我以前理科一直学得挺好："
     },
     {
       "id": "c19",
@@ -155,7 +225,7 @@
       "startTime": 59.24,
       "endTime": 61.24,
       "german": "Physik, Bio,",
-      "chinese": "物理学、生物、"
+      "chinese": "物理、生物、"
     },
     {
       "id": "c20",
@@ -163,7 +233,7 @@
       "startTime": 61.28,
       "endTime": 62.96,
       "german": "Chemie …",
-      "chinese": "化学…"
+      "chinese": "化学……"
     },
     {
       "id": "c21",
@@ -179,7 +249,15 @@
       "startTime": 64.84,
       "endTime": 67.44,
       "german": "Aber Deutsch und Geschichte …",
-      "chinese": "但是德语和历史......"
+      "chinese": "但德语和历史……",
+      "liaisons": [
+        {
+          "phrase": "und Geschichte",
+          "spoken": "un Ge-schich-te [ʊn ɡəˈʃɪçtə]",
+          "type": "elision",
+          "note": "“und”在辅音“G”前词尾“-d”脱落，轻读为“un”，避免重读成完整音节。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +265,7 @@
       "startTime": 67.48,
       "endTime": 69.16,
       "german": "– Ich fand Mathe immer superätzend!",
-      "chinese": "– 我总是觉得数学超级烦人！"
+      "chinese": "– 我以前一直觉得数学超级讨厌！"
     },
     {
       "id": "c24",
@@ -195,7 +273,15 @@
       "startTime": 69.2,
       "endTime": 71.12,
       "german": "– Ich find das hier superätzend.",
-      "chinese": "– 我觉得这超级烦人。"
+      "chinese": "– 我觉得你们这样才超级烦人。",
+      "liaisons": [
+        {
+          "phrase": "Ich find",
+          "spoken": "ich find [ɪç fɪnt]",
+          "type": "elision",
+          "note": "口语中第一人称动词“finde”常省去词尾“-e”读作“find”，发音干脆利落。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +289,7 @@
       "startTime": 71.2,
       "endTime": 73.0,
       "german": "Entschuldige bitte!",
-      "chinese": "对不起，请原谅！"
+      "chinese": "不好意思打扰一下！"
     },
     {
       "id": "c26",
@@ -211,7 +297,15 @@
       "startTime": 73.88,
       "endTime": 75.24,
       "german": "– Geht’s auch ein bisschen leiser?",
-      "chinese": "– 能安静一点吗？"
+      "chinese": "– 能不能稍微小声点？",
+      "liaisons": [
+        {
+          "phrase": "Geht’s",
+          "spoken": "geht’s [ɡeːts]",
+          "type": "contraction",
+          "note": "“geht es”在口语中高频缩略合并为单音节“geht’s”，[t]与[s]合读为[ts]。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +313,15 @@
       "startTime": 75.32,
       "endTime": 77.36,
       "german": "Manche Menschen wollen arbeiten!",
-      "chinese": "有些人想工作！"
+      "chinese": "有的人还要工作呢！",
+      "liaisons": [
+        {
+          "phrase": "arbeiten",
+          "spoken": "ar-bei-tn̩ [ˈaʁbaɪ̯tn̩]",
+          "type": "assimilation",
+          "note": "“-ten”弱读为[t]加鼻音成音节[n̩]，省去中间央元音，跟读时舌尖抵住上齿龈直接成音。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +329,15 @@
       "startTime": 79.72,
       "endTime": 81.24,
       "german": "– Also wenn ihre Laune nicht besser wird,",
-      "chinese": "– 所以如果你的心情没有好转，"
+      "chinese": "– 要是她的情绪再不好转，",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "口语快速否定中“nicht”常省去词尾“-t”读作“nich”，顺滑过渡到“besser”。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +345,15 @@
       "startTime": 81.28,
       "endTime": 84.32,
       "german": "dann ... dann zieh ich aus.",
-      "chinese": "那……那我就搬出去。"
+      "chinese": "那……那我就搬出去。",
+      "liaisons": [
+        {
+          "phrase": "zieh ich",
+          "spoken": "zie-hich [ˈtsiː‿ɪç]",
+          "type": "linking",
+          "note": "“zieh”中的“h”不发音，长元音[iː]直接滑向代词“ich”的[ɪç]，连读作“zie-hich”。"
+        }
+      ]
     }
   ]
 }

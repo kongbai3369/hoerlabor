@@ -19,7 +19,15 @@
       "startTime": 14.8,
       "endTime": 16.36,
       "german": "Was liest du?",
-      "chinese": "你在读什么？"
+      "chinese": "你在看什么呢？",
+      "liaisons": [
+        {
+          "phrase": "liest du",
+          "spoken": "lies-te / lies-tu [ˈliːstə]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与主语 du 融合，t/d 合并常读作 lies-te。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,15 @@
       "startTime": 16.4,
       "endTime": 19.4,
       "german": "– Das Architekturbüro hat ein neues Wohnungsbauprojekt.",
-      "chinese": "– 建筑公司有一个新的住房项目。"
+      "chinese": "– 这家建筑事务所有个新的住宅建设项目。",
+      "liaisons": [
+        {
+          "phrase": "hat ein",
+          "spoken": "ha-tein [hat‿aɪ̯n]",
+          "type": "linking",
+          "note": "动词 hat 尾辅音 t 与不定冠词 ein 首元音连读，减弱喉塞音。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +51,15 @@
       "startTime": 19.44,
       "endTime": 21.84,
       "german": "Auf dem Gebiet eines ehemaligen Tagebaus im Ruhrgebiet",
-      "chinese": "位于鲁尔区的一个前露天矿场遗址上"
+      "chinese": "在鲁尔区一处废弃露天矿场的土地上，",
+      "liaisons": [
+        {
+          "phrase": "Gebiet eines",
+          "spoken": "Ge-bie-tei-nes [ɡəˈbiːt‿aɪ̯nəs]",
+          "type": "linking",
+          "note": "名词尾音 t 与属格冠词 eines 首元音连读，使长定语衔接自然。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +67,15 @@
       "startTime": 21.88,
       "endTime": 24.88,
       "german": "werden ökologische Wohnungen für verschiedene Generationen gebaut.",
-      "chinese": "正在为不同世代建造生态住房。"
+      "chinese": "将建造适合不同代际人群的生态住宅。",
+      "liaisons": [
+        {
+          "phrase": "werden ökologische",
+          "spoken": "wer-dn̩‿ö-ko-lo-gi-sche [ˈveːɐ̯dn̩‿økoˈloːɡɪʃə]",
+          "type": "linking",
+          "note": "werden 尾鼻音同化为成音节 n̩ 后与后续元音自然连读。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +83,15 @@
       "startTime": 24.92,
       "endTime": 26.72,
       "german": "Ich informiere mich darüber.",
-      "chinese": "我会了解更多相关信息。"
+      "chinese": "我正在了解一下这方面的情况。",
+      "liaisons": [
+        {
+          "phrase": "Ich informiere",
+          "spoken": "I-chin-for-mie-re [ɪç‿ɪnfɔʁˈmiːʁə]",
+          "type": "linking",
+          "note": "主语 ich 尾音与动词 informiere 首元音连读，减少喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +99,7 @@
       "startTime": 26.8,
       "endTime": 28.36,
       "german": "– Tagebau?",
-      "chinese": "– 露天采矿？"
+      "chinese": "– 露天矿场？"
     },
     {
       "id": "c8",
@@ -67,7 +107,15 @@
       "startTime": 34.36,
       "endTime": 37.44,
       "german": "– Während des industriellen Zeitalters um 1800",
-      "chinese": "– 1800年左右的工业时代"
+      "chinese": "– 在1800年前后的工业时代，",
+      "liaisons": [
+        {
+          "phrase": "Zeitalters um",
+          "spoken": "Zeit-al-ter-sum [ˈtsaɪ̯tʔaltɐs‿ʊm]",
+          "type": "linking",
+          "note": "属格词尾 -s 与介词 um 首元音连读，使时间状语过渡更流畅。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +123,15 @@
       "startTime": 37.48,
       "endTime": 40.52,
       "german": "entdeckte man im Ruhrgebiet große Kohlevorkommen.",
-      "chinese": "鲁尔区发现了大型煤炭矿藏。"
+      "chinese": "人们在鲁尔区发现了大型煤炭矿藏。",
+      "liaisons": [
+        {
+          "phrase": "man im",
+          "spoken": "ma-nim [man‿ɪm]",
+          "type": "linking",
+          "note": "代词 man 尾鼻音 n 与介词 im 连读，听感紧凑如同一词。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +139,15 @@
       "startTime": 40.56,
       "endTime": 43.76,
       "german": "Seitdem wurde im Ruhrgebiet unter schweren Arbeitsbedingungen",
-      "chinese": "从那时起，鲁尔区的工作条件就变得十分困难"
+      "chinese": "从那时起，鲁尔区就在艰苦的作业条件下",
+      "liaisons": [
+        {
+          "phrase": "wurde im",
+          "spoken": "wur-d‿im [ˈvʊʁdə‿ɪm]",
+          "type": "linking",
+          "note": "wurde 词尾弱元音 -e 与介词 im 首元音滑连，语流不停顿。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +155,7 @@
       "startTime": 43.8,
       "endTime": 45.68,
       "german": "viel Bergbau betrieben.",
-      "chinese": "进行了大量的采矿工作。"
+      "chinese": "进行了大规模的采矿作业。"
     },
     {
       "id": "c12",
@@ -99,7 +163,15 @@
       "startTime": 45.72,
       "endTime": 49.8,
       "german": "Die Region hatte während des Aufschwungs fast sechs Millionen Einwohner.",
-      "chinese": "在繁荣时期，该地区有近六百万居民。"
+      "chinese": "在经济繁荣时期，该地区曾有近六百万人口。",
+      "liaisons": [
+        {
+          "phrase": "des Aufschwungs",
+          "spoken": "de-sAuf-schwungs [dɛs‿ˈaʊ̯fʃvʊŋs]",
+          "type": "linking",
+          "note": "定冠词 des 尾音 s 与后续名词首元音轻柔连读。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +179,15 @@
       "startTime": 49.84,
       "endTime": 52.64,
       "german": "Heute ist die Nachfrage an Braun- und Steinkohle gesunken",
-      "chinese": "如今，对褐煤和硬煤的需求已经下降"
+      "chinese": "如今，对褐煤和硬煤的需求下降了，",
+      "liaisons": [
+        {
+          "phrase": "Braun- und",
+          "spoken": "Brau-nund [ˈbʁaʊ̯n‿ʊnt]",
+          "type": "linking",
+          "note": "词尾鼻音 n 与连词 und 首元音连读，und 尾音 d 常轻读。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +195,7 @@
       "startTime": 52.68,
       "endTime": 55.4,
       "german": "und deshalb werden viele Bergwerke geschlossen.",
-      "chinese": "这就是许多矿井被关闭的原因。"
+      "chinese": "因此许多矿井都被关闭了。"
     },
     {
       "id": "c15",
@@ -123,7 +203,21 @@
       "startTime": 55.52,
       "endTime": 58.48,
       "german": "Und die Frage ist: Was macht man mit ihnen?",
-      "chinese": "问题是：你用它们做什么？"
+      "chinese": "而问题在于：该拿这些矿井怎么办呢？",
+      "liaisons": [
+        {
+          "phrase": "ist",
+          "spoken": "is [ɪs]",
+          "type": "elision",
+          "note": "口语中 ist 词尾 -t 在停顿前常弱读脱落，听作 is。"
+        },
+        {
+          "phrase": "mit ihnen",
+          "spoken": "mi-tih-nen [mɪt‿ˈiːnən]",
+          "type": "linking",
+          "note": "介词 mit 尾音 t 与代词 ihnen 首元音连读，减弱喉塞音。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +225,15 @@
       "startTime": 58.52,
       "endTime": 61.32,
       "german": "Schrebergärten kann man nicht überall bauen.",
-      "chinese": "你不能到处建造分配花园。"
+      "chinese": "总不能到处都拿来建市民小花园吧。",
+      "liaisons": [
+        {
+          "phrase": "nicht überall",
+          "spoken": "ni-chü-ber-all [ˈnɪç(t)‿ˈyːbɐʔal]",
+          "type": "linking",
+          "note": "nicht 尾音 -t 常弱读脱落，由擦音直接与 überall 首元音连读。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +241,7 @@
       "startTime": 62.0,
       "endTime": 63.52,
       "german": "Zufrieden?",
-      "chinese": "使满意？"
+      "chinese": "这下满意了吗？"
     },
     {
       "id": "c18",
@@ -147,7 +249,15 @@
       "startTime": 64.28,
       "endTime": 67.16,
       "german": "– Selma, achte auf deinen Ton!",
-      "chinese": "– 塞尔玛，注意你的语气！"
+      "chinese": "– 塞尔玛，注意你说话的语气！",
+      "liaisons": [
+        {
+          "phrase": "achte auf",
+          "spoken": "ach-te‿auf [ˈaxtə‿aʊ̯f]",
+          "type": "linking",
+          "note": "动词词尾弱音 -e 与介词 auf 首元音自然滑连，避免生硬断开。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +265,15 @@
       "startTime": 67.24,
       "endTime": 71.0,
       "german": "Du musst mich und deine[n] Vater verstehen.",
-      "chinese": "你必须理解我和你的父亲。"
+      "chinese": "你得理解我和你爸爸。",
+      "liaisons": [
+        {
+          "phrase": "und",
+          "spoken": "un [ʊn]",
+          "type": "elision",
+          "note": "在辅音 d 前 und 词尾 -d 常弱读脱落，轻读作 un。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +281,7 @@
       "startTime": 73.96,
       "endTime": 76.56,
       "german": "– Und wer versteht mich?",
-      "chinese": "– 谁能理解我？"
+      "chinese": "– 那谁来理解我呢？"
     },
     {
       "id": "c21",
@@ -171,7 +289,15 @@
       "startTime": 97.36,
       "endTime": 103.2,
       "german": "Hey, Lisa. Ich brauche deine Hilfe!",
-      "chinese": "嘿，丽莎。我需要你的帮助！"
+      "chinese": "嗨，丽莎，我需要你帮个忙！",
+      "liaisons": [
+        {
+          "phrase": "brauche",
+          "spoken": "brauch [bʁaʊ̯x]",
+          "type": "elision",
+          "note": "日常口语中第一人称单数动词词尾 -e 常轻读脱落，听作 brauch。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +305,7 @@
       "startTime": 103.36,
       "endTime": 105.56,
       "german": "Liebe Grüße, Selma.",
-      "chinese": "亲切的问候，塞尔玛。"
+      "chinese": "祝好，塞尔玛。"
     }
   ]
 }

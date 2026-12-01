@@ -11,7 +11,15 @@
       "startTime": 10.04,
       "endTime": 11.88,
       "german": "– Das haben Sie geschrieben?",
-      "chinese": "——这是你写的？"
+      "chinese": "– 这是您写的吗？",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在口语中发生鼻音同化，常弱化为成音节辅音 -m̩，连读更顺滑。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 12.08,
       "endTime": 13.48,
       "german": "Das ist super.",
-      "chinese": "那太棒了。"
+      "chinese": "写得真棒。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist / da-sis [daˈsɪst]",
+          "type": "linking",
+          "note": "das 词尾 s 与 ist 首元音跨词连读，快语速下 ist 词尾 t 常轻微弱化。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,15 @@
       "startTime": 13.52,
       "endTime": 15.52,
       "german": "Haben Sie die Bewerbung denn auch abgeschickt?",
-      "chinese": "你也寄了申请吗？"
+      "chinese": "那您把求职信寄出去了吗？",
+      "liaisons": [
+        {
+          "phrase": "denn auch",
+          "spoken": "de-nauch [dɛn‿aʊ̯x]",
+          "type": "linking",
+          "note": "denn 词尾鼻音 n 与 auch 词首元音连读，喉塞音弱化，注意区分“也”的语气。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +59,15 @@
       "startTime": 15.56,
       "endTime": 17.96,
       "german": "– Nein, der Text war nicht für eine bestimmte Bewerbung,",
-      "chinese": "– 不，该文本并非针对特定应用，"
+      "chinese": "– 没有，这篇文章不是针对某一份具体申请写的，",
+      "liaisons": [
+        {
+          "phrase": "nicht für",
+          "spoken": "nich für [nɪç fyːɐ̯]",
+          "type": "elision",
+          "note": "辅音 f 前 nicht 词尾的 -t 在日常口语中常吞音脱落，听感接近 nich。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +75,7 @@
       "startTime": 18.0,
       "endTime": 20.2,
       "german": "sondern nur eine Übung in meinem Sprachkurs.",
-      "chinese": "但这只是我语言课程中的一个练习。"
+      "chinese": "只是我语言班上的一次练习。"
     },
     {
       "id": "c6",
@@ -51,7 +83,15 @@
       "startTime": 20.24,
       "endTime": 23.36,
       "german": "– Dann wird es Zeit, dass wir die Theorie in die Praxis umsetzen.",
-      "chinese": "– 那么是时候我们将理论付诸实践了。"
+      "chinese": "– 那现在正是我们把理论付诸实践的时候了。",
+      "liaisons": [
+        {
+          "phrase": "wird es",
+          "spoken": "wir-des [vɪʁd‿əs]",
+          "type": "linking",
+          "note": "wird 词尾辅音与非重读代词 es 跨词连读，跟读时一气呵成。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +99,15 @@
       "startTime": 23.8,
       "endTime": 26.44,
       "german": "Sie haben jetzt hier eine Aufenthaltserlaubnis.",
-      "chinese": "您现在在这里拥有居留许可。"
+      "chinese": "您现在在这里已经拿到居留许可了。",
+      "liaisons": [
+        {
+          "phrase": "jetzt hier",
+          "spoken": "jetz hier [jɛt͡s hiːɐ̯]",
+          "type": "elision",
+          "note": "jetzt 词尾的 -t 在辅音 h 前常弱读脱落，口语听感接近 jetz hier。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +115,15 @@
       "startTime": 26.48,
       "endTime": 29.56,
       "german": "Mit dieser Erlaubnis dürfen Sie nicht nur in Deutschland wohnen,",
-      "chinese": "有了这个许可，您不仅可以在德国居住，"
+      "chinese": "凭借这份许可，您不仅可以在德国居住，",
+      "liaisons": [
+        {
+          "phrase": "nicht nur",
+          "spoken": "nich nur [nɪç nuːɐ̯]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在鼻音 n 前常省略，与 nur 连贯读出而不停顿。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +131,15 @@
       "startTime": 29.76,
       "endTime": 32.52,
       "german": "sondern können hier auch arbeiten oder studieren.",
-      "chinese": "但也可以在这里工作或学习。"
+      "chinese": "而且也能在这里工作或上大学。",
+      "liaisons": [
+        {
+          "phrase": "hier auch",
+          "spoken": "hie-rauch [hiːɐ̯‿aʊ̯x]",
+          "type": "linking",
+          "note": "hier 词尾元音化的 r 与 auch 词首元音滑音相连，喉塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +147,21 @@
       "startTime": 33.48,
       "endTime": 36.36,
       "german": "Sie haben die B1-Prüfung bestanden und wie ich das hier so sehe,",
-      "chinese": "你已经通过了 B1 考试，正如我在这里看到的，"
+      "chinese": "您已经通过了 B1 考试，照我目前来看，",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "haben 口语中非重读音节 -en 鼻音同化并压缩，听感短促紧凑。"
+        },
+        {
+          "phrase": "und wie",
+          "spoken": "un wie [ʊn viː]",
+          "type": "elision",
+          "note": "und 词尾 -d 在辅音 w 前常弱读脱落，只保留短促的 un。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +169,15 @@
       "startTime": 36.4,
       "endTime": 38.52,
       "german": "ist B2 auch für Sie gar kein Problem.",
-      "chinese": "B2对你来说也不成问题。"
+      "chinese": "B2 对您来说也完全不成问题。",
+      "liaisons": [
+        {
+          "phrase": "ist",
+          "spoken": "is [ɪs]",
+          "type": "elision",
+          "note": "ist 在快语速辅音前常省去词尾 -t，听起来像轻读的 is。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +185,15 @@
       "startTime": 38.56,
       "endTime": 41.84,
       "german": "Haben Sie schon mal über die Möglichkeit nachgedacht, hier zu studieren?",
-      "chinese": "你有没有想过在这里学习的可能性？"
+      "chinese": "您有没有考虑过在这里读大学呢？",
+      "liaisons": [
+        {
+          "phrase": "mal über",
+          "spoken": "ma-lüber [maːl‿ˈyːbɐ]",
+          "type": "linking",
+          "note": "mal 词尾 l 与 über 首元音顺滑连读，减弱了元音前的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +201,7 @@
       "startTime": 42.68,
       "endTime": 44.84,
       "german": "– Ja, aber …",
-      "chinese": "- 是的，但是……"
+      "chinese": "– 想过，可是……"
     },
     {
       "id": "c14",
@@ -115,7 +209,15 @@
       "startTime": 45.4,
       "endTime": 47.76,
       "german": "– Sie wissen nicht, was Sie studieren möchten?",
-      "chinese": "– 不知道你想学什么？"
+      "chinese": "– 您不知道自己想学什么专业吗？",
+      "liaisons": [
+        {
+          "phrase": "wissen",
+          "spoken": "wis-sn̩ [ˈvɪsn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 -n̩，与前面的 s 顺滑同化相接。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +225,15 @@
       "startTime": 47.88,
       "endTime": 50.24,
       "german": "– Selma ist sehr gut mit Zahlen.",
-      "chinese": "– 塞尔玛非常擅长数字。"
+      "chinese": "– 塞尔玛对数字很在行。",
+      "liaisons": [
+        {
+          "phrase": "ist sehr",
+          "spoken": "is sehr [ɪs zeːɐ̯]",
+          "type": "elision",
+          "note": "ist 词尾 -t 在后词首音 s 前容易吞音脱落，避免与 s 产生磕绊。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +241,15 @@
       "startTime": 51.28,
       "endTime": 53.72,
       "german": "– Interessieren Sie sich für ein technisches Fach?",
-      "chinese": "– 您对技术主题感兴趣吗？"
+      "chinese": "– 您对理工科专业感兴趣吗？",
+      "liaisons": [
+        {
+          "phrase": "für ein",
+          "spoken": "fü-rein [fyːɐ̯‿aɪ̯n]",
+          "type": "linking",
+          "note": "für 词尾 r 音与不定冠词 ein 顺滑连读，语流不断开。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +257,7 @@
       "startTime": 54.28,
       "endTime": 57.08,
       "german": "– Eigentlich macht mir kreative Arbeit mehr Spaß.",
-      "chinese": "– 事实上我更喜欢创造性的工作。"
+      "chinese": "– 其实我更喜欢富有创意的工作。"
     },
     {
       "id": "c18",
@@ -147,7 +265,15 @@
       "startTime": 57.32,
       "endTime": 60.48,
       "german": "– Nun, es gibt viele Berufe, in denen man nicht nur technisch",
-      "chinese": "– 嗯，有很多职业，你不仅仅是技术人员"
+      "chinese": "– 嗯，有很多职业不仅要求对技术",
+      "liaisons": [
+        {
+          "phrase": "nicht nur",
+          "spoken": "nich nur [nɪç nuːɐ̯]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在辅音 n 前弱读脱落，这是高频否定短语的典型口语读法。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +281,21 @@
       "startTime": 60.52,
       "endTime": 64.04,
       "german": "und mathematisch interessiert, sondern auch kreativ sein muss.",
-      "chinese": "而且对数学感兴趣，还必须有创造力。"
+      "chinese": "和数学感兴趣，同时也需要具备创造力。",
+      "liaisons": [
+        {
+          "phrase": "und mathematisch",
+          "spoken": "un mathematisch [ʊn mateˈmaːtɪʃ]",
+          "type": "elision",
+          "note": "连词 und 在辅音 m 前常省去词尾 -d，轻快带过。"
+        },
+        {
+          "phrase": "sondern auch",
+          "spoken": "son-der-nauch [ˈzɔndɐn‿aʊ̯x]",
+          "type": "linking",
+          "note": "sondern 词尾鼻音 n 与 auch 词首元音跨词连读，听感柔和连贯。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +303,7 @@
       "startTime": 64.2,
       "endTime": 68.04,
       "german": "Vielleicht interessieren Sie sich für die Arbeit im Produktdesign",
-      "chinese": "也许您对产品设计工作感兴趣"
+      "chinese": "也许您会对产品设计方面的工作感兴趣，"
     },
     {
       "id": "c21",
@@ -171,7 +311,7 @@
       "startTime": 68.32,
       "endTime": 70.52,
       "german": "oder im Social-Media-Bereich.",
-      "chinese": "或在社交媒体领域。"
+      "chinese": "或者是社交媒体领域的工作。"
     },
     {
       "id": "c22",
@@ -179,7 +319,7 @@
       "startTime": 70.76,
       "endTime": 72.32,
       "german": "Mein Vorschlag:",
-      "chinese": "我的建议："
+      "chinese": "我的建议是："
     },
     {
       "id": "c23",
@@ -187,7 +327,21 @@
       "startTime": 72.36,
       "endTime": 74.92,
       "german": "Bewerben Sie sich für ein Praktikum in einer Firma.",
-      "chinese": "申请公司实习。"
+      "chinese": "去申请一家公司的实习。",
+      "liaisons": [
+        {
+          "phrase": "für ein",
+          "spoken": "fü-rein [fyːɐ̯‿aɪ̯n]",
+          "type": "linking",
+          "note": "介词 für 与不定冠词 ein 跨词连音，减弱喉塞音。"
+        },
+        {
+          "phrase": "in einer",
+          "spoken": "i-neiner [ɪn‿ˈaɪ̯nɐ]",
+          "type": "linking",
+          "note": "介词 in 词尾 n 与 einer 首元音连读，在听感上合为一个音节起头。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +349,15 @@
       "startTime": 74.96,
       "endTime": 78.12,
       "german": "Dann sehen Sie, ob Ihnen die Arbeit Spaß macht, okay?",
-      "chinese": "然后看看你是否喜欢这份工作，好吗？"
+      "chinese": "这样您就能看看自己喜不喜欢这份工作，好吗？",
+      "liaisons": [
+        {
+          "phrase": "ob Ihnen",
+          "spoken": "o-bIhnen [ɔp‿ˈiːnən]",
+          "type": "linking",
+          "note": "ob 词尾清化辅音 [p] 与尊称代词 Ihnen 首元音连读，衔接紧密。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +365,21 @@
       "startTime": 78.32,
       "endTime": 81.88,
       "german": "Ich such Ihnen mal etwas Informationsmaterial raus.",
-      "chinese": "我会帮你找一些资料。"
+      "chinese": "我来给您找点相关资料吧。",
+      "liaisons": [
+        {
+          "phrase": "such",
+          "spoken": "such [zuːx]",
+          "type": "elision",
+          "note": "动词第一人称现在时词尾 -e 在日常口语中省略，suche 简读为 such。"
+        },
+        {
+          "phrase": "such Ihnen",
+          "spoken": "su-chIhnen [zuːx‿ˈiːnən]",
+          "type": "linking",
+          "note": "such 词尾摩擦音与 Ihnen 词首长元音跨词连读，听感上如同一词。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -219,7 +395,7 @@
       "startTime": 86.08,
       "endTime": 87.96,
       "german": "– Bitte schön!",
-      "chinese": "- 请！"
+      "chinese": "– 不客气！"
     }
   ]
 }

@@ -11,7 +11,7 @@
       "startTime": 8.96,
       "endTime": 11.4,
       "german": "– Mein Bruder hat sich total verändert.",
-      "chinese": "——我的哥哥完全变了。"
+      "chinese": "– 我哥完全变了个人。"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 12.8,
       "endTime": 16.8,
       "german": "Die letzten Wochen waren ... großartig mit ihm.",
-      "chinese": "过去几周对他来说……很棒。"
+      "chinese": "最近这几周和他在一起……真是太棒了。",
+      "liaisons": [
+        {
+          "phrase": "mit ihm",
+          "spoken": "mi-tihm [mɪt‿iːm]",
+          "type": "linking",
+          "note": "介词 mit 词尾 t 与 ihm 首元音跨词连读，过渡顺滑。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,7 @@
       "startTime": 18.48,
       "endTime": 21.36,
       "german": "– Apropos großartig:",
-      "chinese": "– 说到伟大："
+      "chinese": "– 说到太棒了："
     },
     {
       "id": "c4",
@@ -35,7 +43,21 @@
       "startTime": 21.48,
       "endTime": 22.72,
       "german": "Ich hab ein paar gute Tipps für dich,",
-      "chinese": "我有一些好的建议给你"
+      "chinese": "我刚好有几个好建议给你，",
+      "liaisons": [
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hab [ɪç hap]",
+          "type": "elision",
+          "note": "habe 在口语中省去词尾 -e 读作 hab，轻快简短。"
+        },
+        {
+          "phrase": "hab ein",
+          "spoken": "ha-bein [haːb‿aɪ̯n]",
+          "type": "linking",
+          "note": "hab 词尾与 ein 首元音跨词连读，省去喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +65,15 @@
       "startTime": 22.76,
       "endTime": 26.12,
       "german": "damit du gut auf dein Bewerbungsgespräch vorbereitet bist.",
-      "chinese": "以便您为面试做好充分准备。"
+      "chinese": "好让你为求职面试做好充分准备。",
+      "liaisons": [
+        {
+          "phrase": "gut auf",
+          "spoken": "gu-tauf [ɡuːt‿aʊ̯f]",
+          "type": "linking",
+          "note": "gut 词尾 t 与 auf 首元音连读，注意声门不刻意停顿。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +81,15 @@
       "startTime": 26.2,
       "endTime": 27.76,
       "german": "– Wie meinst du das?",
-      "chinese": "- 你是什么意思？"
+      "chinese": "– 你这话是什么意思？",
+      "liaisons": [
+        {
+          "phrase": "meinst du",
+          "spoken": "meins-tu / meins-te [maɪ̯nstə]",
+          "type": "contraction",
+          "note": "meinst 与 du 在问句中常融合连读，du 弱化为 -te。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +97,21 @@
       "startTime": 30.52,
       "endTime": 33.28,
       "german": "– Ich hab eine Zusage für das Praktikum!",
-      "chinese": "– 我已被接受实习！"
+      "chinese": "– 我拿到那个实习的录取通知啦！",
+      "liaisons": [
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hab [ɪç hap]",
+          "type": "elision",
+          "note": "habe 省略词尾 -e，形成更紧凑的口语动词形态 hab。"
+        },
+        {
+          "phrase": "hab eine",
+          "spoken": "ha-beine [haːb‿aɪ̯nə]",
+          "type": "linking",
+          "note": "hab 词尾与 eine 首元音顺滑连读，语流连贯。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +119,7 @@
       "startTime": 34.2,
       "endTime": 35.96,
       "german": "– Wirklich? Wow! – Ja!",
-      "chinese": "- 真的吗？哇！ - 是的！"
+      "chinese": "– 真的吗？哇！ – 对呀！"
     },
     {
       "id": "c9",
@@ -75,7 +127,21 @@
       "startTime": 36.72,
       "endTime": 39.88,
       "german": "– Davon hast du mir gar nix erzählt. Wann war denn das Bewerbungsgespräch?",
-      "chinese": "– 你什么也没告诉我。什么时候面试的？"
+      "chinese": "– 这事儿你之前可一点儿没跟我提过呀。面试是什么时候？",
+      "liaisons": [
+        {
+          "phrase": "hast du",
+          "spoken": "has-tu / has-te [hastə]",
+          "type": "contraction",
+          "note": "hast 与 du 在口语问句中常融合为一词，听感接近 has-te。"
+        },
+        {
+          "phrase": "gar nix",
+          "spoken": "gar nix [ɡaːɐ̯ nɪks]",
+          "type": "elision",
+          "note": "nichts 的典型口语缩略/吞音变体 nix，在日常对话中极为常见。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +149,7 @@
       "startTime": 39.92,
       "endTime": 41.36,
       "german": "– Heute Vormittag.",
-      "chinese": "– 今天早上。"
+      "chinese": "– 今天上午。"
     },
     {
       "id": "c11",
@@ -91,7 +157,15 @@
       "startTime": 41.4,
       "endTime": 44.92,
       "german": "Es war gar nicht so schlimm, sondern eigentlich sogar ziemlich angenehm.",
-      "chinese": "这并没有那么糟糕，事实上，这实际上是相当愉快的。"
+      "chinese": "一点儿也没那么可怕，其实气氛还挺愉快的。",
+      "liaisons": [
+        {
+          "phrase": "nicht so",
+          "spoken": "nich so [nɪç zoː]",
+          "type": "elision",
+          "note": "nicht 在辅音 s 前常吞去词尾 -t，轻读作 nich so。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +173,15 @@
       "startTime": 45.0,
       "endTime": 47.56,
       "german": "Mit Lisas Hilfe war ich wirklich gut vorbereitet.",
-      "chinese": "在丽莎的帮助下，我真的做好了充分的准备。"
+      "chinese": "多亏丽莎帮忙，我准备得非常充分。",
+      "liaisons": [
+        {
+          "phrase": "war ich",
+          "spoken": "wa-rich [vaːɐ̯‿ɪç]",
+          "type": "linking",
+          "note": "war 词尾 r 音与 ich 首元音连读，衔接流畅。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +189,7 @@
       "startTime": 47.6,
       "endTime": 51.0,
       "german": "Sie hat mir gesagt, um bei Bewerbungsgesprächen zu überzeugen,",
-      "chinese": "她告诉我，为了在工作面试中留下深刻的印象，"
+      "chinese": "她告诉过我，要想在求职面试中给人留下好印象，"
     },
     {
       "id": "c14",
@@ -115,7 +197,21 @@
       "startTime": 51.04,
       "endTime": 53.0,
       "german": "muss man auf ein paar Sachen achten.",
-      "chinese": "你必须注意一些事情。"
+      "chinese": "就得注意几个细节。",
+      "liaisons": [
+        {
+          "phrase": "auf ein",
+          "spoken": "au-fein [aʊ̯f‿aɪ̯n]",
+          "type": "linking",
+          "note": "auf 词尾 f 与 ein 首元音连读，消除中间停顿。"
+        },
+        {
+          "phrase": "Sachen achten",
+          "spoken": "sa-chn̩‿achten [ˈzaxn̩‿ˈaxtn̩]",
+          "type": "assimilation",
+          "note": "Sachen 词尾同化为成音节鼻音 -n̩，并与 achten 首元音顺滑相接。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +219,15 @@
       "startTime": 53.04,
       "endTime": 54.32,
       "german": "– Zum Beispiel?",
-      "chinese": "- 例如？"
+      "chinese": "– 比如说呢？",
+      "liaisons": [
+        {
+          "phrase": "Zum",
+          "spoken": "zum [t͡sʊm]",
+          "type": "contraction",
+          "note": "zu + dem 的标准缩略形式，合为一个音节读出。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +235,15 @@
       "startTime": 54.36,
       "endTime": 58.16,
       "german": "– Du solltest dich vorher über die Ausbildung und die Schule informieren.",
-      "chinese": "– 您应该事先了解培训和学校的情况。"
+      "chinese": "– 你应该事先了解清楚职业培训和学校的情况。",
+      "liaisons": [
+        {
+          "phrase": "und die",
+          "spoken": "un die [ʊn diː]",
+          "type": "elision",
+          "note": "und 在辅音 d 前吞音合并，只保留轻短的 un。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +251,27 @@
       "startTime": 58.2,
       "endTime": 61.28,
       "german": "Das hab ich auch gemacht und deshalb war ich wohl auch gar nicht so aufgeregt",
-      "chinese": "我也这么做了，这可能就是我不那么兴奋的原因"
+      "chinese": "我就是这么做的，所以当时大概也没那么紧张，",
+      "liaisons": [
+        {
+          "phrase": "hab ich",
+          "spoken": "ha-bich [haːb‿ɪç]",
+          "type": "linking",
+          "note": "habe 省去词尾 -e 后与 ich 首元音连读，高频合读作 ha-bich。"
+        },
+        {
+          "phrase": "war ich",
+          "spoken": "wa-rich [vaːɐ̯‿ɪç]",
+          "type": "linking",
+          "note": "war 与 ich 跨词连读，日常语速下不带喉塞音停顿。"
+        },
+        {
+          "phrase": "nicht so",
+          "spoken": "nich so [nɪç zoː]",
+          "type": "elision",
+          "note": "nicht 在辅音 s 前省去词尾 -t，轻快连读。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +279,21 @@
       "startTime": 61.32,
       "endTime": 63.64,
       "german": "und habe alle Fragen sofort verstanden!",
-      "chinese": "并立即理解了所有问题！"
+      "chinese": "而且所有问题一下子就听懂了！",
+      "liaisons": [
+        {
+          "phrase": "und habe",
+          "spoken": "un habe [ʊn ˈhaːbə]",
+          "type": "elision",
+          "note": "und 在辅音 h 前常弱读省去词尾 -d，简读作 un。"
+        },
+        {
+          "phrase": "habe alle",
+          "spoken": "ha-balle [haːb‿ˈalə]",
+          "type": "linking",
+          "note": "habe 词尾非重读 -e 弱化并让 b 直接与 alle 首元音连读。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +301,15 @@
       "startTime": 63.72,
       "endTime": 64.76,
       "german": "– Du bist unglaublich!",
-      "chinese": "- 你太棒了！"
+      "chinese": "– 你真是太厉害了！",
+      "liaisons": [
+        {
+          "phrase": "bist unglaublich",
+          "spoken": "bis-tunglaublich [bɪst‿ˈʊnɡlaʊ̯plɪç]",
+          "type": "linking",
+          "note": "bist 词尾的 t 与 unglaublich 首元音连读，衔接自然。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +317,15 @@
       "startTime": 64.84,
       "endTime": 66.8,
       "german": "– Sie haben sofort zugesagt.",
-      "chinese": "——他们立刻同意了。"
+      "chinese": "– 他们当场就答应录用我了。",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 受唇音 b 影响发生鼻音同化，读作成音节 -m̩。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +333,21 @@
       "startTime": 66.84,
       "endTime": 68.8,
       "german": "Ich muss ihnen nur noch ein paar Dokumente schicken,",
-      "chinese": "我只需要寄给你一些文件"
+      "chinese": "我只需要再给他们发几份文件过去，",
+      "liaisons": [
+        {
+          "phrase": "muss ihnen",
+          "spoken": "mu-sihnen [mʊs‿ˈiːnən]",
+          "type": "linking",
+          "note": "muss 词尾 s 与 ihnen 首元音连读，语流不断开。"
+        },
+        {
+          "phrase": "noch ein",
+          "spoken": "no-chein [nɔx‿aɪ̯n]",
+          "type": "linking",
+          "note": "noch 词尾小舌擦音与 ein 首元音跨词连音。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +355,15 @@
       "startTime": 68.84,
       "endTime": 70.44,
       "german": "um schnell anfangen zu können.",
-      "chinese": "快速上手。"
+      "chinese": "就能很快开始实习了。",
+      "liaisons": [
+        {
+          "phrase": "anfangen",
+          "spoken": "an-fangn̩ [ˈanfaŋn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化同化为成音节鼻音 -n̩，紧接前面的软腭鼻音。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +371,15 @@
       "startTime": 70.48,
       "endTime": 72.8,
       "german": "– Das müssen wir feiern. Hm?",
-      "chinese": "– 我们必须庆祝这一点。嗯？"
+      "chinese": "– 这我们得好好庆祝一下，嗯？",
+      "liaisons": [
+        {
+          "phrase": "müssen wir",
+          "spoken": "müs-sn̩ wir [ˈmʏsn̩ viːɐ̯]",
+          "type": "assimilation",
+          "note": "müssen 词尾弱读为成音节鼻音 -n̩，与 wir 顺滑衔接。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +387,7 @@
       "startTime": 73.32,
       "endTime": 74.88,
       "german": "– Ich würde gerne, aber …",
-      "chinese": "– 我愿意，但是……"
+      "chinese": "– 我很想去，可是……"
     },
     {
       "id": "c25",
@@ -203,7 +395,21 @@
       "startTime": 74.92,
       "endTime": 77.32,
       "german": "ich muss jetzt gehen, damit ich rechtzeitig zu Hause bin.",
-      "chinese": "我现在得走了，这样我才能准时回家。"
+      "chinese": "我现在得走了，这样才能按时回到家。",
+      "liaisons": [
+        {
+          "phrase": "jetzt gehen",
+          "spoken": "jetz gehen [jɛt͡s ˈɡeːən]",
+          "type": "elision",
+          "note": "jetzt 词尾 -t 在辅音 g 前常脱落，听感接近 jetz gehen。"
+        },
+        {
+          "phrase": "damit ich",
+          "spoken": "da-mi-tich [daˈmɪt‿ɪç]",
+          "type": "linking",
+          "note": "damit 词尾 t 与非重读代词 ich 连读，节奏紧密。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +417,15 @@
       "startTime": 78.0,
       "endTime": 81.16,
       "german": "– Wieso? Ich dachte, deine Eltern kontrollieren dich nicht mehr so sehr.",
-      "chinese": "- 怎么会？我以为你的父母不再那么控制你了。"
+      "chinese": "– 为什么呀？我以为你爸妈现在已经没管你管得那么严了呢。",
+      "liaisons": [
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mehr [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在鼻音 m 前常省去，弱读为 nich mehr。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +433,21 @@
       "startTime": 81.24,
       "endTime": 84.4,
       "german": "– Ja. Und so soll es jetzt auch bleiben!",
-      "chinese": "- 是的。现在就应该这样！"
+      "chinese": "– 是啊。正因如此，以后也得继续保持这样才行！",
+      "liaisons": [
+        {
+          "phrase": "soll es",
+          "spoken": "sol-les [zɔl‿əs]",
+          "type": "linking",
+          "note": "soll 词尾 l 与非重读代词 es 跨词连读，合为一个节奏群。"
+        },
+        {
+          "phrase": "jetzt auch",
+          "spoken": "jetz-tauch [jɛt͡s‿taʊ̯x]",
+          "type": "linking",
+          "note": "jetzt 词尾 t 与 auch 首元音顺滑连读，减弱了元音前的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +455,15 @@
       "startTime": 86.16,
       "endTime": 87.84,
       "german": "Wir sehen uns!",
-      "chinese": "再见！"
+      "chinese": "回头见！",
+      "liaisons": [
+        {
+          "phrase": "sehen uns",
+          "spoken": "seh-nuns [ˈzeːən‿ʊns]",
+          "type": "linking",
+          "note": "sehen 词尾弱读音节与 uns 首元音连读，听感紧凑流畅。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +471,7 @@
       "startTime": 87.96,
       "endTime": 89.64,
       "german": "Bis dann!",
-      "chinese": "到时候见！"
+      "chinese": "待会儿见！"
     }
   ]
 }

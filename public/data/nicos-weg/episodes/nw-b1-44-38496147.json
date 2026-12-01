@@ -11,7 +11,7 @@
       "startTime": 9.16,
       "endTime": 10.56,
       "german": "– Guten Tag, Frau González!",
-      "chinese": "– 你好，冈萨雷斯女士！"
+      "chinese": "– 您好，冈萨雷斯女士！"
     },
     {
       "id": "c2",
@@ -27,7 +27,21 @@
       "startTime": 11.2,
       "endTime": 13.16,
       "german": "– Könnte ich bitte einen Kaffee haben?",
-      "chinese": "– 我可以喝杯咖啡吗？"
+      "chinese": "– 请给我来杯咖啡好吗？",
+      "liaisons": [
+        {
+          "phrase": "Könnte ich",
+          "spoken": "könn-te‿ich / könn-tich [ˈkœntə‿ɪç]",
+          "type": "linking",
+          "note": "词尾非重读 -e 弱化并顺滑连向 ich，快速口语听感近 könn-tich。"
+        },
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 吞掉 e 并同化为双唇鼻音 m̩，跟读时轻收尾即可。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +49,7 @@
       "startTime": 13.2,
       "endTime": 14.48,
       "german": "– Gerne.",
-      "chinese": "- 很高兴。"
+      "chinese": "– 好的，没问题。"
     },
     {
       "id": "c5",
@@ -43,7 +57,15 @@
       "startTime": 15.84,
       "endTime": 17.36,
       "german": "– Wie geht es Ihnen?",
-      "chinese": "- 你好吗？"
+      "chinese": "– 您最近好吗？",
+      "liaisons": [
+        {
+          "phrase": "geht es Ihnen",
+          "spoken": "geh-te-sIh-nen [ɡeːt‿əs‿ˈiːnən]",
+          "type": "linking",
+          "note": "geht 尾音 t 连 es，es 尾音 s 连 Ihnen，三词一气呵成。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +73,7 @@
       "startTime": 17.68,
       "endTime": 18.92,
       "german": "– Danke, gut.",
-      "chinese": "- 谢谢很好。"
+      "chinese": "– 挺好的，谢谢。"
     },
     {
       "id": "c7",
@@ -59,7 +81,15 @@
       "startTime": 18.96,
       "endTime": 20.16,
       "german": "Aber vielleicht bald nicht mehr,",
-      "chinese": "但也许不会很快，"
+      "chinese": "不过可能很快就不行了，",
+      "liaisons": [
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mehr [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "辅音 m 前 nicht 词尾 t 常脱落弱读为 nich，顺滑连向 mehr。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +97,15 @@
       "startTime": 20.2,
       "endTime": 22.68,
       "german": "wenn weiterhin jeder seine Abgase in die Luft bläst.",
-      "chinese": "如果每个人都继续将废气排放到空气中。"
+      "chinese": "要是大家还继续往空气里排废气的话。",
+      "liaisons": [
+        {
+          "phrase": "seine Abgase",
+          "spoken": "sei-ne‿Ab-ga-se [ˈzaɪ̯nə‿ˈapɡaːzə]",
+          "type": "linking",
+          "note": "词尾 -e 与重读元音开头的 Abgase 柔顺过渡，不作生硬顿挫。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +113,7 @@
       "startTime": 22.72,
       "endTime": 23.72,
       "german": "– Hm?",
-      "chinese": "- 唔？"
+      "chinese": "– 嗯？"
     },
     {
       "id": "c10",
@@ -83,7 +121,7 @@
       "startTime": 23.88,
       "endTime": 25.48,
       "german": "– Nicht Sie …",
-      "chinese": "– 不是你……"
+      "chinese": "– 不是说您……"
     },
     {
       "id": "c11",
@@ -99,7 +137,21 @@
       "startTime": 27.76,
       "endTime": 30.04,
       "german": "– Wenn er minutenlang seinen Motor nicht abstellt,",
-      "chinese": "– 如果他几分钟内不关闭引擎，"
+      "chinese": "– 他一连好几分钟都不熄火，",
+      "liaisons": [
+        {
+          "phrase": "Wenn er",
+          "spoken": "wen-ner [vɛn‿eːɐ̯]",
+          "type": "linking",
+          "note": "连词 wenn 尾音 n 直接连读代词 er，消除喉塞音停顿。"
+        },
+        {
+          "phrase": "nicht abstellt",
+          "spoken": "nich-tab-stellt [nɪçt‿ˈapʃtɛlt]",
+          "type": "linking",
+          "note": "nicht 尾音 t 连读后续可分前缀 ab-，跟读时自然衔接不停顿。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +159,15 @@
       "startTime": 30.08,
       "endTime": 31.64,
       "german": "dann ist das nicht nur Lärmbelästigung.",
-      "chinese": "那么这不仅仅是噪音污染。"
+      "chinese": "这就不只是噪音扰民了，",
+      "liaisons": [
+        {
+          "phrase": "nicht nur",
+          "spoken": "nich nur [nɪç nuːɐ̯]",
+          "type": "elision",
+          "note": "辅音 n 前 nicht 尾音 t 常脱落弱读，直接顺滑接上 nur。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +175,15 @@
       "startTime": 31.68,
       "endTime": 33.52,
       "german": "Es ist auch schlecht für die Umwelt!",
-      "chinese": "对环境也不好！"
+      "chinese": "而且对环境也很不好！",
+      "liaisons": [
+        {
+          "phrase": "Es ist auch",
+          "spoken": "e-sis-tauch [ɛs‿ɪst‿aʊ̯x]",
+          "type": "linking",
+          "note": "es、ist、auch 三个词尾辅音与后词首元音连续滑音连读。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +191,15 @@
       "startTime": 33.72,
       "endTime": 36.8,
       "german": "– Vielleicht wollte er den Wagen aufheizen.",
-      "chinese": "– 也许他想加热汽车。"
+      "chinese": "– 也许他只是想先开暖风热热车。",
+      "liaisons": [
+        {
+          "phrase": "wollte er",
+          "spoken": "woll-ter [ˈvɔltə‿eːɐ̯]",
+          "type": "linking",
+          "note": "词尾弱读 -e 与代词 er 相连融合，口语听感接近 woll-ter。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +207,15 @@
       "startTime": 37.68,
       "endTime": 40.36,
       "german": "– Wenn die Belastung weiter zunimmt und die",
-      "chinese": "– 如果负载继续增加并且"
+      "chinese": "– 要是污染负荷继续加重，而且",
+      "liaisons": [
+        {
+          "phrase": "und die",
+          "spoken": "un die [ʊn diː]",
+          "type": "elision",
+          "note": "连词 und 在同部位辅音 d 前词尾 d 脱落合并，轻读成 un die。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +223,15 @@
       "startTime": 40.4,
       "endTime": 42.64,
       "german": "Klimaprognosen der Forscher und Experten eintreten,",
-      "chinese": "研究人员和专家的气候预测成真，"
+      "chinese": "科学家和专家们的气候预测真应验的话，",
+      "liaisons": [
+        {
+          "phrase": "und Experten",
+          "spoken": "un-dEx-per-tn̩ [ʊnt‿ɛksˈpɛʁtn̩]",
+          "type": "linking",
+          "note": "und 尾音与 Experten 首元音连读，同时词尾 -en 弱化为成音节 [n̩]。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +239,15 @@
       "startTime": 42.68,
       "endTime": 45.56,
       "german": "dann wird sich hier bald sowieso alles erwärmen.",
-      "chinese": "无论如何，这里的一切很快就会变暖。"
+      "chinese": "那这儿过不了多久反正全都得变暖。",
+      "liaisons": [
+        {
+          "phrase": "alles erwärmen",
+          "spoken": "al-le-ser-wär-mn̩ [ˈaləs‿ɛɐ̯ˈvɛʁmn̩]",
+          "type": "linking",
+          "note": "alles 尾音 s 与元音开头的 erwärmen 连读，中间不断音。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +255,15 @@
       "startTime": 45.6,
       "endTime": 47.44,
       "german": "Herzlichen Glückwunsch!",
-      "chinese": "恭喜！"
+      "chinese": "那可真是恭喜了！",
+      "liaisons": [
+        {
+          "phrase": "Herzlichen",
+          "spoken": "herz-li-chn̩ [ˈhɛʁt͡slɪçn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读吞掉 e 成鼻音 [n̩]，带动整词发音轻快自然。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +271,15 @@
       "startTime": 47.48,
       "endTime": 50.4,
       "german": "– Also, ich wäre nicht böse über eine Klimaänderung.",
-      "chinese": "– 嗯，我不会对气候变化感到愤怒。"
+      "chinese": "– 说实话，真要气候变暖一点，我倒也不介意。",
+      "liaisons": [
+        {
+          "phrase": "böse über",
+          "spoken": "bö-se‿ü-ber [ˈbøːzə‿ˈyːbɐ]",
+          "type": "linking",
+          "note": "böse 词尾弱读 -e 直接滑向 über 首元音，不作生硬喉塞停顿。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +287,15 @@
       "startTime": 50.44,
       "endTime": 52.88,
       "german": "Die Kälte heute ist wirklich furchtbar.",
-      "chinese": "今天的寒冷实在是太可怕了。"
+      "chinese": "今天这天冷得真是够受的。",
+      "liaisons": [
+        {
+          "phrase": "heute ist",
+          "spoken": "heu-te‿is [ˈhɔɪ̯tə‿ɪs]",
+          "type": "elision",
+          "note": "ist 在日常口语中词尾 t 常脱落弱读为 is，并与前词尾滑连。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +303,15 @@
       "startTime": 53.4,
       "endTime": 55.6,
       "german": "– Die globale Erwärmung ist eine Tatsache.",
-      "chinese": "– 全球变暖是一个事实。"
+      "chinese": "– 全球变暖可是铁一般的事实。",
+      "liaisons": [
+        {
+          "phrase": "ist eine",
+          "spoken": "is-tei-ne [ɪst‿aɪ̯nə]",
+          "type": "linking",
+          "note": "ist 尾音 t 连读不定冠词 eine，消除中间喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +319,15 @@
       "startTime": 55.64,
       "endTime": 57.08,
       "german": "Es wird immer wärmer.",
-      "chinese": "天气越来越暖和了。"
+      "chinese": "气候正变得越来越暖。",
+      "liaisons": [
+        {
+          "phrase": "wird immer",
+          "spoken": "wir-tim-mer [vɪʁt‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "wird 尾音清化 t 直接连读 immer 首元音，听感接近 wir-tim-mer。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +335,15 @@
       "startTime": 57.12,
       "endTime": 60.28,
       "german": "Und es werden immer mehr Treibhausgase in die Atmosphäre geblasen.",
-      "chinese": "越来越多的温室气体被释放到大气中。"
+      "chinese": "而且越来越多的温室气体正被排到大气层里。",
+      "liaisons": [
+        {
+          "phrase": "Und es",
+          "spoken": "un-des [ʊnt‿əs]",
+          "type": "linking",
+          "note": "und 尾音与弱读代词 es 连读，快速顺滑带出后半句。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +351,15 @@
       "startTime": 60.32,
       "endTime": 61.48,
       "german": "Von Menschen wie Herrn Murz!",
-      "chinese": "来自像穆尔兹先生这样的人！"
+      "chinese": "就是穆尔兹先生这种人干的！",
+      "liaisons": [
+        {
+          "phrase": "Menschen",
+          "spoken": "Men-schn̩ [ˈmɛnʃn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 吞掉弱读 e，直接在擦音 [ʃ] 后形成鼻音成音节 [n̩]。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +367,15 @@
       "startTime": 61.52,
       "endTime": 63.96,
       "german": "– Ach, nun kommen Sie schon.",
-      "chinese": "– 哦，来吧。"
+      "chinese": "– 哎呀，您可别这么较真啦。",
+      "liaisons": [
+        {
+          "phrase": "kommen Sie",
+          "spoken": "kom-mn̩ Sie [ˈkɔmn̩‿ziː]",
+          "type": "assimilation",
+          "note": "kommen 词尾 -en 弱化吞音成鼻音 [n̩]，顺滑衔接敬称 Sie。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +383,21 @@
       "startTime": 64.0,
       "endTime": 67.56,
       "german": "– Was zahlt der Ihnen eigentlich, damit Sie ihm das alles durchgehen lassen?",
-      "chinese": "– 他到底付给你多少钱才让他逃脱这一切？"
+      "chinese": "– 他到底给了您多少钱，让您这么纵容他？",
+      "liaisons": [
+        {
+          "phrase": "der Ihnen",
+          "spoken": "de-rIh-nen [deːɐ̯‿ˈiːnən]",
+          "type": "linking",
+          "note": "der 尾音弱化 r 顺滑连读 Ihnen 首元音，避免生硬切音。"
+        },
+        {
+          "phrase": "das alles",
+          "spoken": "da-sal-les [das‿ˈaləs]",
+          "type": "linking",
+          "note": "das 尾音 s 与 alles 首元音连读，两个词衔接得非常紧密。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +405,15 @@
       "startTime": 67.64,
       "endTime": 70.16,
       "german": "– Mehr als Sie …",
-      "chinese": "– 比你还多……"
+      "chinese": "– 比您多……",
+      "liaisons": [
+        {
+          "phrase": "Mehr als",
+          "spoken": "meh-rals [meːɐ̯‿als]",
+          "type": "linking",
+          "note": "mehr 尾音 r 与 als 首元音连读，听感顺滑自然不断音。"
+        }
+      ]
     }
   ]
 }

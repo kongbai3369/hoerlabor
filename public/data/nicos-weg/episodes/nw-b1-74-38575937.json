@@ -11,7 +11,15 @@
       "startTime": 14.76,
       "endTime": 16.56,
       "german": "– So, ihr Lieben. Heute werden wir für euch",
-      "chinese": "– 好吧，亲爱的。今天我们将为您"
+      "chinese": "– 好了，亲爱的朋友们。今天我们要为你们",
+      "liaisons": [
+        {
+          "phrase": "für euch",
+          "spoken": "fü-reuch [fyːɐ̯‿ɔʏ̯ç]",
+          "type": "linking",
+          "note": "für 词尾 r 与 euch 词首元音顺滑连读，注意圆唇过渡。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,7 @@
       "startTime": 16.6,
       "endTime": 18.92,
       "german": "unser erstes verrückt klingendes Gericht kochen.",
-      "chinese": "烹饪我们的第一道听起来很疯狂的菜。"
+      "chinese": "做我们第一道名字听起来很奇特的菜。"
     },
     {
       "id": "c3",
@@ -27,7 +35,15 @@
       "startTime": 18.96,
       "endTime": 22.2,
       "german": "Wenn ihr Ideen, Fragen oder Anregungen habt, lasst es uns wissen!",
-      "chinese": "如果您有想法、问题或建议，请告诉我们！"
+      "chinese": "如果你们有任何想法、问题或建议，请告诉我们！",
+      "liaisons": [
+        {
+          "phrase": "lasst es uns",
+          "spoken": "lass-te-suns [last‿əs‿ʊns]",
+          "type": "linking",
+          "note": "三词连续连音，两个代词轻读依附于动词后。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +51,7 @@
       "startTime": 22.88,
       "endTime": 24.24,
       "german": "– Das ganze Rezept",
-      "chinese": "– 整个食谱"
+      "chinese": "– 完整的食谱"
     },
     {
       "id": "c5",
@@ -43,7 +59,15 @@
       "startTime": 24.32,
       "endTime": 27.96,
       "german": "und die Zutaten dazu haben wir euch in die Beschreibung geschrieben.",
-      "chinese": "我们已经在描述中为您写下了成分。"
+      "chinese": "和所需食材，我们都已经给你们写在视频简介里了。",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在 b 后同化为鼻音成音节，快读常作 ham。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +75,15 @@
       "startTime": 28.52,
       "endTime": 32.36,
       "german": "Und wie das alles zubereitet wird, zeigen wir euch in dem Video.",
-      "chinese": "我们将在视频中向您展示这一切是如何准备的。"
+      "chinese": "至于具体怎么做，我们就在这期视频里展示给你们看。",
+      "liaisons": [
+        {
+          "phrase": "das alles",
+          "spoken": "da-salles [das‿ˈaləs]",
+          "type": "linking",
+          "note": "词尾 s 与 alles 词首元音连读，避免生硬断开。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +91,15 @@
       "startTime": 33.0,
       "endTime": 35.04,
       "german": "– Dieses Mal gibt es „Himmel und Erde“.",
-      "chinese": "——这次是《天地》。"
+      "chinese": "– 这一次要做“天堂与大地”（Himmel und Erde）。",
+      "liaisons": [
+        {
+          "phrase": "gibt es",
+          "spoken": "gib-tes [ɡiːpt‿əs]",
+          "type": "linking",
+          "note": "词尾 t 与 es 连读，日常口语常缩略为 gibt’s。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +107,15 @@
       "startTime": 35.08,
       "endTime": 37.28,
       "german": "Das ist ein Gericht aus der westfälischen Region",
-      "chinese": "这是一道来自威斯特伐利亚地区的菜肴"
+      "chinese": "这是一道来自威斯特法伦地区的菜肴，",
+      "liaisons": [
+        {
+          "phrase": "Das ist ein",
+          "spoken": "Da-sis-tein [das‿ɪst‿aɪ̯n]",
+          "type": "linking",
+          "note": "三词连续连音，注意前两个 s 保持清音不浊化。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +123,7 @@
       "startTime": 37.32,
       "endTime": 38.6,
       "german": "im Westen Deutschlands.",
-      "chinese": "在德国西部。"
+      "chinese": "位于德国西部。"
     },
     {
       "id": "c10",
@@ -83,7 +131,7 @@
       "startTime": 40.64,
       "endTime": 41.64,
       "german": "– Dazu",
-      "chinese": "- 此外"
+      "chinese": "– 做这道菜时，"
     },
     {
       "id": "c11",
@@ -91,7 +139,7 @@
       "startTime": 42.16,
       "endTime": 44.8,
       "german": "werden zuerst die Kartoffeln geschält,",
-      "chinese": "首先将土豆去皮，"
+      "chinese": "要先给土豆削皮、"
     },
     {
       "id": "c12",
@@ -99,7 +147,7 @@
       "startTime": 45.52,
       "endTime": 46.48,
       "german": "gewaschen",
-      "chinese": "洗过的"
+      "chinese": "洗净，"
     },
     {
       "id": "c13",
@@ -107,7 +155,15 @@
       "startTime": 46.72,
       "endTime": 48.84,
       "german": "und ein bisschen klein geschnitten.",
-      "chinese": "并切得小一点。"
+      "chinese": "然后稍微切小块一些。",
+      "liaisons": [
+        {
+          "phrase": "und ein",
+          "spoken": "un-dein [ʊnt‿aɪ̯n]",
+          "type": "linking",
+          "note": "词尾 d 清化后与 ein 连读，整体轻快带过。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +171,7 @@
       "startTime": 49.68,
       "endTime": 50.8,
       "german": "– Übrigens:",
-      "chinese": "- 顺便一提："
+      "chinese": "– 顺便一提："
     },
     {
       "id": "c15",
@@ -123,7 +179,15 @@
       "startTime": 51.12,
       "endTime": 53.52,
       "german": "So alt und traditionell kann das Gericht gar nicht sein.",
-      "chinese": "这道菜不可能那么古老和传统。"
+      "chinese": "这道菜其实并没有那么古老和传统。",
+      "liaisons": [
+        {
+          "phrase": "gar nicht",
+          "spoken": "gar nich [ɡaːɐ̯ nɪç]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在辅音前弱读脱落，轻读为 nich。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -139,7 +203,7 @@
       "startTime": 54.6,
       "endTime": 56.48,
       "german": "Die Kartoffel ist zwar mittlerweile „typisch deutsch“,",
-      "chinese": "马铃薯现在是“典型的德国”，"
+      "chinese": "土豆如今虽然成了“典型的德国代表”，"
     },
     {
       "id": "c18",
@@ -147,7 +211,15 @@
       "startTime": 56.52,
       "endTime": 58.96,
       "german": "aber ihr Ursprung liegt gar nicht in Deutschland.",
-      "chinese": "但他们的起源根本不在德国。"
+      "chinese": "但它的原产地根本不在德国。",
+      "liaisons": [
+        {
+          "phrase": "nicht in",
+          "spoken": "nich-tin [nɪçt‿ɪn]",
+          "type": "linking",
+          "note": "词尾 t 与 in 词首元音连读，喉塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +227,15 @@
       "startTime": 59.44,
       "endTime": 61.0,
       "german": "– Ist das so? – Ja.",
-      "chinese": "- 是这样吗？ - 是的。"
+      "chinese": "– 是吗？ – 对。",
+      "liaisons": [
+        {
+          "phrase": "Ist das",
+          "spoken": "Is das [ɪs das]",
+          "type": "elision",
+          "note": "ist 词尾 t 在 d 前常弱读脱落，口语常读作 is das。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +243,7 @@
       "startTime": 61.08,
       "endTime": 63.48,
       "german": "Ursprünglich kommt die Kartoffel aus Südamerika,",
-      "chinese": "马铃薯原产于南美洲，"
+      "chinese": "土豆最初源自南美洲，"
     },
     {
       "id": "c21",
@@ -171,7 +251,15 @@
       "startTime": 63.52,
       "endTime": 66.08,
       "german": "aber mittlerweile gibt es sie natürlich in jedem Gewächshaus",
-      "chinese": "当然，现在每个温室都可以使用它们"
+      "chinese": "不过现在在每个温室里当然都有，",
+      "liaisons": [
+        {
+          "phrase": "gibt es",
+          "spoken": "gib-tes [ɡiːpt‿əs]",
+          "type": "linking",
+          "note": "词尾 t 与 es 连读，跟读时把 es 轻附于后。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +267,15 @@
       "startTime": 66.12,
       "endTime": 67.48,
       "german": "und in jedem Supermarkt.",
-      "chinese": "以及每个超市。"
+      "chinese": "每家超市也都能买到。",
+      "liaisons": [
+        {
+          "phrase": "und in",
+          "spoken": "un-din [ʊnt‿ɪn]",
+          "type": "linking",
+          "note": "词尾 d 清化为 t 后与 in 词首元音连读。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +283,15 @@
       "startTime": 67.52,
       "endTime": 70.08,
       "german": "Gut für alle, die „Himmel und Erde“ machen wollen.",
-      "chinese": "适合所有想要做“天地”的人。"
+      "chinese": "这对所有想做“天堂与大地”的人来说真是太好了。",
+      "liaisons": [
+        {
+          "phrase": "für alle",
+          "spoken": "fü-ralle [fyːɐ̯‿ˈalə]",
+          "type": "linking",
+          "note": "词尾 r 与 alle 词首元音连读，过渡自然。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +299,15 @@
       "startTime": 71.48,
       "endTime": 73.24,
       "german": "– Hallo, ’tschuldigung!",
-      "chinese": "– 你好，抱歉！"
+      "chinese": "– 嗨，不好意思打扰一下！",
+      "liaisons": [
+        {
+          "phrase": "’tschuldigung",
+          "spoken": "’tschuldigung [ˈtʃʊldɪɡʊŋ]",
+          "type": "elision",
+          "note": "Entschuldigung 词首非重读音节 Ent- 脱落，极为常见的口语省音。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +315,27 @@
       "startTime": 74.0,
       "endTime": 76.36,
       "german": "– Jetzt kann ich das alles noch mal erzählen!",
-      "chinese": "– 现在我可以再次讲述这一切了！"
+      "chinese": "– 这下我全得重讲一遍了！",
+      "liaisons": [
+        {
+          "phrase": "kann ich",
+          "spoken": "kan-nich [kan‿ɪç]",
+          "type": "linking",
+          "note": "词尾 n 与 ich 词首元音连读，日常高频连音。"
+        },
+        {
+          "phrase": "das alles",
+          "spoken": "da-salles [das‿ˈaləs]",
+          "type": "linking",
+          "note": "词尾 s 与 alles 词首元音连读，中间不停顿。"
+        },
+        {
+          "phrase": "noch mal",
+          "spoken": "noch-mal [nɔx maːl]",
+          "type": "assimilation",
+          "note": "两词在口语中常顺滑连缀，快读时 ch 弱化。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +343,15 @@
       "startTime": 76.4,
       "endTime": 77.56,
       "german": "– Das interessiert doch sowieso niemanden.",
-      "chinese": "——反正没人关心这个。"
+      "chinese": "– 反正也没人在乎这个吧。",
+      "liaisons": [
+        {
+          "phrase": "Das interessiert",
+          "spoken": "Da-sinteressiert [das‿ɪntəʁɛˈsiːɐ̯t]",
+          "type": "linking",
+          "note": "词尾 s 与 interessiert 词首元音连读，一气呵成。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +359,15 @@
       "startTime": 77.6,
       "endTime": 79.16,
       "german": "– Doch, das ist total spannend.",
-      "chinese": "– 是的，这真的很令人兴奋。"
+      "chinese": "– 才不是呢，这可有趣多了。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "词尾 s 与 ist 词首元音连读，整体轻快紧凑。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +375,7 @@
       "startTime": 79.2,
       "endTime": 80.04,
       "german": "– Sicher …",
-      "chinese": "- 安全的 …"
+      "chinese": "– 对对对……"
     },
     {
       "id": "c29",
@@ -235,7 +383,15 @@
       "startTime": 80.68,
       "endTime": 82.36,
       "german": "– Entschuldigung, ich wollte nicht stören.",
-      "chinese": "– 抱歉，我不是故意打扰的。"
+      "chinese": "– 抱歉，我不是故意要打扰你们的。",
+      "liaisons": [
+        {
+          "phrase": "nicht stören",
+          "spoken": "nich stören [nɪç ˈʃtøːʁən]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在辅音前弱读脱落，读成 nich stören。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +399,7 @@
       "startTime": 82.4,
       "endTime": 83.72,
       "german": "– Ja, zu spät.",
-      "chinese": "– 是的，太晚了。"
+      "chinese": "– 嗯，已经晚了。"
     },
     {
       "id": "c31",
@@ -251,7 +407,7 @@
       "startTime": 83.8,
       "endTime": 84.56,
       "german": "Was …",
-      "chinese": "什么..."
+      "chinese": "您……"
     },
     {
       "id": "c32",
@@ -259,7 +415,7 @@
       "startTime": 85.04,
       "endTime": 86.6,
       "german": "was wollen Sie hier?",
-      "chinese": "你想要什么？"
+      "chinese": "您来这儿干什么？"
     },
     {
       "id": "c33",
@@ -267,7 +423,7 @@
       "startTime": 88.8,
       "endTime": 92.12,
       "german": "– Ich weiß, Sie mögen mich nicht, weil ich Inge belogen habe.",
-      "chinese": "– 我知道你不喜欢我，因为我对英格撒了谎。"
+      "chinese": "– 我知道您不喜欢我，因为我对英格撒了谎。"
     },
     {
       "id": "c34",
@@ -275,7 +431,7 @@
       "startTime": 92.76,
       "endTime": 93.8,
       "german": "Aber",
-      "chinese": "但"
+      "chinese": "但是"
     },
     {
       "id": "c35",
@@ -283,7 +439,15 @@
       "startTime": 94.08,
       "endTime": 96.36,
       "german": "lassen Sie es mich wiedergutmachen!",
-      "chinese": "让我来补偿你吧！"
+      "chinese": "请让我弥补这一切吧！",
+      "liaisons": [
+        {
+          "phrase": "Sie es",
+          "spoken": "Si-es [ziː‿əs]",
+          "type": "linking",
+          "note": "长元音与非重读 es 顺滑过渡，弱化词首喉塞音。"
+        }
+      ]
     },
     {
       "id": "c36",
@@ -299,7 +463,7 @@
       "startTime": 98.28,
       "endTime": 99.56,
       "german": "von ganzem Herzen.",
-      "chinese": "我全心全意。"
+      "chinese": "我是真心爱她的。"
     },
     {
       "id": "c38",
@@ -307,7 +471,15 @@
       "startTime": 99.92,
       "endTime": 101.76,
       "german": "– Na, dann sagen Sie ihr das.",
-      "chinese": "– 好吧，那就告诉她吧。"
+      "chinese": "– 那您就去跟她本人说啊。",
+      "liaisons": [
+        {
+          "phrase": "Sie ihr",
+          "spoken": "Si-eihr [ziː‿iːɐ̯]",
+          "type": "linking",
+          "note": "长元音 iː 与 ihr 顺滑连读，代词轻快衔接。"
+        }
+      ]
     },
     {
       "id": "c39",
@@ -315,7 +487,15 @@
       "startTime": 101.96,
       "endTime": 103.48,
       "german": "– Sie hört mir nicht zu.",
-      "chinese": "– 她不听我的话。"
+      "chinese": "– 她不肯听我解释。",
+      "liaisons": [
+        {
+          "phrase": "nicht zu",
+          "spoken": "nich zu [nɪç tsuː]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在塞擦音 z 前弱读脱落，仅留 nich。"
+        }
+      ]
     },
     {
       "id": "c40",
@@ -323,7 +503,7 @@
       "startTime": 103.68,
       "endTime": 105.72,
       "german": "– Wir lassen die ganze Zeit laufen.",
-      "chinese": "– 我们让它一直运行。"
+      "chinese": "– 我们一直都开着机录着呢。"
     },
     {
       "id": "c41",
@@ -331,7 +511,15 @@
       "startTime": 106.28,
       "endTime": 107.52,
       "german": "– Das ist Pech.",
-      "chinese": "——那就是运气不好了。"
+      "chinese": "– 那算您倒霉了。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "Da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "词尾 s 与 ist 词首元音连读，日常高频连音。"
+        }
+      ]
     },
     {
       "id": "c42",
@@ -339,7 +527,7 @@
       "startTime": 108.56,
       "endTime": 110.92,
       "german": "– Vielleicht wird sie Ihnen zuhören.",
-      "chinese": "– 也许她会听你的。"
+      "chinese": "– 也许她愿意听您的呢。"
     },
     {
       "id": "c43",
@@ -347,7 +535,15 @@
       "startTime": 112.12,
       "endTime": 114.4,
       "german": "Ich flehe Sie an. Helfen Sie mir!",
-      "chinese": "我求你了。帮我！"
+      "chinese": "我求您了，帮帮我吧！",
+      "liaisons": [
+        {
+          "phrase": "Sie an",
+          "spoken": "Si-ean [ziː‿ˈan]",
+          "type": "linking",
+          "note": "长元音与可分前缀 an 顺滑连读，重音落在 an 上。"
+        }
+      ]
     }
   ]
 }

@@ -11,7 +11,15 @@
       "startTime": 8.16,
       "endTime": 9.96,
       "german": "– Wie lange lernen Sie schon Deutsch?",
-      "chinese": "– 您学习德语多久了？"
+      "chinese": "– 您学德语多久了？",
+      "liaisons": [
+        {
+          "phrase": "lernen Sie",
+          "spoken": "ler-nn̩ Sie [ˈlɛʁnən ziː]",
+          "type": "assimilation",
+          "note": "lernen 尾音缩为成音节 n，流畅接 Sie。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 10.0,
       "endTime": 12.28,
       "german": "– Ich lerne seit ein Jahre Deutsch.",
-      "chinese": "– 我已经学习德语一年了。"
+      "chinese": "– 我学德语已经一年了。",
+      "liaisons": [
+        {
+          "phrase": "seit ein",
+          "spoken": "zei-tain [zaɪ̯t‿aɪ̯n]",
+          "type": "linking",
+          "note": "词尾 t 与后续 ein 首元音连读过渡。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,15 @@
       "startTime": 12.32,
       "endTime": 14.04,
       "german": "– Seit einem Jahr.",
-      "chinese": "- 一年。"
+      "chinese": "– 应该说“一年”（单数）。",
+      "liaisons": [
+        {
+          "phrase": "Seit einem",
+          "spoken": "Zei-tei-nm̩ [zaɪ̯t‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "介词 seit 尾音 t 与 einem 首元音连读，einem 尾音轻化。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +59,15 @@
       "startTime": 14.08,
       "endTime": 17.84,
       "german": "– Richtig. Ich weiß, dass man das so sagt, aber …",
-      "chinese": "- 正确的。我知道他们这么说，但是..."
+      "chinese": "– 对对，我知道应该这么说，不过……",
+      "liaisons": [
+        {
+          "phrase": "dass man",
+          "spoken": "das-man [das man]",
+          "type": "assimilation",
+          "note": "语流中功能词连成一组，dass 轻快滑向 man。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +75,21 @@
       "startTime": 17.88,
       "endTime": 19.96,
       "german": "– Sprechen Sie auch andere Sprachen?",
-      "chinese": "– 你还会说其他语言吗？"
+      "chinese": "– 您还会说其他语言吗？",
+      "liaisons": [
+        {
+          "phrase": "Sprechen Sie",
+          "spoken": "Spre-chn̩ Sie [ˈʃpʁɛçn̩ ziː]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化成音节，直接连向 Sie。"
+        },
+        {
+          "phrase": "auch andere",
+          "spoken": "au-chan-de-re [aʊ̯x‿ˈandəʁə]",
+          "type": "linking",
+          "note": "auch 尾音与 andere 首元音连读，喉塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +97,15 @@
       "startTime": 20.0,
       "endTime": 22.4,
       "german": "– Ich spreche Arabisch und Armenisch.",
-      "chinese": "– 我说阿拉伯语和亚美尼亚语。"
+      "chinese": "– 我会说阿拉伯语和亚美尼亚语。",
+      "liaisons": [
+        {
+          "phrase": "und Armenisch",
+          "spoken": "un-tAr-me-nisch [ʊnt‿aʁˈmeːnɪʃ]",
+          "type": "linking",
+          "note": "und 词尾 t 与 Armenisch 首元音连读。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +113,15 @@
       "startTime": 22.52,
       "endTime": 24.28,
       "german": "– Sie sprechen Armenisch?",
-      "chinese": "– 你会说亚美尼亚语吗？"
+      "chinese": "– 您还会说亚美尼亚语？",
+      "liaisons": [
+        {
+          "phrase": "sprechen Armenisch",
+          "spoken": "spre-chn̩-Ar-me-nisch [ˈʃpʁɛçn̩‿aʁˈmeːnɪʃ]",
+          "type": "linking",
+          "note": "词尾弱化为成音节 n 并顺滑连向元音 A。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +129,15 @@
       "startTime": 24.32,
       "endTime": 26.6,
       "german": "– Meine Mutter ist zweisprachig aufgewachsen.",
-      "chinese": "– 我的母亲是双语长大的。"
+      "chinese": "– 我妈妈是在双语环境中长大的。",
+      "liaisons": [
+        {
+          "phrase": "zweisprachig aufgewachsen",
+          "spoken": "zwei-spra-chi-gauf-ge-wach-sn̩",
+          "type": "linking",
+          "note": "形容词尾音 -ig 连向 aufgewachsen，后者尾音成音节化。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +145,7 @@
       "startTime": 27.04,
       "endTime": 27.8,
       "german": "– Wow.",
-      "chinese": "-哇。"
+      "chinese": "– 哇。"
     },
     {
       "id": "c10",
@@ -83,7 +153,21 @@
       "startTime": 27.84,
       "endTime": 30.08,
       "german": "– Das ist bei uns normal.",
-      "chinese": "– 这对我们来说很正常。"
+      "chinese": "– 这在我们那儿很正常。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "Da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "词尾 s 与 ist 首元音高频连读。"
+        },
+        {
+          "phrase": "bei uns",
+          "spoken": "bei-uns [baɪ̯‿ʊns]",
+          "type": "linking",
+          "note": "bei 与代词 uns 连读过渡，不加硬停顿。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +175,21 @@
       "startTime": 30.76,
       "endTime": 32.88,
       "german": "– Sprechen Sie auch Englisch?",
-      "chinese": "– 你也会说英语吗？"
+      "chinese": "– 您也会说英语吗？",
+      "liaisons": [
+        {
+          "phrase": "Sprechen Sie",
+          "spoken": "Spre-chn̩ Sie [ˈʃpʁɛçn̩ ziː]",
+          "type": "assimilation",
+          "note": "动词词尾缩为鼻音成音节，紧接 Sie。"
+        },
+        {
+          "phrase": "auch Englisch",
+          "spoken": "au-chEng-lisch [aʊ̯x‿ˈɛŋlɪʃ]",
+          "type": "linking",
+          "note": "auch 与 Englisch 首元音自然连音。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +197,15 @@
       "startTime": 33.2,
       "endTime": 35.6,
       "german": "– Ich habe schon [einen] Kurs besucht in Syrien.",
-      "chinese": "– 我已经在叙利亚参加过课程。"
+      "chinese": "– 我在叙利亚的时候已经上过英语课了。",
+      "liaisons": [
+        {
+          "phrase": "Ich habe",
+          "spoken": "Ich hab [ɪç hap]",
+          "type": "elision",
+          "note": "口语中 habe 词尾 -e 常轻化或省略。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +213,21 @@
       "startTime": 35.64,
       "endTime": 38.68,
       "german": "Aber leider spreche ich nicht so gut Englisch.",
-      "chinese": "但不幸的是我英语说得不太好。"
+      "chinese": "但可惜我的英语说得不太好。",
+      "liaisons": [
+        {
+          "phrase": "spreche ich",
+          "spoken": "spre-chich [ˈʃpʁɛçə‿ɪç]",
+          "type": "linking",
+          "note": "动词词尾轻化后与 ich 连读，减少喉塞停顿。"
+        },
+        {
+          "phrase": "nicht so",
+          "spoken": "nich so [nɪç zoː]",
+          "type": "elision",
+          "note": "否定词 nicht 尾音 t 在擦音 s 前常吞音弱读。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +235,15 @@
       "startTime": 38.72,
       "endTime": 42.48,
       "german": "Ich weiß aber, dass Englisch [eine] wichtige Sprache ist.",
-      "chinese": "但我知道英语是一种重要的语言。"
+      "chinese": "不过我知道，英语是一门很重要的语言。",
+      "liaisons": [
+        {
+          "phrase": "weiß aber",
+          "spoken": "wei-ßa-ber [vaɪ̯s‿ˈaːbɐ]",
+          "type": "linking",
+          "note": "词尾 s 与 aber 首元音自然连读。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +251,15 @@
       "startTime": 43.12,
       "endTime": 45.68,
       "german": "– Welche Sprachen lernt ihr denn in der Schule?",
-      "chinese": "– 你在学校学什么语言？"
+      "chinese": "– 你们在学校都学哪些语言呀？",
+      "liaisons": [
+        {
+          "phrase": "lernt ihr",
+          "spoken": "lern-tihr [lɛʁnt‿iːɐ̯]",
+          "type": "linking",
+          "note": "动词词尾 t 与主语 ihr 连读，听感为一整音块。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +267,21 @@
       "startTime": 45.72,
       "endTime": 48.68,
       "german": "– Bei uns lernt man Englisch und Französisch in der Schule.",
-      "chinese": "– 我们在学校学习英语和法语。"
+      "chinese": "– 我们那儿学校里学英语和法语。",
+      "liaisons": [
+        {
+          "phrase": "und Französisch",
+          "spoken": "un Fran-zö-sisch [ʊn fʁanˈtsøːzɪʃ]",
+          "type": "elision",
+          "note": "辅音前 und 尾音 d/t 常弱化脱落。"
+        },
+        {
+          "phrase": "Französisch in",
+          "spoken": "Fran-zö-si-schin [fʁanˈtsøːzɪʃ‿ɪn]",
+          "type": "linking",
+          "note": "词尾 sch 与介词 in 连读。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +289,7 @@
       "startTime": 48.76,
       "endTime": 50.44,
       "german": "– Du sprichst Französisch?",
-      "chinese": "- 你会说法语吗？"
+      "chinese": "– 你还会说法语？"
     },
     {
       "id": "c18",
@@ -147,7 +297,21 @@
       "startTime": 51.44,
       "endTime": 53.6,
       "german": "– Leider sprech ich nur ein bisschen Französisch.",
-      "chinese": "– 不幸的是我只会说一点法语。"
+      "chinese": "– 遗憾的是，我只会说一点点法语。",
+      "liaisons": [
+        {
+          "phrase": "sprech ich",
+          "spoken": "spre-chich [ʃpʁɛç‿ɪç]",
+          "type": "linking",
+          "note": "脚本已省略词尾 -e，ch 直接与 ich 首元音连读。"
+        },
+        {
+          "phrase": "ein bisschen",
+          "spoken": "eim biss-chen [aɪ̯m ˈbɪsçən]",
+          "type": "assimilation",
+          "note": "ein 尾音 n 在双唇音 b 前同化为 m。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +319,7 @@
       "startTime": 53.64,
       "endTime": 55.68,
       "german": "Aber ich kann ganz gut Englisch sprechen.",
-      "chinese": "但我英语说得很好。"
+      "chinese": "不过我的英语说得挺不错的。"
     },
     {
       "id": "c20",
@@ -163,7 +327,7 @@
       "startTime": 55.88,
       "endTime": 56.88,
       "german": "– Verstehe.",
-      "chinese": "- 理解。"
+      "chinese": "– 明白了。"
     },
     {
       "id": "c21",
@@ -171,7 +335,7 @@
       "startTime": 56.92,
       "endTime": 60.24,
       "german": "Ich bin mir sicher, dass du die B2-Sprachprüfung bestehst.",
-      "chinese": "我确信您会通过 B2 语言测试。"
+      "chinese": "我敢肯定，你一定能通过 B2 语言考试。"
     },
     {
       "id": "c22",
@@ -179,7 +343,7 @@
       "startTime": 60.88,
       "endTime": 61.84,
       "german": "– Echt?",
-      "chinese": "- 真的吗？"
+      "chinese": "– 真的吗？"
     },
     {
       "id": "c23",
@@ -187,7 +351,7 @@
       "startTime": 61.88,
       "endTime": 62.56,
       "german": "– Echt.",
-      "chinese": "- 真的。"
+      "chinese": "– 真的。"
     },
     {
       "id": "c24",
@@ -195,7 +359,15 @@
       "startTime": 62.6,
       "endTime": 64.6,
       "german": "– Ich möchte auf jeden Fall studieren!",
-      "chinese": "– 我绝对想学习！"
+      "chinese": "– 我一定要上大学！",
+      "liaisons": [
+        {
+          "phrase": "auf jeden Fall",
+          "spoken": "au-fje-dn̩ Fall [aʊ̯f ˈjeːdn̩ fal]",
+          "type": "assimilation",
+          "note": "jeden 尾音弱化为成音节 n，三词作固定词组连读。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +375,15 @@
       "startTime": 64.92,
       "endTime": 67.76,
       "german": "– Ich finde auch, dass du studieren solltest. Du schaffst das!",
-      "chinese": "– 我也认为你应该学习。你能做到！"
+      "chinese": "– 我也觉得你应该去读大学。你没问题的！",
+      "liaisons": [
+        {
+          "phrase": "finde auch",
+          "spoken": "find auch [fɪnd‿aʊ̯x]",
+          "type": "elision",
+          "note": "finde 词尾非重读 -e 轻化并与 auch 连读。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +391,15 @@
       "startTime": 67.8,
       "endTime": 69.96,
       "german": "Für welches Studienfach interessierst du dich?",
-      "chinese": "您对哪个研究领域感兴趣？"
+      "chinese": "你对哪个大学专业感兴趣？",
+      "liaisons": [
+        {
+          "phrase": "interessierst du",
+          "spoken": "in-te-res-siers-tu [ɪntəʁɛˈsiːɐ̯stu]",
+          "type": "contraction",
+          "note": "动词词尾 st 与 du 融合连读，仅保留一次 t 爆破。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +407,15 @@
       "startTime": 70.0,
       "endTime": 71.44,
       "german": "– Ich weiß nicht.",
-      "chinese": "- 我不知道。"
+      "chinese": "– 我还不清楚。",
+      "liaisons": [
+        {
+          "phrase": "weiß nicht",
+          "spoken": "weiß nich [vaɪ̯s nɪç]",
+          "type": "elision",
+          "note": "口语高频句，nicht 尾音 t 常弱化脱落。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +423,15 @@
       "startTime": 71.48,
       "endTime": 73.52,
       "german": "Vielleicht studier ich …",
-      "chinese": "也许我会学习..."
+      "chinese": "也许我会学……",
+      "liaisons": [
+        {
+          "phrase": "studier ich",
+          "spoken": "stu-die-rich [ʃtuˈdiːɐ̯‿ɪç]",
+          "type": "linking",
+          "note": "脚本省略了词尾 -e，r 与 ich 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +439,15 @@
       "startTime": 74.0,
       "endTime": 77.24,
       "german": "Medizin oder ich werde Lehrerin, wie du.",
-      "chinese": "医学，否则我会成为像你一样的老师。"
+      "chinese": "医学，或者像你一样当一名老师。",
+      "liaisons": [
+        {
+          "phrase": "oder ich",
+          "spoken": "o-de-rich [ˈoːdɐ‿ɪç]",
+          "type": "linking",
+          "note": "oder 尾音央元音直接滑向 ich，减少停顿。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +455,15 @@
       "startTime": 78.08,
       "endTime": 80.68,
       "german": "– Ja, du hast ja noch ein bisschen Zeit.",
-      "chinese": "– 是的，你还有一点时间。"
+      "chinese": "– 嗯，你确实还有点时间可以考虑。",
+      "liaisons": [
+        {
+          "phrase": "noch ein bisschen",
+          "spoken": "no-cheim biss-chen [nɔx‿aɪ̯m ˈbɪsçən]",
+          "type": "linking",
+          "note": "noch 与 ein 连读，ein 又在 b 前同化为 eim。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +471,15 @@
       "startTime": 80.76,
       "endTime": 82.36,
       "german": "Wir sehen uns morgen?",
-      "chinese": "明天见？"
+      "chinese": "我们明天见？",
+      "liaisons": [
+        {
+          "phrase": "sehen uns",
+          "spoken": "sehn uns [zeːn‿ʊns]",
+          "type": "elision",
+          "note": "sehen 口语常缩读为单音节 sehn，再连向 uns。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +487,7 @@
       "startTime": 82.44,
       "endTime": 83.32,
       "german": "– Ja!",
-      "chinese": "- 是的！"
+      "chinese": "– 好的！"
     },
     {
       "id": "c33",
@@ -267,7 +495,7 @@
       "startTime": 83.64,
       "endTime": 86.12,
       "german": "Danke, Lisa, für deine Hilfe.",
-      "chinese": "谢谢你，丽莎，你的帮助。"
+      "chinese": "谢谢你帮我，丽莎。"
     },
     {
       "id": "c34",
@@ -275,7 +503,15 @@
       "startTime": 86.16,
       "endTime": 88.16,
       "german": "– Das mach ich doch gern.",
-      "chinese": "– 我很乐意这样做。"
+      "chinese": "– 这没什么，我很乐意帮忙。",
+      "liaisons": [
+        {
+          "phrase": "mach ich",
+          "spoken": "ma-chich [max‿ɪç]",
+          "type": "linking",
+          "note": "脚本省去词尾 -e，ch 直接与 ich 首元音连读。"
+        }
+      ]
     }
   ]
 }

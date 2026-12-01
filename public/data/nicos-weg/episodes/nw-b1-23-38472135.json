@@ -11,7 +11,15 @@
       "startTime": 9.4,
       "endTime": 11.0,
       "german": "– Hier, guck mal.",
-      "chinese": "– 在这里，看。"
+      "chinese": "– 来，你看看这个。",
+      "liaisons": [
+        {
+          "phrase": "guck mal",
+          "spoken": "guck ma",
+          "type": "elision",
+          "note": "guck 词尾清塞音后接轻读的 mal，口语中 mal 词尾 -l 常弱化脱落。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,21 @@
       "startTime": 11.28,
       "endTime": 14.52,
       "german": "Ich hab einen Fotoauftrag von einer Frauenzeitschrift bekommen.",
-      "chinese": "我接到一份女性杂志的摄影任务。"
+      "chinese": "我接到了一家女性杂志的摄影委托。",
+      "liaisons": [
+        {
+          "phrase": "hab einen",
+          "spoken": "ha-bei-nen / hab ’n",
+          "type": "linking",
+          "note": "habe 省略词尾 -e 变成 hab 并与 einen 连读，快语速中 einen 常进一步缩为 ’nen。"
+        },
+        {
+          "phrase": "von einer",
+          "spoken": "fo-nei-ner [fɔn‿ˈaɪ̯nɐ]",
+          "type": "linking",
+          "note": "von 词尾鼻音 -n 跨词连读 einer，弱化元音前喉塞音使词组浑然一体。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,21 @@
       "startTime": 14.72,
       "endTime": 16.96,
       "german": "– Das sieht eher nach ’ner Männerzeitschrift aus.",
-      "chinese": "– 这看起来更像是一本男性杂志。"
+      "chinese": "– 这看着倒更像男性杂志啊。",
+      "liaisons": [
+        {
+          "phrase": "nach ’ner",
+          "spoken": "nach ner [naːx nɐ]",
+          "type": "contraction",
+          "note": "einer 口语缩略为 ’ner，省略前面的双元音 ei，直接轻快接在介词 nach 后面。"
+        },
+        {
+          "phrase": "Männerzeitschrift aus",
+          "spoken": "Män-ner-zeit-schrif-taus",
+          "type": "linking",
+          "note": "复合词结尾的 -t 与分离动词前缀 aus 跨词连读，注意重音落在 aus 上。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +71,15 @@
       "startTime": 18.72,
       "endTime": 20.32,
       "german": "– Findest du das zu …?",
-      "chinese": "——你觉得这也太……了吗？"
+      "chinese": "– 你觉得这太……了吗？",
+      "liaisons": [
+        {
+          "phrase": "Findest du",
+          "spoken": "fin-des-te",
+          "type": "contraction",
+          "note": "第二人称动词词尾 -st 与 du 在口语中常弱化融合，听感接近短促的 fin-des-te。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +87,15 @@
       "startTime": 20.36,
       "endTime": 21.72,
       "german": "– Ich find’s gut.",
-      "chinese": "– 我认为这很好。"
+      "chinese": "– 我觉得挺好的。",
+      "liaisons": [
+        {
+          "phrase": "find’s",
+          "spoken": "fints [fɪnts]",
+          "type": "contraction",
+          "note": "finde es 先省去 -e 再与 es 缩略为 find’s，词尾清化作 [ts] 收音。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +103,15 @@
       "startTime": 22.28,
       "endTime": 23.48,
       "german": "Aber worum geht’s denn?",
-      "chinese": "但它是关于什么的呢？"
+      "chinese": "不过这组片子到底是什么主题？",
+      "liaisons": [
+        {
+          "phrase": "geht’s",
+          "spoken": "gehts [ɡeːts]",
+          "type": "contraction",
+          "note": "geht es 口语缩略成单音节 geht’s，省略 es 的元音，使问句听起来更紧凑。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +119,7 @@
       "startTime": 24.36,
       "endTime": 25.44,
       "german": "– Also,",
-      "chinese": "- 所以，"
+      "chinese": "– 嗯，是这样的，"
     },
     {
       "id": "c8",
@@ -67,7 +127,15 @@
       "startTime": 25.56,
       "endTime": 28.64,
       "german": "das Thema sind Frauen- und Männerberufe.",
-      "chinese": "主题是女性和男性的工作。"
+      "chinese": "主题是女性和男性的典型职业。",
+      "liaisons": [
+        {
+          "phrase": "Frauen- und",
+          "spoken": "Frau-en un",
+          "type": "elision",
+          "note": "并列结构中的 und 常轻读并吞掉词尾 -d，流畅连接前后两个职业话题词。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +143,15 @@
       "startTime": 28.84,
       "endTime": 32.0,
       "german": "Deshalb hab ich diese Frau in der typischen Berufsbekleidung",
-      "chinese": "这就是为什么我让这个女人穿着典型的工作服"
+      "chinese": "所以我让这位女士穿上了典型的工装，",
+      "liaisons": [
+        {
+          "phrase": "hab ich",
+          "spoken": "ha-bich [ˈhaːb‿ɪç]",
+          "type": "linking",
+          "note": "habe 省去词尾 -e 后词干尾音 b 与 ich 连音，构成德语口语超高频连读块 habich。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +159,7 @@
       "startTime": 32.08,
       "endTime": 33.36,
       "german": "eines Bauarbeiters dargestellt.",
-      "chinese": "一名建筑工人的肖像。"
+      "chinese": "打扮成建筑工人的样子来出镜。"
     },
     {
       "id": "c11",
@@ -91,7 +167,7 @@
       "startTime": 33.44,
       "endTime": 35.64,
       "german": "– Okay. Also du möchtest Frauen",
-      "chinese": "- 好的。所以你想要女人"
+      "chinese": "– 懂了。所以你是想拍女性"
     },
     {
       "id": "c12",
@@ -99,7 +175,7 @@
       "startTime": 35.68,
       "endTime": 37.56,
       "german": "in typischen Männerberufen fotografieren",
-      "chinese": "在典型的男性工作中拍照"
+      "chinese": "从事典型男性职业的样子，"
     },
     {
       "id": "c13",
@@ -107,7 +183,15 @@
       "startTime": 37.6,
       "endTime": 38.24,
       "german": "oder auch",
-      "chinese": "或者"
+      "chinese": "还是说也拍",
+      "liaisons": [
+        {
+          "phrase": "oder auch",
+          "spoken": "o-de-rauch",
+          "type": "linking",
+          "note": "oder 词尾弱化 -er 与 auch 首双元音跨词连读，减少词间停顿。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +199,15 @@
       "startTime": 38.28,
       "endTime": 40.0,
       "german": "Männer in typischen Frauenberufen?",
-      "chinese": "男性从事通常女性的工作？"
+      "chinese": "男性从事典型女性职业？",
+      "liaisons": [
+        {
+          "phrase": "Männer in",
+          "spoken": "Män-ne-rin",
+          "type": "linking",
+          "note": "Männer 词尾弱音与介词 in 流畅过渡，注意 in 在此处轻读带过。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +215,7 @@
       "startTime": 40.04,
       "endTime": 40.96,
       "german": "– Beides.",
-      "chinese": "- 两个都。"
+      "chinese": "– 两种都拍。"
     },
     {
       "id": "c16",
@@ -131,7 +223,15 @@
       "startTime": 41.0,
       "endTime": 42.32,
       "german": "Es geht um Gleichberechtigung",
-      "chinese": "这是关于平等的"
+      "chinese": "核心讲的是男女平等",
+      "liaisons": [
+        {
+          "phrase": "geht um",
+          "spoken": "geh-tum [ɡeːt‿ʊm]",
+          "type": "linking",
+          "note": "geht 词尾 -t 直接与介词 um 首元音跨词连读，整体读作 geh-tum。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +239,15 @@
       "startTime": 42.36,
       "endTime": 45.08,
       "german": "und Gehaltsunterschiede zwischen Männern und Frauen.",
-      "chinese": "以及男女之间的工资差异。"
+      "chinese": "以及男女之间的薪酬差距。",
+      "liaisons": [
+        {
+          "phrase": "Männern und",
+          "spoken": "Män-nern un",
+          "type": "elision",
+          "note": "und 处于非重读并列连词位，词尾 -d 弱化脱落，自然带向 Frauen。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +255,7 @@
       "startTime": 45.4,
       "endTime": 46.24,
       "german": "Ja.",
-      "chinese": "是的。"
+      "chinese": "对。"
     },
     {
       "id": "c19",
@@ -155,7 +263,15 @@
       "startTime": 46.28,
       "endTime": 50.8,
       "german": "Und ich überlege die ganze Zeit, welche Berufe typische Männerberufe sind.",
-      "chinese": "我一直在思考哪些工作通常是男性工作。"
+      "chinese": "我一直在琢磨，哪些职业算典型的男性职业。",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "句首 Und 与 ich 连读成 un-dich，重音直接落到后面的动词 überlege 上。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +279,7 @@
       "startTime": 52.76,
       "endTime": 55.12,
       "german": "– Na ja, die Handwerkerberufe, oder?",
-      "chinese": "– 嗯，交易，对吧？"
+      "chinese": "– 嗯，像技工类职业吧，对不对？"
     },
     {
       "id": "c21",
@@ -171,7 +287,7 @@
       "startTime": 55.72,
       "endTime": 57.32,
       "german": "Lackierer,",
-      "chinese": "画家，"
+      "chinese": "喷漆工、"
     },
     {
       "id": "c22",
@@ -179,7 +295,7 @@
       "startTime": 57.4,
       "endTime": 59.6,
       "german": "Maurer, Klempner,",
-      "chinese": "瓦工、水管工、"
+      "chinese": "砌砖工、水暖工、"
     },
     {
       "id": "c23",
@@ -187,7 +303,7 @@
       "startTime": 59.68,
       "endTime": 60.92,
       "german": "Berufskraftfahrer ...",
-      "chinese": "专业司机..."
+      "chinese": "职业货运司机……"
     },
     {
       "id": "c24",
@@ -195,7 +311,21 @@
       "startTime": 61.0,
       "endTime": 63.4,
       "german": "– LKW-Fahrer hab ich auch schon auf meiner Liste.",
-      "chinese": "– 我的名单上已经有卡车司机了。"
+      "chinese": "– 卡车司机我已经记在清单上了。",
+      "liaisons": [
+        {
+          "phrase": "hab ich",
+          "spoken": "ha-bich [ˈhaːb‿ɪç]",
+          "type": "linking",
+          "note": "habe 吞掉词尾 -e 后与 ich 紧密连音，是口语中表达“我有/我已经”的常规读法。"
+        },
+        {
+          "phrase": "auch schon",
+          "spoken": "auch-schon",
+          "type": "assimilation",
+          "note": "auch 词尾擦音与 schon 的齿龈后擦音顺畅衔接，口型提前准备发 sch。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +333,15 @@
       "startTime": 64.44,
       "endTime": 68.72,
       "german": "Und bei den typischen Frauenberufen habe ich:",
-      "chinese": "在典型的女性工作中，我有："
+      "chinese": "至于典型的女性职业，我列了这些：",
+      "liaisons": [
+        {
+          "phrase": "habe ich",
+          "spoken": "ha-bich / ha-be‿ich",
+          "type": "linking",
+          "note": "快语速中 habe 词尾 -e 常弱化甚至脱落，与 ich 连读成 ha-bich。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +349,7 @@
       "startTime": 68.8,
       "endTime": 71.92,
       "german": "Friseurin, Erzieherin, Sekretärin",
-      "chinese": "美发师、教育家、秘书"
+      "chinese": "美发师、幼教老师、秘书"
     },
     {
       "id": "c27",
@@ -219,7 +357,15 @@
       "startTime": 71.96,
       "endTime": 73.6,
       "german": "und Verkäuferin.",
-      "chinese": "和女售货员。"
+      "chinese": "还有女售货员。",
+      "liaisons": [
+        {
+          "phrase": "und Verkäuferin",
+          "spoken": "un Ver-käu-fe-rin",
+          "type": "elision",
+          "note": "连词 und 在清辅音 v [f] 前常吞掉 -d，轻快带过即可。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +373,21 @@
       "startTime": 73.84,
       "endTime": 75.76,
       "german": "– Es gibt aber auch viele Friseure.",
-      "chinese": "– 但也有很多理发师。"
+      "chinese": "– 不过男理发师也有很多啊。",
+      "liaisons": [
+        {
+          "phrase": "gibt aber",
+          "spoken": "gib-ta-ber [ɡiːpt‿ˈaːbɐ]",
+          "type": "linking",
+          "note": "gibt 词尾 -t 与 aber 首元音自然连读，使转折语气顺畅不卡顿。"
+        },
+        {
+          "phrase": "aber auch",
+          "spoken": "a-be-rauch",
+          "type": "linking",
+          "note": "aber 词尾弱化 -er 与 auch 的双元音滑音连读，节奏轻快。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +395,21 @@
       "startTime": 75.92,
       "endTime": 78.52,
       "german": "Ich finde nicht, dass das ’n typischer Frauenberuf ist.",
-      "chinese": "我认为这不是典型的女性工作。"
+      "chinese": "我觉得这不算什么典型的女性职业。",
+      "liaisons": [
+        {
+          "phrase": "dass das ’n",
+          "spoken": "dass dasn",
+          "type": "contraction",
+          "note": "ein 缩略成 ’n 后直接附着在指示代词 das 末尾，形成紧凑的尾鼻音。"
+        },
+        {
+          "phrase": "Frauenberuf ist",
+          "spoken": "Frau-en-be-ru-fist",
+          "type": "linking",
+          "note": "名词词尾清擦音 f 与句末系动词 ist 跨词连读，ist 轻读收尾。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +417,7 @@
       "startTime": 79.36,
       "endTime": 82.24,
       "german": "– Apropos Beruf:",
-      "chinese": "– 说到职业："
+      "chinese": "– 说到工作："
     },
     {
       "id": "c31",
@@ -251,7 +425,15 @@
       "startTime": 83.28,
       "endTime": 85.72,
       "german": "Wie lange willst du denn eigentlich noch weitermachen?",
-      "chinese": "你实际上想继续多久？"
+      "chinese": "那你到底还打算继续干多久呀？",
+      "liaisons": [
+        {
+          "phrase": "willst du",
+          "spoken": "wills-te [ˈvɪlstə]",
+          "type": "contraction",
+          "note": "willst 词尾 -st 与 du 发生口语高频融合，du 元音极度弱化，听起来像 willste。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +441,7 @@
       "startTime": 85.84,
       "endTime": 87.12,
       "german": "– Wegen des Babys?",
-      "chinese": "——因为孩子？"
+      "chinese": "– 你是说因为宝宝吗？"
     },
     {
       "id": "c33",
@@ -267,7 +449,7 @@
       "startTime": 87.2,
       "endTime": 88.28,
       "german": "– Mhm.",
-      "chinese": "– 嗯。"
+      "chinese": "– 嗯哼。"
     },
     {
       "id": "c34",
@@ -275,7 +457,15 @@
       "startTime": 89.2,
       "endTime": 90.76,
       "german": "– Keine Ahnung.",
-      "chinese": "- 不知道。"
+      "chinese": "– 没准呢。",
+      "liaisons": [
+        {
+          "phrase": "Keine Ahnung",
+          "spoken": "kei-ne‿Ah-nung",
+          "type": "linking",
+          "note": "日常口头禅，keine 词尾弱元音轻滑连向 Ahnung 的重读长元音，语气自然。"
+        }
+      ]
     },
     {
       "id": "c35",
@@ -283,7 +473,15 @@
       "startTime": 91.32,
       "endTime": 93.24,
       "german": "So lange es geht.",
-      "chinese": "尽可能长。"
+      "chinese": "能干多久就干多久吧。",
+      "liaisons": [
+        {
+          "phrase": "lange es",
+          "spoken": "lan-ge‿es / lang-es",
+          "type": "linking",
+          "note": "lange 词尾弱元音与弱读代词 es 在快速对话中常合流连读，省去中间停顿。"
+        }
+      ]
     },
     {
       "id": "c36",
@@ -291,7 +489,21 @@
       "startTime": 93.64,
       "endTime": 96.84,
       "german": "Ich glaube, das Problem wird eher die Zeit nach der Geburt.",
-      "chinese": "我认为出生后这个问题变得更加严重。"
+      "chinese": "我觉得，真正的难题多半是生完孩子之后的日子。",
+      "liaisons": [
+        {
+          "phrase": "Ich glaube",
+          "spoken": "ich glaub",
+          "type": "elision",
+          "note": "口语高频插入语 Ich glaube 常吞掉动词词尾 -e，读作短促的 ich glaub。"
+        },
+        {
+          "phrase": "wird eher",
+          "spoken": "wir-de-her",
+          "type": "linking",
+          "note": "wird 词尾辅音与 eher 首元音连音，使长句前半段的语流保持连贯。"
+        }
+      ]
     },
     {
       "id": "c37",
@@ -299,7 +511,7 @@
       "startTime": 97.44,
       "endTime": 99.88,
       "german": "– Also, das heißt, du …",
-      "chinese": "– 所以，这意味着你……"
+      "chinese": "– 那也就是说，你……"
     },
     {
       "id": "c38",
@@ -307,7 +519,15 @@
       "startTime": 100.48,
       "endTime": 103.2,
       "german": "du willst das Baby auf jeden Fall behalten?",
-      "chinese": "你确定要留下孩子吗？"
+      "chinese": "你确定无论如何都要留下这个宝宝吗？",
+      "liaisons": [
+        {
+          "phrase": "auf jeden Fall",
+          "spoken": "au-fje-dn̩ Fall",
+          "type": "assimilation",
+          "note": "高频固定搭配，auf 词尾 f 轻滑过渡到 jeden，jeden 词尾缩减为成音节鼻音 dn̩。"
+        }
+      ]
     },
     {
       "id": "c39",
@@ -315,7 +535,7 @@
       "startTime": 110.12,
       "endTime": 112.92,
       "german": "– Mitbewohner Nummer fünf!",
-      "chinese": "– 五号室友！"
+      "chinese": "– 咱们的五号新室友嘛！"
     },
     {
       "id": "c40",
@@ -323,7 +543,15 @@
       "startTime": 115.48,
       "endTime": 117.72,
       "german": "– Ist das schön!",
-      "chinese": "- 那很好！"
+      "chinese": "– 那真是太好了！",
+      "liaisons": [
+        {
+          "phrase": "Ist das",
+          "spoken": "is das",
+          "type": "elision",
+          "note": "Ist 在 das 的齿龈塞音 d 前常省去词尾 -t，快速连成流畅的 is das。"
+        }
+      ]
     }
   ]
 }

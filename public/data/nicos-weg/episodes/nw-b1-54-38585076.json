@@ -11,7 +11,7 @@
       "startTime": 7.2,
       "endTime": 8.36,
       "german": "– „Die Tote Oma“?",
-      "chinese": "– “死去的奶奶”？"
+      "chinese": "– “死奶奶”？"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 8.4,
       "endTime": 11.64,
       "german": "– Ja, das Gericht „Tiegelwurst“ hatten wir so genannt.",
-      "chinese": "– 是的，这就是我们所说的“Tiegelwurst”菜。"
+      "chinese": "– 对，我们以前管“铁锅香肠”这道菜就是这么叫的。",
+      "liaisons": [
+        {
+          "phrase": "hatten",
+          "spoken": "hat-tn̩ [ˈhatn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音，t 后直接鼻爆破收音。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,15 @@
       "startTime": 11.68,
       "endTime": 14.16,
       "german": "Das ist umgangssprachlich.",
-      "chinese": "这是口语化的。"
+      "chinese": "这是口语里的俗称。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist / da-sis [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 首元音连读，ist 尾音 t 口语常弱读脱落。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +51,27 @@
       "startTime": 14.72,
       "endTime": 18.56,
       "german": "– Ja, Nico hatte das aber wörtlich genommen. Er ist nicht aus Deutschland.",
-      "chinese": "– 是的，尼科从字面上理解了这一点。他不是来自德国。"
+      "chinese": "– 对，但尼科按字面意思理解了。他不是德国人。",
+      "liaisons": [
+        {
+          "phrase": "das aber",
+          "spoken": "da-saber [das‿ˈaːbɐ]",
+          "type": "linking",
+          "note": "das 尾音 s 与 aber 首元音连读，顺滑带过不卡顿。"
+        },
+        {
+          "phrase": "Er ist",
+          "spoken": "e-rist [eːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "er 与 ist 顺滑连读，减弱 ist 首元音前的喉塞音。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "否定词 nicht 词尾 t 在自然口语中极易弱读脱落。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +79,7 @@
       "startTime": 19.76,
       "endTime": 21.2,
       "german": "– Es tut mir leid, ich war ängstlich.",
-      "chinese": "– 对不起，我害怕了。"
+      "chinese": "– 对不起，我当时太担心害怕了。"
     },
     {
       "id": "c6",
@@ -51,7 +87,7 @@
       "startTime": 21.24,
       "endTime": 24.6,
       "german": "Ich dachte, Oma Inge wäre wirklich etwas passiert.",
-      "chinese": "我以为英格奶奶真的出了什么事。"
+      "chinese": "我以为英格奶奶真的出什么事了。"
     },
     {
       "id": "c7",
@@ -59,7 +95,7 @@
       "startTime": 24.64,
       "endTime": 27.4,
       "german": "– Du bist herrlich, Nico!",
-      "chinese": "– 你太棒了，尼科！"
+      "chinese": "– 你可真棒，尼科！"
     },
     {
       "id": "c8",
@@ -67,7 +103,21 @@
       "startTime": 28.6,
       "endTime": 30.56,
       "german": "– Ja, das alles ist uns wirklich sehr peinlich.",
-      "chinese": "– 是的，这一切对我们来说确实很尴尬。"
+      "chinese": "– 是啊，这整件事真让我们觉得太难为情了。",
+      "liaisons": [
+        {
+          "phrase": "das alles",
+          "spoken": "da-salles [das‿ˈaləs]",
+          "type": "linking",
+          "note": "das 尾音 s 与 alles 首元音直接连读，无需刻意断开。"
+        },
+        {
+          "phrase": "ist uns",
+          "spoken": "is-tuns [ɪst‿ʊns]",
+          "type": "linking",
+          "note": "ist 尾音 t 与 uns 首元音连读，弱化喉塞音使语气更连贯。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +125,15 @@
       "startTime": 30.64,
       "endTime": 32.36,
       "german": "Wir bedauern sehr, dass Sie kommen mussten.",
-      "chinese": "我们对您不得不来感到非常抱歉。"
+      "chinese": "真抱歉，还要麻烦您专门跑这一趟。",
+      "liaisons": [
+        {
+          "phrase": "kommen",
+          "spoken": "komm-n̩ [ˈkɔmn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在鼻音 m 后直接同化为成音节鼻音，轻收尾。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +141,7 @@
       "startTime": 32.4,
       "endTime": 34.04,
       "german": "– Aber das war keine böse Absicht!",
-      "chinese": "——但这并非恶意！"
+      "chinese": "– 不过这可不是出于恶意呀！"
     },
     {
       "id": "c11",
@@ -91,7 +149,15 @@
       "startTime": 34.08,
       "endTime": 35.48,
       "german": "– Nein. Das hätte jedem passieren können.",
-      "chinese": "- 不。这可能发生在任何人身上。"
+      "chinese": "– 没关系，这种事换作谁都可能遇到。",
+      "liaisons": [
+        {
+          "phrase": "passieren können",
+          "spoken": "pas-sie-rn̩ könn-n̩",
+          "type": "assimilation",
+          "note": "连续两个动词不定式词尾 -en 均弱化为轻短鼻音收尾。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +165,7 @@
       "startTime": 35.52,
       "endTime": 35.92,
       "german": "– Ja",
-      "chinese": "- 是的"
+      "chinese": "– 是啊。"
     },
     {
       "id": "c13",
@@ -107,7 +173,15 @@
       "startTime": 35.96,
       "endTime": 38.36,
       "german": "– Also, jedem, der die Sprache nicht kennt.",
-      "chinese": "– 好吧，任何不懂该语言的人。"
+      "chinese": "– 确切地说，是任何不太懂这门语言的人。",
+      "liaisons": [
+        {
+          "phrase": "nicht kennt",
+          "spoken": "nich kennt [nɪç ˈkɛnt]",
+          "type": "elision",
+          "note": "否定词 nicht 尾音 t 在辅音 k 前常弱化省略，避免连续爆破。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +189,15 @@
       "startTime": 38.76,
       "endTime": 40.8,
       "german": "– Eigentlich sollten wir Nico dankbar sein.",
-      "chinese": "——其实，我们应该感谢尼科。"
+      "chinese": "– 说真的，我们其实应该感谢尼科才对。",
+      "liaisons": [
+        {
+          "phrase": "sollten",
+          "spoken": "soll-tn̩ [ˈzɔltn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音，与 t 连成鼻爆破音。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +205,7 @@
       "startTime": 40.88,
       "endTime": 42.44,
       "german": "Er hat Zivilcourage bewiesen!",
-      "chinese": "他表现出了道德勇气！"
+      "chinese": "他展现出了见义勇为的公民勇气！"
     },
     {
       "id": "c16",
@@ -131,7 +213,7 @@
       "startTime": 42.48,
       "endTime": 44.08,
       "german": "Er hatte sich Sorgen gemacht.",
-      "chinese": "他一直很担心。"
+      "chinese": "他当时是真的非常担心。"
     },
     {
       "id": "c17",
@@ -139,7 +221,21 @@
       "startTime": 44.12,
       "endTime": 46.84,
       "german": "– Genau! Eigentlich ist es gar nicht peinlich,",
-      "chinese": "- 确切地！其实一点也不尴尬"
+      "chinese": "– 没错！其实这事一点儿都不丢人，",
+      "liaisons": [
+        {
+          "phrase": "ist es",
+          "spoken": "is-tes [ɪst‿əs]",
+          "type": "linking",
+          "note": "ist 与弱读代词 es 连读，es 常弱化接近 [əs]。"
+        },
+        {
+          "phrase": "gar nicht",
+          "spoken": "gar nich [ɡaːɐ̯ nɪç]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在句子收尾或快语速中常弱读脱落。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +243,15 @@
       "startTime": 46.88,
       "endTime": 48.72,
       "german": "wenn jemand es gut meint!",
-      "chinese": "如果有人是好意的话！"
+      "chinese": "只要别人是出于好心！",
+      "liaisons": [
+        {
+          "phrase": "jemand es",
+          "spoken": "je-man-des [ˈjeːmant‿əs]",
+          "type": "linking",
+          "note": "jemand 尾音 d/t 与弱读代词 es 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +259,21 @@
       "startTime": 49.04,
       "endTime": 51.84,
       "german": "– Sollen wir uns denn Ihren Hals mal anschauen, junge Frau,",
-      "chinese": "– 我们要看看你的脖子吗，年轻的女人？"
+      "chinese": "– 那要不要顺便帮您检查一下嗓子呀，年轻女士，",
+      "liaisons": [
+        {
+          "phrase": "denn Ihren",
+          "spoken": "den-nIh-rn̩ [dɛn‿ˈiːʁən]",
+          "type": "linking",
+          "note": "denn 尾音 n 与 Ihren 首元音连读，同时 Ihren 尾音弱化。"
+        },
+        {
+          "phrase": "mal anschauen",
+          "spoken": "ma-lan-schau-n̩ [maːl‿ˈanʃaʊ̯ən]",
+          "type": "linking",
+          "note": "mal 尾音 l 与 anschauen 首元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +281,15 @@
       "startTime": 51.88,
       "endTime": 53.0,
       "german": "wenn wir schon einmal hier sind?",
-      "chinese": "当我们在这里的时候？"
+      "chinese": "既然我们人都已经到这儿了？",
+      "liaisons": [
+        {
+          "phrase": "schon einmal",
+          "spoken": "scho-nein-mal [ʃoːn‿ˈaɪ̯nmaːl]",
+          "type": "linking",
+          "note": "schon 与 einmal 连读，日常口语中 einmal 也常缩略成 mal。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +297,15 @@
       "startTime": 53.04,
       "endTime": 56.36,
       "german": "– Junge Frau! Sie machen mich ganz verlegen.",
-      "chinese": "- 年轻女子！你让我很尴尬。"
+      "chinese": "– 还叫我“年轻女士”呢！您真把我夸得不好意思了。",
+      "liaisons": [
+        {
+          "phrase": "machen",
+          "spoken": "ma-chn̩ [ˈmaxn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音，带出轻松随和的口语感。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +313,15 @@
       "startTime": 56.4,
       "endTime": 57.88,
       "german": "Mir geht’s gut!",
-      "chinese": "我很好！"
+      "chinese": "我好着呢！",
+      "liaisons": [
+        {
+          "phrase": "geht’s",
+          "spoken": "geht’s [ɡeːts]",
+          "type": "contraction",
+          "note": "geht es 缩略为 geht’s，清辅音 ts 干脆收束。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +329,15 @@
       "startTime": 58.44,
       "endTime": 59.64,
       "german": "– Dann einen schönen Tag noch!",
-      "chinese": "– 那么祝你有美好的一天！"
+      "chinese": "– 那祝您今天愉快！",
+      "liaisons": [
+        {
+          "phrase": "einen schönen",
+          "spoken": "ei-nn̩ schö-nn̩",
+          "type": "assimilation",
+          "note": "连续两个词尾 -en 均弱化为鼻音收尾，在快语速中轻巧连贯。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +345,15 @@
       "startTime": 59.68,
       "endTime": 60.84,
       "german": "– Ach, danke! Ihnen auch! – Dankeschön!",
-      "chinese": "– 哦，谢谢你！你也是！ - 非常感谢！"
+      "chinese": "– 哎呀，谢谢！祝您也是！ – 非常感谢！",
+      "liaisons": [
+        {
+          "phrase": "Ihnen auch",
+          "spoken": "Ih-ne-nauch [ˈiːnən‿aʊ̯x]",
+          "type": "linking",
+          "note": "Ihnen 尾音 n 与 auch 连读，弱化首元音前的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +361,15 @@
       "startTime": 60.88,
       "endTime": 63.0,
       "german": "– Schönen Tag noch! Danke. – Wiedersehen!",
-      "chinese": "- 祝你今天过得愉快！谢谢。 - 再见！"
+      "chinese": "– 祝您今天愉快！谢谢。 – 再见！",
+      "liaisons": [
+        {
+          "phrase": "Schönen",
+          "spoken": "schö-nn̩ [ˈʃøːn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 同化为延长鼻音，口语寒暄中常轻快带过。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +377,15 @@
       "startTime": 63.04,
       "endTime": 64.6,
       "german": "– Wiedersehen! Ich mach schon.",
-      "chinese": "- 再见！我会做的。"
+      "chinese": "– 再见！我来就行。",
+      "liaisons": [
+        {
+          "phrase": "Ich mach",
+          "spoken": "ich mach [ɪç max]",
+          "type": "elision",
+          "note": "口语第一人称省略词尾 -e，mache 简说为 mach，干脆利落。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +393,7 @@
       "startTime": 64.84,
       "endTime": 65.8,
       "german": "– Wiedersehen!",
-      "chinese": "- 再见！"
+      "chinese": "– 再见！"
     },
     {
       "id": "c28",
@@ -227,7 +401,7 @@
       "startTime": 65.84,
       "endTime": 67.24,
       "german": "– Wiedersehen!",
-      "chinese": "- 再见！"
+      "chinese": "– 再见！"
     }
   ]
 }

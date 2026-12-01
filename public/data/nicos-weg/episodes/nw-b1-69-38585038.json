@@ -11,7 +11,7 @@
       "startTime": 11.32,
       "endTime": 12.76,
       "german": "– Und?",
-      "chinese": "- 和？"
+      "chinese": "– 怎么样？"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 12.96,
       "endTime": 14.16,
       "german": "– Ich weiß nicht.",
-      "chinese": "- 我不知道。"
+      "chinese": "– 我也不知道。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "口语中词尾 -t 常弱化脱落，听感接近 nich，在否定句中十分高频。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -35,7 +43,7 @@
       "startTime": 15.36,
       "endTime": 16.2,
       "german": "– Gut.",
-      "chinese": "- 好的。"
+      "chinese": "– 挺好的。"
     },
     {
       "id": "c5",
@@ -59,7 +67,15 @@
       "startTime": 19.4,
       "endTime": 21.12,
       "german": "– Ist die Prüfung schon vorbei?",
-      "chinese": "– 考试已经结束了吗？"
+      "chinese": "– 考试已经结束了吗？",
+      "liaisons": [
+        {
+          "phrase": "Ist",
+          "spoken": "is [ɪs]",
+          "type": "elision",
+          "note": "口语中 ist 词尾 -t 在辅音 d 前常脱落，轻快读作 is，与后面的 die 顺滑衔接。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +83,15 @@
       "startTime": 21.16,
       "endTime": 22.88,
       "german": "– Ja, ich bin gerade fertig geworden.",
-      "chinese": "– 是的，我刚刚完成。"
+      "chinese": "– 是的，我刚刚考完。",
+      "liaisons": [
+        {
+          "phrase": "gerade",
+          "spoken": "grade [ˈɡʁaːdə]",
+          "type": "elision",
+          "note": "词首非重读音节 e 在日常口语中常弱读脱落，整体缩读为 grade，节奏更紧凑。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +99,15 @@
       "startTime": 22.92,
       "endTime": 25.36,
       "german": "– Oh ich dachte schon, wir kommen viel zu spät.",
-      "chinese": "– 哦，我以为我们会太晚了。"
+      "chinese": "– 哎呀，我还以为我们来得太晚了呢。",
+      "liaisons": [
+        {
+          "phrase": "kommen",
+          "spoken": "kom-mn̩ [ˈkɔmn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 的元音弱化脱落，双唇鼻音直接成音节收尾，听感接近 komm’n。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +115,15 @@
       "startTime": 25.4,
       "endTime": 27.24,
       "german": "– Ich muss mit dir reden!",
-      "chinese": "– 我必须和你谈谈！"
+      "chinese": "– 我得跟你谈谈！",
+      "liaisons": [
+        {
+          "phrase": "mit dir",
+          "spoken": "mi-dir [mɪt‿ˈdiːɐ̯]",
+          "type": "assimilation",
+          "note": "前词尾 t 与后词首 d 同为齿龈塞音，口语常合并为一个停顿并连读为 mi-dir。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +131,15 @@
       "startTime": 29.16,
       "endTime": 30.48,
       "german": "– Wir warten draußen.",
-      "chinese": "– 我们会在外面等。"
+      "chinese": "– 我们在外面等。",
+      "liaisons": [
+        {
+          "phrase": "warten",
+          "spoken": "war-tn̩ [ˈvaʁtn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 非重读元音脱落，鼻音 n 直接成音节，与前方的 t 顺滑过渡。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +147,7 @@
       "startTime": 30.52,
       "endTime": 32.44,
       "german": "– Ja! Ja.",
-      "chinese": "- 是的！是的。"
+      "chinese": "– 好的！好的。"
     },
     {
       "id": "c13",
@@ -107,7 +155,7 @@
       "startTime": 35.48,
       "endTime": 36.52,
       "german": "– Nico …",
-      "chinese": "– 尼科…"
+      "chinese": "– 尼科……"
     },
     {
       "id": "c14",
@@ -115,7 +163,15 @@
       "startTime": 36.56,
       "endTime": 38.28,
       "german": "– Du musst nichts sagen.",
-      "chinese": "– 你不必说什么。"
+      "chinese": "– 你什么都不用说。",
+      "liaisons": [
+        {
+          "phrase": "nichts",
+          "spoken": "nichs [nɪçs]",
+          "type": "elision",
+          "note": "快语速中词尾 -ts 里的 t 常被吞掉，听感接近 nichs，跟读时可轻化中间的 t。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +179,21 @@
       "startTime": 38.64,
       "endTime": 41.44,
       "german": "Ich hätte dich niemals in diese Situation bringen dürfen.",
-      "chinese": "我不应该让你陷入这种境地。"
+      "chinese": "我当初真不该让你陷入这种境地。",
+      "liaisons": [
+        {
+          "phrase": "niemals in",
+          "spoken": "nie-mal-sin [ˈniːmaːls‿ɪn]",
+          "type": "linking",
+          "note": "前词尾 s 与后词首元音 i 顺滑连读，喉塞音弱化，听感近似 nie-mal-sin。"
+        },
+        {
+          "phrase": "dürfen",
+          "spoken": "dür-fn̩ [ˈdʏʁfn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读为鼻音成音节 n̩，与前方的唇齿摩擦音 f 紧密衔接。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +201,7 @@
       "startTime": 42.04,
       "endTime": 43.88,
       "german": "– Welche Situation?",
-      "chinese": "– 什么情况？"
+      "chinese": "– 什么境地？"
     },
     {
       "id": "c17",
@@ -139,7 +209,15 @@
       "startTime": 44.04,
       "endTime": 47.64,
       "german": "– Du solltest dich niemals zwischen mir und deinen Eltern entscheiden müssen.",
-      "chinese": "– 你永远不应该在我和你的父母之间做出选择。"
+      "chinese": "– 你根本不该在我和你父母之间被迫做出选择。",
+      "liaisons": [
+        {
+          "phrase": "und deinen",
+          "spoken": "un deinen [ʊn ˈdaɪ̯nən]",
+          "type": "elision",
+          "note": "连词 und 尾音 d 在后词首音 d 前合并脱落，弱读为 un 后再顺滑接入 deinen。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +225,15 @@
       "startTime": 47.84,
       "endTime": 49.12,
       "german": "– Das warst nicht allein du.",
-      "chinese": "– 不仅仅是你。"
+      "chinese": "– 这不只是你一个人的原因。",
+      "liaisons": [
+        {
+          "phrase": "nicht allein",
+          "spoken": "nich-tallein [nɪçt‿aˈlaɪ̯n]",
+          "type": "linking",
+          "note": "nicht 词尾 t 与 allein 首元音连读，取消元音前喉塞音，听感接近 nich-tallein。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +241,7 @@
       "startTime": 49.16,
       "endTime": 50.6,
       "german": "– Ich weiß.",
-      "chinese": "- 我知道。"
+      "chinese": "– 我知道。"
     },
     {
       "id": "c20",
@@ -163,7 +249,15 @@
       "startTime": 52.4,
       "endTime": 55.28,
       "german": "Und ich wünsch mir auch, dass wir einfach so zusammen sein können.",
-      "chinese": "我也希望我们能像这样在一起。"
+      "chinese": "我也希望我们能就这样简简单单地在一起。",
+      "liaisons": [
+        {
+          "phrase": "wünsch",
+          "spoken": "wünsch [vʏnʃ]",
+          "type": "elision",
+          "note": "动词第一人称现在时词尾 -e 在口语中常直接脱落（原形为 wünsche），使语流更紧凑。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -179,7 +273,7 @@
       "startTime": 57.88,
       "endTime": 59.36,
       "german": "– Ich auch.",
-      "chinese": "- 我也是。"
+      "chinese": "– 我也是。"
     },
     {
       "id": "c23",
@@ -187,7 +281,15 @@
       "startTime": 59.72,
       "endTime": 61.44,
       "german": "Aber das können wir nicht.",
-      "chinese": "但我们不能那样做。"
+      "chinese": "但我们不能那样做。",
+      "liaisons": [
+        {
+          "phrase": "können wir",
+          "spoken": "kön-nn̩ wir [ˈkœnən viːɐ̯]",
+          "type": "assimilation",
+          "note": "können 词尾 -en 弱化为鼻音成音节，并与后面的 wir 连贯过渡，不作刻意停顿。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +297,15 @@
       "startTime": 63.84,
       "endTime": 65.48,
       "german": "Weißt du, ich ...",
-      "chinese": "你知道，我..."
+      "chinese": "你知道，我……",
+      "liaisons": [
+        {
+          "phrase": "Weißt du",
+          "spoken": "weiß-tu / weiß-te [ˈvaɪ̯stə]",
+          "type": "assimilation",
+          "note": "动词词尾 -t 与后面的 du 融合成单个清塞音，快读时听感接近 weiß-tu 或 weiß-te。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +313,27 @@
       "startTime": 66.28,
       "endTime": 70.36,
       "german": "ich hab Angst, dass du es bereuen würdest, wenn du dich jetzt für mich entscheidest.",
-      "chinese": "如果你现在选择了我，我怕你会后悔。"
+      "chinese": "如果你现在选择了我，我怕你会后悔。",
+      "liaisons": [
+        {
+          "phrase": "hab Angst",
+          "spoken": "ha-bangst [haːp‿ˈaŋst]",
+          "type": "linking",
+          "note": "hab（habe 的口语省音）尾音与 Angst 首元音连读，喉塞音弱化，读作 ha-bangst。"
+        },
+        {
+          "phrase": "du es",
+          "spoken": "du-es [duː‿əs]",
+          "type": "linking",
+          "note": "代词 du 与弱读代词 es 在口语中连贯过渡，取消停顿，接近 du-es。"
+        },
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛt͡s]",
+          "type": "elision",
+          "note": "词尾 -t 在快速口语中极易脱落，听感只剩塞擦音结尾，读作 jetz。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +341,15 @@
       "startTime": 71.6,
       "endTime": 73.48,
       "german": "– Warum sagst du das?",
-      "chinese": "——为什么这么说？"
+      "chinese": "– 你为什么这么说？",
+      "liaisons": [
+        {
+          "phrase": "sagst du",
+          "spoken": "sags-tu / sagste [ˈzaːkstə]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与主语 du 在日常口语中常缩略融合，听感接近 sags-tu 或 sagste。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +357,15 @@
       "startTime": 73.72,
       "endTime": 76.8,
       "german": "– Meine Familie ist ein totales Chaos.",
-      "chinese": "– 我的家庭一团糟。"
+      "chinese": "– 我家里现在一团糟。",
+      "liaisons": [
+        {
+          "phrase": "ist ein",
+          "spoken": "is-tein [ɪst‿aɪ̯n]",
+          "type": "linking",
+          "note": "ist 词尾 t 与不定冠词 ein 首元音连读，消除喉塞停顿，读作 is-tein。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +373,15 @@
       "startTime": 77.04,
       "endTime": 80.92,
       "german": "Und ich werde nicht der Grund dafür sein, dass noch eine andere kaputtgeht.",
-      "chinese": "我不会成为另一件坏事的原因。"
+      "chinese": "我绝不会成为让另一个家庭也破碎的原因。",
+      "liaisons": [
+        {
+          "phrase": "nicht der",
+          "spoken": "nich der [nɪç deːɐ̯]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在后续辅音 d 前常弱化脱落，口语顺滑读作 nich der。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +389,15 @@
       "startTime": 82.28,
       "endTime": 84.84,
       "german": "– Machst du Schluss?",
-      "chinese": "– 你们要分手吗？"
+      "chinese": "– 你要跟我分手吗？",
+      "liaisons": [
+        {
+          "phrase": "Machst du",
+          "spoken": "machs-tu / machste [ˈmaxstə]",
+          "type": "contraction",
+          "note": "machst 与 du 在口语中常缩略融合，尾音轻化时听感接近 machs-tu 或 machste。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +405,15 @@
       "startTime": 86.88,
       "endTime": 90.76,
       "german": "– Wir waren nie zusammen, Selma. Nie.",
-      "chinese": "– 我们从来没有在一起过，塞尔玛。绝不。"
+      "chinese": "– 我们从来没有在一起过，塞尔玛。从来没有。",
+      "liaisons": [
+        {
+          "phrase": "waren",
+          "spoken": "wa-rn̩ [ˈvaːʁən / vaːn]",
+          "type": "elision",
+          "note": "快语速中 waren 中间的非重读元音常弱化脱落，听感短促，接近 wa-rn̩。"
+        }
+      ]
     }
   ]
 }

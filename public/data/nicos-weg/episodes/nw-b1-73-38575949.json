@@ -11,7 +11,15 @@
       "startTime": 7.44,
       "endTime": 10.56,
       "german": "– Also, welche Migrationsgründe kennt ihr?",
-      "chinese": "– 那么，您知道移民的原因有哪些吗？"
+      "chinese": "– 那么，你们知道移民的原因有哪些吗？",
+      "liaisons": [
+        {
+          "phrase": "kennt ihr",
+          "spoken": "kenn-tihr [kɛnt‿iːɐ̯]",
+          "type": "linking",
+          "note": "词尾 t 与 ihr 词首元音连读，喉塞音弱化，注意区分复数“你们”。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 11.28,
       "endTime": 14.76,
       "german": "– Die Menschen verlassen ihr Land, weil sie in ihrem",
-      "chinese": "– 人们离开自己的国家是因为他们在自己的国家"
+      "chinese": "– 人们离开自己的国家，是因为在自己的",
+      "liaisons": [
+        {
+          "phrase": "in ihrem",
+          "spoken": "i-nihrem [ɪn‿ˈiːʁəm]",
+          "type": "linking",
+          "note": "介词尾音 n 与 ihrem 词首元音连读，避免生硬停顿。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,7 @@
       "startTime": 14.8,
       "endTime": 18.96,
       "german": "eigenen Land keine Perspektive mehr sehen.",
-      "chinese": "在自己的国家看不到任何前景。"
+      "chinese": "国家里再也看不到任何前景。"
     },
     {
       "id": "c4",
@@ -35,7 +51,7 @@
       "startTime": 19.04,
       "endTime": 22.04,
       "german": "– Stimmt, aber woran kann das liegen?",
-      "chinese": "– 确实如此，但为什么会这样呢？"
+      "chinese": "– 没错，但这可能是由什么引起的呢？"
     },
     {
       "id": "c5",
@@ -43,7 +59,15 @@
       "startTime": 22.68,
       "endTime": 27.4,
       "german": "– Sie sind unzufrieden mit ihrer Regierung.",
-      "chinese": "– 他们对政府不满意。"
+      "chinese": "– 他们对自己的政府不满意。",
+      "liaisons": [
+        {
+          "phrase": "mit ihrer",
+          "spoken": "mi-tihrer [mɪt‿ˈiːʁɐ]",
+          "type": "linking",
+          "note": "词尾 t 与 ihrer 词首元音顺滑连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +75,7 @@
       "startTime": 27.76,
       "endTime": 31.4,
       "german": "– Politische Gründe. Manche werden sogar verfolgt.",
-      "chinese": "– 政治原因。有的甚至受到迫害。"
+      "chinese": "– 政治原因。有些人甚至遭到迫害。"
     },
     {
       "id": "c7",
@@ -59,7 +83,15 @@
       "startTime": 31.44,
       "endTime": 34.96,
       "german": "Diese Menschen können in anderen Ländern Asyl beantragen.",
-      "chinese": "这些人可以在其他国家申请庇护。"
+      "chinese": "这些人可以在其他国家申请庇护。",
+      "liaisons": [
+        {
+          "phrase": "in anderen",
+          "spoken": "i-nanderen [ɪn‿ˈandəʁən]",
+          "type": "linking",
+          "note": "词尾 n 与 anderen 词首元音连读，语流更加自然连贯。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +99,15 @@
       "startTime": 36.48,
       "endTime": 38.56,
       "german": "Wer kann das alles?",
-      "chinese": "谁能做到这一切？"
+      "chinese": "哪些人都可以申请呢？",
+      "liaisons": [
+        {
+          "phrase": "das alles",
+          "spoken": "da-salles [das‿ˈaləs]",
+          "type": "linking",
+          "note": "词尾 s 与 alles 词首元音连读，注意 s 保持清音。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +115,7 @@
       "startTime": 39.16,
       "endTime": 41.32,
       "german": "– Menschen, die in Kriegsgebieten leben,",
-      "chinese": "– 生活在战区的人们"
+      "chinese": "– 生活在战区的人，"
     },
     {
       "id": "c10",
@@ -83,7 +123,7 @@
       "startTime": 41.36,
       "endTime": 44.16,
       "german": "oder Menschen, die extrem arm sind.",
-      "chinese": "或极度贫困的人。"
+      "chinese": "或者极度贫困的人。"
     },
     {
       "id": "c11",
@@ -91,7 +131,15 @@
       "startTime": 44.32,
       "endTime": 49.16,
       "german": "– Ja, im Grunde genommen alle Menschen, die um ihr Leben fürchten müssen.",
-      "chinese": "– 是的，基本上所有必须担心自己生命安全的人。"
+      "chinese": "– 是的，基本上所有不得不担心自己生命安全的人都是。",
+      "liaisons": [
+        {
+          "phrase": "um ihr",
+          "spoken": "u-mihr [ʊm‿iːɐ̯]",
+          "type": "linking",
+          "note": "词尾 m 与 ihr 词首元音连读，一气呵成带出宾语。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +147,21 @@
       "startTime": 49.2,
       "endTime": 52.32,
       "german": "Sie hoffen auf ein bisschen Frieden in einem anderen Land.",
-      "chinese": "他们希望另一个国家能有一点和平。"
+      "chinese": "他们希望在另一个国家能有一丝安宁。",
+      "liaisons": [
+        {
+          "phrase": "auf ein",
+          "spoken": "au-fein [aʊ̯f‿aɪ̯n]",
+          "type": "linking",
+          "note": "介词尾音 f 与 ein 连读，整体轻读带过。"
+        },
+        {
+          "phrase": "in einem",
+          "spoken": "i-neinem [ɪn‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "介词尾音 n 与 einem 词首元音连读，弱读不重停。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +169,21 @@
       "startTime": 52.64,
       "endTime": 54.8,
       "german": "Aber das ist oft nicht so einfach.",
-      "chinese": "但这往往并不那么容易。"
+      "chinese": "但这往往没那么简单。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "词尾 s 与 ist 词首元音连读，口语高频连音组合。"
+        },
+        {
+          "phrase": "nicht so",
+          "spoken": "nich so [nɪç zoː]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在辅音 s 前常弱读脱落，轻读为 nich。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +191,15 @@
       "startTime": 54.84,
       "endTime": 56.32,
       "german": "Was gibt es für Probleme?",
-      "chinese": "存在哪些问题？"
+      "chinese": "都有哪些问题呢？",
+      "liaisons": [
+        {
+          "phrase": "gibt es",
+          "spoken": "gib-tes [ɡiːpt‿əs]",
+          "type": "linking",
+          "note": "词尾 t 与 es 连读，日常口语中常直接缩略为 gibt’s。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +207,7 @@
       "startTime": 57.0,
       "endTime": 58.36,
       "german": "– Bürokratie!",
-      "chinese": "– 官僚主义！"
+      "chinese": "– 繁琐的官僚手续！"
     },
     {
       "id": "c16",
@@ -131,7 +215,15 @@
       "startTime": 59.0,
       "endTime": 61.84,
       "german": "– Ja, aber das größte Problem ist wahrscheinlich,",
-      "chinese": "– 是的，但最大的问题可能是"
+      "chinese": "– 是的，不过最大的问题大概是，",
+      "liaisons": [
+        {
+          "phrase": "ist wahrscheinlich",
+          "spoken": "is wahrscheinlich [ɪs vaːɐ̯ˈʃaɪ̯nlɪç]",
+          "type": "elision",
+          "note": "ist 词尾 t 在辅音 w 前常弱读脱落，顺滑过渡到后续词。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +231,15 @@
       "startTime": 61.88,
       "endTime": 64.12,
       "german": "dass man die Sprache nicht kann.",
-      "chinese": "你不懂这种语言。"
+      "chinese": "还不懂当地语言。",
+      "liaisons": [
+        {
+          "phrase": "nicht kann",
+          "spoken": "nich kann [nɪç kan]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在辅音 k 前弱读脱落，听感接近 nich kann。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +247,15 @@
       "startTime": 64.28,
       "endTime": 66.44,
       "german": "Und dann folgt der ganze Papierkram:",
-      "chinese": "然后所有的文书工作如下："
+      "chinese": "接着就是没完没了的书面手续：",
+      "liaisons": [
+        {
+          "phrase": "Und dann",
+          "spoken": "Un-dann [ʊn dan]",
+          "type": "assimilation",
+          "note": "und 词尾 d 与 dann 词首 d 同化合并，顺滑连读为一拍。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -163,7 +271,21 @@
       "startTime": 71.2,
       "endTime": 73.68,
       "german": "Und das sind nur ein paar Beispiele.",
-      "chinese": "这些只是几个例子。"
+      "chinese": "这还只是其中几个例子。",
+      "liaisons": [
+        {
+          "phrase": "Und das",
+          "spoken": "Un-das [ʊn das]",
+          "type": "assimilation",
+          "note": "und 词尾 d 在 d 前同化省略，两词紧凑衔接。"
+        },
+        {
+          "phrase": "ein paar",
+          "spoken": "eim paar [aɪ̯m paːɐ̯]",
+          "type": "assimilation",
+          "note": "ein 尾音 n 受双唇音 p 影响，口语常同化为鼻音 m。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +293,15 @@
       "startTime": 75.08,
       "endTime": 78.32,
       "german": "Ihr habt alle einen Migrationshintergrund.",
-      "chinese": "你们都有移民背景。"
+      "chinese": "你们都有移民背景。",
+      "liaisons": [
+        {
+          "phrase": "habt alle",
+          "spoken": "hab-talle [haːpt‿ˈalə]",
+          "type": "linking",
+          "note": "词尾 t 与 alle 词首元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +309,15 @@
       "startTime": 79.8,
       "endTime": 83.24,
       "german": "Und trotz der ganzen Schwierigkeiten sitzen wir alle hier zusammen",
-      "chinese": "尽管困难重重，我们都在一起"
+      "chinese": "尽管面对这么多困难，我们还是坐在这里",
+      "liaisons": [
+        {
+          "phrase": "wir alle",
+          "spoken": "wi-ralle [viːɐ̯‿ˈalə]",
+          "type": "linking",
+          "note": "wir 词尾弱化 r 与 alle 词首元音顺滑连读，不卡顿。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +325,15 @@
       "startTime": 83.28,
       "endTime": 85.88,
       "german": "und lernen zusammen. Warum?",
-      "chinese": "并一起学习。为什么？"
+      "chinese": "一起学习。为什么呢？",
+      "liaisons": [
+        {
+          "phrase": "und lernen",
+          "spoken": "un lernen [ʊn ˈlɛʁnən]",
+          "type": "elision",
+          "note": "und 词尾 d 在辅音 l 前弱读脱落，轻读为 un。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +341,7 @@
       "startTime": 87.84,
       "endTime": 91.24,
       "german": "– Weil wir zusammen lernen wollen, Probleme zu lösen.",
-      "chinese": "– 因为我们想学习一起解决问题。"
+      "chinese": "– 因为我们想一起学会如何解决问题。"
     },
     {
       "id": "c25",
@@ -203,7 +349,15 @@
       "startTime": 91.96,
       "endTime": 96.52,
       "german": "– Weil wir wissen, dass jeder von uns irgendwann mal Hilfe braucht.",
-      "chinese": "– 因为我们知道我们每个人在某些时候都需要帮助。"
+      "chinese": "– 因为我们都知道，每个人总有一天会需要帮助。",
+      "liaisons": [
+        {
+          "phrase": "von uns",
+          "spoken": "vo-nuns [fɔn‿ʊns]",
+          "type": "linking",
+          "note": "词尾 n 与 uns 词首元音连读，两词合为一拍。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +365,15 @@
       "startTime": 97.12,
       "endTime": 102.16,
       "german": "– Ein Zuhause zu finden, in dem man sich auch zu Hause fühlt, ist nicht einfach.",
-      "chinese": "– 找到一个让您有宾至如归的感觉的家并不容易。"
+      "chinese": "– 要找到一个真正让人有家的感觉的归宿，并不容易。",
+      "liaisons": [
+        {
+          "phrase": "sich auch",
+          "spoken": "si-chauch [zɪç‿aʊ̯x]",
+          "type": "linking",
+          "note": "词尾 ch 与 auch 词首元音连读，喉塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +381,15 @@
       "startTime": 103.36,
       "endTime": 107.32,
       "german": "– Aber jeder verdient das, findet ihr nicht?",
-      "chinese": "– 但每个人都应得的，你不觉得吗？"
+      "chinese": "– 但每个人都值得拥有这样的家，你们觉得呢？",
+      "liaisons": [
+        {
+          "phrase": "ihr nicht",
+          "spoken": "ihr nich [iːɐ̯ nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 的词尾 t 在口语中常轻读甚至脱落。"
+        }
+      ]
     }
   ]
 }

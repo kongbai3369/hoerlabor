@@ -11,7 +11,15 @@
       "startTime": 7.0,
       "endTime": 8.72,
       "german": "– Na ja, ich weiß nicht …",
-      "chinese": "– 嗯，我不知道……"
+      "chinese": "– 嗯，我不太确定……",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末辅音 -t 在口语中常脱落，常读成 nich，跟读时尾音轻收。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 8.76,
       "endTime": 10.96,
       "german": "– Ich versteh dein Problem nicht.",
-      "chinese": "– 我不明白你的问题。"
+      "chinese": "– 我不明白你在纠结什么。",
+      "liaisons": [
+        {
+          "phrase": "Ich versteh",
+          "spoken": "ich ver-steh [ɪç fɛɐ̯ˈʃteː]",
+          "type": "elision",
+          "note": "动词第一人称词尾 -e 在日常口语中常省略，听起来更干脆。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,15 @@
       "startTime": 11.08,
       "endTime": 12.28,
       "german": "– Worüber redet ihr?",
-      "chinese": "- 你在说什么？"
+      "chinese": "– 你们在聊什么呢？",
+      "liaisons": [
+        {
+          "phrase": "redet ihr",
+          "spoken": "re-de-t‿ihr [ˈʁeːdət‿iːɐ̯]",
+          "type": "linking",
+          "note": "redet 尾音 -t 弱化喉塞音并与 ihr 连读，听感如同“re-de-tihr”。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +59,15 @@
       "startTime": 12.32,
       "endTime": 15.16,
       "german": "– Die Zeitung, in der der Artikel über Yaras Aktion erscheinen wird,",
-      "chinese": "– 刊登有关 Yara 行为的文章的报纸，"
+      "chinese": "– 即将刊登 Yara 活动报道的那家报纸，",
+      "liaisons": [
+        {
+          "phrase": "der Artikel",
+          "spoken": "de-r‿Ar-ti-kel [deːɐ̯‿aʁˈtiːkl̩]",
+          "type": "linking",
+          "note": "冠词 der 尾音弱化为央元音后与 Artikel 连读，减少中间停顿。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +75,15 @@
       "startTime": 15.2,
       "endTime": 17.88,
       "german": "die würden kostenlos ’ne Annonce für den Laden drucken.",
-      "chinese": "他们会免费为商店打印广告。"
+      "chinese": "愿意免费帮店里登一则广告。",
+      "liaisons": [
+        {
+          "phrase": "’ne",
+          "spoken": "’ne [nə]",
+          "type": "contraction",
+          "note": "eine 在日常口语中高频缩略为 ’ne，轻读一带而过。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +91,15 @@
       "startTime": 18.12,
       "endTime": 19.6,
       "german": "– Das ist doch super.",
-      "chinese": "- 那太棒了。"
+      "chinese": "– 这不是很棒嘛。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-s‿ist / da-s‿is [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 [s] 直接连到 ist 上，快语速中 ist 的尾音 -t 也常弱读。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +107,15 @@
       "startTime": 19.64,
       "endTime": 21.48,
       "german": "– Ich glaube, der Reporter hat sich in mich verknallt.",
-      "chinese": "– 我认为记者喜欢我。"
+      "chinese": "– 我觉得那个记者好像看上我了。",
+      "liaisons": [
+        {
+          "phrase": "sich in",
+          "spoken": "si-ch‿in [zɪç‿ɪn]",
+          "type": "linking",
+          "note": "sich 的尾音 [ç] 顺滑连入元音开头的 in，减弱喉塞音隔断。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +123,7 @@
       "startTime": 21.52,
       "endTime": 24.0,
       "german": "– Na und? Du kannst jede Werbung gut gebrauchen.",
-      "chinese": "- 所以呢？您可以充分利用任何广告。"
+      "chinese": "– 那又怎样？你现在正需要多做宣传呢。"
     },
     {
       "id": "c9",
@@ -75,7 +131,15 @@
       "startTime": 24.04,
       "endTime": 25.36,
       "german": "Und du solltest jede Möglichkeit,",
-      "chinese": "你应该抓住每一个机会"
+      "chinese": "而且你应该把握住每一个",
+      "liaisons": [
+        {
+          "phrase": "Und du",
+          "spoken": "un-du [ʊn duː]",
+          "type": "assimilation",
+          "note": "und 词尾 d 在相同发音部位的 du 前同化脱落，两词连成 un-du。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +147,7 @@
       "startTime": 25.4,
       "endTime": 27.92,
       "german": "mit der du mehr Leute in den Laden kriegst, nutzen.",
-      "chinese": "才能吸引更多人进店。"
+      "chinese": "能吸引更多客人进店的机会。"
     },
     {
       "id": "c11",
@@ -91,7 +155,7 @@
       "startTime": 28.08,
       "endTime": 29.56,
       "german": "– Na ja, schon.",
-      "chinese": "– 嗯，是的。"
+      "chinese": "– 嗯，话是这么说没错。"
     },
     {
       "id": "c12",
@@ -99,7 +163,7 @@
       "startTime": 30.16,
       "endTime": 33.0,
       "german": "– In welcher Rubrik würden sie die Annonce denn platzieren?",
-      "chinese": "– 您会将广告放在哪个类别中？"
+      "chinese": "– 他们会把这则广告放在哪个栏目呢？"
     },
     {
       "id": "c13",
@@ -107,7 +171,15 @@
       "startTime": 33.6,
       "endTime": 36.0,
       "german": "– Die Annonce würde wahrscheinlich im Lokalteil erscheinen.",
-      "chinese": "– 广告可能会出现在本地部分。"
+      "chinese": "– 广告大概会登在本地新闻版。",
+      "liaisons": [
+        {
+          "phrase": "Lokalteil erscheinen",
+          "spoken": "Lo-kal-tei-l‿er-schei-nen [loˈkaːltaɪ̯l‿ɛɐ̯ˈʃaɪ̯nən]",
+          "type": "linking",
+          "note": "Lokalteil 尾音 -l 与 erscheinen 连读，注意舌尖滑向后续元音。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +187,15 @@
       "startTime": 36.04,
       "endTime": 37.0,
       "german": "– Sport wär besser.",
-      "chinese": "– 运动会更好。"
+      "chinese": "– 体育版会更好吧。",
+      "liaisons": [
+        {
+          "phrase": "wär",
+          "spoken": "wär [vɛːɐ̯]",
+          "type": "elision",
+          "note": "wäre 在口语中常省去词尾 -e，直接读作单音节 wär。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +203,21 @@
       "startTime": 37.04,
       "endTime": 38.16,
       "german": "– Das entscheide ich nicht.",
-      "chinese": "– 我不这么决定。"
+      "chinese": "– 这可不是我能决定的。",
+      "liaisons": [
+        {
+          "phrase": "Das entscheide",
+          "spoken": "da-s‿ent-schei-de [das‿ɛntˈʃaɪ̯də]",
+          "type": "linking",
+          "note": "das 的尾音 [s] 与 entscheide 连读，听感类似“da-sent-scheide”。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 的尾音 -t 常弱读脱落，轻收作 nich。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -139,7 +233,7 @@
       "startTime": 39.6,
       "endTime": 41.68,
       "german": "– Was bedeutet „Rubrik“?",
-      "chinese": "– “类别”是什么意思？"
+      "chinese": "– “栏目”是什么意思？"
     },
     {
       "id": "c18",
@@ -147,7 +241,15 @@
       "startTime": 42.0,
       "endTime": 45.8,
       "german": "– Rubriken sind Teile in der Zeitung, in denen es um verschiedene Themen geht,",
-      "chinese": "– 版块是报纸中涉及不同主题的部分，"
+      "chinese": "– 栏目就是报纸里划分不同主题的版块，",
+      "liaisons": [
+        {
+          "phrase": "es um",
+          "spoken": "e-s‿um [ɛs‿ʊm]",
+          "type": "linking",
+          "note": "es 尾音 [s] 跨词连读到 um 上，几乎听不到中间的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -163,7 +265,21 @@
       "startTime": 50.04,
       "endTime": 52.88,
       "german": "– Kultur nennt man oft Feuilleton. Das ist Französisch.",
-      "chinese": "– 文化通常被称为特色部分。那是法语。"
+      "chinese": "– 文化版常被称为“副刊”（Feuilleton），这是个法语词。",
+      "liaisons": [
+        {
+          "phrase": "man oft",
+          "spoken": "ma-n‿oft [man‿ɔft]",
+          "type": "linking",
+          "note": "man 尾音 [n] 直接连读至 oft，听起来像“ma-noft”。"
+        },
+        {
+          "phrase": "Das ist",
+          "spoken": "da-s‿ist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 [s] 与 ist 连成一体，快读时顺滑带过。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +287,27 @@
       "startTime": 53.04,
       "endTime": 57.12,
       "german": "– Jedenfalls solltest du das Angebot, das er dir gemacht hat, unbedingt annehmen.",
-      "chinese": "——无论如何，你一定要接受他给你的提议。"
+      "chinese": "– 无论如何，你一定要接受他给你的这个提议。",
+      "liaisons": [
+        {
+          "phrase": "das Angebot",
+          "spoken": "da-s‿An-ge-bot [das‿ˈanɡəboːt]",
+          "type": "linking",
+          "note": "冠词 das 尾音 [s] 与 Angebot 连读，减小两词间的停顿。"
+        },
+        {
+          "phrase": "das er",
+          "spoken": "da-s‿er [das‿eːɐ̯]",
+          "type": "linking",
+          "note": "das 尾音 [s] 直接连入弱读代词 er，听感接近“da-ser”。"
+        },
+        {
+          "phrase": "unbedingt annehmen",
+          "spoken": "un-be-ding-t‿an-neh-men [ˈʊnbədɪŋt‿ˈanˌneːmən]",
+          "type": "linking",
+          "note": "unbedingt 尾音 [t] 与 annehmen 连读，带出清晰的爆破过渡。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +315,21 @@
       "startTime": 58.56,
       "endTime": 61.6,
       "german": "Pass auf: Ich entwerfe dir noch heute eine Annonce",
-      "chinese": "注意：我今天给你起草一则广告"
+      "chinese": "听我说，我今天就帮你设计一则广告，",
+      "liaisons": [
+        {
+          "phrase": "Pass auf",
+          "spoken": "pas-s‿auf [pas‿aʊ̯f]",
+          "type": "linking",
+          "note": "pass 尾音 [s] 与 auf 连读，听感类似“pa-sauf”，语气紧凑。"
+        },
+        {
+          "phrase": "Ich entwerfe",
+          "spoken": "i-ch‿ent-wer-fe [ɪç‿ɛntˈvɛʁfə]",
+          "type": "linking",
+          "note": "ich 尾音 [ç] 顺势带出 entwerfe，避免重读停顿。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +337,15 @@
       "startTime": 61.64,
       "endTime": 64.72,
       "german": "und du meldest dich dafür bei dem Reporter. Einverstanden?",
-      "chinese": "然后你就联系记者了。同意吗？"
+      "chinese": "然后你去联系一下那个记者。没问题吧？",
+      "liaisons": [
+        {
+          "phrase": "und du",
+          "spoken": "un-du [ʊn duː]",
+          "type": "assimilation",
+          "note": "und 词尾 d 在 du 前同化脱落，两词连读成顺滑的 un-du。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +353,21 @@
       "startTime": 66.28,
       "endTime": 70.28,
       "german": "Vielleicht ist er ja wirklich nett. Immerhin bist du Single, oder?",
-      "chinese": "也许他真的很好。毕竟你还是单身，对吧？"
+      "chinese": "说不定他人真的挺不错的呢。再说了，你现在也是单身，对吧？",
+      "liaisons": [
+        {
+          "phrase": "ist er",
+          "spoken": "is-t‿er [ɪst‿eːɐ̯]",
+          "type": "linking",
+          "note": "ist 尾音 [t] 与弱读代词 er 连读，听起来像“is-ter”。"
+        },
+        {
+          "phrase": "bist du",
+          "spoken": "bis-te / bis-tu [ˈbɪstə]",
+          "type": "contraction",
+          "note": "bist du 在日常口语中常缩略融合为 biste，词尾轻弱。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +375,7 @@
       "startTime": 70.48,
       "endTime": 71.68,
       "german": "– Hey!",
-      "chinese": "-嘿！"
+      "chinese": "– 喂！"
     }
   ]
 }

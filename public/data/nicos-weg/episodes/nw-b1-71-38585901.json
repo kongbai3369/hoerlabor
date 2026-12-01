@@ -11,7 +11,15 @@
       "startTime": 7.8,
       "endTime": 9.72,
       "german": "– Bist du dir sicher?",
-      "chinese": "- 你确定吗？"
+      "chinese": "– 你确定吗？",
+      "liaisons": [
+        {
+          "phrase": "Bist du",
+          "spoken": "bis-tu / biste [ˈbɪstə]",
+          "type": "contraction",
+          "note": "bist 与 du 在快语速中常缩略融合成 bis-tu，词尾轻化时接近 biste。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 10.12,
       "endTime": 12.32,
       "german": "– Wir leben hier seit mehr als einem Jahr.",
-      "chinese": "– 我们在这里住了一年多了。"
+      "chinese": "– 我们已经在这里生活一年多了。",
+      "liaisons": [
+        {
+          "phrase": "als einem",
+          "spoken": "al-seinem [als‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "als 尾音 s 与 einem 首元音连读，消除喉塞停顿，读作 al-seinem。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,15 @@
       "startTime": 12.36,
       "endTime": 15.76,
       "german": "Der Krieg in unserer Heimat wird noch lange dauern.",
-      "chinese": "我们祖国的战争将持续很长时间。"
+      "chinese": "我们家乡的战争还会持续很久。",
+      "liaisons": [
+        {
+          "phrase": "in unserer",
+          "spoken": "i-nunserer [ɪn‿ˈʊnzəʁɐ]",
+          "type": "linking",
+          "note": "介词 in 尾音 n 与 unserer 首元音顺滑连读，听感接近 i-nunserer。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +59,7 @@
       "startTime": 15.92,
       "endTime": 17.8,
       "german": "Meine Frau liebt dieses Land",
-      "chinese": "我的妻子热爱这个国家"
+      "chinese": "我妻子很喜欢这个国家，"
     },
     {
       "id": "c5",
@@ -43,7 +67,15 @@
       "startTime": 17.84,
       "endTime": 20.6,
       "german": "und meine Tochter hat die Chance, hier zu studieren.",
-      "chinese": "我的女儿有机会在这里学习。"
+      "chinese": "我女儿也有机会在这里上大学。",
+      "liaisons": [
+        {
+          "phrase": "hat die",
+          "spoken": "ha-die [hat‿diː]",
+          "type": "assimilation",
+          "note": "hat 尾音 t 与 die 首音 d 同化合并为延长停顿的齿龈塞音，听感接近 ha-die。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +83,15 @@
       "startTime": 20.68,
       "endTime": 23.04,
       "german": "Ich plane eine Zukunft hier, Pepe.",
-      "chinese": "我在这里规划未来，佩佩。"
+      "chinese": "佩佩，我打算在这里规划未来。",
+      "liaisons": [
+        {
+          "phrase": "plane eine",
+          "spoken": "plan’-eine [ˈplaːnə‿aɪ̯nə]",
+          "type": "elision",
+          "note": "快语速中 plane 词尾 -e 常弱化并滑入后方的 eine，读作 plan’ eine。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +99,15 @@
       "startTime": 23.08,
       "endTime": 26.12,
       "german": "Und ich habe vor, eine gute Zukunft zu haben.",
-      "chinese": "我计划有一个美好的未来。"
+      "chinese": "而且我打算拥有美好的未来。",
+      "liaisons": [
+        {
+          "phrase": "habe vor",
+          "spoken": "hab vor [haːp foːɐ̯]",
+          "type": "elision",
+          "note": "habe 词尾 -e 在日常口语中常弱化省略，读作 hab vor，节奏更干净。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +115,15 @@
       "startTime": 26.28,
       "endTime": 29.68,
       "german": "– Ich bin kein Fachmann, Ibrahim, aber du kommst nicht aus einem EU-Land.",
-      "chinese": "– 我不是专家，易卜拉欣，但你不是来自欧盟国家。"
+      "chinese": "– 易卜拉欣，我不是这方面的专家，但你不是来自欧盟国家。",
+      "liaisons": [
+        {
+          "phrase": "nicht aus einem",
+          "spoken": "nich-tau-seinem [nɪçt‿aʊ̯s‿aɪ̯nəm]",
+          "type": "linking",
+          "note": "nicht、aus、einem 连续弱化喉塞音，辅音 t 与 s 顺滑连入后续元音。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +131,21 @@
       "startTime": 29.72,
       "endTime": 33.8,
       "german": "Und ich glaube, nicht einmal deine Abschlüsse werden einfach so anerkannt.",
-      "chinese": "我认为连你的学位也不会像那样得到认可。"
+      "chinese": "而且我觉得，就连你的学历都不会那么轻易得到认可。",
+      "liaisons": [
+        {
+          "phrase": "glaube",
+          "spoken": "glaub [ɡlaʊ̯p]",
+          "type": "elision",
+          "note": "口语中 glaube 词尾 -e 常脱落，简化为 glaub，符合日常说话习惯。"
+        },
+        {
+          "phrase": "nicht einmal",
+          "spoken": "nich-teinmal [nɪçt‿ˈaɪ̯nmaːl]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与 einmal 首元音连读，喉塞音弱化，听感接近 nich-teinmal。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +153,15 @@
       "startTime": 33.88,
       "endTime": 34.96,
       "german": "– Das weiß ich.",
-      "chinese": "- 我知道。"
+      "chinese": "– 这我知道。",
+      "liaisons": [
+        {
+          "phrase": "weiß ich",
+          "spoken": "wei-ßich [ˈvaɪ̯s‿ɪç]",
+          "type": "linking",
+          "note": "weiß 尾音 s 与代词 ich 连读，喉塞音弱化，顺滑读作 wei-ßich。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +169,15 @@
       "startTime": 35.0,
       "endTime": 37.52,
       "german": "– Und trotzdem willst du hier eine eigene Praxis eröffnen?",
-      "chinese": "– 但你仍然想在这里开设自己的诊所？"
+      "chinese": "– 可即便如此，你还是想在这里开一家自己的诊所吗？",
+      "liaisons": [
+        {
+          "phrase": "willst du",
+          "spoken": "wills-tu / willste [ˈvɪlstə]",
+          "type": "contraction",
+          "note": "willst 与 du 在口语中常缩略融合为 wills-tu，轻读时接近 willste。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +185,15 @@
       "startTime": 37.56,
       "endTime": 40.28,
       "german": "– Nicht sofort, vielleicht in ein paar Jahren.",
-      "chinese": "– 不会立即，也许几年后。"
+      "chinese": "– 不是马上，也许再过几年吧。",
+      "liaisons": [
+        {
+          "phrase": "in ein",
+          "spoken": "i-nein [ɪn‿aɪ̯n]",
+          "type": "linking",
+          "note": "in 与 ein 之间喉塞音弱化并顺滑连读，ein 常轻读为弱化音节。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +201,21 @@
       "startTime": 40.4,
       "endTime": 44.56,
       "german": "Ich hab dir gesagt, meine Familie verdient eine Zukunft in diesem Land.",
-      "chinese": "我告诉过你，我的家人应该在这个国家拥有未来。"
+      "chinese": "我跟你说过，我的家人值得在这个国家拥有未来。",
+      "liaisons": [
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "habe 省略词尾 -e 读作 hab，是日常口语最高频的弱读省音之一。"
+        },
+        {
+          "phrase": "verdient eine",
+          "spoken": "verdien-teine [fɛɐ̯ˈdiːnt‿aɪ̯nə]",
+          "type": "linking",
+          "note": "verdient 尾音 t 与 eine 首元音连读，取消停顿，顺滑读作 verdien-teine。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +223,15 @@
       "startTime": 44.64,
       "endTime": 46.48,
       "german": "Ich werde dafür kämpfen.",
-      "chinese": "我会为之奋斗。"
+      "chinese": "我会为此努力争取的。",
+      "liaisons": [
+        {
+          "phrase": "kämpfen",
+          "spoken": "kämp-fn̩ [ˈkɛmpfn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读为鼻音成音节 n̩，与前面的唇音连缀收尾，不发饱满的 e。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +239,21 @@
       "startTime": 46.52,
       "endTime": 48.88,
       "german": "– Was ist mit einem Job im Krankenhaus?",
-      "chinese": "– 在医院工作怎么样？"
+      "chinese": "– 那去医院找份工作怎么样？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "was 尾音 s 与 ist 首元音连读，取消停顿，听感接近 wa-sist。"
+        },
+        {
+          "phrase": "mit einem",
+          "spoken": "mi-teinem [mɪt‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "介词 mit 尾音 t 与 einem 首元音连读，听感近似 mi-teinem。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +261,21 @@
       "startTime": 48.96,
       "endTime": 52.12,
       "german": "Auch dafür muss ich meinen Abschluss anerkennen lassen",
-      "chinese": "为此我的学位也必须得到认可"
+      "chinese": "就算去医院，我也得先申请学历认证，",
+      "liaisons": [
+        {
+          "phrase": "muss ich",
+          "spoken": "mus-sich [mʊs‿ɪç]",
+          "type": "linking",
+          "note": "muss 尾音 s 与 ich 顺滑连读，取消喉塞音，听感接近 mus-sich。"
+        },
+        {
+          "phrase": "lassen",
+          "spoken": "las-sn̩ [ˈlasn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读，元音 e 脱落，由鼻音 n 直接成音节收尾。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +283,15 @@
       "startTime": 52.16,
       "endTime": 53.96,
       "german": "und Sprachprüfungen ablegen",
-      "chinese": "并参加语言考试"
+      "chinese": "还要参加语言考试，",
+      "liaisons": [
+        {
+          "phrase": "ablegen",
+          "spoken": "ab-le-gn̩ [ˈapleːɡn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化，浊塞音 g 与鼻音 n 合并成音节收尾，读作 ab-le-gn̩。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +299,15 @@
       "startTime": 54.0,
       "endTime": 56.2,
       "german": "und als Mediziner neu zugelassen werden.",
-      "chinese": "并重新获得医生执照。"
+      "chinese": "并且重新取得行医执照。",
+      "liaisons": [
+        {
+          "phrase": "werden",
+          "spoken": "wer-dn̩ [ˈveːɐ̯dn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读成鼻音成音节，d 与 n 顺滑衔接，听感接近 wer-dn̩。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +315,7 @@
       "startTime": 56.24,
       "endTime": 57.48,
       "german": "– Verstehe.",
-      "chinese": "- 理解。"
+      "chinese": "– 我明白了。"
     },
     {
       "id": "c20",
@@ -163,7 +323,15 @@
       "startTime": 57.6,
       "endTime": 59.48,
       "german": "– Es gibt Bedarf in Deutschland.",
-      "chinese": "– 德国有需要。"
+      "chinese": "– 德国正缺这样的人才。",
+      "liaisons": [
+        {
+          "phrase": "Bedarf in",
+          "spoken": "Bedar-fin [bəˈdaʁf‿ɪn]",
+          "type": "linking",
+          "note": "Bedarf 尾音 f 与介词 in 首元音连读，喉塞音弱化，听感接近 Bedar-fin。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +339,7 @@
       "startTime": 60.4,
       "endTime": 62.84,
       "german": "Es gibt viel zu wenige Hausärzte.",
-      "chinese": "家庭医生太少了。"
+      "chinese": "家庭医生实在太少了。"
     },
     {
       "id": "c22",
@@ -179,7 +347,7 @@
       "startTime": 62.88,
       "endTime": 65.32,
       "german": "Und ich hätte Zeit für meine Familie.",
-      "chinese": "我会有时间陪伴家人。"
+      "chinese": "而且那样我就有时间陪家人了。"
     },
     {
       "id": "c23",
@@ -187,7 +355,15 @@
       "startTime": 66.76,
       "endTime": 69.32,
       "german": "Als Arzt im Krankenhaus",
-      "chinese": "作为一名医院的医生"
+      "chinese": "在医院当医生，",
+      "liaisons": [
+        {
+          "phrase": "Als Arzt",
+          "spoken": "al-sarzt [als‿ˈaːɐ̯t͡st]",
+          "type": "linking",
+          "note": "als 尾音 s 与 Arzt 首元音连读，取消停顿，听感接近 al-sarzt。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +371,15 @@
       "startTime": 69.48,
       "endTime": 71.44,
       "german": "hast du Überstunden,",
-      "chinese": "你有加班吗,"
+      "chinese": "你得经常加班，",
+      "liaisons": [
+        {
+          "phrase": "hast du",
+          "spoken": "has-tu / haste [ˈhastə]",
+          "type": "contraction",
+          "note": "hast 与 du 在口语中常缩略融合成 has-tu，轻读时接近 haste。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +387,21 @@
       "startTime": 72.0,
       "endTime": 74.44,
       "german": "Nachtschichten. Das ist anstrengend, Pepe.",
-      "chinese": "夜班。这太累了，佩佩。"
+      "chinese": "还得值夜班。那太辛苦了，佩佩。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 首元音连读，听感近似 da-sist。"
+        },
+        {
+          "phrase": "ist anstrengend",
+          "spoken": "is-tanstrengend [ɪst‿ˈanʃtʁɛŋənt]",
+          "type": "linking",
+          "note": "ist 尾音 t 与 anstrengend 首元音连读，消除喉塞停顿。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +409,15 @@
       "startTime": 74.48,
       "endTime": 75.6,
       "german": "– Das glaub ich.",
-      "chinese": "– 我相信这一点。"
+      "chinese": "– 我相信。",
+      "liaisons": [
+        {
+          "phrase": "glaub ich",
+          "spoken": "glau-bich [ˈɡlaʊ̯p‿ɪç]",
+          "type": "linking",
+          "note": "glaub（glaube 省音）尾音与 ich 连读，听感接近 glau-bich。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +425,15 @@
       "startTime": 75.68,
       "endTime": 79.08,
       "german": "– Ich muss mich um sehr viele Dinge kümmern",
-      "chinese": "– 我有很多事情要处理"
+      "chinese": "– 我要操心的事情太多了，",
+      "liaisons": [
+        {
+          "phrase": "mich um",
+          "spoken": "mi-chum [mɪç‿ʊm]",
+          "type": "linking",
+          "note": "mich 尾音 ç 与介词 um 首元音连读，取消喉塞音，听感接近 mi-chum。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +441,15 @@
       "startTime": 79.12,
       "endTime": 82.08,
       "german": "und hoffen, dass mein Abschluss anerkannt wird.",
-      "chinese": "并希望我的学位能够得到认可。"
+      "chinese": "还得祈祷我的学历能顺利通过认证。",
+      "liaisons": [
+        {
+          "phrase": "hoffen",
+          "spoken": "hof-fn̩ [ˈhɔfn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 的 e 弱读脱落，由鼻音 n 直接成音节，读作 hof-fn̩。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +457,15 @@
       "startTime": 82.12,
       "endTime": 84.4,
       "german": "Dann muss ich Sprachprüfungen ablegen und",
-      "chinese": "然后我必须参加语言测试"
+      "chinese": "然后我必须通过语言考试，",
+      "liaisons": [
+        {
+          "phrase": "muss ich",
+          "spoken": "mus-sich [mʊs‿ɪç]",
+          "type": "linking",
+          "note": "muss 尾音 s 与 ich 顺滑连读，取消停顿，听感接近 mus-sich。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +473,15 @@
       "startTime": 84.44,
       "endTime": 87.36,
       "german": "vielleicht weitere Prüfungen absolvieren.",
-      "chinese": "也许参加更多考试。"
+      "chinese": "或许还得再参加其他考试。",
+      "liaisons": [
+        {
+          "phrase": "Prüfungen",
+          "spoken": "Prü-fung-n̩ [ˈpʁyːfʊŋn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读为鼻音成音节，与前面的 ŋ 紧密衔接，不额外发元音。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +489,15 @@
       "startTime": 87.96,
       "endTime": 90.56,
       "german": "Das kostet viel Zeit und Geld.",
-      "chinese": "这需要花费大量的时间和金钱。"
+      "chinese": "这既费时间又费钱。",
+      "liaisons": [
+        {
+          "phrase": "Zeit und",
+          "spoken": "zei-tund [ˈt͡saɪ̯t‿ʊnt]",
+          "type": "linking",
+          "note": "Zeit 尾音 t 与 und 首元音连读，弱化停顿，听感接近 zei-tund。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +505,15 @@
       "startTime": 90.84,
       "endTime": 92.52,
       "german": "Und in dieser Zeit,",
-      "chinese": "而在这个时候，"
+      "chinese": "而在这段时间里，",
+      "liaisons": [
+        {
+          "phrase": "Und in",
+          "spoken": "un-din [ʊnt‿ɪn]",
+          "type": "linking",
+          "note": "连词 und 尾音与介词 in 连读，喉塞音弱化，读作 un-din。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +521,15 @@
       "startTime": 92.76,
       "endTime": 94.2,
       "german": "da kann ich nicht",
-      "chinese": "我不能那样做"
+      "chinese": "我没办法",
+      "liaisons": [
+        {
+          "phrase": "kann ich",
+          "spoken": "kan-nich [kan‿ɪç]",
+          "type": "linking",
+          "note": "kann 尾音 n 与 ich 连读，取消停顿，听感接近 kan-nich。"
+        }
+      ]
     },
     {
       "id": "c34",
@@ -275,7 +537,15 @@
       "startTime": 94.44,
       "endTime": 98.28,
       "german": "voll arbeiten, um das Geld für meine Familie zu verdienen.",
-      "chinese": "全职工作为我的家人赚钱。"
+      "chinese": "全职工作来赚钱养家。",
+      "liaisons": [
+        {
+          "phrase": "arbeiten",
+          "spoken": "ar-bei-tn̩ [ˈaʁbaɪ̯tn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读，元音 e 脱落，由 t 直接衔接鼻音成音节 n̩。"
+        }
+      ]
     },
     {
       "id": "c35",
@@ -283,7 +553,15 @@
       "startTime": 99.04,
       "endTime": 101.72,
       "german": "– Irgendwie muss die Miete gezahlt werden.",
-      "chinese": "– 租金必须以某种方式支付。"
+      "chinese": "– 可不管怎样，房租总是要付的。",
+      "liaisons": [
+        {
+          "phrase": "werden",
+          "spoken": "wer-dn̩ [ˈveːɐ̯dn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读成鼻音成音节，与前方的 d 顺滑过渡。"
+        }
+      ]
     },
     {
       "id": "c36",
@@ -291,7 +569,15 @@
       "startTime": 103.64,
       "endTime": 106.12,
       "german": "Was du brauchst, ist ein Kredit.",
-      "chinese": "你需要的是贷款。"
+      "chinese": "你需要的是贷款。",
+      "liaisons": [
+        {
+          "phrase": "ist ein",
+          "spoken": "is-tein [ɪst‿aɪ̯n]",
+          "type": "linking",
+          "note": "ist 尾音 t 与 ein 首元音连读，取消喉塞停顿，读作 is-tein。"
+        }
+      ]
     }
   ]
 }

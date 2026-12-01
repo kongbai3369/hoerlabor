@@ -11,7 +11,21 @@
       "startTime": 8.56,
       "endTime": 11.48,
       "german": "– Und dann wollte er mit mir Kaffee trinken.",
-      "chinese": "– 然后他想和我一起喝咖啡。"
+      "chinese": "– 然后他就想约我一起去喝咖啡。",
+      "liaisons": [
+        {
+          "phrase": "Und dann",
+          "spoken": "un-dann [ʊn dan]",
+          "type": "assimilation",
+          "note": "Und 词尾 d 在 dann 前同化脱落，直接连成 un-dann。"
+        },
+        {
+          "phrase": "mit mir",
+          "spoken": "mit-mir [mɪt miːɐ̯]",
+          "type": "assimilation",
+          "note": "mit 尾音 t 在双唇鼻音 m 前不完全爆破，顺滑过渡到 mir。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,21 @@
       "startTime": 11.72,
       "endTime": 12.8,
       "german": "– Wieso hast du’s nicht gemacht?",
-      "chinese": "– 你为什么不这么做？"
+      "chinese": "– 那你干嘛没答应啊？",
+      "liaisons": [
+        {
+          "phrase": "hast du’s",
+          "spoken": "has-te’s / has-tu’s [ˈhastəs]",
+          "type": "contraction",
+          "note": "hast du es 高度融合缩略为 hast du’s，口语常进一步弱读为 haste’s。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "nicht 在辅音 g 前常脱落尾音 -t，读作 nich。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +55,21 @@
       "startTime": 12.84,
       "endTime": 15.36,
       "german": "Du hättest es bestimmt noch auf die Titelseite gebracht!",
-      "chinese": "你肯定会成为头版！"
+      "chinese": "说不定你还能趁机登上头版呢！",
+      "liaisons": [
+        {
+          "phrase": "hättest es",
+          "spoken": "hät-tes-t‿es [ˈhɛtəst‿ɛs]",
+          "type": "linking",
+          "note": "hättest 尾音 [t] 与弱读代词 es 连读，听感像“hät-tes-tes”。"
+        },
+        {
+          "phrase": "noch auf",
+          "spoken": "no-ch‿auf [nɔx‿aʊ̯f]",
+          "type": "linking",
+          "note": "noch 尾音 [x] 与 auf 连读，听感接近“no-chauf”。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +77,21 @@
       "startTime": 15.4,
       "endTime": 17.28,
       "german": "– Hör auf. Ich schäme mich jetzt schon.",
-      "chinese": "- 停下来。我已经很羞耻了。"
+      "chinese": "– 别说了。我现在就已经尴尬得要命了。",
+      "liaisons": [
+        {
+          "phrase": "Hör auf",
+          "spoken": "hö-r‿auf [høːɐ̯‿aʊ̯f]",
+          "type": "linking",
+          "note": "Hör 尾音 r 弱化后与 auf 连读，带出紧凑的命令语气。"
+        },
+        {
+          "phrase": "jetzt schon",
+          "spoken": "jetz schon [jɛt͡s ʃoːn]",
+          "type": "elision",
+          "note": "jetzt 尾音 -t 在 schon 前常脱落，常读成 jetz schon。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +99,7 @@
       "startTime": 17.32,
       "endTime": 18.68,
       "german": "– Ach Quatsch!",
-      "chinese": "——哦废话！"
+      "chinese": "– 少瞎说了！"
     },
     {
       "id": "c6",
@@ -51,7 +107,7 @@
       "startTime": 18.76,
       "endTime": 22.08,
       "german": "Aber kein Wunder, dass heutzutage niemand mehr Zeitung liest.",
-      "chinese": "但难怪现在没人看报纸了。"
+      "chinese": "不过也难怪现在没人看报纸了。"
     },
     {
       "id": "c7",
@@ -59,7 +115,15 @@
       "startTime": 22.32,
       "endTime": 25.96,
       "german": "Keine Sorge, die Annonce war trotzdem ’n guter Deal. Sie wird dir helfen.",
-      "chinese": "别担心，广告还是很划算的。她会帮助你的。"
+      "chinese": "别担心，那则广告还是很划算的，肯定能帮到你。",
+      "liaisons": [
+        {
+          "phrase": "’n",
+          "spoken": "’n [n̩]",
+          "type": "contraction",
+          "note": "ein 在口语中高频缩略为 ’n，轻读黏附在后词前。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +131,7 @@
       "startTime": 26.48,
       "endTime": 28.76,
       "german": "– Ich lese total gerne Zeitung.",
-      "chinese": "– 我真的很喜欢看报纸。"
+      "chinese": "– 我就特别喜欢看报纸。"
     },
     {
       "id": "c9",
@@ -75,7 +139,21 @@
       "startTime": 30.08,
       "endTime": 32.24,
       "german": "Und ich bin mir sicher, ich bin nicht die Einzige.",
-      "chinese": "而且我确信我不是唯一一个。"
+      "chinese": "而且我敢肯定，我绝对不是唯一一个。",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "un-d‿ich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "Und 尾音与 ich 连读，听感如同“un-dich”。"
+        },
+        {
+          "phrase": "nicht die",
+          "spoken": "nich die [nɪç diː]",
+          "type": "elision",
+          "note": "nicht 尾音 -t 在辅音 d 前常脱落，弱读为 nich die。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +161,15 @@
       "startTime": 32.28,
       "endTime": 34.92,
       "german": "– Wann liest du denn Zeitung?",
-      "chinese": "– 你什么时候看报纸？"
+      "chinese": "– 那你一般什么时候看报纸？",
+      "liaisons": [
+        {
+          "phrase": "liest du",
+          "spoken": "lies-te / lies-tu [ˈliːstə]",
+          "type": "contraction",
+          "note": "liest du 在口语中常融合读作 lieste，t 与 d 合并简化。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +177,15 @@
       "startTime": 35.28,
       "endTime": 37.76,
       "german": "– Ich lese am liebsten morgens.",
-      "chinese": "– 我更喜欢早上读书。"
+      "chinese": "– 我最喜欢早上看报。",
+      "liaisons": [
+        {
+          "phrase": "lese am",
+          "spoken": "le-se‿am [ˈleːzə‿am]",
+          "type": "linking",
+          "note": "lese 词尾 -e 与 am 顺滑过渡，弱化元音间的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +193,21 @@
       "startTime": 38.24,
       "endTime": 40.56,
       "german": "Dazu trinke ich dann eine Tasse Kaffee.",
-      "chinese": "然后我用它喝了一杯咖啡。"
+      "chinese": "顺便再配上一杯咖啡。",
+      "liaisons": [
+        {
+          "phrase": "trinke ich",
+          "spoken": "trin-ke‿ich [ˈtʁɪŋkə‿ɪç]",
+          "type": "linking",
+          "note": "trinke 尾音与 ich 顺滑连读，语调轻快。"
+        },
+        {
+          "phrase": "dann eine",
+          "spoken": "dan-n‿ei-ne [dan‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "dann 尾音 [n] 直接连入 eine，听感像“dan-nei-ne”。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +215,7 @@
       "startTime": 40.6,
       "endTime": 42.64,
       "german": "Oder abends vor dem Schlafengehen.",
-      "chinese": "或者晚上睡觉前。"
+      "chinese": "或者晚上临睡前看。"
     },
     {
       "id": "c14",
@@ -115,7 +223,15 @@
       "startTime": 42.68,
       "endTime": 44.96,
       "german": "– Aber man liest doch heutzutage alles im Handy nach.",
-      "chinese": "– 但现在你可以在手机上阅读所有内容。"
+      "chinese": "– 可现在大家不都是用手机看新闻吗？",
+      "liaisons": [
+        {
+          "phrase": "alles im",
+          "spoken": "al-le-s‿im [ˈaləs‿ɪm]",
+          "type": "linking",
+          "note": "alles 尾音 [s] 与缩合介词 im 连读，听感类似“al-le-sim”。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +239,21 @@
       "startTime": 45.0,
       "endTime": 48.76,
       "german": "Zeitungen sind unpraktisch und einfach nicht mehr modern.",
-      "chinese": "报纸不方便而且不再流行。"
+      "chinese": "报纸既不方便，也早就过时了。",
+      "liaisons": [
+        {
+          "phrase": "sind unpraktisch",
+          "spoken": "sin-d‿un-prak-tisch [zɪnt‿ˈʊnpʁaktɪʃ]",
+          "type": "linking",
+          "note": "sind 尾音 [t] 与 unpraktisch 连读，减弱中间停顿。"
+        },
+        {
+          "phrase": "und einfach",
+          "spoken": "un-d‿ein-fach [ʊnt‿ˈaɪ̯nfax]",
+          "type": "linking",
+          "note": "und 尾音与 einfach 连读，听感接近“un-dein-fach”。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +261,21 @@
       "startTime": 48.8,
       "endTime": 51.28,
       "german": "– Journalismus ist immer noch extrem wichtig.",
-      "chinese": "– 新闻业仍然极其重要。"
+      "chinese": "– 新闻业依然极其重要。",
+      "liaisons": [
+        {
+          "phrase": "ist immer",
+          "spoken": "is-t‿im-mer [ɪst‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "ist 尾音 [t] 与 immer 连读，常听作“is-tim-mer”。"
+        },
+        {
+          "phrase": "noch extrem",
+          "spoken": "no-ch‿ex-trem [nɔx‿ɛksˈtʁeːm]",
+          "type": "linking",
+          "note": "noch 尾音 [x] 连入 extrem，语流顺畅不断裂。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +283,21 @@
       "startTime": 51.32,
       "endTime": 53.36,
       "german": "Und Zeitungen werden auch immer wichtig sein.",
-      "chinese": "报纸也永远很重要。"
+      "chinese": "报纸也永远都会非常重要。",
+      "liaisons": [
+        {
+          "phrase": "werden auch",
+          "spoken": "wer-de-n‿auch [ˈveːɐ̯dn̩‿aʊ̯x]",
+          "type": "linking",
+          "note": "werden 尾音 [n] 与 auch 连读，减弱元音前喉塞音。"
+        },
+        {
+          "phrase": "auch immer",
+          "spoken": "au-ch‿im-mer [aʊ̯x‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "auch 尾音 [x] 连入 immer，听感类似“au-chim-mer”。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +305,15 @@
       "startTime": 53.4,
       "endTime": 56.32,
       "german": "Die meisten Zeitungen haben heutzutage eine App.",
-      "chinese": "如今大多数报纸都有一个应用程序。"
+      "chinese": "如今大多数报纸都有自己的手机应用了。",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 受双唇音 b 同化，口语中常连缀读作 ha-bm̩。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +321,15 @@
       "startTime": 57.64,
       "endTime": 59.96,
       "german": "– Die meisten, aber nicht alle, oder?",
-      "chinese": "– 大多数，但不是全部，对吗？"
+      "chinese": "– 大多数都有，但也不是全部，对吧？",
+      "liaisons": [
+        {
+          "phrase": "nicht alle",
+          "spoken": "nich-t‿al-le [nɪçt‿ˈalə]",
+          "type": "linking",
+          "note": "nicht 尾音 [t] 与 alle 连读，听感接近“nich-tal-le”。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +337,15 @@
       "startTime": 60.0,
       "endTime": 61.92,
       "german": "– Was meinst du?",
-      "chinese": "- 你怎么认为？"
+      "chinese": "– 你这话是什么意思？",
+      "liaisons": [
+        {
+          "phrase": "meinst du",
+          "spoken": "meins-te / meins-tu [ˈmaɪ̯nstə]",
+          "type": "contraction",
+          "note": "meinst du 在口语中常融合为 meinste，省去重复齿音停顿。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +353,7 @@
       "startTime": 66.84,
       "endTime": 68.72,
       "german": "– Ich begrüße Sie ganz herzlich.",
-      "chinese": "– 我热烈欢迎你。"
+      "chinese": "– 您好，谨向您致以最诚挚的问候。"
     },
     {
       "id": "c22",
@@ -179,7 +361,15 @@
       "startTime": 68.76,
       "endTime": 72.52,
       "german": "Mein Name ist José González. Aber bitte nennen Sie mich Pepe.",
-      "chinese": "我叫何塞·冈萨雷斯。但请叫我佩佩。"
+      "chinese": "我叫何塞·冈萨雷斯，不过请叫我佩佩就好。",
+      "liaisons": [
+        {
+          "phrase": "Name ist",
+          "spoken": "Na-me‿ist [ˈnaːmə‿ɪst]",
+          "type": "linking",
+          "note": "Name 尾音 -e 顺滑过渡到 ist，减少中间喉塞音切分。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +377,21 @@
       "startTime": 72.56,
       "endTime": 76.8,
       "german": "Ich präsentiere Ihnen eine vollständige digitale Lösung für Ihre Zeitung.",
-      "chinese": "我为您的报纸提供完整的数字解决方案。"
+      "chinese": "我为您带来了一套针对您报纸的完整数字化方案。",
+      "liaisons": [
+        {
+          "phrase": "Ihnen eine",
+          "spoken": "Ih-ne-n‿ei-ne [ˈiːnən‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "Ihnen 尾音 [n] 与 eine 连读，听感类似“Ih-ne-nei-ne”。"
+        },
+        {
+          "phrase": "für Ihre",
+          "spoken": "fü-r‿Ih-re [fyːɐ̯‿ˈiːʁə]",
+          "type": "linking",
+          "note": "für 尾音弱化后与 Ihre 连读，连接流畅。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +399,21 @@
       "startTime": 76.84,
       "endTime": 79.4,
       "german": "Wir entwickeln für Sie nicht nur Apps und Internetseiten,",
-      "chinese": "我们不仅为您开发应用程序和网站，"
+      "chinese": "我们不仅为您开发手机应用和网站，",
+      "liaisons": [
+        {
+          "phrase": "Apps und",
+          "spoken": "App-s‿und [ɛps‿ʊnt]",
+          "type": "linking",
+          "note": "Apps 尾音 [s] 与 und 连读，听感接近“App-sund”。"
+        },
+        {
+          "phrase": "und Internetseiten",
+          "spoken": "un-d‿In-ter-net-sei-ten [ʊnt‿ˈɪntɐnɛtˌzaɪ̯tn̩]",
+          "type": "linking",
+          "note": "und 尾音与 Internetseiten 连读，减少停顿感。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +421,15 @@
       "startTime": 79.44,
       "endTime": 83.0,
       "german": "wir stellen Ihnen auch Lösungen für steigende Leserzahlen vor.",
-      "chinese": "我们还为您提供增加读者数量的解决方案。"
+      "chinese": "还会为您提供提升读者数量的方案。",
+      "liaisons": [
+        {
+          "phrase": "Ihnen auch",
+          "spoken": "Ih-ne-n‿auch [ˈiːnən‿aʊ̯x]",
+          "type": "linking",
+          "note": "Ihnen 尾音 [n] 与 auch 连读，听感如同“Ih-ne-nauch”。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +437,7 @@
       "startTime": 83.04,
       "endTime": 85.4,
       "german": "Die vielen Vorteile liegen natürlich auf der Hand.",
-      "chinese": "许多优点当然是显而易见的。"
+      "chinese": "这其中的诸多优势自然是不言而喻的。"
     },
     {
       "id": "c27",
@@ -219,7 +445,15 @@
       "startTime": 85.44,
       "endTime": 89.52,
       "german": "Mit der neuen App werden mehr Leute Ihre Zeitung lesen.",
-      "chinese": "有了新的应用程序，更多的人将阅读您的报纸。"
+      "chinese": "有了这款新应用，会有更多人阅读您的报纸。",
+      "liaisons": [
+        {
+          "phrase": "neuen App",
+          "spoken": "neu-e-n‿App [ˈnɔɪ̯ən‿ɛp]",
+          "type": "linking",
+          "note": "neuen 尾音 [n] 与 App 连读，听感像“neu-e-nApp”。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +461,15 @@
       "startTime": 90.32,
       "endTime": 92.8,
       "german": "Ich bedanke mich für Ihre Aufmerksamkeit.",
-      "chinese": "我感谢您的关注。"
+      "chinese": "感谢您的聆听。",
+      "liaisons": [
+        {
+          "phrase": "für Ihre",
+          "spoken": "fü-r‿Ih-re [fyːɐ̯‿ˈiːʁə]",
+          "type": "linking",
+          "note": "für 尾音与 Ihre 顺滑连读，语调礼貌连贯。"
+        }
+      ]
     }
   ]
 }

@@ -11,7 +11,7 @@
       "startTime": 9.96,
       "endTime": 14.96,
       "german": "– Inge! Bitte! Lass mich rein!",
-      "chinese": "——英格！请！让我进去！"
+      "chinese": "– 英格！求你了！让我进去吧！"
     },
     {
       "id": "c2",
@@ -19,7 +19,21 @@
       "startTime": 21.2,
       "endTime": 24.44,
       "german": "Wenn ich könnte, ich würde alles rückgängig machen",
-      "chinese": "如果可以的话我愿意撤销一切"
+      "chinese": "如果可以的话，我真想挽回这一切",
+      "liaisons": [
+        {
+          "phrase": "Wenn ich",
+          "spoken": "Wen-nich [vɛn‿ɪç]",
+          "type": "linking",
+          "note": "连词 wenn 尾鼻音 n 与代词 ich 连读，减弱喉塞音。"
+        },
+        {
+          "phrase": "würde alles",
+          "spoken": "wür-d‿al-les [ˈvʏʁdə‿ˈaləs]",
+          "type": "linking",
+          "note": "würde 词尾弱元音 -e 常在 alles 首元音前弱化滑连。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +41,7 @@
       "startTime": 24.92,
       "endTime": 28.36,
       "german": "– die ganze Lügerei so viele Jahre lang.",
-      "chinese": "——这么多年了，所有的谎言。"
+      "chinese": "– 抹掉这么多年来撒下的所有谎言。"
     },
     {
       "id": "c4",
@@ -35,7 +49,15 @@
       "startTime": 31.4,
       "endTime": 34.16,
       "german": "Es ist einfach passiert.",
-      "chinese": "它就这样发生了。"
+      "chinese": "事情不知怎么就变成这样了。",
+      "liaisons": [
+        {
+          "phrase": "Es ist",
+          "spoken": "E-sist [ɛs‿ˈɪst]",
+          "type": "linking",
+          "note": "代词 es 尾音 s 与动词 ist 首元音连读，听感如 e-sist。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +65,15 @@
       "startTime": 37.16,
       "endTime": 39.6,
       "german": "Ich komme aus Duisburg, Inge.",
-      "chinese": "我来自杜伊斯堡，英格。"
+      "chinese": "我来自杜伊斯堡，英格。",
+      "liaisons": [
+        {
+          "phrase": "komme aus",
+          "spoken": "komm‿aus [kɔm‿aʊ̯s]",
+          "type": "elision",
+          "note": "口语中 komme 词尾 -e 常脱落，辅音 m 直接与 aus 连读。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +81,15 @@
       "startTime": 41.4,
       "endTime": 44.08,
       "german": "Mein Vater war Arbeiter in der Stahlindustrie …",
-      "chinese": "我父亲是钢铁行业的工人..."
+      "chinese": "我父亲曾是钢铁行业的工人……",
+      "liaisons": [
+        {
+          "phrase": "war Arbeiter",
+          "spoken": "wa-rAr-bei-ter [vaːɐ̯‿ˈaʁbaɪ̯tɐ]",
+          "type": "linking",
+          "note": "war 尾音与 Arbeiter 首元音在流利语流中平滑衔接。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +97,15 @@
       "startTime": 44.44,
       "endTime": 46.48,
       "german": "und ich später auch.",
-      "chinese": "我后来也是。"
+      "chinese": "后来我也是。",
+      "liaisons": [
+        {
+          "phrase": "und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "连词 und 尾音 d/t 与主语 ich 连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +113,21 @@
       "startTime": 47.36,
       "endTime": 53.56,
       "german": "Wir sind – wie so viele in den 60er-Jahren – ins Ruhrgebiet gezogen.",
-      "chinese": "像 20 世纪 60 年代的许多人一样，我们搬到了鲁尔区。"
+      "chinese": "我们——就像60年代的很多人一样——搬到了鲁尔区。",
+      "liaisons": [
+        {
+          "phrase": "in den",
+          "spoken": "in-dn̩ [ɪn dn̩]",
+          "type": "assimilation",
+          "note": "介词 in 与定冠词 den 快速连缀，den 尾音弱化为鼻音成音节。"
+        },
+        {
+          "phrase": "ins",
+          "spoken": "ins [ɪns]",
+          "type": "contraction",
+          "note": "介词 in 与定冠词 das 的标准口语缩合形式。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +135,15 @@
       "startTime": 53.72,
       "endTime": 56.8,
       "german": "Ja, bis es dann keine Arbeit mehr gab.",
-      "chinese": "是的，直到没有更多的工作为止。"
+      "chinese": "是啊，直到后来再也找不到工作为止。",
+      "liaisons": [
+        {
+          "phrase": "bis es",
+          "spoken": "bi-ses [bɪs‿əs]",
+          "type": "linking",
+          "note": "连词 bis 尾音 s 与弱读代词 es 连读，紧凑如同单音节词。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +151,15 @@
       "startTime": 60.32,
       "endTime": 62.76,
       "german": "Aber ich sah gut aus.",
-      "chinese": "但我看起来不错。"
+      "chinese": "不过我那时候长得还挺帅的。",
+      "liaisons": [
+        {
+          "phrase": "gut aus",
+          "spoken": "gu-taus [ɡuːt‿aʊ̯s]",
+          "type": "linking",
+          "note": "形容词 gut 尾辅音 t 与前缀 aus 首元音连读，减弱喉塞音。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +167,21 @@
       "startTime": 64.52,
       "endTime": 67.16,
       "german": "Mit den Frauen klappte es immer.",
-      "chinese": "它总是对女性有效。"
+      "chinese": "在女人这方面，我向来都很吃得开。",
+      "liaisons": [
+        {
+          "phrase": "Mit den",
+          "spoken": "mit-dn̩ [ˈmɪtn̩]",
+          "type": "assimilation",
+          "note": "介词 mit 与 den 快速连缀，d 音弱化并紧缩成鼻音。"
+        },
+        {
+          "phrase": "klappte es",
+          "spoken": "klapp-t‿es [ˈklapt‿əs]",
+          "type": "linking",
+          "note": "动词过去式词尾 -e 在 es 前常弱化，辅音 t 与 es 连读。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +189,21 @@
       "startTime": 67.88,
       "endTime": 73.4,
       "german": "Und immer, wenn ich mit einer ausgegangen war, bestand sie darauf, mich einzuladen …",
-      "chinese": "而且每次我和别人出去，她总是非要约我出去……"
+      "chinese": "而且每次我跟哪个女人出去约会，她总是非要请我客……",
+      "liaisons": [
+        {
+          "phrase": "wenn ich",
+          "spoken": "wen-nich [vɛn‿ɪç]",
+          "type": "linking",
+          "note": "wenn 尾鼻音 n 与 ich 连读，减弱喉塞音，听感如 wen-nich。"
+        },
+        {
+          "phrase": "mit einer",
+          "spoken": "mi-tei-ner [mɪt‿ˈaɪ̯nɐ]",
+          "type": "linking",
+          "note": "介词 mit 尾音 t 与代词 einer 首元音连读，听感作 mi-teiner。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +211,15 @@
       "startTime": 73.64,
       "endTime": 76.52,
       "german": "den armen arbeitslosen Burschen.",
-      "chinese": "可怜的失业者。"
+      "chinese": "可怜我这个失业的穷小子。",
+      "liaisons": [
+        {
+          "phrase": "armen arbeitslosen",
+          "spoken": "ar-me-nar-beits-lo-sen [ˈaʁmən‿ˈaʁbaɪ̯tsˌloːzn̩]",
+          "type": "linking",
+          "note": "词尾鼻音 n 与 arbeits- 首元音连读，修饰语语流连贯。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +227,15 @@
       "startTime": 77.16,
       "endTime": 87.56,
       "german": "Irgendwann … irgendwann habe ich das dann genutzt … und verinnerlicht.",
-      "chinese": "在某些时候……在某些时候我使用了它……并将其内化。"
+      "chinese": "渐渐地……后来我就利用了这一点……甚至对此习以为常了。",
+      "liaisons": [
+        {
+          "phrase": "habe ich",
+          "spoken": "ha-bich [haːb‿ɪç]",
+          "type": "linking",
+          "note": "口语中 habe 常省去词尾 -e，尾辅音 b 与 ich 连读成 ha-bich。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +243,15 @@
       "startTime": 90.04,
       "endTime": 93.52,
       "german": "Meine Miete zahlte ich mit Gebrauchtwagenhandel,",
-      "chinese": "我靠卖二手车付房租"
+      "chinese": "我靠倒腾二手车来付房租，",
+      "liaisons": [
+        {
+          "phrase": "zahlte ich",
+          "spoken": "zahl-t‿ich [ˈtsaːlt‿ɪç]",
+          "type": "linking",
+          "note": "过去式词尾 -e 在 ich 前易弱化脱落，辅音 t 直接连读 ich。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +259,7 @@
       "startTime": 93.56,
       "endTime": 97.24,
       "german": "Fahrrädern, allem möglichen Kram.",
-      "chinese": "自行车，各种东西。"
+      "chinese": "还有自行车，各种杂七杂八的营生。"
     },
     {
       "id": "c17",
@@ -139,7 +267,7 @@
       "startTime": 98.84,
       "endTime": 104.52,
       "german": "Und die Frauen ermöglichten mir ein schönes Leben.",
-      "chinese": "这些女人给了我美好的生活。"
+      "chinese": "而那些女人们则让我过上了舒坦的日子。"
     },
     {
       "id": "c18",
@@ -147,7 +275,7 @@
       "startTime": 107.28,
       "endTime": 108.88,
       "german": "Ein schönes Leben –",
-      "chinese": "美好生活——"
+      "chinese": "舒坦的好日子——"
     },
     {
       "id": "c19",
@@ -155,7 +283,21 @@
       "startTime": 108.92,
       "endTime": 113.4,
       "german": "das bedeutet jetzt nur noch, mit dir zusammen zu sein, Inge.",
-      "chinese": "现在这只是意味着和你在一起，英格。"
+      "chinese": "对我来说，现在就只是能和你在一起，英格。",
+      "liaisons": [
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "快语速中 jetzt 词尾 -t 常脱落，常听作 jetz。"
+        },
+        {
+          "phrase": "mit dir",
+          "spoken": "mit-dir [mɪt‿diːɐ̯]",
+          "type": "assimilation",
+          "note": "前词尾 t 与后词首 d 相邻同化合并，只发一次齿龈爆破。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +305,21 @@
       "startTime": 115.84,
       "endTime": 120.44,
       "german": "Und ich allein bin schuld, wenn das ein Traum bleibt.",
-      "chinese": "如果这仍然是一个梦想，那只是我的错。"
+      "chinese": "如果这最终只能是一场梦，那全都是我一个人的错。",
+      "liaisons": [
+        {
+          "phrase": "ich allein",
+          "spoken": "i-chal-lein [ɪç‿aˈlaɪ̯n]",
+          "type": "linking",
+          "note": "ich 尾音与 allein 首元音顺滑连读，减弱喉塞音。"
+        },
+        {
+          "phrase": "das ein",
+          "spoken": "da-sein [das‿aɪ̯n]",
+          "type": "linking",
+          "note": "指示代词 das 尾音 s 与不定冠词 ein 连读，语流连贯。"
+        }
+      ]
     }
   ]
 }

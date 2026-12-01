@@ -11,7 +11,15 @@
       "startTime": 8.72,
       "endTime": 12.0,
       "german": "– Ihr sollt nicht euer ganzes Leben lang auf Plastik verzichten,",
-      "chinese": "– 你不应该一生都离不开塑料，"
+      "chinese": "– 又不是让你们一辈子都不用塑料制品，",
+      "liaisons": [
+        {
+          "phrase": "nicht euer",
+          "spoken": "nich-teu-er [nɪçt‿ˈɔʏɐ]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与 euer 词首双元音顺滑连读，减弱喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,7 @@
       "startTime": 12.04,
       "endTime": 13.76,
       "german": "sondern nur eine Woche.",
-      "chinese": "但只有一周。"
+      "chinese": "而只是坚持一周而已。"
     },
     {
       "id": "c3",
@@ -27,7 +35,7 @@
       "startTime": 13.8,
       "endTime": 15.24,
       "german": "Kommt schon!",
-      "chinese": "快点！"
+      "chinese": "来吧，试试看！"
     },
     {
       "id": "c4",
@@ -35,7 +43,15 @@
       "startTime": 16.68,
       "endTime": 20.2,
       "german": "Plastik ist eine wahnsinnig große Umweltbelastung.",
-      "chinese": "塑料是一种极其巨大的环境负担。"
+      "chinese": "塑料对环境造成的负担极其沉重。",
+      "liaisons": [
+        {
+          "phrase": "ist eine",
+          "spoken": "is-tei-ne [ɪst‿ˈaɪnə]",
+          "type": "linking",
+          "note": "ist 尾音 t 与 eine 连读，在快速陈述中也可弱化读作 i-seine。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +59,15 @@
       "startTime": 20.28,
       "endTime": 23.6,
       "german": "Wusstet ihr, dass viele Tonnen Plastik im Meer schwimmen?",
-      "chinese": "您知道海里漂浮着大量塑料吗？"
+      "chinese": "你们知道海里漂浮着成吨的塑料吗？",
+      "liaisons": [
+        {
+          "phrase": "Wusstet ihr",
+          "spoken": "wuss-te-tihr [ˈvʊstət‿iːɐ̯]",
+          "type": "linking",
+          "note": "动词词尾 t 与人称代词 ihr 直接连读，ihr 在句中轻读且喉塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +75,7 @@
       "startTime": 23.64,
       "endTime": 25.4,
       "german": "Die Fische werden krank davon.",
-      "chinese": "鱼因此而生病。"
+      "chinese": "鱼类会因此生病。"
     },
     {
       "id": "c7",
@@ -59,7 +83,15 @@
       "startTime": 25.44,
       "endTime": 26.76,
       "german": "Wir essen die Fische,",
-      "chinese": "我们吃鱼"
+      "chinese": "我们吃了这些鱼，",
+      "liaisons": [
+        {
+          "phrase": "Wir essen",
+          "spoken": "wi-res-sn̩ [viːɐ̯‿ˈɛsn̩]",
+          "type": "linking",
+          "note": "wir 弱化后的元音滑向 essen，同时 essen 词尾 -en 缩读为成音节 n̩。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +99,15 @@
       "startTime": 26.8,
       "endTime": 28.28,
       "german": "dann werden wir krank davon.",
-      "chinese": "然后我们就厌倦了。"
+      "chinese": "然后我们也会跟着生病。",
+      "liaisons": [
+        {
+          "phrase": "werden wir",
+          "spoken": "wer-dn̩ wir [ˈveːɐ̯dn̩ viːɐ̯]",
+          "type": "assimilation",
+          "note": "werden 词尾 -en 弱化为成音节 n̩，与轻读的 wir 流畅连成一片。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +115,15 @@
       "startTime": 28.32,
       "endTime": 29.88,
       "german": "Das ist ein Kreislauf.",
-      "chinese": "这是一个循环。"
+      "chinese": "这是一个循环。",
+      "liaisons": [
+        {
+          "phrase": "Das ist ein",
+          "spoken": "da-sis-tein [das‿ɪst‿aɪn]",
+          "type": "linking",
+          "note": "das、ist、ein 三个短词连续跨词连读，语速快时常听成 da-si-sein。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +131,7 @@
       "startTime": 30.48,
       "endTime": 31.28,
       "german": "Also,",
-      "chinese": "所以，"
+      "chinese": "那么，"
     },
     {
       "id": "c11",
@@ -91,7 +139,15 @@
       "startTime": 31.32,
       "endTime": 32.76,
       "german": "macht ihr mit?",
-      "chinese": "你要加入吗？"
+      "chinese": "你们参加吗？",
+      "liaisons": [
+        {
+          "phrase": "macht ihr",
+          "spoken": "mach-tihr [ˈmaxt‿iːɐ̯]",
+          "type": "linking",
+          "note": "macht 词尾 t 与代词 ihr 连读成 -tihr，问句语调上扬且不留停顿。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +155,15 @@
       "startTime": 32.92,
       "endTime": 34.72,
       "german": "– Sie auch, Frau Brunner!",
-      "chinese": "– 你也是，布伦纳女士！"
+      "chinese": "– 您也一起吗，布伦纳女士！",
+      "liaisons": [
+        {
+          "phrase": "Sie auch",
+          "spoken": "Sie‿auch [ziː‿ˈaʊx]",
+          "type": "linking",
+          "note": "Sie 与 auch 元音直接平滑过渡，弱化喉塞音，突出重音 auch。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +171,7 @@
       "startTime": 34.96,
       "endTime": 36.68,
       "german": "– Natürlich!",
-      "chinese": "- 当然！"
+      "chinese": "– 那当然！"
     },
     {
       "id": "c14",
@@ -115,7 +179,21 @@
       "startTime": 40.4,
       "endTime": 42.6,
       "german": "– Nina, ist das dein Ernst? Ich hab Hunger!",
-      "chinese": "– 尼娜，你是认真的吗？我饿了！"
+      "chinese": "– 尼娜，你是认真的吗？我都饿坏了！",
+      "liaisons": [
+        {
+          "phrase": "ist das",
+          "spoken": "is das [ɪs das]",
+          "type": "elision",
+          "note": "ist 词尾 -t 在辅音 d 前经常脱落，直接以 is 顺滑接入 das。"
+        },
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hap [ɪç haːp]",
+          "type": "elision",
+          "note": "动词 habe 省略词尾 -e，是德语日常口语第一人称现在时的标准缩略。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +201,7 @@
       "startTime": 42.64,
       "endTime": 43.48,
       "german": "– Lisa,",
-      "chinese": "–丽莎，"
+      "chinese": "– 丽莎，"
     },
     {
       "id": "c16",
@@ -131,7 +209,15 @@
       "startTime": 43.52,
       "endTime": 44.84,
       "german": "du hast deiner Klasse versprochen,",
-      "chinese": "你答应了你的课"
+      "chinese": "你向你班上的学生承诺过，",
+      "liaisons": [
+        {
+          "phrase": "versprochen",
+          "spoken": "ver-spro-chn̩ [fɛɐ̯ˈʃpʁɔxn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节 n̩，贴合软腭擦音 ch 发出，不必读出完整 e。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +225,15 @@
       "startTime": 44.88,
       "endTime": 46.84,
       "german": "eine Woche auf Plastik zu verzichten.",
-      "chinese": "一周内避免使用塑料制品。"
+      "chinese": "要一周不使用塑料制品的。",
+      "liaisons": [
+        {
+          "phrase": "Woche auf",
+          "spoken": "Wo-che‿auf [ˈvɔxə‿aʊf]",
+          "type": "linking",
+          "note": "Woche 尾元音 e 与 auf 首元音连贯过渡，弱化喉塞音使节奏紧凑。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +241,15 @@
       "startTime": 46.88,
       "endTime": 49.0,
       "german": "– Umweltschutz ist kein Zuckerschlecken!",
-      "chinese": "– 环境保护不是野餐！"
+      "chinese": "– 环保可不是一件轻松的事！",
+      "liaisons": [
+        {
+          "phrase": "ist kein",
+          "spoken": "is kein [ɪs kaɪn]",
+          "type": "elision",
+          "note": "口语中 ist 词尾 -t 易在 k 前弱读省去，听感近似 is kein。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +257,15 @@
       "startTime": 49.4,
       "endTime": 50.52,
       "german": "– Du hast ja recht.",
-      "chinese": "- 你说得对。"
+      "chinese": "– 好吧，你说得对。",
+      "liaisons": [
+        {
+          "phrase": "hast ja",
+          "spoken": "has ja [has jaː]",
+          "type": "elision",
+          "note": "快速对话中 hast 的尾音 t 常在 j 前弱化，轻巧滑入语气词 ja。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +273,7 @@
       "startTime": 50.56,
       "endTime": 52.64,
       "german": "Gegenvorschläge?",
-      "chinese": "反建议？"
+      "chinese": "那有什么别的建议吗？"
     }
   ]
 }

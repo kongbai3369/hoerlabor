@@ -11,7 +11,21 @@
       "startTime": 8.12,
       "endTime": 11.4,
       "german": "– Du bist in letzter Zeit nicht so gut vorbereitet, Selma.",
-      "chinese": "– 你最近没有做好充分准备，塞尔玛。"
+      "chinese": "– 塞尔玛，你最近准备得不太充分啊。",
+      "liaisons": [
+        {
+          "phrase": "bist in",
+          "spoken": "bis-tin [bɪst‿ɪn]",
+          "type": "linking",
+          "note": "bist 词尾 t 与 in 词首元音连读，听感上像 bis-tin。"
+        },
+        {
+          "phrase": "nicht so",
+          "spoken": "nich so [nɪç zoː]",
+          "type": "elision",
+          "note": "nicht 在辅音 s 前常吞掉词尾 -t，轻巧过渡到 so。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,7 @@
       "startTime": 11.84,
       "endTime": 13.36,
       "german": "– Tut mir leid.",
-      "chinese": "- 对不起。"
+      "chinese": "– 真抱歉。"
     },
     {
       "id": "c3",
@@ -27,7 +41,15 @@
       "startTime": 13.64,
       "endTime": 16.32,
       "german": "– Du bist immer noch gut. Ich meine nur ...",
-      "chinese": "– 你还是很好。我只是说..."
+      "chinese": "– 你还是很优秀的。我只是想问……",
+      "liaisons": [
+        {
+          "phrase": "bist immer",
+          "spoken": "bis-tim-mer [bɪst‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "bist 尾音 t 与 immer 词首元音直接连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +57,27 @@
       "startTime": 16.36,
       "endTime": 17.88,
       "german": "ist alles in Ordnung?",
-      "chinese": "一切都好吗？"
+      "chinese": "一切都还好吗？",
+      "liaisons": [
+        {
+          "phrase": "ist alles",
+          "spoken": "is-tal-les [ɪst‿ˈaləs]",
+          "type": "linking",
+          "note": "ist 尾音 t 与 alles 词首元音连读，组成 is-tal-les。"
+        },
+        {
+          "phrase": "alles in",
+          "spoken": "al-le-sin [ˈaləs‿ɪn]",
+          "type": "linking",
+          "note": "alles 尾音 s 与 in 词首连读，跟读时一口气带过。"
+        },
+        {
+          "phrase": "in Ordnung",
+          "spoken": "i-nOrd-nung [ɪn‿ˈɔʁdnʊŋ]",
+          "type": "linking",
+          "note": "介词 in 的鼻音直接连向 Ordnung 词首，消除词间断档。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +85,7 @@
       "startTime": 17.92,
       "endTime": 21.16,
       "german": "– Ja, ja. Ich habe nur viel Stress.",
-      "chinese": "– 是的，是的。我只是压力很大。"
+      "chinese": "– 没事，没事。我只是压力有点大。"
     },
     {
       "id": "c6",
@@ -51,7 +93,15 @@
       "startTime": 21.4,
       "endTime": 23.92,
       "german": "– Dein Praktikum ist wohl ziemlich anstrengend?",
-      "chinese": "– 你的实习大概很辛苦吧？"
+      "chinese": "– 你的实习大概挺累人的吧？",
+      "liaisons": [
+        {
+          "phrase": "ziemlich anstrengend",
+          "spoken": "ziem-li-chan-stren-gend [ˈtsiːmlɪç‿ˈanʃtʁɛŋənt]",
+          "type": "linking",
+          "note": "ziemlich 尾音与 anstrengend 词首元音顺滑连读，不顿挫。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +109,21 @@
       "startTime": 23.96,
       "endTime": 26.12,
       "german": "– Ja, aber es macht auch großen Spaß!",
-      "chinese": "– 是的，但这也很有趣！"
+      "chinese": "– 是的，不过也很有意思！",
+      "liaisons": [
+        {
+          "phrase": "aber es",
+          "spoken": "a-be-res [ˈaːbɐ‿ɛs]",
+          "type": "linking",
+          "note": "aber 尾音轻滑接上 es，两个词在语流中紧密相连。"
+        },
+        {
+          "phrase": "macht auch",
+          "spoken": "mach-tauch [maxt‿aʊ̯x]",
+          "type": "linking",
+          "note": "macht 尾音 t 与 auch 词首元音连读，读作 mach-tauch。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +131,21 @@
       "startTime": 26.16,
       "endTime": 29.92,
       "german": "Architektur ist superinteressant und mein Chef ist sehr zufrieden mit mir.",
-      "chinese": "建筑非常有趣，我的老板对我很满意。"
+      "chinese": "建筑学超级有趣，我老板对我也非常满意。",
+      "liaisons": [
+        {
+          "phrase": "Chef ist",
+          "spoken": "Che-fist [ʃɛf‿ɪst]",
+          "type": "linking",
+          "note": "Chef 尾音 f 与 ist 词首元音连读，听感像 Che-fist。"
+        },
+        {
+          "phrase": "mit mir",
+          "spoken": "mit mir [mɪt‿miːɐ̯]",
+          "type": "assimilation",
+          "note": "mit 尾音 t 在双唇音 m 前常弱化不完全爆破，顺滑连向 mir。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +153,21 @@
       "startTime": 29.96,
       "endTime": 32.12,
       "german": "– Ja, alles andere würde mich auch wundern.",
-      "chinese": "– 是的，其他任何事情也会让我感到惊讶。"
+      "chinese": "– 那当然，要是不满意我才觉得奇怪呢。",
+      "liaisons": [
+        {
+          "phrase": "alles andere",
+          "spoken": "al-le-san-dre [ˈaləs‿ˈandəʁə]",
+          "type": "linking",
+          "note": "alles 尾音 s 与 andere 词首元音连读，且 andere 中间可弱读。"
+        },
+        {
+          "phrase": "mich auch",
+          "spoken": "mi-chauch [mɪç‿aʊ̯x]",
+          "type": "linking",
+          "note": "mich 尾音与 auch 词首连读，弱化元音前的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +175,21 @@
       "startTime": 32.16,
       "endTime": 34.2,
       "german": "– Wir nehmen gerade an einer Projektausschreibung teil.",
-      "chinese": "– 我们目前正在参加项目提案征集。"
+      "chinese": "– 我们现在正在参加一个项目招标。",
+      "liaisons": [
+        {
+          "phrase": "gerade",
+          "spoken": "gra-de [ˈɡʁaːdə]",
+          "type": "elision",
+          "note": "gerade 开头非重读音节里的 e 常脱落，快语速中读如 grade。"
+        },
+        {
+          "phrase": "an einer",
+          "spoken": "a-nei-ner [an‿ˈaɪ̯nɐ]",
+          "type": "linking",
+          "note": "an 尾鼻音与 einer 词首元音直接连读，形成 a-nei-ner。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +197,15 @@
       "startTime": 34.24,
       "endTime": 35.88,
       "german": "Das ist total spannend.",
-      "chinese": "这太令人兴奋了。"
+      "chinese": "这可太让人激动了！",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "Da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 词首元音连读，是最常见的主谓连音组合。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +213,15 @@
       "startTime": 35.96,
       "endTime": 37.44,
       "german": "– Aha. Worum geht es denn?",
-      "chinese": "– 啊。那又是什么事呢？"
+      "chinese": "– 哦，是什么项目呀？",
+      "liaisons": [
+        {
+          "phrase": "geht es",
+          "spoken": "ge-tes [ɡeːt‿ɛs]",
+          "type": "linking",
+          "note": "geht 尾音 t 与 es 词首连读，听起来像连续的 ge-tes。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +229,21 @@
       "startTime": 37.52,
       "endTime": 39.36,
       "german": "– Es geht um den Entwurf für eine neue Brücke.",
-      "chinese": "– 这是关于一座新桥梁的设计。"
+      "chinese": "– 是一个新桥梁的设计方案。",
+      "liaisons": [
+        {
+          "phrase": "geht um",
+          "spoken": "ge-tum [ɡeːt‿ʊm]",
+          "type": "linking",
+          "note": "geht 尾音 t 与 um 词首元音直接连读，消除喉塞顿挫。"
+        },
+        {
+          "phrase": "den Entwurf",
+          "spoken": "de-nEnt-wurf [deːn‿ɛntˈvʊʁf]",
+          "type": "linking",
+          "note": "冠词 den 尾音 n 与 Entwurf 词首元音顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +251,27 @@
       "startTime": 39.4,
       "endTime": 41.36,
       "german": "Und ich darf auch einen Vorschlag machen.",
-      "chinese": "我也可以提一个建议。"
+      "chinese": "而且我也可以提交一个自己的方案。",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "Un-tich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 尾音清化为 t 后直接与 ich 连读，听作 un-tich。"
+        },
+        {
+          "phrase": "darf auch",
+          "spoken": "dar-fauch [daʁf‿aʊ̯x]",
+          "type": "linking",
+          "note": "darf 尾音 f 与 auch 词首元音连读，形成 dar-fauch。"
+        },
+        {
+          "phrase": "machen",
+          "spoken": "ma-chn̩ [ˈmaxn̩]",
+          "type": "assimilation",
+          "note": "动词词尾 -en 弱化为成音节鼻音 n̩，省去中间元音。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +279,7 @@
       "startTime": 41.4,
       "endTime": 44.04,
       "german": "Und der Gewinnerentwurf wird vielleicht wirklich gebaut.",
-      "chinese": "获胜的设计可能会真正建成。"
+      "chinese": "中标的方案说不定真的会建起来呢。"
     },
     {
       "id": "c16",
@@ -131,7 +287,7 @@
       "startTime": 44.08,
       "endTime": 47.12,
       "german": "Stell dir das mal vor: eine richtige Brücke!",
-      "chinese": "想象一下：一座真正的桥梁！"
+      "chinese": "你想象一下：一座真真正正的桥！"
     },
     {
       "id": "c17",
@@ -139,7 +295,15 @@
       "startTime": 47.36,
       "endTime": 50.88,
       "german": "– Wow. Selma, das ist … das klingt großartig.",
-      "chinese": "-哇。塞尔玛，那是……听起来很棒。"
+      "chinese": "– 哇，塞尔玛，这……这听起来太棒了。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 词首连读，短促带过且不做喉塞停顿。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +311,27 @@
       "startTime": 50.92,
       "endTime": 54.64,
       "german": "– Danke. Aber es ist eigentlich ein Wettbewerb für junge Architekten.",
-      "chinese": "- 谢谢。但这实际上是年轻建筑师的竞赛。"
+      "chinese": "– 谢谢。不过这其实是个面向青年建筑师的竞赛。",
+      "liaisons": [
+        {
+          "phrase": "Aber es",
+          "spoken": "A-be-res [ˈaːbɐ‿ɛs]",
+          "type": "linking",
+          "note": "aber 尾音轻滑过渡到 es，两个词自然连为一体。"
+        },
+        {
+          "phrase": "es ist",
+          "spoken": "e-sist [ɛs‿ɪst]",
+          "type": "linking",
+          "note": "es 尾音 s 与 ist 连读，口语里常听成连续的 e-sist。"
+        },
+        {
+          "phrase": "ist eigentlich",
+          "spoken": "is-tei-gent-lich [ɪst‿ˈaɪ̯ɡn̩tlɪç]",
+          "type": "linking",
+          "note": "ist 尾音 t 与 eigentlich 词首元音顺滑连读，减弱顿挫感。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +339,15 @@
       "startTime": 54.68,
       "endTime": 57.04,
       "german": "Die können und wissen natürlich viel mehr als ich.",
-      "chinese": "当然，他们可以并且知道的比我多得多。"
+      "chinese": "他们会的和懂的自然比我多得多。",
+      "liaisons": [
+        {
+          "phrase": "als ich",
+          "spoken": "al-sich [als‿ɪç]",
+          "type": "linking",
+          "note": "als 尾音 s 与 ich 词首元音直接连读，读作 al-sich。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +355,27 @@
       "startTime": 57.08,
       "endTime": 59.28,
       "german": "Es ist also sehr unwahrscheinlich, dass ich gewinne.",
-      "chinese": "所以我赢的可能性很小。"
+      "chinese": "所以我获奖的可能性非常小。",
+      "liaisons": [
+        {
+          "phrase": "Es ist",
+          "spoken": "E-sist [ɛs‿ɪst]",
+          "type": "linking",
+          "note": "es 尾音 s 与 ist 连读，跟读时连成 e-sist。"
+        },
+        {
+          "phrase": "ist also",
+          "spoken": "is-tal-so [ɪst‿ˈalzo]",
+          "type": "linking",
+          "note": "ist 尾音 t 与 also 词首元音连读，流畅带出后续副词。"
+        },
+        {
+          "phrase": "dass ich",
+          "spoken": "das-sich [das‿ɪç]",
+          "type": "linking",
+          "note": "dass 尾音与 ich 连读，s 音直接滑入元音 i。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +383,27 @@
       "startTime": 59.32,
       "endTime": 62.44,
       "german": "– Aber es ist ein Anfang!",
-      "chinese": "– 但这是一个开始！"
+      "chinese": "– 但这是个很好的开始呀！",
+      "liaisons": [
+        {
+          "phrase": "es ist",
+          "spoken": "e-sist [ɛs‿ɪst]",
+          "type": "linking",
+          "note": "es 尾音与 ist 词首连读，弱化元音前喉塞音。"
+        },
+        {
+          "phrase": "ist ein",
+          "spoken": "is-tein [ɪst‿aɪ̯n]",
+          "type": "linking",
+          "note": "ist 尾音 t 与 ein 连读，ein 尾音再连向 Anfang。"
+        },
+        {
+          "phrase": "ein Anfang",
+          "spoken": "ei-nAn-fang [aɪ̯n‿ˈanfaŋ]",
+          "type": "linking",
+          "note": "冠词 ein 的尾鼻音与 Anfang 词首元音连读。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +411,7 @@
       "startTime": 62.8,
       "endTime": 63.4,
       "german": "– Bis dann!",
-      "chinese": "- 到时候见！"
+      "chinese": "– 回头见！"
     },
     {
       "id": "c23",
@@ -187,7 +419,7 @@
       "startTime": 63.44,
       "endTime": 64.76,
       "german": "– Bis dann!",
-      "chinese": "- 到时候见！"
+      "chinese": "– 回头见！"
     },
     {
       "id": "c24",
@@ -195,7 +427,15 @@
       "startTime": 67.96,
       "endTime": 70.48,
       "german": "Ich bin schon sehr gespannt auf deine Brücke!",
-      "chinese": "我真的很期待你的桥梁！"
+      "chinese": "我真期待看到你设计的桥！",
+      "liaisons": [
+        {
+          "phrase": "gespannt auf",
+          "spoken": "ge-spann-tauf [ɡəˈʃpant‿aʊ̯f]",
+          "type": "linking",
+          "note": "gespannt 尾音 t 与 auf 词首元音直接连读，形成 -ntauf。"
+        }
+      ]
     }
   ]
 }

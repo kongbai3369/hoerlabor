@@ -11,7 +11,7 @@
       "startTime": 7.96,
       "endTime": 9.4,
       "german": "– Hi, Yara!",
-      "chinese": "–嗨，雅拉！"
+      "chinese": "– 嗨，雅拉！"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 9.48,
       "endTime": 12.96,
       "german": "– Schau dir das Fahrrad an, Nico! Wunderschön, oder?",
-      "chinese": "– 看看自行车，尼科！很漂亮，对吧？"
+      "chinese": "– 尼科，快看看这辆自行车！特别漂亮，对吧？",
+      "liaisons": [
+        {
+          "phrase": "Fahrrad an",
+          "spoken": "Fahr-ra-dan [ˈfaːɐ̯ʁaːt‿an]",
+          "type": "linking",
+          "note": "Fahrrad 词尾清化 t 与可分动词前缀 an 连读，喉塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,7 @@
       "startTime": 13.16,
       "endTime": 14.2,
       "german": "– Na ja.",
-      "chinese": "- 那好吧。"
+      "chinese": "– 也就那样吧。"
     },
     {
       "id": "c4",
@@ -35,7 +43,27 @@
       "startTime": 14.24,
       "endTime": 17.32,
       "german": "– Als ich nach Deutschland gekommen bin, hatte ich auch so ein Fahrrad.",
-      "chinese": "– 当我来到德国时，我也有一辆这样的自行车。"
+      "chinese": "– 我刚来德国的时候，也有过一辆这样的自行车。",
+      "liaisons": [
+        {
+          "phrase": "Als ich",
+          "spoken": "al-sich [als‿ɪç]",
+          "type": "linking",
+          "note": "连词 als 尾音 s 与代词 ich 元音连读，消除喉塞音停顿。"
+        },
+        {
+          "phrase": "hatte ich",
+          "spoken": "hat-tich [ˈhatə‿ɪç]",
+          "type": "linking",
+          "note": "动词 hatte 词尾 -e 弱化并与代词 ich 顺滑连读。"
+        },
+        {
+          "phrase": "so ein",
+          "spoken": "so-ein [zoː‿aɪ̯n]",
+          "type": "linking",
+          "note": "副词 so 与不定冠词 ein 之间略去停顿，元音顺滑过渡。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +71,15 @@
       "startTime": 17.4,
       "endTime": 19.84,
       "german": "Es ist leider irgendwann kaputtgegangen.",
-      "chinese": "不幸的是它在某个时候坏了。"
+      "chinese": "可惜后来不知什么时候骑坏了。",
+      "liaisons": [
+        {
+          "phrase": "Es ist",
+          "spoken": "e-sist [ɛs‿ɪst]",
+          "type": "linking",
+          "note": "es 尾音 s 与 ist 词首元音跨词连读，语流连贯。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +87,15 @@
       "startTime": 19.88,
       "endTime": 21.76,
       "german": "– Ist das nicht auch kaputt?",
-      "chinese": "——那不是也坏了吗？"
+      "chinese": "– 这辆难道不也是坏的吗？",
+      "liaisons": [
+        {
+          "phrase": "nicht auch",
+          "spoken": "nich-tauch [nɪçt‿aʊ̯x]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与 auch 词首元音跨词连读，喉塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +103,7 @@
       "startTime": 21.84,
       "endTime": 23.16,
       "german": "– Was? Nein!",
-      "chinese": "- 什么？不！"
+      "chinese": "– 什么？才没有呢！"
     },
     {
       "id": "c8",
@@ -67,7 +111,15 @@
       "startTime": 23.2,
       "endTime": 25.04,
       "german": "– Na ja, das Fahrrad sieht aus wie Schrott.",
-      "chinese": "– 嗯，这辆自行车看起来像垃圾。"
+      "chinese": "– 嗯，可这辆自行车看起来跟堆废铁似的。",
+      "liaisons": [
+        {
+          "phrase": "sieht aus",
+          "spoken": "sie-taus [ziːt‿aʊ̯s]",
+          "type": "linking",
+          "note": "动词 sieht 尾音 t 与可分前缀 aus 元音连读，节奏紧密。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +127,15 @@
       "startTime": 26.28,
       "endTime": 29.56,
       "german": "– Er weiß ja nicht, was er da sagt. Schrott!",
-      "chinese": "– 他不知道自己在说什么。废料！"
+      "chinese": "– 他哪儿懂自己在说什么呀！还“废铁”呢！",
+      "liaisons": [
+        {
+          "phrase": "was er",
+          "spoken": "wa-ser [vas‿eːɐ̯]",
+          "type": "linking",
+          "note": "疑问词 was 尾音 s 与弱读代词 er 连读，轻快带过。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +143,15 @@
       "startTime": 29.6,
       "endTime": 31.72,
       "german": "– Nein, das weiß er wirklich nicht.",
-      "chinese": "– 不，他真的不知道。"
+      "chinese": "– 是啊，他确实不懂。",
+      "liaisons": [
+        {
+          "phrase": "weiß er",
+          "spoken": "wei-ßer [vaɪ̯s‿eːɐ̯]",
+          "type": "linking",
+          "note": "动词 weiß 尾音 s 与弱读代词 er 顺滑连读，不另起喉塞音。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +159,21 @@
       "startTime": 31.76,
       "endTime": 35.84,
       "german": "– Als ich in deinem Alter war, hab ich von diesem „Schrott“ geträumt!",
-      "chinese": "– 当我像你这个年纪的时候，我就梦想过这个“垃圾”！"
+      "chinese": "– 我像你这么大的时候，做梦都想拥有你说的这种“废铁”呢！",
+      "liaisons": [
+        {
+          "phrase": "Als ich in",
+          "spoken": "al-si-chin [als‿ɪç‿ɪn]",
+          "type": "linking",
+          "note": "als、ich、in 三词高频连读，消除元音前喉塞音停顿。"
+        },
+        {
+          "phrase": "hab ich",
+          "spoken": "ha-bich [haːp‿ɪç]",
+          "type": "elision",
+          "note": "habe 脱落词尾 -e 缩为 hab，再与 ich 紧密连读成一体。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +181,15 @@
       "startTime": 36.8,
       "endTime": 39.92,
       "german": "– Nico, das ist Otto. Er sammelt Fahrräder.",
-      "chinese": "– 尼科，这是奥托。他收集自行车。"
+      "chinese": "– 尼科，这位是奥托。他专门收藏自行车。",
+      "liaisons": [
+        {
+          "phrase": "das ist Otto",
+          "spoken": "da-sis-tOtto [das‿ɪst‿ˈɔto]",
+          "type": "linking",
+          "note": "das、ist、Otto 连续跨词连读，日常语速中如一串音节。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +197,15 @@
       "startTime": 39.96,
       "endTime": 44.64,
       "german": "– Ah, ich sammle viel zu viel. Deshalb verkaufe ich manche Dinge",
-      "chinese": "– 啊，我收集的太多了。这就是为什么我卖一些东西"
+      "chinese": "– 哎呀，我收得实在太多了。所以我把一些东西拿出来卖，",
+      "liaisons": [
+        {
+          "phrase": "verkaufe ich",
+          "spoken": "ver-kau-fich [fɛɐ̯ˈkaʊ̯fə‿ɪç]",
+          "type": "linking",
+          "note": "动词词尾元音弱化并与代词 ich 融合衔接，避免生硬断开。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +213,15 @@
       "startTime": 44.68,
       "endTime": 47.6,
       "german": "– am liebsten an so nette Menschen wie Yara.",
-      "chinese": "– 最好是像 Yara 这样的好人。"
+      "chinese": "– 而且最愿意卖给像雅拉这么好的人。",
+      "liaisons": [
+        {
+          "phrase": "liebsten an",
+          "spoken": "liebs-tn̩-an [ˈliːpstn̩‿an]",
+          "type": "linking",
+          "note": "liebsten 尾音成音节鼻音化后，直接与介词 an 元音连读。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +229,15 @@
       "startTime": 48.64,
       "endTime": 52.24,
       "german": "– Hallo, ich bin Nico, der Neffe von Yara. Ich wollte nicht unhöflich sein.",
-      "chinese": "– 你好，我是 Nico，Yara 的侄子。我并不是有意无礼。"
+      "chinese": "– 您好，我是尼科，雅拉的侄子。刚才我不是有意冒犯的。",
+      "liaisons": [
+        {
+          "phrase": "nicht unhöflich",
+          "spoken": "nich-tunhöflich [nɪçt‿ˈʊnhøːflɪç]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与 unhöflich 词首元音跨词连读。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +245,15 @@
       "startTime": 52.28,
       "endTime": 53.64,
       "german": "– Ist schon gut.",
-      "chinese": "- 没关系。"
+      "chinese": "– 没关系。",
+      "liaisons": [
+        {
+          "phrase": "Ist schon",
+          "spoken": "is schon [ɪs ʃoːn]",
+          "type": "elision",
+          "note": "口语中 ist 的词尾 -t 在擦音 sch 前常弱读脱落。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +261,21 @@
       "startTime": 54.64,
       "endTime": 56.88,
       "german": "– Was ist denn nun so besonders an diesem Fahrrad?",
-      "chinese": "– 那么这辆自行车有什么特别之处呢？"
+      "chinese": "– 那这辆自行车到底特别在哪里呢？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "was 尾音 s 与 ist 词首元音跨词连读，带出疑问节奏。"
+        },
+        {
+          "phrase": "besonders an",
+          "spoken": "be-son-der-san [bəˈzɔndɐs‿an]",
+          "type": "linking",
+          "note": "词尾 s 与介词 an 词首元音连读，喉塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +283,21 @@
       "startTime": 56.96,
       "endTime": 60.16,
       "german": "– Das ist ein altes Fahrrad aus der Deutschen Demokratischen Republik.",
-      "chinese": "– 这是一辆来自德意志民主共和国的旧自行车。"
+      "chinese": "– 这是一辆来自德意志民主共和国的老式自行车。",
+      "liaisons": [
+        {
+          "phrase": "Das ist ein",
+          "spoken": "da-sis-tein [das‿ɪst‿aɪ̯n]",
+          "type": "linking",
+          "note": "das、ist、ein 连续跨词连读，整体听感如同一个音节群。"
+        },
+        {
+          "phrase": "ein altes",
+          "spoken": "ei-naltes [aɪ̯n‿ˈaltəs]",
+          "type": "linking",
+          "note": "不定冠词尾音 n 与形容词 altes 词首元音自然连读。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +305,21 @@
       "startTime": 60.24,
       "endTime": 63.08,
       "german": "Seit der Wiedervereinigung gibt es die DDR nicht mehr.",
-      "chinese": "自统一以来，东德已不复存在。"
+      "chinese": "自从两德统一之后，民主德国就不复存在了。",
+      "liaisons": [
+        {
+          "phrase": "gibt es",
+          "spoken": "gib-tes [ɡiːpt‿əs]",
+          "type": "linking",
+          "note": "gibt 与弱读代词 es 紧密连读，日常口语听感近乎 gibt’s。"
+        },
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mehr [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "nicht 在辅音 m 前词尾 -t 常弱读脱落，过渡更加自然。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +327,15 @@
       "startTime": 63.24,
       "endTime": 64.8,
       "german": "– Ja, das hab ich in der Schule gelernt.",
-      "chinese": "– 是的，我在学校学到的。"
+      "chinese": "– 嗯，这个我在学校里学过。",
+      "liaisons": [
+        {
+          "phrase": "hab ich in",
+          "spoken": "ha-bi-chin [haːp‿ɪç‿ɪn]",
+          "type": "elision",
+          "note": "habe 吞掉词尾 -e 后，与 ich、in 连续跨词连读。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +343,15 @@
       "startTime": 64.84,
       "endTime": 69.84,
       "german": "– Ja, siehst du? Und dieses Klapprad wurde in der DDR produziert,",
-      "chinese": "– 是的，你看到了吗？而这款折叠自行车是在东德生产的，"
+      "chinese": "– 是啊，你看对吧？这辆折叠自行车当年就是在东德生产的，",
+      "liaisons": [
+        {
+          "phrase": "siehst du",
+          "spoken": "siehste / siehs-tu [ˈziːstə]",
+          "type": "contraction",
+          "note": "siehst 与 du 在日常口语中常同化缩略为 siehste，轻快带过。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +359,15 @@
       "startTime": 69.88,
       "endTime": 71.84,
       "german": "als es das Land noch gab.",
-      "chinese": "当国家还存在的时候。"
+      "chinese": "就在那个国家还存在的时候。",
+      "liaisons": [
+        {
+          "phrase": "als es",
+          "spoken": "al-ses [als‿əs]",
+          "type": "linking",
+          "note": "连词 als 尾音 s 与弱读代词 es 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +375,15 @@
       "startTime": 72.0,
       "endTime": 74.4,
       "german": "Dieser Typ wird heute gar nicht mehr gebaut.",
-      "chinese": "这种类型如今已不再建造。"
+      "chinese": "这种型号如今已经彻底停产了。",
+      "liaisons": [
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mehr [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在辅音 m 前常弱读省略，语流更流畅。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +391,15 @@
       "startTime": 74.48,
       "endTime": 75.92,
       "german": "– Sagten Sie „Klapprad“?",
-      "chinese": "– 你说的是“折叠自行车”吗？"
+      "chinese": "– 您刚才是说“折叠自行车”吗？",
+      "liaisons": [
+        {
+          "phrase": "Sagten",
+          "spoken": "sag-tn̩ [ˈzaːktn̩]",
+          "type": "assimilation",
+          "note": "动词词尾 -en 弱化为成音节鼻音 n̩，直接从 t 过渡到鼻音。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +407,21 @@
       "startTime": 75.96,
       "endTime": 78.52,
       "german": "– Ja, weil man es zusammenklappen kann. Pass auf!",
-      "chinese": "– 是的，因为你可以把它折叠起来。当心！"
+      "chinese": "– 对，因为它可以折叠起来。你看好了！",
+      "liaisons": [
+        {
+          "phrase": "man es",
+          "spoken": "ma-nes [man‿əs]",
+          "type": "linking",
+          "note": "代词 man 尾音 n 与弱读 es 连读，中间不另作停顿。"
+        },
+        {
+          "phrase": "Pass auf",
+          "spoken": "pa-ssauf [pas‿aʊ̯f]",
+          "type": "linking",
+          "note": "动词 pass 尾音 s 与可分前缀 auf 跨词连读。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +429,21 @@
       "startTime": 78.96,
       "endTime": 82.32,
       "german": "– Oh, Vorsicht! Nicht, dass es jetzt noch kaputtgeht!",
-      "chinese": "– 哦，小心点！还不是说现在就坏掉了！"
+      "chinese": "– 哎呀，小心点！可别这会儿给弄坏了！",
+      "liaisons": [
+        {
+          "phrase": "dass es",
+          "spoken": "da-sses [das‿əs]",
+          "type": "linking",
+          "note": "连词 dass 尾音 s 与弱读代词 es 紧密连读。"
+        },
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "日常语速中 jetzt 词尾 -t 常弱读脱落，读成 jetz。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +451,15 @@
       "startTime": 82.36,
       "endTime": 84.48,
       "german": "Dieses Fahrrad ist ein Stück Geschichte.",
-      "chinese": "这辆自行车是一段历史。"
+      "chinese": "这辆自行车可是活生生的历史啊。",
+      "liaisons": [
+        {
+          "phrase": "ist ein",
+          "spoken": "is-tein [ɪst‿aɪ̯n]",
+          "type": "linking",
+          "note": "ist 尾音 t 与不定冠词 ein 跨词连读，重音放在 ein 后词。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +467,21 @@
       "startTime": 84.52,
       "endTime": 87.28,
       "german": "– Ja, so wie ich, wenn ich nicht gleich was esse.",
-      "chinese": "– 是的，就像我一样，当我不立即吃东西时。"
+      "chinese": "– 对，跟我一样，要是不马上去吃点东西，我也快成“历史”了。",
+      "liaisons": [
+        {
+          "phrase": "wenn ich",
+          "spoken": "we-nnich [vɛn‿ɪç]",
+          "type": "linking",
+          "note": "wenn 尾音 n 与代词 ich 跨词连读，喉塞音弱化。"
+        },
+        {
+          "phrase": "nicht gleich",
+          "spoken": "nich gleich [nɪç ɡlaɪ̯ç]",
+          "type": "elision",
+          "note": "nicht 在辅音 g 前词尾 -t 常吞音弱读成 nich。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +489,21 @@
       "startTime": 87.96,
       "endTime": 91.88,
       "german": "– Mach’s gut, Otto. Und vielen Dank! Das Fahrrad bedeutet mir viel!",
-      "chinese": "– 保重，奥托。非常感谢！自行车对我来说意义重大！"
+      "chinese": "– 走好啊，奥托。太谢谢你了！这辆自行车对我意义重大！",
+      "liaisons": [
+        {
+          "phrase": "Mach’s",
+          "spoken": "mach’s [maxs]",
+          "type": "contraction",
+          "note": "mache es 的口语标准缩略形式，合为一音节。"
+        },
+        {
+          "phrase": "vielen Dank",
+          "spoken": "vie-ln̩ Dank [ˈfiːlən daŋk]",
+          "type": "assimilation",
+          "note": "vielen 词尾弱读为成音节鼻音并顺滑带出 Dank。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +511,15 @@
       "startTime": 91.92,
       "endTime": 93.36,
       "german": "– Pass gut drauf auf!",
-      "chinese": "– 好好照顾它！"
+      "chinese": "– 好好爱惜它！",
+      "liaisons": [
+        {
+          "phrase": "drauf auf",
+          "spoken": "drau-fauf [dʁaʊ̯f‿aʊ̯f]",
+          "type": "linking",
+          "note": "前词尾 f 与后词 auf 词首元音连读，流畅不停顿。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +527,7 @@
       "startTime": 94.52,
       "endTime": 95.68,
       "german": "– Tschüss!",
-      "chinese": "- 再见！"
+      "chinese": "– 再见！"
     },
     {
       "id": "c32",
@@ -267,7 +543,15 @@
       "startTime": 99.64,
       "endTime": 103.28,
       "german": "– Stabil ist es nicht. Schrott!",
-      "chinese": "– 不稳定。废料！"
+      "chinese": "– 这也太不结实了。果然是堆废铁！",
+      "liaisons": [
+        {
+          "phrase": "ist es",
+          "spoken": "is-tes [ɪst‿əs]",
+          "type": "linking",
+          "note": "ist 尾音 t 与弱读代词 es 顺滑连读成一体。"
+        }
+      ]
     }
   ]
 }

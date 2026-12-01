@@ -11,7 +11,7 @@
       "startTime": 7.68,
       "endTime": 9.64,
       "german": "– Ich musste die Büros verkaufen.",
-      "chinese": "– 我不得不卖掉办公室。"
+      "chinese": "– 我不得不把办公室卖掉了。"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 10.2,
       "endTime": 12.12,
       "german": "– Und wo arbeitet ihr jetzt?",
-      "chinese": "– 你现在在哪里工作？"
+      "chinese": "– 那你们现在在哪儿办公？",
+      "liaisons": [
+        {
+          "phrase": "arbeitet ihr",
+          "spoken": "ar-bei-te-tihr [ˈaʁbaɪ̯tət‿iːɐ̯]",
+          "type": "linking",
+          "note": "动词词尾 t 与后面的 ihr 顺滑连读，弱化元音前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,7 @@
       "startTime": 12.6,
       "endTime": 14.52,
       "german": "– Zu Hause oder in Cafés.",
-      "chinese": "– 在家里或在咖啡馆。"
+      "chinese": "– 在家里或者咖啡馆里。"
     },
     {
       "id": "c4",
@@ -35,7 +43,21 @@
       "startTime": 14.56,
       "endTime": 16.24,
       "german": "Es ist schwierig, aber es geht.",
-      "chinese": "这很困难，但这是可能的。"
+      "chinese": "虽然不容易，但还算过得去。",
+      "liaisons": [
+        {
+          "phrase": "Es ist",
+          "spoken": "E-sist [ɛs‿ɪst]",
+          "type": "linking",
+          "note": "前词尾 s 与 ist 词首元音直接连读，听感像是一个连续音节。"
+        },
+        {
+          "phrase": "aber es",
+          "spoken": "a-be-res [ˈaːbɐ‿ɛs]",
+          "type": "linking",
+          "note": "aber 词尾轻音与 es 顺滑衔接，跟读时不要在两词间刻意停顿。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +65,15 @@
       "startTime": 16.28,
       "endTime": 18.72,
       "german": "Immerhin musste ich niemanden entlassen.",
-      "chinese": "至少我不必解雇任何人。"
+      "chinese": "好歹我不用裁掉任何人。",
+      "liaisons": [
+        {
+          "phrase": "niemanden entlassen",
+          "spoken": "nie-man-dn̩‿ɛnt-las-sn̩",
+          "type": "assimilation",
+          "note": "前词尾 -en 弱化为成音节鼻音，直接滑向 entlassen 词首。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +81,27 @@
       "startTime": 19.48,
       "endTime": 23.24,
       "german": "– Und hast du neue Aufträge? Ich mein, wovon willst du jetzt leben?",
-      "chinese": "– 你们有新订单吗？我的意思是，你现在靠什么生活？"
+      "chinese": "– 那你有新订单吗？我是说，你现在靠什么生活？",
+      "liaisons": [
+        {
+          "phrase": "hast du",
+          "spoken": "has-tu / has-te [hast‿duː]",
+          "type": "contraction",
+          "note": "日常口语高频缩略，hast 与 du 融合为一体，常听作 has-te。"
+        },
+        {
+          "phrase": "Ich mein",
+          "spoken": "Ich mein [ɪç maɪ̯n]",
+          "type": "elision",
+          "note": "口语中 meine 的词尾 -e 常省略，读作短促的 mein。"
+        },
+        {
+          "phrase": "willst du",
+          "spoken": "wills-tu / wills-te [vɪlst‿duː]",
+          "type": "contraction",
+          "note": "willst 与 du 在快语速中缩略融合，t 音轻化并与 d 结合。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +109,21 @@
       "startTime": 23.36,
       "endTime": 25.16,
       "german": "– Ich rede gerade mit ’n paar kleineren Firmen,",
-      "chinese": "– 我目前正在与几家较小的公司交谈，"
+      "chinese": "– 我这会儿正跟几家规模小一点的公司谈呢，",
+      "liaisons": [
+        {
+          "phrase": "gerade",
+          "spoken": "gra-de [ˈɡʁaːdə]",
+          "type": "elision",
+          "note": "口语中非重读前缀 ge- 里的 e 常弱读脱落，听起来像 grade。"
+        },
+        {
+          "phrase": "mit ’n paar",
+          "spoken": "mit-n̩ paar [mɪtn̩ paːɐ̯]",
+          "type": "contraction",
+          "note": "ein 缩略为鼻音 ’n，紧紧附着在介词 mit 后面连读。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +131,15 @@
       "startTime": 25.2,
       "endTime": 27.72,
       "german": "die sich für unsere Arbeit interessieren.",
-      "chinese": "对我们的工作感兴趣的人。"
+      "chinese": "他们对我们的业务挺感兴趣的。",
+      "liaisons": [
+        {
+          "phrase": "unsere Arbeit",
+          "spoken": "un-sre Ar-beit [ˈʊnzʁə‿ˈaʁbaɪ̯t]",
+          "type": "elision",
+          "note": "unsere 中间非重读的 -e- 在自然语速中常脱落，读成 unsre。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +147,21 @@
       "startTime": 28.08,
       "endTime": 32.04,
       "german": "Es sieht ganz gut aus, und wenn das klappt, können wir die Schulden bald abbezahlen.",
-      "chinese": "情况看起来不错，如果可行的话，我们很快就能还清债务。"
+      "chinese": "情况看起来挺不错的，要是这事成了，我们很快就能还清债务。",
+      "liaisons": [
+        {
+          "phrase": "gut aus",
+          "spoken": "gu-taus [ɡuːt‿aʊ̯s]",
+          "type": "linking",
+          "note": "gut 词尾 t 与 aus 词首元音直接连读，避免生硬断开。"
+        },
+        {
+          "phrase": "bald abbezahlen",
+          "spoken": "bal-dab-be-zah-len [balt‿ˈapbəˌtsaːlən]",
+          "type": "linking",
+          "note": "bald 尾音与元音开头的 ab- 连读，听感上像连成一个词。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +169,15 @@
       "startTime": 32.44,
       "endTime": 34.84,
       "german": "Und du? Arbeitest bald bei Yara?",
-      "chinese": "你呢？您很快会在 Yara 工作吗？"
+      "chinese": "你呢？很快就要去雅拉那儿工作了吗？",
+      "liaisons": [
+        {
+          "phrase": "Und du",
+          "spoken": "Un-du [ʊnt‿duː]",
+          "type": "assimilation",
+          "note": "两个相近的齿龈塞音相邻时同化合并，只保留一次清晰的爆破。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +185,15 @@
       "startTime": 35.28,
       "endTime": 37.76,
       "german": "Du kannst dich ja auch noch bei mir bewerben.",
-      "chinese": "你也可以向我申请。"
+      "chinese": "你也可以来我这儿应聘嘛。",
+      "liaisons": [
+        {
+          "phrase": "kannst dich",
+          "spoken": "kanns-dich [kanst‿dɪç]",
+          "type": "assimilation",
+          "note": "动词尾音 t 与 dich 的 d 相邻同化，口语中常省去中间停顿。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +201,21 @@
       "startTime": 38.2,
       "endTime": 41.84,
       "german": "– Zuerst mach ich eine Ausbildung. Dafür muss ich eine Sprachprüfung machen.",
-      "chinese": "– 首先我做学徒。为此我必须参加语言测试。"
+      "chinese": "– 我得先做职业培训。为此我还得参加一场语言考试。",
+      "liaisons": [
+        {
+          "phrase": "mach ich",
+          "spoken": "ma-chich [ˈmax‿ɪç]",
+          "type": "linking",
+          "note": "mache 口语省去词尾 -e 后，直接把 ch 音连到 ich 上。"
+        },
+        {
+          "phrase": "muss ich",
+          "spoken": "mus-sich [ˈmʊs‿ɪç]",
+          "type": "linking",
+          "note": "muss 尾音 s 与 ich 词首元音连读，喉塞音明显弱化。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +223,15 @@
       "startTime": 41.96,
       "endTime": 43.44,
       "german": "– Wofür brauchst du ’n diese Ausbildung?",
-      "chinese": "– 你为什么需要这个培训？"
+      "chinese": "– 你要这个职业培训干嘛呀？",
+      "liaisons": [
+        {
+          "phrase": "brauchst du ’n",
+          "spoken": "brauchs-tun [ˈbʁaʊ̯xst‿duːn]",
+          "type": "contraction",
+          "note": "语气词 denn 缩略成 ’n 并与前面的 brauchst du 融为一体。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +239,21 @@
       "startTime": 43.48,
       "endTime": 47.0,
       "german": "Wenn du die Sprachprüfung gemacht hast, kannst du doch auch studieren.",
-      "chinese": "一旦你参加了语言测试，你也可以学习。"
+      "chinese": "既然你考过了语言考试，明明也可以去上大学啊。",
+      "liaisons": [
+        {
+          "phrase": "gemacht hast",
+          "spoken": "ge-mach-tast [ɡəˈmaxt‿hast]",
+          "type": "linking",
+          "note": "前词尾 t 与弱化的 h 顺滑衔接，听起来像 ma-ch-tast。"
+        },
+        {
+          "phrase": "kannst du",
+          "spoken": "kanns-tu / kanns-te [kanst‿duː]",
+          "type": "contraction",
+          "note": "kannst 与 du 口语融合连读，常弱化读作 kanns-te。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +261,15 @@
       "startTime": 47.04,
       "endTime": 48.96,
       "german": "– Aber ich will nicht studieren.",
-      "chinese": "– 但我不想学习。"
+      "chinese": "– 可我不想上大学。",
+      "liaisons": [
+        {
+          "phrase": "nicht studieren",
+          "spoken": "nich schtu-die-ren [nɪç ʃtuˈdiːʁən]",
+          "type": "elision",
+          "note": "nicht 在辅音前常吞掉词尾 -t，只读作轻巧的 nich。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +277,15 @@
       "startTime": 49.2,
       "endTime": 52.8,
       "german": "– Du willst also wirklich lieber Zweiradmechatroniker werden?",
-      "chinese": "– 那么您真的想成为一名两轮车机电工程师吗？"
+      "chinese": "– 所以你真的宁愿去当两轮车机电技师？",
+      "liaisons": [
+        {
+          "phrase": "willst also",
+          "spoken": "wills-tal-so [vɪlst‿ˈalzo]",
+          "type": "linking",
+          "note": "willst 词尾的 t 与 also 词首元音连读，注意声门不顿挫。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +293,15 @@
       "startTime": 53.6,
       "endTime": 55.12,
       "german": "Aber wovon willst du leben?",
-      "chinese": "但你想靠什么生活？"
+      "chinese": "可你靠什么生活呢？",
+      "liaisons": [
+        {
+          "phrase": "willst du",
+          "spoken": "wills-tu / wills-te [vɪlst‿duː]",
+          "type": "contraction",
+          "note": "willst 与 du 在快语速中融合缩略，读作连贯的 wills-te。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +309,15 @@
       "startTime": 55.16,
       "endTime": 57.8,
       "german": "Womit willst du dein Geld verdienen? Mit kaputten Fahrrädern?",
-      "chinese": "您想如何赚钱？自行车坏了？"
+      "chinese": "你打算靠什么挣钱？靠修破自行车吗？",
+      "liaisons": [
+        {
+          "phrase": "willst du",
+          "spoken": "wills-tu / wills-te [vɪlst‿duː]",
+          "type": "contraction",
+          "note": "willst 与 du 连读融合，跟读时重音放在 willst 上，du 轻带过。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +325,15 @@
       "startTime": 57.84,
       "endTime": 59.96,
       "german": "– Ich weiß ja nicht, wie es dir geht,",
-      "chinese": "– 我不知道你感觉如何，"
+      "chinese": "– 我是不知道你觉得怎么样啦，",
+      "liaisons": [
+        {
+          "phrase": "wie es",
+          "spoken": "wi-es [viː‿ɛs]",
+          "type": "linking",
+          "note": "两个元音相邻时喉塞音弱化，口语中自然滑音连成一片。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +341,7 @@
       "startTime": 60.0,
       "endTime": 62.68,
       "german": "aber ich habe keine Schulden.",
-      "chinese": "但我没有债务。"
+      "chinese": "不过我可没有债务。"
     },
     {
       "id": "c21",
@@ -171,7 +349,21 @@
       "startTime": 63.36,
       "endTime": 65.56,
       "german": "– Ich will ja nur, dass du jetzt keinen Fehler machst.",
-      "chinese": "– 我只是希望你现在不要犯错误。"
+      "chinese": "– 我只是不想让你现在犯错。",
+      "liaisons": [
+        {
+          "phrase": "dass du",
+          "spoken": "das-tu [das‿duː]",
+          "type": "assimilation",
+          "note": "dass 的 s 与 du 的 d 紧邻同化，连读时听感接近 das-tu。"
+        },
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "日常语速中 jetzt 词尾的 -t 常常脱落，直接收在 s 音上。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +371,15 @@
       "startTime": 65.6,
       "endTime": 68.16,
       "german": "– Okay, worum geht es hier eigentlich?",
-      "chinese": "– 好吧，这到底是关于什么的？"
+      "chinese": "– 好吧，这到底算怎么回事？",
+      "liaisons": [
+        {
+          "phrase": "geht es",
+          "spoken": "ge-tes [ɡeːt‿ɛs]",
+          "type": "linking",
+          "note": "geht 词尾 t 与后面的 es 连读，组成顺畅的 ge-tes。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +387,15 @@
       "startTime": 68.2,
       "endTime": 69.88,
       "german": "Ich muss nicht reich werden.",
-      "chinese": "我不必变得富有。"
+      "chinese": "我不一定要发财。",
+      "liaisons": [
+        {
+          "phrase": "nicht reich",
+          "spoken": "nich reich [nɪç ʁaɪ̯ç]",
+          "type": "elision",
+          "note": "nicht 在辅音前常省去词尾 -t，轻读成 nich 再过渡到 reich。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +403,7 @@
       "startTime": 69.92,
       "endTime": 71.76,
       "german": "Ich will, dass mir meine Arbeit gefällt.",
-      "chinese": "我想要喜欢我的工作。"
+      "chinese": "我只希望自己喜欢自己的工作。"
     },
     {
       "id": "c25",
@@ -203,7 +411,15 @@
       "startTime": 71.8,
       "endTime": 73.48,
       "german": "– Sag das mal unseren Eltern.",
-      "chinese": "– 告诉我们的父母。"
+      "chinese": "– 这话你跟咱爸妈说去吧。",
+      "liaisons": [
+        {
+          "phrase": "unseren Eltern",
+          "spoken": "un-srn̩ El-tern [ˈʊnzʁən‿ˈɛltɐn]",
+          "type": "elision",
+          "note": "unseren 中间非重读音节弱化省略，顺滑连向 Eltern 词首。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +427,7 @@
       "startTime": 73.52,
       "endTime": 74.88,
       "german": "– Wieso sollte ich?",
-      "chinese": "– 我为什么要这么做？"
+      "chinese": "– 我干嘛要这么说？"
     },
     {
       "id": "c27",
@@ -219,7 +435,15 @@
       "startTime": 75.2,
       "endTime": 77.28,
       "german": "– Wir rufen sie gemeinsam an.",
-      "chinese": "– 我们把他们叫到一起。"
+      "chinese": "– 我们一起给他们打个电话吧。",
+      "liaisons": [
+        {
+          "phrase": "rufen sie",
+          "spoken": "ru-fn̩ sie [ˈʁuːfn̩ ziː]",
+          "type": "assimilation",
+          "note": "rufen 词尾 -en 弱化为成音节鼻音 n̩，轻滑接上 sie。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +451,21 @@
       "startTime": 78.0,
       "endTime": 81.0,
       "german": "Wird Zeit, dass wir uns gegenseitig helfen, oder?",
-      "chinese": "是时候我们互相帮助了，对吗？"
+      "chinese": "也该到我们互相帮衬的时候了，对吧？",
+      "liaisons": [
+        {
+          "phrase": "Wird Zeit",
+          "spoken": "Wir-tseit [vɪʁt‿tsaɪ̯t]",
+          "type": "assimilation",
+          "note": "wird 尾音清化为 t，与 Zeit 词首的 ts 同化合并爆破。"
+        },
+        {
+          "phrase": "helfen",
+          "spoken": "hel-fn̩ [ˈhɛlfn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在 f 后同化为成音节鼻音 n̩，省去中间元音 e。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +473,15 @@
       "startTime": 81.28,
       "endTime": 84.28,
       "german": "– Okay. Wenn es sein muss.",
-      "chinese": "- 好的。如果需要的话。"
+      "chinese": "– 好吧，如果非这样不可的话。",
+      "liaisons": [
+        {
+          "phrase": "Wenn es",
+          "spoken": "Wen-nes [vɛn‿ɛs]",
+          "type": "linking",
+          "note": "wenn 尾鼻音 n 与 es 词首元音直接连读，消除词间喉塞停顿。"
+        }
+      ]
     }
   ]
 }

@@ -11,7 +11,7 @@
       "startTime": 8.08,
       "endTime": 8.64,
       "german": "– Zum Wohl!",
-      "chinese": "- 为了利益！"
+      "chinese": "– 干杯！"
     },
     {
       "id": "c2",
@@ -19,7 +19,7 @@
       "startTime": 8.68,
       "endTime": 9.56,
       "german": "– Danke!",
-      "chinese": "- 谢谢！"
+      "chinese": "– 谢谢！"
     },
     {
       "id": "c3",
@@ -27,7 +27,7 @@
       "startTime": 9.6,
       "endTime": 10.8,
       "german": "– Wir haben so schon viel zu tun.",
-      "chinese": "– 我们已经有很多事情要做。"
+      "chinese": "– 我们眼下就已经够忙的了。"
     },
     {
       "id": "c4",
@@ -35,7 +35,7 @@
       "startTime": 10.88,
       "endTime": 12.28,
       "german": "Es war ganz sicher die richtige Entscheidung,",
-      "chinese": "这绝对是正确的决定"
+      "chinese": "这绝对是个正确的决定，"
     },
     {
       "id": "c5",
@@ -43,7 +43,15 @@
       "startTime": 12.36,
       "endTime": 13.52,
       "german": "den Betrieb nicht zu vergrößern.",
-      "chinese": "不是为了扩大业务。"
+      "chinese": "不扩大经营规模。",
+      "liaisons": [
+        {
+          "phrase": "nicht zu",
+          "spoken": "nich zu [nɪç tsuː]",
+          "type": "elision",
+          "note": "口语中 nicht 词尾 -t 常弱读脱落，接 zu 时连读顺滑，注意听清否定词干。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +59,15 @@
       "startTime": 13.56,
       "endTime": 14.72,
       "german": "– Das denk ich auch.",
-      "chinese": "——我也这么认为。"
+      "chinese": "– 我也这么想。",
+      "liaisons": [
+        {
+          "phrase": "denk ich",
+          "spoken": "den-kich [ˈdɛŋk‿ɪç]",
+          "type": "linking",
+          "note": "denk 与 ich 之间喉塞音弱化并连读成一音节，词尾 -e 脱落让节奏更紧凑。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +75,7 @@
       "startTime": 14.76,
       "endTime": 18.68,
       "german": "Aber wir könnten unser Restaurant trotzdem ein bisschen ... verändern.",
-      "chinese": "但我们仍然可以稍微改变我们的餐厅。"
+      "chinese": "不过，我们还是可以把餐厅稍微……调整一下。"
     },
     {
       "id": "c8",
@@ -67,7 +83,15 @@
       "startTime": 19.28,
       "endTime": 20.84,
       "german": "– Denkst du an was Bestimmtes?",
-      "chinese": "– 你在想一些具体的事情吗？"
+      "chinese": "– 你有什么具体的想法吗？",
+      "liaisons": [
+        {
+          "phrase": "Denkst du",
+          "spoken": "denks-tu / denks-te [ˈdɛŋkst‿uː]",
+          "type": "contraction",
+          "note": "日常语速中 Denkst 的 -st 与代词 du 紧缩融合，听感接近清化或弱化的 te/tu。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +99,7 @@
       "startTime": 20.88,
       "endTime": 21.44,
       "german": "– Na ja.",
-      "chinese": "- 那好吧。"
+      "chinese": "– 嗯，怎么说呢。"
     },
     {
       "id": "c10",
@@ -83,7 +107,7 @@
       "startTime": 21.56,
       "endTime": 23.8,
       "german": "Ich finde die Idee mit dem Lieferservice immer noch total gut,",
-      "chinese": "我还是觉得送货服务的想法确实不错，"
+      "chinese": "我还是觉得外送服务这个点子特别好，"
     },
     {
       "id": "c11",
@@ -91,7 +115,15 @@
       "startTime": 23.84,
       "endTime": 25.52,
       "german": "aber wir sollten nicht an Privatpersonen liefern,",
-      "chinese": "但我们不应该向私人交付，"
+      "chinese": "不过我们不该送给个人顾客，",
+      "liaisons": [
+        {
+          "phrase": "nicht an",
+          "spoken": "nich-tan [ˈnɪçt‿an]",
+          "type": "linking",
+          "note": "快读时 nicht 的尾音 -t 直接搭上元音开头的 an，中间不停顿，听起来像单音节衔接。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +131,7 @@
       "startTime": 25.56,
       "endTime": 27.48,
       "german": "sondern an Institutionen.",
-      "chinese": "但对于机构。"
+      "chinese": "而是送给各类机构。"
     },
     {
       "id": "c13",
@@ -107,7 +139,7 @@
       "startTime": 27.52,
       "endTime": 31.88,
       "german": "Zum Beispiel an die Tafel, Kindergärten, Altenheime …",
-      "chinese": "比如黑板上、幼儿园、老人家……"
+      "chinese": "比如食物银行、幼儿园、养老院……"
     },
     {
       "id": "c14",
@@ -115,7 +147,15 @@
       "startTime": 31.96,
       "endTime": 35.96,
       "german": "– Du meinst einen kostenlosen Service mit Zutaten, die übrig bleiben?",
-      "chinese": "– 你是说免费提供剩余食材的服务吗？"
+      "chinese": "– 你的意思是用剩余食材做免费送餐服务？",
+      "liaisons": [
+        {
+          "phrase": "bleiben",
+          "spoken": "blei-bm̩ [ˈblaɪ̯bm̩]",
+          "type": "assimilation",
+          "note": "动词词尾 -en 受前面双唇音 b 同化，在口语中弱读成鼻音成音节 -bm̩。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +163,15 @@
       "startTime": 36.32,
       "endTime": 37.24,
       "german": "Die Idee ist nicht schlecht.",
-      "chinese": "这个主意还不错。"
+      "chinese": "这主意倒不错。",
+      "liaisons": [
+        {
+          "phrase": "ist nicht",
+          "spoken": "is nich [ɪs nɪç]",
+          "type": "elision",
+          "note": "句中连用时 ist 和 nicht 词尾的 -t 都容易弱读脱落，语流更轻快。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +179,15 @@
       "startTime": 37.28,
       "endTime": 38.32,
       "german": "– Denk drüber nach!",
-      "chinese": "– 想想看！"
+      "chinese": "– 好好考虑一下吧！",
+      "liaisons": [
+        {
+          "phrase": "drüber",
+          "spoken": "drü-ber [ˈdʁyːbɐ]",
+          "type": "contraction",
+          "note": "口语高频缩略形式，由 darüber 省去非重读元音 a 压缩而成，跟读时重音落在 ü 上。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +195,7 @@
       "startTime": 38.4,
       "endTime": 39.84,
       "german": "Mahlzeit!",
-      "chinese": "吃一顿好饭吧！"
+      "chinese": "中午好，用餐愉快！"
     },
     {
       "id": "c18",
@@ -147,7 +203,15 @@
       "startTime": 39.92,
       "endTime": 41.52,
       "german": "Was darf’s denn sein?",
-      "chinese": "那么会是什么呢？"
+      "chinese": "请问您要点点什么？",
+      "liaisons": [
+        {
+          "phrase": "darf’s",
+          "spoken": "darfs [daʁfs]",
+          "type": "contraction",
+          "note": "由 darf es 缩略融合而来，省去元音 e 直接拼读清擦音 s，点餐场景极为常见。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +219,7 @@
       "startTime": 41.56,
       "endTime": 43.56,
       "german": "– Einen griechischen Salat bitte",
-      "chinese": "– 请来一份希腊沙拉"
+      "chinese": "– 请给我来一份希腊沙拉，"
     },
     {
       "id": "c20",
@@ -163,7 +227,15 @@
       "startTime": 43.6,
       "endTime": 45.16,
       "german": "und ein Wasser.",
-      "chinese": "和水。"
+      "chinese": "再加一瓶水。",
+      "liaisons": [
+        {
+          "phrase": "und ein",
+          "spoken": "un-dein [ʊnt‿aɪ̯n]",
+          "type": "linking",
+          "note": "und 尾音在元音开头的 ein 前自然连读，口语中也可听到弱化 d 后的顺滑过渡。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +243,7 @@
       "startTime": 45.6,
       "endTime": 48.04,
       "german": "– Sie können wohl keine Pommes mehr sehen, was?",
-      "chinese": "– 你再也看不到薯条了，是吗？"
+      "chinese": "– 您大概早就看腻薯条了吧，是吗？"
     },
     {
       "id": "c22",
@@ -179,7 +251,21 @@
       "startTime": 48.64,
       "endTime": 52.32,
       "german": "– Vor allen Dingen kann ich sie bald nicht mehr riechen.",
-      "chinese": "– 最重要的是，我很快就再也闻不到它们的味道了。"
+      "chinese": "– 更要命的是，我很快连闻都闻不下去了。",
+      "liaisons": [
+        {
+          "phrase": "kann ich",
+          "spoken": "kan-nich [ˈkan‿ɪç]",
+          "type": "linking",
+          "note": "kann 尾辅音与 ich 发生跨词连读，取消词首喉塞音；快读时重音仍在 kann。"
+        },
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mehr [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "在辅音开头的 mehr 前，nicht 词尾的 -t 常发生弱读吞音，听起来更柔和。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +273,7 @@
       "startTime": 52.88,
       "endTime": 54.64,
       "german": "Dieser …",
-      "chinese": "这 …"
+      "chinese": "这股……"
     },
     {
       "id": "c24",
@@ -195,7 +281,7 @@
       "startTime": 54.92,
       "endTime": 56.8,
       "german": "Geruch nach Fett …",
-      "chinese": "闻起来有一股脂肪味..."
+      "chinese": "油炸味儿……"
     },
     {
       "id": "c25",
@@ -203,7 +289,15 @@
       "startTime": 56.84,
       "endTime": 59.12,
       "german": "ist ziemlich eklig.",
-      "chinese": "非常恶心。"
+      "chinese": "实在太让人恶心了。",
+      "liaisons": [
+        {
+          "phrase": "ist ziemlich",
+          "spoken": "is ziemlich [ɪs ˈtsiːmlɪç]",
+          "type": "elision",
+          "note": "ist 词尾的 -t 在塞擦音 z 前常被吞掉，直接过渡到 ziemlich，避免刻意顿挫。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +305,7 @@
       "startTime": 59.84,
       "endTime": 63.04,
       "german": "Aber ich möchte mich auch nicht beklagen.",
-      "chinese": "但我也不想抱怨。"
+      "chinese": "不过我也不想抱怨。"
     },
     {
       "id": "c27",
@@ -219,7 +313,7 @@
       "startTime": 63.08,
       "endTime": 64.76,
       "german": "– Ach bei uns dürfen Sie das.",
-      "chinese": "– 哦，你可以和我们一起做。"
+      "chinese": "– 哎，在我们这儿您只管吐槽。"
     },
     {
       "id": "c28",
@@ -227,7 +321,15 @@
       "startTime": 66.2,
       "endTime": 68.72,
       "german": "– Ich hoffe, dass ich bald wieder als Arzt arbeiten kann.",
-      "chinese": "– 我希望我很快就能再次成为一名医生。"
+      "chinese": "– 我希望自己很快又能做回医生。",
+      "liaisons": [
+        {
+          "phrase": "dass ich",
+          "spoken": "das-sich [das‿ɪç]",
+          "type": "linking",
+          "note": "连词 dass 与代词 ich 紧邻时，ich 词首喉塞音弱化，连读成 dass-ich。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +337,7 @@
       "startTime": 68.76,
       "endTime": 69.68,
       "german": "– Sie sind Arzt?",
-      "chinese": "– 你是医生吗？"
+      "chinese": "– 您以前是医生？"
     },
     {
       "id": "c30",
@@ -243,7 +345,15 @@
       "startTime": 69.72,
       "endTime": 73.6,
       "german": "– Ja, in Syrien war ich Arzt.",
-      "chinese": "– 是的，我是叙利亚的一名医生。"
+      "chinese": "– 是的，我在叙利亚当医生。",
+      "liaisons": [
+        {
+          "phrase": "war ich",
+          "spoken": "wa-rich [vaːɐ̯‿ɪç]",
+          "type": "linking",
+          "note": "war 尾部的 r 在元音开头的 ich 前轻度发声并连读过渡，跟读时别在中间停顿。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +361,7 @@
       "startTime": 73.64,
       "endTime": 75.16,
       "german": "Ich bin Urologe.",
-      "chinese": "我是一名泌尿科医生。"
+      "chinese": "我是泌尿科医生。"
     },
     {
       "id": "c32",
@@ -259,7 +369,15 @@
       "startTime": 75.2,
       "endTime": 78.08,
       "german": "Aber hier hab ich noch Probleme mit der Sprache.",
-      "chinese": "但在这里我的语言仍然有问题。"
+      "chinese": "不过在这边，我语言上还有些困难。",
+      "liaisons": [
+        {
+          "phrase": "hab ich",
+          "spoken": "ha-bich [haːp‿ɪç]",
+          "type": "linking",
+          "note": "hab 已省去词尾 -e，且清化的 b 与后接的 ich 跨词连读，读作紧凑的 ha-bich。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +385,7 @@
       "startTime": 78.6,
       "endTime": 81.84,
       "german": "Meine Tochter spricht schon viel besser.",
-      "chinese": "我女儿说话好多了。"
+      "chinese": "我女儿已经说得好多了。"
     },
     {
       "id": "c34",
@@ -275,7 +393,15 @@
       "startTime": 81.88,
       "endTime": 84.48,
       "german": "– Na, da sind Sie bestimmt besonders stolz auf sie.",
-      "chinese": "– 嗯，你可能特别为她感到骄傲。"
+      "chinese": "– 哎呀，那您一定特别为她感到骄傲吧。",
+      "liaisons": [
+        {
+          "phrase": "stolz auf",
+          "spoken": "stol-zauf [ʃtɔlts‿aʊ̯f]",
+          "type": "linking",
+          "note": "stolz 尾部的塞擦音 z 直接连上介词 auf，省去元音前喉塞音，语调更自然。"
+        }
+      ]
     },
     {
       "id": "c35",
@@ -283,7 +409,7 @@
       "startTime": 84.68,
       "endTime": 86.4,
       "german": "– Ja und nein.",
-      "chinese": "– 是和不是。"
+      "chinese": "– 算是，也不全是吧。"
     },
     {
       "id": "c36",
@@ -291,7 +417,7 @@
       "startTime": 87.4,
       "endTime": 89.08,
       "german": "Sie macht mir große Sorgen.",
-      "chinese": "她非常担心我。"
+      "chinese": "她可真让我担心。"
     },
     {
       "id": "c37",
@@ -299,7 +425,7 @@
       "startTime": 89.2,
       "endTime": 90.64,
       "german": "– Das tun Töchter.",
-      "chinese": "– 这就是女儿们所做的。"
+      "chinese": "– 女儿嘛，都这样。"
     },
     {
       "id": "c38",
@@ -307,7 +433,7 @@
       "startTime": 90.68,
       "endTime": 92.56,
       "german": "– Söhne aber auch!",
-      "chinese": "– 但儿子们也一样！"
+      "chinese": "– 儿子不也一样嘛！"
     }
   ]
 }

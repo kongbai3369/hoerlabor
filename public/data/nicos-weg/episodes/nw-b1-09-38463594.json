@@ -11,7 +11,15 @@
       "startTime": 7.2,
       "endTime": 10.48,
       "german": "– Woher stammt Inges Familie? Was glaubt ihr?",
-      "chinese": "– Inge 的家人来自哪里？你怎么认为？"
+      "chinese": "– 英格的家人来自哪里？你们觉得呢？",
+      "liaisons": [
+        {
+          "phrase": "glaubt ihr",
+          "spoken": "glaub-tihr [ɡlaʊ̯pt‿iːɐ̯]",
+          "type": "linking",
+          "note": "动词词尾 -t 在元音开头的 ihr 前弱化喉塞音后连读，顺滑带过。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 11.04,
       "endTime": 13.36,
       "german": "Na? Wer möchte es versuchen?",
-      "chinese": "不适用？谁想尝试一下？"
+      "chinese": "嗯？谁想试着回答一下？",
+      "liaisons": [
+        {
+          "phrase": "möchte es",
+          "spoken": "möch-tees [ˈmœçtə‿əs]",
+          "type": "linking",
+          "note": "词尾弱读元音与轻读代词 es 衔接成一体，避免刻意断开停顿。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,15 @@
       "startTime": 13.4,
       "endTime": 16.32,
       "german": "– Ich glaube, dass sie aus Deutschland kommt.",
-      "chinese": "– 我认为她来自德国。"
+      "chinese": "– 我觉得他们来自德国。",
+      "liaisons": [
+        {
+          "phrase": "dass sie",
+          "spoken": "da-ssie [das‿ziː]",
+          "type": "assimilation",
+          "note": "前词尾清擦音与后词首浊擦音同化合并为一个长擦音，切勿停顿。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +59,15 @@
       "startTime": 16.36,
       "endTime": 18.88,
       "german": "– Ja … und nein.",
-      "chinese": "– 是……又不是。"
+      "chinese": "– 对……也不全对。",
+      "liaisons": [
+        {
+          "phrase": "und nein",
+          "spoken": "un nein [ʊn‿naɪ̯n]",
+          "type": "elision",
+          "note": "口语中 und 词尾 -d 在鼻音 n 前常弱读脱落，仅留鼻音衔接。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +75,15 @@
       "startTime": 19.32,
       "endTime": 23.52,
       "german": "Der Ort, aus dem meine Familie kommt, liegt heute in Polen.",
-      "chinese": "我家人的家乡现在在波兰。"
+      "chinese": "我家人祖籍所在的那个地方，现在位于波兰。",
+      "liaisons": [
+        {
+          "phrase": "in Polen",
+          "spoken": "im Polen [ɪm ˈpoːlən]",
+          "type": "assimilation",
+          "note": "介词 in 的鼻音受双唇音 p 影响，口语快读常顺势同化为 m。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +91,21 @@
       "startTime": 23.56,
       "endTime": 28.6,
       "german": "Aber als meine Eltern dort lebten, lag er noch in Deutschland.",
-      "chinese": "但当我父母住在那里时，那还是在德国。"
+      "chinese": "不过我父母当年住在那里的时候，那儿还属于德国。",
+      "liaisons": [
+        {
+          "phrase": "lebten",
+          "spoken": "leb-tn̩ [ˈleːptn̩]",
+          "type": "assimilation",
+          "note": "动词词尾 -en 弱化为成音节鼻音 n̩，与前面爆破音 t 紧密连缀。"
+        },
+        {
+          "phrase": "lag er",
+          "spoken": "la-ger [laːk‿eːɐ̯]",
+          "type": "linking",
+          "note": "动词词尾清化辅音与后接代词 er 的元音连读，过渡平顺。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +113,21 @@
       "startTime": 28.72,
       "endTime": 31.28,
       "german": "– Wer kann mir sagen, wann das war?",
-      "chinese": "– 谁能告诉我那是什么时候？"
+      "chinese": "– 谁能告诉我那是什么时候？",
+      "liaisons": [
+        {
+          "phrase": "kann mir",
+          "spoken": "kam-mir [kan‿miːɐ̯]",
+          "type": "assimilation",
+          "note": "前词尾鼻音 n 在双唇音 m 前易发生同化连缀，轻快顺滑带过。"
+        },
+        {
+          "phrase": "sagen",
+          "spoken": "sa-gn̩ [ˈzaːɡn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 省略元音直接发成鼻音，舌根不离腭直接顺滑带出。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +135,15 @@
       "startTime": 31.64,
       "endTime": 33.48,
       "german": "– Das war bestimmt vorm Zweiten Weltkrieg.",
-      "chinese": "——那肯定是在第二次世界大战之前。"
+      "chinese": "– 那肯定是在第二次世界大战之前。",
+      "liaisons": [
+        {
+          "phrase": "vorm",
+          "spoken": "vorm [foːɐ̯m]",
+          "type": "contraction",
+          "note": "vor dem 的口语标准缩略形式，两词合为一音节轻快带过。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +151,7 @@
       "startTime": 33.52,
       "endTime": 34.72,
       "german": "– Ganz genau.",
-      "chinese": "- 确切地。"
+      "chinese": "– 完全正确。"
     },
     {
       "id": "c10",
@@ -83,7 +159,15 @@
       "startTime": 34.96,
       "endTime": 37.36,
       "german": "Und als Deutschland den Krieg verloren hat,",
-      "chinese": "当德国输掉战争时，"
+      "chinese": "后来德国输掉了战争，",
+      "liaisons": [
+        {
+          "phrase": "Und als",
+          "spoken": "un-dals [ʊnt‿als]",
+          "type": "linking",
+          "note": "und 词尾辅音与元音开头的 als 连读，口语中流畅带入后词。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +175,15 @@
       "startTime": 37.4,
       "endTime": 40.52,
       "german": "mussten meine Eltern unsere Heimat verlassen.",
-      "chinese": "我的父母不得不离开我们的祖国。"
+      "chinese": "我父母就不得不离开我们的家乡。",
+      "liaisons": [
+        {
+          "phrase": "mussten",
+          "spoken": "muss-tn̩ [ˈmʊstn̩]",
+          "type": "assimilation",
+          "note": "动词词尾 -en 弱读为成音节鼻音 n̩，从 t 直接过渡到鼻音。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +191,21 @@
       "startTime": 40.56,
       "endTime": 42.44,
       "german": "Da war ich noch nicht geboren.",
-      "chinese": "那时我还没有出生。"
+      "chinese": "那时我还没有出生呢。",
+      "liaisons": [
+        {
+          "phrase": "war ich",
+          "spoken": "wa-rich [vaːɐ̯‿ɪç]",
+          "type": "linking",
+          "note": "动词 war 与主语 ich 喉塞音弱化后跨词连读，中间不刻意断开。"
+        },
+        {
+          "phrase": "noch nicht",
+          "spoken": "noch nich [nɔx nɪç]",
+          "type": "elision",
+          "note": "日常口语高频词 nicht 在辅音前词尾 -t 常吞音弱读成 nich。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +213,15 @@
       "startTime": 42.48,
       "endTime": 44.84,
       "german": "– Gab es damals genauso viele Flüchtlinge wie heute?",
-      "chinese": "– 当时的难民数量和今天一样多吗？"
+      "chinese": "– 那时候的难民数量和现在一样多吗？",
+      "liaisons": [
+        {
+          "phrase": "Gab es",
+          "spoken": "ga-bes [ɡaːp‿əs]",
+          "type": "linking",
+          "note": "动词 gab 词尾清化 p 与弱读 es 跨词连读，口语常近乎 gab’s。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +229,7 @@
       "startTime": 44.88,
       "endTime": 46.56,
       "german": "– Ha! Sogar mehr.",
-      "chinese": "– 哈！更。"
+      "chinese": "– 哈！甚至比现在还要多。"
     },
     {
       "id": "c15",
@@ -123,7 +237,21 @@
       "startTime": 46.6,
       "endTime": 51.12,
       "german": "Und die Menschen kamen in ein Land, in dem sehr viel kaputt war.",
-      "chinese": "人们来到了一个很多东西都被破坏的国家。"
+      "chinese": "而且人们当时来到的，是一个许多地方都已被摧毁的国家。",
+      "liaisons": [
+        {
+          "phrase": "Und die",
+          "spoken": "un die [ʊn diː]",
+          "type": "elision",
+          "note": "und 在辅音 d 前词尾 -d 常弱读脱落或合并，仅以鼻音衔接。"
+        },
+        {
+          "phrase": "in ein",
+          "spoken": "i-nein [ɪn‿aɪ̯n]",
+          "type": "linking",
+          "note": "介词 in 与不定冠词 ein 弱化喉塞音后自然连读成一体。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +259,15 @@
       "startTime": 51.16,
       "endTime": 53.84,
       "german": "Immerhin konnten sie die Sprache verstehen.",
-      "chinese": "至少他们能听懂这种语言。"
+      "chinese": "好在他们至少能听懂当地的语言。",
+      "liaisons": [
+        {
+          "phrase": "konnten",
+          "spoken": "konn-tn̩ [ˈkɔntn̩]",
+          "type": "assimilation",
+          "note": "动词词尾 -en 弱化为成音节鼻音 n̩，直接从 t 爆破过渡到鼻音。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +275,15 @@
       "startTime": 53.88,
       "endTime": 56.36,
       "german": "Denn sie haben auch zu Hause Deutsch gesprochen.",
-      "chinese": "因为他们在家也说德语。"
+      "chinese": "因为他们以前在家里也说德语。",
+      "liaisons": [
+        {
+          "phrase": "haben auch",
+          "spoken": "ha-bm̩ auch [ˈhaːbm̩‿aʊ̯x]",
+          "type": "assimilation",
+          "note": "haben 口语常同化缩读为 ha-bm̩ 或 ham，再与 auch 元音连读。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +291,15 @@
       "startTime": 56.4,
       "endTime": 59.12,
       "german": "Das war sicher ein großer Vorteil.",
-      "chinese": "这绝对是一个很大的优势。"
+      "chinese": "这无疑是一个很大的优势。",
+      "liaisons": [
+        {
+          "phrase": "sicher ein",
+          "spoken": "si-che-rein [ˈzɪçɐ‿aɪ̯n]",
+          "type": "linking",
+          "note": "词尾弱化 r 与后词不定冠词 ein 元音顺滑过渡，避免生硬停顿。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +307,21 @@
       "startTime": 59.16,
       "endTime": 61.36,
       "german": "Da hat es deine Familie nicht so leicht.",
-      "chinese": "对于你的家人来说，事情并不那么容易。"
+      "chinese": "相比之下，你的家人就没那么容易了。",
+      "liaisons": [
+        {
+          "phrase": "hat es",
+          "spoken": "ha-tes [hat‿əs]",
+          "type": "linking",
+          "note": "动词 hat 与弱读代词 es 跨词连读，听感上几乎融成 hat’s。"
+        },
+        {
+          "phrase": "nicht so",
+          "spoken": "nich so [nɪç zoː]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在擦音 s 前常脱落弱读，令语流更加顺畅。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +329,15 @@
       "startTime": 63.28,
       "endTime": 64.28,
       "german": "– Wo ist Ihre Heimat?",
-      "chinese": "– 你家在哪里？"
+      "chinese": "– 那您的家乡在哪里呢？",
+      "liaisons": [
+        {
+          "phrase": "ist Ihre",
+          "spoken": "is-tIhre [ɪst‿ˈiːʁə]",
+          "type": "linking",
+          "note": "ist 尾音与 Ihre 词首元音连读，且日常语速中 ist 的 t 常略弱化。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +345,15 @@
       "startTime": 64.32,
       "endTime": 67.44,
       "german": "Hier oder der Ort, aus dem Ihre Familie stammt?",
-      "chinese": "这里还是你家人的家乡？"
+      "chinese": "是这里，还是您家人祖籍所在的那个地方？",
+      "liaisons": [
+        {
+          "phrase": "Hier oder",
+          "spoken": "hie-roder [hiːɐ̯‿ˈoːdɐ]",
+          "type": "linking",
+          "note": "前词尾 r 音与后词 oder 词首元音自然过渡连读，不另起喉塞音。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +361,15 @@
       "startTime": 67.52,
       "endTime": 72.96,
       "german": "– Ja, das kleine Dorf, aus dem meine Familie kommt, ist auch ein Teil von mir.",
-      "chinese": "– 是的，我家所在的小村庄也是我的一部分。"
+      "chinese": "– 是啊，我家人来自的那个小村庄，也是我生命中的一部分。",
+      "liaisons": [
+        {
+          "phrase": "ist auch ein",
+          "spoken": "is-tau-chein [ɪst‿aʊ̯x‿aɪ̯n]",
+          "type": "linking",
+          "note": "三个高频短词连续跨词连读，注意 ist 的 t 与 auch、ch 与 ein 衔接。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +377,21 @@
       "startTime": 73.04,
       "endTime": 77.52,
       "german": "Ach, meine Mutter hat mir viele Geschichten aus ihrer Jugend und Kindheit dort erzählt.",
-      "chinese": "噢，我妈妈给我讲了很多她年轻时和童年时在那里的故事。"
+      "chinese": "哎，我妈妈给我讲过很多她童年和青少年时期在那里发生的故事。",
+      "liaisons": [
+        {
+          "phrase": "hat mir",
+          "spoken": "hat-mir [hat‿miːɐ̯]",
+          "type": "assimilation",
+          "note": "爆破音 t 后接鼻音 m 时常不完全除阻，直接转为鼻腔音过渡。"
+        },
+        {
+          "phrase": "aus ihrer",
+          "spoken": "au-sihrer [aʊ̯s‿ˈiːʁɐ]",
+          "type": "linking",
+          "note": "介词 aus 尾音 s 与 ihrer 词首元音连读，喉塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +399,15 @@
       "startTime": 77.56,
       "endTime": 80.56,
       "german": "Ich bin mit meinen Eltern noch ein paar Mal da gewesen.",
-      "chinese": "我和父母又去了几次。"
+      "chinese": "后来我还和父母一起回去过几次。",
+      "liaisons": [
+        {
+          "phrase": "noch ein",
+          "spoken": "no-chein [nɔx‿aɪ̯n]",
+          "type": "linking",
+          "note": "noch 尾音 ch 与不定冠词 ein 连读，避免逐词生硬卡顿。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +415,15 @@
       "startTime": 80.6,
       "endTime": 85.12,
       "german": "Aber meine Heimat ist hier, in Deutschland.",
-      "chinese": "但我的家在这里，在德国。"
+      "chinese": "但我的家乡在这里，在德国。",
+      "liaisons": [
+        {
+          "phrase": "ist hier",
+          "spoken": "is hier [ɪs hiːɐ̯]",
+          "type": "elision",
+          "note": "口语中 ist 的词尾 -t 在辅音 h 前常弱读脱落，轻带过 ist。"
+        }
+      ]
     }
   ]
 }

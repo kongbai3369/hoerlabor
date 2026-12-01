@@ -11,7 +11,21 @@
       "startTime": 7.48,
       "endTime": 10.92,
       "german": "– Frau Brunner, vielen Dank für Ihre Hilfe!",
-      "chinese": "– Brunner女士，非常感谢您的帮助！"
+      "chinese": "– 布伦纳女士，非常感谢您的帮助！",
+      "liaisons": [
+        {
+          "phrase": "vielen Dank",
+          "spoken": "vieln Dank [ˈfiːln̩ daŋk]",
+          "type": "elision",
+          "note": "vielen 词尾 -en 弱化成鼻音成音节，顺滑接 Dank。"
+        },
+        {
+          "phrase": "für Ihre",
+          "spoken": "fü-rIh-re [fyːɐ̯‿ˈiːʁə]",
+          "type": "linking",
+          "note": "介词 für 尾音与 Ihre 首元音连读过渡。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,7 @@
       "startTime": 11.16,
       "endTime": 12.04,
       "german": "– Gern.",
-      "chinese": "- 很高兴。"
+      "chinese": "– 不客气。"
     },
     {
       "id": "c3",
@@ -27,7 +41,15 @@
       "startTime": 12.08,
       "endTime": 14.8,
       "german": "Ich finde, dass Selma erstaunliche Fortschritte macht.",
-      "chinese": "我认为塞尔玛正在取得惊人的进步。"
+      "chinese": "我觉得塞尔玛取得了惊人的进步。",
+      "liaisons": [
+        {
+          "phrase": "Selma erstaunliche",
+          "spoken": "Sel-ma-er-staun-li-che [ˈzɛlma‿ɛɐ̯ˈʃtaʊ̯nlɪçə]",
+          "type": "linking",
+          "note": "词尾元音直接滑向 erstaunliche，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +57,21 @@
       "startTime": 14.88,
       "endTime": 18.28,
       "german": "– Sie ist intelligent. Wir sind sehr stolz auf sie.",
-      "chinese": "– 她很聪明。我们为她感到非常自豪。"
+      "chinese": "– 她很聪明，我们为她感到非常骄傲。",
+      "liaisons": [
+        {
+          "phrase": "Sie ist",
+          "spoken": "Sie-ist [ziː‿ɪst]",
+          "type": "linking",
+          "note": "Sie 与 ist 连贯过渡，ist 尾音 t 常轻化。"
+        },
+        {
+          "phrase": "stolz auf",
+          "spoken": "stol-zauf [ʃtɔlts‿aʊ̯f]",
+          "type": "linking",
+          "note": "词尾 z 与介词 auf 首元音连读。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +79,21 @@
       "startTime": 18.36,
       "endTime": 20.32,
       "german": "– Was ist eigentlich mit Ihnen?",
-      "chinese": "- 你这人怎么回事？"
+      "chinese": "– 那您自己呢，近况怎么样？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "Wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "疑问词 was 尾音 s 与 ist 首元音高频连读。"
+        },
+        {
+          "phrase": "mit Ihnen",
+          "spoken": "mi-tIh-nen [mɪt‿ˈiːnən]",
+          "type": "linking",
+          "note": "介词 mit 尾音 t 与 Ihnen 连读。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +101,15 @@
       "startTime": 20.68,
       "endTime": 21.52,
       "german": "– Mit mir?",
-      "chinese": "- 与我一起？"
+      "chinese": "– 您问我吗？",
+      "liaisons": [
+        {
+          "phrase": "Mit mir",
+          "spoken": "Mi-mia [mɪt miːɐ̯]",
+          "type": "assimilation",
+          "note": "词尾 t 在双唇音 m 前不完全爆破，顺滑接 mir。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +117,15 @@
       "startTime": 21.56,
       "endTime": 23.08,
       "german": "– Ja. Sie haben doch einen neuen Job.",
-      "chinese": "- 是的。你有一份新工作。"
+      "chinese": "– 是啊，您不是找了份新工作吗。",
+      "liaisons": [
+        {
+          "phrase": "haben doch",
+          "spoken": "ha-bm̩ doch [ˈhaːbm̩ dɔx]",
+          "type": "assimilation",
+          "note": "haben 词尾缩为双唇鼻音成音节，轻接 doch。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +133,15 @@
       "startTime": 23.12,
       "endTime": 24.24,
       "german": "Gefällt Ihnen die Arbeit?",
-      "chinese": "你喜欢这份工作吗？"
+      "chinese": "您喜欢这份工作吗？",
+      "liaisons": [
+        {
+          "phrase": "Gefällt Ihnen",
+          "spoken": "Ge-fäll-tIh-nen [ɡəˈfɛlt‿ˈiːnən]",
+          "type": "linking",
+          "note": "动词词尾 t 与 Ihnen 首元音连读。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +149,7 @@
       "startTime": 24.28,
       "endTime": 25.52,
       "german": "– Ach so.",
-      "chinese": "- 哦，对了。"
+      "chinese": "– 哦，您问这个呀。"
     },
     {
       "id": "c10",
@@ -83,7 +157,7 @@
       "startTime": 25.56,
       "endTime": 26.6,
       "german": "Na ja.",
-      "chinese": "那好吧。"
+      "chinese": "这个嘛。"
     },
     {
       "id": "c11",
@@ -91,7 +165,21 @@
       "startTime": 26.64,
       "endTime": 30.08,
       "german": "Der Unterschied zu meiner Arbeit als Arzt ist sehr groß.",
-      "chinese": "这对我作为一名医生的工作来说有很大的不同。"
+      "chinese": "这和我以前当医生时的工作差别很大。",
+      "liaisons": [
+        {
+          "phrase": "als Arzt",
+          "spoken": "al-sArzt [als‿aːɐ̯tst]",
+          "type": "linking",
+          "note": "als 尾音 s 与 Arzt 首元音连读。"
+        },
+        {
+          "phrase": "Arzt ist",
+          "spoken": "Arz-tist [aːɐ̯tst‿ɪst]",
+          "type": "linking",
+          "note": "词尾 t 与 ist 连读，ist 尾音 t 常弱化。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +187,15 @@
       "startTime": 30.12,
       "endTime": 32.36,
       "german": "Aber ich habe Arbeit.",
-      "chinese": "但我还有工作。"
+      "chinese": "不过总算有份工作。",
+      "liaisons": [
+        {
+          "phrase": "habe Arbeit",
+          "spoken": "hab Ar-beit [hap‿ˈaʁbaɪ̯t]",
+          "type": "elision",
+          "note": "动词词尾 -e 轻化并与 Arbeit 首元音连读。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +203,15 @@
       "startTime": 32.4,
       "endTime": 33.64,
       "german": "Und das ist am wichtigsten.",
-      "chinese": "这是最重要的。"
+      "chinese": "这才是最重要的。",
+      "liaisons": [
+        {
+          "phrase": "das ist am",
+          "spoken": "da-sis-tam [das‿ɪst‿am]",
+          "type": "linking",
+          "note": "das、ist、am 三词连续跨词连音，流畅紧凑。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +219,21 @@
       "startTime": 33.68,
       "endTime": 37.2,
       "german": "– Wissen Sie denn schon, wann Ihre Sprachprüfung ist?",
-      "chinese": "– 您已经知道您的语言考试是什么时候了吗？"
+      "chinese": "– 那您知道您的语言考试安排在什么时候了吗？",
+      "liaisons": [
+        {
+          "phrase": "Wissen Sie",
+          "spoken": "Wis-sn̩ Sie [ˈvɪsn̩ ziː]",
+          "type": "assimilation",
+          "note": "wissen 尾音弱化为成音节 n，直接连向 Sie。"
+        },
+        {
+          "phrase": "wann Ihre",
+          "spoken": "wan-nIh-re [van‿ˈiːʁə]",
+          "type": "linking",
+          "note": "wann 尾音 n 与 Ihre 首元音连读。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +241,15 @@
       "startTime": 37.24,
       "endTime": 38.64,
       "german": "Die ist schon bald, oder?",
-      "chinese": "很快就来了，不是吗？"
+      "chinese": "很快就要考了吧，是不是？",
+      "liaisons": [
+        {
+          "phrase": "Die ist",
+          "spoken": "Die-ist [diː‿ɪst]",
+          "type": "linking",
+          "note": "主语 die 与 ist 连贯滑读，不加硬停顿。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +257,7 @@
       "startTime": 38.84,
       "endTime": 40.04,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 是的。"
     },
     {
       "id": "c17",
@@ -139,7 +265,15 @@
       "startTime": 40.44,
       "endTime": 42.64,
       "german": "In ein paar Wochen.",
-      "chinese": "几周后。"
+      "chinese": "再过几周。",
+      "liaisons": [
+        {
+          "phrase": "ein paar",
+          "spoken": "eim paar [aɪ̯m paːɐ̯]",
+          "type": "assimilation",
+          "note": "不定冠词 ein 尾音 n 在 p 前同化为双唇鼻音 m。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +281,21 @@
       "startTime": 43.04,
       "endTime": 45.92,
       "german": "Das Datum aber hab ich jetzt nicht im Kopf.",
-      "chinese": "但我现在还没有想到日期。"
+      "chinese": "不过具体日期我现在记不清了。",
+      "liaisons": [
+        {
+          "phrase": "hab ich",
+          "spoken": "ha-bich [hap‿ɪç]",
+          "type": "linking",
+          "note": "省略词尾 -e 的 hab 直接与 ich 连读。"
+        },
+        {
+          "phrase": "nicht im",
+          "spoken": "nich-tim [nɪçt‿ɪm]",
+          "type": "linking",
+          "note": "否定词 nicht 尾音 t 与介词 im 首元音连读。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +303,21 @@
       "startTime": 45.96,
       "endTime": 47.8,
       "german": "– Ja, das ist ja auch nicht so wichtig.",
-      "chinese": "– 是的，那没那么重要。"
+      "chinese": "– 嗯，那倒也没那么要紧。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 与 ist 高频连读，ist 尾音 t 轻读。"
+        },
+        {
+          "phrase": "nicht so",
+          "spoken": "nich so [nɪç zoː]",
+          "type": "elision",
+          "note": "否定词 nicht 词尾 t 在擦音 s 前常弱读脱落。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +325,15 @@
       "startTime": 47.84,
       "endTime": 49.88,
       "german": "Sind Sie denn gut vorbereitet?",
-      "chinese": "你准备好了吗？"
+      "chinese": "那您准备得充分吗？",
+      "liaisons": [
+        {
+          "phrase": "Sind Sie",
+          "spoken": "Sin Sie [zɪnt ziː]",
+          "type": "elision",
+          "note": "辅音丛中的 d/t 在擦音 z 前轻化带过，紧接 Sie。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +341,7 @@
       "startTime": 50.04,
       "endTime": 51.4,
       "german": "– Na ja.",
-      "chinese": "- 那好吧。"
+      "chinese": "– 唉，算不上吧。"
     },
     {
       "id": "c22",
@@ -179,7 +349,21 @@
       "startTime": 52.04,
       "endTime": 54.48,
       "german": "Ich habe nur wenig Zeit zum Lernen",
-      "chinese": "我很少有时间学习"
+      "chinese": "我几乎没什么时间学习，",
+      "liaisons": [
+        {
+          "phrase": "Ich habe",
+          "spoken": "Ich hab [ɪç hap]",
+          "type": "elision",
+          "note": "动词 habe 词尾 -e 口语中常弱化省略。"
+        },
+        {
+          "phrase": "zum Lernen",
+          "spoken": "zum Ler-nn̩ [tsʊm ˈlɛʁnən]",
+          "type": "contraction",
+          "note": "zu dem 缩合为 zum，Lernen 尾音弱化成音节。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +371,21 @@
       "startTime": 54.68,
       "endTime": 57.76,
       "german": "und ich kenne auch nicht viele Deutsche.",
-      "chinese": "我认识的德国人也不多。"
+      "chinese": "而且我认识的德国人也不多。",
+      "liaisons": [
+        {
+          "phrase": "und ich",
+          "spoken": "un-tich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 词尾 t 与 ich 首元音自然连读。"
+        },
+        {
+          "phrase": "kenne auch",
+          "spoken": "kenn auch [kɛn‿aʊ̯x]",
+          "type": "elision",
+          "note": "kenne 词尾 -e 弱化并与 auch 连读。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +393,7 @@
       "startTime": 57.8,
       "endTime": 60.68,
       "german": "Ich spreche die Sprache viel zu selten.",
-      "chinese": "我很少说这种语言。"
+      "chinese": "我说德语的机会实在是太少了。"
     },
     {
       "id": "c25",
@@ -203,7 +401,21 @@
       "startTime": 60.72,
       "endTime": 63.36,
       "german": "Ich kann wirklich nicht sagen, ob ich es schaffe.",
-      "chinese": "我真的不敢说我能不能做到。"
+      "chinese": "我真不敢说自己能不能考过。",
+      "liaisons": [
+        {
+          "phrase": "nicht sagen",
+          "spoken": "nich sa-gn̩ [nɪç ˈzaːɡn̩]",
+          "type": "elision",
+          "note": "nicht 尾音 t 在 s 前常吞音，sagen 尾音成音节化。"
+        },
+        {
+          "phrase": "ob ich es",
+          "spoken": "o-bi-ches [ɔp‿ɪç‿əs]",
+          "type": "linking",
+          "note": "连词 ob 与代词 ich、es 连续跨词连音。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +423,21 @@
       "startTime": 63.4,
       "endTime": 65.16,
       "german": "Aber ich hoffe es.",
-      "chinese": "但我希望如此。"
+      "chinese": "但我希望能过吧。",
+      "liaisons": [
+        {
+          "phrase": "Aber ich",
+          "spoken": "A-be-rich [ˈaːbɐ‿ɪç]",
+          "type": "linking",
+          "note": "aber 尾音央元音滑向 ich，减少顿挫。"
+        },
+        {
+          "phrase": "hoffe es",
+          "spoken": "hoff’s [hɔfs]",
+          "type": "contraction",
+          "note": "动词词尾 -e 与非重读 es 连读缩略。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +445,15 @@
       "startTime": 65.32,
       "endTime": 68.12,
       "german": "– Ach Sie sprechen doch schon sehr gut Deutsch!",
-      "chinese": "– 哦，你的德语已经说得很好了！"
+      "chinese": "– 哎呀，您的德语已经说得很不错啦！",
+      "liaisons": [
+        {
+          "phrase": "sprechen doch",
+          "spoken": "spre-chn̩ doch [ˈʃpʁɛçn̩ dɔx]",
+          "type": "assimilation",
+          "note": "sprechen 尾音缩为成音节 n，轻快接 doch。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -235,7 +469,21 @@
       "startTime": 72.68,
       "endTime": 75.2,
       "german": "ich möchte wissen, ob es möglich ist,",
-      "chinese": "我想知道是否可能"
+      "chinese": "我想问一下，不知是否有可能",
+      "liaisons": [
+        {
+          "phrase": "ob es",
+          "spoken": "o-bes [ɔp‿əs]",
+          "type": "linking",
+          "note": "连词 ob 尾音与非重读代词 es 连读。"
+        },
+        {
+          "phrase": "möglich ist",
+          "spoken": "mög-li-chist [ˈmøːklɪç‿ɪst]",
+          "type": "linking",
+          "note": "形容词尾音 ch 与 ist 首元音自然连读。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +491,15 @@
       "startTime": 75.24,
       "endTime": 78.96,
       "german": "dass wir Selmas Sprachunterricht ab jetzt wieder bei mir machen.",
-      "chinese": "从现在开始我们将再次和我一起上塞尔玛的语言课。"
+      "chinese": "从现在起，重新恢复让塞尔玛去我那儿上语言课？",
+      "liaisons": [
+        {
+          "phrase": "ab jetzt",
+          "spoken": "ap jetz [ap jɛts]",
+          "type": "elision",
+          "note": "jetzt 词尾 t 在辅音前常弱读脱落，ab 清化连向 j。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +507,7 @@
       "startTime": 81.32,
       "endTime": 83.2,
       "german": "– Es tut mir sehr leid,",
-      "chinese": "- 我很抱歉，"
+      "chinese": "– 非常抱歉，"
     },
     {
       "id": "c32",
@@ -259,7 +515,21 @@
       "startTime": 83.24,
       "endTime": 85.24,
       "german": "aber das ist nicht möglich.",
-      "chinese": "但这是不可能的。"
+      "chinese": "但这绝不可能。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 与 ist 高频连读，ist 尾音 t 常轻读。"
+        },
+        {
+          "phrase": "nicht möglich",
+          "spoken": "nich mög-lich [nɪç ˈmøːklɪç]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在鼻音 m 前常脱落。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +537,21 @@
       "startTime": 85.44,
       "endTime": 87.8,
       "german": "Selma hat uns angelogen.",
-      "chinese": "塞尔玛对我们撒了谎。"
+      "chinese": "塞尔玛对我们撒了谎。",
+      "liaisons": [
+        {
+          "phrase": "hat uns",
+          "spoken": "ha-tuns [hat‿ʊns]",
+          "type": "linking",
+          "note": "助动词 hat 尾音 t 与 uns 首元音连读。"
+        },
+        {
+          "phrase": "uns angelogen",
+          "spoken": "un-san-ge-lo-gn̩ [ʊns‿ˈanɡəloːɡn̩]",
+          "type": "linking",
+          "note": "uns 尾音 s 与 angelogen 首元音连读，后者尾音成音节化。"
+        }
+      ]
     },
     {
       "id": "c34",
@@ -275,7 +559,21 @@
       "startTime": 87.88,
       "endTime": 89.96,
       "german": "Wir können ihr nicht mehr vertrauen.",
-      "chinese": "我们不能再相信她了。"
+      "chinese": "我们没法再信任她了。",
+      "liaisons": [
+        {
+          "phrase": "können ihr",
+          "spoken": "kön-nn̩-ihr [ˈkœnən‿iːɐ̯]",
+          "type": "linking",
+          "note": "können 尾音弱化并直接连向 ihr。"
+        },
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mehr [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "否定词 nicht 尾音 t 在 m 前常吞音弱读。"
+        }
+      ]
     },
     {
       "id": "c35",
@@ -283,7 +581,7 @@
       "startTime": 90.08,
       "endTime": 92.12,
       "german": "– Ja, ich meine nur …",
-      "chinese": "– 是的，我只是说……"
+      "chinese": "– 嗯，我的意思是……"
     },
     {
       "id": "c36",
@@ -291,7 +589,21 @@
       "startTime": 93.0,
       "endTime": 95.28,
       "german": "Gibt es nicht irgendeine Lösung?",
-      "chinese": "难道就没有什么解决办法吗？"
+      "chinese": "难道就没有什么别的办法吗？",
+      "liaisons": [
+        {
+          "phrase": "Gibt es",
+          "spoken": "Gibt’s / gip-tes [ɡɪpt‿əs]",
+          "type": "contraction",
+          "note": "gibt 与 es 高频连读缩略。"
+        },
+        {
+          "phrase": "nicht irgendeine",
+          "spoken": "nich-tir-gn̩t-ei-ne [nɪçt‿ˈɪʁɡn̩tʔaɪ̯nə]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与 irgendeine 首元音连读。"
+        }
+      ]
     },
     {
       "id": "c37",
@@ -299,7 +611,15 @@
       "startTime": 95.32,
       "endTime": 97.68,
       "german": "Hier geht es um Selmas Zukunft.",
-      "chinese": "这关系到塞尔玛的未来。"
+      "chinese": "这关系到塞尔玛的未来啊。",
+      "liaisons": [
+        {
+          "phrase": "geht es um",
+          "spoken": "geh-te-sum [ɡeːt‿əs‿ʊm]",
+          "type": "linking",
+          "note": "动词 geht 与代词 es、介词 um 连续跨词连音。"
+        }
+      ]
     },
     {
       "id": "c38",
@@ -307,7 +627,15 @@
       "startTime": 98.24,
       "endTime": 100.64,
       "german": "– Das ist Sache der Familie.",
-      "chinese": "——这是家庭的事情。"
+      "chinese": "– 这是我们家的家事。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "Da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 与 ist 词尾 s 连读，顺滑带过。"
+        }
+      ]
     },
     {
       "id": "c39",
@@ -315,7 +643,7 @@
       "startTime": 102.04,
       "endTime": 103.32,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好吧。"
     }
   ]
 }

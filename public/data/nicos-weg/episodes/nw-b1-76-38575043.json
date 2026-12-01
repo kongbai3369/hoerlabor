@@ -11,7 +11,7 @@
       "startTime": 15.84,
       "endTime": 16.92,
       "german": "– Max?",
-      "chinese": "- 最大限度？"
+      "chinese": "– 马克斯？"
     },
     {
       "id": "c2",
@@ -19,7 +19,7 @@
       "startTime": 16.96,
       "endTime": 19.44,
       "german": "Bring mir bitte einen Champagner, ja?",
-      "chinese": "请给我一些香槟，好吗？"
+      "chinese": "请给我来一杯香槟，好吗？"
     },
     {
       "id": "c3",
@@ -27,7 +27,15 @@
       "startTime": 19.92,
       "endTime": 22.76,
       "german": "– Inge! Gibt’s was zu feiern?",
-      "chinese": "——英格！有什么值得庆祝的吗？"
+      "chinese": "– 英格！有什么喜事要庆祝吗？",
+      "liaisons": [
+        {
+          "phrase": "Gibt’s",
+          "spoken": "Gibt’s [ɡiːpts]",
+          "type": "contraction",
+          "note": "gibt es 缩略融合为单音节，日常口语极为高频。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +43,7 @@
       "startTime": 23.0,
       "endTime": 24.08,
       "german": "– Nein.",
-      "chinese": "- 不。"
+      "chinese": "– 没有。"
     },
     {
       "id": "c5",
@@ -43,7 +51,21 @@
       "startTime": 25.08,
       "endTime": 29.68,
       "german": "Ich hab mich nur gerade an eine besondere … Begegnung erinnert.",
-      "chinese": "我刚刚想起了一次特别的……遭遇。"
+      "chinese": "我只是刚才突然想起了一段特别的……邂逅。",
+      "liaisons": [
+        {
+          "phrase": "Ich hab",
+          "spoken": "Ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "habe 词尾非重读 -e 脱落，口语极常见的省略。"
+        },
+        {
+          "phrase": "an eine",
+          "spoken": "a-neine [an‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "介词尾音 n 与 eine 词首元音连读，轻读带过。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +73,21 @@
       "startTime": 29.92,
       "endTime": 32.28,
       "german": "– Ach, ich würd auch gerne ’n Champagner trinken.",
-      "chinese": "– 哦，我还想喝点香槟。"
+      "chinese": "– 哎呀，我也真想喝点儿香槟呢。",
+      "liaisons": [
+        {
+          "phrase": "würd auch",
+          "spoken": "wür-dauch [vʏʁt‿aʊ̯x]",
+          "type": "linking",
+          "note": "würde 省去词尾 -e 后与 auch 连读，自然顺滑。"
+        },
+        {
+          "phrase": "’n",
+          "spoken": "’n [n̩]",
+          "type": "contraction",
+          "note": "不定冠词 einen 缩略为轻读鼻音成音节 ’n。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +95,7 @@
       "startTime": 32.4,
       "endTime": 34.6,
       "german": "– Du trinkst Orangensaft!",
-      "chinese": "– 你喝橙汁！"
+      "chinese": "– 你还是喝橙汁吧！"
     },
     {
       "id": "c8",
@@ -67,7 +103,21 @@
       "startTime": 34.76,
       "endTime": 37.32,
       "german": "– Ja, ist ja gut! Ich mein ja nur.",
-      "chinese": "– 是的，那很好！我只是说说而已。"
+      "chinese": "– 好啦，我知道了！我就是随口一说嘛。",
+      "liaisons": [
+        {
+          "phrase": "ist ja",
+          "spoken": "is ja [ɪs jaː]",
+          "type": "elision",
+          "note": "ist 词尾 t 在 j 前弱读脱落，整体轻快读成 is ja。"
+        },
+        {
+          "phrase": "Ich mein",
+          "spoken": "Ich mein [ɪç maɪ̯n]",
+          "type": "elision",
+          "note": "meine 词尾 -e 在口语中脱落，直接读作 mein。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +125,15 @@
       "startTime": 37.36,
       "endTime": 40.0,
       "german": "Es wäre schön, wenn ich jetzt ein Glas trinken könnte.",
-      "chinese": "如果我现在能喝一杯就好了。"
+      "chinese": "要是现在能喝上一杯，那该多美啊。",
+      "liaisons": [
+        {
+          "phrase": "wenn ich",
+          "spoken": "wen-nich [vɛn‿ɪç]",
+          "type": "linking",
+          "note": "词尾 n 与 ich 词首元音连读，代词轻读依附。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +141,7 @@
       "startTime": 46.32,
       "endTime": 47.84,
       "german": "– Oh mein Gott.",
-      "chinese": "- 我的天啊。"
+      "chinese": "– 哦，我的天啊。"
     },
     {
       "id": "c11",
@@ -91,7 +149,15 @@
       "startTime": 53.48,
       "endTime": 55.72,
       "german": "– Oh, ich heul gleich.",
-      "chinese": "– 哦，我要哭了。"
+      "chinese": "– 哦，我都要感动哭了。",
+      "liaisons": [
+        {
+          "phrase": "ich heul",
+          "spoken": "ich heul [ɪç hɔʏ̯l]",
+          "type": "elision",
+          "note": "第一人称动词 heule 省去词尾 -e，读作 ich heul。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +165,7 @@
       "startTime": 55.76,
       "endTime": 58.44,
       "german": "– Oh Gott. Ich glaube, ich auch.",
-      "chinese": "- 天哪。我想我也是。"
+      "chinese": "– 天啊，我想我也是。"
     },
     {
       "id": "c13",
@@ -107,7 +173,7 @@
       "startTime": 64.88,
       "endTime": 66.28,
       "german": "– Inge!",
-      "chinese": "——英格！"
+      "chinese": "– 英格！"
     },
     {
       "id": "c14",
@@ -115,7 +181,7 @@
       "startTime": 67.32,
       "endTime": 68.84,
       "german": "Vor vielen …",
-      "chinese": "很多年前…"
+      "chinese": "在很多……"
     },
     {
       "id": "c15",
@@ -123,7 +189,15 @@
       "startTime": 71.24,
       "endTime": 74.32,
       "german": "vielen Jahren bin ich von zu Hause weggegangen.",
-      "chinese": "我离开家很多年了。"
+      "chinese": "很多年前，我离开了家。",
+      "liaisons": [
+        {
+          "phrase": "bin ich",
+          "spoken": "bi-nich [bɪn‿ɪç]",
+          "type": "linking",
+          "note": "词尾 n 与 ich 词首元音连读，合为一拍更地道。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +205,7 @@
       "startTime": 76.64,
       "endTime": 79.4,
       "german": "Ich habe nicht nur meine Arbeit verloren,",
-      "chinese": "我不仅失去了工作"
+      "chinese": "我失去的不只是工作，"
     },
     {
       "id": "c17",
@@ -139,7 +213,7 @@
       "startTime": 80.44,
       "endTime": 82.2,
       "german": "ich habe mich verloren.",
-      "chinese": "我迷失了自己。"
+      "chinese": "我还迷失了自己。"
     },
     {
       "id": "c18",
@@ -147,7 +221,15 @@
       "startTime": 83.44,
       "endTime": 85.04,
       "german": "Otto gab es nicht mehr.",
-      "chinese": "奥托已经不存在了。"
+      "chinese": "奥托已经不存在了。",
+      "liaisons": [
+        {
+          "phrase": "gab es",
+          "spoken": "ga-bes [ɡaːp‿əs]",
+          "type": "linking",
+          "note": "词尾 b 清化后与 es 连读，口语也常缩略为 gab’s。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +237,7 @@
       "startTime": 85.84,
       "endTime": 87.6,
       "german": "Nur noch Jacques.",
-      "chinese": "只有雅克."
+      "chinese": "只剩下雅克。"
     },
     {
       "id": "c20",
@@ -163,7 +245,7 @@
       "startTime": 89.08,
       "endTime": 90.6,
       "german": "Nur noch Lügen,",
-      "chinese": "只是谎言，"
+      "chinese": "只剩下谎言，"
     },
     {
       "id": "c21",
@@ -171,7 +253,7 @@
       "startTime": 92.36,
       "endTime": 94.12,
       "german": "nur noch Unwahrheiten.",
-      "chinese": "只有谎言。"
+      "chinese": "只剩下假话。"
     },
     {
       "id": "c22",
@@ -179,7 +261,21 @@
       "startTime": 96.76,
       "endTime": 98.72,
       "german": "Und dann kamst du, Inge.",
-      "chinese": "然后你来了，英格。"
+      "chinese": "直到你的出现，英格。",
+      "liaisons": [
+        {
+          "phrase": "Und dann",
+          "spoken": "Un-dann [ʊn dan]",
+          "type": "assimilation",
+          "note": "und 词尾 d 与 dann 词首 d 同化合并，连成一拍。"
+        },
+        {
+          "phrase": "kamst du",
+          "spoken": "kams-du / kamste [kaːmstə]",
+          "type": "assimilation",
+          "note": "词尾 st 与 du 连缀，快读时常弱化融合为 kamste。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +283,15 @@
       "startTime": 102.4,
       "endTime": 107.52,
       "german": "Ich hätte nicht gedacht, dass ich Jacques mal nicht mehr brauche.",
-      "chinese": "我不认为我不再需要雅克。"
+      "chinese": "我从没想过，自己有一天会不再需要雅克这个身份。",
+      "liaisons": [
+        {
+          "phrase": "dass ich",
+          "spoken": "das-sich [das‿ɪç]",
+          "type": "linking",
+          "note": "词尾 s 与 ich 词首元音连读，代词轻读滑过。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +299,21 @@
       "startTime": 110.4,
       "endTime": 112.16,
       "german": "Aber es ist so weit.",
-      "chinese": "但时机已到。"
+      "chinese": "但现在，这一天终于到来了。",
+      "liaisons": [
+        {
+          "phrase": "es ist",
+          "spoken": "e-sist [əs‿ɪst]",
+          "type": "linking",
+          "note": "词尾 s 与 ist 词首元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "ist so",
+          "spoken": "is so [ɪs zoː]",
+          "type": "elision",
+          "note": "ist 词尾 t 在辅音 s 前弱读脱落，顺滑过渡到 so。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -211,7 +329,21 @@
       "startTime": 121.64,
       "endTime": 127.84,
       "german": "Ich will nie wieder lügen und nie wieder jemandem wehtun, vor allem dir nicht.",
-      "chinese": "我不想再撒谎，也不想再伤害任何人，尤其是你。"
+      "chinese": "我再也不想撒谎，也不想再伤害任何人，尤其是你。",
+      "liaisons": [
+        {
+          "phrase": "und nie",
+          "spoken": "un nie [ʊn niː]",
+          "type": "elision",
+          "note": "und 词尾 d 在辅音 n 前弱读脱落，轻读为 un。"
+        },
+        {
+          "phrase": "vor allem",
+          "spoken": "vo-rallem [foːɐ̯‿ˈaləm]",
+          "type": "linking",
+          "note": "词尾 r 与 allem 词首元音连读，注意重音落在 allem 上。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +351,7 @@
       "startTime": 131.0,
       "endTime": 135.44,
       "german": "Ich wünsche mir nichts mehr, als mein Leben mit dir zu verbringen, Inge.",
-      "chinese": "我只想和你共度一生，英格。"
+      "chinese": "英格，我别无所求，只愿与你共度余生。"
     },
     {
       "id": "c28",
@@ -235,7 +367,15 @@
       "startTime": 144.32,
       "endTime": 146.88,
       "german": "Willst du meine Frau werden?",
-      "chinese": "你想成为我的妻子吗？"
+      "chinese": "你愿意嫁给我吗？",
+      "liaisons": [
+        {
+          "phrase": "Willst du",
+          "spoken": "Wills-du / willste [vɪlstə]",
+          "type": "assimilation",
+          "note": "willst 与 du 在口语中常同化融合为 willste。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +383,7 @@
       "startTime": 151.8,
       "endTime": 153.28,
       "german": "– Ist der Champagner …",
-      "chinese": "– 香槟是吗……"
+      "chinese": "– 那香槟……"
     },
     {
       "id": "c31",
@@ -251,7 +391,7 @@
       "startTime": 153.44,
       "endTime": 154.72,
       "german": "– … bezahlt?",
-      "chinese": "- … 有薪酬的？"
+      "chinese": "– ……付过钱了吗？"
     },
     {
       "id": "c32",
@@ -259,7 +399,7 @@
       "startTime": 154.96,
       "endTime": 156.28,
       "german": "Ja.",
-      "chinese": "是的。"
+      "chinese": "付过了。"
     },
     {
       "id": "c33",
@@ -275,7 +415,21 @@
       "startTime": 163.08,
       "endTime": 167.04,
       "german": "Und ich wünsche mir auch, deine Frau zu werden.",
-      "chinese": "而且我也想成为你的妻子。"
+      "chinese": "我也希望成为你的妻子。",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "Un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "词尾 d 清化后与 ich 词首元音连读，轻松带过。"
+        },
+        {
+          "phrase": "mir auch",
+          "spoken": "mi-rauch [miːɐ̯‿aʊ̯x]",
+          "type": "linking",
+          "note": "词尾弱化 r 与 auch 词首元音顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c35",
@@ -283,7 +437,7 @@
       "startTime": 170.4,
       "endTime": 172.56,
       "german": "– Champagner, Champagner, Champagner!",
-      "chinese": "– 香槟，香槟，香槟！"
+      "chinese": "– 香槟、香槟、香槟！"
     },
     {
       "id": "c36",
@@ -291,7 +445,7 @@
       "startTime": 197.28,
       "endTime": 201.0,
       "german": "– Oh!",
-      "chinese": "-哦！"
+      "chinese": "– 哦！"
     },
     {
       "id": "c37",
@@ -299,7 +453,7 @@
       "startTime": 201.72,
       "endTime": 204.52,
       "german": "Auf die Liebe!",
-      "chinese": "这里是爱！"
+      "chinese": "敬爱情！"
     }
   ]
 }

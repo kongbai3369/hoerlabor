@@ -19,7 +19,15 @@
       "startTime": 16.04,
       "endTime": 17.24,
       "german": "Mit ihm?",
-      "chinese": "和他一起？"
+      "chinese": "就跟他在一起？",
+      "liaisons": [
+        {
+          "phrase": "Mit ihm",
+          "spoken": "mi-tihm [mɪt‿iːm]",
+          "type": "linking",
+          "note": "mit 尾音 t 与 ihm 首元音跨词连读，减弱喉塞音，听感连贯作 mi-tihm。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,15 @@
       "startTime": 17.84,
       "endTime": 19.32,
       "german": "Das ist eine Schande!",
-      "chinese": "太可惜了！"
+      "chinese": "这简直太丢人了！",
+      "liaisons": [
+        {
+          "phrase": "Das ist eine",
+          "spoken": "da-sis-tai-ne [das‿ɪst‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "das、ist、eine 三词跨词连读，语速快时 ist 与 eine 紧连，听感近 da-sis-teine。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +51,15 @@
       "startTime": 20.16,
       "endTime": 23.04,
       "german": "Als wir in Syrien lebten, hast du nie gelogen.",
-      "chinese": "当我们住在叙利亚时，你从不撒谎。"
+      "chinese": "我们在叙利亚生活的时候，你从来没有撒过谎。",
+      "liaisons": [
+        {
+          "phrase": "hast du",
+          "spoken": "has-tu / has-te [hast‿duː]",
+          "type": "contraction",
+          "note": "hast 与后接代词 du 齿音合并缩略，日常口语常读作 has-tu 或弱化为 has-te。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +67,21 @@
       "startTime": 23.52,
       "endTime": 26.24,
       "german": "Seit du dich mit ihm triffst, tust du das.",
-      "chinese": "自从你开始和他约会以来你就一直这样做。"
+      "chinese": "自从你跟他见面以来，你就变成这样了。",
+      "liaisons": [
+        {
+          "phrase": "mit ihm",
+          "spoken": "mi-tihm [mɪt‿iːm]",
+          "type": "linking",
+          "note": "mit 尾音 t 与 ihm 首元音连读，弱化元音前喉塞音，听感像 mi-tihm。"
+        },
+        {
+          "phrase": "tust du",
+          "spoken": "tus-tu / tus-te [tuːst‿duː]",
+          "type": "contraction",
+          "note": "tust 与 du 相邻发生齿音融合，口语中常连读缩略为 tus-tu 或 tus-te。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +89,15 @@
       "startTime": 26.28,
       "endTime": 28.88,
       "german": "– Herr Al-Pascha, wir haben uns nur zufällig getroffen.",
-      "chinese": "– Al-Pasha 先生，我们只是偶然认识的。"
+      "chinese": "– 阿尔帕夏先生，我们只是碰巧遇见的。",
+      "liaisons": [
+        {
+          "phrase": "haben uns",
+          "spoken": "ha-bm̩-uns / ham-uns [ˈhaːbm̩‿ʊns]",
+          "type": "assimilation",
+          "note": "haben 词尾 -en 同化为鼻音 m̩ 后直接连入 uns，听感接近 ham-uns。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +105,21 @@
       "startTime": 29.36,
       "endTime": 31.64,
       "german": "– Glaubst du, ich bin ein Idiot?",
-      "chinese": "– 你认为我是个白痴吗？"
+      "chinese": "– 你以为我是傻瓜吗？",
+      "liaisons": [
+        {
+          "phrase": "Glaubst du",
+          "spoken": "glaubs-tu / glaubs-te [ɡlaʊ̯pst‿duː]",
+          "type": "contraction",
+          "note": "glaubst 与 du 相连时辅音群简化并融合，口语常读作 glaubs-tu 或 glaubs-te。"
+        },
+        {
+          "phrase": "bin ein",
+          "spoken": "bi-nain [bɪn‿aɪ̯n]",
+          "type": "linking",
+          "note": "bin 尾音 n 与 ein 首元音跨词连读，减弱喉塞音，听感像 bi-nein。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +127,15 @@
       "startTime": 32.36,
       "endTime": 34.44,
       "german": "Dieser Mann lügt mich an.",
-      "chinese": "这个人在骗我。"
+      "chinese": "这个男人在骗我。",
+      "liaisons": [
+        {
+          "phrase": "mich an",
+          "spoken": "mi-chan [mɪç‿an]",
+          "type": "linking",
+          "note": "mich 尾音 ch 与重读前缀 an 连读，减弱喉塞音，听感连贯作 mi-chan。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +143,7 @@
       "startTime": 34.8,
       "endTime": 37.12,
       "german": "Er bringt dich dazu, zu lügen.",
-      "chinese": "他让你撒谎。"
+      "chinese": "他让你跟着一起撒谎。"
     },
     {
       "id": "c10",
@@ -83,7 +151,7 @@
       "startTime": 40.08,
       "endTime": 42.16,
       "german": "Ihr kauft sogar schon Alkohol!",
-      "chinese": "你连酒都买了！"
+      "chinese": "你们居然还买酒！"
     },
     {
       "id": "c11",
@@ -91,7 +159,15 @@
       "startTime": 43.4,
       "endTime": 45.2,
       "german": "Er ist kein Umgang für dich!",
-      "chinese": "他不是你的伴侣！"
+      "chinese": "他不是你能来往的人！",
+      "liaisons": [
+        {
+          "phrase": "Er ist",
+          "spoken": "e-rist / e-ris [eːɐ̯‿ɪs(t)]",
+          "type": "linking",
+          "note": "er 与 ist 平滑连读，且口语中 ist 词尾 t 常弱读脱落，听感近 e-ris。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +175,7 @@
       "startTime": 45.24,
       "endTime": 46.24,
       "german": "– Hey!",
-      "chinese": "-嘿！"
+      "chinese": "– 嘿！"
     },
     {
       "id": "c13",
@@ -107,7 +183,15 @@
       "startTime": 47.12,
       "endTime": 48.84,
       "german": "– Seit wann seht ihr euch schon?",
-      "chinese": "– 你们见面多久了？"
+      "chinese": "– 你们见面有多久了？",
+      "liaisons": [
+        {
+          "phrase": "seht ihr",
+          "spoken": "seh-tir [zeːt‿iːɐ̯]",
+          "type": "linking",
+          "note": "seht 尾音 t 与 ihr 首元音跨词连读，减弱喉塞音，听感接近 seh-tir。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +199,15 @@
       "startTime": 49.32,
       "endTime": 52.68,
       "german": "– Es geht Sie überhaupt nichts an, wen Ihre Tochter sieht.",
-      "chinese": "– 你女儿看到谁不关你的事。"
+      "chinese": "– 您女儿见谁，根本不关您的事。",
+      "liaisons": [
+        {
+          "phrase": "nichts an",
+          "spoken": "nich-tsan [nɪçts‿an]",
+          "type": "linking",
+          "note": "nichts 尾音 ts 与重读的 an 连读，弱化元音前喉塞音，听感像 nich-tsan。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +215,15 @@
       "startTime": 52.8,
       "endTime": 54.28,
       "german": "– Es geht mich nichts an?",
-      "chinese": "——这不关我的事吗？"
+      "chinese": "– 不关我的事？",
+      "liaisons": [
+        {
+          "phrase": "nichts an",
+          "spoken": "nich-tsan [nɪçts‿an]",
+          "type": "linking",
+          "note": "nichts 尾音 ts 与 an 首元音连读，句尾语调上扬，听感连贯作 nich-tsan。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +231,15 @@
       "startTime": 54.32,
       "endTime": 57.64,
       "german": "Es geht mich nichts an, wenn meine Tochter ihr Leben wegwirft?",
-      "chinese": "女儿丢了性命，关我什么事？"
+      "chinese": "我女儿把自己的大好人生都毁了，还不关我的事？",
+      "liaisons": [
+        {
+          "phrase": "nichts an",
+          "spoken": "nich-tsan [nɪçts‿an]",
+          "type": "linking",
+          "note": "nichts 与 an 跨词连读，减弱喉塞音，重音落在动词前缀 an 上。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +247,15 @@
       "startTime": 57.68,
       "endTime": 60.12,
       "german": "Was sind deine Erwartungen vom Leben?",
-      "chinese": "你对生活有什么期望？"
+      "chinese": "你对生活有什么期望？",
+      "liaisons": [
+        {
+          "phrase": "Leben",
+          "spoken": "le-bm̩ [ˈleːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在双唇音 b 后同化为成音节鼻音 m̩，省去元音 e，读感像 lebm。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +263,7 @@
       "startTime": 60.16,
       "endTime": 62.72,
       "german": "Was sind deine Perspektiven?",
-      "chinese": "您的观点是什么？"
+      "chinese": "你有什么前途可言？"
     },
     {
       "id": "c19",
@@ -155,7 +271,7 @@
       "startTime": 66.16,
       "endTime": 67.76,
       "german": "Du hast keine!",
-      "chinese": "你一个都没有！"
+      "chinese": "你根本没有！"
     },
     {
       "id": "c20",
@@ -163,7 +279,15 @@
       "startTime": 68.2,
       "endTime": 70.28,
       "german": "Wie willst du für meine Tochter sorgen?",
-      "chinese": "你打算怎么照顾我女儿？"
+      "chinese": "你打算拿什么来养活我女儿？",
+      "liaisons": [
+        {
+          "phrase": "willst du",
+          "spoken": "wills-tu / wills-te [vɪlst‿duː]",
+          "type": "contraction",
+          "note": "willst 与 du 相连时辅音群简化融合，日常口语常读作 wills-tu 或 wills-te。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +295,15 @@
       "startTime": 74.04,
       "endTime": 75.56,
       "german": "– Ich liebe ihn, Papa!",
-      "chinese": "– 我爱他，爸爸！"
+      "chinese": "– 我爱他，爸爸！",
+      "liaisons": [
+        {
+          "phrase": "liebe ihn",
+          "spoken": "lie-b’ihn [ˈliːbə‿iːn]",
+          "type": "elision",
+          "note": "快语速中 liebe 词尾 -e 常弱化，直接与后面的 ihn 滑音连读。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +311,15 @@
       "startTime": 75.72,
       "endTime": 78.8,
       "german": "– Ich liebe dich auch, Selma. Du bist meine einzige Tochter!",
-      "chinese": "– 我也爱你，塞尔玛。你是我唯一的女儿！"
+      "chinese": "– 我也爱你，塞尔玛。你是我唯一的女儿！",
+      "liaisons": [
+        {
+          "phrase": "dich auch",
+          "spoken": "di-chauch [dɪç‿aʊ̯x]",
+          "type": "linking",
+          "note": "dich 尾音 ch 与 auch 首元音连读，减弱喉塞音，听感顺滑作 di-chauch。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +327,15 @@
       "startTime": 79.56,
       "endTime": 83.4,
       "german": "Deshalb verbiete ich dir, ihn zu sehen.",
-      "chinese": "这就是为什么我禁止你见他。"
+      "chinese": "正因如此，我才不准你再见他。",
+      "liaisons": [
+        {
+          "phrase": "verbiete ich",
+          "spoken": "ver-bie-t’ich [fɛɐ̯ˈbiːt‿ɪç]",
+          "type": "elision",
+          "note": "verbiete 词尾非重读 -e 在元音前常脱落，并与 ich 连读成 verbiet-ich。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +343,7 @@
       "startTime": 83.6,
       "endTime": 85.6,
       "german": "Zu deinem eigenen Wohl!",
-      "chinese": "为了你好！"
+      "chinese": "这都是为了你好！"
     },
     {
       "id": "c25",
@@ -203,7 +351,15 @@
       "startTime": 85.8,
       "endTime": 87.52,
       "german": "– Das können Sie nicht.",
-      "chinese": "– 你不能那样做。"
+      "chinese": "– 您不能这么做。",
+      "liaisons": [
+        {
+          "phrase": "können Sie",
+          "spoken": "könn’n Sie [ˈkœnən ziː]",
+          "type": "assimilation",
+          "note": "können 词尾 -en 同化为鼻音 n̩ 并与前音合并，读如拉长鼻音 könn 再接 Sie。"
+        }
+      ]
     },
     {
       "id": "c26",

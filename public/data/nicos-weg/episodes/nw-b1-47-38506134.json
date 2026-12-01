@@ -11,7 +11,21 @@
       "startTime": 7.56,
       "endTime": 12.72,
       "german": "– Danke. Also, erzähl mal: Wie geht’s denn mit deiner Brücke voran?",
-      "chinese": "- 谢谢。那么，告诉我：你的桥梁进展得怎么样？"
+      "chinese": "– 谢谢。对了，跟我说说：你的那座桥进展得怎么样了？",
+      "liaisons": [
+        {
+          "phrase": "geht’s",
+          "spoken": "gehts [ɡeːts]",
+          "type": "contraction",
+          "note": "geht es 缩略为 geht’s，在口语中读成一个干脆的闭音节。"
+        },
+        {
+          "phrase": "erzähl mal",
+          "spoken": "er-zähl ma [ɛɐ̯ˈtsɛːl ma]",
+          "type": "assimilation",
+          "note": "口语中语气词 mal 极轻，常弱化尾音 l 并顺滑贴在前词之后。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,15 @@
       "startTime": 12.76,
       "endTime": 14.44,
       "german": "– Du meinst die Brücke für den Wettbewerb?",
-      "chinese": "– 你是说比赛的桥梁吗？"
+      "chinese": "– 你是说参加比赛的那座桥吗？",
+      "liaisons": [
+        {
+          "phrase": "für den",
+          "spoken": "für dn̩ [fyːɐ̯ dn̩]",
+          "type": "assimilation",
+          "note": "定冠词 den 在快速口语中常弱读为 dn̩，轻巧过渡到后面的名词。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,7 @@
       "startTime": 14.48,
       "endTime": 15.64,
       "german": "– Ja, genau.",
-      "chinese": "- 是的，完全正确。"
+      "chinese": "– 对，就是那座。"
     },
     {
       "id": "c4",
@@ -35,7 +57,15 @@
       "startTime": 15.8,
       "endTime": 19.2,
       "german": "– Ich habe ziemlich viel zu tun, trotzdem bin ich schon weitergekommen.",
-      "chinese": "– 我还有很多事情要做，但我已经取得了一些进展。"
+      "chinese": "– 我最近事情挺多的，不过还是取得了一些进展。",
+      "liaisons": [
+        {
+          "phrase": "bin ich",
+          "spoken": "bi-nich [ˈbɪn‿ɪç]",
+          "type": "linking",
+          "note": "bin 词尾鼻音 n 与 ich 词首元音跨词连读，是高频必备连音组合。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +73,15 @@
       "startTime": 20.04,
       "endTime": 21.6,
       "german": "– Und bist du zufrieden?",
-      "chinese": "——那你还满意吗？"
+      "chinese": "– 那你满意吗？",
+      "liaisons": [
+        {
+          "phrase": "bist du",
+          "spoken": "bis-tu / bis-te [ˈbɪstʊ]",
+          "type": "contraction",
+          "note": "bist 与 du 在口语中常紧缩连读，t 与 d 同化合并为一组清音。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +89,15 @@
       "startTime": 21.76,
       "endTime": 23.44,
       "german": "– Hm, noch nicht ganz.",
-      "chinese": "– 嗯，还没有。"
+      "chinese": "– 嗯，还不太满意。",
+      "liaisons": [
+        {
+          "phrase": "noch nicht",
+          "spoken": "noch nich [nɔx nɪç]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 常在口语中弱读脱落，轻收于 [ç] 后接 ganz。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +105,15 @@
       "startTime": 23.48,
       "endTime": 26.24,
       "german": "Aber ich hatte die Idee, Solarzellen an die Seiten zu montieren.",
-      "chinese": "但我想到了在侧面安装太阳能电池的想法。"
+      "chinese": "不过我想了个主意，要在桥梁两侧装上太阳能电池板。",
+      "liaisons": [
+        {
+          "phrase": "Solarzellen an",
+          "spoken": "So-lar-zel-le-nan [zoˈlaːɐ̯tsɛlən‿an]",
+          "type": "linking",
+          "note": "Solarzellen 尾音 n 与介词 an 词首元音连读，弱化喉塞音使长句流利。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +121,15 @@
       "startTime": 26.28,
       "endTime": 28.68,
       "german": "Die können die Lampen auf der Brücke dann mit Strom versorgen.",
-      "chinese": "然后他们可以为桥上的灯供电。"
+      "chinese": "这样就能给桥上的灯供电了。",
+      "liaisons": [
+        {
+          "phrase": "Lampen auf",
+          "spoken": "Lam-pe-nauf [ˈlampn̩‿aʊf]",
+          "type": "linking",
+          "note": "Lampen 尾音 n 与 auf 首元音自然连读，避免词间出现生硬停顿。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +137,21 @@
       "startTime": 28.72,
       "endTime": 31.0,
       "german": "Das fanden ein paar andere gut und machen jetzt mit.",
-      "chinese": "其他一些人喜欢它并且现在正在加入。"
+      "chinese": "有几个人觉得这想法不错，现在也一起加入进来了。",
+      "liaisons": [
+        {
+          "phrase": "fanden ein",
+          "spoken": "fan-dn̩‿ein [ˈfandn̩‿aɪn]",
+          "type": "linking",
+          "note": "fanden 词尾缩为成音节 n̩ 后直接连读 ein，节奏轻快紧凑。"
+        },
+        {
+          "phrase": "jetzt mit",
+          "spoken": "jetz mit [jɛts mɪt]",
+          "type": "elision",
+          "note": "jetzt 词尾的 -t 在口语中极易脱落，通常只读作 jetz 后顺接 mit。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +159,7 @@
       "startTime": 31.12,
       "endTime": 31.72,
       "german": "– Cool!",
-      "chinese": "- 凉爽的！"
+      "chinese": "– 太酷了！"
     },
     {
       "id": "c11",
@@ -91,7 +167,21 @@
       "startTime": 31.76,
       "endTime": 35.52,
       "german": "– Ich finde alternative Energien sowieso am interessantesten, auch in der Architektur.",
-      "chinese": "– 无论如何，我发现替代能源是最有趣的，在建筑领域也是如此。"
+      "chinese": "– 反正我觉得替代能源是最有意思的，在建筑领域也是如此。",
+      "liaisons": [
+        {
+          "phrase": "am interessantesten",
+          "spoken": "a-min-te-res-san-tes-ten",
+          "type": "linking",
+          "note": "介词 am 尾音 m 与形容词词首元音 i 跨词连读，过渡平顺自然。"
+        },
+        {
+          "phrase": "auch in",
+          "spoken": "au-chin [ˈaʊx‿ɪn]",
+          "type": "linking",
+          "note": "auch 尾音擦音 ch 与 in 首元音相连，弱化喉塞音直接滑入。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +189,21 @@
       "startTime": 35.56,
       "endTime": 39.12,
       "german": "Man kann auch an Gebäuden viel Energie sparen. Das ist so spannend!",
-      "chinese": "您还可以节省建筑物的大量能源。这太令人兴奋了！"
+      "chinese": "其实在建筑上也能节省很多能源。这太有意思了！",
+      "liaisons": [
+        {
+          "phrase": "kann auch an",
+          "spoken": "kan-nau-chan [kan‿aʊx‿an]",
+          "type": "linking",
+          "note": "kann、auch、an 连续跨词连读，尾辅音 n 和 ch 分别直接带出后词元音。"
+        },
+        {
+          "phrase": "Das ist",
+          "spoken": "das is [das ɪs]",
+          "type": "elision",
+          "note": "口语中 das ist 常吞掉 ist 尾音 t，读作 da-sis 后顺接 so。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +211,21 @@
       "startTime": 39.28,
       "endTime": 44.0,
       "german": "– Ja, ich hab neulich einen Artikel über intelligente Häuser gelesen.",
-      "chinese": "– 是的，我最近读了一篇关于智能家居的文章。"
+      "chinese": "– 对，我前阵子刚读过一篇关于智能建筑的文章。",
+      "liaisons": [
+        {
+          "phrase": "ich hab",
+          "spoken": "ich hap [ɪç haːp]",
+          "type": "elision",
+          "note": "habe 省略词尾 -e 读作 hab，在口语完成时态中几乎成为固定用法。"
+        },
+        {
+          "phrase": "Artikel über",
+          "spoken": "Ar-ti-ke-lü-ber [aʁˈtiːkl̩‿ˈyːbɐ]",
+          "type": "linking",
+          "note": "Artikel 词尾 l 与 über 首元音 ü 连读，减少中间的喉塞音断句。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +233,15 @@
       "startTime": 44.08,
       "endTime": 48.4,
       "german": "– So, zweimal die Tagessuppe. Bitte schön. Guten Appetit.",
-      "chinese": "– 所以，一天的汤是两倍。请。祝你胃口好。"
+      "chinese": "– 来，两份今日例汤。请慢用，祝你们胃口好。",
+      "liaisons": [
+        {
+          "phrase": "Guten Appetit",
+          "spoken": "gu-tn̩‿Ap-pe-tit [ˈɡuːtn̩‿apəˈtiːt]",
+          "type": "linking",
+          "note": "Guten 词尾缩为成音节 n̩ 并直接连读 Appetit 首元音，是餐桌高频连音。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +249,7 @@
       "startTime": 48.44,
       "endTime": 49.68,
       "german": "– Danke.",
-      "chinese": "- 谢谢。"
+      "chinese": "– 谢谢。"
     },
     {
       "id": "c16",
@@ -139,7 +265,7 @@
       "startTime": 51.0,
       "endTime": 52.64,
       "german": "– Na? Hallo!",
-      "chinese": "- 不适用？你好！"
+      "chinese": "– 哟，你好呀！"
     },
     {
       "id": "c18",
@@ -147,7 +273,15 @@
       "startTime": 52.8,
       "endTime": 53.88,
       "german": "– Ist Max gar nicht hier?",
-      "chinese": "——麦克斯不在吗？"
+      "chinese": "– 麦克斯今天没在店里吗？",
+      "liaisons": [
+        {
+          "phrase": "gar nicht",
+          "spoken": "gar nich [ɡaːɐ̯ nɪç]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 常在口语中脱落，弱读成 nich 后轻接 hier。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +289,15 @@
       "startTime": 53.92,
       "endTime": 56.76,
       "german": "– Nein, der hat heute frei. Möchtest du was essen?",
-      "chinese": "– 不，他今天有空。你想吃点东西吗？"
+      "chinese": "– 没在，他今天休假。你想吃点什么吗？",
+      "liaisons": [
+        {
+          "phrase": "was essen",
+          "spoken": "wa-ses-sn̩ [vas‿ˈɛsn̩]",
+          "type": "linking",
+          "note": "was 尾音 s 与 essen 首元音连读，同时 essen 尾音缩为成音节 n̩。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +305,7 @@
       "startTime": 56.96,
       "endTime": 58.16,
       "german": "– Gleich.",
-      "chinese": "- 甚至。"
+      "chinese": "– 一会儿再吃。"
     },
     {
       "id": "c21",
@@ -171,7 +313,7 @@
       "startTime": 59.84,
       "endTime": 61.2,
       "german": "Lisa, hallo!",
-      "chinese": "丽莎，你好！"
+      "chinese": "丽莎，你好呀！"
     },
     {
       "id": "c22",
@@ -179,7 +321,15 @@
       "startTime": 61.24,
       "endTime": 62.36,
       "german": "– Hallo, Yara. Wie geht’s?",
-      "chinese": "– 你好，雅拉。你好吗？"
+      "chinese": "– 你好，雅拉。最近怎么样？",
+      "liaisons": [
+        {
+          "phrase": "geht’s",
+          "spoken": "gehts [ɡeːts]",
+          "type": "contraction",
+          "note": "geht es 缩略融合为 geht’s，是日常打招呼最常见的缩读形式。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +337,21 @@
       "startTime": 62.4,
       "endTime": 64.8,
       "german": "– Gut. Ich will auch gar nicht lange stören,",
-      "chinese": "- 好的。我不想打扰你太久"
+      "chinese": "– 挺好的。我也不多打扰你了，",
+      "liaisons": [
+        {
+          "phrase": "will auch",
+          "spoken": "wil-lauch [vɪl‿ˈaʊx]",
+          "type": "linking",
+          "note": "will 尾音 l 与 auch 首元音连读，语流顺畅自然。"
+        },
+        {
+          "phrase": "nicht lange",
+          "spoken": "nich lange [nɪç ˈlaŋə]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在辅音 l 前弱读省略，听感更口语化。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +359,21 @@
       "startTime": 64.84,
       "endTime": 66.4,
       "german": "aber wenn ich dich jetzt gerade sehe ...",
-      "chinese": "但当我现在看到你..."
+      "chinese": "不过既然正好碰见你……",
+      "liaisons": [
+        {
+          "phrase": "wenn ich",
+          "spoken": "wen-nich [ˈvɛn‿ɪç]",
+          "type": "linking",
+          "note": "wenn 尾音 n 与 ich 首元音连读，两个高频短词常合并读成 wen-nich。"
+        },
+        {
+          "phrase": "jetzt gerade",
+          "spoken": "jetz grade [jɛts ˈɡʁaːdə]",
+          "type": "elision",
+          "note": "jetzt 易吞掉尾音 -t，gerade 在口语中也常省去第一个 e 读作 grade。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +381,15 @@
       "startTime": 66.44,
       "endTime": 67.88,
       "german": "– Was gibt’s denn?",
-      "chinese": "- 这是怎么回事？"
+      "chinese": "– 有什么事吗？",
+      "liaisons": [
+        {
+          "phrase": "gibt’s",
+          "spoken": "gips [ɡɪps]",
+          "type": "contraction",
+          "note": "gibt es 缩略为 gibt’s，快读时 b 清化、t 弱化，常听成干脆的 gips。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +397,15 @@
       "startTime": 68.08,
       "endTime": 71.68,
       "german": "– Ich will für morgen einen kleinen Flohmarkt für Flüchtlinge organisieren:",
-      "chinese": "– 我想明天为难民组织一个小型跳蚤市场："
+      "chinese": "– 我想明天为难民办一个小型跳蚤市场：",
+      "liaisons": [
+        {
+          "phrase": "Flüchtlinge organisieren",
+          "spoken": "Flücht-lin-ge‿or-ga-ni-sie-ren",
+          "type": "linking",
+          "note": "Flüchtlinge 尾元音与 organisieren 首元音弱化喉塞音直接衔接。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +413,7 @@
       "startTime": 71.72,
       "endTime": 74.48,
       "german": "– gebrauchte Sachen, Fahrräder, Klamotten …",
-      "chinese": "– 二手物品、自行车、衣服……"
+      "chinese": "– 二手物品、自行车、衣物之类的……"
     },
     {
       "id": "c28",
@@ -227,7 +421,27 @@
       "startTime": 74.52,
       "endTime": 78.24,
       "german": "Wenn ihr irgendwas habt, was ihr nicht mehr braucht, dann bringt’s gerne vorbei.",
-      "chinese": "如果您有不再需要的东西，请拿过来。"
+      "chinese": "如果你们有什么用不着的东西，欢迎拿过来。",
+      "liaisons": [
+        {
+          "phrase": "ihr irgendwas",
+          "spoken": "ih-rir-gend-was [iːɐ̯‿ˈɪʁɡn̩tvas]",
+          "type": "linking",
+          "note": "ihr 与 irgendwas 间喉塞音减弱，r 音顺滑引入后面的 i。"
+        },
+        {
+          "phrase": "was ihr",
+          "spoken": "wa-sihr [vas‿iːɐ̯]",
+          "type": "linking",
+          "note": "was 尾音 s 与代词 ihr 连读，ihr 在从句中轻读带过。"
+        },
+        {
+          "phrase": "bringt’s",
+          "spoken": "brinkts [bʁɪŋts]",
+          "type": "contraction",
+          "note": "bringt es 缩略为 bringt’s，复辅音与 s 紧凑收尾。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +449,21 @@
       "startTime": 78.4,
       "endTime": 80.92,
       "german": "– Ja, das ist ’ne super Idee. Ich sag gleich meinen Schülern Bescheid",
-      "chinese": "– 是的，这是个好主意。我会立即通知我的学生"
+      "chinese": "– 好啊，这主意太棒了。我这就去告诉我的学生们，",
+      "liaisons": [
+        {
+          "phrase": "’ne",
+          "spoken": "ne [nə]",
+          "type": "contraction",
+          "note": "eine 的口语缩略形式，紧接在 is 之后轻读为 ne。"
+        },
+        {
+          "phrase": "Ich sag",
+          "spoken": "ich sak [ɪç zaːk]",
+          "type": "elision",
+          "note": "sage 省略词尾 -e，第一人称口语中常省去词尾元音。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +471,15 @@
       "startTime": 80.96,
       "endTime": 82.16,
       "german": "und du deinen Eltern!",
-      "chinese": "还有你对你的父母！"
+      "chinese": "你也跟你的父母说一声！",
+      "liaisons": [
+        {
+          "phrase": "und du",
+          "spoken": "un du [ʊn duː]",
+          "type": "assimilation",
+          "note": "und 尾音 d 吞音并与 du 首音合并，听感类似 un du。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +487,15 @@
       "startTime": 82.2,
       "endTime": 83.16,
       "german": "– Ja, auf jeden Fall.",
-      "chinese": "- 是的，绝对是。"
+      "chinese": "– 嗯，一定！",
+      "liaisons": [
+        {
+          "phrase": "auf jeden Fall",
+          "spoken": "au-fje-dn̩ Fall [aʊf ˈjeːdn̩ fal]",
+          "type": "assimilation",
+          "note": "auf 与 jeden 衔接紧密，jeden 词尾 -en 弱化为成音节 n̩，是口语高频固定搭配。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +503,7 @@
       "startTime": 83.2,
       "endTime": 83.8,
       "german": "– Super.",
-      "chinese": "- 伟大的。"
+      "chinese": "– 太好了。"
     },
     {
       "id": "c33",
@@ -267,7 +511,21 @@
       "startTime": 83.84,
       "endTime": 85.72,
       "german": "– Das ist echt sehr nett, vielen Dank!",
-      "chinese": "– 这真的非常好，非常感谢！"
+      "chinese": "– 真是太热心了，非常感谢！",
+      "liaisons": [
+        {
+          "phrase": "Das ist echt",
+          "spoken": "da-sis-techt [das‿ɪst‿ˈɛçt]",
+          "type": "linking",
+          "note": "das、ist、echt 连续跨词连读，ist 尾音 t 顺势带出 echt。"
+        },
+        {
+          "phrase": "vielen Dank",
+          "spoken": "vie-ln̩ Dank [ˈfiːlən daŋk]",
+          "type": "assimilation",
+          "note": "vielen 词尾 -en 弱化为成音节 n̩，与 Dank 衔接得紧实自然。"
+        }
+      ]
     },
     {
       "id": "c34",
@@ -275,7 +533,7 @@
       "startTime": 85.88,
       "endTime": 87.48,
       "german": "– Entschuldigung. Yara.",
-      "chinese": "- 打扰一下。雅拉。"
+      "chinese": "– 抱歉打扰一下，我叫雅拉。"
     },
     {
       "id": "c35",
@@ -283,7 +541,7 @@
       "startTime": 87.52,
       "endTime": 88.32,
       "german": "– Selma.",
-      "chinese": "——塞尔玛。"
+      "chinese": "– 我叫塞尔玛。"
     },
     {
       "id": "c36",
@@ -291,7 +549,7 @@
       "startTime": 88.4,
       "endTime": 91.56,
       "german": "– Selma? Nicos Selma?",
-      "chinese": "– 塞尔玛？尼科的塞尔玛？"
+      "chinese": "– 塞尔玛？尼科说的那个塞尔玛？"
     },
     {
       "id": "c37",
@@ -299,7 +557,7 @@
       "startTime": 92.68,
       "endTime": 94.08,
       "german": "Freut mich.",
-      "chinese": "我很高兴。"
+      "chinese": "很高兴认识你。"
     },
     {
       "id": "c38",
@@ -307,7 +565,15 @@
       "startTime": 94.12,
       "endTime": 95.6,
       "german": "Dann sehen wir uns morgen.",
-      "chinese": "那么我们明天再见。"
+      "chinese": "那我们明天见。",
+      "liaisons": [
+        {
+          "phrase": "sehen wir uns",
+          "spoken": "sehn wir uns [ˈzeːn viːɐ̯ ʊns]",
+          "type": "assimilation",
+          "note": "sehen 常缩读为单音节 sehn，再轻巧滑过弱读的 wir 与 uns。"
+        }
+      ]
     },
     {
       "id": "c39",
@@ -315,7 +581,15 @@
       "startTime": 95.68,
       "endTime": 96.72,
       "german": "– Bis morgen.",
-      "chinese": "- 早上见。"
+      "chinese": "– 明天见。",
+      "liaisons": [
+        {
+          "phrase": "Bis morgen",
+          "spoken": "bis mor-gn̩ [bɪs ˈmɔʁɡn̩]",
+          "type": "assimilation",
+          "note": "morgen 词尾 -en 弱化为成音节 n̩，读起来干脆利落。"
+        }
+      ]
     },
     {
       "id": "c40",
@@ -323,7 +597,7 @@
       "startTime": 96.76,
       "endTime": 97.96,
       "german": "– Bis dann.",
-      "chinese": "- 到时候见。"
+      "chinese": "– 回头见。"
     },
     {
       "id": "c41",
@@ -331,7 +605,21 @@
       "startTime": 100.6,
       "endTime": 104.8,
       "german": "– Also, Selma, du und Nico: Was ist denn da los?",
-      "chinese": "– 那么，塞尔玛、你和尼科：发生了什么事？"
+      "chinese": "– 说吧，塞尔玛，你和尼科：你们俩是怎么回事呀？",
+      "liaisons": [
+        {
+          "phrase": "du und",
+          "spoken": "du‿un [duː‿ʊn]",
+          "type": "elision",
+          "note": "und 弱读且词尾 -d 常在 Nico 前轻化脱落，两词平滑衔接。"
+        },
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist [vas‿ˈɪst]",
+          "type": "linking",
+          "note": "was 尾音 s 与 ist 首元音连读，ist 尾音 t 在 denn 前也常弱化。"
+        }
+      ]
     }
   ]
 }

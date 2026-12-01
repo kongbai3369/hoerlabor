@@ -11,7 +11,15 @@
       "startTime": 7.08,
       "endTime": 10.08,
       "german": "– Und bald fahren wir gemeinsam in den Urlaub!",
-      "chinese": "– 很快我们就会一起去度假！"
+      "chinese": "– 而且过不久我们就要一起去度假啦！",
+      "liaisons": [
+        {
+          "phrase": "in den Urlaub",
+          "spoken": "in-n Ur-laub / in dn̩ Ur-laub",
+          "type": "assimilation",
+          "note": "介词 in 与冠词 den 在快语速中常融合成近乎一个鼻音，随后与 Urlaub 连贯带出。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,21 @@
       "startTime": 10.12,
       "endTime": 11.88,
       "german": "– Und du glaubst, dass es eine gute Idee ist?",
-      "chinese": "– 你认为这是个好主意吗？"
+      "chinese": "– 你觉得这是个好主意吗？",
+      "liaisons": [
+        {
+          "phrase": "dass es eine",
+          "spoken": "das-se-sei-ne",
+          "type": "linking",
+          "note": "dass 词尾 s、弱读代词 es 与 eine 连续跨词连音，把元音前喉塞音降到最低。"
+        },
+        {
+          "phrase": "Idee ist",
+          "spoken": "I-dee-ist",
+          "type": "linking",
+          "note": "两个元音相邻时，日常语流往往不刻意停顿，直接从长元音 e 滑入短元音 i。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,15 @@
       "startTime": 11.96,
       "endTime": 13.8,
       "german": "– Ja, wieso denn nicht?",
-      "chinese": "– 是的，为什么不呢？"
+      "chinese": "– 是啊，为什么不呢？",
+      "liaisons": [
+        {
+          "phrase": "denn nicht",
+          "spoken": "den-nich [dɛn nɪç]",
+          "type": "assimilation",
+          "note": "相邻双 n 同化衔接并弱化词尾 -t，口语中 nicht 极常吞音读作 nich。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +65,15 @@
       "startTime": 13.84,
       "endTime": 16.64,
       "german": "Im Gegensatz zu den meisten Männern ist Jacques",
-      "chinese": "与大多数男人不同的是，雅克"
+      "chinese": "跟大多数男人不一样，雅克他",
+      "liaisons": [
+        {
+          "phrase": "Männern ist",
+          "spoken": "Män-ner-nist",
+          "type": "linking",
+          "note": "Männern 词尾鼻音 -n 与助动词 ist 跨词连读，平滑过渡到后面的形容词列举。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +81,7 @@
       "startTime": 16.76,
       "endTime": 21.8,
       "german": "rücksichtsvoll, charmant, humorvoll, romantisch …",
-      "chinese": "体贴、迷人、幽默、浪漫……"
+      "chinese": "体贴、迷人、风趣、浪漫……"
     },
     {
       "id": "c6",
@@ -51,7 +89,15 @@
       "startTime": 21.84,
       "endTime": 24.52,
       "german": "– Was heißt denn „im Gegensatz zu den meisten Männern“?",
-      "chinese": "– “不像大多数男人”是什么意思？"
+      "chinese": "– 什么叫“跟大多数男人不一样”？",
+      "liaisons": [
+        {
+          "phrase": "heißt denn",
+          "spoken": "heiss-denn",
+          "type": "assimilation",
+          "note": "heißt 词尾 -t 在后续辅音 d 前常被同化吸收或仅做短暂闭塞，听感顺畅连贯。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +105,15 @@
       "startTime": 24.56,
       "endTime": 27.0,
       "german": "– Na, viele Männer sind unsensibel",
-      "chinese": "– 嗯，很多男人都是麻木不仁的"
+      "chinese": "– 唉，很多男人都粗心大意的",
+      "liaisons": [
+        {
+          "phrase": "sind unsensibel",
+          "spoken": "sin-dun-sen-si-bel",
+          "type": "linking",
+          "note": "sind 词尾辅音与 unsensibel 首元音跨词连音，不刻意加喉塞音会更显口语流畅。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +121,7 @@
       "startTime": 27.04,
       "endTime": 29.88,
       "german": "und reagieren verständnislos, wenn sie … hey, hey, hey!",
-      "chinese": "当他们……嘿，嘿，嘿！"
+      "chinese": "而且还特别不解风情，要是他们……喂，喂，喂！"
     },
     {
       "id": "c9",
@@ -75,7 +129,21 @@
       "startTime": 29.92,
       "endTime": 32.24,
       "german": "– Es tut mir leid, aber Klischees werden hier nicht bedient.",
-      "chinese": "– 抱歉，这里不使用陈词滥调。"
+      "chinese": "– 不好意思啊，但我们这儿可不陪你聊刻板印象。",
+      "liaisons": [
+        {
+          "phrase": "tut mir",
+          "spoken": "tu-mir",
+          "type": "assimilation",
+          "note": "高频搭配中 tut 词尾 -t 在 m 前易被同化吸收，发音时仅轻点双唇即可过渡。"
+        },
+        {
+          "phrase": "nicht bedient",
+          "spoken": "nich be-dient",
+          "type": "elision",
+          "note": "nicht 处于句中辅音 b 前时，词尾 -t 在日常对话里经常脱落读作 nich。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +151,15 @@
       "startTime": 32.28,
       "endTime": 34.32,
       "german": "– Ihr seid aber heute auch sensibel.",
-      "chinese": "– 但你今天也很敏感。"
+      "chinese": "– 你们今天怎么也这么敏感啊。",
+      "liaisons": [
+        {
+          "phrase": "seid aber",
+          "spoken": "sei-da-ber [zaɪ̯t‿ˈaːbɐ]",
+          "type": "linking",
+          "note": "seid 词尾清化辅音 d 与 aber 首元音自然连读，节奏重心落在句尾 sensibel 上。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +167,7 @@
       "startTime": 34.36,
       "endTime": 35.32,
       "german": "– Hi!",
-      "chinese": "-你好！"
+      "chinese": "– 嗨！"
     },
     {
       "id": "c12",
@@ -99,7 +175,7 @@
       "startTime": 35.72,
       "endTime": 37.68,
       "german": "– Hallo, Nico! – Hi, Nico!",
-      "chinese": "– 你好，尼科！ – 嗨，尼科！"
+      "chinese": "– 你好，尼科！– 嗨，尼科！"
     },
     {
       "id": "c13",
@@ -107,7 +183,21 @@
       "startTime": 38.12,
       "endTime": 39.92,
       "german": "– Warum haben wir deinen Jacques eigentlich noch nicht gesehen?",
-      "chinese": "– 为什么我们还没有看到你的雅克？"
+      "chinese": "– 说起来，我们怎么一直没见过你那位雅克啊？",
+      "liaisons": [
+        {
+          "phrase": "haben wir",
+          "spoken": "ham wir / ha-bm̩ wir",
+          "type": "assimilation",
+          "note": "haben 在自然语速中常发生双唇鼻音同化缩略成 ham，与后面的 wir 紧贴连读。"
+        },
+        {
+          "phrase": "Jacques eigentlich",
+          "spoken": "Schack-sei-gent-lich",
+          "type": "linking",
+          "note": "法语借词 Jacques 结尾发 [k] 音，直接与 eigentlich 首元音跨词连读。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +205,21 @@
       "startTime": 40.04,
       "endTime": 41.52,
       "german": "Hast du kein Foto von ihm?",
-      "chinese": "你没有他的照片吗？"
+      "chinese": "你没有他的照片吗？",
+      "liaisons": [
+        {
+          "phrase": "Hast du",
+          "spoken": "has-te / has-tu",
+          "type": "contraction",
+          "note": "问句开头的 Hast du 常融合为连贯的 haste，du 读得既轻且短。"
+        },
+        {
+          "phrase": "von ihm",
+          "spoken": "fo-nim [fɔn‿iːm]",
+          "type": "linking",
+          "note": "介词 von 词尾鼻音 -n 直接与代词 ihm 的长元音连读，不必刻意断气。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +227,27 @@
       "startTime": 41.64,
       "endTime": 44.04,
       "german": "– Oder sieht er vielleicht gar nicht so gut aus, wie du immer sagst?",
-      "chinese": "——或者也许他看起来并不像你常说的那么好？"
+      "chinese": "– 还是说，他其实根本没你老吹得那么帅啊？",
+      "liaisons": [
+        {
+          "phrase": "sieht er",
+          "spoken": "sie-ter [ziːt‿eːɐ̯]",
+          "type": "linking",
+          "note": "sieht 词尾 -t 与弱读代词 er 连音，日常语速里 er 的元音常弱化成央元音。"
+        },
+        {
+          "phrase": "gar nicht",
+          "spoken": "gar nich",
+          "type": "elision",
+          "note": "口语中 gar nicht 常合流并吞掉 nicht 词尾的 -t，收音干脆利落。"
+        },
+        {
+          "phrase": "gut aus",
+          "spoken": "gu-taus [ɡuːt‿aʊ̯s]",
+          "type": "linking",
+          "note": "gut 词尾 -t 与分离动词前缀 aus 跨词连音，注意把重音留在 aus 上。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +255,21 @@
       "startTime": 44.16,
       "endTime": 46.8,
       "german": "– Jetzt werd bloß nicht frech!",
-      "chinese": "– 现在别厚脸皮了！"
+      "chinese": "– 少在这儿没大没小的！",
+      "liaisons": [
+        {
+          "phrase": "Jetzt werd",
+          "spoken": "jetz werd",
+          "type": "elision",
+          "note": "jetzt 词尾 -t 在后续辅音前常脱落，直接滑向 werd，显得语气急促而地道。"
+        },
+        {
+          "phrase": "nicht frech",
+          "spoken": "nich frech",
+          "type": "elision",
+          "note": "nicht 后接辅音 f 时常略去词尾 -t，使整个感叹句收尾干脆有力。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +277,15 @@
       "startTime": 46.84,
       "endTime": 48.72,
       "german": "Jacques ist sehr attraktiv.",
-      "chinese": "雅克非常有魅力。"
+      "chinese": "雅克可非常有魅力。",
+      "liaisons": [
+        {
+          "phrase": "sehr attraktiv",
+          "spoken": "seh-ra-ttrak-tiv",
+          "type": "linking",
+          "note": "sehr 词尾弱化 r 与 attraktiv 首元音轻柔连读，形成自然的元音过渡。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +293,15 @@
       "startTime": 48.76,
       "endTime": 51.2,
       "german": "Er ist groß und schlank,",
-      "chinese": "他又高又瘦，"
+      "chinese": "他又高又瘦，",
+      "liaisons": [
+        {
+          "phrase": "groß und",
+          "spoken": "gro-ßun",
+          "type": "linking",
+          "note": "groß 词尾清擦音与弱读的 und 连读，且 und 词尾 -d 在 schlank 前常脱落。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +309,15 @@
       "startTime": 51.28,
       "endTime": 55.0,
       "german": "er hat schöne Augen und … Moment! Hier.",
-      "chinese": "他有一双美丽的眼睛……等等！这里。"
+      "chinese": "他有一双迷人的眼睛，还有……等一下！给，看这儿。",
+      "liaisons": [
+        {
+          "phrase": "schöne Augen",
+          "spoken": "schö-ne‿Au-gen",
+          "type": "linking",
+          "note": "词尾弱元音与 Augen 首双元音平滑衔接，语流中弱化喉塞音以保持连贯。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +325,21 @@
       "startTime": 57.48,
       "endTime": 59.56,
       "german": "– Kann ich das bitte noch mal sehen?",
-      "chinese": "– 我可以再看一遍吗？"
+      "chinese": "– 我能再看一眼吗？",
+      "liaisons": [
+        {
+          "phrase": "Kann ich",
+          "spoken": "kan-nich [kan‿ɪç]",
+          "type": "linking",
+          "note": "情态动词 kann 词尾 n 与代词 ich 紧密跨词连音，听感如单一词块 kan-nich。"
+        },
+        {
+          "phrase": "noch mal",
+          "spoken": "noch-ma",
+          "type": "assimilation",
+          "note": "固定词组 noch mal 在口语中高度连缀且 mal 轻读，词尾 -l 常弱化。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +347,15 @@
       "startTime": 61.8,
       "endTime": 64.08,
       "german": "Das ist Otto, der Fahrradhändler von Yara.",
-      "chinese": "我是奥托，雅苒的自行车经销商。"
+      "chinese": "这不是奥托嘛，雅拉常去的那家自行车行的老板。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "高频句首组合，das 词尾 s 与 ist 顺畅连音，快读时常略去 ist 词尾 -t。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +363,7 @@
       "startTime": 64.12,
       "endTime": 66.36,
       "german": "– Wie bitte? Ein Fahrradhändler?",
-      "chinese": "- 对不起，什么？自行车经销商？"
+      "chinese": "– 你说什么？自行车行老板？"
     },
     {
       "id": "c23",
@@ -187,7 +371,21 @@
       "startTime": 66.4,
       "endTime": 68.84,
       "german": "So ein Quatsch! Das ist Jacques!",
-      "chinese": "真是太糟糕了！这是雅克！"
+      "chinese": "胡说八道！这就是雅克！",
+      "liaisons": [
+        {
+          "phrase": "So ein",
+          "spoken": "so-ein [zoː‿aɪ̯n]",
+          "type": "linking",
+          "note": "So 与 ein 元音紧贴滑读，口语感叹中常略去喉塞停顿，有时缩成 so ’n。"
+        },
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist",
+          "type": "linking",
+          "note": "Das 词尾清擦音与 ist 连读为 da-sist，重音直接落在随后的人名 Jacques 上。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +393,21 @@
       "startTime": 69.36,
       "endTime": 71.68,
       "german": "– Ich sag ja nur, dass er so aussieht.",
-      "chinese": "– 我只是说他看起来像那样。"
+      "chinese": "– 我就说嘛，他看着确实很像。",
+      "liaisons": [
+        {
+          "phrase": "Ich sag",
+          "spoken": "ich sak",
+          "type": "elision",
+          "note": "第一人称 sage 在日常口语中普遍吞掉词尾 -e 读作 sag，干脆利落。"
+        },
+        {
+          "phrase": "dass er",
+          "spoken": "das-ser [das‿eːɐ̯]",
+          "type": "linking",
+          "note": "dass 词尾 s 与弱读的 er 跨词连音，er 常轻化为央元音，带过即可。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +415,21 @@
       "startTime": 73.16,
       "endTime": 74.96,
       "german": "– Wieso red ich überhaupt mit euch?",
-      "chinese": "– 我为什么要和你说话？"
+      "chinese": "– 我干嘛还跟你们废话啊？",
+      "liaisons": [
+        {
+          "phrase": "red ich",
+          "spoken": "re-dich [ˈʁeːd‿ɪç]",
+          "type": "elision",
+          "note": "动词 rede 省略词尾 -e 变成 red，随即词尾辅音与 ich 发生跨词连音。"
+        },
+        {
+          "phrase": "mit euch",
+          "spoken": "mi-teuch [mɪt‿ɔɪ̯ç]",
+          "type": "linking",
+          "note": "介词 mit 词尾 -t 直接连读 euch，弱化元音前喉塞，整句情绪紧凑。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +437,15 @@
       "startTime": 75.0,
       "endTime": 77.0,
       "german": "– Weil du uns magst, liebe Inge!",
-      "chinese": "– 因为你喜欢我们，亲爱的英格！"
+      "chinese": "– 因为你喜欢我们呀，亲爱的英格！",
+      "liaisons": [
+        {
+          "phrase": "du uns",
+          "spoken": "du-uns",
+          "type": "linking",
+          "note": "相邻元音 u 在快语速中轻滑过渡，注意重音落在后面的动词 magst 上。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +453,15 @@
       "startTime": 77.2,
       "endTime": 79.88,
       "german": "– Und weil wir immer noch die besten Köche sind, die du kennst.",
-      "chinese": "– 因为我们仍然是您所知道的最好的厨师。"
+      "chinese": "– 而且因为我们依然是你认识的最棒的厨师呀。",
+      "liaisons": [
+        {
+          "phrase": "wir immer",
+          "spoken": "wie-rim-mer",
+          "type": "linking",
+          "note": "代词 wir 弱化后词尾隐含 r 音与 immer 首元音自然衔接，带出轻松调侃语气。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +469,7 @@
       "startTime": 79.92,
       "endTime": 80.6,
       "german": "– Hm.",
-      "chinese": "- 唔。"
+      "chinese": "– 哼。"
     }
   ]
 }

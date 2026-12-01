@@ -27,7 +27,15 @@
       "startTime": 9.28,
       "endTime": 12.12,
       "german": "Schön, dich zu sehen. Wie war der Urlaub?",
-      "chinese": "很高兴见到你。假期过得怎么样？"
+      "chinese": "很高兴见到你。假期过得怎么样？",
+      "liaisons": [
+        {
+          "phrase": "der Urlaub",
+          "spoken": "de-r‿Ur-laub [deːɐ̯‿ˈuːɐ̯laʊ̯p]",
+          "type": "linking",
+          "note": "der 尾音弱化后自然连入 Urlaub，减弱喉塞音隔断。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +43,7 @@
       "startTime": 12.16,
       "endTime": 14.0,
       "german": "Bestimmt total günstig.",
-      "chinese": "绝对是真的很便宜。"
+      "chinese": "肯定特别划算吧。"
     },
     {
       "id": "c5",
@@ -43,7 +51,21 @@
       "startTime": 15.96,
       "endTime": 22.44,
       "german": "Wir werden bald sehr groß, Otto … größer als jede andere Zeitung in der Stadt.",
-      "chinese": "我们即将变得非常大，奥托……比镇上任何其他报纸都大。"
+      "chinese": "我们很快就要做大了，奥托……比城里任何其他报纸都大。",
+      "liaisons": [
+        {
+          "phrase": "größer als",
+          "spoken": "grö-ße-r‿als [ˈɡʁøːsɐ‿als]",
+          "type": "linking",
+          "note": "größer 尾音弱化后与 als 连读，听感如同“grö-ße-rals”。"
+        },
+        {
+          "phrase": "Zeitung in",
+          "spoken": "Zei-tun-g‿in [ˈt͡saɪ̯tʊŋ‿ɪn]",
+          "type": "linking",
+          "note": "Zeitung 尾音 [ŋ] 顺滑带出 in，语流连贯。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +73,15 @@
       "startTime": 23.28,
       "endTime": 30.04,
       "german": "Soziale Netzwerke, digitale Versionen, Apps – und wir sind dabei!",
-      "chinese": "社交网络、数字版本、应用程序——我们就在那里！"
+      "chinese": "社交媒体、数字版、手机应用——我们一个也不落下！",
+      "liaisons": [
+        {
+          "phrase": "sind dabei",
+          "spoken": "sin-da-bei [zɪn daˈbaɪ̯]",
+          "type": "assimilation",
+          "note": "sind 尾音 d 与 dabei 首音合并同化，避免重复爆破停顿。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +89,21 @@
       "startTime": 31.12,
       "endTime": 35.88,
       "german": "Und für dich ist es dann auch besser. Dann lesen mehr Frauen deine Anzeigen.",
-      "chinese": "然后这对你也更好。然后更多的女性会阅读您的广告。"
+      "chinese": "这对你也有好处，到时候会有更多女性看你的启事。",
+      "liaisons": [
+        {
+          "phrase": "ist es",
+          "spoken": "is-t‿es [ɪst‿ɛs]",
+          "type": "linking",
+          "note": "ist 尾音 [t] 与弱读代词 es 连读，听感类似“is-tes”。"
+        },
+        {
+          "phrase": "dann auch",
+          "spoken": "dan-n‿auch [dan‿aʊ̯x]",
+          "type": "linking",
+          "note": "dann 尾音 [n] 与 auch 连读，听感接近“dan-nauch”。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +111,15 @@
       "startTime": 36.84,
       "endTime": 38.76,
       "german": "– Ich habe eine Bitte, Thomas.",
-      "chinese": "– 我有一个请求，托马斯。"
+      "chinese": "– 我有件事想拜托你，托马斯。",
+      "liaisons": [
+        {
+          "phrase": "habe eine",
+          "spoken": "ha-be‿ei-ne [ˈhaːbə‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "habe 尾音 -e 顺滑滑向 eine，减少元音间停顿。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +127,15 @@
       "startTime": 38.8,
       "endTime": 45.36,
       "german": "– Ich weiß. Wie willst du diesmal heißen? Jérôme? Rodrigo?",
-      "chinese": "- 我知道。这次你想叫什么名字呢？杰罗姆？罗德里戈？"
+      "chinese": "– 我懂。这次你想叫什么名字？热罗姆？还是罗德里戈？",
+      "liaisons": [
+        {
+          "phrase": "willst du",
+          "spoken": "wills-te / wills-tu [ˈvɪlstə]",
+          "type": "contraction",
+          "note": "willst du 在口语中常融合读作 willste，词尾轻快带过。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +143,27 @@
       "startTime": 46.36,
       "endTime": 48.04,
       "german": "– Das ist es nicht …",
-      "chinese": "- 不是这个 …"
+      "chinese": "– 不是这事……",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-s‿ist [das‿ɪst]",
+          "type": "linking",
+          "note": "Das 尾音 [s] 与 ist 连读，语速快时几乎合为一体。"
+        },
+        {
+          "phrase": "ist es",
+          "spoken": "is-t‿es [ɪst‿ɛs]",
+          "type": "linking",
+          "note": "ist 尾音 [t] 连入 es，听感如同“is-tes”。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 常脱落尾音 -t，轻收为 nich。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +171,21 @@
       "startTime": 48.12,
       "endTime": 51.76,
       "german": "– Wie soll ich dich in deiner nächsten Kontaktanzeige beschreiben?",
-      "chinese": "– 我应该如何在你的下一个个人广告中描述你？"
+      "chinese": "– 那下一则交友启事里，我该怎么描述你呢？",
+      "liaisons": [
+        {
+          "phrase": "soll ich",
+          "spoken": "sol-l‿ich [zɔl‿ɪç]",
+          "type": "linking",
+          "note": "soll 尾音 [l] 与 ich 连读，听感类似“sol-lich”。"
+        },
+        {
+          "phrase": "dich in",
+          "spoken": "di-ch‿in [dɪç‿ɪn]",
+          "type": "linking",
+          "note": "dich 尾音 [ç] 顺滑连入 in，减弱停顿。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +193,15 @@
       "startTime": 52.08,
       "endTime": 56.84,
       "german": "Der einfühlsamste Mann der Welt sucht seine Erfüllung?",
-      "chinese": "世界上最敏感的男人正在寻找满足感？"
+      "chinese": "“世界上最体贴入微的男人正在寻找真爱归宿”？",
+      "liaisons": [
+        {
+          "phrase": "Der einfühlsamste",
+          "spoken": "de-r‿ein-fühl-sams-te [deːɐ̯‿ˈaɪ̯nfyːlzaːmstə]",
+          "type": "linking",
+          "note": "冠词 Der 尾音弱化后与 einfühlsamste 连读，保持朗读流畅。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +209,21 @@
       "startTime": 57.76,
       "endTime": 62.52,
       "german": "Total verständnisvoller, charmanter als alle anderen Männer?",
-      "chinese": "比所有其他男人都更善解人意、更有魅力吗？"
+      "chinese": "更加善解人意，比其他男人都更有魅力？",
+      "liaisons": [
+        {
+          "phrase": "charmanter als",
+          "spoken": "char-man-te-r‿als [ʃaʁˈmantɐ‿als]",
+          "type": "linking",
+          "note": "charmanter 尾音弱化后与 als 连读，听感类似“char-man-te-rals”。"
+        },
+        {
+          "phrase": "als alle",
+          "spoken": "al-s‿al-le [als‿ˈalə]",
+          "type": "linking",
+          "note": "als 尾音 [s] 与 alle 连读，听感像“al-sal-le”。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +231,15 @@
       "startTime": 62.84,
       "endTime": 64.68,
       "german": "Oder lieber ’n bisschen direkter?",
-      "chinese": "或者你愿意更直接一点吗？"
+      "chinese": "还是干脆来点更直接的？",
+      "liaisons": [
+        {
+          "phrase": "’n",
+          "spoken": "’n [n̩]",
+          "type": "contraction",
+          "note": "ein 在口语中缩略为 ’n，轻读黏附在 bisschen 前。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +247,7 @@
       "startTime": 64.76,
       "endTime": 67.96,
       "german": "Der Mann, vor dem Sie Ihre Kinder warnen,",
-      "chinese": "你警告你的孩子的那个人"
+      "chinese": "“那个让您告诫孩子们千万提防，"
     },
     {
       "id": "c16",
@@ -131,7 +255,7 @@
       "startTime": 68.24,
       "endTime": 71.28,
       "german": "aber von dem Sie ganz heimlich träumen?",
-      "chinese": "但你暗自梦想的是什么？"
+      "chinese": "自己却又暗自朝思暮想的男人”？"
     },
     {
       "id": "c17",
@@ -139,7 +263,7 @@
       "startTime": 71.36,
       "endTime": 76.16,
       "german": "– Thomas, ich möchte keine Kontaktanzeige mehr.",
-      "chinese": "– 托马斯，我不想再有任何个人广告。"
+      "chinese": "– 托马斯，我不想再登交友启事了。"
     },
     {
       "id": "c18",
@@ -147,7 +271,7 @@
       "startTime": 76.24,
       "endTime": 77.88,
       "german": "– Was? Wieso?",
-      "chinese": "- 什么？怎么会？"
+      "chinese": "– 什么？为什么？"
     },
     {
       "id": "c19",
@@ -155,7 +279,7 @@
       "startTime": 79.04,
       "endTime": 83.56,
       "german": "– Ich habe mich total verliebt, Thomas. Und zwar echt.",
-      "chinese": "– 我已经完全坠入爱河了，托马斯。真的。"
+      "chinese": "– 我彻底坠入爱河了，托马斯。这次是动真格的。"
     },
     {
       "id": "c20",
@@ -163,7 +287,7 @@
       "startTime": 84.08,
       "endTime": 90.2,
       "german": "Sie ist die tollste, lustigste Frau, die ich in meinem Leben kennengelernt habe.",
-      "chinese": "她是我一生中遇到的最神奇、最有趣的女人。"
+      "chinese": "她是我这辈子遇到过最棒、最有趣的女人。"
     },
     {
       "id": "c21",
@@ -171,7 +295,15 @@
       "startTime": 91.28,
       "endTime": 96.4,
       "german": "Und ich möchte, dass du mir hilfst, sie nie mehr zu verlieren.",
-      "chinese": "我希望你能帮助我不再失去她。"
+      "chinese": "我希望你能帮帮我，让我永远不再失去她。",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "un-d‿ich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "Und 尾音与 ich 连读，听感如同“un-dich”。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +311,21 @@
       "startTime": 98.24,
       "endTime": 101.12,
       "german": "– Wir kennen uns jetzt seit 15 Jahren, Otto.",
-      "chinese": "– 我们已经认识 15 年了，奥托。"
+      "chinese": "– 我们认识都已经十五年了，奥托。",
+      "liaisons": [
+        {
+          "phrase": "kennen uns",
+          "spoken": "ken-ne-n‿uns [ˈkɛnən‿ʊns]",
+          "type": "linking",
+          "note": "kennen 尾音 [n] 与 uns 连读，听感像“ken-ne-nuns”。"
+        },
+        {
+          "phrase": "jetzt seit",
+          "spoken": "jetz seit [jɛt͡s zaɪ̯t]",
+          "type": "elision",
+          "note": "jetzt 尾音 -t 在 seit 前脱落，连读作 jetz seit。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +333,21 @@
       "startTime": 101.24,
       "endTime": 106.2,
       "german": "Seit zehn Jahren schalte ich Kontaktanzeigen in meiner Zeitung für dich.",
-      "chinese": "十年来我一直在报纸上为你刊登个人广告。"
+      "chinese": "整整十年来，我一直在我的报纸上帮你刊登交友启事。",
+      "liaisons": [
+        {
+          "phrase": "schalte ich",
+          "spoken": "schal-te‿ich [ˈʃaltə‿ɪç]",
+          "type": "linking",
+          "note": "schalte 尾音 -e 顺滑滑向 ich，减小元音切分感。"
+        },
+        {
+          "phrase": "Kontaktanzeigen in",
+          "spoken": "Kon-takt-an-zei-ge-n‿in [kɔnˈtaktʔanˌt͡saɪ̯ɡn̩‿ɪn]",
+          "type": "linking",
+          "note": "Kontaktanzeigen 尾音 [n] 直接连入 in，语流连贯。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +355,15 @@
       "startTime": 106.52,
       "endTime": 110.64,
       "german": "Den Gefallen tu ich dir sehr gerne, mein Freund!",
-      "chinese": "我很高兴能帮你这个忙，我的朋友！"
+      "chinese": "这个忙我非常乐意帮，我的老朋友！",
+      "liaisons": [
+        {
+          "phrase": "tu ich",
+          "spoken": "tu‿ich [tuː‿ɪç]",
+          "type": "linking",
+          "note": "tu 尾音元音与 ich 顺滑连读，不带生硬喉塞音。"
+        }
+      ]
     }
   ]
 }

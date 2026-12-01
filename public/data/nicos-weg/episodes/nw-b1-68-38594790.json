@@ -11,7 +11,21 @@
       "startTime": 8.84,
       "endTime": 11.52,
       "german": "– Entschuldigen Sie, dass ich Sie störe.",
-      "chinese": "- 很抱歉打扰你。"
+      "chinese": "– 不好意思，打扰您了。",
+      "liaisons": [
+        {
+          "phrase": "Entschuldigen Sie",
+          "spoken": "Ent-schul-di-gn̩ Sie [ɛntˈʃʊldɪɡn̩ ziː]",
+          "type": "assimilation",
+          "note": "动词词尾 -en 常同化为成音节鼻音 n̩，使敬语开头自然紧凑。"
+        },
+        {
+          "phrase": "dass ich",
+          "spoken": "das-sich [das‿ɪç]",
+          "type": "linking",
+          "note": "连词 dass 尾音 s 与主语 ich 连读，减弱喉塞音。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,15 @@
       "startTime": 11.56,
       "endTime": 12.28,
       "german": "Guten Tag.",
-      "chinese": "您好。"
+      "chinese": "您好。",
+      "liaisons": [
+        {
+          "phrase": "Guten Tag",
+          "spoken": "Gu-tn̩ Tag [ˈɡuːtn̩ taːk]",
+          "type": "assimilation",
+          "note": "口语中 Guten 尾音 -en 同化为鼻音成音节 n̩，不可重读。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -35,7 +57,15 @@
       "startTime": 13.68,
       "endTime": 15.24,
       "german": "– Sie stören nicht.",
-      "chinese": "– 他们不会打扰你。"
+      "chinese": "– 您没有打扰。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 在自然口语中尾音 -t 常弱读或脱落，听作 nich。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +73,7 @@
       "startTime": 15.28,
       "endTime": 17.36,
       "german": "Bitte, setzen Sie sich.",
-      "chinese": "请坐。"
+      "chinese": "请坐吧。"
     },
     {
       "id": "c6",
@@ -51,7 +81,21 @@
       "startTime": 17.4,
       "endTime": 19.68,
       "german": "– Ich habe leider nicht viel Zeit.",
-      "chinese": "– 不幸的是我没有太多时间。"
+      "chinese": "– 真不巧，我时间不多。",
+      "liaisons": [
+        {
+          "phrase": "Ich habe",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "口语中 habe 词尾 -e 常轻读或脱落，紧凑读作 ich hab。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在辅音 v 前常弱读脱落，听感作 nich viel。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +103,7 @@
       "startTime": 20.44,
       "endTime": 22.52,
       "german": "Ich habe kurzfristig zwei Tickets",
-      "chinese": "我临时有两张票"
+      "chinese": "我临时拿到了两张门票，"
     },
     {
       "id": "c8",
@@ -67,7 +111,21 @@
       "startTime": 22.56,
       "endTime": 25.36,
       "german": "für eine spannende Kulturveranstaltung in der Stadt bekommen.",
-      "chinese": "在这座城市举办激动人心的文化活动。"
+      "chinese": "是去参加城里一场精彩文化活动的。",
+      "liaisons": [
+        {
+          "phrase": "für eine",
+          "spoken": "fü-rei-ne [fyːɐ̯‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "介词 für 尾音与不定冠词 eine 首元音平顺连读。"
+        },
+        {
+          "phrase": "Kulturveranstaltung in",
+          "spoken": "Kul-tur-ver-an-stal-tun-gin [kʊlˈtuːɐ̯fɛɐ̯ʔanʃtaltʊŋ‿ɪn]",
+          "type": "linking",
+          "note": "长名词词尾鼻音与介词 in 首元音连读，保持语流不断开。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +133,15 @@
       "startTime": 25.76,
       "endTime": 28.52,
       "german": "Es wird eine sehr interessante Ausstellung geben",
-      "chinese": "将会有一个非常有趣的展览"
+      "chinese": "现场会有一个非常有意思的展览，",
+      "liaisons": [
+        {
+          "phrase": "wird eine",
+          "spoken": "wir-dei-ne [vɪʁt‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "助动词 wird 尾音清化为 t 后与 eine 首元音自然连读。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +149,21 @@
       "startTime": 28.56,
       "endTime": 31.4,
       "german": "und ein neues Theaterstück wird aufgeführt.",
-      "chinese": "并上演一出新戏。"
+      "chinese": "还会上演一部新话剧。",
+      "liaisons": [
+        {
+          "phrase": "und ein",
+          "spoken": "un-dein [ʊnt‿ˈaɪ̯n]",
+          "type": "linking",
+          "note": "连词 und 尾音与不定冠词 ein 首元音连读，减弱喉塞音。"
+        },
+        {
+          "phrase": "wird aufgeführt",
+          "spoken": "wir-tauf-ge-führt [vɪʁt‿ˈaʊ̯fɡəˌfyːɐ̯t]",
+          "type": "linking",
+          "note": "wird 尾音 t 与可分动词前缀 auf- 首元音连读，紧凑自然。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +171,21 @@
       "startTime": 31.44,
       "endTime": 34.68,
       "german": "Danach gibt es noch einen tollen Film im Kino.",
-      "chinese": "之后电影院里有一部很棒的电影。"
+      "chinese": "之后电影院还会放一部很棒的电影。",
+      "liaisons": [
+        {
+          "phrase": "gibt es",
+          "spoken": "gip-tes / gibt’s [ɡɪpts]",
+          "type": "contraction",
+          "note": "口语中 gibt es 常快速连读甚至缩略为 gibt’s，极其高频。"
+        },
+        {
+          "phrase": "noch einen",
+          "spoken": "no-chei-nen [nɔx‿ˈaɪ̯nən]",
+          "type": "linking",
+          "note": "noch 尾擦音与 einen 首元音顺滑连读，带过喉塞音。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +193,7 @@
       "startTime": 35.4,
       "endTime": 37.72,
       "german": "– Das klingt interessant.",
-      "chinese": "– 听起来很有趣。"
+      "chinese": "– 听起来挺有意思的。"
     },
     {
       "id": "c13",
@@ -107,7 +201,15 @@
       "startTime": 38.4,
       "endTime": 41.4,
       "german": "– Ja, das ist auch sehr interessant, weil",
-      "chinese": "– 是的，这也很有趣，因为"
+      "chinese": "– 是的，这确实非常有意思，因为",
+      "liaisons": [
+        {
+          "phrase": "das ist auch",
+          "spoken": "da-sis-tauch [das‿ɪst‿aʊ̯x]",
+          "type": "linking",
+          "note": "三词连读：das 的 s 接 ist，ist 的 t 接 auch，喉塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +217,21 @@
       "startTime": 41.44,
       "endTime": 47.08,
       "german": "die Ausstellungen das aktuelle Thema Flucht und Heimat haben.",
-      "chinese": "展览的当前主题是逃离和家园。"
+      "chinese": "这些展览探讨的是当下热门的“流亡与家园”主题。",
+      "liaisons": [
+        {
+          "phrase": "Flucht und",
+          "spoken": "Fluch-tund [flʊxt‿ʊnt]",
+          "type": "linking",
+          "note": "Flucht 尾音 t 与连词 und 首元音连读，减弱停顿。"
+        },
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "句末 haben 词尾 -en 常同化为双唇鼻音成音节 m̩ 或 ham。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +239,15 @@
       "startTime": 47.2,
       "endTime": 48.88,
       "german": "Und ich dachte,",
-      "chinese": "我想"
+      "chinese": "所以我就想，",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "Un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "连词 und 尾音 d/t 与代词 ich 首元音连读，减弱喉塞音。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +255,7 @@
       "startTime": 48.92,
       "endTime": 53.8,
       "german": "es wäre vielleicht schön, wenn Selma mich begleitet.",
-      "chinese": "如果塞尔玛陪着我也许会很好。"
+      "chinese": "要是塞尔玛能陪我一起去，那应该挺好的。"
     },
     {
       "id": "c17",
@@ -139,7 +263,7 @@
       "startTime": 55.48,
       "endTime": 60.64,
       "german": "– Selma hat dafür leider keine Zeit.",
-      "chinese": "– 不幸的是，塞尔玛没有时间。"
+      "chinese": "– 很遗憾，塞尔玛没空去。"
     },
     {
       "id": "c18",
@@ -147,7 +271,15 @@
       "startTime": 60.72,
       "endTime": 64.76,
       "german": "– Ibrahim, du solltest Selma gehen lassen.",
-      "chinese": "– 易卜拉欣，你应该放塞尔玛。"
+      "chinese": "– 易卜拉欣，你应该让塞尔玛去一趟。",
+      "liaisons": [
+        {
+          "phrase": "gehen lassen",
+          "spoken": "gehn las-sn̩ [ɡeːn ˈlasn̩]",
+          "type": "assimilation",
+          "note": "口语中 gehen 常缩读为单音节 gehn，lassen 尾音同化为 n̩。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +287,15 @@
       "startTime": 71.56,
       "endTime": 74.4,
       "german": "– Also, mich würde interessieren, wobei ich dir helfen soll,",
-      "chinese": "– 嗯，我有兴趣知道我应该帮助你什么，"
+      "chinese": "– 那我倒是挺想知道，你要我帮什么忙，",
+      "liaisons": [
+        {
+          "phrase": "wobei ich",
+          "spoken": "wo-bei‿ich [voˈbaɪ̯‿ɪç]",
+          "type": "linking",
+          "note": "wobei 双元音结尾自然滑向 ich，减弱两词间的停顿感。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +303,21 @@
       "startTime": 74.44,
       "endTime": 76.72,
       "german": "weil ich deine Eltern gerade eiskalt anlügen musste.",
-      "chinese": "因为我不得不冷血地对你的父母撒谎。"
+      "chinese": "害得我刚才不得不面不改色地对你爸妈撒谎。",
+      "liaisons": [
+        {
+          "phrase": "weil ich",
+          "spoken": "wei-lich [vaɪ̯l‿ɪç]",
+          "type": "linking",
+          "note": "连词 weil 尾边音 l 与主语 ich 首元音极流畅地连读。"
+        },
+        {
+          "phrase": "gerade",
+          "spoken": "gra-de [ˈɡʁaːdə]",
+          "type": "elision",
+          "note": "日常口语中 gerade 首音节弱元音 e 常脱落，读作 grade。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +325,15 @@
       "startTime": 76.76,
       "endTime": 78.64,
       "german": "– Es tut mir leid, es war eine Notlüge!",
-      "chinese": "– 对不起，这是一个善意的谎言！"
+      "chinese": "– 实在对不起，那真是不得已编的谎话！",
+      "liaisons": [
+        {
+          "phrase": "war eine",
+          "spoken": "wa-rei-ne [vaːɐ̯‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "war 尾音与不定冠词 eine 首元音连读，语流衔接顺畅。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +341,7 @@
       "startTime": 78.68,
       "endTime": 79.72,
       "german": "Ich muss zu Nico!",
-      "chinese": "我得去尼科！"
+      "chinese": "我得去找尼科！"
     },
     {
       "id": "c23",
@@ -187,7 +349,21 @@
       "startTime": 79.76,
       "endTime": 81.6,
       "german": "Weißt du, wo er ist?",
-      "chinese": "你知道他在哪里吗？"
+      "chinese": "你知道他在哪儿吗？",
+      "liaisons": [
+        {
+          "phrase": "Weißt du",
+          "spoken": "weiß-te / weiß-tu [ˈvaɪ̯stə]",
+          "type": "contraction",
+          "note": "口语中 weißt 与 du 常融合为 weißte，t/d 合并为一音。"
+        },
+        {
+          "phrase": "er ist",
+          "spoken": "e-rist [eːɐ̯‿ˈɪst]",
+          "type": "linking",
+          "note": "代词 er 尾音与动词 ist 首元音连读，减弱喉塞音。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +371,15 @@
       "startTime": 81.64,
       "endTime": 84.2,
       "german": "– Ja komm! Wir müssen uns beeilen!",
-      "chinese": "– 是的，来吧！我们得快点！"
+      "chinese": "– 好，快走！我们得赶紧了！",
+      "liaisons": [
+        {
+          "phrase": "müssen uns",
+          "spoken": "müs-sn̩‿uns [ˈmʏsn̩‿ʊns]",
+          "type": "linking",
+          "note": "müssen 词尾同化为鼻音成音节 n̩ 后直接与 uns 首元音连读。"
+        }
+      ]
     }
   ]
 }

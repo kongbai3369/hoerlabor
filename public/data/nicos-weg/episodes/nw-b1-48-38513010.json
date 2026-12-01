@@ -11,7 +11,21 @@
       "startTime": 9.28,
       "endTime": 14.2,
       "german": "– Guten Tag! Fromme mein Name. Sind Sie die Veranstalterin des Flohmarkts?",
-      "chinese": "– 您好！虔诚我的名字。您是跳蚤市场的组织者吗？"
+      "chinese": "– 您好！我姓弗罗默。请问您是这个跳蚤市场的组织者吗？",
+      "liaisons": [
+        {
+          "phrase": "Guten Tag",
+          "spoken": "gu-tn̩ Tag [ˈɡuːtn̩ taːk]",
+          "type": "assimilation",
+          "note": "guten 词尾 -en 弱读为成音节 n̩，紧接着与 Tag 衔接，听感连贯。"
+        },
+        {
+          "phrase": "Sind Sie",
+          "spoken": "sin Sie [zɪn ziː]",
+          "type": "assimilation",
+          "note": "sind 词尾清化的 d [t] 在 Sie 前常弱化或与 s 融合，读得轻巧顺畅。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,15 @@
       "startTime": 14.28,
       "endTime": 15.36,
       "german": "– Ja, die bin ich.",
-      "chinese": "- 我是。"
+      "chinese": "– 是的，我就是。",
+      "liaisons": [
+        {
+          "phrase": "bin ich",
+          "spoken": "bi-nich [ˈbɪn‿ɪç]",
+          "type": "linking",
+          "note": "bin 尾音 n 与 ich 首元音跨词连读，整体像一个双音节词收尾。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,21 @@
       "startTime": 15.44,
       "endTime": 19.12,
       "german": "– Ich bin vom Lokalteil des Tageblatts. Darf ich Ihnen ’n paar Fragen stellen?",
-      "chinese": "– 我来自 Tageblatt 当地部分。我可以问你几个问题吗？"
+      "chinese": "– 我是《日报》（Tageblatt）地方版的记者。请问可以问您几个问题吗？",
+      "liaisons": [
+        {
+          "phrase": "Darf ich Ihnen",
+          "spoken": "dar-fi-chIh-nen [daʁf‿ɪç‿ˈiːnən]",
+          "type": "linking",
+          "note": "darf、ich、Ihnen 三词连续跨词连读，r-f 滑入 ich 后再顺势连上 Ihnen。"
+        },
+        {
+          "phrase": "’n paar",
+          "spoken": "n paar [n̩ paːɐ̯]",
+          "type": "contraction",
+          "note": "ein 缩略为 ’n，在口语中依附在后面的 paar 上，读作极轻的鼻音 n。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +71,7 @@
       "startTime": 19.16,
       "endTime": 20.76,
       "german": "– Klar, gerne.",
-      "chinese": "– 当然，很高兴。"
+      "chinese": "– 当然可以，请讲。"
     },
     {
       "id": "c5",
@@ -43,7 +79,21 @@
       "startTime": 20.8,
       "endTime": 23.32,
       "german": "– Wie sind Sie auf die Idee für den Flohmarkt gekommen?",
-      "chinese": "– 你是怎么想到跳蚤市场的？"
+      "chinese": "– 您是怎么想到要办这个跳蚤市场的？",
+      "liaisons": [
+        {
+          "phrase": "Sie auf",
+          "spoken": "Sie‿auf [ziː‿aʊf]",
+          "type": "linking",
+          "note": "Sie 与 auf 元音间弱化喉塞音，顺滑过渡不硬顿。"
+        },
+        {
+          "phrase": "für den",
+          "spoken": "für dn̩ [fyːɐ̯ dn̩]",
+          "type": "assimilation",
+          "note": "den 在快语速中常弱读为成音节 dn̩，贴在介词 für 之后带出。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +101,15 @@
       "startTime": 23.36,
       "endTime": 28.36,
       "german": "– Ganz einfach: Man kann nicht immer alles neu kaufen. Hier wird recycelt.",
-      "chinese": "– 很简单：你不可能总是买新的。回收工作在这里进行。"
+      "chinese": "– 很简单：人不可能什么东西都买新的。在这里就能实现循环利用。",
+      "liaisons": [
+        {
+          "phrase": "nicht immer",
+          "spoken": "nich-tim-mer [nɪçt‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与 immer 词首元音连读，弱化喉塞音使句流紧凑。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +117,15 @@
       "startTime": 28.4,
       "endTime": 33.32,
       "german": "Gebrauchte Gegenstände werden hier nicht weggeworfen, sie wechseln den Besitzer.",
-      "chinese": "用过的物品在这里不会被扔掉，而是转手。"
+      "chinese": "用过的物品在这里不会被扔掉，而是会转到新主人手里。",
+      "liaisons": [
+        {
+          "phrase": "nicht weggeworfen",
+          "spoken": "nich weggeworfen",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在辅音 w 前常弱读省略，轻快过渡到后面的复合动词。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +133,21 @@
       "startTime": 33.44,
       "endTime": 37.4,
       "german": "– Das Besondere hier ist ja, dass alles umsonst ist. Warum?",
-      "chinese": "– 这里的特别之处在于一切都是免费的。为什么？"
+      "chinese": "– 这里最特别的一点是，所有东西都是免费的。这是为什么呢？",
+      "liaisons": [
+        {
+          "phrase": "ist ja",
+          "spoken": "is ja [ɪs jaː]",
+          "type": "elision",
+          "note": "ist 在口语中常吞掉词尾 -t，轻读为 is 后顺滑带出语气词 ja。"
+        },
+        {
+          "phrase": "umsonst ist",
+          "spoken": "um-sons-tist [ʊmˈzɔnst‿ɪst]",
+          "type": "linking",
+          "note": "umsonst 尾音 t 与句末 ist 首元音连读，收尾自然。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +155,21 @@
       "startTime": 37.52,
       "endTime": 41.56,
       "german": "– Wenn Sie etwas wegwerfen, bekommen Sie doch auch kein Geld dafür, oder?",
-      "chinese": "– 如果你扔掉东西，你就得不到任何钱，对吧？"
+      "chinese": "– 您要是把东西扔了，同样也拿不到一分钱，对吧？",
+      "liaisons": [
+        {
+          "phrase": "Sie etwas",
+          "spoken": "Sie‿etwas [ziː‿ˈɛtvas]",
+          "type": "linking",
+          "note": "Sie 尾元音与 etwas 首元音之间喉塞音减弱，直接滑音衔接。"
+        },
+        {
+          "phrase": "doch auch",
+          "spoken": "do-chauch [dɔx‿ˈaʊx]",
+          "type": "linking",
+          "note": "doch 尾音擦音 ch 与 auch 词首元音相连，语气连贯紧凑。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +177,15 @@
       "startTime": 42.28,
       "endTime": 44.32,
       "german": "– Das hier ist doch toll!",
-      "chinese": "– 这太棒了！"
+      "chinese": "– 这个可真好看！",
+      "liaisons": [
+        {
+          "phrase": "ist doch",
+          "spoken": "is doch [ɪs dɔx]",
+          "type": "elision",
+          "note": "口语中 ist 尾音 -t 紧邻 d 时常合并省略，只保留 is 顺接 doch。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +193,15 @@
       "startTime": 44.4,
       "endTime": 46.24,
       "german": "– Das hier find ich schöner.",
-      "chinese": "– 我觉得这样更好。"
+      "chinese": "– 我觉得这个更好看。",
+      "liaisons": [
+        {
+          "phrase": "find ich",
+          "spoken": "fin-dich [ˈfɪnt‿ɪç]",
+          "type": "linking",
+          "note": "finde 省略词尾 -e 为 find，尾音清化为 [t] 并与 ich 连读，极常见。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -107,7 +217,15 @@
       "startTime": 51.76,
       "endTime": 54.4,
       "german": "– Entschuldigung, was wollten Sie noch wissen?",
-      "chinese": "– 打扰一下，您还想知道什么？"
+      "chinese": "– 不好意思，您刚才还想问什么来着？",
+      "liaisons": [
+        {
+          "phrase": "wollten Sie",
+          "spoken": "woll-tn̩ Sie [ˈvɔltn̩ ziː]",
+          "type": "assimilation",
+          "note": "wollten 词尾 -en 弱化为成音节 n̩，与后面的 Sie 衔接紧实流畅。"
+        }
+      ]
     }
   ]
 }

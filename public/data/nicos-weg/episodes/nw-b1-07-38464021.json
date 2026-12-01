@@ -11,7 +11,21 @@
       "startTime": 11.0,
       "endTime": 14.2,
       "german": "– Hallo! Vielen Dank fürs Kommen!",
-      "chinese": "- 你好！谢谢您的光临！"
+      "chinese": "– 你们好！非常感谢二位的到来！",
+      "liaisons": [
+        {
+          "phrase": "Vielen Dank",
+          "spoken": "vie-ln̩ Dank [ˈfiːln̩ daŋk]",
+          "type": "assimilation",
+          "note": "vielen 词尾 -en 弱化为成音节鼻音 n，紧接着带出 Dank，口语连贯有力。"
+        },
+        {
+          "phrase": "fürs",
+          "spoken": "fürs [fyːɐ̯s]",
+          "type": "contraction",
+          "note": "介词 für 与定冠词 das 缩略合为一词，口语中轻读过渡到名词 Kommen。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,7 @@
       "startTime": 14.24,
       "endTime": 15.52,
       "german": "– Sehr gerne.",
-      "chinese": "- 非常高兴。"
+      "chinese": "– 非常乐意。"
     },
     {
       "id": "c3",
@@ -27,7 +41,21 @@
       "startTime": 17.28,
       "endTime": 19.32,
       "german": "Ist alles in Ordnung?",
-      "chinese": "一切都好吗？"
+      "chinese": "一切还好吗？",
+      "liaisons": [
+        {
+          "phrase": "Ist alles",
+          "spoken": "Is-tal-les [ɪst‿ˈaləs]",
+          "type": "linking",
+          "note": "句首 Ist 词尾 t 与 alles 词首元音跨词连读，听感类似“Is-talles”。"
+        },
+        {
+          "phrase": "in Ordnung",
+          "spoken": "i-nOrd-nung [ɪn‿ˈɔʁdnʊŋ]",
+          "type": "linking",
+          "note": "介词 in 与 Ordnung 首元音连读，弱化喉塞音，形成 i-nOrdnung 的连音感。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +63,15 @@
       "startTime": 19.36,
       "endTime": 22.0,
       "german": "– Ach ja, ich musste bloß rennen, um nicht zu spät zu kommen.",
-      "chinese": "– 哦，是的，我必须跑，以免迟到。"
+      "chinese": "– 嗯，没事，我刚才只是为了不迟到一路跑过来的。",
+      "liaisons": [
+        {
+          "phrase": "kommen",
+          "spoken": "kom-mn̩ [ˈkɔmən / kɔmː]",
+          "type": "assimilation",
+          "note": "词尾 -en 的 e 脱落，双唇鼻音 m 直接拉长合并收尾，日常口语极其常见。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +79,15 @@
       "startTime": 25.84,
       "endTime": 28.72,
       "german": "Ja. Wir beginnen mit dem Unterricht.",
-      "chinese": "是的。我们开始上课。"
+      "chinese": "好了，我们开始上课吧。",
+      "liaisons": [
+        {
+          "phrase": "mit dem",
+          "spoken": "mit-dem / mi-tm̩ [mɪt‿deːm]",
+          "type": "assimilation",
+          "note": "介词 mit 的 t 与 dem 的 d 相邻合并同化，只做一次舌尖爆破，dem 可轻读。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +95,15 @@
       "startTime": 28.96,
       "endTime": 31.36,
       "german": "Wir haben heute zwei Gäste hier,",
-      "chinese": "今天我们有两位客人，"
+      "chinese": "今天我们请来了两位嘉宾，",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化脱落 e，b 同化鼻音 n 为 m，常听感类似单音节 ham。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +111,21 @@
       "startTime": 31.4,
       "endTime": 35.08,
       "german": "die mit uns über das Thema Flucht sprechen werden:",
-      "chinese": "谁来和我们谈谈逃跑的话题："
+      "chinese": "她们将和我们聊聊“逃难”这个话题：",
+      "liaisons": [
+        {
+          "phrase": "mit uns",
+          "spoken": "mi-tuns [mɪt‿ʊns]",
+          "type": "linking",
+          "note": "介词 mit 词尾清辅音 t 与 uns 词首元音连读，喉塞音弱化，听感像“mi-tuns”。"
+        },
+        {
+          "phrase": "uns über",
+          "spoken": "un-sü-ber [ʊns‿ˈyːbɐ]",
+          "type": "linking",
+          "note": "代词 uns 词尾 s 与 über 词首元音 ü 跨词连读，气息连续滑向下一词。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +133,7 @@
       "startTime": 35.52,
       "endTime": 39.68,
       "german": "Inge Kohlhaas und Selma Al-Pascha.",
-      "chinese": "英格·科尔哈斯和塞尔玛·阿尔帕夏。"
+      "chinese": "英格·科尔哈斯和塞尔玛·阿尔-帕夏。"
     },
     {
       "id": "c9",
@@ -75,7 +141,21 @@
       "startTime": 41.72,
       "endTime": 45.52,
       "german": "Du, wenn man zu spät kommt, dann sollte man sich wenigstens entschuldigen.",
-      "chinese": "你，如果你迟到了，你至少应该道歉。"
+      "chinese": "喂，要是迟到了，至少应该道个歉吧。",
+      "liaisons": [
+        {
+          "phrase": "wenn man",
+          "spoken": "wen-man [ˈvɛn‿man]",
+          "type": "assimilation",
+          "note": "wenn 尾音 n 与 man 词首 m 相邻，舌尖与双唇平滑过渡，弱读人称 man。"
+        },
+        {
+          "phrase": "wenigstens",
+          "spoken": "we-nich-stns [ˈveːnɪçstəns]",
+          "type": "elision",
+          "note": "多音节副词中非重读音节 -en- 常被压缩弱读，只保留清晰的辅音簇过渡。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +163,15 @@
       "startTime": 45.6,
       "endTime": 47.92,
       "german": "Schließlich waren alle anderen hier pünktlich da, ja?",
-      "chinese": "毕竟，这里的其他人都准时到达，对吧？"
+      "chinese": "毕竟这儿其他人都准时到了，对吧？",
+      "liaisons": [
+        {
+          "phrase": "waren alle",
+          "spoken": "wa-rn̩-al-le [ˈvaːʁən‿ˈalə]",
+          "type": "linking",
+          "note": "waren 词尾缩减后与 alle 词首元音连读，弱化停顿，句中节奏更加紧凑。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +179,15 @@
       "startTime": 47.96,
       "endTime": 48.84,
       "german": "– ’tschuldigung!",
-      "chinese": "- 对不起！"
+      "chinese": "– 抱歉！",
+      "liaisons": [
+        {
+          "phrase": "’tschuldigung",
+          "spoken": "tschul-di-gung [ˈt͡ʃʊldɪɡʊŋ]",
+          "type": "elision",
+          "note": "口语中常吞掉词首非重读的 Ent-，直接从 tsch 起音，道歉更显随性自然。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +195,7 @@
       "startTime": 50.64,
       "endTime": 51.32,
       "german": "– Also,",
-      "chinese": "- 所以，"
+      "chinese": "– 那么，"
     },
     {
       "id": "c13",
@@ -107,7 +203,21 @@
       "startTime": 51.36,
       "endTime": 54.84,
       "german": "beide Familien mussten aus ihrer Heimat fliehen ...",
-      "chinese": "两个家庭都不得不逃离家园......"
+      "chinese": "两个家庭当年都不得不逃离自己的家乡……",
+      "liaisons": [
+        {
+          "phrase": "aus ihrer",
+          "spoken": "au-sih-rer [aʊ̯s‿ˈiːʁɐ]",
+          "type": "linking",
+          "note": "介词 aus 词尾清辅音 s 与 ihrer 首元音连读，减弱喉塞音，语流更连贯。"
+        },
+        {
+          "phrase": "fliehen",
+          "spoken": "fliehn [ˈfliːən / fliːn]",
+          "type": "elision",
+          "note": "双音节动词中不发音的 h 两侧元音融合，口语常缩读为单音节 fliehn。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +225,15 @@
       "startTime": 56.6,
       "endTime": 57.64,
       "german": "Du auch!",
-      "chinese": "你也是！"
+      "chinese": "还有你也是！",
+      "liaisons": [
+        {
+          "phrase": "Du auch",
+          "spoken": "Du-auch [duː‿aʊ̯x]",
+          "type": "linking",
+          "note": "两个元音相连时喉塞音常弱化，口语中由 u 直接滑向复合元音 au，避免硬顿。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +241,21 @@
       "startTime": 57.68,
       "endTime": 60.28,
       "german": "Wenn ich zu spät komme, dann entschuldige ich mich.",
-      "chinese": "如果我迟到了，我深表歉意。"
+      "chinese": "要是我迟到了，我就会道歉。",
+      "liaisons": [
+        {
+          "phrase": "Wenn ich",
+          "spoken": "Wen-nich [vɛn‿ɪç]",
+          "type": "linking",
+          "note": "连词 Wenn 词尾 n 与代词 ich 词首元音跨词连读，听感接近“wen-nich”。"
+        },
+        {
+          "phrase": "entschuldige ich",
+          "spoken": "ent-schul-di-gich [ɛntˈʃʊldɪɡ‿ɪç]",
+          "type": "elision",
+          "note": "动词词尾弱读 e 脱落并与后词 ich 连读，听感接近“entschuldig-ich”。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +263,21 @@
       "startTime": 61.68,
       "endTime": 62.92,
       "german": "Findest du es in Ordnung,",
-      "chinese": "你觉得还可以吗"
+      "chinese": "你觉得这样合适吗，",
+      "liaisons": [
+        {
+          "phrase": "Findest du",
+          "spoken": "fin-des-tu / fin-des-te [ˈfɪndəstʊ]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与主语 du 融合缩读，d 被吸收，问句口语中常弱读成 findeste。"
+        },
+        {
+          "phrase": "es in",
+          "spoken": "e-sin [ɛs‿ɪn]",
+          "type": "linking",
+          "note": "代词 es 尾音 s 与介词 in 词首元音跨词连读，直接滑入，听感像“e-sin”。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +285,21 @@
       "startTime": 63.0,
       "endTime": 66.0,
       "german": "dass ich den Unterricht jedes Mal wieder unterbrechen muss?",
-      "chinese": "我每次都必须中断课程？"
+      "chinese": "害得我每次都不得不打断上课？",
+      "liaisons": [
+        {
+          "phrase": "dass ich",
+          "spoken": "das-sich [das‿ɪç]",
+          "type": "linking",
+          "note": "连词 dass 词尾 s 与代词 ich 首元音连读，弱化喉塞音，听感接近“das-sich”。"
+        },
+        {
+          "phrase": "den Unterricht",
+          "spoken": "de-nUn-ter-richt [deːn‿ˈʊntɐʁɪçt]",
+          "type": "linking",
+          "note": "定冠词 den 尾音 n 与名词词首元音连读，减弱硬起音，过渡更流畅。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +307,15 @@
       "startTime": 66.08,
       "endTime": 67.16,
       "german": "Das stört alle.",
-      "chinese": "这让每个人都很烦恼。"
+      "chinese": "这会打扰到大家。",
+      "liaisons": [
+        {
+          "phrase": "stört alle",
+          "spoken": "stör-tal-le [ʃtøːɐ̯t‿ˈalə]",
+          "type": "linking",
+          "note": "动词 stört 尾音 t 与 alle 首元音连读，形成清晰的“stör-talle”连音。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +323,7 @@
       "startTime": 67.2,
       "endTime": 68.48,
       "german": "– Entschuldigung.",
-      "chinese": "- 打扰一下。"
+      "chinese": "– 对不起。"
     },
     {
       "id": "c20",
@@ -163,7 +331,15 @@
       "startTime": 70.16,
       "endTime": 71.92,
       "german": "– Also mir reicht’s langsam, ja?",
-      "chinese": "– 好吧，我已经受够了，好吗？"
+      "chinese": "– 我真是快受不了了，好吗？",
+      "liaisons": [
+        {
+          "phrase": "reicht’s",
+          "spoken": "reichts [ʁaɪ̯çt͡s]",
+          "type": "contraction",
+          "note": "动词 reicht 与代词 es 缩略合并为单音节 reicht’s，末尾发清晰的 ts 音。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +347,15 @@
       "startTime": 71.96,
       "endTime": 75.12,
       "german": "Diese ständige Unpünktlichkeit ist absolut inakzeptabel",
-      "chinese": "这种持续不准时的情况是绝对不能接受的"
+      "chinese": "这种老是不守时的行为绝对不能容忍，",
+      "liaisons": [
+        {
+          "phrase": "ist absolut",
+          "spoken": "is-tab-so-lut [ɪst‿apzoˈluːt]",
+          "type": "linking",
+          "note": "系动词 ist 尾音 t 与 absolut 首元音连读，减弱喉塞音，保持批判语气连贯。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +363,21 @@
       "startTime": 75.16,
       "endTime": 76.72,
       "german": "und überhaupt kein Grund zum Grinsen.",
-      "chinese": "根本没有理由笑。"
+      "chinese": "而且这完全不是什么值得笑的事。",
+      "liaisons": [
+        {
+          "phrase": "und überhaupt",
+          "spoken": "un-tü-ber-haupt [ʊnt‿yːbɐˈhaʊ̯pt]",
+          "type": "linking",
+          "note": "连词 und 词尾清化辅音 t 与 überhaupt 首元音 ü 连读，减少中间停顿。"
+        },
+        {
+          "phrase": "zum",
+          "spoken": "zum [t͡sʊm]",
+          "type": "contraction",
+          "note": "介词 zu 与定冠词 dem 融合缩略为单音节 zum，在口语中轻读带过。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -195,7 +393,21 @@
       "startTime": 81.44,
       "endTime": 83.84,
       "german": "Können wir jetzt weitermachen?",
-      "chinese": "我们现在可以继续了吗？"
+      "chinese": "我们现在可以继续了吗？",
+      "liaisons": [
+        {
+          "phrase": "Können",
+          "spoken": "kön-n̩ [ˈkœnən / kœnː]",
+          "type": "assimilation",
+          "note": "疑问句开头快读时词尾 -en 弱化吞并，两个 n 融合延长为一拍鼻音。"
+        },
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛt͡s]",
+          "type": "elision",
+          "note": "口语中 jetzt 尾音 t 常被吞音省略，只发 tz，方便与后面的 w 连贯衔接。"
+        }
+      ]
     }
   ]
 }

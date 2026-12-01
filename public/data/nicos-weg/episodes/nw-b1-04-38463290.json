@@ -11,7 +11,7 @@
       "startTime": 26.72,
       "endTime": 27.8,
       "german": "– Hey!",
-      "chinese": "-嘿！"
+      "chinese": "– 嗨！"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 28.2,
       "endTime": 30.88,
       "german": "– Nico! Was machst du hier?",
-      "chinese": "– 尼科！你在这里做什么？"
+      "chinese": "– 尼科！你怎么来这儿了？",
+      "liaisons": [
+        {
+          "phrase": "machst du",
+          "spoken": "machs-tu / machs-te [ˈmaxstə]",
+          "type": "contraction",
+          "note": "动词词尾 st 与 du 融合，仅发一次 t 音。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,21 @@
       "startTime": 30.92,
       "endTime": 33.28,
       "german": "– Ich bin hier, weil ich dich sehen will.",
-      "chinese": "– 我来这里是因为我想见你。"
+      "chinese": "– 我来这儿是因为想见你。",
+      "liaisons": [
+        {
+          "phrase": "weil ich",
+          "spoken": "wei-lich [vaɪ̯l‿ɪç]",
+          "type": "linking",
+          "note": "连词 weil 尾音 l 与 ich 首元音连读，避免喉塞停顿。"
+        },
+        {
+          "phrase": "sehen will",
+          "spoken": "sehn will [zeːn vɪl]",
+          "type": "elision",
+          "note": "sehen 口语常缩读为单音节 sehn，语速更自然。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +57,15 @@
       "startTime": 33.84,
       "endTime": 36.24,
       "german": "– Wie war dein Termin bei der Agentur für Arbeit?",
-      "chinese": "– 您在职业介绍所的预约怎么样？"
+      "chinese": "– 你在职业介绍所的预约谈得怎么样？",
+      "liaisons": [
+        {
+          "phrase": "für Arbeit",
+          "spoken": "fü-rAr-beit [fyːɐ̯‿ˈaʁbaɪ̯t]",
+          "type": "linking",
+          "note": "介词 für 尾音与 Arbeit 首元音连读。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +73,15 @@
       "startTime": 36.28,
       "endTime": 39.44,
       "german": "– Sehr gut. Ich werde eine Ausbildung zum –",
-      "chinese": "- 非常好。我将接受培训——"
+      "chinese": "– 非常顺利。我要参加一个——",
+      "liaisons": [
+        {
+          "phrase": "werde eine",
+          "spoken": "werd ei-ne [veːɐ̯t‿ˈaɪ̯nə]",
+          "type": "elision",
+          "note": "werde 词尾非重读 -e 轻化，顺滑接 eine。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +89,15 @@
       "startTime": 41.4,
       "endTime": 44.88,
       "german": "wie ist das Wort? – Zweiradmechatroniker machen.",
-      "chinese": "这个词是什么？ – 成为一名两轮车机电工程师。"
+      "chinese": "那个词怎么说来着？——两轮车机电技师的职业培训。",
+      "liaisons": [
+        {
+          "phrase": "wie ist",
+          "spoken": "wie-ist [viː‿ɪst]",
+          "type": "linking",
+          "note": "疑问词 wie 与 ist 滑音连读，ist 尾音 t 在 d 前常弱化。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +105,15 @@
       "startTime": 44.92,
       "endTime": 47.52,
       "german": "Ich werde eine Ausbildung zum Zweiradmechatroniker machen.",
-      "chinese": "我将接受培训成为一名两轮车机电工程师。"
+      "chinese": "我要参加两轮车机电技师的职业培训。",
+      "liaisons": [
+        {
+          "phrase": "werde eine",
+          "spoken": "werd ei-ne [veːɐ̯t‿ˈaɪ̯nə]",
+          "type": "elision",
+          "note": "词尾非重读 -e 弱读，直接连向 eine。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +121,15 @@
       "startTime": 47.56,
       "endTime": 48.24,
       "german": "– Was ist das?",
-      "chinese": "- 那是什么？"
+      "chinese": "– 那是什么职业？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "Wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "was 尾音 s 与 ist 首元音连读，ist 尾音 t 在 d 前轻化。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +137,21 @@
       "startTime": 48.28,
       "endTime": 52.52,
       "german": "– Ich arbeite in einer Werkstatt und muss da Fahrräder und Motorräder reparieren.",
-      "chinese": "– 我在车间工作，必须修理自行车和摩托车。"
+      "chinese": "– 就是在修车行里上班，负责修理自行车和摩托车。",
+      "liaisons": [
+        {
+          "phrase": "arbeite in einer",
+          "spoken": "ar-bei-te-i-nei-ner [ˈaʁbaɪ̯tə‿ɪn‿ˈaɪ̯nɐ]",
+          "type": "linking",
+          "note": "动词与介词、不定冠词连续滑音过渡，弱化喉塞。"
+        },
+        {
+          "phrase": "und muss",
+          "spoken": "un muss [ʊn mʊs]",
+          "type": "elision",
+          "note": "辅音前 und 尾音 d/t 常脱落。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +159,7 @@
       "startTime": 52.56,
       "endTime": 54.68,
       "german": "– Also alles mit zwei Rädern?",
-      "chinese": "– 那么所有东西都有两个轮子吗？"
+      "chinese": "– 也就是说，只要是两个轮子的车都修？"
     },
     {
       "id": "c11",
@@ -91,7 +167,7 @@
       "startTime": 54.72,
       "endTime": 56.72,
       "german": "– Ja. Die Ausbildung dauert drei Jahre.",
-      "chinese": "- 是的。培训为期三年。"
+      "chinese": "– 对，这个职业培训一共三年。"
     },
     {
       "id": "c12",
@@ -99,7 +175,7 @@
       "startTime": 56.8,
       "endTime": 57.96,
       "german": "– Das klingt super.",
-      "chinese": "– 听起来不错。"
+      "chinese": "– 听起来真棒。"
     },
     {
       "id": "c13",
@@ -107,7 +183,15 @@
       "startTime": 58.0,
       "endTime": 61.96,
       "german": "– Ja. Find ich auch, denn ich muss endlich Geld verdienen.",
-      "chinese": "- 是的。我也是这么想的，因为我终于要赚钱了。"
+      "chinese": "– 是啊，我也这么觉得，因为我总算能开始赚钱了。",
+      "liaisons": [
+        {
+          "phrase": "Find ich auch",
+          "spoken": "Fin-di-chauch [fɪnt‿ɪç‿aʊ̯x]",
+          "type": "linking",
+          "note": "脚本已省去 find 的词尾 -e，三词连续跨词连音。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +199,7 @@
       "startTime": 63.08,
       "endTime": 64.72,
       "german": "– Geht das?",
-      "chinese": "- 这可能吗？"
+      "chinese": "– 这能行吗？"
     },
     {
       "id": "c15",
@@ -123,7 +207,15 @@
       "startTime": 64.84,
       "endTime": 66.8,
       "german": "– Zuerst muss ich eine Sprachprüfung bestehen",
-      "chinese": "– 首先我必须通过语言测试"
+      "chinese": "– 我得先通过一场语言考试，",
+      "liaisons": [
+        {
+          "phrase": "muss ich eine",
+          "spoken": "mus-si-chei-ne [mʊs‿ɪç‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "muss、ich、eine 连续跨词连音，节奏紧凑。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +223,21 @@
       "startTime": 66.84,
       "endTime": 68.8,
       "german": "und dann kann ich die Ausbildung beginnen.",
-      "chinese": "然后我就可以开始训练了。"
+      "chinese": "然后才能开始职业培训。",
+      "liaisons": [
+        {
+          "phrase": "und dann",
+          "spoken": "un dann [ʊn dan]",
+          "type": "assimilation",
+          "note": "und 尾音 d 与 dann 声母 d 合并成单次爆破。"
+        },
+        {
+          "phrase": "kann ich",
+          "spoken": "kan-nich [kan‿ɪç]",
+          "type": "linking",
+          "note": "kann 尾音 n 与 ich 首元音连读。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +245,21 @@
       "startTime": 69.28,
       "endTime": 72.96,
       "german": "– Das schaffst du, Nico. Jetzt sei doch mal optimistisch!",
-      "chinese": "– 你能做到的，尼科。现在要乐观！"
+      "chinese": "– 你一定能行的，尼科。别悲观，乐观一点嘛！",
+      "liaisons": [
+        {
+          "phrase": "schaffst du",
+          "spoken": "schaffs-tu [ˈʃafstu]",
+          "type": "contraction",
+          "note": "动词词尾 st 与 du 融合，只保留一次 t 音。"
+        },
+        {
+          "phrase": "Jetzt sei",
+          "spoken": "Jetz sei [jɛts zaɪ̯]",
+          "type": "elision",
+          "note": "jetzt 词尾 t 在擦音前常吞音弱化。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +267,15 @@
       "startTime": 73.0,
       "endTime": 74.68,
       "german": "So schwer ist die Prüfung auch nicht.",
-      "chinese": "考试也没有那么难。"
+      "chinese": "考试也没有那么难。",
+      "liaisons": [
+        {
+          "phrase": "auch nicht",
+          "spoken": "auch nich [aʊ̯x nɪç]",
+          "type": "elision",
+          "note": "句末否定词 nicht 尾音 t 在日常口语中常轻读脱落。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +283,15 @@
       "startTime": 74.72,
       "endTime": 76.36,
       "german": "Du musst dich gut darauf vorbereiten.",
-      "chinese": "你必须为此做好充分的准备。"
+      "chinese": "你得为此做好充分准备。",
+      "liaisons": [
+        {
+          "phrase": "musst dich",
+          "spoken": "muss-dich [mʊst dɪç]",
+          "type": "assimilation",
+          "note": "词尾 st 与 dich 声母 d 同部位衔接，只发一次爆破。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +299,21 @@
       "startTime": 76.4,
       "endTime": 81.24,
       "german": "– Ja, ich weiß. Und was ist mit dir?",
-      "chinese": "- 是的，我知道。那你呢？"
+      "chinese": "– 嗯，我知道。那你呢？",
+      "liaisons": [
+        {
+          "phrase": "was ist",
+          "spoken": "wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "was 尾音 s 与 ist 首元音连读。"
+        },
+        {
+          "phrase": "mit dir",
+          "spoken": "mi-dia [mɪt diːɐ̯]",
+          "type": "assimilation",
+          "note": "词尾 t 与相近部位的 d 合并爆破，不重复停顿。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +321,15 @@
       "startTime": 81.44,
       "endTime": 84.16,
       "german": "– Ich möchte studieren, aber ich weiß noch nicht so genau, was.",
-      "chinese": "– 我想学习，但我还不知道到底要学什么。"
+      "chinese": "– 我想上大学，但还没想好具体学什么专业。",
+      "liaisons": [
+        {
+          "phrase": "nicht so",
+          "spoken": "nich so [nɪç zoː]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在 s 前常吞音弱读，轻快带过。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +337,15 @@
       "startTime": 84.2,
       "endTime": 86.12,
       "german": "Es gibt so viele Studienfächer!",
-      "chinese": "有很多科目要学习！"
+      "chinese": "大学专业实在是太多了！",
+      "liaisons": [
+        {
+          "phrase": "gibt so",
+          "spoken": "gip so [ɡɪp zoː]",
+          "type": "elision",
+          "note": "词尾 t 在擦音 s 前轻化脱落，直接过渡到 so。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +353,15 @@
       "startTime": 86.32,
       "endTime": 88.96,
       "german": "Aber im Moment brauch ich vor allen Dingen einen Job.",
-      "chinese": "但现在，我最需要的是一份工作。"
+      "chinese": "不过眼下我最需要的是一份工作。",
+      "liaisons": [
+        {
+          "phrase": "brauch ich",
+          "spoken": "brau-chich [ˈbʁaʊ̯x‿ɪç]",
+          "type": "linking",
+          "note": "脚本已省去 brauche 的词尾 -e，ch 与 ich 直接连读。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +369,15 @@
       "startTime": 89.08,
       "endTime": 91.04,
       "german": "– Und suchst du schon?",
-      "chinese": "– 你已经在找了吗？"
+      "chinese": "– 那你已经开始找了吗？",
+      "liaisons": [
+        {
+          "phrase": "suchst du",
+          "spoken": "suchs-tu / suchs-te [ˈzuːxstə]",
+          "type": "contraction",
+          "note": "动词词尾 st 与 du 融合连读，听感为一整音块。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +385,15 @@
       "startTime": 91.12,
       "endTime": 94.24,
       "german": "– Ich kann schlecht einen Job suchen, wenn ich immer zu Hause bleiben muss.",
-      "chinese": "– 如果我总是呆在家里，我就很难找到工作。"
+      "chinese": "– 我老被关在家里，怎么可能找得到工作呢。",
+      "liaisons": [
+        {
+          "phrase": "wenn ich immer",
+          "spoken": "wen-ni-chim-mer [vɛn‿ɪç‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "wenn、ich、immer 三词连续跨词连音，喉塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +401,15 @@
       "startTime": 94.32,
       "endTime": 96.2,
       "german": "– Es geht um deine Zukunft!",
-      "chinese": "– 这关系到你的未来！"
+      "chinese": "– 这可关系到你的未来啊！",
+      "liaisons": [
+        {
+          "phrase": "geht um",
+          "spoken": "geh-tum [ɡeːt‿ʊm]",
+          "type": "linking",
+          "note": "动词词尾 t 与介词 um 首元音连读。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +417,15 @@
       "startTime": 96.28,
       "endTime": 99.2,
       "german": "– Komisch. Das sagen meine Eltern auch immer.",
-      "chinese": "- 有趣的。我的父母也常这么说。"
+      "chinese": "– 说来也巧，我爸妈也老这么说。",
+      "liaisons": [
+        {
+          "phrase": "auch immer",
+          "spoken": "au-chim-mer [aʊ̯x‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "auch 尾音 ch 与 immer 首元音自然连读。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +433,15 @@
       "startTime": 99.84,
       "endTime": 101.92,
       "german": "Ich muss wieder nach oben.",
-      "chinese": "我得回楼上去了。"
+      "chinese": "我得回楼上去了。",
+      "liaisons": [
+        {
+          "phrase": "nach oben",
+          "spoken": "na-cho-bm̩ [naːx‿ˈoːbm̩]",
+          "type": "linking",
+          "note": "nach 尾音 ch 与 oben 首元音连读，oben 尾音双唇同化。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +449,7 @@
       "startTime": 107.84,
       "endTime": 109.76,
       "german": "– Bis bald!",
-      "chinese": "- 再见！"
+      "chinese": "– 回头见！"
     }
   ]
 }

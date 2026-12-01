@@ -27,7 +27,15 @@
       "startTime": 17.84,
       "endTime": 21.44,
       "german": "– Ey, schön, dich zu sehen. Geht’s dir gut?",
-      "chinese": "– 嘿，很高兴见到你。你过得好吗？"
+      "chinese": "– 哎，真高兴见到你。你最近好吗？",
+      "liaisons": [
+        {
+          "phrase": "Geht’s",
+          "spoken": "geht's [ɡeːts]",
+          "type": "contraction",
+          "note": "geht es 缩略为 geht’s，s 直接紧贴词尾 t 发出清擦音，语速轻快。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +43,15 @@
       "startTime": 21.48,
       "endTime": 24.48,
       "german": "– Danke, mir geht’s gut. Ich bin auf dem Weg zu meinem Praktikum.",
-      "chinese": "- 谢谢你，我很好。我正在去实习的路上。"
+      "chinese": "– 谢谢，我挺好的。我现在正在去实习的路上。",
+      "liaisons": [
+        {
+          "phrase": "geht’s",
+          "spoken": "geht's [ɡeːts]",
+          "type": "contraction",
+          "note": "geht es 缩略融合为 geht’s，尾音 [ts] 与后面的 gut 顺滑衔接。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +59,15 @@
       "startTime": 24.52,
       "endTime": 25.12,
       "german": "Und du?",
-      "chinese": "你呢？"
+      "chinese": "你呢？",
+      "liaisons": [
+        {
+          "phrase": "Und du",
+          "spoken": "un-du [ʊn duː]",
+          "type": "elision",
+          "note": "und 词尾 d 在同部位辅音 d 前常脱落弱读，直接连成 un-du。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +75,27 @@
       "startTime": 25.16,
       "endTime": 26.84,
       "german": "– Ja, ich treff mich jetzt mit ’ner Freundin zum Frühstück.",
-      "chinese": "– 是的，我现在要和朋友一起吃早餐。"
+      "chinese": "– 嗯，我现在要和一位朋友去吃早饭。",
+      "liaisons": [
+        {
+          "phrase": "ich treff",
+          "spoken": "ich treff [ɪç tʁɛf]",
+          "type": "elision",
+          "note": "第一人称动词 treffe 词尾 -e 在口语中脱落，节奏更干脆。"
+        },
+        {
+          "phrase": "’ner",
+          "spoken": "ner [nɐ]",
+          "type": "contraction",
+          "note": "einer 缩略为 ’ner，弱读作轻短的 [nɐ]，直接滑向后面的 Freundin。"
+        },
+        {
+          "phrase": "zum",
+          "spoken": "zum [tsʊm]",
+          "type": "contraction",
+          "note": "zu dem 融合缩略为 zum，作为功能词轻读带过。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +103,21 @@
       "startTime": 26.88,
       "endTime": 29.72,
       "german": "Ich hab keine Lust auf dieses Kantinenessen in der Uni.",
-      "chinese": "我不想吃大学食堂的食物。"
+      "chinese": "我可不想吃大学食堂的饭。",
+      "liaisons": [
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hab [ɪç hap]",
+          "type": "elision",
+          "note": "habe 词尾 -e 脱落为 hab，口语高频减音形式，轻读带过。"
+        },
+        {
+          "phrase": "in der",
+          "spoken": "in der [ɪn dɐ]",
+          "type": "assimilation",
+          "note": "快语速中 der 常弱读为 [dɐ]，与前面介词 in 连成轻短音节群。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -75,7 +133,7 @@
       "startTime": 31.6,
       "endTime": 33.84,
       "german": "– Die Arbeitsbedingungen in der Firma sind toll,",
-      "chinese": "– 公司的工作条件很好，"
+      "chinese": "– 公司的工作条件很棒，"
     },
     {
       "id": "c10",
@@ -83,7 +141,7 @@
       "startTime": 33.88,
       "endTime": 37.08,
       "german": "obwohl die Arbeitszeiten an manchen Tagen ziemlich lang sind.",
-      "chinese": "虽然有些日子的工作时间很长。"
+      "chinese": "虽然有些天的工作时间挺长的。"
     },
     {
       "id": "c11",
@@ -91,7 +149,15 @@
       "startTime": 37.36,
       "endTime": 39.68,
       "german": "– Und dein Chef? Ist der nett?",
-      "chinese": "– 你的老板呢？他很好吗？"
+      "chinese": "– 那你老板呢？他人好吗？",
+      "liaisons": [
+        {
+          "phrase": "Ist der",
+          "spoken": "is-der [ɪs dɐ]",
+          "type": "elision",
+          "note": "ist 词尾 t 在辅音 d 前常弱化脱落，der 弱读为 [dɐ]，连成一体。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +165,7 @@
       "startTime": 40.04,
       "endTime": 43.68,
       "german": "– Er ist streng, aber hilfsbereit und verständnisvoll.",
-      "chinese": "– 他很严格，但乐于助人且善解人意。"
+      "chinese": "– 他挺严厉的，不过人很热心，也很体谅人。"
     },
     {
       "id": "c13",
@@ -107,7 +173,21 @@
       "startTime": 43.72,
       "endTime": 46.64,
       "german": "Und ich find es gut, dass ich viele verantwortungsvolle Aufgaben habe.",
-      "chinese": "我认为我有很多负责任的任务，这很好。"
+      "chinese": "而且我觉得能负责很多重要任务挺好的。",
+      "liaisons": [
+        {
+          "phrase": "ich find es",
+          "spoken": "ich fin-des [ɪç fɪndəs]",
+          "type": "elision",
+          "note": "finde 词尾 -e 脱落为 find，并与弱读代词 es 连读成 fin-des。"
+        },
+        {
+          "phrase": "dass ich",
+          "spoken": "das-sich [das‿ɪç]",
+          "type": "linking",
+          "note": "dass 词尾 s 与 ich 词首元音弱化喉塞音后连读，读作 das-sich。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +195,7 @@
       "startTime": 46.68,
       "endTime": 48.52,
       "german": "– Cool, das klingt super.",
-      "chinese": "– 酷，听起来很棒。"
+      "chinese": "– 酷，听起来真不错。"
     },
     {
       "id": "c15",
@@ -123,7 +203,15 @@
       "startTime": 48.76,
       "endTime": 51.48,
       "german": "Ich hoffe, dass deine Kollegen auch nett und unkompliziert sind.",
-      "chinese": "我希望你的同事也都是友善且随和的。"
+      "chinese": "希望你的同事们也都很友善、好相处。",
+      "liaisons": [
+        {
+          "phrase": "nett und",
+          "spoken": "net-tund [nɛt‿ʊnt]",
+          "type": "linking",
+          "note": "nett 尾音 t 与 und 词首元音连读，同时 und 尾音 d 轻化。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +219,21 @@
       "startTime": 51.52,
       "endTime": 53.76,
       "german": "– Ja, aber ich hab mit den meisten nicht viel zu tun.",
-      "chinese": "– 是的，但我与他们中的大多数没有太多关系。"
+      "chinese": "– 是挺好的，不过我和大多数人平时打交道不多。",
+      "liaisons": [
+        {
+          "phrase": "ich hab",
+          "spoken": "ich hab [ɪç hap]",
+          "type": "elision",
+          "note": "habe 词尾 -e 脱落为 hab，与主语 ich 紧凑连读。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "日常口语中 nicht 词尾 t 常脱落弱读为 nich，语气更自然。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +241,21 @@
       "startTime": 53.8,
       "endTime": 56.64,
       "german": "Ich arbeite nicht so viel im Team. Das find ich ein bisschen schade,",
-      "chinese": "我在团队中工作不多。我觉得有点可惜"
+      "chinese": "我在团队里合作的时间不多。我觉得有点可惜，",
+      "liaisons": [
+        {
+          "phrase": "find ich",
+          "spoken": "fin-dich [fɪnd‿ɪç]",
+          "type": "linking",
+          "note": "finde 省去词尾 -e 后，词尾 d 与 ich 连读成 fin-dich，常见于口语倒装。"
+        },
+        {
+          "phrase": "ein bisschen",
+          "spoken": "n-bis-schen [n̩ ˈbɪsçən]",
+          "type": "assimilation",
+          "note": "ein 常弱读成鼻音 n̩，与后面的 bisschen 连缀，词尾 -en 弱化。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +263,21 @@
       "startTime": 56.68,
       "endTime": 59.2,
       "german": "aber wir treffen uns jeden Mittag zum Essen.",
-      "chinese": "但我们每次午餐时间都会见面吃晚饭。"
+      "chinese": "不过我们每天中午都会聚在一起吃午饭。",
+      "liaisons": [
+        {
+          "phrase": "treffen uns",
+          "spoken": "tref-fe-nuns [ˈtʁɛfn̩‿ʊns]",
+          "type": "linking",
+          "note": "treffen 词尾成音节鼻音与 uns 弱化喉塞音后自然滑接。"
+        },
+        {
+          "phrase": "zum",
+          "spoken": "zum [tsʊm]",
+          "type": "contraction",
+          "note": "zu dem 缩略为 zum，轻读过渡到核心名词 Essen。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +285,21 @@
       "startTime": 59.24,
       "endTime": 62.28,
       "german": "– Na ja, es kann ja nicht gleich am Anfang alles perfekt sein.",
-      "chinese": "– 嗯，一切不可能从一开始就完美。"
+      "chinese": "– 嗯，毕竟刚起步，不可能一开始什么都十全十美嘛。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在辅音 g 前几乎不送气甚至脱落，读作 nich。"
+        },
+        {
+          "phrase": "am",
+          "spoken": "am [am]",
+          "type": "contraction",
+          "note": "an dem 缩略为 am，在句中弱读并迅速衔接后面的 Anfang。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +307,15 @@
       "startTime": 64.12,
       "endTime": 65.12,
       "german": "– Wie geht es Nico?",
-      "chinese": "– 尼科怎么样？"
+      "chinese": "– 尼科怎么样？",
+      "liaisons": [
+        {
+          "phrase": "geht es",
+          "spoken": "geh-tes [ɡeːt‿əs]",
+          "type": "linking",
+          "note": "geht 与代词 es 跨词连读为 geh-tes，es 弱读为中央元音 [əs]。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +323,15 @@
       "startTime": 65.16,
       "endTime": 68.56,
       "german": "– Nico? Ja, du, Nico geht's eigentlich ganz gut.",
-      "chinese": "– 尼科？是的，你，尼科实际上做得很好。"
+      "chinese": "– 尼科啊？哎，他其实过得挺好的。",
+      "liaisons": [
+        {
+          "phrase": "geht's",
+          "spoken": "geht's [ɡeːts]",
+          "type": "contraction",
+          "note": "geht es 缩略为 geht's，词尾 t 与 s 紧合发清塞擦音 [ts]。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +339,21 @@
       "startTime": 68.68,
       "endTime": 71.4,
       "german": "Der ist immer noch auf der Suche nach ’nem Ausbildungsplatz.",
-      "chinese": "他仍在寻找培训职位。"
+      "chinese": "他还在找职业培训的名额呢。",
+      "liaisons": [
+        {
+          "phrase": "ist immer",
+          "spoken": "is-tim-mer [ɪst‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "ist 尾音 t 与 immer 词首元音连读，喉塞音弱化为 is-tim-mer。"
+        },
+        {
+          "phrase": "’nem",
+          "spoken": "nem [nəm]",
+          "type": "contraction",
+          "note": "einem 缩略为 ’nem，弱读作轻音节 [nəm]，紧贴后面的名词。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +361,15 @@
       "startTime": 71.76,
       "endTime": 73.48,
       "german": "Soll ich ihn von dir grüßen?",
-      "chinese": "我应该向你打招呼吗？"
+      "chinese": "要我替你向他问好吗？",
+      "liaisons": [
+        {
+          "phrase": "Soll ich",
+          "spoken": "sol-lich [zɔl‿ɪç]",
+          "type": "linking",
+          "note": "动词与后置代词 ich 跨词连读，l 直接滑向元音，读作 sol-lich。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +377,7 @@
       "startTime": 73.56,
       "endTime": 74.96,
       "german": "– Besser nicht.",
-      "chinese": "– 最好不要。"
+      "chinese": "– 还是算了吧。"
     },
     {
       "id": "c25",
@@ -203,7 +385,7 @@
       "startTime": 75.0,
       "endTime": 76.52,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好吧。"
     },
     {
       "id": "c26",
@@ -211,7 +393,15 @@
       "startTime": 77.04,
       "endTime": 78.48,
       "german": "Dann wünsch ich dir viel Spaß auf der Arbeit!",
-      "chinese": "那么祝您工作愉快！"
+      "chinese": "那祝你上班开心！",
+      "liaisons": [
+        {
+          "phrase": "wünsch ich",
+          "spoken": "wün-schich [ˈvʏnʃ‿ɪç]",
+          "type": "linking",
+          "note": "wünsche 省去词尾 -e 后，[ʃ] 与 ich 跨词连读成 wün-schich。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +409,7 @@
       "startTime": 78.52,
       "endTime": 79.96,
       "german": "– Danke. – Bis bald!",
-      "chinese": "- 谢谢。 - 再见！"
+      "chinese": "– 谢谢。 – 回头见！"
     },
     {
       "id": "c28",
@@ -227,7 +417,7 @@
       "startTime": 80.0,
       "endTime": 80.76,
       "german": "– Bis bald, Sebastian!",
-      "chinese": "– 很快再见，塞巴斯蒂安！"
+      "chinese": "– 回头见，塞巴斯蒂安！"
     },
     {
       "id": "c29",
@@ -235,7 +425,7 @@
       "startTime": 80.8,
       "endTime": 82.16,
       "german": "– Ciao!",
-      "chinese": "——再见！"
+      "chinese": "– 拜拜！"
     }
   ]
 }

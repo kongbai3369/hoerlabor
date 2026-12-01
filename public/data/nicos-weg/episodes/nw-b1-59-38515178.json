@@ -11,7 +11,15 @@
       "startTime": 7.0,
       "endTime": 10.8,
       "german": "– Bevor ich ein Restaurant hatte, hab ich lange als Koch gearbeitet.",
-      "chinese": "– 在开餐馆之前，我当了很长时间的厨师。"
+      "chinese": "– 在开自己的餐厅之前，我当了很长时间的厨师。",
+      "liaisons": [
+        {
+          "phrase": "hab ich",
+          "spoken": "ha-bich [hap‿ɪç]",
+          "type": "linking",
+          "note": "habe 吞掉词尾 -e 作 hab 后与 ich 连读，听感像 ha-bich，跟读时轻快带过。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,21 @@
       "startTime": 10.96,
       "endTime": 15.0,
       "german": "In einem Bistro, das ganz ähnlich aussah wie euer Restaurant.",
-      "chinese": "在一家看起来与你的餐厅非常相似的小酒馆里。"
+      "chinese": "在一家看起来和你们餐厅很像的小餐馆里。",
+      "liaisons": [
+        {
+          "phrase": "In einem",
+          "spoken": "i-nai-nem [ɪn‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "in 尾音 n 与 einem 首元音连读，减弱喉塞音，听感连成 i-neinem。"
+        },
+        {
+          "phrase": "ganz ähnlich",
+          "spoken": "gan-zähn-lich [ɡants‿ˈɛːnlɪç]",
+          "type": "linking",
+          "note": "ganz 尾音 z 与 ähnlich 首元音紧密连读，不必刻意断开停顿。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,15 @@
       "startTime": 15.52,
       "endTime": 17.0,
       "german": "– Bevor wir das Restaurant aufgemacht haben,",
-      "chinese": "– 在我们开餐厅之前，"
+      "chinese": "– 在我们开这家餐厅之前，",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "haben 词尾 -en 在双唇音 b 后同化为鼻音 m̩，口语常缩读作 habm 或 ham。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +65,21 @@
       "startTime": 17.04,
       "endTime": 19.44,
       "german": "hatte ich in einer Firma als Elektriker gearbeitet.",
-      "chinese": "我在一家公司担任电工。"
+      "chinese": "我曾在一家公司当电工。",
+      "liaisons": [
+        {
+          "phrase": "hatte ich",
+          "spoken": "hat-t’ich [ˈhatə‿ɪç]",
+          "type": "elision",
+          "note": "hatte 词尾 -e 在快语速中弱化，与 ich 平滑连读，听感接近 hat-t’ich。"
+        },
+        {
+          "phrase": "in einer",
+          "spoken": "i-nai-ner [ɪn‿ˈaɪ̯nɐ]",
+          "type": "linking",
+          "note": "in 尾音 n 与 einer 首元音连读，减弱喉塞音，听感像 i-neiner。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +87,15 @@
       "startTime": 19.48,
       "endTime": 20.56,
       "german": "– Und ich war Bankkaufmann.",
-      "chinese": "– 我是一名银行家。"
+      "chinese": "– 而我以前是个银行职员。",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 尾音与 ich 连读，日常语流中 d 常轻化带过，不必刻意停顿重读。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +103,15 @@
       "startTime": 20.6,
       "endTime": 23.52,
       "german": "– Nein, wirklich? Das ist ja erstaunlich.",
-      "chinese": "– 不，真的吗？太棒了。"
+      "chinese": "– 不会吧，真的吗？那可真令人惊讶。",
+      "liaisons": [
+        {
+          "phrase": "Das ist ja",
+          "spoken": "da-sis-ja [das‿ɪs‿jaː]",
+          "type": "elision",
+          "note": "ist 在句中弱读常省去词尾 t，与 das 连读成 da-sis，再轻快滑向 ja。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +119,21 @@
       "startTime": 23.84,
       "endTime": 26.84,
       "german": "Da arbeiten Sie jetzt ja in einem ganz anderen Beruf.",
-      "chinese": "您现在从事的是完全不同的工作。"
+      "chinese": "那您现在从事的可是完全不同的行当了。",
+      "liaisons": [
+        {
+          "phrase": "jetzt ja",
+          "spoken": "jetz-ja [jɛts‿jaː]",
+          "type": "elision",
+          "note": "jetzt 词尾 t 在辅音 j 前常脱落，读成 jetz 后直接滑向 ja。"
+        },
+        {
+          "phrase": "in einem",
+          "spoken": "i-nai-nem [ɪn‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "in 尾音 n 与 einem 首元音连读，弱化喉塞音，听感像 i-neinem。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +141,15 @@
       "startTime": 26.92,
       "endTime": 28.12,
       "german": "– Aber es hat sich gelohnt.",
-      "chinese": "– 但这是值得的。"
+      "chinese": "– 不过这很值得。",
+      "liaisons": [
+        {
+          "phrase": "Aber es",
+          "spoken": "a-be-res [ˈaːbɐ‿ɛs]",
+          "type": "linking",
+          "note": "aber 央化尾音 -er 与 es 平滑连读，减弱喉塞音，听感接近 a-be-res。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +157,15 @@
       "startTime": 28.16,
       "endTime": 30.88,
       "german": "– Auch wenn die Gastronomie ganz schön anstrengend ist.",
-      "chinese": "– 即使餐饮业很累。"
+      "chinese": "– 尽管做餐饮确实挺辛苦的。",
+      "liaisons": [
+        {
+          "phrase": "anstrengend ist",
+          "spoken": "an-stren-gen-dist [ˈanʃtʁɛŋənt‿ɪst]",
+          "type": "linking",
+          "note": "anstrengend 尾音 t 与 ist 首元音跨词连读，减弱元音前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +173,15 @@
       "startTime": 30.92,
       "endTime": 33.32,
       "german": "– Ja, wem sagen Sie das!",
-      "chinese": "– 是的，你在告诉谁！"
+      "chinese": "– 可不是嘛，这还用您说！",
+      "liaisons": [
+        {
+          "phrase": "sagen Sie",
+          "spoken": "sa-gn̩ Sie [ˈzaːɡŋ̍ ziː]",
+          "type": "assimilation",
+          "note": "sagen 词尾 -en 在 g 后同化为舌根鼻音 ŋ̍，读如 sagng 后轻快衔接 Sie。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +189,15 @@
       "startTime": 33.52,
       "endTime": 36.12,
       "german": "Aber man erlebt viel in der Gastronomie.",
-      "chinese": "但你在餐饮行业经验丰富。"
+      "chinese": "不过在餐饮这一行确实能见识很多。",
+      "liaisons": [
+        {
+          "phrase": "viel in",
+          "spoken": "vie-lin [fiːl‿ɪn]",
+          "type": "linking",
+          "note": "viel 尾音 l 与 in 首元音平滑连读，减弱喉塞音，听感像 vie-lin。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +205,21 @@
       "startTime": 36.52,
       "endTime": 40.44,
       "german": "Bevor ich den Job als Koch hatte, war ich Spüljunge in der Küche.",
-      "chinese": "在我担任厨师之前，我是厨房里的洗碗工。"
+      "chinese": "在当厨师之前，我还是厨房里的洗碗工呢。",
+      "liaisons": [
+        {
+          "phrase": "war ich",
+          "spoken": "wa-rich [vaːɐ̯‿ɪç]",
+          "type": "linking",
+          "note": "war 尾音与 ich 首元音连读，弱化喉塞音，听感顺滑作 wa-rich。"
+        },
+        {
+          "phrase": "Job als",
+          "spoken": "jo-pals [dʒɔp‿als]",
+          "type": "linking",
+          "note": "Job 尾音清化为 p 后与 als 连读，听感像 jo-pals，过渡干净利落。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +227,21 @@
       "startTime": 40.48,
       "endTime": 43.2,
       "german": "Na, das waren Zeiten. Ich könnte ’n Buch drüber schreiben.",
-      "chinese": "嗯，那是那个时代。我可以写一本关于它的书。"
+      "chinese": "唉，那段岁月啊。我都能就此写一本书了。",
+      "liaisons": [
+        {
+          "phrase": "könnte ’n",
+          "spoken": "könn-t’n [ˈkœntn̩]",
+          "type": "contraction",
+          "note": "könnte 与缩略不定冠词 ’n 顺滑连读，听感合并为 könn-tn。"
+        },
+        {
+          "phrase": "drüber",
+          "spoken": "drü-ber [ˈdʁyːbɐ]",
+          "type": "elision",
+          "note": "darüber 吞掉首个非重读音节 da-，口语常缩略为双音节 drüber。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +249,7 @@
       "startTime": 43.24,
       "endTime": 47.08,
       "german": "– Deine Biografie will doch gar keiner lesen.",
-      "chinese": "– 没有人想读你的传记。"
+      "chinese": "– 你的个人传记才没人想看呢。"
     },
     {
       "id": "c15",
@@ -123,7 +257,7 @@
       "startTime": 47.8,
       "endTime": 48.8,
       "german": "– Was?",
-      "chinese": "- 什么？"
+      "chinese": "– 什么？"
     },
     {
       "id": "c16",
@@ -131,7 +265,7 @@
       "startTime": 48.84,
       "endTime": 52.12,
       "german": "Aber vielleicht interessieren sich die Menschen ja für meine Erfahrungen.",
-      "chinese": "但也许人们会对我的经历感兴趣。"
+      "chinese": "但说不定大家会对我的经历感兴趣呢。"
     },
     {
       "id": "c17",
@@ -139,7 +273,15 @@
       "startTime": 52.16,
       "endTime": 55.24,
       "german": "– Jacques, wir würden es lesen. Nicht wahr, Max?",
-      "chinese": "– 雅克，我们会读它。对吧，麦克斯？"
+      "chinese": "– 雅克，我们会看的。对吧，麦克斯？",
+      "liaisons": [
+        {
+          "phrase": "würden es",
+          "spoken": "wür-dn̩-es [ˈvyʁdn̩‿ɛs]",
+          "type": "linking",
+          "note": "würden 同化弱读的尾音 n 与 es 首元音连读，听感近 wür-dn̩-es。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +289,7 @@
       "startTime": 55.6,
       "endTime": 56.4,
       "german": "– Ganz sicher!",
-      "chinese": "- 当然！"
+      "chinese": "– 那当然！"
     },
     {
       "id": "c19",
@@ -155,7 +297,15 @@
       "startTime": 56.44,
       "endTime": 58.64,
       "german": "– Da! Zwei Käufer haben wir schon!",
-      "chinese": "- 那里！我们已经有两个买家了！"
+      "chinese": "– 你看！这不就已经有两个买家了嘛！",
+      "liaisons": [
+        {
+          "phrase": "haben wir",
+          "spoken": "ha-bm̩-wir / ham-wir [ˈhaːbm̩ viːɐ̯]",
+          "type": "assimilation",
+          "note": "haben 口语同化为 habm 或 ham 后轻快滑向 wir，跟读时勿发成双音节。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +313,15 @@
       "startTime": 60.96,
       "endTime": 64.24,
       "german": "– Hey, habt ihr zufällig Nico gesehen? Er hatte gesagt,",
-      "chinese": "– 嘿，你偶然见过尼科吗？他曾说过，"
+      "chinese": "– 嘿，你们碰巧见到尼科了吗？他说过，",
+      "liaisons": [
+        {
+          "phrase": "habt ihr",
+          "spoken": "hap-tir [hapt‿iːɐ̯]",
+          "type": "linking",
+          "note": "habt 尾音清化作 pt 后直接与 ihr 首元音连读，听感接近 hap-tir。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +329,15 @@
       "startTime": 64.28,
       "endTime": 65.76,
       "german": "dass er einkaufen wollte.",
-      "chinese": "他想去购物。"
+      "chinese": "他要去买东西的。",
+      "liaisons": [
+        {
+          "phrase": "dass er",
+          "spoken": "das-ser [das‿eːɐ̯]",
+          "type": "linking",
+          "note": "dass 尾音 s 与弱读代词 er 连读，减弱喉塞音，听感像 das-ser。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +345,21 @@
       "startTime": 65.8,
       "endTime": 67.8,
       "german": "Er ist jetzt aber schon seit Ewigkeiten unterwegs.",
-      "chinese": "但他已经在路上很多年了。"
+      "chinese": "可他现在已经出去好半天了。",
+      "liaisons": [
+        {
+          "phrase": "Er ist",
+          "spoken": "e-rist [eːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "er 与 ist 跨词连读，减弱元音前喉塞音，语流连贯自然。"
+        },
+        {
+          "phrase": "jetzt aber",
+          "spoken": "jetz-ta-ber [jɛtst‿aːbɐ]",
+          "type": "linking",
+          "note": "jetzt 尾音 t 与 aber 首元音平滑连读，听感接近 jetz-taber。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +367,21 @@
       "startTime": 67.84,
       "endTime": 72.08,
       "german": "– Seit er gestern die Sanitäter gerufen hat, hab ich ihn nicht mehr gesehen. Du?",
-      "chinese": "– 自从他昨天打电话给护理人员以来我就没见过他。你？"
+      "chinese": "– 自从他昨天叫了急救人员之后，我就再也没见过他了。你呢？",
+      "liaisons": [
+        {
+          "phrase": "Seit er",
+          "spoken": "sei-ter [zaɪ̯t‿eːɐ̯]",
+          "type": "linking",
+          "note": "seit 尾音 t 与 er 连读，弱化喉塞音，听感像 sei-ter。"
+        },
+        {
+          "phrase": "hab ich ihn",
+          "spoken": "ha-bi-chihn [hap‿ɪç‿iːn]",
+          "type": "linking",
+          "note": "hab、ich、ihn 三词连续跨词连读，口语中一气呵成带过。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +389,15 @@
       "startTime": 73.88,
       "endTime": 75.92,
       "german": "– Otto! Was machst du denn hier?",
-      "chinese": "——奥托！你在这里做什么？"
+      "chinese": "– 奥托！你怎么会在这儿？",
+      "liaisons": [
+        {
+          "phrase": "machst du",
+          "spoken": "machs-tu / machs-te [maxst‿duː]",
+          "type": "contraction",
+          "note": "machst 与 du 融合连读，辅音群简化并轻读 du，常听作 machs-tu 或 machs-te。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +405,15 @@
       "startTime": 76.52,
       "endTime": 78.76,
       "german": "Hallo, Otto! Ich bin’s, Yara.",
-      "chinese": "你好，奥托！是我，雅拉。"
+      "chinese": "你好，奥托！是我，雅拉。",
+      "liaisons": [
+        {
+          "phrase": "bin’s",
+          "spoken": "bins [bɪns]",
+          "type": "contraction",
+          "note": "bin es 缩略融合为 bin’s，代词 es 仅保留词尾 s 轻快收尾。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +421,21 @@
       "startTime": 79.16,
       "endTime": 83.36,
       "german": "– Entschuldigung, das muss aber eine Verwechslung sein. Das ist Jacques.",
-      "chinese": "– 抱歉，一定是搞错了。这是雅克."
+      "chinese": "– 不好意思，这肯定是认错人了。这位是雅克。",
+      "liaisons": [
+        {
+          "phrase": "muss aber eine",
+          "spoken": "mus-sa-ber-ei-ne [mʊs‿aːbɐ‿aɪ̯nə]",
+          "type": "linking",
+          "note": "muss、aber、eine 三词连续跨词连读，减弱元音前喉塞音，语流顺滑。"
+        },
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 连读，口语中紧凑过渡作 da-sist。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +443,21 @@
       "startTime": 83.96,
       "endTime": 87.12,
       "german": "– Nein, ganz sicher nicht. Das ist Otto aus Duisburg.",
-      "chinese": "– 不，绝对不是。我是来自杜伊斯堡的奥托。"
+      "chinese": "– 不，绝对没错。他就是杜伊斯堡的奥托。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 与 ist 跨词连读，弱化元音前喉塞音，听感像 da-sist。"
+        },
+        {
+          "phrase": "Otto aus",
+          "spoken": "ot-to aus [ˈɔto‿aʊ̯s]",
+          "type": "linking",
+          "note": "Otto 词尾元音 o 与 aus 平滑过渡，省去硬停顿。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +465,21 @@
       "startTime": 87.16,
       "endTime": 90.96,
       "german": "Ich kenne ihn schon seit Jahren. Ich kaufe gebrauchte Fahrräder von ihm ab.",
-      "chinese": "我认识他很多年了。我从他那里买二手自行车。"
+      "chinese": "我认识他好多年了。我一直从他那儿收二手自行车。",
+      "liaisons": [
+        {
+          "phrase": "kenne ihn",
+          "spoken": "kenn-ihn [ˈkɛnə‿iːn]",
+          "type": "elision",
+          "note": "kenne 词尾 -e 在元音前常弱化脱落，直接连向 ihn。"
+        },
+        {
+          "phrase": "von ihm ab",
+          "spoken": "fo-nih-map [fɔn‿iːm‿ap]",
+          "type": "linking",
+          "note": "von、ihm、ab 三词连续跨词连读，重音落在动词前缀 ab 上。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +487,7 @@
       "startTime": 92.16,
       "endTime": 92.8,
       "german": "– Inge …",
-      "chinese": "——英格……"
+      "chinese": "– 英格……"
     },
     {
       "id": "c30",
@@ -243,7 +495,21 @@
       "startTime": 92.84,
       "endTime": 94.76,
       "german": "– Sag nicht, dass sie recht hat.",
-      "chinese": "– 不要说她是对的。"
+      "chinese": "– 别说她说的是真的。",
+      "liaisons": [
+        {
+          "phrase": "Sag nicht",
+          "spoken": "sag nich [zaːk nɪç]",
+          "type": "elision",
+          "note": "nicht 在辅音或句中快读时常脱落词尾 t，听感接近 sag nich。"
+        },
+        {
+          "phrase": "dass sie",
+          "spoken": "das-si [das‿ziː]",
+          "type": "assimilation",
+          "note": "dass 清擦音 s 与 sie 合并，口语中听起来像单个清音 s。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +517,15 @@
       "startTime": 94.92,
       "endTime": 96.12,
       "german": "– Was ist denn hier los?",
-      "chinese": "– 这是怎么回事？"
+      "chinese": "– 这到底是怎么回事？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist / wa-sis [vas‿ɪs(t)]",
+          "type": "linking",
+          "note": "was 尾音 s 与 ist 连读，且 ist 词尾 t 常脱落，听感近 wa-sis。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +533,15 @@
       "startTime": 96.16,
       "endTime": 98.36,
       "german": "– Das würde ich auch gerne wissen.",
-      "chinese": "——我也想知道。"
+      "chinese": "– 我也想知道呢。",
+      "liaisons": [
+        {
+          "phrase": "würde ich auch",
+          "spoken": "wür-d’i-chauch [ˈvyʁd‿ɪç‿aʊ̯x]",
+          "type": "linking",
+          "note": "würde 弱化 -e 后与 ich、auch 连续跨词连读，语流连贯自然。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +549,15 @@
       "startTime": 99.12,
       "endTime": 101.12,
       "german": "– Lass es mich erklären!",
-      "chinese": "– 让我解释一下！"
+      "chinese": "– 让我解释一下！",
+      "liaisons": [
+        {
+          "phrase": "Lass es",
+          "spoken": "las-ses [las‿ɛs]",
+          "type": "linking",
+          "note": "lass 尾音 s 与 es 首元音连读，减弱喉塞音，听感接近 las-ses。"
+        }
+      ]
     },
     {
       "id": "c34",
@@ -291,7 +581,7 @@
       "startTime": 106.0,
       "endTime": 108.6,
       "german": "Inge, warte! Ich ...",
-      "chinese": "英格，等等！我 ..."
+      "chinese": "英格，等一下！我……"
     }
   ]
 }

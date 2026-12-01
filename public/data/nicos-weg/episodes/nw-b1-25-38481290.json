@@ -11,7 +11,15 @@
       "startTime": 6.76,
       "endTime": 13.24,
       "german": "– Beschreiben Sie sich mit eigenen Worten, um die Partnersuche zu erleichtern. Ja.",
-      "chinese": "– 用你自己的话描述你自己，以便更容易找到合作伙伴。是的。"
+      "chinese": "– 请用您自己的话描述一下自己，好让找伴侣更顺利。好的。",
+      "liaisons": [
+        {
+          "phrase": "mit eigenen",
+          "spoken": "mi-teigenen [mɪt‿ˈaɪ̯ɡnən]",
+          "type": "linking",
+          "note": "词尾辅音 t 与后词首元音因喉塞音弱化而直接连读。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,7 @@
       "startTime": 13.76,
       "endTime": 21.04,
       "german": "Mein Name ist … Milan.",
-      "chinese": "我的名字是……米兰。"
+      "chinese": "我叫……米兰。"
     },
     {
       "id": "c3",
@@ -27,7 +35,21 @@
       "startTime": 21.96,
       "endTime": 31.32,
       "german": "Ich bin 75 Jahre alt, aber trotzdem noch sehr aktiv.",
-      "chinese": "我已经75岁了，但仍然很活跃。"
+      "chinese": "我今年75岁了，不过依然非常活跃。",
+      "liaisons": [
+        {
+          "phrase": "Jahre alt",
+          "spoken": "Jah-re‿alt [ˈjaːʁə‿alt]",
+          "type": "linking",
+          "note": "词尾非重读 e 与后词首元音 a 顺滑连读，避免生硬停顿。"
+        },
+        {
+          "phrase": "sehr aktiv",
+          "spoken": "seh-raktiv [zeːɐ̯‿akˈtiːf]",
+          "type": "linking",
+          "note": "弱化的 r 音与后词首元音直接连缀，语流更连贯。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +57,15 @@
       "startTime": 32.48,
       "endTime": 37.32,
       "german": "Ich bin für alles offen.",
-      "chinese": "我对一切都持开放态度。"
+      "chinese": "我对一切都持开放态度。",
+      "liaisons": [
+        {
+          "phrase": "alles offen",
+          "spoken": "al-le-soffen [ˈaləs‿ˈɔfn̩]",
+          "type": "linking",
+          "note": "词尾清擦音 s 与后词首元音 o 跨词连读。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +73,15 @@
       "startTime": 37.96,
       "endTime": 41.64,
       "german": "Ich bin ein ...",
-      "chinese": "我是一个..."
+      "chinese": "我是一个……",
+      "liaisons": [
+        {
+          "phrase": "bin ein",
+          "spoken": "bi-nein [bɪn‿aɪ̯n]",
+          "type": "linking",
+          "note": "词尾鼻音 n 与不定冠词首元音直接拼读。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +89,7 @@
       "startTime": 42.44,
       "endTime": 47.44,
       "german": "humorvoller, loyaler Mann",
-      "chinese": "幽默、忠诚的人"
+      "chinese": "幽默、忠诚的男人"
     },
     {
       "id": "c7",
@@ -59,7 +97,15 @@
       "startTime": 47.48,
       "endTime": 58.28,
       "german": "und suche eine sportliche, charmante Frau …",
-      "chinese": "我正在寻找一位运动型、迷人的女性......"
+      "chinese": "想找一位爱运动、有魅力的女士……",
+      "liaisons": [
+        {
+          "phrase": "suche eine",
+          "spoken": "su-chei-ne [ˈzuːx‿aɪ̯nə]",
+          "type": "linking",
+          "note": "口语中动词词尾 -e 弱化并与后面的不定冠词连读。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +113,7 @@
       "startTime": 59.28,
       "endTime": 60.08,
       "german": "– Jacques?",
-      "chinese": "——雅克？"
+      "chinese": "– 雅克？"
     },
     {
       "id": "c9",
@@ -75,7 +121,7 @@
       "startTime": 60.12,
       "endTime": 61.08,
       "german": "– Inge!",
-      "chinese": "——英格！"
+      "chinese": "– 英格！"
     },
     {
       "id": "c10",
@@ -83,7 +129,15 @@
       "startTime": 61.12,
       "endTime": 63.04,
       "german": "– Warst du bei der Bank?",
-      "chinese": "– 你去过银行吗？"
+      "chinese": "– 你去银行了吗？",
+      "liaisons": [
+        {
+          "phrase": "Warst du",
+          "spoken": "wars-tu / wars-te [ˈvaːɐ̯stʊ]",
+          "type": "contraction",
+          "note": "第二人称变位词尾 t 与人称代词 du 在快读中缩略连读，d 趋于清化。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +145,7 @@
       "startTime": 64.24,
       "endTime": 66.16,
       "german": "– Ja, ich war bei der Bank.",
-      "chinese": "– 是的，我在银行。"
+      "chinese": "– 去了，我去过银行了。"
     },
     {
       "id": "c12",
@@ -99,7 +153,7 @@
       "startTime": 66.24,
       "endTime": 67.28,
       "german": "– Und?",
-      "chinese": "- 和？"
+      "chinese": "– 怎么样？"
     },
     {
       "id": "c13",
@@ -107,7 +161,15 @@
       "startTime": 68.12,
       "endTime": 70.8,
       "german": "– Es gibt da immer noch irgendein Problem.",
-      "chinese": "– 还有一些问题。"
+      "chinese": "– 那边还是出了点问题。",
+      "liaisons": [
+        {
+          "phrase": "noch irgendein",
+          "spoken": "no-chirgendein [nɔx‿ˈɪʁɡn̩taɪ̯n]",
+          "type": "linking",
+          "note": "小舌擦音 ch 与后词首元音 i 弱化喉塞音并连读。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +177,15 @@
       "startTime": 72.4,
       "endTime": 73.24,
       "german": "– Hast du …?",
-      "chinese": "- 你有 …？"
+      "chinese": "– 你有没有……？",
+      "liaisons": [
+        {
+          "phrase": "Hast du",
+          "spoken": "has-tu / has-te [ˈhastʊ]",
+          "type": "contraction",
+          "note": "日常口语高频缩略，hast 与 du 常紧缩读作 has-te 或 has-tu。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +193,15 @@
       "startTime": 73.28,
       "endTime": 76.92,
       "german": "– Ja, ich habe alle wichtigen Formulare ausgefüllt,",
-      "chinese": "– 是的，我已经填写了所有重要的表格，"
+      "chinese": "– 填了，所有重要的表格我都填好了，",
+      "liaisons": [
+        {
+          "phrase": "habe alle",
+          "spoken": "ha-bal-le [haːb‿ˈalə]",
+          "type": "linking",
+          "note": "口语快读时 habe 词尾 -e 弱化，与后词 alle 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +209,21 @@
       "startTime": 77.0,
       "endTime": 80.4,
       "german": "trotzdem schaffen sie es nicht, meine Überweisung zu bearbeiten.",
-      "chinese": "他们仍然无法处理我的转帐。"
+      "chinese": "可他们还是没能处理好我的转账。",
+      "liaisons": [
+        {
+          "phrase": "sie es",
+          "spoken": "sie’s [ziːs]",
+          "type": "contraction",
+          "note": "sie 与弱读代词 es 连读，口语常缩听为 sie’s。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "日常口语中 nicht 词尾的 -t 常弱读脱落。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +231,15 @@
       "startTime": 80.44,
       "endTime": 82.84,
       "german": "Ich verstehe das wirklich nicht!",
-      "chinese": "我真的不明白这个！"
+      "chinese": "我真搞不懂这是怎么回事！",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 在自然语速中常省略尾音 -t。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +247,21 @@
       "startTime": 83.0,
       "endTime": 86.36,
       "german": "– Aber du musst doch die Übernachtung und die Fahrt heute noch bezahlen.",
-      "chinese": "– 但您仍然需要支付过夜住宿费和今天的路费。"
+      "chinese": "– 可你今天还得把住宿费和车费付了呀。",
+      "liaisons": [
+        {
+          "phrase": "musst doch",
+          "spoken": "muss-doch [mʊs‿dɔx]",
+          "type": "assimilation",
+          "note": "词尾 -t 在后词 d- 前弱化同化，避免连续爆破。"
+        },
+        {
+          "phrase": "und die",
+          "spoken": "un-die [ʊn diː]",
+          "type": "elision",
+          "note": "und 的词尾 -d 在辅音 d 前同化合并，弱读为 un-die。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -171,7 +285,27 @@
       "startTime": 91.36,
       "endTime": 94.04,
       "german": "Das ist so peinlich. Erst lade ich dich ein und …",
-      "chinese": "这太尴尬了。首先我邀请你并且..."
+      "chinese": "这太尴尬了。明明是我先邀请你的，结果……",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "高频主系搭配跨词连读，ist 尾音在口语中也常弱化。"
+        },
+        {
+          "phrase": "lade ich",
+          "spoken": "la-de‿ich [ˈlaːdə‿ɪç]",
+          "type": "linking",
+          "note": "动词词尾 -e 弱化后与人称代词 ich 直接拼读。"
+        },
+        {
+          "phrase": "dich ein",
+          "spoken": "di-chein [dɪç‿aɪ̯n]",
+          "type": "linking",
+          "note": "代词尾辅音 ch 与后词首双元音连读。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +313,21 @@
       "startTime": 94.08,
       "endTime": 96.28,
       "german": "und dann passiert so was.",
-      "chinese": "然后类似的事情发生了。"
+      "chinese": "结果偏偏出了这种事。",
+      "liaisons": [
+        {
+          "phrase": "und dann",
+          "spoken": "un-dann [ʊn dan]",
+          "type": "assimilation",
+          "note": "und 词尾 -d 与 dann 词首 d- 同化合并为一个齿龈鼻音过渡。"
+        },
+        {
+          "phrase": "so was",
+          "spoken": "sowas [ˈzoːvas]",
+          "type": "contraction",
+          "note": "口语中常把 so etwas 缩略连读为 sowas。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +335,15 @@
       "startTime": 96.4,
       "endTime": 100.04,
       "german": "Aber wenn die Bank das Problem nicht lösen kann, müssen wir stornieren.",
-      "chinese": "但如果银行解决不了问题，我们就得取消。"
+      "chinese": "要是银行解决不了这个问题，我们就只能取消行程了。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "辅音前的 nicht 在口语中常吞掉词尾 -t。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +351,7 @@
       "startTime": 100.4,
       "endTime": 102.64,
       "german": "– Auf keinen Fall!",
-      "chinese": "– 绝对不是！"
+      "chinese": "– 绝对不行！"
     },
     {
       "id": "c25",
@@ -203,7 +359,15 @@
       "startTime": 102.72,
       "endTime": 107.52,
       "german": "Du hast vielleicht Probleme mit deiner Bank, trotzdem fahren wir ein paar Tage weg.",
-      "chinese": "您的银行可能有问题，但我们仍然会离开几天。"
+      "chinese": "就算你的银行出了点问题，我们也照样出去玩几天。",
+      "liaisons": [
+        {
+          "phrase": "ein paar",
+          "spoken": "eim paar [aɪ̯m paːɐ̯]",
+          "type": "assimilation",
+          "note": "受后词双唇音 p 影响，ein 的鼻音 n 常逆向同化为 m。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +375,15 @@
       "startTime": 108.04,
       "endTime": 112.0,
       "german": "Ja, ich kann die Reise doch bezahlen. Das ist kein Problem!",
-      "chinese": "是的，毕竟我可以支付旅费。那没问题！"
+      "chinese": "哎呀，这次旅行我来付钱不就好了，这根本不是问题！",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "词尾 s 与 ist 首元音顺滑连读，减少喉塞停顿。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +391,7 @@
       "startTime": 112.08,
       "endTime": 113.6,
       "german": "– Auf keinen Fall!",
-      "chinese": "– 绝对不是！"
+      "chinese": "– 绝对不行！"
     },
     {
       "id": "c28",
@@ -227,7 +399,7 @@
       "startTime": 113.76,
       "endTime": 115.2,
       "german": "– Ach, Jacques!",
-      "chinese": "– 哦，雅克！"
+      "chinese": "– 哎呀，雅克！"
     },
     {
       "id": "c29",
@@ -235,7 +407,15 @@
       "startTime": 115.24,
       "endTime": 117.56,
       "german": "Du bist kein Fremder aus dem Internet.",
-      "chinese": "你对互联网并不陌生。"
+      "chinese": "你又不是网上认识的陌生人。",
+      "liaisons": [
+        {
+          "phrase": "dem Internet",
+          "spoken": "de-mInternet [deːm‿ˈɪntɐnɛt]",
+          "type": "linking",
+          "note": "冠词尾鼻音 m 与后续外来词首元音自然连读。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +423,21 @@
       "startTime": 117.6,
       "endTime": 121.4,
       "german": "Ich habe dich nicht in irgendeinem Partnerportal kennengelernt.",
-      "chinese": "我没有在任何合作伙伴门户网站上见到您。"
+      "chinese": "我又不是在什么交友网站上认识你的。",
+      "liaisons": [
+        {
+          "phrase": "nicht in",
+          "spoken": "nich-tin [nɪçt‿ɪn]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与介词 in 首元音直接拼读。"
+        },
+        {
+          "phrase": "in irgendeinem",
+          "spoken": "i-nirgendeinem [ɪn‿ˈɪʁɡn̩tʔaɪ̯nəm]",
+          "type": "linking",
+          "note": "介词尾鼻音 n 与后词首元音跨词连读。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +445,7 @@
       "startTime": 121.44,
       "endTime": 125.12,
       "german": "Ich kenne dich lange genug. Ich vertraue dir.",
-      "chinese": "我认识你已经够久了。我相信你。"
+      "chinese": "我认识你这么久了，我信任你。"
     },
     {
       "id": "c32",
@@ -259,7 +453,7 @@
       "startTime": 125.24,
       "endTime": 127.04,
       "german": "– Natürlich …",
-      "chinese": "- 自然地……"
+      "chinese": "– 那当然……"
     },
     {
       "id": "c33",
@@ -267,7 +461,7 @@
       "startTime": 127.52,
       "endTime": 128.56,
       "german": "– Also,",
-      "chinese": "- 所以，"
+      "chinese": "– 好啦，"
     },
     {
       "id": "c34",
@@ -275,7 +469,7 @@
       "startTime": 128.68,
       "endTime": 131.36,
       "german": "ich bezahle die Reise. Keine Diskussionen.",
-      "chinese": "我来付旅费。没有讨论。"
+      "chinese": "旅费我来出，没得商量。"
     },
     {
       "id": "c35",
@@ -283,7 +477,21 @@
       "startTime": 131.4,
       "endTime": 135.04,
       "german": "Wenn du unbedingt willst, kannst du mir das Geld zurückgeben,",
-      "chinese": "如果你真的愿意的话可以把钱还给我"
+      "chinese": "如果你非要还的话，可以把钱还给我，",
+      "liaisons": [
+        {
+          "phrase": "kannst du",
+          "spoken": "kanns-tu / kanns-te [ˈkanstʊ]",
+          "type": "contraction",
+          "note": "动词变位词尾 st 与 du 缩略融合，口语常读作 kanns-te。"
+        },
+        {
+          "phrase": "zurückgeben",
+          "spoken": "zurück-gebm̩ [t͡suˈʁʏkˌɡeːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 受前面双唇音 b 影响同化为成音节 m。"
+        }
+      ]
     },
     {
       "id": "c36",
@@ -291,7 +499,15 @@
       "startTime": 135.12,
       "endTime": 138.72,
       "german": "wenn du die Probleme mit der Bank gelöst hast. Einverstanden?",
-      "chinese": "一旦你解决了银行的问题。同意吗？"
+      "chinese": "等你把银行的问题解决之后再还。说定了？",
+      "liaisons": [
+        {
+          "phrase": "gelöst hast",
+          "spoken": "gelös-tast [ɡəˈløːst‿hast]",
+          "type": "linking",
+          "note": "前词尾 t 与弱读的 h- 顺滑连缀，弱化了喉部送气停顿。"
+        }
+      ]
     },
     {
       "id": "c37",
@@ -299,7 +515,7 @@
       "startTime": 142.84,
       "endTime": 144.68,
       "german": "– Einverstanden.",
-      "chinese": "- 同意。"
+      "chinese": "– 好，说定了。"
     }
   ]
 }

@@ -11,7 +11,15 @@
       "startTime": 6.8,
       "endTime": 9.12,
       "german": "– Das sind so viele Stellenanzeigen für Praktika.",
-      "chinese": "– 有很多实习招聘广告。"
+      "chinese": "– 实习的招聘启事也太多了吧。",
+      "liaisons": [
+        {
+          "phrase": "sind so",
+          "spoken": "sin so [zɪn zoː]",
+          "type": "elision",
+          "note": "sind 在辅音 s 前常省去词尾 -d，使 sind so 过渡自然不生硬。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 9.16,
       "endTime": 10.64,
       "german": "Ich kann mich gar nicht entscheiden.",
-      "chinese": "我什至无法决定。"
+      "chinese": "我简直没法做决定。",
+      "liaisons": [
+        {
+          "phrase": "gar nicht",
+          "spoken": "gar nich [ɡaːɐ̯ nɪç]",
+          "type": "elision",
+          "note": "nicht 在快语速口语中常吞掉词尾 -t，轻读作 nich。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,15 @@
       "startTime": 10.68,
       "endTime": 12.0,
       "german": "– Dann entscheide ich. Lies vor!",
-      "chinese": "– 那我就决定了。大声朗读！"
+      "chinese": "– 那就我来选。你念出来吧！",
+      "liaisons": [
+        {
+          "phrase": "entscheide ich",
+          "spoken": "entschei-dich [ɛntˈʃaɪ̯d‿ɪç]",
+          "type": "linking",
+          "note": "entscheide 词尾弱读音节与 ich 连读，中间的 -e 几乎与 ich 融为一体。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +59,15 @@
       "startTime": 12.28,
       "endTime": 14.56,
       "german": "– Okay, zum Beispiel hier:",
-      "chinese": "– 好的，例如这里："
+      "chinese": "– 好的，比如这一条：",
+      "liaisons": [
+        {
+          "phrase": "zum",
+          "spoken": "zum [t͡sʊm]",
+          "type": "contraction",
+          "note": "zu + dem 的标准口语与书面缩略形式，合读为一个音节 zum。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +75,15 @@
       "startTime": 14.68,
       "endTime": 19.84,
       "german": "„Zuverlässige, zielorientierte und flexible Praktikanten im Bereich Grafikdesign.",
-      "chinese": "“平面设计领域可靠、目标导向且灵活的实习生。"
+      "chinese": "“诚聘平面设计领域工作可靠、目标明确且灵活机动的实习生。",
+      "liaisons": [
+        {
+          "phrase": "und flexible",
+          "spoken": "un flexible [ʊn flɛˈksiːblə]",
+          "type": "elision",
+          "note": "连词 und 在辅音 f 前弱读脱落词尾 -d，听感轻快。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +91,7 @@
       "startTime": 19.88,
       "endTime": 22.32,
       "german": "Junges, motiviertes Team sucht Verstärkung.",
-      "chinese": "年轻而积极的团队正在寻找增援。"
+      "chinese": "年轻而充满干劲的团队正在招募新成员。"
     },
     {
       "id": "c7",
@@ -59,7 +99,21 @@
       "startTime": 22.36,
       "endTime": 25.2,
       "german": "Du willst Erfahrungen sammeln und hast Interesse an Design?",
-      "chinese": "您想积累经验并对设计感兴趣吗？"
+      "chinese": "你想积累经验并且对设计感兴趣吗？",
+      "liaisons": [
+        {
+          "phrase": "und hast",
+          "spoken": "un hast [ʊn hast]",
+          "type": "elision",
+          "note": "und 在辅音 h 前常省去词尾 -d，弱读为 un。"
+        },
+        {
+          "phrase": "hast Interesse",
+          "spoken": "has-tInteresse [hast‿ɪntəˈʁɛsə]",
+          "type": "linking",
+          "note": "hast 词尾的 t 与 Interesse 首元音跨词连音，喉塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +121,21 @@
       "startTime": 25.24,
       "endTime": 28.44,
       "german": "Dann schick uns deine Bewerbung an …“ und so weiter.",
-      "chinese": "然后将您的申请发送至……”等等。"
+      "chinese": "那就把你的求职申请发送到……”等等。",
+      "liaisons": [
+        {
+          "phrase": "schick uns",
+          "spoken": "schi-kuns [ʃɪk‿ʊns]",
+          "type": "linking",
+          "note": "祈使句 schick 词尾 k 与代词 uns 首元音跨词连读，衔接紧凑。"
+        },
+        {
+          "phrase": "und so",
+          "spoken": "un so [ʊn zoː]",
+          "type": "elision",
+          "note": "und 词尾 -d 在辅音 s 前常弱读脱落，这是固定短语的常见念法。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +143,21 @@
       "startTime": 29.16,
       "endTime": 31.12,
       "german": "– Ich hab nicht alles verstanden.",
-      "chinese": "– 我不明白一切。"
+      "chinese": "– 我没有完全听懂。",
+      "liaisons": [
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hab [ɪç hap]",
+          "type": "elision",
+          "note": "habe 在口语中脱落词尾 -e 变成 hab，且前面常轻读带过。"
+        },
+        {
+          "phrase": "nicht alles",
+          "spoken": "nich-talles [nɪçt‿ˈaləs]",
+          "type": "linking",
+          "note": "nicht 词尾 t 与 alles 首元音连读，同时日常语速中常有轻微弱化。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +165,21 @@
       "startTime": 32.2,
       "endTime": 36.04,
       "german": "– Es ist eine Anzeige für ein Praktikum im Bereich Grafikdesign.",
-      "chinese": "– 这是平面设计领域的实习广告。"
+      "chinese": "– 这是一则平面设计领域的实习招聘启事。",
+      "liaisons": [
+        {
+          "phrase": "Es ist",
+          "spoken": "e-sist [ɛs‿ˈɪst]",
+          "type": "linking",
+          "note": "Es 词尾 s 与 ist 首元音跨词连音，快语速中读作连贯的 e-sist。"
+        },
+        {
+          "phrase": "für ein",
+          "spoken": "fü-rein [fyːɐ̯‿aɪ̯n]",
+          "type": "linking",
+          "note": "介词 für 与不定冠词 ein 顺滑连音，消除词间停顿感。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +187,15 @@
       "startTime": 36.28,
       "endTime": 38.28,
       "german": "– Und was macht man da im Praktikum?",
-      "chinese": "– 实习期间你做什么？"
+      "chinese": "– 那实习期间具体要做什么呢？",
+      "liaisons": [
+        {
+          "phrase": "im",
+          "spoken": "im [ɪm]",
+          "type": "contraction",
+          "note": "in + dem 的典型缩略融合形式，读作单音节 im。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +203,21 @@
       "startTime": 38.32,
       "endTime": 41.76,
       "german": "– Ich weiß nicht genau. Aber ich finde, dass sich das gut anhört.",
-      "chinese": "- 我不太清楚。但我认为这听起来不错。"
+      "chinese": "– 我也不太清楚。不过我觉得这听起来很不错。",
+      "liaisons": [
+        {
+          "phrase": "nicht genau",
+          "spoken": "nich genau [nɪç ɡəˈnaʊ̯]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在辅音 g 前常脱落，弱读为 nich。"
+        },
+        {
+          "phrase": "gut anhört",
+          "spoken": "gu-tanhört [ɡuːt‿ˈanhøːɐ̯t]",
+          "type": "linking",
+          "note": "gut 词尾的 t 与 anhört 首元音连读，重音落在 an 上。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +225,15 @@
       "startTime": 41.84,
       "endTime": 42.84,
       "german": "– Was hast du noch?",
-      "chinese": "– 你还有什么？"
+      "chinese": "– 你那儿还有别的吗？",
+      "liaisons": [
+        {
+          "phrase": "hast du",
+          "spoken": "has-tu / has-te [hastə]",
+          "type": "contraction",
+          "note": "第二人称动词 hast 与主语 du 在倒装中常融合为 has-tu 或弱读的 has-te。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +241,15 @@
       "startTime": 43.92,
       "endTime": 46.8,
       "german": "– Eine Stellenanzeige von einem Architekturbüro.",
-      "chinese": "– 一家建筑公司的招聘广告。"
+      "chinese": "– 还有一家建筑师事务所的招聘启事。",
+      "liaisons": [
+        {
+          "phrase": "von einem",
+          "spoken": "vo-neinem [fɔn‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "von 词尾 n 与 einem 首元音跨词连音，几乎没有喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +257,15 @@
       "startTime": 46.84,
       "endTime": 48.44,
       "german": "Die suchen auch Praktikanten.",
-      "chinese": "他们也在寻找实习生。"
+      "chinese": "他们也在招实习生。",
+      "liaisons": [
+        {
+          "phrase": "suchen auch",
+          "spoken": "su-chn̩‿auch [ˈzuːxn̩‿aʊ̯x]",
+          "type": "assimilation",
+          "note": "suchen 词尾同化为成音节鼻音 -n̩ 并与后词 auch 首元音顺滑相接。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +273,15 @@
       "startTime": 48.48,
       "endTime": 51.24,
       "german": "– Architekt klingt nach einem Beruf, der Spaß macht.",
-      "chinese": "– 建筑师听起来是一个有趣的工作。"
+      "chinese": "– 建筑师听起来是个很有趣的职业。",
+      "liaisons": [
+        {
+          "phrase": "nach einem",
+          "spoken": "na-cheinem [naːx‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "nach 词尾小舌擦音与 einem 首元音自然连读，语流流畅。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +289,15 @@
       "startTime": 51.28,
       "endTime": 53.96,
       "german": "– Ja, aber ich weiß nicht, ob ich das kann. Hier:",
-      "chinese": "– 是的，但我不知道我是否能做到。这里："
+      "chinese": "– 是啊，可我不知道自己能不能胜任。看这条：",
+      "liaisons": [
+        {
+          "phrase": "ob ich",
+          "spoken": "o-bich [ɔp‿ɪç]",
+          "type": "linking",
+          "note": "ob 词尾清化辅音 [p] 与 ich 首元音连音，是常见连读组合。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +305,7 @@
       "startTime": 54.0,
       "endTime": 57.12,
       "german": "„Zuverlässige, kreative Praktikantin im …“",
-      "chinese": "“可靠、富有创意的实习生……”"
+      "chinese": "“诚聘工作可靠、富有创意的女实习生，方向为……”"
     },
     {
       "id": "c19",
@@ -155,7 +313,15 @@
       "startTime": 59.92,
       "endTime": 61.52,
       "german": "– Mit wem sprichst du?",
-      "chinese": "– 你在跟谁说话？"
+      "chinese": "– 你在跟谁说话呢？",
+      "liaisons": [
+        {
+          "phrase": "sprichst du",
+          "spoken": "sprichs-tu / sprichs-te [ʃpʁɪçstə]",
+          "type": "contraction",
+          "note": "动词 sprichst 与代词 du 在问句中缩略融合，口语常听作 sprichs-te。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +329,15 @@
       "startTime": 61.56,
       "endTime": 66.12,
       "german": "– Ich? Ach so, ich übe nur ein paar Sätze für ein Bewerbungsgespräch.",
-      "chinese": "- 我？哦，我只是为了面试而练习几句话。"
+      "chinese": "– 我吗？哦，我只是在为求职面试练习几句话。",
+      "liaisons": [
+        {
+          "phrase": "für ein",
+          "spoken": "fü-rein [fyːɐ̯‿aɪ̯n]",
+          "type": "linking",
+          "note": "für 与 ein 跨词连读，语速快时元音前几乎无喉塞停顿。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +345,21 @@
       "startTime": 66.2,
       "endTime": 68.96,
       "german": "– Du schaffst das. Hilfst du mir beim Essen?",
-      "chinese": "– 你能做到。你能帮我吃饭吗？"
+      "chinese": "– 你能行的。能来帮我准备吃饭吗？",
+      "liaisons": [
+        {
+          "phrase": "Hilfst du",
+          "spoken": "hilfs-tu / hilfs-te [hɪlfstə]",
+          "type": "contraction",
+          "note": "hilfst 与 du 倒装时常融合为一词，du 常弱化为轻读的 -te。"
+        },
+        {
+          "phrase": "beim",
+          "spoken": "beim [baɪ̯m]",
+          "type": "contraction",
+          "note": "bei + dem 的缩略融合，直接读作单音节 beim。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +367,15 @@
       "startTime": 69.0,
       "endTime": 70.4,
       "german": "– Ja, ich komm gleich.",
-      "chinese": "– 是的，我马上就来。"
+      "chinese": "– 好的，我马上来。",
+      "liaisons": [
+        {
+          "phrase": "ich komm",
+          "spoken": "ich komm [ɪç kɔm]",
+          "type": "elision",
+          "note": "komme 在口语中省去词尾 -e，直接读作单音节 komm。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +383,15 @@
       "startTime": 75.24,
       "endTime": 76.32,
       "german": "Ich muss Schluss machen.",
-      "chinese": "我必须分手。"
+      "chinese": "我得先挂电话了。",
+      "liaisons": [
+        {
+          "phrase": "muss Schluss",
+          "spoken": "mu-Schluss [mʊs‿ʃlʊs]",
+          "type": "assimilation",
+          "note": "muss 词尾 s 与 Schluss 词首 sch 同化融合，避免双嘶音重复停顿。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +399,7 @@
       "startTime": 76.4,
       "endTime": 79.76,
       "german": "– Okay. Du schreibst die Bewerbung für das Architekturbüro!",
-      "chinese": "- 好的。你为建筑办公室写申请！"
+      "chinese": "– 好的。你来写给建筑师事务所的求职信！"
     },
     {
       "id": "c25",
@@ -203,7 +407,15 @@
       "startTime": 79.8,
       "endTime": 82.44,
       "german": "– Und du schreibst die Bewerbung für die Schauspielschule!",
-      "chinese": "– 然后你写戏剧学校的申请！"
+      "chinese": "– 那你来写给戏剧学院的申请！",
+      "liaisons": [
+        {
+          "phrase": "Und du",
+          "spoken": "un du [ʊn duː]",
+          "type": "elision",
+          "note": "und 词尾 -d 在同音辅音 d 前吞音合并，只保留一个 d 的发音。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +423,15 @@
       "startTime": 83.64,
       "endTime": 84.2,
       "german": "– Ich weiß nicht.",
-      "chinese": "- 我不知道。"
+      "chinese": "– 我不太确定。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句尾 nicht 在日常口语中常弱读省去词尾 -t，听感接近 nich。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +439,15 @@
       "startTime": 84.24,
       "endTime": 86.96,
       "german": "Ich wollte doch die Ausbildung zum Zweirad…",
-      "chinese": "我想训练成为两轮车......"
+      "chinese": "我本来不是想学两轮车……方面的职业培训嘛……",
+      "liaisons": [
+        {
+          "phrase": "zum",
+          "spoken": "zum [t͡sʊm]",
+          "type": "contraction",
+          "note": "zu + dem 缩略融合为一个音节 zum。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +455,21 @@
       "startTime": 87.24,
       "endTime": 89.92,
       "german": "– Kannst du ja trotzdem. Du sollst es wenigstens versuchen!",
-      "chinese": "– 无论如何你都可以。你至少应该尝试一下！"
+      "chinese": "– 那你照样可以学啊。但你至少得试一试吧！",
+      "liaisons": [
+        {
+          "phrase": "Kannst du",
+          "spoken": "kanns-tu / kanns-te [kanstə]",
+          "type": "contraction",
+          "note": "kannst 与 du 在口语中融合连读，常听作 kanns-te。"
+        },
+        {
+          "phrase": "sollst es",
+          "spoken": "solls-tes [zɔlst‿əs]",
+          "type": "linking",
+          "note": "sollst 词尾 t 与非重读代词 es 跨词连读，过渡紧密。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +477,7 @@
       "startTime": 91.04,
       "endTime": 91.92,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好吧。"
     },
     {
       "id": "c30",
@@ -243,7 +485,7 @@
       "startTime": 92.24,
       "endTime": 94.4,
       "german": "– Okay. Tschüss!",
-      "chinese": "- 好的。再见！"
+      "chinese": "– 好的，拜拜！"
     }
   ]
 }

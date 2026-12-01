@@ -11,7 +11,15 @@
       "startTime": 22.56,
       "endTime": 25.32,
       "german": "– Hey! Spinnst du?",
-      "chinese": "-嘿！你疯了？"
+      "chinese": "– 喂！你疯了吗？",
+      "liaisons": [
+        {
+          "phrase": "Spinnst du",
+          "spoken": "spinns-tu / spinns-te [ˈʃpɪnstʊ]",
+          "type": "contraction",
+          "note": "第二人称变位词尾 st 与 du 缩略融合，口语常读作 spinns-te。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -27,7 +35,7 @@
       "startTime": 27.2,
       "endTime": 28.84,
       "german": "– Was soll das?",
-      "chinese": "- 那是什么意思？"
+      "chinese": "– 你这是干嘛？"
     },
     {
       "id": "c4",
@@ -35,7 +43,27 @@
       "startTime": 29.36,
       "endTime": 32.8,
       "german": "– Warum antwortest du mir nicht? Ich hab dir geschrieben, dich angerufen und …",
-      "chinese": "- 你为什么不回答我？我写信给你，给你打电话，然后……"
+      "chinese": "– 你为什么不回我？我给你发了消息，也打了电话，可……",
+      "liaisons": [
+        {
+          "phrase": "Warum antwortest",
+          "spoken": "waru-mantwortest [vaˈʁʊm‿ˈantvɔʁtəst]",
+          "type": "linking",
+          "note": "词尾鼻音 m 与后词首元音 a 跨词连读。"
+        },
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "第一人称口语中 habe 词尾 -e 常省略为 hab。"
+        },
+        {
+          "phrase": "dich angerufen",
+          "spoken": "di-changerufen [dɪç‿ˈanɡəʁuːfn̩]",
+          "type": "linking",
+          "note": "词尾 ch 与后词首元音 a 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +71,15 @@
       "startTime": 32.84,
       "endTime": 34.44,
       "german": "– Das hab ich gesehen.",
-      "chinese": "– 我看到了。"
+      "chinese": "– 我都看到了。",
+      "liaisons": [
+        {
+          "phrase": "hab ich",
+          "spoken": "ha-bich [haːp‿ɪç / hab‿ɪç]",
+          "type": "linking",
+          "note": "口语缩略去 -e 后，hab 尾音与代词 ich 直接连读。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +87,27 @@
       "startTime": 34.48,
       "endTime": 37.36,
       "german": "– Ich ... ich versteh einfach nicht, was los ist.",
-      "chinese": "– 我...我只是不明白发生了什么事。"
+      "chinese": "– 我……我实在搞不明白到底怎么了。",
+      "liaisons": [
+        {
+          "phrase": "versteh",
+          "spoken": "versteh [fɛɐ̯ˈʃteː]",
+          "type": "elision",
+          "note": "verstehe 词尾 -e 在日常口语中常吞音省略。"
+        },
+        {
+          "phrase": "versteh einfach",
+          "spoken": "versteh‿einfach [fɛɐ̯ˈʃteː‿ˈaɪ̯nfax]",
+          "type": "linking",
+          "note": "吞掉词尾 -e 后与 einfach 首双元音直接衔接。"
+        },
+        {
+          "phrase": "los ist",
+          "spoken": "lo-sist [loːs‿ɪst]",
+          "type": "linking",
+          "note": "los 尾音 s 与 ist 首元音跨词连读。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +115,15 @@
       "startTime": 37.44,
       "endTime": 39.76,
       "german": "Entweder du sagst mir, warum du mir nicht antwortest,",
-      "chinese": "要么你告诉我为什么不回答我"
+      "chinese": "你要么告诉我你为什么不回我，",
+      "liaisons": [
+        {
+          "phrase": "nicht antwortest",
+          "spoken": "nich-tantwortest [nɪçt‿ˈantvɔʁtəst]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与后词首元音直接拼读。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +131,21 @@
       "startTime": 39.8,
       "endTime": 42.56,
       "german": "oder ich bleib den ganzen Tag hier vor deinem Haus stehen.",
-      "chinese": "不然我就在你家门前呆一整天。"
+      "chinese": "要么我就一整天都站在这儿你家门前。",
+      "liaisons": [
+        {
+          "phrase": "bleib",
+          "spoken": "bleib [blaɪ̯p]",
+          "type": "elision",
+          "note": "bleibe 词尾 -e 在日常口语中脱落，紧接后续名词组。"
+        },
+        {
+          "phrase": "ganzen Tag",
+          "spoken": "gan-zn̩ Tag [ˈɡant͡sn̩ taːk]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为鼻音成音节，与 Tag 紧凑衔接。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +153,15 @@
       "startTime": 42.84,
       "endTime": 44.88,
       "german": "– Nico, wovon sprichst du?",
-      "chinese": "– 尼科，你在说什么？"
+      "chinese": "– 尼科，你在说什么呢？",
+      "liaisons": [
+        {
+          "phrase": "sprichst du",
+          "spoken": "sprichs-tu / sprichs-te [ˈʃpʁɪçstʊ]",
+          "type": "contraction",
+          "note": "变位词尾 st 与 du 常缩略连读为 sprichs-te / sprichs-tu。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +169,21 @@
       "startTime": 45.56,
       "endTime": 46.48,
       "german": "– Ich will einfach nicht,",
-      "chinese": "– 我只是不想"
+      "chinese": "– 我只是不想",
+      "liaisons": [
+        {
+          "phrase": "will einfach",
+          "spoken": "wil-leinfach [vɪl‿ˈaɪ̯nfax]",
+          "type": "linking",
+          "note": "词尾 l 与后词首双元音跨词连读。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 在自然语流中常吞掉词尾 -t。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +191,27 @@
       "startTime": 46.52,
       "endTime": 49.48,
       "german": "dass es irgendwelche Missverständnisse zwischen uns gibt.",
-      "chinese": "我们之间存在一些误会。"
+      "chinese": "让我们之间产生任何误会。",
+      "liaisons": [
+        {
+          "phrase": "dass es",
+          "spoken": "das-ses [das‿ɛs]",
+          "type": "linking",
+          "note": "连词 dass 与弱读代词 es 紧密连读。"
+        },
+        {
+          "phrase": "es irgendwelche",
+          "spoken": "e-sirgendwelche [ɛs‿ˈɪʁɡn̩tvɛlçə]",
+          "type": "linking",
+          "note": "es 尾音与后词首元音直接拼读。"
+        },
+        {
+          "phrase": "zwischen uns",
+          "spoken": "zwisch-nuns [ˈt͡svɪʃn̩‿ʊns]",
+          "type": "linking",
+          "note": "词尾弱化的 -en 与代词 uns 连读为 zwisch-nuns。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +219,21 @@
       "startTime": 49.52,
       "endTime": 51.64,
       "german": "Hab ich was Falsches gesagt?",
-      "chinese": "我说错了吗？"
+      "chinese": "我是不是说错什么话了？",
+      "liaisons": [
+        {
+          "phrase": "Hab ich",
+          "spoken": "ha-bich [haːp‿ɪç / hab‿ɪç]",
+          "type": "linking",
+          "note": "hab 与代词 ich 在快读中顺滑连读。"
+        },
+        {
+          "phrase": "was",
+          "spoken": "was [vas]",
+          "type": "contraction",
+          "note": "日常口语中常用 was 替代完整的 etwas。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -115,7 +249,21 @@
       "startTime": 53.0,
       "endTime": 57.16,
       "german": "– Ich weiß, entweder wir treffen uns heimlich in der WG oder in der Stadt, aber …",
-      "chinese": "– 我知道我们要么在合租公寓里秘密见面，要么在城里见面，但是……"
+      "chinese": "– 我知道，要么我们在合租公寓偷偷见面，要么去城里见，可是……",
+      "liaisons": [
+        {
+          "phrase": "treffen uns",
+          "spoken": "tref-fe-nuns [ˈtʁɛfn̩‿ʊns]",
+          "type": "linking",
+          "note": "词尾弱化的 -en 与代词 uns 跨词连读。"
+        },
+        {
+          "phrase": "WG oder",
+          "spoken": "WG‿oder [veːˈɡeː‿ˈoːdɐ]",
+          "type": "linking",
+          "note": "字母词尾长元音与 oder 首元音自然衔接。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +271,21 @@
       "startTime": 58.04,
       "endTime": 60.68,
       "german": "aber ich musste dich sehen. Deshalb bin ich gekommen.",
-      "chinese": "但我必须见你。这就是我来的原因。"
+      "chinese": "可是我必须见到你，所以我才过来的。",
+      "liaisons": [
+        {
+          "phrase": "aber ich",
+          "spoken": "a-be-rich [ˈaːbɐ‿ɪç]",
+          "type": "linking",
+          "note": "词尾弱化的 r 与 ich 首元音连读。"
+        },
+        {
+          "phrase": "bin ich",
+          "spoken": "bi-nich [bɪn‿ɪç]",
+          "type": "linking",
+          "note": "词尾鼻音 n 与 ich 直接拼读为 bi-nich。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +293,15 @@
       "startTime": 60.8,
       "endTime": 64.8,
       "german": "– Du hast nichts falsch gemacht, Nico. Es hat nichts mit dir zu tun.",
-      "chinese": "– 你没有做错任何事，尼科。这与你无关。"
+      "chinese": "– 你没做错什么，尼科，这跟你没关系。",
+      "liaisons": [
+        {
+          "phrase": "nichts",
+          "spoken": "nichs [nɪçs]",
+          "type": "elision",
+          "note": "日常口语快读时，nichts 中间的 t 常弱化脱落读作 nichs。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +309,21 @@
       "startTime": 65.24,
       "endTime": 68.88,
       "german": "Wir dürfen uns nicht treffen, Nico. Meine Eltern erlauben es nicht.",
-      "chinese": "我们不被允许见面，尼科。我父母不允许。"
+      "chinese": "– 我们不能见面，尼科，我父母不答应。",
+      "liaisons": [
+        {
+          "phrase": "dürfen uns",
+          "spoken": "dür-fn̩-uns [ˈdʏʁfn̩‿ʊns]",
+          "type": "linking",
+          "note": "词尾弱化的 -en 与 uns 顺滑连读。"
+        },
+        {
+          "phrase": "erlauben es",
+          "spoken": "er-lau-be-nes [ɛɐ̯ˈlaʊ̯bn̩‿ɛs]",
+          "type": "linking",
+          "note": "动词尾鼻音与弱读的 es 跨词连读。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +331,7 @@
       "startTime": 68.92,
       "endTime": 69.84,
       "german": "– Ich weiß, aber …",
-      "chinese": "– 我知道，但是……"
+      "chinese": "– 我知道，可是……"
     },
     {
       "id": "c19",
@@ -155,7 +339,21 @@
       "startTime": 69.88,
       "endTime": 73.44,
       "german": "– Ich kann nicht mehr lügen, Nico. Ich fühl mich so …",
-      "chinese": "– 我不能再撒谎了，尼科。我感觉是这样的..."
+      "chinese": "– 我没法再撒谎了，尼科，我觉得自己……",
+      "liaisons": [
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mehr [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "辅音 m- 前的 nicht 常吞掉词尾 -t，读为 nich mehr。"
+        },
+        {
+          "phrase": "fühl",
+          "spoken": "fühl [fyːl]",
+          "type": "elision",
+          "note": "fühle 词尾 -e 在日常口语中自然脱落。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +361,15 @@
       "startTime": 73.72,
       "endTime": 76.84,
       "german": "so unglaublich schlecht. Gerade jetzt.",
-      "chinese": "太糟糕了。现在。"
+      "chinese": "心里实在太难受了，尤其是现在这个时候。",
+      "liaisons": [
+        {
+          "phrase": "so unglaublich",
+          "spoken": "so‿unglaublich [zoː‿ˈʊnɡlaʊ̯plɪç]",
+          "type": "linking",
+          "note": "前词尾元音与后词首元音直接过渡，弱化喉塞。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +377,15 @@
       "startTime": 77.4,
       "endTime": 80.28,
       "german": "Meine Eltern dürfen sich jetzt nicht aufregen.",
-      "chinese": "我父母现在不能生气。"
+      "chinese": "我父母现在绝对不能受刺激。",
+      "liaisons": [
+        {
+          "phrase": "nicht aufregen",
+          "spoken": "nich-taufregen [nɪçt‿ˈaʊ̯fʁeːɡn̩]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与分离前缀 auf 首双元音连读。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +393,21 @@
       "startTime": 81.68,
       "endTime": 84.68,
       "german": "– Aber was ist denn passiert, hm?",
-      "chinese": "– 但发生了什么事，嗯？"
+      "chinese": "– 到底出什么事了，嗯？",
+      "liaisons": [
+        {
+          "phrase": "was ist",
+          "spoken": "wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "was 尾音 s 与 ist 首元音顺滑连读。"
+        },
+        {
+          "phrase": "ist denn",
+          "spoken": "is-denn [ɪs dɛn]",
+          "type": "assimilation",
+          "note": "ist 词尾 -t 在 d- 前弱化脱落，流畅过渡到 denn。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +415,15 @@
       "startTime": 86.72,
       "endTime": 89.16,
       "german": "– Mein Vater ist wieder im Krankenhaus.",
-      "chinese": "– 我父亲又住院了。"
+      "chinese": "– 我爸爸又住院了。",
+      "liaisons": [
+        {
+          "phrase": "wieder im",
+          "spoken": "wie-de-rim [ˈviːdɐ‿ɪm]",
+          "type": "linking",
+          "note": "弱化的 r 音与介词 im 首元音跨词连读。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +431,7 @@
       "startTime": 91.12,
       "endTime": 92.56,
       "german": "– Was?",
-      "chinese": "- 什么？"
+      "chinese": "– 什么？"
     },
     {
       "id": "c25",
@@ -203,7 +439,15 @@
       "startTime": 94.96,
       "endTime": 98.08,
       "german": "– Er hatte einen Herzinfarkt und muss operiert werden.",
-      "chinese": "– 他心脏病发作，需要手术。"
+      "chinese": "– 他突发心肌梗塞，必须做手术。",
+      "liaisons": [
+        {
+          "phrase": "muss operiert",
+          "spoken": "mus-soperiert [mʊs‿opəˈʁiːɐ̯t]",
+          "type": "linking",
+          "note": "muss 尾音 s 与 operiert 首元音跨词连读。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +455,21 @@
       "startTime": 100.36,
       "endTime": 104.4,
       "german": "– Das tut mir leid. Aber es ist nicht deine Schuld.",
-      "chinese": "- 我对此感到抱歉。但这不是你的错。"
+      "chinese": "– 听到这个我很难过，但这不是你的错。",
+      "liaisons": [
+        {
+          "phrase": "es ist",
+          "spoken": "e-sist [ɛs‿ɪst]",
+          "type": "linking",
+          "note": "高频主系搭配连读，减少喉塞停顿。"
+        },
+        {
+          "phrase": "nicht deine",
+          "spoken": "nich deine [nɪç ˈdaɪ̯nə]",
+          "type": "elision",
+          "note": "辅音 d- 前的 nicht 在口语中常吞掉词尾 -t。"
+        }
+      ]
     },
     {
       "id": "c27",

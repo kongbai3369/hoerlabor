@@ -11,7 +11,15 @@
       "startTime": 7.28,
       "endTime": 8.88,
       "german": "– Auf gar keinen Fall!",
-      "chinese": "——绝对不行！"
+      "chinese": "– 绝对不行！",
+      "liaisons": [
+        {
+          "phrase": "keinen",
+          "spoken": "kei-nn̩ [ˈkaɪ̯nən / kaɪ̯nː]",
+          "type": "assimilation",
+          "note": "词尾 -en 的 e 脱落，两个 n 融合成延长的鼻音，强调否定语气时尤其明显。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,21 @@
       "startTime": 8.92,
       "endTime": 11.76,
       "german": "– Aber wieso? Dadurch ist das Risiko für euch nicht so hoch.",
-      "chinese": "- 但为什么？这意味着您面临的风险并不高。"
+      "chinese": "– 可是为什么呀？这样一来，你们承担的风险就没那么高了。",
+      "liaisons": [
+        {
+          "phrase": "für euch",
+          "spoken": "fü-reuch [fyːɐ̯‿ɔɪ̯ç]",
+          "type": "linking",
+          "note": "介词 für 词尾弱化 r 与代词 euch 复合元音连读，喉塞音弱化，过渡顺滑。"
+        },
+        {
+          "phrase": "nicht so",
+          "spoken": "nich-so [nɪç‿zoː]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在辅音 s 前常脱落，仅保留 ch 并顺势滑向 so。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,21 @@
       "startTime": 11.8,
       "endTime": 13.52,
       "german": "– Pepe, ich weiß nicht, ob du uns richtig verstanden hast,",
-      "chinese": "– Pepe，我不知道你是否理解正确，"
+      "chinese": "– 佩佩，我不知道你有没有听明白我们的意思，",
+      "liaisons": [
+        {
+          "phrase": "weiß nicht",
+          "spoken": "weiß-nich [vaɪ̯s‿nɪç]",
+          "type": "elision",
+          "note": "口语中 nicht 词尾 t 常弱读脱落，短句停顿前读成 weiß-nich 更地道。"
+        },
+        {
+          "phrase": "du uns",
+          "spoken": "du-uns [duː‿ʊns]",
+          "type": "linking",
+          "note": "两个连续元音间的喉塞音在快语速中弱化，由 du 直接滑入弱读的 uns。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +71,15 @@
       "startTime": 13.56,
       "endTime": 15.08,
       "german": "aber es gibt kein Risiko mehr,",
-      "chinese": "但已经没有风险了"
+      "chinese": "但现在已经没有什么风险可言了，",
+      "liaisons": [
+        {
+          "phrase": "aber es",
+          "spoken": "a-be-res [ˈaːbɐ‿ɛs]",
+          "type": "linking",
+          "note": "aber 词尾元音化 r 与弱读代词 es 自然连读，听感接近“a-ber-es”。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +87,15 @@
       "startTime": 15.12,
       "endTime": 17.08,
       "german": "weil es nämlich keinen Deal mehr gibt.",
-      "chinese": "因为不再有交易了。"
+      "chinese": "因为这笔交易根本就不存在了。",
+      "liaisons": [
+        {
+          "phrase": "weil es",
+          "spoken": "wei-les [ˈvaɪ̯l‿əs]",
+          "type": "linking",
+          "note": "连词 weil 尾音 l 与弱读代词 es 跨词连读，喉塞音弱化，听感似“wei-les”。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +103,21 @@
       "startTime": 17.24,
       "endTime": 19.2,
       "german": "– Ich weiß auch nicht, ob das ’ne gute Idee ist.",
-      "chinese": "– 我也不知道这是否是一个好主意。"
+      "chinese": "– 我也不知道这算不算个好主意。",
+      "liaisons": [
+        {
+          "phrase": "weiß auch",
+          "spoken": "wei-ßauch [vaɪ̯s‿aʊ̯x]",
+          "type": "linking",
+          "note": "动词 weiß 尾音 s 与 auch 首元音跨词连读，中间无停顿，听感像“wei-ßauch”。"
+        },
+        {
+          "phrase": "’ne",
+          "spoken": "ne [nə]",
+          "type": "contraction",
+          "note": "口语中不定冠词 eine 常省略词首 ei- 缩略为轻短的 ’ne，贴紧后词读出。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +125,21 @@
       "startTime": 19.24,
       "endTime": 21.76,
       "german": "Der will für sein Geld 50 Prozent von unserem Geschäft haben!",
-      "chinese": "他想用他的钱获得我们 50% 的业务！"
+      "chinese": "他出了钱，就想占我们生意 50% 的股份！",
+      "liaisons": [
+        {
+          "phrase": "von unserem",
+          "spoken": "vo-nun-srem [fɔn‿ˈʊnzʁəm]",
+          "type": "linking",
+          "note": "介词 von 尾音 n 与 unserem 首元音连读，且 unserem 中间 e 常轻弱。"
+        },
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "句末动词词尾 -en 脱落，b 同化鼻音为双唇音 m，口语中常收尾为 ham。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +147,15 @@
       "startTime": 21.8,
       "endTime": 22.72,
       "german": "Das ist viel zu viel!",
-      "chinese": "这太过分了！"
+      "chinese": "这要得也太多了！",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "Da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "常见起句连读，das 尾音 s 与 ist 首元音连成一片，弱化中间停顿。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +163,15 @@
       "startTime": 22.76,
       "endTime": 24.96,
       "german": "– Das war doch klar, dass der uns nicht einfach so viel Geld gibt.",
-      "chinese": "– 很明显他不会只给我们那么多钱。"
+      "chinese": "– 这不是很明显嘛，他不可能平白无故给我们这么多钱。",
+      "liaisons": [
+        {
+          "phrase": "nicht einfach",
+          "spoken": "nich-tein-fach [nɪçt‿ˈaɪ̯nfax]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与 einfach 首元音跨词连读，消除喉塞音断开感，连读更紧凑。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +179,15 @@
       "startTime": 25.0,
       "endTime": 26.08,
       "german": "– Nein, das war nicht klar.",
-      "chinese": "– 不，这还不清楚。"
+      "chinese": "– 不，这之前可没说清楚。",
+      "liaisons": [
+        {
+          "phrase": "nicht klar",
+          "spoken": "nich-klar [nɪç‿klaːɐ̯]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在辅音 k 前常弱化脱落，避免连续爆破，只发 ch 后接 klar。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +195,21 @@
       "startTime": 26.12,
       "endTime": 28.52,
       "german": "Und ich hätte nicht gedacht, dass er euer Geschäftspartner werden will",
-      "chinese": "我不认为他会想成为你的商业伙伴"
+      "chinese": "而且我也没想到，他竟然想成为你们的合伙人，",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "Un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "句首 Und 词尾辅音与代词 ich 首元音连读，听感类似“Un-dich”。"
+        },
+        {
+          "phrase": "dass er",
+          "spoken": "das-ser [das‿eːɐ̯]",
+          "type": "linking",
+          "note": "连词 dass 词尾 s 与代词 er 跨词连读，听感接近“das-ser”，代词轻读。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +217,15 @@
       "startTime": 28.56,
       "endTime": 29.88,
       "german": "und 50 Prozent fordert.",
-      "chinese": "并要求百分之五十。"
+      "chinese": "还要占 50% 的股份。",
+      "liaisons": [
+        {
+          "phrase": "und",
+          "spoken": "un [ʊn]",
+          "type": "elision",
+          "note": "连词 und 在辅音 f 前词尾 d 常弱读脱落，直接读成 un 后接数字。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +233,21 @@
       "startTime": 29.92,
       "endTime": 32.32,
       "german": "– Die bekommt er ganz sicher nicht, denn wir brauchen ihn nicht.",
-      "chinese": "– 他肯定不会得到它，因为我们不需要他。"
+      "chinese": "– 他休想拿到，因为我们根本不需要他。",
+      "liaisons": [
+        {
+          "phrase": "bekommt er",
+          "spoken": "be-komm-ter [bəˈkɔmt‿eːɐ̯]",
+          "type": "linking",
+          "note": "动词 bekommt 尾音 t 与弱读代词 er 连读，喉塞音弱化，听感似“bekomm-ter”。"
+        },
+        {
+          "phrase": "brauchen ihn",
+          "spoken": "brau-chn̩-ihn [ˈbʁaʊ̯xn̩‿iːn]",
+          "type": "linking",
+          "note": "brauchen 词尾缩减为成音节 n 后，直接与弱读代词 ihn 连读，中间不停顿。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +255,15 @@
       "startTime": 32.36,
       "endTime": 33.64,
       "german": "– Ich arbeite jedenfalls nicht umsonst.",
-      "chinese": "– 无论如何，我不是免费工作的。"
+      "chinese": "– 反正我可不想白干活。",
+      "liaisons": [
+        {
+          "phrase": "nicht umsonst",
+          "spoken": "nich-tum-sonst [nɪçt‿ʊmˈzɔnst]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与 umsonst 首元音连读，听感接近“nich-tumsonst”。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +271,21 @@
       "startTime": 33.68,
       "endTime": 35.2,
       "german": "– Das sollst du auch nicht.",
-      "chinese": "– 你也不应该那样做。"
+      "chinese": "– 我们也没打算让你白干。",
+      "liaisons": [
+        {
+          "phrase": "sollst du",
+          "spoken": "soll-stu / soll-ste [ˈzɔlstʊ / ˈzɔlstə]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与主语 du 在倒装时融合缩读，d 被前音同化吸收，听感像 sollste。"
+        },
+        {
+          "phrase": "du auch",
+          "spoken": "du-auch [duː‿aʊ̯x]",
+          "type": "linking",
+          "note": "两个元音相遇时喉塞音弱化，口语中直接由 u 滑向 auch，保持语流不断。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +293,7 @@
       "startTime": 35.76,
       "endTime": 37.92,
       "german": "Mir war die ganze Sache sowieso viel zu riskant!",
-      "chinese": "无论如何，整件事对我来说太冒险了！"
+      "chinese": "反正整件事在我看来本来就太冒险了！"
     },
     {
       "id": "c17",
@@ -139,7 +301,7 @@
       "startTime": 37.96,
       "endTime": 38.6,
       "german": "– Tarek …",
-      "chinese": "——塔里克……"
+      "chinese": "– 塔里克……"
     },
     {
       "id": "c18",
@@ -147,7 +309,7 @@
       "startTime": 38.64,
       "endTime": 39.84,
       "german": "– Was denn?",
-      "chinese": "- 什么？"
+      "chinese": "– 怎么了？"
     },
     {
       "id": "c19",
@@ -155,7 +317,21 @@
       "startTime": 39.96,
       "endTime": 42.48,
       "german": "Mich wundert, dass du unser Restaurant größer machen willst.",
-      "chinese": "我很惊讶你想让我们的餐厅更大。"
+      "chinese": "我倒是很奇怪，你干嘛想把我们的餐厅做大。",
+      "liaisons": [
+        {
+          "phrase": "du unser",
+          "spoken": "du-un-ser [duː‿ˈʊnzɐ]",
+          "type": "linking",
+          "note": "代词 du 尾元音与 unser 首元音连读，弱化喉塞音，快读时元音衔接顺滑。"
+        },
+        {
+          "phrase": "machen",
+          "spoken": "ma-chn̩ [ˈmaxn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 的 e 脱落，ch 后直接接成音节鼻音 n，发音省力且地道。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +339,15 @@
       "startTime": 43.2,
       "endTime": 44.08,
       "german": "Bist du unzufrieden?",
-      "chinese": "你不满意吗？"
+      "chinese": "你对现状不满意吗？",
+      "liaisons": [
+        {
+          "phrase": "Bist du",
+          "spoken": "bis-tu / bis-te [ˈbɪstʊ / ˈbɪstə]",
+          "type": "contraction",
+          "note": "疑问句中 bist 与 du 融合缩读，d 被 t 同化吸收，口语中常听成 biste。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +355,7 @@
       "startTime": 44.12,
       "endTime": 45.32,
       "german": "– Nein.",
-      "chinese": "- 不。"
+      "chinese": "– 没有。"
     },
     {
       "id": "c22",
@@ -179,7 +363,15 @@
       "startTime": 45.68,
       "endTime": 48.16,
       "german": "– Max? Was ist der Plan?",
-      "chinese": "- 最大限度？计划是什么？"
+      "chinese": "– 马克斯？那我们现在打算怎么办？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "Wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "疑问词 Was 尾音 s 与 ist 首元音连读，口语快读时常合并为“wa-sist”。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +379,7 @@
       "startTime": 52.2,
       "endTime": 54.56,
       "german": "– Es tut mir leid, Pepe. Tarek hat recht.",
-      "chinese": "– 对不起，佩佩。塔里克是对的。"
+      "chinese": "– 抱歉，佩佩。塔里克说得对。"
     },
     {
       "id": "c24",
@@ -195,7 +387,21 @@
       "startTime": 54.68,
       "endTime": 57.12,
       "german": "Es ist unser Restaurant. Wir wollen keinen Investor.",
-      "chinese": "这是我们的餐厅。我们不需要投资者。"
+      "chinese": "这是我们的餐厅，我们不需要投资人。",
+      "liaisons": [
+        {
+          "phrase": "Es ist",
+          "spoken": "E-sist [ɛs‿ɪst]",
+          "type": "linking",
+          "note": "高频起句连读，Es 尾音 s 与 ist 首元音连为一体，听感像“E-sist”。"
+        },
+        {
+          "phrase": "keinen Investor",
+          "spoken": "kei-ne-nIn-ves-tor [ˈkaɪ̯nən‿ɪnˈvɛstɔɐ̯]",
+          "type": "linking",
+          "note": "keinen 尾音 n 与 Investor 首元音 i 跨词连读，减弱喉塞音硬起音。"
+        }
+      ]
     }
   ]
 }

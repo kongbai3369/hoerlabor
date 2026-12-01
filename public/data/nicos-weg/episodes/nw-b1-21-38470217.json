@@ -11,7 +11,15 @@
       "startTime": 11.8,
       "endTime": 14.24,
       "german": "– Hallo, Pepe. Danke, dass du so schnell kommen konntest.",
-      "chinese": "– 你好，佩佩。感谢您能这么快就来。"
+      "chinese": "– 你好，佩佩。谢谢你能这么快赶过来。",
+      "liaisons": [
+        {
+          "phrase": "kommen konntest",
+          "spoken": "kom-mn̩ konn-test [ˈkɔmm̩ ˈkɔntəst]",
+          "type": "assimilation",
+          "note": "口语中词尾 -en 弱化同化为成音节鼻音，读作紧凑的 kom-mn，不要把 e 发得过重。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 14.32,
       "endTime": 15.6,
       "german": "– Worum geht's denn?",
-      "chinese": "– 这是关于什么的？"
+      "chinese": "– 到底出什么事了？",
+      "liaisons": [
+        {
+          "phrase": "geht's",
+          "spoken": "gehts [ɡeːts]",
+          "type": "contraction",
+          "note": "geht es 缩略为 geht's，省去 es 的元音，ts 连成一个清塞擦音，听感干脆利落。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,15 @@
       "startTime": 15.68,
       "endTime": 19.8,
       "german": "– Ich habe ein Problem mit meiner Webseite.",
-      "chinese": "– 我的网站有问题。"
+      "chinese": "– 我的网站出了点问题。",
+      "liaisons": [
+        {
+          "phrase": "habe ein",
+          "spoken": "ha-bein [ˈhaːbə‿aɪ̯n]",
+          "type": "linking",
+          "note": "快语速中词尾弱元音与 ein 的喉塞音弱化，连读滑向双元音，使整句话流畅自然。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +59,15 @@
       "startTime": 20.16,
       "endTime": 21.96,
       "german": "Ich habe gestern Abend ziemlich lange versucht …",
-      "chinese": "昨晚试了好久..."
+      "chinese": "我昨晚试了好久……",
+      "liaisons": [
+        {
+          "phrase": "gestern Abend",
+          "spoken": "ges-ter-nA-bend [ˈɡɛstɐn‿ˈaːbn̩t]",
+          "type": "linking",
+          "note": "前词尾鼻音 -n 跨越词界与 Abend 首元音轻柔连读，弱化喉塞音停顿，节奏更连贯。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +75,15 @@
       "startTime": 22.0,
       "endTime": 23.6,
       "german": "– Zeig mal her!",
-      "chinese": "- 给我看看！"
+      "chinese": "– 给我看看！",
+      "liaisons": [
+        {
+          "phrase": "Zeig mal",
+          "spoken": "zeig ma [tsaɪ̯k ma]",
+          "type": "elision",
+          "note": "语气词 mal 位于句中常轻读且词尾 -l 易弱化脱落，注意重音落在动词 Zeig 上。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +91,7 @@
       "startTime": 26.92,
       "endTime": 28.68,
       "german": "So, bitte!",
-      "chinese": "就这样吧！"
+      "chinese": "好，给你看！"
     },
     {
       "id": "c7",
@@ -59,7 +99,21 @@
       "startTime": 29.8,
       "endTime": 31.4,
       "german": "– Das hast du mir aber anders gezeigt.",
-      "chinese": "– 但你向我展示了不同的一面。"
+      "chinese": "– 可你之前给我看的不是这样啊。",
+      "liaisons": [
+        {
+          "phrase": "hast du",
+          "spoken": "has-tu / has-te [ˈhastə]",
+          "type": "contraction",
+          "note": "hast 与 du 高频连用时清化融合，听感接近 haste，代词 du 的元音读得极轻短。"
+        },
+        {
+          "phrase": "mir aber",
+          "spoken": "mie-ra-ber [miːɐ̯‿ˈaːbɐ]",
+          "type": "linking",
+          "note": "词尾弱化 r 音与 aber 首元音自然衔接，减少生硬的喉塞停顿，顺滑带出转折语气。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +121,21 @@
       "startTime": 31.44,
       "endTime": 34.52,
       "german": "– Ja, schon okay. Frauen und Technik, das passt eben nicht zusammen.",
-      "chinese": "– 是的，没关系。女性和技术不能混为一谈。"
+      "chinese": "– 行吧，算了。女人和科技，本来就不搭边。",
+      "liaisons": [
+        {
+          "phrase": "Frauen und Technik",
+          "spoken": "Frau-en un Tech-nik",
+          "type": "elision",
+          "note": "连词 und 处于非重读位且在辅音前常弱读并吞掉词尾 -d，轻快带过即可。"
+        },
+        {
+          "phrase": "passt eben",
+          "spoken": "pass-te-bn̩ [past‿ˈeːbn̩]",
+          "type": "linking",
+          "note": "passt 词尾 -t 与 eben 首元音连读，同时 eben 词尾常同化为成音节鼻音 -bn̩。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +143,15 @@
       "startTime": 34.8,
       "endTime": 36.84,
       "german": "Immerhin kannst du Fahrräder reparieren.",
-      "chinese": "至少你可以修理自行车。"
+      "chinese": "好歹你还会修自行车呢。",
+      "liaisons": [
+        {
+          "phrase": "kannst du",
+          "spoken": "kanns-te [ˈkanstə]",
+          "type": "contraction",
+          "note": "口语高频融合，kannst 的 t 与 du 紧贴并弱化 du 的元音，常听作连贯的 kannste。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +159,7 @@
       "startTime": 36.96,
       "endTime": 38.36,
       "german": "– Entschuldigung?",
-      "chinese": "- 打扰一下？"
+      "chinese": "– 你说什么？"
     },
     {
       "id": "c11",
@@ -91,7 +167,15 @@
       "startTime": 38.44,
       "endTime": 40.44,
       "german": "– Was? Das war ’n Kompliment.",
-      "chinese": "- 什么？那是一种恭维。"
+      "chinese": "– 干嘛？那可是句夸奖。",
+      "liaisons": [
+        {
+          "phrase": "war ’n",
+          "spoken": "warn [vaːɐ̯n]",
+          "type": "contraction",
+          "note": "ein 缩略为 ’n 并直接附着在 war 后，合并成单音节听感，轻滑带出鼻音收尾。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +183,15 @@
       "startTime": 40.56,
       "endTime": 42.8,
       "german": "– Das soll ein Kompliment gewesen sein?",
-      "chinese": "——这应该是一种恭维吗？"
+      "chinese": "– 这也算夸奖吗？",
+      "liaisons": [
+        {
+          "phrase": "soll ein",
+          "spoken": "sol-lein [zɔl‿aɪ̯n]",
+          "type": "linking",
+          "note": "soll 词尾 -l 与不定冠词 ein 跨词连读，取消词间停顿，使反问语气更紧密连贯。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +199,15 @@
       "startTime": 42.92,
       "endTime": 44.56,
       "german": "Du hast ja keine Ahnung.",
-      "chinese": "你不知道。"
+      "chinese": "你简直一点儿也不懂。",
+      "liaisons": [
+        {
+          "phrase": "keine Ahnung",
+          "spoken": "kei-ne‿Ah-nung [ˈkaɪ̯nə‿ˈaːnʊŋ]",
+          "type": "linking",
+          "note": "keine 词尾弱元音顺滑过渡到 Ahnung 重读长元音，语气强调时仅轻微保留节奏边界。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +215,15 @@
       "startTime": 44.68,
       "endTime": 46.88,
       "german": "„Frauen und Technik“ – was für ein blödes Klischee!",
-      "chinese": "“女性与技术”——多么愚蠢的陈词滥调！"
+      "chinese": "“女人和科技”——真是愚蠢的刻板印象！",
+      "liaisons": [
+        {
+          "phrase": "Frauen und",
+          "spoken": "Frau-en un",
+          "type": "elision",
+          "note": "und 处于非重读连接位时元音央化、词尾 -d 常脱落，与前词尾鼻音顺畅衔接。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +231,21 @@
       "startTime": 46.92,
       "endTime": 50.08,
       "german": "– Okay. Aber jetzt konzentrier dich mal wieder auf die Webseite.",
-      "chinese": "- 好的。但现在再次将注意力集中在网站上。"
+      "chinese": "– 好啦。但现在先把注意力放回网站上吧。",
+      "liaisons": [
+        {
+          "phrase": "jetzt konzentrier",
+          "spoken": "jetz kon-zen-trier",
+          "type": "elision",
+          "note": "辅音群密集时 jetzt 词尾 -t 常省略，直接从 s 过渡到下一词首辅音 k，省力不卡顿。"
+        },
+        {
+          "phrase": "mal wieder",
+          "spoken": "ma wie-der",
+          "type": "elision",
+          "note": "语气词 mal 在句中轻读，词尾 -l 常弱化近乎听不见，仅留短促的 ma 音。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +253,21 @@
       "startTime": 50.16,
       "endTime": 52.48,
       "german": "Also, mach es so, wie ich’s dir gezeigt hab.",
-      "chinese": "所以，按照我向你展示的方式去做。"
+      "chinese": "来，照着我教过你的那样做。",
+      "liaisons": [
+        {
+          "phrase": "ich’s",
+          "spoken": "ichs [ɪçs]",
+          "type": "contraction",
+          "note": "ich es 缩略融合为 ich’s，s 音直接接在软腭擦音 ch 后，节省一个完整音节。"
+        },
+        {
+          "phrase": "gezeigt hab",
+          "spoken": "ge-zeigt hap [ɡəˈtsaɪ̯kt hap]",
+          "type": "elision",
+          "note": "第一人称 habe 口语省去词尾 -e 变成 hab，并与前词尾 t 短促衔接。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +275,21 @@
       "startTime": 52.92,
       "endTime": 55.68,
       "german": "Ist eigentlich ganz einfach – sogar für Frauen.",
-      "chinese": "这实际上很容易——即使对于女性来说也是如此。"
+      "chinese": "其实特别简单——哪怕对女人来说也是。",
+      "liaisons": [
+        {
+          "phrase": "Ist eigentlich",
+          "spoken": "is-tei-gent-lich [ɪst‿ˈaɪ̯ɡn̩tlɪç]",
+          "type": "linking",
+          "note": "句首动词 Ist 词尾 -t 与 eigentlich 首元音跨词连音，听起来像一体化的 is-teigentlich。"
+        },
+        {
+          "phrase": "ganz einfach",
+          "spoken": "gan-zein-fach [ɡants‿ˈaɪ̯nfax]",
+          "type": "linking",
+          "note": "ganz 词尾塞擦音 z 与 einfach 双元音连读，保持清晰 s 摩擦再滑向 ei。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +297,15 @@
       "startTime": 55.72,
       "endTime": 57.04,
       "german": "– Du machst es schon wieder!",
-      "chinese": "– 你又这么做了！"
+      "chinese": "– 你又来了！",
+      "liaisons": [
+        {
+          "phrase": "machst es",
+          "spoken": "machs-tes [maxst‿əs]",
+          "type": "linking",
+          "note": "machst 词尾 -st 与弱读代词 es 紧密连读，es 的 e 音弱化为轻短的央元音。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +313,7 @@
       "startTime": 57.08,
       "endTime": 57.92,
       "german": "– Was denn?",
-      "chinese": "- 什么？"
+      "chinese": "– 又怎么了？"
     },
     {
       "id": "c20",
@@ -163,7 +321,7 @@
       "startTime": 57.96,
       "endTime": 60.2,
       "german": "– Na, „sogar für Frauen“.",
-      "chinese": "– 嗯，“即使是女性”。"
+      "chinese": "– 就是那句“哪怕对女人来说”啊。"
     },
     {
       "id": "c21",
@@ -171,7 +329,21 @@
       "startTime": 60.52,
       "endTime": 64.44,
       "german": "Es muss aber nicht immer alles ganz einfach sein, damit ich es verstehe.",
-      "chinese": "但一切并不总是非常简单才能让我理解。"
+      "chinese": "用不着什么都弄得那么简单，我也能听懂。",
+      "liaisons": [
+        {
+          "phrase": "nicht immer",
+          "spoken": "nich-tim-mer [nɪçt‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "nicht 词尾 t 在元音前保留并与 immer 连音，避免刻意断句，使句子节奏更稳。"
+        },
+        {
+          "phrase": "damit ich es",
+          "spoken": "da-mi-ti-ches [daˈmɪt‿ɪç‿əs]",
+          "type": "linking",
+          "note": "三个短词在语流中几乎无间断串联，t 与 ich、ch 与 es 依次跨词连音，节奏轻快。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +351,15 @@
       "startTime": 64.52,
       "endTime": 67.96,
       "german": "Es gibt bestimmt jede Menge Frauen, die besser programmieren können als du!",
-      "chinese": "肯定有很多女性的编码能力比您更好！"
+      "chinese": "肯定有大把女生编程比你厉害得多！",
+      "liaisons": [
+        {
+          "phrase": "können als du",
+          "spoken": "kön-nən al-sdu",
+          "type": "linking",
+          "note": "können 轻读后与 als 顺畅衔接，als 词尾 s 紧接 du，整组词一气呵成。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +367,21 @@
       "startTime": 68.0,
       "endTime": 71.68,
       "german": "– Ja, das kann sein, aber trotzdem gibt es Unterschiede zwischen Männern und Frauen.",
-      "chinese": "– 是的，情况确实如此，但男女之间仍然存在差异。"
+      "chinese": "– 行吧，也许有，但男女之间还是存在差异的。",
+      "liaisons": [
+        {
+          "phrase": "gibt es",
+          "spoken": "gib-tes [ɡiːpt‿əs]",
+          "type": "linking",
+          "note": "gibt 词尾清辅音与弱读的 es 连读成 gib-tes，口语极高频率也可缩为 gibt’s。"
+        },
+        {
+          "phrase": "Männern und Frauen",
+          "spoken": "Män-nern un Frau-en",
+          "type": "elision",
+          "note": "und 处于非重读连接位时词尾 -d 常脱落弱读为 un，让并列名词节奏更自然。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +389,21 @@
       "startTime": 71.72,
       "endTime": 75.24,
       "german": "Und ich kenne ziemlich viele Frauen, die eben nicht mit Computern umgehen können.",
-      "chinese": "我认识很多不会使用电脑的女性。"
+      "chinese": "而且我认识不少女生，就是不太会用电脑。",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "句首 Und 弱读时词尾辅音与 ich 连读，避免把 Und 读成重读爆破音。"
+        },
+        {
+          "phrase": "Computern umgehen",
+          "spoken": "Com-pu-ter-num-gehn",
+          "type": "linking",
+          "note": "Computern 词尾鼻音 -n 与 umgehen 首元音连音，听起来如 -numgehen，顺滑带过。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +411,7 @@
       "startTime": 76.12,
       "endTime": 77.04,
       "german": "– Aha?",
-      "chinese": "– 啊？"
+      "chinese": "– 哦，是吗？"
     },
     {
       "id": "c26",
@@ -211,7 +419,15 @@
       "startTime": 77.2,
       "endTime": 78.36,
       "german": "So ein Unsinn!",
-      "chinese": "真是胡说八道！"
+      "chinese": "简直胡说八道！",
+      "liaisons": [
+        {
+          "phrase": "So ein",
+          "spoken": "so-ein [zoː‿aɪ̯n]",
+          "type": "linking",
+          "note": "两个元音相连时日常口语常弱化喉塞音，直接从 o 滑向双元音 ei，甚至缩为 so ’n。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +435,15 @@
       "startTime": 78.44,
       "endTime": 83.24,
       "german": "– Ja. Ich finde, die meisten Frauen machen irgendwie alles komplizierter, als es ist.",
-      "chinese": "- 是的。我认为大多数女性都以某种方式让事情变得比实际情况更复杂。"
+      "chinese": "– 对啊。我觉得大多数女生总爱把事情搞得比原本复杂。",
+      "liaisons": [
+        {
+          "phrase": "als es ist",
+          "spoken": "al-se-sist [als‿əs‿ɪst]",
+          "type": "linking",
+          "note": "三个高频单音节词连续跨词连音，词尾 ist 的 -t 在句末口语中常轻读弱化。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -235,7 +459,15 @@
       "startTime": 86.84,
       "endTime": 89.6,
       "german": "Ich finde nicht, dass das typisch weiblich ist.",
-      "chinese": "我认为这不是典型的女性。"
+      "chinese": "我不觉得这是女性特有的毛病。",
+      "liaisons": [
+        {
+          "phrase": "weiblich ist",
+          "spoken": "weib-li-chist",
+          "type": "linking",
+          "note": "weiblich 词尾轻擦音 ch 与句末系动词 ist 自然连音，注意 ist 轻读不重读。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +475,21 @@
       "startTime": 90.28,
       "endTime": 92.28,
       "german": "– Machen wir jetzt weiter mit der Webseite?",
-      "chinese": "– 我们现在继续该网站吗？"
+      "chinese": "– 我们现在能继续弄网站了吗？",
+      "liaisons": [
+        {
+          "phrase": "Machen wir",
+          "spoken": "ma-chn̩ wir",
+          "type": "assimilation",
+          "note": "快语速中 machen 词尾 -en 缩减为鼻音与 wir 紧贴，听感接近短促的两音节 mach-n wir。"
+        },
+        {
+          "phrase": "jetzt weiter",
+          "spoken": "jetz wei-ter",
+          "type": "elision",
+          "note": "jetzt 词尾 -t 在后续辅音 w 前常省略脱落，使语流过渡更省力。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +497,7 @@
       "startTime": 92.56,
       "endTime": 94.08,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 行。"
     },
     {
       "id": "c32",
@@ -259,7 +505,15 @@
       "startTime": 97.4,
       "endTime": 98.92,
       "german": "– Wie wär’s mit Pink?",
-      "chinese": "– 粉色怎么样？"
+      "chinese": "– 用粉色怎么样？",
+      "liaisons": [
+        {
+          "phrase": "wär’s",
+          "spoken": "wärs [vɛːɐ̯s]",
+          "type": "contraction",
+          "note": "wäre es 缩略为 wär’s，合并词尾弱元音与 es，是德语口语提建议时的经典高频缩略。"
+        }
+      ]
     }
   ]
 }

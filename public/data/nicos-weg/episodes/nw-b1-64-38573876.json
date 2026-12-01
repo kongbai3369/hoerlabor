@@ -11,7 +11,21 @@
       "startTime": 11.28,
       "endTime": 14.2,
       "german": "– So, das war’s. Ich kann nicht mehr lernen.",
-      "chinese": "– 嗯，就是这样。我无法再学习了"
+      "chinese": "– 行了，就到这儿吧，我实在是学不动了。",
+      "liaisons": [
+        {
+          "phrase": "war’s",
+          "spoken": "war’s [vaːɐ̯s]",
+          "type": "contraction",
+          "note": "war es 的口语常见缩略，es 弱化并入词尾 -s 读作单音节。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "日常口语中 nicht 词尾 -t 常弱化脱落，读作 nich 更自然。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,21 @@
       "startTime": 14.68,
       "endTime": 15.8,
       "german": "– Was du bis jetzt nicht weißt,",
-      "chinese": "– 你还不知道的事"
+      "chinese": "– 你到现在还没记住的东西，",
+      "liaisons": [
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "口语中 jetzt 词尾 -t 常省去，直接轻快读作 jetz。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在后续辅音前常弱化脱落为 nich。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +55,21 @@
       "startTime": 15.84,
       "endTime": 18.0,
       "german": "wirst du in den nächsten zwei Stunden auch nicht mehr hinbekommen.",
-      "chinese": "在接下来的两个小时内你将无法做到这一点。"
+      "chinese": "就算再给你两个小时也背不下来了。",
+      "liaisons": [
+        {
+          "phrase": "wirst du",
+          "spoken": "wirs-tu / wirste [vɪʁst‿duː / ˈvɪʁstə]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与主语 du 融合缩读，口语常听成 wirs-tu 或 wirste。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "日常语流中 nicht 词尾 -t 常脱落弱读为 nich。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +77,21 @@
       "startTime": 18.08,
       "endTime": 19.8,
       "german": "Ruh dich lieber noch ein bisschen aus.",
-      "chinese": "你最好好好休息一下。"
+      "chinese": "你还是好好歇一会儿吧。",
+      "liaisons": [
+        {
+          "phrase": "noch ein",
+          "spoken": "no-chein [nɔx‿aɪ̯n]",
+          "type": "linking",
+          "note": "noch 尾音与不定冠词 ein 连读为 no-chein，减少词间停顿。"
+        },
+        {
+          "phrase": "bisschen aus",
+          "spoken": "bis-sche-naus [ˈbɪsçən‿aʊ̯s]",
+          "type": "linking",
+          "note": "bisschen 尾音 -n 与分离前缀 aus 首元音顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +99,15 @@
       "startTime": 19.84,
       "endTime": 21.64,
       "german": "– Da hast du recht.",
-      "chinese": "- 你说得对。"
+      "chinese": "– 你说得对。",
+      "liaisons": [
+        {
+          "phrase": "hast du",
+          "spoken": "has-tu / haste [hast‿duː / ˈhastə]",
+          "type": "contraction",
+          "note": "高频口语缩合，hast 词尾 -t 与 du 融合弱读为 has-tu 或 haste。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +115,7 @@
       "startTime": 24.04,
       "endTime": 25.52,
       "german": "– Überraschung!",
-      "chinese": "- 惊喜！"
+      "chinese": "– 惊喜来啦！"
     },
     {
       "id": "c7",
@@ -59,7 +123,15 @@
       "startTime": 25.56,
       "endTime": 26.72,
       "german": "– Was ist das?",
-      "chinese": "- 那是什么？"
+      "chinese": "– 这是什么呀？",
+      "liaisons": [
+        {
+          "phrase": "ist das",
+          "spoken": "is-das [ɪs das]",
+          "type": "elision",
+          "note": "口语中 ist 词尾 -t 常在辅音 d 前脱落，读作 is das 更顺滑。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +139,15 @@
       "startTime": 26.76,
       "endTime": 32.72,
       "german": "– Das hier? Das ist die Wahlbenachrichtigung für die Landtagswahl im nächsten Monat.",
-      "chinese": "——这里？这是下个月州选举的选举通知。"
+      "chinese": "– 这个吗？这是下个月州议会选举的选民通知单。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "Da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "代词 Das 尾音 -s 与 ist 首元音顺滑连读，接近 Da-sist。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +155,7 @@
       "startTime": 33.0,
       "endTime": 35.52,
       "german": "– Ich kann mich nie entscheiden: liberal, sozial …",
-      "chinese": "– 我永远无法决定：自由主义、社会主义……"
+      "chinese": "– 我每次都拿不定主意：自由派、社会派……"
     },
     {
       "id": "c10",
@@ -83,7 +163,15 @@
       "startTime": 35.56,
       "endTime": 39.56,
       "german": "– Na ja, also, Hauptsache, nicht konservativ!",
-      "chinese": "– 嗯，最主要的是不要保守！"
+      "chinese": "– 嗯，反正最关键的是，别投保守派就行！",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "口语中 nicht 词尾 -t 常弱化脱落，读作 nich 更地道。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +179,21 @@
       "startTime": 39.92,
       "endTime": 41.76,
       "german": "– Das kann man so auch nicht sagen.",
-      "chinese": "——你也不能这么说。"
+      "chinese": "– 话也不能这么说。",
+      "liaisons": [
+        {
+          "phrase": "so auch",
+          "spoken": "so-auch [zoː‿aʊ̯x]",
+          "type": "linking",
+          "note": "元音结尾的 so 与 auch 在口语中弱化喉塞音顺滑过渡。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "口语常省略 nicht 词尾 -t，直接读作 nich。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +201,21 @@
       "startTime": 42.2,
       "endTime": 44.44,
       "german": "– Wen oder was wählt man in Deutschland?",
-      "chinese": "– 您在德国投票给谁或什么？"
+      "chinese": "– 在德国大家投票都选谁或者选什么呀？",
+      "liaisons": [
+        {
+          "phrase": "Wen oder",
+          "spoken": "We-noder [veːn‿ˈoːdɐ]",
+          "type": "linking",
+          "note": "疑问词 Wen 尾音 -n 与 oder 首元音顺滑连读为 We-noder。"
+        },
+        {
+          "phrase": "man in",
+          "spoken": "ma-nin [man‿ɪn]",
+          "type": "linking",
+          "note": "不定代词 man 与介词 in 连读，弱化喉塞音后接近 ma-nin。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +223,15 @@
       "startTime": 44.48,
       "endTime": 47.76,
       "german": "– Es ist ein bisschen kompliziert.",
-      "chinese": "– 这有点复杂。"
+      "chinese": "– 这事儿有点复杂。",
+      "liaisons": [
+        {
+          "phrase": "Es ist ein",
+          "spoken": "E-sis-tein [əs‿ɪst‿aɪ̯n]",
+          "type": "linking",
+          "note": "es、ist 与 ein 连续跨词连读，语流如 E-sis-tein 般连贯。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +239,15 @@
       "startTime": 48.4,
       "endTime": 52.16,
       "german": "Also, im nächsten Monat wählen wir den Landtag",
-      "chinese": "所以，下个月我们将投票选出州议会"
+      "chinese": "这么说吧，下个月我们要选举州议会，",
+      "liaisons": [
+        {
+          "phrase": "wählen",
+          "spoken": "wähln [ˈvɛːln]",
+          "type": "elision",
+          "note": "非重读音节 e 弱化脱落，成音节 n 直接承接 l，读作 wähln。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +255,7 @@
       "startTime": 52.44,
       "endTime": 55.2,
       "german": "für das Bundesland, in dem wir wohnen.",
-      "chinese": "对于我们所居住的州。"
+      "chinese": "就是选举我们所居住的这个联邦州的议会。"
     },
     {
       "id": "c16",
@@ -131,7 +263,15 @@
       "startTime": 55.8,
       "endTime": 58.12,
       "german": "Dann gibt’s noch Kommunalwahl,",
-      "chinese": "然后就是地方选举，"
+      "chinese": "此外还有地方选举、",
+      "liaisons": [
+        {
+          "phrase": "gibt’s",
+          "spoken": "gibt’s [ɡiːpts]",
+          "type": "contraction",
+          "note": "gibt es 的高频口语缩略形式，连词尾一起紧凑读作单音节。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +279,15 @@
       "startTime": 58.32,
       "endTime": 61.08,
       "german": "Bundestagswahl und Europawahl.",
-      "chinese": "联邦选举和欧洲选举。"
+      "chinese": "联邦议院选举和欧洲议会选举。",
+      "liaisons": [
+        {
+          "phrase": "und Europawahl",
+          "spoken": "un-tEuropawahl [ʊnt‿ɔɪ̯ˈʁoːpaˌvaːl]",
+          "type": "linking",
+          "note": "连词 und 尾音化为清音 t 并与 Europawahl 首元音自然连读。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +295,21 @@
       "startTime": 61.4,
       "endTime": 64.52,
       "german": "– Sebastian versteht es scheinbar auch nicht so ganz.",
-      "chinese": "– 塞巴斯蒂安似乎也不太明白。"
+      "chinese": "– 塞巴斯蒂安看起来好像也不太明白。",
+      "liaisons": [
+        {
+          "phrase": "versteht es",
+          "spoken": "versteh-tes [fɛɐ̯ˈʃteːt‿əs]",
+          "type": "linking",
+          "note": "动词尾音 -t 与弱读代词 es 紧密连读，听感接近 versteh-tes。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "日常口语中 nicht 词尾 -t 常弱化脱落为 nich。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +317,15 @@
       "startTime": 64.56,
       "endTime": 68.0,
       "german": "– Also, ich versteh es gut genug, um keinen Quatsch zu wählen.",
-      "chinese": "– 嗯，我很了解，所以不会选择废话。"
+      "chinese": "– 咳，我懂得足够多，至少不会乱投票。",
+      "liaisons": [
+        {
+          "phrase": "versteh es",
+          "spoken": "verste-hes [fɛɐ̯ˈʃteː‿əs]",
+          "type": "linking",
+          "note": "动词省略词尾 -e 为 versteh，随后与代词 es 顺滑连读为 verste-hes。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +333,15 @@
       "startTime": 69.2,
       "endTime": 70.76,
       "german": "– Wir leben in einer Demokratie.",
-      "chinese": "– 我们生活在一个民主国家。"
+      "chinese": "– 我们生活在民主国家嘛。",
+      "liaisons": [
+        {
+          "phrase": "in einer",
+          "spoken": "i-neiner [ɪn‿ˈaɪ̯nɐ]",
+          "type": "linking",
+          "note": "介词 in 与不定冠词 einer 弱化喉塞音并顺滑连读为 i-neiner。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +349,15 @@
       "startTime": 70.8,
       "endTime": 72.76,
       "german": "Viele Meinungen sind erlaubt.",
-      "chinese": "许多意见都是被允许的。"
+      "chinese": "各种观点都是允许存在的。",
+      "liaisons": [
+        {
+          "phrase": "sind erlaubt",
+          "spoken": "sin-terlaubt [zɪnt‿ɛɐ̯ˈlaʊ̯pt]",
+          "type": "linking",
+          "note": "动词 sind 尾音清化为 t，并与 erlaubt 首元音连读为 sin-terlaubt。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +365,21 @@
       "startTime": 72.8,
       "endTime": 75.76,
       "german": "– Und wählt man eine Person oder eine Partei?",
-      "chinese": "– 你投票给一个人还是一个政党？"
+      "chinese": "– 那大家投票是选某个人，还是选某个政党呢？",
+      "liaisons": [
+        {
+          "phrase": "man eine",
+          "spoken": "ma-neine [man‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "代词 man 与 eine 首元音顺滑连读，接近 ma-neine。"
+        },
+        {
+          "phrase": "Person oder",
+          "spoken": "Perso-noder [pɛʁˈzoːn‿ˈoːdɐ]",
+          "type": "linking",
+          "note": "名词尾音 -n 与 oder 首元音连读，减弱停顿感。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +387,15 @@
       "startTime": 76.28,
       "endTime": 79.32,
       "german": "– Also, es ist so:",
-      "chinese": "– 嗯，是这样的："
+      "chinese": "– 呃，是这样的：",
+      "liaisons": [
+        {
+          "phrase": "es ist",
+          "spoken": "e-sist [əs‿ɪst]",
+          "type": "linking",
+          "note": "弱读代词 es 与动词 ist 连读为 e-sist，使口头解释衔接更紧凑。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +403,7 @@
       "startTime": 79.44,
       "endTime": 86.32,
       "german": "Mit der Erststimme wählt man den Kandidaten des jeweiligen Wahlkreises,",
-      "chinese": "通过第一票您选择相应选区的候选人，"
+      "chinese": "第一票用来选所在选区的候选人，"
     },
     {
       "id": "c25",
@@ -203,7 +411,7 @@
       "startTime": 86.36,
       "endTime": 88.88,
       "german": "mit der Zweitstimme die Partei.",
-      "chinese": "与第二票党。"
+      "chinese": "第二票则投给政党。"
     },
     {
       "id": "c26",
@@ -211,7 +419,21 @@
       "startTime": 89.24,
       "endTime": 93.28,
       "german": "Wenn eine Partei oder beziehungsweise wenn von einer Partei",
-      "chinese": "如果一方或一方"
+      "chinese": "如果一个政党——或者更准确地说，如果某个政党",
+      "liaisons": [
+        {
+          "phrase": "Wenn eine",
+          "spoken": "We-nneine [vɛn‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "连词 wenn 与 eine 首元音连读，弱化词间喉塞音。"
+        },
+        {
+          "phrase": "von einer",
+          "spoken": "vo-neiner [fɔn‿ˈaɪ̯nɐ]",
+          "type": "linking",
+          "note": "介词 von 与 einer 首元音顺滑连读，读作 vo-neiner。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +441,7 @@
       "startTime": 93.8,
       "endTime": 96.6,
       "german": "mehr Kandidaten gewählt wurden, als sie Sitze hat,",
-      "chinese": "当选的候选人多于其席位，"
+      "chinese": "当选的候选人人数超过了它按比例分得的议席数，"
     },
     {
       "id": "c28",
@@ -227,7 +449,15 @@
       "startTime": 96.64,
       "endTime": 99.4,
       "german": "dann gibt es Überhangmandate.",
-      "chinese": "还有悬而未决的任务。"
+      "chinese": "那就会产生超额议席。",
+      "liaisons": [
+        {
+          "phrase": "gibt es",
+          "spoken": "gib-tes / gibt’s [ɡiːpt‿əs]",
+          "type": "contraction",
+          "note": "口语中 gibt es 常紧缩连读，并常进一步缩略为 gibt’s。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +465,27 @@
       "startTime": 100.0,
       "endTime": 102.36,
       "german": "Aber so genau versteh ich das auch nicht.",
-      "chinese": "但我也不太明白。"
+      "chinese": "不过具体是怎么回事，我也不太搞得懂。",
+      "liaisons": [
+        {
+          "phrase": "versteh ich",
+          "spoken": "verste-hich [fɛɐ̯ˈʃteː‿ɪç]",
+          "type": "linking",
+          "note": "动词省略词尾 -e 为 versteh，随后与代词 ich 顺滑连读为 verste-hich。"
+        },
+        {
+          "phrase": "das auch",
+          "spoken": "da-sauch [das‿aʊ̯x]",
+          "type": "linking",
+          "note": "代词 das 尾音 -s 与 auch 首元音连读，接近 da-sauch。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "口语常弱化脱落 nicht 词尾 -t，轻读作 nich。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +493,7 @@
       "startTime": 102.4,
       "endTime": 103.88,
       "german": "– Aha …",
-      "chinese": "– 啊…"
+      "chinese": "– 哦，原来如此……"
     }
   ]
 }

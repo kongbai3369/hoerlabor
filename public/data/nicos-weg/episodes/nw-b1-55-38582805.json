@@ -11,7 +11,15 @@
       "startTime": 7.2,
       "endTime": 9.84,
       "german": "– Vielen Dank. Bis dann!",
-      "chinese": "- 谢谢。到时候见！"
+      "chinese": "– 非常感谢，回头见！",
+      "liaisons": [
+        {
+          "phrase": "Vielen Dank",
+          "spoken": "vie-ln̩ Dank",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音，与后面的 Dank 自然衔接。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,7 @@
       "startTime": 11.68,
       "endTime": 12.68,
       "german": "– Hey!",
-      "chinese": "-嘿！"
+      "chinese": "– 嗨！"
     },
     {
       "id": "c3",
@@ -27,7 +35,21 @@
       "startTime": 12.96,
       "endTime": 16.84,
       "german": "– Hallo! Die Al-Paschas haben uns für heute Abend zum Essen eingeladen.",
-      "chinese": "- 你好！阿尔帕夏邀请我们今晚共进晚餐。"
+      "chinese": "– 嗨！阿尔帕夏一家邀请我们今晚去吃晚饭。",
+      "liaisons": [
+        {
+          "phrase": "haben uns",
+          "spoken": "ha-bm̩ uns / ham uns",
+          "type": "assimilation",
+          "note": "haben 口语常缩读成 ham，再与 uns 顺滑连读。"
+        },
+        {
+          "phrase": "zum",
+          "spoken": "zum [t͡sʊm]",
+          "type": "contraction",
+          "note": "zu dem 的标准缩略形式，重音轻落，自然带过。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +57,7 @@
       "startTime": 16.92,
       "endTime": 19.28,
       "german": "– Ja? Wirklich?",
-      "chinese": "- 是的？真的吗？"
+      "chinese": "– 是吗？真的呀？"
     },
     {
       "id": "c5",
@@ -43,7 +65,15 @@
       "startTime": 19.56,
       "endTime": 22.88,
       "german": "– Als Dankeschön für den Flohmarkt und das Fahrrad.",
-      "chinese": "– 作为对跳蚤市场和自行车的感谢。"
+      "chinese": "– 说是感谢咱们之前跳蚤市场和自行车的事。",
+      "liaisons": [
+        {
+          "phrase": "und das",
+          "spoken": "un-das [ʊn‿das]",
+          "type": "elision",
+          "note": "und 词尾 d 在定冠词 das 前同化省略，直接连成 un-das。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +81,15 @@
       "startTime": 23.0,
       "endTime": 24.84,
       "german": "– Bin ich auch eingeladen?",
-      "chinese": "– 我也被邀请了吗？"
+      "chinese": "– 我也被邀请了吗？",
+      "liaisons": [
+        {
+          "phrase": "Bin ich",
+          "spoken": "bi-nich [bɪn‿ɪç]",
+          "type": "linking",
+          "note": "bin 尾音 n 与主语 ich 连读，听感如同“bi-nich”。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +97,15 @@
       "startTime": 24.92,
       "endTime": 29.0,
       "german": "– Ja, wieso nicht? Ich dachte, du bist mit Selma befreundet.",
-      "chinese": "– 是的，为什么不呢？我以为你和塞尔玛是朋友"
+      "chinese": "– 当然了，为什么不呢？我还以为你和塞尔玛是朋友呢。",
+      "liaisons": [
+        {
+          "phrase": "wieso nicht",
+          "spoken": "wie-so nich [viˈzoː nɪç]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在口语收尾中常弱读脱落，听感更轻巧。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +113,7 @@
       "startTime": 29.04,
       "endTime": 30.64,
       "german": "– Ja, schon.",
-      "chinese": "– 是的，是的。"
+      "chinese": "– 嗯，算是吧。"
     },
     {
       "id": "c9",
@@ -75,7 +121,15 @@
       "startTime": 33.52,
       "endTime": 35.6,
       "german": "– Was machst du?",
-      "chinese": "- 你在干什么？"
+      "chinese": "– 你在干嘛呢？",
+      "liaisons": [
+        {
+          "phrase": "machst du",
+          "spoken": "machs-tu / machs-te [ˈmaxstə]",
+          "type": "contraction",
+          "note": "动词尾音 st 与 du 在日常口语中常融合为 machste。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +137,7 @@
       "startTime": 35.64,
       "endTime": 38.4,
       "german": "– Ich erkundige mich nur nach Benimmregeln in Syrien.",
-      "chinese": "– 我只是想问一下叙利亚的礼仪规则。"
+      "chinese": "– 我只是在查一下叙利亚的社交礼仪。"
     },
     {
       "id": "c11",
@@ -91,7 +145,15 @@
       "startTime": 38.44,
       "endTime": 41.0,
       "german": "Mir ist heute schon etwas Peinliches passiert. Das reicht.",
-      "chinese": "今天我发生了一件尴尬的事。这就够了。"
+      "chinese": "今天我已经出过一次洋相了，可够受的了。",
+      "liaisons": [
+        {
+          "phrase": "Mir ist",
+          "spoken": "mie-rist [miːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "mir 的弱化 r 与 ist 首元音顺滑过渡，不额外停顿。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +161,7 @@
       "startTime": 41.04,
       "endTime": 43.92,
       "german": "Hier steht: „Wenn Sie eine syrische Familie begrüßen,",
-      "chinese": "上面写着：“当你问候叙利亚家庭时，"
+      "chinese": "上面写着：“当您向一个叙利亚家庭问好时，"
     },
     {
       "id": "c13",
@@ -107,7 +169,15 @@
       "startTime": 43.96,
       "endTime": 46.76,
       "german": "sollte der Mann der Frau nicht die Hand geben.",
-      "chinese": "男人不应该握女人的手。"
+      "chinese": "男士不宜与女士握手。",
+      "liaisons": [
+        {
+          "phrase": "nicht die",
+          "spoken": "nich die [nɪç diː]",
+          "type": "elision",
+          "note": "nicht 尾音 t 在辅音 d 前弱化脱落，顺滑过渡到 die。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +185,21 @@
       "startTime": 46.8,
       "endTime": 49.72,
       "german": "Das ist unüblich und gilt als unhöflich.",
-      "chinese": "这是不寻常的并且被认为是粗鲁的。"
+      "chinese": "这在当地并不常见，而且会被视为失礼。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 首元音连读，弱化首元音前的喉塞音。"
+        },
+        {
+          "phrase": "gilt als",
+          "spoken": "gil-tals [ɡɪlt‿als]",
+          "type": "linking",
+          "note": "gilt 尾音 t 与 als 首元音自然连读，节奏更顺畅。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +207,7 @@
       "startTime": 49.76,
       "endTime": 52.88,
       "german": "Außerdem wird sich nach dem Befinden der Familie erkundigt.“",
-      "chinese": "我们也会询问家人的情况。”"
+      "chinese": "此外，还应当询问对方家人的近况。”"
     },
     {
       "id": "c16",
@@ -131,7 +215,15 @@
       "startTime": 52.92,
       "endTime": 54.68,
       "german": "– Wir kennen die Familie überhaupt nicht.",
-      "chinese": "– 我们根本不认识这个家庭。"
+      "chinese": "– 可咱们跟人家一家子根本还不熟啊。",
+      "liaisons": [
+        {
+          "phrase": "überhaupt nicht",
+          "spoken": "ü-ber-haup nich",
+          "type": "elision",
+          "note": "两个词尾 t 连续出现时，口语中常轻读甚至省略词尾 t。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +231,15 @@
       "startTime": 54.72,
       "endTime": 57.32,
       "german": "– Ja und? Hier steht, es gehört sich so.",
-      "chinese": "- 是的，还有？这里说的是合适的。"
+      "chinese": "– 那又怎样？上面写着规矩就是这样的。",
+      "liaisons": [
+        {
+          "phrase": "Ja und",
+          "spoken": "ja-und [jaː‿ʊnt]",
+          "type": "linking",
+          "note": "感叹句中 ja 与 und 顺滑滑音连接，语气紧凑连贯。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +247,7 @@
       "startTime": 57.92,
       "endTime": 59.8,
       "german": "– Du nimmst das ganz schön ernst.",
-      "chinese": "– 你非常认真地对待这件事。"
+      "chinese": "– 你还挺把这事当真的嘛。"
     },
     {
       "id": "c19",
@@ -155,7 +255,7 @@
       "startTime": 59.84,
       "endTime": 61.12,
       "german": "– Hm?",
-      "chinese": "- 唔？"
+      "chinese": "– 嗯？"
     },
     {
       "id": "c20",
@@ -163,7 +263,15 @@
       "startTime": 62.2,
       "endTime": 65.28,
       "german": "– Hat das etwas mit dieser Selma zu tun?",
-      "chinese": "——这和这个塞尔玛有什么关系吗？"
+      "chinese": "– 这该不会跟那个塞尔玛有关吧？",
+      "liaisons": [
+        {
+          "phrase": "Hat das",
+          "spoken": "ha-das [hat‿das]",
+          "type": "assimilation",
+          "note": "相邻的清浊齿龈塞音 t 与 d 合并停顿，弱化第一个 t。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +279,7 @@
       "startTime": 65.64,
       "endTime": 66.8,
       "german": "– Nö.",
-      "chinese": "- 没有。"
+      "chinese": "– 才没有。"
     },
     {
       "id": "c22",
@@ -179,7 +287,7 @@
       "startTime": 69.32,
       "endTime": 70.4,
       "german": "– Hallo, ich bin Yara.",
-      "chinese": "– 你好，我是雅拉。"
+      "chinese": "– 您好，我叫雅拉。"
     },
     {
       "id": "c23",
@@ -187,7 +295,7 @@
       "startTime": 70.44,
       "endTime": 71.52,
       "german": "– Ich bin Aya.",
-      "chinese": "– 我是绫。"
+      "chinese": "– 我叫阿雅。"
     },
     {
       "id": "c24",
@@ -195,7 +303,7 @@
       "startTime": 71.56,
       "endTime": 72.56,
       "german": "– Meine Frau.",
-      "chinese": "- 我的妻子。"
+      "chinese": "– 这位是我太太。"
     },
     {
       "id": "c25",
@@ -203,7 +311,15 @@
       "startTime": 72.6,
       "endTime": 75.2,
       "german": "– Freut mich sehr. Vielen Dank für die Einladung.",
-      "chinese": "- 我很高兴。感谢您的邀请。"
+      "chinese": "– 很高兴认识您，非常感谢您的邀请。",
+      "liaisons": [
+        {
+          "phrase": "Vielen Dank",
+          "spoken": "vie-ln̩ Dank",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音，与 Dank 自然连缀。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +327,7 @@
       "startTime": 75.24,
       "endTime": 77.28,
       "german": "– Selma, meine Tochter.",
-      "chinese": "– 塞尔玛，我的女儿。"
+      "chinese": "– 这是塞尔玛，我女儿。"
     },
     {
       "id": "c27",
@@ -219,7 +335,7 @@
       "startTime": 77.32,
       "endTime": 78.52,
       "german": "– Hallo! – Hi!",
-      "chinese": "- 你好！ -你好！"
+      "chinese": "– 你好！ – 嗨！"
     },
     {
       "id": "c28",
@@ -227,7 +343,15 @@
       "startTime": 79.0,
       "endTime": 82.28,
       "german": "– Hallo, ich bin Nico. Freut mich, Sie kennenzulernen.",
-      "chinese": "– 你好，我是尼科。很高兴见到你。"
+      "chinese": "– 您好，我叫尼科。很高兴认识您。",
+      "liaisons": [
+        {
+          "phrase": "kennenzulernen",
+          "spoken": "kenn-n̩-zu-ler-nn̩",
+          "type": "assimilation",
+          "note": "前后两个 -en 均弱化为鼻音收尾，中间轻快过渡。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +359,15 @@
       "startTime": 86.88,
       "endTime": 89.68,
       "german": "– Bitte, setzen Sie sich.",
-      "chinese": "– 请坐下。"
+      "chinese": "– 快请坐。",
+      "liaisons": [
+        {
+          "phrase": "setzen Sie",
+          "spoken": "set-zn̩ Sie",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音，与后面的 Sie 顺滑衔接。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +375,15 @@
       "startTime": 90.32,
       "endTime": 92.52,
       "german": "– Wir können uns gerne duzen.",
-      "chinese": "– 欢迎我们直呼其名。"
+      "chinese": "– 我们之间直接用“你”称呼就好。",
+      "liaisons": [
+        {
+          "phrase": "können uns",
+          "spoken": "könn-n̩ uns",
+          "type": "assimilation",
+          "note": "können 词尾 -en 弱化为鼻音，再顺滑连向 uns。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +391,15 @@
       "startTime": 101.72,
       "endTime": 103.72,
       "german": "– Wie geht es der Familie?",
-      "chinese": "– 家人怎么样？"
+      "chinese": "– 家里人都还好吗？",
+      "liaisons": [
+        {
+          "phrase": "geht es",
+          "spoken": "geh-tes [ɡeːt‿əs]",
+          "type": "linking",
+          "note": "动词 geht 尾音 t 与弱读代词 es 连读，口语常缩成 geht’s。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +407,7 @@
       "startTime": 104.12,
       "endTime": 105.88,
       "german": "– Welcher Familie?",
-      "chinese": "– 哪个家庭？"
+      "chinese": "– 哪家人？"
     },
     {
       "id": "c33",
@@ -267,7 +415,7 @@
       "startTime": 106.48,
       "endTime": 108.48,
       "german": "– Ja, eurer Familie.",
-      "chinese": "– 是的，你的家人。"
+      "chinese": "– 就是你们家人呀。"
     },
     {
       "id": "c34",
@@ -275,7 +423,15 @@
       "startTime": 110.0,
       "endTime": 115.04,
       "german": "– Ich denke, der Familie geht’s gut. Und, … deiner Familie?",
-      "chinese": "– 我认为家庭很好。还有……你的家人？"
+      "chinese": "– 我想我们家人都挺好的。那……你的家人呢？",
+      "liaisons": [
+        {
+          "phrase": "geht’s",
+          "spoken": "geht’s [ɡeːts]",
+          "type": "contraction",
+          "note": "geht es 的标准口语缩略，直接收为清塞擦音 ts。"
+        }
+      ]
     },
     {
       "id": "c35",
@@ -283,7 +439,7 @@
       "startTime": 115.08,
       "endTime": 116.56,
       "german": "– Ich denke, auch.",
-      "chinese": "- 我也这么认为。"
+      "chinese": "– 我想，应该也挺好的吧。"
     }
   ]
 }

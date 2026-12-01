@@ -11,7 +11,7 @@
       "startTime": 15.48,
       "endTime": 16.96,
       "german": "– Jetzt du!",
-      "chinese": "- 现在轮到你！"
+      "chinese": "– 现在轮到你了！"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 29.12,
       "endTime": 31.12,
       "german": "Ich dachte, du boxt zum ersten Mal.",
-      "chinese": "我以为这是你第一次拳击。"
+      "chinese": "我以为你是第一次打拳击。",
+      "liaisons": [
+        {
+          "phrase": "zum",
+          "spoken": "zum [tsʊm]",
+          "type": "contraction",
+          "note": "介词 zu 与定冠词 dem 的标准缩合，口语中轻读带过。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,7 @@
       "startTime": 31.16,
       "endTime": 33.16,
       "german": "– Ich boxe auch zum ersten Mal.",
-      "chinese": "– 我也是第一次拳击。"
+      "chinese": "– 我也是第一次打拳击。"
     },
     {
       "id": "c4",
@@ -35,7 +43,15 @@
       "startTime": 33.2,
       "endTime": 36.28,
       "german": "– Dafür muss das Säckchen aber ganz schön einstecken!",
-      "chinese": "– 但包必须经受多次敲打！"
+      "chinese": "– 那这小沙袋可要挨不少打了！",
+      "liaisons": [
+        {
+          "phrase": "Säckchen aber",
+          "spoken": "Säck-che-naber [ˈzɛkçən‿ˈaːbɐ]",
+          "type": "linking",
+          "note": "前词尾鼻音 n 与 aber 首元音连读，弱化喉塞音，语流更顺畅。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +59,21 @@
       "startTime": 36.32,
       "endTime": 40.12,
       "german": "– Ja, ich hab in meiner Kindheit nicht mit Puppenhäuschen gespielt.",
-      "chinese": "– 是的，我小时候没玩过玩具屋。"
+      "chinese": "– 是啊，我小时候没玩过娃娃屋。",
+      "liaisons": [
+        {
+          "phrase": "ich hab",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "口语中动词 habe 词尾 -e 常脱落，紧凑读作 hab。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "口语里 nicht 词尾 -t 常弱读脱落，听感接近 nich。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +81,21 @@
       "startTime": 40.16,
       "endTime": 43.52,
       "german": "Ich war mit den Jungs unterwegs. Da wird man nicht zimperlich.",
-      "chinese": "我和男孩们出去了。你不会对此感到拘谨。"
+      "chinese": "我以前常和男生们混在一起。在那种环境下人可不会娇气。",
+      "liaisons": [
+        {
+          "phrase": "mit den",
+          "spoken": "mit-dn̩ [ˈmɪtn̩]",
+          "type": "assimilation",
+          "note": "介词 mit 与定冠词 den 快速连缀，d 音弱化并紧缩成鼻音。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "日常语速中 nicht 尾音 -t 常脱落，轻读作 nich。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +103,21 @@
       "startTime": 43.56,
       "endTime": 44.92,
       "german": "– Wo bist du denn aufgewachsen?",
-      "chinese": "– 你在哪里长大？"
+      "chinese": "– 那你是在哪儿长大的呀？",
+      "liaisons": [
+        {
+          "phrase": "bist du",
+          "spoken": "bis-te / bis-tu [ˈbɪstə]",
+          "type": "contraction",
+          "note": "口语中 bist 与 du 常融合成 biste，t/d 合并，u 弱化。"
+        },
+        {
+          "phrase": "denn aufgewachsen",
+          "spoken": "den-nauf-ge-wach-sen [dɛn‿ˈaʊ̯fɡəˌvaksn̩]",
+          "type": "linking",
+          "note": "denn 尾鼻音 n 与 auf- 首元音连读，减弱喉塞音使问句更流畅。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -75,7 +133,7 @@
       "startTime": 47.08,
       "endTime": 49.72,
       "german": "– Da wurde viel Steinkohle für die Industrie abgebaut, oder?",
-      "chinese": "– 大量硬煤被开采用于工业，对吗？"
+      "chinese": "– 以前那儿为工业开采了不少硬煤，对吧？"
     },
     {
       "id": "c10",
@@ -83,7 +141,15 @@
       "startTime": 49.76,
       "endTime": 52.44,
       "german": "– Ja, dafür ist das Gebiet besonders bekannt.",
-      "chinese": "– 是的，这就是该地区特别出名的地方。"
+      "chinese": "– 是的，那个地区最出名的就是这个。",
+      "liaisons": [
+        {
+          "phrase": "ist das",
+          "spoken": "is-das [ɪs das]",
+          "type": "elision",
+          "note": "ist 词尾 -t 在辅音 d 前常弱读脱落，听感紧凑如 is das。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +157,15 @@
       "startTime": 52.48,
       "endTime": 55.32,
       "german": "Während der Industrialisierung hat es angefangen",
-      "chinese": "它始于工业化时期"
+      "chinese": "这一切是从工业化时期开始的，",
+      "liaisons": [
+        {
+          "phrase": "hat es",
+          "spoken": "ha-tes [hat‿əs]",
+          "type": "linking",
+          "note": "动词 hat 尾音 t 与弱读代词 es 连读，整体紧凑轻快。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +173,15 @@
       "startTime": 55.4,
       "endTime": 59.68,
       "german": "und danach verwandelten sich die ganzen kleinen Städtchen nach und nach",
-      "chinese": "之后所有的小镇都逐渐发生了变化"
+      "chinese": "之后所有那些小城镇就一步步地",
+      "liaisons": [
+        {
+          "phrase": "nach und nach",
+          "spoken": "na-chun-nach [naːx‿ʊn naːx]",
+          "type": "linking",
+          "note": "固定短语中 nach 与 und 跨词连读，und 尾音 d 常弱读脱落。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +189,15 @@
       "startTime": 59.72,
       "endTime": 62.84,
       "german": "während des wirtschaftlichen Umschwungs in Großstädte.",
-      "chinese": "在大城市的经济复苏期间。"
+      "chinese": "在经济腾飞期间变成了大城市。",
+      "liaisons": [
+        {
+          "phrase": "Umschwungs in",
+          "spoken": "Um-schwung-sin [ˈʊmʃvʊŋs‿ɪn]",
+          "type": "linking",
+          "note": "名词属格词尾 -s 与介词 in 首元音连读，减弱停顿感。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +205,7 @@
       "startTime": 62.88,
       "endTime": 64.28,
       "german": "– Mehr Kraftwerke, mehr Arbeiter.",
-      "chinese": "– 更多的发电厂，更多的工人。"
+      "chinese": "– 发电厂更多，工人也更多。"
     },
     {
       "id": "c15",
@@ -123,7 +213,7 @@
       "startTime": 64.32,
       "endTime": 65.72,
       "german": "– Ja. Und je mehr Arbeiter,",
-      "chinese": "- 是的。而且工人越多，"
+      "chinese": "– 是啊。而且工人越多，"
     },
     {
       "id": "c16",
@@ -131,7 +221,15 @@
       "startTime": 65.76,
       "endTime": 69.4,
       "german": "desto mehr Arbeiterjungs, die frech werden konnten.",
-      "chinese": "工人阶级的男孩越厚颜无耻。"
+      "chinese": "爱调皮捣蛋的工人家庭男孩就越多。",
+      "liaisons": [
+        {
+          "phrase": "werden konnten",
+          "spoken": "wer-dn̩ konn-tn̩ [ˈveːɐ̯dn̩ ˈkɔntn̩]",
+          "type": "assimilation",
+          "note": "连续词尾 -en 在口语中同化为成音节鼻音 n̩，轻快省力。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +237,15 @@
       "startTime": 71.0,
       "endTime": 72.84,
       "german": "– Wann bist du von dort weggezogen?",
-      "chinese": "– 你什么时候从那里搬走的？"
+      "chinese": "– 你是什么时候从那儿搬走的？",
+      "liaisons": [
+        {
+          "phrase": "bist du",
+          "spoken": "bis-te / bis-tu [ˈbɪstə]",
+          "type": "contraction",
+          "note": "口语中 bist 与 du 常融合为 biste，t/d 合并为一音。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +253,21 @@
       "startTime": 73.16,
       "endTime": 75.88,
       "german": "– Als ich mit dem Studium angefangen habe.",
-      "chinese": "– 当我开始学习时。"
+      "chinese": "– 从我开始上大学那会儿。",
+      "liaisons": [
+        {
+          "phrase": "Als ich",
+          "spoken": "Al-sich [als‿ɪç]",
+          "type": "linking",
+          "note": "连词 als 尾音 s 与代词 ich 连读，弱化元音前的喉塞音。"
+        },
+        {
+          "phrase": "Studium angefangen",
+          "spoken": "Stu-diu-man-ge-fan-gen [ˈʃtuːdiʊm‿ˈanɡəˌfaŋən]",
+          "type": "linking",
+          "note": "词尾双唇鼻音 m 与后续前缀 an- 首元音连读，语流不断开。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +275,15 @@
       "startTime": 76.24,
       "endTime": 80.2,
       "german": "Das Ruhrgebiet hat seinen Charme, aber es sind alles Arbeiterstädte.",
-      "chinese": "鲁尔区有它的魅力，但都是工薪阶层城镇。"
+      "chinese": "鲁尔区固然有它的魅力，但全都是工人城市。",
+      "liaisons": [
+        {
+          "phrase": "aber es",
+          "spoken": "a-be-res [ˈaːbɐ‿ɛs]",
+          "type": "linking",
+          "note": "aber 尾音轻央元音与弱读代词 es 连贯滑过，不必生硬停顿。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +291,21 @@
       "startTime": 80.24,
       "endTime": 82.56,
       "german": "Und die sind alle nicht besonders schön.",
-      "chinese": "而且它们都不是特别漂亮。"
+      "chinese": "而且那些地方都不算特别好看。",
+      "liaisons": [
+        {
+          "phrase": "sind alle",
+          "spoken": "sin-dal-le [zɪnt‿ˈalə]",
+          "type": "linking",
+          "note": "sind 尾音清化为 t 后与 alle 首元音连读，减弱喉塞音。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "日常快语速中 nicht 词尾 -t 常弱读脱落，听作 nich。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +313,7 @@
       "startTime": 82.64,
       "endTime": 84.56,
       "german": "– Ja, im Krieg wurde viel bombardiert, oder?",
-      "chinese": "– 是的，战争期间有很多轰炸，对吧？"
+      "chinese": "– 是啊，战争期间那里经常遭到轰炸，对吧？"
     },
     {
       "id": "c22",
@@ -179,7 +321,21 @@
       "startTime": 84.72,
       "endTime": 86.68,
       "german": "– Ja, ich beklage mich auch nicht.",
-      "chinese": "– 是的，我也没有抱怨。"
+      "chinese": "– 对，我也没抱怨什么。",
+      "liaisons": [
+        {
+          "phrase": "mich auch",
+          "spoken": "mi-chauch [mɪç‿aʊ̯x]",
+          "type": "linking",
+          "note": "代词 mich 尾擦音与 auch 首元音顺滑连读，语流连贯。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 在口语中尾音 -t 常轻读或脱落，听作 nich。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +343,15 @@
       "startTime": 86.72,
       "endTime": 89.36,
       "german": "Ich sage nur, dass es schönere Orte gibt.",
-      "chinese": "我只是说还有更好的地方。"
+      "chinese": "我只是说，还有更漂亮的地方。",
+      "liaisons": [
+        {
+          "phrase": "dass es",
+          "spoken": "das-ses [das‿əs]",
+          "type": "linking",
+          "note": "连词 dass 尾音 s 与弱读代词 es 紧密连读，宛如一词。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +359,21 @@
       "startTime": 93.28,
       "endTime": 94.68,
       "german": "– Wie spät haben wir’s?",
-      "chinese": "- 现在是几点？"
+      "chinese": "– 现在几点了？",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "口语中 haben 常同化缩读为 habm 或 ham，省去弱元音。"
+        },
+        {
+          "phrase": "wir’s",
+          "spoken": "wir’s [viːɐ̯s]",
+          "type": "contraction",
+          "note": "代词 wir 与 es 缩合为 wir’s，es 仅保留词尾 -s 音。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +381,7 @@
       "startTime": 94.8,
       "endTime": 96.36,
       "german": "– Keine Ahnung.",
-      "chinese": "- 不知道。"
+      "chinese": "– 不知道啊。"
     },
     {
       "id": "c26",
@@ -211,7 +389,15 @@
       "startTime": 98.96,
       "endTime": 100.8,
       "german": "– Kannst du mir dein Auto leihen?",
-      "chinese": "– 你能借我你的车吗？"
+      "chinese": "– 你能把你的车借我开一下吗？",
+      "liaisons": [
+        {
+          "phrase": "Kannst du",
+          "spoken": "kanns-te / kanns-tu [ˈkanstə]",
+          "type": "contraction",
+          "note": "口语中 kannst 与 du 常融合成 kannste，t/d 合并且元音弱化。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +405,7 @@
       "startTime": 101.72,
       "endTime": 102.56,
       "german": "– Ja, klar.",
-      "chinese": "– 是的，当然。"
+      "chinese": "– 行啊，当然可以。"
     },
     {
       "id": "c28",
@@ -227,7 +413,7 @@
       "startTime": 102.6,
       "endTime": 103.6,
       "german": "– Ja? – Ja.",
-      "chinese": "- 是的？ - 是的。"
+      "chinese": "– 真的吗？ – 真的。"
     },
     {
       "id": "c29",
@@ -235,7 +421,7 @@
       "startTime": 105.04,
       "endTime": 106.08,
       "german": "Warte!",
-      "chinese": "等待！"
+      "chinese": "等一下！"
     }
   ]
 }

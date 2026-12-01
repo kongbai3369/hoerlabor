@@ -11,7 +11,21 @@
       "startTime": 7.28,
       "endTime": 10.0,
       "german": "– Das gibt’s doch gar nicht! Ich arbeite doch nicht rund um die Uhr,",
-      "chinese": "——那根本不存在！我不是全天候工作"
+      "chinese": "– 这也太离谱了吧！我可不是每天连轴转，",
+      "liaisons": [
+        {
+          "phrase": "gibt’s",
+          "spoken": "gibt's [ɡiːpts]",
+          "type": "contraction",
+          "note": "gibt es 缩略为 gibt’s，[pt] 与 [s] 紧合，表达强烈惊讶语气。"
+        },
+        {
+          "phrase": "rund um",
+          "spoken": "run-tum [ʁʊnt‿ʊm]",
+          "type": "linking",
+          "note": "rund 尾音清化为 [t] 后直接与 um 的元音连读，喉塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,15 @@
       "startTime": 10.04,
       "endTime": 12.0,
       "german": "um am Ende nur die Hälfte meines Gehalts zu bekommen!",
-      "chinese": "结果只拿到我一半的工资！"
+      "chinese": "到头来却只拿到一半工资的！",
+      "liaisons": [
+        {
+          "phrase": "am",
+          "spoken": "am [am]",
+          "type": "contraction",
+          "note": "an dem 缩略为 am，与后面的 Ende 紧凑连读成 a-mEnde。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,7 @@
       "startTime": 12.04,
       "endTime": 13.24,
       "german": "Die spinnen doch!",
-      "chinese": "他们疯了！"
+      "chinese": "他们简直疯了！"
     },
     {
       "id": "c4",
@@ -43,7 +65,7 @@
       "startTime": 14.68,
       "endTime": 16.4,
       "german": "– Kein Problem. Ich kenne das.",
-      "chinese": "- 没问题。我知道。"
+      "chinese": "– 没关系，这种事我见多了。"
     },
     {
       "id": "c6",
@@ -51,7 +73,7 @@
       "startTime": 16.44,
       "endTime": 18.44,
       "german": "Nach Abzug der Steuer und der Versicherungen",
-      "chinese": "扣除税费和保险费后"
+      "chinese": "扣完税和各种保险之后，"
     },
     {
       "id": "c7",
@@ -59,7 +81,21 @@
       "startTime": 18.48,
       "endTime": 20.8,
       "german": "bleibt vom Bruttogehalt nicht so viel übrig.",
-      "chinese": "工资总额所剩无几了。"
+      "chinese": "税前工资也剩不下多少了。",
+      "liaisons": [
+        {
+          "phrase": "vom",
+          "spoken": "vom [fɔm]",
+          "type": "contraction",
+          "note": "von dem 缩略融合为 vom，功能词轻读带过。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "口语中 nicht 词尾 t 在辅音 s 前常脱落，弱读为 nich。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +103,21 @@
       "startTime": 21.92,
       "endTime": 23.6,
       "german": "Soll ich mal schauen, ob alles stimmt?",
-      "chinese": "我应该检查一切是否正确吗？"
+      "chinese": "要不我帮你核对一下各项都对不对？",
+      "liaisons": [
+        {
+          "phrase": "Soll ich",
+          "spoken": "sol-lich [zɔl‿ɪç]",
+          "type": "linking",
+          "note": "soll 尾音 l 与 ich 跨词连读成 sol-lich，注意舌尖轻弹。"
+        },
+        {
+          "phrase": "ob alles",
+          "spoken": "o-bal-les [ɔp‿ˈaləs]",
+          "type": "linking",
+          "note": "快语速中 ob 与 alles 喉塞音弱化后滑接，连成一气。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -83,7 +133,15 @@
       "startTime": 25.8,
       "endTime": 29.48,
       "german": "Also, das hier sind die Abzüge für die Einkommenssteuer.",
-      "chinese": "因此，这些是所得税减免。"
+      "chinese": "你看，这几项是个人所得税的扣款。",
+      "liaisons": [
+        {
+          "phrase": "das hier",
+          "spoken": "da-sier [das‿hiːɐ̯]",
+          "type": "linking",
+          "note": "连读时 hier 首音 h 常轻化，das 与 hier 快速连成平滑过渡。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +149,15 @@
       "startTime": 29.56,
       "endTime": 32.68,
       "german": "Das hier ist die Krankenversicherung, die Rentenversicherung",
-      "chinese": "这是健康保险、养老保险"
+      "chinese": "这边是医疗保险、养老保险",
+      "liaisons": [
+        {
+          "phrase": "ist",
+          "spoken": "is [ɪs]",
+          "type": "elision",
+          "note": "快语速中 ist 词尾 t 在辅音 d 前常脱落弱读为 is。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +165,15 @@
       "startTime": 32.72,
       "endTime": 34.24,
       "german": "und die Arbeitslosenversicherung.",
-      "chinese": "和失业保险。"
+      "chinese": "还有失业保险。",
+      "liaisons": [
+        {
+          "phrase": "und die",
+          "spoken": "un-die [ʊn diː]",
+          "type": "elision",
+          "note": "und 词尾 d 在同部位辅音 d 前脱落合并，顺滑连读为 un-die。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +181,15 @@
       "startTime": 34.28,
       "endTime": 36.12,
       "german": "Und die Kirchensteuer.",
-      "chinese": "还有教会税。"
+      "chinese": "另外还有教会税。",
+      "liaisons": [
+        {
+          "phrase": "Und die",
+          "spoken": "un-die [ʊn diː]",
+          "type": "elision",
+          "note": "und 词尾 d 与 die 的 d 同部位合并脱落，读作 un-die。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +197,7 @@
       "startTime": 36.24,
       "endTime": 37.36,
       "german": "– Was, die Kirchensteuer?",
-      "chinese": "– 什么，教堂税？"
+      "chinese": "– 什么，教会税？"
     },
     {
       "id": "c15",
@@ -131,7 +213,7 @@
       "startTime": 37.92,
       "endTime": 40.32,
       "german": "– Aber ich bin doch schon vor Jahren aus der Kirche ausgetreten.",
-      "chinese": "– 但我几年前就离开了教堂。"
+      "chinese": "– 可我好多年前就已经退出教会了呀。"
     },
     {
       "id": "c17",
@@ -139,7 +221,7 @@
       "startTime": 40.36,
       "endTime": 43.0,
       "german": "– Also, wenn du ausgetreten bist, dann …",
-      "chinese": "——所以，如果你离开了，那么……"
+      "chinese": "– 那好吧，如果你已经退出了，那……"
     },
     {
       "id": "c18",
@@ -147,7 +229,15 @@
       "startTime": 43.04,
       "endTime": 45.2,
       "german": "musst du auch keine Kirchensteuer bezahlen.",
-      "chinese": "您也不必缴纳教堂税。"
+      "chinese": "你也不用再交教会税了。",
+      "liaisons": [
+        {
+          "phrase": "musst du",
+          "spoken": "mus-tu / musst-du [ˈmʊsdu]",
+          "type": "assimilation",
+          "note": "词尾 st 与 du 的 d 相邻时发生同化简化，读成紧凑的 mus-tu。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +245,15 @@
       "startTime": 45.32,
       "endTime": 47.12,
       "german": "Ruf mal an und frage nach.",
-      "chinese": "打电话询问。"
+      "chinese": "你打个电话过去问问吧。",
+      "liaisons": [
+        {
+          "phrase": "mal an",
+          "spoken": "ma-lan [maːl‿an]",
+          "type": "linking",
+          "note": "mal 尾音 l 与重读前缀 an 滑接，喉塞音弱化为 ma-lan。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +261,15 @@
       "startTime": 47.16,
       "endTime": 49.04,
       "german": "– Danke, mach ich.",
-      "chinese": "– 谢谢，我会做的。"
+      "chinese": "– 谢啦，我会的。",
+      "liaisons": [
+        {
+          "phrase": "mach ich",
+          "spoken": "ma-chich [max‿ɪç]",
+          "type": "linking",
+          "note": "动词省去 -e 后，词尾小舌擦音直接滑向代词 ich，连成 ma-chich。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +277,15 @@
       "startTime": 50.12,
       "endTime": 52.76,
       "german": "Ist das die neue Website für deinen Fahrradladen?",
-      "chinese": "这是您自行车店的新网站吗？"
+      "chinese": "这是你自行车店的新网站吗？",
+      "liaisons": [
+        {
+          "phrase": "Ist das",
+          "spoken": "is-das [ɪs das]",
+          "type": "elision",
+          "note": "ist 词尾 t 在齿龈音 d 前常弱化脱落，连读为轻快的 is-das。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +293,7 @@
       "startTime": 52.8,
       "endTime": 53.92,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 对。"
     },
     {
       "id": "c23",
@@ -187,7 +301,15 @@
       "startTime": 55.16,
       "endTime": 56.56,
       "german": "– Cool! Darf ich?",
-      "chinese": "- 凉爽的！我可以吗？"
+      "chinese": "– 太酷了！我能看看吗？",
+      "liaisons": [
+        {
+          "phrase": "Darf ich",
+          "spoken": "dar-fich [daʁf‿ɪç]",
+          "type": "linking",
+          "note": "darf 尾音 f 与代词 ich 跨词连读，喉塞音弱化为 dar-fich。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +317,7 @@
       "startTime": 56.92,
       "endTime": 59.0,
       "german": "– Die Website hat schon viel verändert.",
-      "chinese": "– 网站已经发生了很大变化。"
+      "chinese": "– 这个网站确实带来了很大改变。"
     },
     {
       "id": "c25",
@@ -203,7 +325,21 @@
       "startTime": 59.04,
       "endTime": 62.04,
       "german": "Seit sie online ist, hab ich fast doppelt so viele Kunden.",
-      "chinese": "自从上线以来，我的客户数量几乎增加了一倍。"
+      "chinese": "自从上线以来，我的顾客几乎翻了一倍。",
+      "liaisons": [
+        {
+          "phrase": "hab ich",
+          "spoken": "ha-bich [haːb‿ɪç]",
+          "type": "linking",
+          "note": "habe 省去词尾 -e 后与 ich 连读，b 与 i 滑接成 ha-bich。"
+        },
+        {
+          "phrase": "fast doppelt",
+          "spoken": "fas-dop-pelt [fas ˈdɔpl̩t]",
+          "type": "elision",
+          "note": "fast 词尾 t 在爆破音 d 前常弱化不送气甚至脱落。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +347,15 @@
       "startTime": 62.12,
       "endTime": 62.8,
       "german": "– Im Ernst?",
-      "chinese": "- 严重地？"
+      "chinese": "– 真的吗？",
+      "liaisons": [
+        {
+          "phrase": "Im Ernst",
+          "spoken": "im Ernst [ɪm ˈɛʁnst]",
+          "type": "contraction",
+          "note": "in dem 缩略为 im，在句中弱读紧贴后面的重读名词 Ernst。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +363,15 @@
       "startTime": 62.84,
       "endTime": 66.6,
       "german": "– Mhm. Das Problem ist: Ich schaffe das nicht mehr alleine.",
-      "chinese": "– 嗯。问题是：我不能再独自完成这件事了。"
+      "chinese": "– 嗯。问题是：我一个人再也忙不过来了。",
+      "liaisons": [
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mehr [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在鼻音 m 前常脱落，弱读为 nich，与 mehr 紧连。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +379,21 @@
       "startTime": 66.68,
       "endTime": 69.36,
       "german": "Ich brauche Hilfe im Laden und in der Werkstatt,",
-      "chinese": "我在商店和车间需要帮助，"
+      "chinese": "店里和维修间都需要人手帮忙，",
+      "liaisons": [
+        {
+          "phrase": "im",
+          "spoken": "im [ɪm]",
+          "type": "contraction",
+          "note": "in dem 缩略为 im，作为非重读介词轻短带过。"
+        },
+        {
+          "phrase": "und in",
+          "spoken": "un-tin [ʊnt‿ɪn]",
+          "type": "linking",
+          "note": "und 尾音与介词 in 跨词连读，快语速下喉塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +401,15 @@
       "startTime": 69.4,
       "endTime": 71.88,
       "german": "um die Kunden nicht mehr zu verlieren.",
-      "chinese": "为了停止失去客户。"
+      "chinese": "免得再流失客户了。",
+      "liaisons": [
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mehr [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "nicht 词尾 t 常脱落弱读为 nich，顺滑过渡到 mehr。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +417,21 @@
       "startTime": 72.56,
       "endTime": 75.4,
       "german": "– Warum guckst du mich so an? Was hast du vor?",
-      "chinese": "– 你为什么这样看着我？你要做什么？"
+      "chinese": "– 你干嘛这么看着我？你在打什么主意？",
+      "liaisons": [
+        {
+          "phrase": "guckst du",
+          "spoken": "gucks-tu / guck-ste [ˈɡʊkstə]",
+          "type": "assimilation",
+          "note": "词尾 st 与 du 连读，口语中 du 常弱化成 te/tu，听感像 guck-ste。"
+        },
+        {
+          "phrase": "hast du",
+          "spoken": "has-tu / has-te [ˈhastə]",
+          "type": "contraction",
+          "note": "口语高频融合，hast du 的 st 与 d 合并弱读为 has-te。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +439,15 @@
       "startTime": 75.44,
       "endTime": 77.96,
       "german": "Ich will dir einen Vorschlag machen.",
-      "chinese": "我想给你一个建议。"
+      "chinese": "我想给你提个建议。",
+      "liaisons": [
+        {
+          "phrase": "einen",
+          "spoken": "nen [nən]",
+          "type": "elision",
+          "note": "不定冠词 einen 在口语快速连读中首音节常弱化，接近轻短的 nen。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +455,7 @@
       "startTime": 80.08,
       "endTime": 81.24,
       "german": "– Hm.",
-      "chinese": "- 唔。"
+      "chinese": "– 嗯？"
     }
   ]
 }

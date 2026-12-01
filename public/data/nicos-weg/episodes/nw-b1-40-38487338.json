@@ -11,7 +11,7 @@
       "startTime": 8.72,
       "endTime": 12.72,
       "german": "– Juhu! Ja!",
-      "chinese": "- 耶！是的！"
+      "chinese": "– 耶！太棒了！"
     },
     {
       "id": "c2",
@@ -19,7 +19,21 @@
       "startTime": 12.76,
       "endTime": 14.32,
       "german": "– Was ist denn los?",
-      "chinese": "- 那么这是怎么回事？"
+      "chinese": "– 这是怎么了？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "Wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "was 尾音 s 与 ist 词首元音连读，听感上像 wa-sist。"
+        },
+        {
+          "phrase": "ist denn",
+          "spoken": "is-ten [ɪst‿dɛn]",
+          "type": "assimilation",
+          "note": "ist 尾音 t 与 denn 的声母 d 同化合并，快语速中 t 音弱化。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +41,21 @@
       "startTime": 14.36,
       "endTime": 16.08,
       "german": "– Alles in Ordnung?",
-      "chinese": "- 一切都好吗？"
+      "chinese": "– 一切都好吧？",
+      "liaisons": [
+        {
+          "phrase": "Alles in",
+          "spoken": "Al-le-sin [ˈaləs‿ɪn]",
+          "type": "linking",
+          "note": "alles 尾音 s 与 in 词首元音直接连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "in Ordnung",
+          "spoken": "i-nOrd-nung [ɪn‿ˈɔʁdnʊŋ]",
+          "type": "linking",
+          "note": "介词 in 尾鼻音顺滑连向 Ordnung 词首，两词紧密相连。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +63,21 @@
       "startTime": 16.36,
       "endTime": 18.52,
       "german": "– Wisst ihr, wer vor euch steht?",
-      "chinese": "– 你知道站在你面前的是谁吗？"
+      "chinese": "– 你们知道站在你们面前的是谁吗？",
+      "liaisons": [
+        {
+          "phrase": "Wisst ihr",
+          "spoken": "Wiss-tihr [vɪst‿iːɐ̯]",
+          "type": "linking",
+          "note": "wisst 尾音 t 与 ihr 词首元音连读，形成连续的 wiss-tihr。"
+        },
+        {
+          "phrase": "vor euch",
+          "spoken": "vo-reuch [foːɐ̯‿ɔɪ̯ç]",
+          "type": "linking",
+          "note": "vor 尾音轻滑连向 euch 词首，省去明显的词间断档。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +85,7 @@
       "startTime": 19.52,
       "endTime": 21.88,
       "german": "– Ein Mann, der blöde Fragen stellt?",
-      "chinese": "– 一个问愚蠢问题的人？"
+      "chinese": "– 一个爱问蠢问题的人？"
     },
     {
       "id": "c6",
@@ -51,7 +93,15 @@
       "startTime": 23.36,
       "endTime": 28.48,
       "german": "– Der Mann mit dem besten Abschluss im gesamten Jahrgang.",
-      "chinese": "– 全年获得最佳学位的人。"
+      "chinese": "– 全年级成绩第一的毕业生。",
+      "liaisons": [
+        {
+          "phrase": "mit dem",
+          "spoken": "mi-dem [mɪt‿deːm]",
+          "type": "assimilation",
+          "note": "两个齿龈塞音相邻同化，mit 尾音 t 常与 dem 声母融合成一次爆破。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +109,7 @@
       "startTime": 28.52,
       "endTime": 29.96,
       "german": "– Nein!",
-      "chinese": "- 不！"
+      "chinese": "– 不会吧！"
     },
     {
       "id": "c8",
@@ -67,7 +117,7 @@
       "startTime": 30.08,
       "endTime": 31.28,
       "german": "– Gratuliere!",
-      "chinese": "– 恭喜！"
+      "chinese": "– 恭喜啊！"
     },
     {
       "id": "c9",
@@ -75,7 +125,7 @@
       "startTime": 31.44,
       "endTime": 32.88,
       "german": "– Schön!",
-      "chinese": "- 好的！"
+      "chinese": "– 真好！"
     },
     {
       "id": "c10",
@@ -83,7 +133,15 @@
       "startTime": 33.2,
       "endTime": 34.48,
       "german": "– Das ist ja toll!",
-      "chinese": "- 那太棒了！"
+      "chinese": "– 这也太棒了吧！",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "Da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 词首元音直接连读，读作 da-sist。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +149,15 @@
       "startTime": 34.56,
       "endTime": 40.52,
       "german": "– Ja. Tja, das bedeutet: Ein Ende meines Studiengangs ist in Sicht.",
-      "chinese": "- 是的。嗯，这意味着：我的学业即将结束。"
+      "chinese": "– 是啊。嗯，也就是说，我的学业总算快到头了。",
+      "liaisons": [
+        {
+          "phrase": "ist in",
+          "spoken": "is-tin [ɪst‿ɪn]",
+          "type": "linking",
+          "note": "ist 尾音 t 与 in 词首连读，注意 ist 轻读不重顿。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +165,15 @@
       "startTime": 40.68,
       "endTime": 42.16,
       "german": "– Dein Studium ist erst beendet,",
-      "chinese": "– 你的学业刚刚结束，"
+      "chinese": "– 你的学业可不算完呢，",
+      "liaisons": [
+        {
+          "phrase": "ist erst",
+          "spoken": "is-terst [ɪst‿eːɐ̯st]",
+          "type": "linking",
+          "note": "ist 尾音 t 与 erst 词首元音连读，弱化元音前的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +181,21 @@
       "startTime": 42.2,
       "endTime": 44.68,
       "german": "wenn du deine Studiengebühren abbezahlt hast.",
-      "chinese": "一旦你还清了学费。"
+      "chinese": "得等你把学费还清了才算真正结束。",
+      "liaisons": [
+        {
+          "phrase": "wenn du",
+          "spoken": "wen-du [vɛn‿duː]",
+          "type": "assimilation",
+          "note": "wenn 尾鼻音顺滑过渡到 du，两词在语流中紧凑相连。"
+        },
+        {
+          "phrase": "abbezahlt hast",
+          "spoken": "ab-be-zahl-tast [ˈapbəˌtsaːlt‿hast]",
+          "type": "linking",
+          "note": "分词尾音 t 与弱化的 h 顺滑连读，听起来接近 -zahl-tast。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +203,21 @@
       "startTime": 45.44,
       "endTime": 47.84,
       "german": "– Tja, wenn ich erst mal arbeite, wird das kein Problem.",
-      "chinese": "– 好吧，一旦我开始工作，那就不成问题了。"
+      "chinese": "– 嗯，等我先工作起来，这就不成问题了。",
+      "liaisons": [
+        {
+          "phrase": "wenn ich",
+          "spoken": "wen-nich [vɛn‿ɪç]",
+          "type": "linking",
+          "note": "wenn 尾音 n 与 ich 词首元音连读，听感如同 wen-nich。"
+        },
+        {
+          "phrase": "erst mal",
+          "spoken": "ers-mal [eːɐ̯st maːl]",
+          "type": "elision",
+          "note": "erst 词尾 t 在双唇音 m 前常弱读脱落，听作 ers-mal。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +225,27 @@
       "startTime": 47.92,
       "endTime": 51.2,
       "german": "Könnt ihr euch an die Fotos erinnern, die ich für die Zeitschrift gemacht hab?",
-      "chinese": "你还记得我为杂志拍的照片吗？"
+      "chinese": "你们还记得我给那家杂志拍的照片吗？",
+      "liaisons": [
+        {
+          "phrase": "Könnt ihr",
+          "spoken": "Könn-tihr [kœnt‿iːɐ̯]",
+          "type": "linking",
+          "note": "könnt 尾音 t 与 ihr 词首元音直接连读，形成 könn-tihr。"
+        },
+        {
+          "phrase": "euch an",
+          "spoken": "eu-chan [ɔɪ̯ç‿an]",
+          "type": "linking",
+          "note": "euch 尾音直接滑向 an 词首元音，不加生硬停顿。"
+        },
+        {
+          "phrase": "gemacht hab",
+          "spoken": "ge-mach-tab [ɡəˈmaxt‿hap]",
+          "type": "linking",
+          "note": "hab 省去词尾 -e，同时前词尾音 t 与其弱化 h 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +253,7 @@
       "startTime": 51.24,
       "endTime": 52.12,
       "german": "– Mhm.",
-      "chinese": "– 嗯。"
+      "chinese": "– 嗯哼。"
     },
     {
       "id": "c17",
@@ -139,7 +261,7 @@
       "startTime": 52.4,
       "endTime": 54.52,
       "german": "Die Berufsporträts?",
-      "chinese": "专业肖像照？"
+      "chinese": "你是说那组职业肖像照？"
     },
     {
       "id": "c18",
@@ -147,7 +269,21 @@
       "startTime": 55.64,
       "endTime": 58.56,
       "german": "Die Redakteurin hat mir schon einen Job angeboten.",
-      "chinese": "编辑已经给我提供了一份工作。"
+      "chinese": "那位女编辑已经给我提供了一份工作。",
+      "liaisons": [
+        {
+          "phrase": "hat mir",
+          "spoken": "ha-tmir [hat‿miːɐ̯]",
+          "type": "assimilation",
+          "note": "hat 尾音 t 在双唇音 m 前不完全爆破，顺滑连向 mir。"
+        },
+        {
+          "phrase": "Job angeboten",
+          "spoken": "Jo-ban-ge-bo-tn̩ [dʒɔp‿ˈanɡəboːtn̩]",
+          "type": "linking",
+          "note": "Job 尾音清化为 p 并直接与 an- 词首元音连读。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +291,7 @@
       "startTime": 58.68,
       "endTime": 59.56,
       "german": "– Krass!",
-      "chinese": "- 凉爽的！"
+      "chinese": "– 太牛了吧！"
     },
     {
       "id": "c20",
@@ -163,7 +299,21 @@
       "startTime": 59.6,
       "endTime": 61.32,
       "german": "Und nimmst du ihn an?",
-      "chinese": "你接受吗？"
+      "chinese": "那你打算接受吗？",
+      "liaisons": [
+        {
+          "phrase": "nimmst du",
+          "spoken": "nimms-tu / nimms-te [nɪmst‿duː]",
+          "type": "contraction",
+          "note": "nimmst 与 du 在问句中缩略融合，常弱读成 nimms-te。"
+        },
+        {
+          "phrase": "ihn an",
+          "spoken": "i-nan [iːn‿an]",
+          "type": "linking",
+          "note": "ihn 中 h 不发音，尾鼻音直接连向 an 词首元音。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +321,21 @@
       "startTime": 62.08,
       "endTime": 64.6,
       "german": "– Ich weiß noch nicht. Dann wär ich ja angestellt.",
-      "chinese": "- 我还不知道。然后我就会被雇用。"
+      "chinese": "– 我还没想好。那样的话我就是正式雇员了。",
+      "liaisons": [
+        {
+          "phrase": "noch nicht",
+          "spoken": "noch nich [nɔx nɪç]",
+          "type": "elision",
+          "note": "句末的 nicht 常弱读吞掉词尾 -t，轻收作 nich。"
+        },
+        {
+          "phrase": "wär ich",
+          "spoken": "wä-rich [vɛːɐ̯‿ɪç]",
+          "type": "linking",
+          "note": "wäre 省去词尾 -e 后，直接连向后面的 ich。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +343,21 @@
       "startTime": 64.64,
       "endTime": 66.68,
       "german": "– Und du willst dich lieber selbstständig machen?",
-      "chinese": "– 您更愿意成为自营职业者吗？"
+      "chinese": "– 那你宁愿自己单干吗？",
+      "liaisons": [
+        {
+          "phrase": "Und du",
+          "spoken": "Un-du [ʊnt‿duː]",
+          "type": "assimilation",
+          "note": "两个相邻齿龈塞音同化合并，只保留一次清晰的爆破。"
+        },
+        {
+          "phrase": "willst dich",
+          "spoken": "wills-dich [vɪlst‿dɪç]",
+          "type": "assimilation",
+          "note": "willst 尾音 t 在 dich 前同化轻读，顺滑滑入 d 音。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +365,7 @@
       "startTime": 67.8,
       "endTime": 68.88,
       "german": "– Schon …",
-      "chinese": "- 已经 …"
+      "chinese": "– 算是吧……"
     },
     {
       "id": "c24",
@@ -195,7 +373,7 @@
       "startTime": 69.16,
       "endTime": 71.8,
       "german": "– Was bedeutet „selbstständig-machen“?",
-      "chinese": "– “成为自营职业者”是什么意思？"
+      "chinese": "– “自己单干”是什么意思？"
     },
     {
       "id": "c25",
@@ -203,7 +381,21 @@
       "startTime": 72.24,
       "endTime": 76.8,
       "german": "– Wenn ich selbstständig arbeite, dann bin ich mein eigener Chef.",
-      "chinese": "– 如果我独立工作，那么我就是我自己的老板。"
+      "chinese": "– 如果我“自己单干”，那我就是自己的老板。",
+      "liaisons": [
+        {
+          "phrase": "Wenn ich",
+          "spoken": "Wen-nich [vɛn‿ɪç]",
+          "type": "linking",
+          "note": "wenn 尾鼻音与 ich 词首元音连读，听感上像 wen-nich。"
+        },
+        {
+          "phrase": "bin ich",
+          "spoken": "bi-nich [bɪn‿ɪç]",
+          "type": "linking",
+          "note": "bin 尾鼻音直接与 ich 连读，是口语最高频连音之一。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +403,21 @@
       "startTime": 76.96,
       "endTime": 79.0,
       "german": "Und ich kann entscheiden, welche Aufträge ich annehme",
-      "chinese": "我可以决定接受哪些订单"
+      "chinese": "我可以自己决定接哪些活儿，",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "Un-tich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 尾音清化为 t 后连向 ich，读作 un-tich。"
+        },
+        {
+          "phrase": "kann entscheiden",
+          "spoken": "kan-nent-schei-dn̩ [kan‿ɛntˈʃaɪ̯dn̩]",
+          "type": "linking",
+          "note": "kann 尾鼻音 n 与 entscheiden 词首元音直接连读。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +425,7 @@
       "startTime": 79.04,
       "endTime": 80.32,
       "german": "und welche nicht.",
-      "chinese": "哪些没有。"
+      "chinese": "哪些不接。"
     },
     {
       "id": "c28",
@@ -227,7 +433,27 @@
       "startTime": 80.4,
       "endTime": 83.48,
       "german": "– Aber es kann auch sein, dass du gar keine Aufträge bekommst.",
-      "chinese": "– 但也有可能你根本没有收到任何订单。"
+      "chinese": "– 可也有可能你根本接不到任何单子啊。",
+      "liaisons": [
+        {
+          "phrase": "Aber es",
+          "spoken": "A-be-res [ˈaːbɐ‿ɛs]",
+          "type": "linking",
+          "note": "aber 尾音轻滑接上 es，两个词顺畅连成一体。"
+        },
+        {
+          "phrase": "kann auch",
+          "spoken": "kan-nauch [kan‿aʊ̯x]",
+          "type": "linking",
+          "note": "kann 尾鼻音与 auch 词首元音连读，形成 kan-nauch。"
+        },
+        {
+          "phrase": "dass du",
+          "spoken": "das-tu [das‿duː]",
+          "type": "assimilation",
+          "note": "dass 与 du 紧邻时发生清浊同化，连读接近 das-tu。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +461,7 @@
       "startTime": 83.52,
       "endTime": 85.36,
       "german": "– So wie bei Pepe, hm?",
-      "chinese": "– 就像佩佩一样，是吧？"
+      "chinese": "– 就像佩佩那样，是吧？"
     },
     {
       "id": "c30",
@@ -243,7 +469,21 @@
       "startTime": 87.44,
       "endTime": 90.68,
       "german": "– Tja, das ist eben ’n bisschen unsicher, ja.",
-      "chinese": "– 嗯，这只是有点不确定，是的。"
+      "chinese": "– 嗯，确实是有点不太稳定，没错。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 词首元音连读，读作 da-sist。"
+        },
+        {
+          "phrase": "eben ’n bisschen",
+          "spoken": "e-bm̩-n̩ biss-chn̩ [ˈeːbm̩ n̩ ˈbɪsçn̩]",
+          "type": "contraction",
+          "note": "eben 同化为 bm̩ 后紧接缩略的 ’n，一路滑向 bisschen。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +491,27 @@
       "startTime": 90.72,
       "endTime": 93.0,
       "german": "Aber das muss ich ja jetzt nicht entscheiden!",
-      "chinese": "但我现在不必做决定！"
+      "chinese": "不过我现在又不用马上做决定！",
+      "liaisons": [
+        {
+          "phrase": "muss ich",
+          "spoken": "mus-sich [mʊs‿ɪç]",
+          "type": "linking",
+          "note": "muss 尾音 s 与 ich 词首元音直接连读，读作 mus-sich。"
+        },
+        {
+          "phrase": "jetzt nicht",
+          "spoken": "jetz nich [jɛts nɪç]",
+          "type": "elision",
+          "note": "快语速中 jetzt 与 nicht 常同时弱读脱落词尾 -t。"
+        },
+        {
+          "phrase": "nicht entscheiden",
+          "spoken": "nich-tent-schei-dn̩ [nɪçt‿ɛntˈʃaɪ̯dn̩]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与 entscheiden 词首元音顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +519,7 @@
       "startTime": 93.48,
       "endTime": 94.64,
       "german": "Später!",
-      "chinese": "之后！"
+      "chinese": "以后再说吧！"
     },
     {
       "id": "c33",
@@ -267,7 +527,7 @@
       "startTime": 96.04,
       "endTime": 97.68,
       "german": "– Cheese!",
-      "chinese": "- 奶酪！"
+      "chinese": "– 茄子！"
     }
   ]
 }

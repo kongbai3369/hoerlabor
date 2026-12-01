@@ -11,7 +11,15 @@
       "startTime": 13.04,
       "endTime": 14.36,
       "german": "– Hast du das grade gehört?",
-      "chinese": "——你刚刚听到了吗？"
+      "chinese": "– 你刚才听见了吗？",
+      "liaisons": [
+        {
+          "phrase": "Hast du",
+          "spoken": "has-te / has-tu",
+          "type": "contraction",
+          "note": "Hast 与 du 融合为高频连读音 haste，du 元音轻短弱化，重心在后续动词上。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,7 @@
       "startTime": 14.4,
       "endTime": 15.28,
       "german": "– Was denn?",
-      "chinese": "- 什么？"
+      "chinese": "– 怎么了？"
     },
     {
       "id": "c3",
@@ -27,7 +35,15 @@
       "startTime": 15.32,
       "endTime": 19.0,
       "german": "– Was denn? Na, dass die Chefin mich grade beschimpft hat!",
-      "chinese": "- 什么？好吧，老板刚刚侮辱了我！"
+      "chinese": "– 还问怎么了？女老板刚才当众把我臭骂了一顿！",
+      "liaisons": [
+        {
+          "phrase": "beschimpft hat",
+          "spoken": "be-schimpf hat",
+          "type": "elision",
+          "note": "beschimpft 结尾辅音簇密集，口语常轻微弱化 t 或直接以轻吐气过渡到 hat。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +51,15 @@
       "startTime": 19.04,
       "endTime": 21.0,
       "german": "Vor den anderen Kollegen!",
-      "chinese": "当着其他同事的面！"
+      "chinese": "当着其他同事的面！",
+      "liaisons": [
+        {
+          "phrase": "den anderen",
+          "spoken": "de-nan-de-rn",
+          "type": "linking",
+          "note": "冠词 den 词尾鼻音 -n 跨词连读 anderen 首元音，同时 anderen 尾音常缩减。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +67,15 @@
       "startTime": 21.32,
       "endTime": 25.44,
       "german": "Obwohl ich manchmal Fehler mache, kann sie so nicht mit mir sprechen.",
-      "chinese": "虽然我有时会犯错，但她不能那样跟我说话。"
+      "chinese": "就算我偶尔会犯错，她也不能这样跟我说话。",
+      "liaisons": [
+        {
+          "phrase": "mit mir",
+          "spoken": "mit-mir [mɪt miːɐ̯]",
+          "type": "assimilation",
+          "note": "高频介词短语，mit 的尾音 t 轻微闭塞不强爆破，直接顺滑过渡到双唇鼻音 m。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +83,15 @@
       "startTime": 25.48,
       "endTime": 31.4,
       "german": "– Ja, stimmt. Das war respektlos. Aber sie ist die Chefin.",
-      "chinese": "- 是的，没错。那是不尊重的。但她是老板。"
+      "chinese": "– 是啊，确实。那样太不尊重人了。但人家毕竟是老板。",
+      "liaisons": [
+        {
+          "phrase": "sie ist",
+          "spoken": "sie-ist",
+          "type": "linking",
+          "note": "两个连续元音在快语速中减弱喉塞停顿，从长元音 i 轻滑入短元音 i。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +99,21 @@
       "startTime": 31.44,
       "endTime": 35.16,
       "german": "– Jetzt hör aber auf! Ich sage dir, ich akzeptiere das nicht länger.",
-      "chinese": "– 现在停下来！我告诉你，我不再接受这一点。"
+      "chinese": "– 得了吧你！我跟你说，这事我不能再忍了。",
+      "liaisons": [
+        {
+          "phrase": "hör aber auf",
+          "spoken": "hö-ra-be-rauf",
+          "type": "linking",
+          "note": "三个词间依次通过弱化 r 音跨词连读，一气呵成体现气愤急促的语气。"
+        },
+        {
+          "phrase": "nicht länger",
+          "spoken": "nich län-ger",
+          "type": "elision",
+          "note": "nicht 处于辅音 l 前时词尾 -t 常省略读作 nich，听感更口语化。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +121,15 @@
       "startTime": 35.2,
       "endTime": 38.0,
       "german": "Was fällt der eigentlich ein? Okay, sie ist meine Chefin.",
-      "chinese": "他到底是怎么想的？好吧，她是我的老板。"
+      "chinese": "她到底以为自己是谁啊？行，她是我的老板。",
+      "liaisons": [
+        {
+          "phrase": "der eigentlich",
+          "spoken": "de-rei-gent-lich",
+          "type": "linking",
+          "note": "代词 der 词尾弱化 r 与 eigentlich 首双元音连读，重音落在 eigentlich 上。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +137,15 @@
       "startTime": 38.04,
       "endTime": 40.76,
       "german": "Trotzdem kann sie doch normal mit mir sprechen.",
-      "chinese": "不过，她还能正常跟我说话。"
+      "chinese": "可就算这样，她也总能好好跟我说话吧。",
+      "liaisons": [
+        {
+          "phrase": "mit mir",
+          "spoken": "mit-mir",
+          "type": "assimilation",
+          "note": "mit 尾音 t 在 m 前常做无声闭塞同化，口型直接转向双唇音 m。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +153,15 @@
       "startTime": 40.8,
       "endTime": 43.28,
       "german": "Mit Herrn Müller hat es solche Probleme nie gegeben,",
-      "chinese": "穆勒先生从来没有出现过这样的问题，"
+      "chinese": "跟穆勒先生共事时从来没出过这种问题，",
+      "liaisons": [
+        {
+          "phrase": "hat es",
+          "spoken": "ha-tes [hat‿əs]",
+          "type": "linking",
+          "note": "hat 词尾 -t 与弱读代词 es 跨词连读成 ha-tes，口语中亦可进一步缩为 hat’s。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +169,15 @@
       "startTime": 43.32,
       "endTime": 47.32,
       "german": "obwohl er der Chef war! Aber diese Frauen!",
-      "chinese": "尽管他是老板！但这些女人！"
+      "chinese": "明明他也是老板！可这些女人啊！",
+      "liaisons": [
+        {
+          "phrase": "obwohl er",
+          "spoken": "ob-woh-ler",
+          "type": "linking",
+          "note": "obwohl 词尾 -l 直接与弱读代词 er 连音，语调连贯不停顿。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +185,7 @@
       "startTime": 47.36,
       "endTime": 48.2,
       "german": "– Na ja …",
-      "chinese": "- 那好吧 …"
+      "chinese": "– 话是这么说……"
     },
     {
       "id": "c13",
@@ -107,7 +193,15 @@
       "startTime": 48.24,
       "endTime": 52.44,
       "german": "– Was denn sonst? Männer gehen arbeiten. Frauen machen den Haushalt.",
-      "chinese": "– 还有什么？男人去上班。女人做家务。"
+      "chinese": "– 不然还能怎样？男人出去上班，女人操持家务。",
+      "liaisons": [
+        {
+          "phrase": "gehen arbeiten",
+          "spoken": "gehn ar-bei-tn̩",
+          "type": "assimilation",
+          "note": "gehen 口语常缩为单音节 gehn 并连读 arbeiten，同时 arbeiten 尾音缩减为鼻音 tn̩。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +209,21 @@
       "startTime": 52.48,
       "endTime": 56.4,
       "german": "Dafür gibt es gute Gründe! Dann macht jeder, was er am besten kann.",
-      "chinese": "这是有充分理由的！然后每个人都做他们最擅长的事情。"
+      "chinese": "这么分工是有充分理由的！这样每个人都能做自己最擅长的事。",
+      "liaisons": [
+        {
+          "phrase": "gibt es",
+          "spoken": "gib-tes [ɡiːpt‿əs]",
+          "type": "linking",
+          "note": "gibt 与 es 跨词连音读作 gib-tes，口语中也可直接合并为 gibt’s。"
+        },
+        {
+          "phrase": "was er am",
+          "spoken": "wa-se-ram",
+          "type": "linking",
+          "note": "三个虚词在句中连续轻读并跨词连音，把重音留给后面的 besten。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +231,27 @@
       "startTime": 56.64,
       "endTime": 60.4,
       "german": "– Jetzt mal langsam. Ich seh das ganz anders.",
-      "chinese": "– 现在慢慢来。我的看法完全不同。"
+      "chinese": "– 你先冷静点。我可完全不这么认为。",
+      "liaisons": [
+        {
+          "phrase": "Jetzt mal",
+          "spoken": "jetz ma",
+          "type": "elision",
+          "note": "jetzt 吞掉词尾 -t，mal 弱化词尾 -l，两个高频口语词紧贴读作 jetz ma。"
+        },
+        {
+          "phrase": "Ich seh",
+          "spoken": "ich seh",
+          "type": "elision",
+          "note": "第一人称动词 sehe 口语中常规省去词尾 -e，直接收于长元音 e。"
+        },
+        {
+          "phrase": "ganz anders",
+          "spoken": "gan-zan-ders",
+          "type": "linking",
+          "note": "ganz 词尾塞擦音 z 与 anders 首元音跨词连读，突出强调对比语气。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +259,15 @@
       "startTime": 61.0,
       "endTime": 66.16,
       "german": "Meine Tochter Selma arbeitet und möchte bald studieren.",
-      "chinese": "我的女儿塞尔玛工作并想尽快学习。"
+      "chinese": "我女儿塞尔玛现在一边工作，过不久还打算上大学。",
+      "liaisons": [
+        {
+          "phrase": "arbeitet und",
+          "spoken": "ar-bei-te-tun",
+          "type": "linking",
+          "note": "arbeitet 词尾 -t 与连词 und 顺畅衔接，且 und 词尾 -d 常弱化脱落。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +275,21 @@
       "startTime": 66.44,
       "endTime": 68.12,
       "german": "Und ich bin sehr stolz auf sie.",
-      "chinese": "我为她感到非常自豪。"
+      "chinese": "我为她感到非常骄傲。",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "un-dich",
+          "type": "linking",
+          "note": "句首 Und 弱读时词尾辅音与 ich 连音，避免刻意断句。"
+        },
+        {
+          "phrase": "stolz auf",
+          "spoken": "stol-zauf",
+          "type": "linking",
+          "note": "stolz 词尾 z 与介词 auf 首双元音自然连读，节奏紧凑。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +297,21 @@
       "startTime": 68.16,
       "endTime": 71.72,
       "german": "– Ich rede ja gar nicht von deiner Tochter. Gegen die hab ich ja gar nix.",
-      "chinese": "– 我什至不是在谈论你的女儿。我对他们没有任何意见。"
+      "chinese": "– 我又不是在说你女儿。我对她可没有任何意见。",
+      "liaisons": [
+        {
+          "phrase": "gar nicht",
+          "spoken": "gar nich",
+          "type": "elision",
+          "note": "高频否定词组中 nicht 常脱落词尾 -t 读作 gar nich，语气更显随性。"
+        },
+        {
+          "phrase": "hab ich",
+          "spoken": "ha-bich [ˈhaːb‿ɪç]",
+          "type": "linking",
+          "note": "habe 省略词尾 -e 后与 ich 紧密连音，是德语日常会话标准连读块。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +319,27 @@
       "startTime": 71.76,
       "endTime": 76.36,
       "german": "Aber so eine Situation wie grade wär mit dem letzten Chef nicht passiert.",
-      "chinese": "但这样的情况在上一个boss身上是不会发生的。"
+      "chinese": "但像刚才那种情况，换作上一任男老板根本不会发生。",
+      "liaisons": [
+        {
+          "phrase": "so eine",
+          "spoken": "so-ei-ne / so ’ne",
+          "type": "linking",
+          "note": "so 与 eine 之间弱化喉塞音直接滑读，快速口语中常进一步缩略成 so ’ne。"
+        },
+        {
+          "phrase": "mit dem",
+          "spoken": "mit-dm̩ / mim",
+          "type": "assimilation",
+          "note": "介词与冠词连用时 mit 尾音 t 常被同化吸收，快速口语甚至可缩为 mim。"
+        },
+        {
+          "phrase": "nicht passiert",
+          "spoken": "nich pas-siert",
+          "type": "elision",
+          "note": "nicht 处于清塞音 p 前时词尾 -t 往往脱落，直接连向 passiert。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +347,7 @@
       "startTime": 76.4,
       "endTime": 78.56,
       "german": "Der war total anders!",
-      "chinese": "完全不同了！"
+      "chinese": "他可完全不一样！"
     },
     {
       "id": "c21",
@@ -171,7 +355,7 @@
       "startTime": 78.88,
       "endTime": 82.96,
       "german": "Ibrahim! Ibrahim! Ibrahim! Hey!",
-      "chinese": "易卜拉欣！易卜拉欣！易卜拉欣！嘿！"
+      "chinese": "易卜拉欣！易卜拉欣！易卜拉欣！喂！"
     },
     {
       "id": "c22",
@@ -179,7 +363,21 @@
       "startTime": 87.88,
       "endTime": 89.64,
       "german": "Ja? Ja, ich brauch bitte einen Krankenwagen.",
-      "chinese": "是的？是的，我需要一辆救护车。"
+      "chinese": "喂？对，麻烦派一辆救护车过来。",
+      "liaisons": [
+        {
+          "phrase": "ich brauch",
+          "spoken": "ich brauch",
+          "type": "elision",
+          "note": "急切呼救语境下 brauche 省去词尾 -e 变成 brauch，语速更紧迫。"
+        },
+        {
+          "phrase": "bitte einen",
+          "spoken": "bit-te‿ei-nen / bit-te ’nen",
+          "type": "linking",
+          "note": "bitte 词尾弱元音顺滑过渡到 einen，急语速下 einen 也常缩为 ’nen。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +385,21 @@
       "startTime": 89.72,
       "endTime": 91.24,
       "german": "’n Kollege von mir ist grad umgekippt.",
-      "chinese": "我的一位同事刚刚昏倒了。"
+      "chinese": "我有个同事刚才突然晕倒了。",
+      "liaisons": [
+        {
+          "phrase": "’n Kollege",
+          "spoken": "n Kol-le-ge",
+          "type": "contraction",
+          "note": "句首不定冠词 ein 缩略为单鼻音 ’n，轻声附着在后续名词之前起音。"
+        },
+        {
+          "phrase": "grad umgekippt",
+          "spoken": "gra-dum-ge-kippt",
+          "type": "linking",
+          "note": "gerade 缩略为单音节 grad，其尾音 d 直接与 umgekippt 首元音跨词连读。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +407,15 @@
       "startTime": 91.28,
       "endTime": 92.88,
       "german": "Ich weiß nicht …",
-      "chinese": "我不知道 …"
+      "chinese": "我也不知道……",
+      "liaisons": [
+        {
+          "phrase": "weiß nicht",
+          "spoken": "weiß nich",
+          "type": "elision",
+          "note": "高频表达“我不知道”中，nicht 句末弱读时词尾 -t 常轻化脱落读作 nich。"
+        }
+      ]
     }
   ]
 }

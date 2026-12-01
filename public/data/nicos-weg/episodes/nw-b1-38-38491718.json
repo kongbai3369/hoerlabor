@@ -11,7 +11,15 @@
       "startTime": 8.08,
       "endTime": 9.0,
       "german": "– Ist das die letzte?",
-      "chinese": "– 这是最后一张吗？"
+      "chinese": "– 这是最后一个吗？",
+      "liaisons": [
+        {
+          "phrase": "Ist das",
+          "spoken": "Is-das [ɪst‿das]",
+          "type": "assimilation",
+          "note": "ist 的尾音 t 与 das 的声母 d 相邻同化，t 音常轻化带过。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,7 @@
       "startTime": 9.04,
       "endTime": 10.12,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 是的。"
     },
     {
       "id": "c3",
@@ -27,7 +35,15 @@
       "startTime": 11.4,
       "endTime": 12.88,
       "german": "– Hilfst du mir?",
-      "chinese": "– 你会帮我吗？"
+      "chinese": "– 你帮我一下吗？",
+      "liaisons": [
+        {
+          "phrase": "Hilfst du",
+          "spoken": "Hilfs-tu / Hilfs-te [hɪlfst‿duː]",
+          "type": "contraction",
+          "note": "hilfst 与 du 在口语中高频缩略融合，听起来像 hilfs-te。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +51,15 @@
       "startTime": 12.92,
       "endTime": 14.56,
       "german": "– Ich muss noch ein paar Getränke servieren.",
-      "chinese": "– 我得再上几杯饮料。"
+      "chinese": "– 我还得去端几杯饮料。",
+      "liaisons": [
+        {
+          "phrase": "noch ein",
+          "spoken": "no-chein [nɔx‿aɪ̯n]",
+          "type": "linking",
+          "note": "noch 词尾小舌擦音与 ein 词首元音连读，过渡连贯。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +67,21 @@
       "startTime": 14.6,
       "endTime": 16.68,
       "german": "Die Gäste an Tisch 3 haben schon bestellt, als du in der Küche warst.",
-      "chinese": "当你在厨房的时候，3号桌的客人已经点了餐。"
+      "chinese": "你在厨房的时候，3号桌的客人就已经点好单了。",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩ / ham]",
+          "type": "assimilation",
+          "note": "haben 在口语中常把 -en 同化为双唇鼻音 m，甚至缩读为 ham。"
+        },
+        {
+          "phrase": "als du",
+          "spoken": "als-tu [als‿duː]",
+          "type": "linking",
+          "note": "als 尾音 s 与 du 紧邻连读，两个音之间不留气口。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +89,21 @@
       "startTime": 16.72,
       "endTime": 18.84,
       "german": "– Kein Problem, das krieg ich auch alleine hin.",
-      "chinese": "– 没问题，我自己可以做。"
+      "chinese": "– 没问题，我一个人也搞得定。",
+      "liaisons": [
+        {
+          "phrase": "krieg ich",
+          "spoken": "krie-gich [ˈkʁiːɡ‿ɪç]",
+          "type": "linking",
+          "note": "kriege 省去词尾 -e 后，g 音直接连向后面的 ich。"
+        },
+        {
+          "phrase": "ich auch",
+          "spoken": "i-chauch [ɪç‿aʊ̯x]",
+          "type": "linking",
+          "note": "ich 尾音与 auch 词首元音连读，弱化元音前的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +111,7 @@
       "startTime": 18.88,
       "endTime": 19.04,
       "german": "– Oh!",
-      "chinese": "-哦！"
+      "chinese": "– 哎呀！"
     },
     {
       "id": "c8",
@@ -67,7 +119,7 @@
       "startTime": 19.08,
       "endTime": 21.08,
       "german": "Hey, Nico! Danke schön.",
-      "chinese": "嘿，尼科！非常感谢。"
+      "chinese": "嘿，尼科！太谢谢了。"
     },
     {
       "id": "c9",
@@ -75,7 +127,7 @@
       "startTime": 21.12,
       "endTime": 23.2,
       "german": "– Hey! – Bitte schön.",
-      "chinese": "-嘿！ - 请。"
+      "chinese": "– 嘿！ – 不客气。"
     },
     {
       "id": "c10",
@@ -83,7 +135,15 @@
       "startTime": 24.48,
       "endTime": 25.76,
       "german": "Was macht ihr?",
-      "chinese": "你在干什么？"
+      "chinese": "你们在忙什么呢？",
+      "liaisons": [
+        {
+          "phrase": "macht ihr",
+          "spoken": "mach-tihr [maxt‿iːɐ̯]",
+          "type": "linking",
+          "note": "macht 词尾 t 与 ihr 词首元音直接连读，形成 mach-tihr。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +151,15 @@
       "startTime": 26.04,
       "endTime": 27.36,
       "german": "– Was meinst du?",
-      "chinese": "- 你怎么认为？"
+      "chinese": "– 你指什么？",
+      "liaisons": [
+        {
+          "phrase": "meinst du",
+          "spoken": "meins-tu / meins-te [maɪ̯nst‿duː]",
+          "type": "contraction",
+          "note": "meinst 与 du 在日常提问中融合弱读，常见听感为 meins-te。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +167,7 @@
       "startTime": 27.48,
       "endTime": 28.84,
       "german": "– Die Kisten.",
-      "chinese": "– 盒子。"
+      "chinese": "– 这些箱子。"
     },
     {
       "id": "c13",
@@ -107,7 +175,7 @@
       "startTime": 29.76,
       "endTime": 30.76,
       "german": "– Ach so.",
-      "chinese": "- 哦，对了。"
+      "chinese": "– 哦，是说这个啊。"
     },
     {
       "id": "c14",
@@ -115,7 +183,15 @@
       "startTime": 31.12,
       "endTime": 33.32,
       "german": "Wir liefern die Lebensmittel, die am Wochenende übrig geblieben sind,",
-      "chinese": "我们运送周末剩下的杂货，"
+      "chinese": "我们把周末剩下的食物，",
+      "liaisons": [
+        {
+          "phrase": "geblieben",
+          "spoken": "ge-blie-bm̩ [ɡəˈbliːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 受前面双唇音 b 影响，同化为成音节鼻音 bm̩。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +199,15 @@
       "startTime": 33.36,
       "endTime": 35.24,
       "german": "an soziale Institutionen, die sie gebrauchen können.",
-      "chinese": "可以使用它们的社会机构。"
+      "chinese": "送到能用得上它们的社会机构去。",
+      "liaisons": [
+        {
+          "phrase": "gebrauchen können",
+          "spoken": "ge-brau-chn̩ kön-n̩ [ɡəˈbʁaʊ̯xn̩ ˈkœnən]",
+          "type": "assimilation",
+          "note": "两个动词词尾 -en 均弱化为成音节鼻音 n̩，说话节奏更紧凑。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +215,7 @@
       "startTime": 35.28,
       "endTime": 36.4,
       "german": "– Cool.",
-      "chinese": "- 凉爽的。"
+      "chinese": "– 太酷了。"
     },
     {
       "id": "c17",
@@ -139,7 +223,21 @@
       "startTime": 36.8,
       "endTime": 38.12,
       "german": "– Und wo kommst du jetzt her?",
-      "chinese": "– 那么你现在来自哪里？"
+      "chinese": "– 那你这会儿是从哪儿过来的？",
+      "liaisons": [
+        {
+          "phrase": "kommst du",
+          "spoken": "komms-tu / komms-te [kɔmst‿duː]",
+          "type": "contraction",
+          "note": "kommst 与 du 口语中紧缩连读，t 音轻化并与 du 融合。"
+        },
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "快语速中 jetzt 词尾 -t 常弱读脱落，只发成 jetz。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +245,21 @@
       "startTime": 38.16,
       "endTime": 40.28,
       "german": "– Ich komme gerade von der Agentur für Arbeit.",
-      "chinese": "– 我刚从职业介绍所回来。"
+      "chinese": "– 我刚从联邦劳动局回来。",
+      "liaisons": [
+        {
+          "phrase": "gerade",
+          "spoken": "gra-de [ˈɡʁaːdə]",
+          "type": "elision",
+          "note": "非重读前缀 ge- 中的 e 在口语里常脱落，听感接近 grade。"
+        },
+        {
+          "phrase": "für Arbeit",
+          "spoken": "fü-rAr-beit [fyːɐ̯‿ˈaʁbaɪ̯t]",
+          "type": "linking",
+          "note": "für 的尾音轻滑过渡到 Arbeit 词首，省去明显的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +267,7 @@
       "startTime": 40.32,
       "endTime": 41.76,
       "german": "Ich will ja bald meine Ausbildung beginnen.",
-      "chinese": "我想尽快开始我的训练。"
+      "chinese": "我这不是想尽快开始我的职业培训嘛。"
     },
     {
       "id": "c20",
@@ -163,7 +275,7 @@
       "startTime": 41.8,
       "endTime": 43.0,
       "german": "– Bei Yara?",
-      "chinese": "– 在雅拉？"
+      "chinese": "– 在雅拉那儿吗？"
     },
     {
       "id": "c21",
@@ -171,7 +283,15 @@
       "startTime": 43.72,
       "endTime": 46.56,
       "german": "– Mein spanischer Abschluss ist anerkannt worden.",
-      "chinese": "– 我的西班牙语资格已得到认可。"
+      "chinese": "– 我在西班牙的学历已经获得认可了。",
+      "liaisons": [
+        {
+          "phrase": "ist anerkannt",
+          "spoken": "is-ta-ner-kannt [ɪst‿ˈanʔɛɐ̯kant]",
+          "type": "linking",
+          "note": "ist 词尾 t 与 anerkannt 词首元音直接连读，读作 is-ta-ner-kannt。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +299,15 @@
       "startTime": 46.6,
       "endTime": 48.88,
       "german": "– Echt? Super! Freust du dich?",
-      "chinese": "- 真的吗？极好的！你快乐吗？"
+      "chinese": "– 真的吗？太棒了！你开心吗？",
+      "liaisons": [
+        {
+          "phrase": "Freust du",
+          "spoken": "Freus-tu / Freus-te [fʁɔɪ̯st‿duː]",
+          "type": "contraction",
+          "note": "freust 与 du 在口语问句中缩略融合，常听成 freus-te。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +315,7 @@
       "startTime": 48.92,
       "endTime": 50.44,
       "german": "– Ja, sehr!",
-      "chinese": "- 是的，非常！"
+      "chinese": "– 是的，特别开心！"
     },
     {
       "id": "c24",
@@ -195,7 +323,27 @@
       "startTime": 50.76,
       "endTime": 53.48,
       "german": "Als ich klein war, hab ich auch schon gerne Sachen repariert",
-      "chinese": "小时候喜欢修理东西"
+      "chinese": "我小时候就特别喜欢修理各种东西，",
+      "liaisons": [
+        {
+          "phrase": "Als ich",
+          "spoken": "Al-sich [als‿ɪç]",
+          "type": "linking",
+          "note": "als 尾音 s 与 ich 词首元音连读，听起来像 al-sich。"
+        },
+        {
+          "phrase": "hab ich",
+          "spoken": "ha-bich [haːp‿ɪç]",
+          "type": "linking",
+          "note": "habe 省去词尾 -e 后与 ich 紧贴连读，是德语口语超高频搭配。"
+        },
+        {
+          "phrase": "ich auch",
+          "spoken": "i-chauch [ɪç‿aʊ̯x]",
+          "type": "linking",
+          "note": "ich 尾音直接滑向 auch 词首元音，不加喉塞顿挫。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +351,15 @@
       "startTime": 53.52,
       "endTime": 55.52,
       "german": "und bald verdien ich damit Geld.",
-      "chinese": "很快我就能用它赚钱了。"
+      "chinese": "很快我就能靠这个挣钱了。",
+      "liaisons": [
+        {
+          "phrase": "verdien ich",
+          "spoken": "ver-die-nich [fɛɐ̯ˈdiːn‿ɪç]",
+          "type": "linking",
+          "note": "verdiene 省去词尾 -e 后，尾鼻音 n 直接与 ich 连读。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +367,27 @@
       "startTime": 55.8,
       "endTime": 59.84,
       "german": "Und wenn es irgendwann einmal langweilig wird, machst du einfach eine Umschulung.",
-      "chinese": "如果它变得无聊，你只需重新训练即可。"
+      "chinese": "要是哪天你觉得干腻了，干脆就去做个转行培训。",
+      "liaisons": [
+        {
+          "phrase": "wenn es",
+          "spoken": "wen-nes [vɛn‿ɛs]",
+          "type": "linking",
+          "note": "wenn 尾音 n 与 es 词首元音连读，听感顺滑如 wen-nes。"
+        },
+        {
+          "phrase": "irgendwann einmal",
+          "spoken": "ir-gend-wan-nein-mal [ˈɪʁɡn̩tvan‿ˈaɪ̯nmaːl]",
+          "type": "linking",
+          "note": "irgendwann 尾鼻音直接连到 einmal 词首，省去中间停顿。"
+        },
+        {
+          "phrase": "machst du",
+          "spoken": "machs-tu / machs-te [maxst‿duː]",
+          "type": "contraction",
+          "note": "machst 与 du 口语融合成 machs-tu/machs-te，du 极度轻读。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +395,7 @@
       "startTime": 60.36,
       "endTime": 61.88,
       "german": "– Hm? Umschulung?",
-      "chinese": "- 唔？再培训？"
+      "chinese": "– 嗯？“转行培训”？"
     },
     {
       "id": "c28",
@@ -227,7 +403,15 @@
       "startTime": 61.92,
       "endTime": 63.72,
       "german": "– Ja. Du lernst etwas Neues.",
-      "chinese": "- 是的。你学到了新东西。"
+      "chinese": "– 对，就是再学一门新行当。",
+      "liaisons": [
+        {
+          "phrase": "lernst etwas",
+          "spoken": "lerns-tet-was [lɛʁnst‿ˈɛtvas]",
+          "type": "linking",
+          "note": "lernst 尾音 t 与 etwas 词首元音直接连读，形成 lerns-tet-was。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +419,21 @@
       "startTime": 63.76,
       "endTime": 65.48,
       "german": "Tarek und ich haben eine Umschulung gemacht,",
-      "chinese": "塔里克和我重新训练"
+      "chinese": "塔里克和我当年就参加过转行培训，",
+      "liaisons": [
+        {
+          "phrase": "und ich",
+          "spoken": "un-tich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 尾音与 ich 连读，注意词尾 d 清化为 t 后带出 ich。"
+        },
+        {
+          "phrase": "haben eine",
+          "spoken": "ha-bm̩ ei-ne [ˈhaːbm̩‿ˈaɪ̯nə]",
+          "type": "assimilation",
+          "note": "haben 同化为成音节 bm̩ 后顺滑连向 eine，不刻意断开。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +441,15 @@
       "startTime": 65.52,
       "endTime": 67.88,
       "german": "als wir das Restaurant eröffnet haben.",
-      "chinese": "当我们开餐馆的时候。"
+      "chinese": "就是我们开这家餐馆的时候。",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩ / ham]",
+          "type": "assimilation",
+          "note": "句尾 haben 常将 -en 同化为双唇鼻音，听起来像 ha-bm̩ 或 ham。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +457,15 @@
       "startTime": 69.72,
       "endTime": 71.32,
       "german": "– Ich helf dir!",
-      "chinese": "– 我会帮助你！"
+      "chinese": "– 我来帮你！",
+      "liaisons": [
+        {
+          "phrase": "Ich helf",
+          "spoken": "Ich helf [ɪç hɛlf]",
+          "type": "elision",
+          "note": "helfe 在口语中省去词尾 -e，短促收在唇齿音 f 上。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +473,7 @@
       "startTime": 71.44,
       "endTime": 72.96,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好呀。"
     },
     {
       "id": "c33",
@@ -267,7 +481,7 @@
       "startTime": 79.32,
       "endTime": 82.08,
       "german": "Oh! Och, Nico.",
-      "chinese": "哦！哦，尼科。"
+      "chinese": "哎呀！哎，尼科。"
     }
   ]
 }

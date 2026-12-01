@@ -11,7 +11,21 @@
       "startTime": 9.52,
       "endTime": 13.88,
       "german": "– Es ist wichtig, auf andere Menschen Rücksicht zu nehmen.",
-      "chinese": "– 考虑他人很重要。"
+      "chinese": "– 懂得体谅他人很重要。",
+      "liaisons": [
+        {
+          "phrase": "Es ist",
+          "spoken": "e-sist [ɛs‿ɪst]",
+          "type": "linking",
+          "note": "高频搭配跨词连读，es 尾音与 ist 直接相接。"
+        },
+        {
+          "phrase": "auf andere",
+          "spoken": "au-fandere [aʊ̯f‿ˈandəʁə]",
+          "type": "linking",
+          "note": "介词尾辅音 f 与后词首元音 a 弱化喉塞音连读。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,15 @@
       "startTime": 17.72,
       "endTime": 21.52,
       "german": "Es ist wichtig, Versprechen zu halten.",
-      "chinese": "信守承诺很重要。"
+      "chinese": "信守承诺很重要。",
+      "liaisons": [
+        {
+          "phrase": "Es ist",
+          "spoken": "e-sist [ɛs‿ɪst]",
+          "type": "linking",
+          "note": "词尾 s 与 ist 首元音顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -43,7 +65,21 @@
       "startTime": 25.8,
       "endTime": 28.28,
       "german": "Kannst du mir bitte ’n Putztuch bringen?",
-      "chinese": "能给我一块清洁布吗？"
+      "chinese": "能帮我拿块清洁布过来吗？",
+      "liaisons": [
+        {
+          "phrase": "Kannst du",
+          "spoken": "kanns-tu / kanns-te [ˈkanstʊ]",
+          "type": "contraction",
+          "note": "动词词尾与 du 在口语中常紧缩连读为 kanns-te / kanns-tu。"
+        },
+        {
+          "phrase": "bitte ’n",
+          "spoken": "bit-ten [ˈbɪtə n̩]",
+          "type": "contraction",
+          "note": "不定冠词 ein 缩略为成音节 ’n，依附于前词 bitte 末尾连读。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +87,21 @@
       "startTime": 28.72,
       "endTime": 32.6,
       "german": "– Es ist sinnvoll, einen Putzplan zu erstellen.",
-      "chinese": "– 制定清洁计划是有意义的。"
+      "chinese": "– 制定一份值日清洁表很有必要。",
+      "liaisons": [
+        {
+          "phrase": "Es ist",
+          "spoken": "e-sist [ɛs‿ɪst]",
+          "type": "linking",
+          "note": "日常语流中 es 与 ist 常连读为一个音节群。"
+        },
+        {
+          "phrase": "zu erstellen",
+          "spoken": "zu‿erstellen [t͡suː‿ɛɐ̯ˈʃtɛlən]",
+          "type": "linking",
+          "note": "小品词 zu 与后词首元音顺滑过渡，不强作喉塞停顿。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -67,7 +117,15 @@
       "startTime": 35.12,
       "endTime": 37.12,
       "german": "Ich brauch ’n Putztuch.",
-      "chinese": "我需要一块清洁布。"
+      "chinese": "我需要块清洁布。",
+      "liaisons": [
+        {
+          "phrase": "brauch ’n",
+          "spoken": "brau-chn̩ [ˈbʁaʊ̯xn̩]",
+          "type": "contraction",
+          "note": "brauche 吞掉词尾 -e 后与缩略冠词 ’n 紧缩连读。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +133,21 @@
       "startTime": 38.96,
       "endTime": 40.52,
       "german": "Das ist ein Geschirrtuch.",
-      "chinese": "这是一条茶巾。"
+      "chinese": "这是一条擦碗巾。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 与 ist 在口语中紧密连读，避免生硬切分。"
+        },
+        {
+          "phrase": "ist ein",
+          "spoken": "is-tein [ɪst‿aɪ̯n]",
+          "type": "linking",
+          "note": "词尾 t 与不定冠词首元音直接拼读。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +155,15 @@
       "startTime": 40.56,
       "endTime": 45.08,
       "german": "Ich brauche ein Putztuch oder ein Wischtuch. Hier.",
-      "chinese": "我需要一块清洁布或抹布。这里。"
+      "chinese": "我需要的是清洁布或者抹布。喏，就是这种。",
+      "liaisons": [
+        {
+          "phrase": "brauche ein",
+          "spoken": "brau-chein [ˈbʁaʊ̯xə‿aɪ̯n]",
+          "type": "linking",
+          "note": "brauche 词尾 -e 弱化并与后面的 ein 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -99,7 +179,7 @@
       "startTime": 48.8,
       "endTime": 51.28,
       "german": "– Hey! Ihr macht sauber?",
-      "chinese": "-嘿！你干净吗？"
+      "chinese": "– 嘿！你们在打扫卫生啊？"
     },
     {
       "id": "c13",
@@ -107,7 +187,21 @@
       "startTime": 52.76,
       "endTime": 57.52,
       "german": "– Ja. Also, ich mach hier eigentlich seit Wochen ständig sauber.",
-      "chinese": "- 是的。所以，实际上我已经连续几周一直在这里打扫卫生了。"
+      "chinese": "– 是啊。其实这几周一直都是我在这儿不停地打扫。",
+      "liaisons": [
+        {
+          "phrase": "ich mach",
+          "spoken": "ich mach [ɪç max]",
+          "type": "elision",
+          "note": "第一人称现在时词尾 -e 在日常口语中自然脱落。"
+        },
+        {
+          "phrase": "mach hier",
+          "spoken": "ma-chier [max‿hiːɐ̯]",
+          "type": "linking",
+          "note": "快读时 hier 词首 h- 弱化，与前词尾 ch 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +209,21 @@
       "startTime": 58.8,
       "endTime": 61.48,
       "german": "Was ist denn eigentlich aus unserem Putzplan geworden?",
-      "chinese": "我们的清洁计划到底发生了什么？"
+      "chinese": "说起来，我们的值日清洁表到底怎么了？",
+      "liaisons": [
+        {
+          "phrase": "ist denn",
+          "spoken": "is-denn [ɪs dɛn]",
+          "type": "assimilation",
+          "note": "ist 词尾 -t 在后词 d- 前弱化脱落，两词平滑过渡。"
+        },
+        {
+          "phrase": "denn eigentlich",
+          "spoken": "den-neigentlich [dɛn‿ˈaɪ̯ɡn̩tlɪç]",
+          "type": "linking",
+          "note": "词尾鼻音 n 与后词首双元音连读。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +231,21 @@
       "startTime": 61.92,
       "endTime": 63.84,
       "german": "Ich fand die Idee super, die Arbeit aufzuteilen,",
-      "chinese": "我喜欢分工的想法，"
+      "chinese": "我本来觉得大家分担家务这个主意特别好，",
+      "liaisons": [
+        {
+          "phrase": "fand die",
+          "spoken": "fan-die [fan diː]",
+          "type": "assimilation",
+          "note": "词尾 -d 与后词词首 d- 同化合并，简化辅音群。"
+        },
+        {
+          "phrase": "die Idee",
+          "spoken": "die‿Idee [diː‿iˈdeː]",
+          "type": "linking",
+          "note": "前词长元音与后词首元音直接滑音衔接。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +253,21 @@
       "startTime": 63.88,
       "endTime": 67.56,
       "german": "und eine Schwangerschaft ist übrigens kein Grund, nicht mitzuhelfen.",
-      "chinese": "怀孕没有理由不提供帮助。"
+      "chinese": "顺便说一句，怀孕可不是不帮忙干活的理由。",
+      "liaisons": [
+        {
+          "phrase": "und eine",
+          "spoken": "un-deine [ʊnt‿aɪ̯nə]",
+          "type": "linking",
+          "note": "und 词尾与不定冠词首元音直接拼读，不作硬性停顿。"
+        },
+        {
+          "phrase": "ist übrigens",
+          "spoken": "is-tübrigens [ɪst‿ˈyːbʁɪɡn̩s]",
+          "type": "linking",
+          "note": "ist 尾音 t 与后词首元音 ü 跨词连读。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +275,7 @@
       "startTime": 67.8,
       "endTime": 68.96,
       "german": "– Ich finde schon.",
-      "chinese": "– 我想是的。"
+      "chinese": "– 我觉得算。"
     },
     {
       "id": "c18",
@@ -147,7 +283,15 @@
       "startTime": 69.0,
       "endTime": 70.6,
       "german": "– Ich finde nicht.",
-      "chinese": "– 我不这么认为。"
+      "chinese": "– 我可不这么觉得。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 在口语中常吞掉词尾的清塞音 -t。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +299,27 @@
       "startTime": 70.72,
       "endTime": 77.04,
       "german": "Nico und ich, wir … also ich … mach hier fast die ganze Arbeit alleine.",
-      "chinese": "尼科和我，我们……好吧，我……几乎独自完成了这里的所有工作。"
+      "chinese": "尼科和我，我们……不对，是我几乎一个人干了这儿所有的活。",
+      "liaisons": [
+        {
+          "phrase": "und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "词尾辅音与代词 ich 首元音顺滑连读。"
+        },
+        {
+          "phrase": "mach hier",
+          "spoken": "ma-chier [max‿hiːɐ̯]",
+          "type": "linking",
+          "note": "hier 词首 h- 弱化，与前面的 mach 连缀拼读。"
+        },
+        {
+          "phrase": "fast die",
+          "spoken": "fas-die [fas diː]",
+          "type": "assimilation",
+          "note": "fast 词尾 -t 在 d- 前弱化脱落，听感更轻快。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +327,21 @@
       "startTime": 77.12,
       "endTime": 79.52,
       "german": "– Ich darf mich aber nicht anstrengen.",
-      "chinese": "– 但我无法做出任何努力。"
+      "chinese": "– 可我不能太劳累呀。",
+      "liaisons": [
+        {
+          "phrase": "mich aber",
+          "spoken": "mi-chaber [mɪç‿ˈaːbɐ]",
+          "type": "linking",
+          "note": "代词尾音 ch 与后词首元音 a 跨词连读。"
+        },
+        {
+          "phrase": "nicht anstrengen",
+          "spoken": "nich-tanstrengen [nɪçt‿ˈanʃtʁɛŋən]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与动词前缀首元音直接拼读。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +349,15 @@
       "startTime": 80.4,
       "endTime": 82.72,
       "german": "– Dann kaufen wir doch einen Saugroboter.",
-      "chinese": "– 那我们就买一个扫地机器人吧。"
+      "chinese": "– 那干脆买个扫地机器人吧。",
+      "liaisons": [
+        {
+          "phrase": "kaufen wir",
+          "spoken": "kau-fn̩-wa / kau-fn̩-wir [ˈkaʊ̯fn̩ viːɐ̯]",
+          "type": "assimilation",
+          "note": "动词词尾 -en 弱化成音节，并与弱读的 wir 顺滑连缀。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +365,21 @@
       "startTime": 83.52,
       "endTime": 87.16,
       "german": "– Jetzt fang nicht an, wieder von diesem Roboter zu erzählen.",
-      "chinese": "– 现在不要再谈论那个机器人了。"
+      "chinese": "– 你别又开始念叨那个机器人了。",
+      "liaisons": [
+        {
+          "phrase": "nicht an",
+          "spoken": "nich-tan [nɪçt‿an]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与分离前缀 an 首元音连读。"
+        },
+        {
+          "phrase": "zu erzählen",
+          "spoken": "zu‿erzählen [t͡suː‿ɛɐ̯ˈt͡sɛːlən]",
+          "type": "linking",
+          "note": "zu 与后词首元音流畅过渡，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +387,15 @@
       "startTime": 92.8,
       "endTime": 94.52,
       "german": "Nico, alles okay?",
-      "chinese": "妮可，你还好吗？"
+      "chinese": "尼科，你还好吗？",
+      "liaisons": [
+        {
+          "phrase": "alles okay",
+          "spoken": "al-le-sokay [ˈaləs‿oˈkeː]",
+          "type": "linking",
+          "note": "词尾 s 与后词首元音 o 跨词连读。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +403,27 @@
       "startTime": 96.36,
       "endTime": 100.44,
       "german": "– Keine Ahnung. Selma antwortet seit gestern Abend nicht mehr.",
-      "chinese": "- 不知道。塞尔玛从昨晚起就没有回复。"
+      "chinese": "– 不知道怎么回事。塞尔玛从昨晚起就一直不回我消息。",
+      "liaisons": [
+        {
+          "phrase": "Keine Ahnung",
+          "spoken": "kei-ne‿Ahnung [ˈkaɪ̯nə‿ˈaːnʊŋ]",
+          "type": "linking",
+          "note": "词尾 -e 与后词首长元音直接连缀，省去喉塞顿挫。"
+        },
+        {
+          "phrase": "gestern Abend",
+          "spoken": "ges-ter-nAbend [ˈɡɛstɐn‿ˈaːbn̩t]",
+          "type": "linking",
+          "note": "副词尾鼻音 n 与 Abend 首元音直接拼读。"
+        },
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mehr [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "nicht 在辅音 m- 前常弱读脱落词尾 -t，读成 nich mehr。"
+        }
+      ]
     }
   ]
 }

@@ -11,7 +11,7 @@
       "startTime": 8.56,
       "endTime": 9.56,
       "german": "– Inge!",
-      "chinese": "——英格！"
+      "chinese": "– 英格！"
     },
     {
       "id": "c2",
@@ -19,7 +19,7 @@
       "startTime": 9.72,
       "endTime": 11.04,
       "german": "Inge, bitte!",
-      "chinese": "英格，拜托！"
+      "chinese": "英格，求你了！"
     },
     {
       "id": "c3",
@@ -27,7 +27,7 @@
       "startTime": 11.16,
       "endTime": 12.24,
       "german": "Ich weiß, du bist wütend,",
-      "chinese": "我知道你很生气"
+      "chinese": "我知道你很生气，"
     },
     {
       "id": "c4",
@@ -35,7 +35,15 @@
       "startTime": 12.28,
       "endTime": 16.4,
       "german": "und … und du hast jedes Recht dazu. Ich habe gelogen.",
-      "chinese": "而且……您完全有权这样做。我撒谎了。"
+      "chinese": "而且……你完全有理由生气。是我撒了谎。",
+      "liaisons": [
+        {
+          "phrase": "und du",
+          "spoken": "un-du [ʊn‿duː]",
+          "type": "elision",
+          "note": "und 在同位辅音 d 前脱落尾音，与 du 合并读作 un-du，轻快带过。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +51,7 @@
       "startTime": 17.16,
       "endTime": 18.32,
       "german": "Ich bin nicht Jacques,",
-      "chinese": "我不是雅克"
+      "chinese": "我不是雅克，"
     },
     {
       "id": "c6",
@@ -51,7 +59,7 @@
       "startTime": 18.36,
       "endTime": 20.32,
       "german": "ich habe keine Restaurants und …",
-      "chinese": "我没有任何餐馆，而且..."
+      "chinese": "我没有餐厅，而且……"
     },
     {
       "id": "c7",
@@ -59,7 +67,21 @@
       "startTime": 22.08,
       "endTime": 24.12,
       "german": "und ich komme auch nicht aus Frankreich.",
-      "chinese": "我也不是来自法国。"
+      "chinese": "我也不是法国人。",
+      "liaisons": [
+        {
+          "phrase": "und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 与 ich 跨词连读，口语中 d 常轻化带过，不必刻意停顿。"
+        },
+        {
+          "phrase": "nicht aus",
+          "spoken": "nich-taus [nɪçt‿aʊ̯s]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与 aus 首元音连读，减弱喉塞音，听感像 nich-taus。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +89,15 @@
       "startTime": 24.16,
       "endTime": 26.04,
       "german": "– Ging’s immer ums Geld?",
-      "chinese": "– 总是与钱有关吗？"
+      "chinese": "– 你一直都只是为了钱吗？",
+      "liaisons": [
+        {
+          "phrase": "Ging’s immer",
+          "spoken": "ging-sim-mer [ɡɪŋs‿ˈɪmɐ]",
+          "type": "contraction",
+          "note": "ging es 缩略为 Ging’s，尾音 s 顺势与 immer 连读，听感像 ging-simmer。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +105,15 @@
       "startTime": 27.16,
       "endTime": 29.8,
       "german": "Das Geld zum Kaufen des Champagners,",
-      "chinese": "买香槟的钱，"
+      "chinese": "买香槟的钱，",
+      "liaisons": [
+        {
+          "phrase": "zum",
+          "spoken": "tsum [tsʊm]",
+          "type": "contraction",
+          "note": "介词 zu 与定冠词 dem 缩略融合成 zum，在动名词前轻短读过。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +121,15 @@
       "startTime": 30.0,
       "endTime": 31.68,
       "german": "das Geld zum Bezahlen des Urlaubs …",
-      "chinese": "用来支付假期费用的钱..."
+      "chinese": "付度假费用的钱……",
+      "liaisons": [
+        {
+          "phrase": "zum",
+          "spoken": "tsum [tsʊm]",
+          "type": "contraction",
+          "note": "介词 zu 与定冠词 dem 缩略合并为 zum，口语中轻读不重音。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +137,15 @@
       "startTime": 31.72,
       "endTime": 32.72,
       "german": "– Du bekommst alles wieder!",
-      "chinese": "– 你会拿回一切！"
+      "chinese": "– 我会把钱全都还给你的！",
+      "liaisons": [
+        {
+          "phrase": "bekommst alles",
+          "spoken": "be-komms-tal-les [bəˈkɔmst‿aləs]",
+          "type": "linking",
+          "note": "bekommst 尾音 t 与 alles 首元音跨词连读，减弱喉塞音，听感近 bekomms-talles。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +153,7 @@
       "startTime": 32.76,
       "endTime": 35.0,
       "german": "– Ich will nichts zurück, Jacques!",
-      "chinese": "– 我不想要任何回报，雅克！"
+      "chinese": "– 我什么都不要你还，雅克！"
     },
     {
       "id": "c13",
@@ -107,7 +161,15 @@
       "startTime": 35.28,
       "endTime": 37.0,
       "german": "Kannst du das nicht verstehen?",
-      "chinese": "你不明白吗？"
+      "chinese": "你就不能明白吗？",
+      "liaisons": [
+        {
+          "phrase": "Kannst du",
+          "spoken": "kanns-tu / kanns-te [kanst‿duː]",
+          "type": "contraction",
+          "note": "kannst 与 du 融合连读，辅音群简化并轻读 du，常听作 kanns-tu 或 kanns-te。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +177,15 @@
       "startTime": 37.04,
       "endTime": 38.96,
       "german": "Mir ist das Geld egal!",
-      "chinese": "我不在乎钱！"
+      "chinese": "我根本不在乎钱！",
+      "liaisons": [
+        {
+          "phrase": "Geld egal",
+          "spoken": "gel-te-gal [ɡɛlt‿eˈɡaːl]",
+          "type": "linking",
+          "note": "Geld 尾音清化为 t 后与 egal 首元音连读，听感接近 gel-tegal。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +193,15 @@
       "startTime": 39.0,
       "endTime": 41.28,
       "german": "Ich brauche das zum Glücklichsein nicht.",
-      "chinese": "我不需要那样才能快乐。"
+      "chinese": "我不需要靠这些才能快乐。",
+      "liaisons": [
+        {
+          "phrase": "zum",
+          "spoken": "tsum [tsʊm]",
+          "type": "contraction",
+          "note": "zu 与 dem 缩略融合成 zum，轻读带入后面的名词化动词。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +209,15 @@
       "startTime": 42.76,
       "endTime": 44.64,
       "german": "War irgendetwas wahr?",
-      "chinese": "有什么是真的吗？"
+      "chinese": "到底有没有一件事是真的？",
+      "liaisons": [
+        {
+          "phrase": "War irgendetwas",
+          "spoken": "wa-rir-gend-et-was [vaːɐ̯‿ˈɪʁɡŋ̍tʔɛtvas]",
+          "type": "linking",
+          "note": "war 弱化尾音与 irgendetwas 首元音滑连，减弱喉塞音，语流连贯。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +225,15 @@
       "startTime": 45.76,
       "endTime": 46.8,
       "german": "– Was meinst du?",
-      "chinese": "- 你怎么认为？"
+      "chinese": "– 你什么意思？",
+      "liaisons": [
+        {
+          "phrase": "meinst du",
+          "spoken": "meins-tu / meins-te [maɪ̯nst‿duː]",
+          "type": "contraction",
+          "note": "meinst 与 du 齿音融合，t 与 d 合并，日常口语常读作 meins-tu 或 meins-te。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +241,21 @@
       "startTime": 46.84,
       "endTime": 50.56,
       "german": "– Ich meine: War irgendetwas wahr von dem, was du gesagt hast?",
-      "chinese": "– 我的意思是：你所说的都是真的吗？"
+      "chinese": "– 我的意思是：你说过的那些话里，有任何一句是真的吗？",
+      "liaisons": [
+        {
+          "phrase": "War irgendetwas",
+          "spoken": "wa-rir-gend-et-was [vaːɐ̯‿ˈɪʁɡŋ̍tʔɛtvas]",
+          "type": "linking",
+          "note": "war 尾音与 irgendetwas 首元音平滑连读，减弱元音前喉塞音。"
+        },
+        {
+          "phrase": "gesagt hast",
+          "spoken": "ge-sag-tast [ɡəˈzaːkt‿hast]",
+          "type": "linking",
+          "note": "助动词 hast 弱读紧贴分词 gesagt，语速快时首音 h 轻化带过。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +263,7 @@
       "startTime": 50.92,
       "endTime": 52.24,
       "german": "Und bitte …",
-      "chinese": "还有请..."
+      "chinese": "还有，求你了……"
     },
     {
       "id": "c20",
@@ -163,7 +271,15 @@
       "startTime": 52.28,
       "endTime": 56.56,
       "german": "bitte, dieses eine Mal: Lüg mich nicht an!",
-      "chinese": "拜托，这一次：不要对我撒谎！"
+      "chinese": "求你了，就这一次：别再对我撒谎了！",
+      "liaisons": [
+        {
+          "phrase": "nicht an",
+          "spoken": "nich-tan [nɪçt‿an]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与 an 首元音连读，重音落在 an 上，听感接近 nich-tan。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +287,21 @@
       "startTime": 59.84,
       "endTime": 61.64,
       "german": "– Alles über mich ist gelogen ...",
-      "chinese": "– 关于我的一切都是谎言......"
+      "chinese": "– 关于我的一切全都是谎言……",
+      "liaisons": [
+        {
+          "phrase": "Alles über",
+          "spoken": "al-le-sü-ber [ˈaləs‿yːbɐ]",
+          "type": "linking",
+          "note": "alles 尾音 s 与 über 首元音跨词连读，听感像 al-lesüber。"
+        },
+        {
+          "phrase": "mich ist",
+          "spoken": "mi-chist / mi-chis [mɪç‿ɪs(t)]",
+          "type": "linking",
+          "note": "mich 尾音 ch 与弱读的 ist 连读，语流顺畅自然。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -187,7 +317,15 @@
       "startTime": 62.64,
       "endTime": 68.08,
       "german": "– ... aber … aber jetzt, seit unserem Urlaub, ist plötzlich alles wahr geworden.",
-      "chinese": "——……但是……但是现在，自从我们放假以来，一切都突然变成了现实。"
+      "chinese": "– ……不过……不过现在，自从我们去度假之后，突然间一切都变成真的了。",
+      "liaisons": [
+        {
+          "phrase": "seit unserem",
+          "spoken": "sei-tun-se-rem [zaɪ̯t‿ˈʊnzəʁəm]",
+          "type": "linking",
+          "note": "seit 尾音 t 与 unserem 首元音连读，减弱喉塞音，听感像 sei-tunserem。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +333,15 @@
       "startTime": 68.96,
       "endTime": 71.52,
       "german": "Ich will einen Neuanfang mit dir.",
-      "chinese": "我想和你有一个新的开始。"
+      "chinese": "我想和你重新开始。",
+      "liaisons": [
+        {
+          "phrase": "will einen",
+          "spoken": "wil-lai-nen [vɪl‿aɪ̯nən]",
+          "type": "linking",
+          "note": "will 尾音 l 与 einen 首元音平滑连读，减弱喉塞音，听感像 wil-leinen。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +349,15 @@
       "startTime": 71.8,
       "endTime": 74.12,
       "german": "Und ich glaube, dass alles funktionieren kann.",
-      "chinese": "我相信一切皆有可能。"
+      "chinese": "而且我相信，一切都会好起来的。",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 与 ich 跨词连读，口语中 d 常轻化带过，衔接自然不停顿。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +365,21 @@
       "startTime": 74.16,
       "endTime": 79.12,
       "german": "Ich weiß, du musst ein furchtbares Gefühlschaos haben,",
-      "chinese": "我知道你的情绪一定很混乱"
+      "chinese": "我知道，你现在心里肯定乱成一团，",
+      "liaisons": [
+        {
+          "phrase": "musst ein",
+          "spoken": "mus-tain [mʊst‿aɪ̯n]",
+          "type": "linking",
+          "note": "musst 尾音 t 与 ein 首元音连读，减弱喉塞音，听感近 mus-tain。"
+        },
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "-en 在双唇音 b 后同化为成音节鼻音 m̩，省去元音 e，读如 habm。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +387,21 @@
       "startTime": 79.16,
       "endTime": 81.8,
       "german": "und ich weiß, dass ich schuld bin.",
-      "chinese": "我知道这是我的错。"
+      "chinese": "我也知道这都是我的错。",
+      "liaisons": [
+        {
+          "phrase": "und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 与 ich 跨词连读，语流连贯，不必刻意断开。"
+        },
+        {
+          "phrase": "dass ich",
+          "spoken": "das-sich [das‿ɪç]",
+          "type": "linking",
+          "note": "dass 尾音 s 与 ich 首元音连读，听感顺滑作 das-sich。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +409,7 @@
       "startTime": 82.28,
       "endTime": 87.36,
       "german": "Aber ... mein Herz und mein Verstand sagen mir …",
-      "chinese": "但是……我的心和头脑告诉我……"
+      "chinese": "但是……我的心和我的理智都告诉我……"
     },
     {
       "id": "c29",
@@ -235,7 +417,15 @@
       "startTime": 87.44,
       "endTime": 90.56,
       "german": "– Fang bloß nicht an, von Herz und Verstand zu sprechen!",
-      "chinese": "– 不要开始谈论内心和思想！"
+      "chinese": "– 你可千万别跟我提什么真心和理智！",
+      "liaisons": [
+        {
+          "phrase": "nicht an",
+          "spoken": "nich-tan [nɪçt‿an]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与 an 首元音连读，重音落在 an 上，听感像 nich-tan。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +433,15 @@
       "startTime": 90.6,
       "endTime": 92.36,
       "german": "Beides hast du nicht.",
-      "chinese": "你两者都没有。"
+      "chinese": "这两样你全都没有。",
+      "liaisons": [
+        {
+          "phrase": "hast du",
+          "spoken": "has-tu / has-te [hast‿duː]",
+          "type": "contraction",
+          "note": "hast 与 du 融合连读，齿音 t 与 d 合并，日常常读作 has-tu 或 has-te。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +449,21 @@
       "startTime": 92.8,
       "endTime": 95.28,
       "german": "Und ich glaube dir kein einziges Wort mehr.",
-      "chinese": "我不再相信你说的任何一个字。"
+      "chinese": "而且你的话我一个字也不会再信了。",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 与 ich 跨词连读，减弱元音前喉塞音，轻快带过。"
+        },
+        {
+          "phrase": "kein einziges",
+          "spoken": "kei-nein-zi-ges [kaɪ̯n‿ˈaɪ̯nt͡sɪɡəs]",
+          "type": "linking",
+          "note": "kein 尾音 n 与 einziges 首元音连读，听感接近 kei-neinziges。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +471,7 @@
       "startTime": 96.76,
       "endTime": 99.0,
       "german": "Ich will dich nie mehr wiedersehen ...",
-      "chinese": "我再也不想见到你了..."
+      "chinese": "我再也不想见到你了……"
     },
     {
       "id": "c33",

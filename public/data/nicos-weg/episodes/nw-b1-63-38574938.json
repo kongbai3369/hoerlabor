@@ -11,7 +11,21 @@
       "startTime": 9.16,
       "endTime": 11.04,
       "german": "– Ich weiß nicht, ob ich gut genug bin.",
-      "chinese": "– 我不知道我是否足够好。"
+      "chinese": "– 我不知道自己水平够不够。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "日常口语中 nicht 词尾 -t 常弱化脱落，读作 nich 更自然。"
+        },
+        {
+          "phrase": "ob ich",
+          "spoken": "o-bich [ɔp‿ɪç]",
+          "type": "linking",
+          "note": "连词 ob 尾音清化为 p 并与代词 ich 首元音连读，听感接近 o-bich。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,7 @@
       "startTime": 11.12,
       "endTime": 12.68,
       "german": "– Keine falsche Bescheidenheit, Bruderherz!",
-      "chinese": "– 没有虚假的谦虚，兄弟！"
+      "chinese": "– 别太谦虚了，老弟！"
     },
     {
       "id": "c3",
@@ -27,7 +41,7 @@
       "startTime": 12.72,
       "endTime": 14.0,
       "german": "Du sprichst großartig.",
-      "chinese": "你说得真好。"
+      "chinese": "你说得棒极了。"
     },
     {
       "id": "c4",
@@ -35,7 +49,7 @@
       "startTime": 14.04,
       "endTime": 15.68,
       "german": "Du kannst die Regeln.",
-      "chinese": "你知道规则。"
+      "chinese": "规则你也全都掌握了。"
     },
     {
       "id": "c5",
@@ -43,7 +57,15 @@
       "startTime": 16.4,
       "endTime": 17.88,
       "german": "Sei einfach entspannt.",
-      "chinese": "放松点。"
+      "chinese": "放轻松点儿就行。",
+      "liaisons": [
+        {
+          "phrase": "einfach entspannt",
+          "spoken": "ein-fa-chentspannt [ˈaɪ̯nfax‿ɛntˈʃpant]",
+          "type": "linking",
+          "note": "einfach 尾音与 entspannt 首元音顺滑连读，避免词间生硬切分。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +73,7 @@
       "startTime": 18.6,
       "endTime": 20.2,
       "german": "– Hey, Pepe. – Hi!",
-      "chinese": "– 嘿，佩佩。 -你好！"
+      "chinese": "– 嘿，佩佩。 – 嗨！"
     },
     {
       "id": "c7",
@@ -59,7 +81,15 @@
       "startTime": 20.84,
       "endTime": 24.2,
       "german": "– Du, ich weiß, ihr lernt gerade für die Sprachprüfung. Aber",
-      "chinese": "– 你，我知道你现在正在准备语言考试。但"
+      "chinese": "– 哎，我知道你们正在准备语言考试，不过",
+      "liaisons": [
+        {
+          "phrase": "gerade",
+          "spoken": "grade [ˈɡʁaːdə]",
+          "type": "elision",
+          "note": "日常口语常吞掉首个非重读元音 e，快速读作单音节起头的 grade。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +97,15 @@
       "startTime": 24.24,
       "endTime": 27.32,
       "german": "kannst du vielleicht mal kurz über meine Steuererklärung schauen?",
-      "chinese": "您能快速浏览一下我的纳税申报表吗？"
+      "chinese": "你能不能顺便帮我瞄一眼我的报税单？",
+      "liaisons": [
+        {
+          "phrase": "kannst du",
+          "spoken": "kanns-tu / kannste [kanst‿duː / ˈkanstə]",
+          "type": "contraction",
+          "note": "高频口语缩合，kannst 词尾 -t 与 du 融合弱读为 kanns-tu 或 kannste。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +113,27 @@
       "startTime": 27.36,
       "endTime": 29.08,
       "german": "Ich mach das zum ersten Mal und ich hab da",
-      "chinese": "这是我第一次这样做，我有这个"
+      "chinese": "我是头一回弄这个，还没法做到那么",
+      "liaisons": [
+        {
+          "phrase": "Ich mach",
+          "spoken": "ich mach [ɪç max]",
+          "type": "elision",
+          "note": "口语省略 mache 词尾 -e，短促读作 ich mach 更显地道。"
+        },
+        {
+          "phrase": "zum",
+          "spoken": "zum [tsʊm]",
+          "type": "contraction",
+          "note": "介词 zu 与定冠词 dem 融合缩略为高频固定形式 zum。"
+        },
+        {
+          "phrase": "ich hab",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "口语省略 habe 词尾 -e，直接轻快读作 ich hab。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +141,15 @@
       "startTime": 29.12,
       "endTime": 30.56,
       "german": "noch nicht so die Gelassenheit.",
-      "chinese": "还没有那么平静。"
+      "chinese": "淡定从容。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "口语中 nicht 词尾 -t 常弱化脱落，读作 noch nich 更流畅。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +157,15 @@
       "startTime": 31.88,
       "endTime": 33.4,
       "german": "– Ich komm alleine klar.",
-      "chinese": "– 我可以自己处理。"
+      "chinese": "– 我自己能应付。",
+      "liaisons": [
+        {
+          "phrase": "komm alleine",
+          "spoken": "kom-malleine [kɔm‿aˈlaɪ̯nə]",
+          "type": "linking",
+          "note": "省略 komme 词尾 -e 后，尾音 -m 与 alleine 首元音顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +173,15 @@
       "startTime": 33.56,
       "endTime": 35.36,
       "german": "– Bist du sicher? – Ja.",
-      "chinese": "- 你确定吗？ - 是的。"
+      "chinese": "– 你确定吗？ – 确定。",
+      "liaisons": [
+        {
+          "phrase": "Bist du",
+          "spoken": "bis-tu / biste [bɪst‿duː / ˈbɪstə]",
+          "type": "contraction",
+          "note": "高频疑问倒装缩略，词尾 -t 与主语 du 融合读作 bis-tu 或 biste。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +189,15 @@
       "startTime": 36.08,
       "endTime": 37.92,
       "german": "– Dann helf ich dir.",
-      "chinese": "– 那我来帮你。"
+      "chinese": "– 那我来帮你吧。",
+      "liaisons": [
+        {
+          "phrase": "helf ich",
+          "spoken": "hel-fich [hɛlf‿ɪç]",
+          "type": "linking",
+          "note": "省略 helfe 词尾 -e 后，尾音 -f 与代词 ich 紧密连读为 hel-fich。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +205,21 @@
       "startTime": 44.96,
       "endTime": 48.12,
       "german": "– Ach, vielen, vielen Dank! Jetzt hab ich ein bisschen Klarheit.",
-      "chinese": "– 噢，非常感谢！现在我有点清楚了。"
+      "chinese": "– 哎呀，太感谢你了！这下我心里总算有数了。",
+      "liaisons": [
+        {
+          "phrase": "vielen Dank",
+          "spoken": "vieln Dank [ˈfiːln̩ daŋk]",
+          "type": "assimilation",
+          "note": "vielen 词尾非重读 e 脱落，鼻音 n 成音节并与 Dank 顺滑衔接。"
+        },
+        {
+          "phrase": "hab ich ein",
+          "spoken": "ha-bi-chein [haːb‿ɪç‿aɪ̯n]",
+          "type": "linking",
+          "note": "省略 habe 词尾 -e 后，与 ich、ein 连续弱化连读为 ha-bi-chein。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +227,15 @@
       "startTime": 48.16,
       "endTime": 51.2,
       "german": "Ich wusste nicht, dass ich meine Fahrtkosten für meine ehrenamtlichen",
-      "chinese": "我不知道我必须承担志愿者工作的旅费"
+      "chinese": "我以前都不知道，我做志愿服务的交通费",
+      "liaisons": [
+        {
+          "phrase": "dass ich",
+          "spoken": "da-ssich [das‿ɪç]",
+          "type": "linking",
+          "note": "连词 dass 尾音与代词 ich 跨词连读，减弱停顿，读作 da-ssich。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +243,15 @@
       "startTime": 51.24,
       "endTime": 52.68,
       "german": "Tätigkeiten absetzen kann.",
-      "chinese": "可以停止活动。"
+      "chinese": "也是可以抵税的。",
+      "liaisons": [
+        {
+          "phrase": "Tätigkeiten absetzen",
+          "spoken": "Tätigkei-te-nabsetzen [ˈtɛːtɪçkaɪ̯tn̩‿ˈapzɛtsn̩]",
+          "type": "linking",
+          "note": "复数词尾 -n 与后续元音开头的 absetzen 弱化喉塞音后连读。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +259,15 @@
       "startTime": 52.72,
       "endTime": 54.28,
       "german": "– Manchmal geht’s, manchmal nicht.",
-      "chinese": "– 有时有效，有时无效。"
+      "chinese": "– 有时候能抵，有时候不行。",
+      "liaisons": [
+        {
+          "phrase": "geht’s",
+          "spoken": "geht’s [ɡeːts]",
+          "type": "contraction",
+          "note": "geht es 的口语标准缩略，es 弱化并入动词词尾 -ts。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +275,21 @@
       "startTime": 54.32,
       "endTime": 56.4,
       "german": "Du solltest es aber auf jeden Fall probieren.",
-      "chinese": "但你绝对应该尝试一下。"
+      "chinese": "不过你无论如何都应该试试看。",
+      "liaisons": [
+        {
+          "phrase": "es aber",
+          "spoken": "e-saber [əs‿ˈaːbɐ]",
+          "type": "linking",
+          "note": "弱读代词 es 与 aber 首元音自然连读，避免生硬切分。"
+        },
+        {
+          "phrase": "auf jeden Fall",
+          "spoken": "au-fje-dn Fall [aʊ̯f ˈjeːdn̩ fal]",
+          "type": "assimilation",
+          "note": "jeden 非重读 e 脱落成鼻音节，整个固定短语如单一意群流畅带出。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +297,15 @@
       "startTime": 58.0,
       "endTime": 60.4,
       "german": "– Mich wundert, wie du die ganzen Sachen überhaupt schaffst.",
-      "chinese": "– 我很惊讶你能做到这一切。"
+      "chinese": "– 真佩服你，这么多事你是怎么全都忙得过来的。",
+      "liaisons": [
+        {
+          "phrase": "Sachen überhaupt",
+          "spoken": "Sa-che-nüberhaupt [ˈzaxn̩‿yːbɐˈhaʊ̯pt]",
+          "type": "linking",
+          "note": "词尾鼻音 -n 与 überhaupt 首元音顺滑连读，减少喉塞停顿。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +313,15 @@
       "startTime": 60.48,
       "endTime": 61.96,
       "german": "– Mich auch.",
-      "chinese": "- 我也是。"
+      "chinese": "– 我自己也纳闷呢。",
+      "liaisons": [
+        {
+          "phrase": "Mich auch",
+          "spoken": "Mi-chauch [mɪç‿aʊ̯x]",
+          "type": "linking",
+          "note": "短促应答中 ich 尾音与 auch 首元音连读，弱化词间停顿。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +329,15 @@
       "startTime": 64.52,
       "endTime": 66.08,
       "german": "– Machst du Sport?",
-      "chinese": "- 你做运动吗？"
+      "chinese": "– 你平时运动吗？",
+      "liaisons": [
+        {
+          "phrase": "Machst du",
+          "spoken": "machs-tu / machste [maxst‿duː / ˈmaxstə]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与主语 du 融合，口语常缩读为 machs-tu 或 machste。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +345,21 @@
       "startTime": 68.8,
       "endTime": 70.4,
       "german": "– Ich meine, wenn ich so viel zu tun hab,",
-      "chinese": "– 我的意思是，当我有很多事情要做时，"
+      "chinese": "– 我是说，我手头事这么多的时候，",
+      "liaisons": [
+        {
+          "phrase": "wenn ich",
+          "spoken": "we-nnich [vɛn‿ɪç]",
+          "type": "linking",
+          "note": "连词 wenn 与代词 ich 连读，弱化喉塞音使从句开头更紧凑。"
+        },
+        {
+          "phrase": "hab",
+          "spoken": "hab [haːp]",
+          "type": "elision",
+          "note": "口语常省略 habe 词尾 -e，直接轻读作单音节 hab。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +367,21 @@
       "startTime": 70.44,
       "endTime": 72.64,
       "german": "dann brauch ich immer irgendeinen Ausgleich.",
-      "chinese": "那么我总是需要某种平衡。"
+      "chinese": "总得找点什么方式来调剂平衡一下。",
+      "liaisons": [
+        {
+          "phrase": "brauch ich immer",
+          "spoken": "brau-chi-chimmer [ˈbʁaʊ̯x‿ɪç‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "省略 brauche 词尾 -e 后，与 ich、immer 连续顺滑连读为 brau-chi-chimmer。"
+        },
+        {
+          "phrase": "irgendeinen Ausgleich",
+          "spoken": "irgendei-ne-nAusgleich [ˈɪʁɡn̩tʔaɪ̯nən‿ˈaʊ̯sɡlaɪ̯ç]",
+          "type": "linking",
+          "note": "词尾 -n 与 Ausgleich 首元音自然过渡连读，减少顿挫。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +389,21 @@
       "startTime": 74.8,
       "endTime": 77.08,
       "german": "– Nein, tu ich nicht. Was machst du?",
-      "chinese": "– 不，我不。你在干什么？"
+      "chinese": "– 不，我不运动。你平时练什么？",
+      "liaisons": [
+        {
+          "phrase": "tu ich",
+          "spoken": "tu-ich [tuː‿ɪç]",
+          "type": "linking",
+          "note": "省略 tue 词尾 -e 后与 ich 顺滑衔接，听感紧凑自然。"
+        },
+        {
+          "phrase": "machst du",
+          "spoken": "machs-tu / machste [maxst‿duː / ˈmaxstə]",
+          "type": "contraction",
+          "note": "动词尾音与 du 缩合弱读，口语常说成 machs-tu 或 machste。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +411,21 @@
       "startTime": 77.4,
       "endTime": 81.0,
       "german": "– Boxen. Das ist anstrengend und man kann sich super abreagieren.",
-      "chinese": "– 拳击。这很累，你真的可以发泄一下。"
+      "chinese": "– 拳击。挺累的，但特别解压。",
+      "liaisons": [
+        {
+          "phrase": "ist anstrengend",
+          "spoken": "is-tanstrengend [ɪst‿ˈanʃtʁɛŋənt]",
+          "type": "linking",
+          "note": "动词 ist 尾音与 anstrengend 首元音连读，弱化喉塞停顿。"
+        },
+        {
+          "phrase": "super abreagieren",
+          "spoken": "su-pe-rabreagieren [ˈzuːpɐ‿ˈapʁeaˌɡiːʁən]",
+          "type": "linking",
+          "note": "词尾弱化 r 与 abreagieren 首元音连读，使长动词接入更流畅。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +433,21 @@
       "startTime": 82.0,
       "endTime": 84.24,
       "german": "Aber das ist vielleicht nicht das Richtige für dich.",
-      "chinese": "但这可能不适合你。"
+      "chinese": "不过这可能不太适合你。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "代词 das 尾音 -s 与 ist 首元音跨词连读，读作 da-sist。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "日常快语速中 nicht 词尾 -t 常弱化脱落，读作 nich。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +455,15 @@
       "startTime": 85.92,
       "endTime": 87.08,
       "german": "– Also, um ehrlich zu sein,",
-      "chinese": "– 嗯，说实话，"
+      "chinese": "– 嗯，说实话，",
+      "liaisons": [
+        {
+          "phrase": "um ehrlich",
+          "spoken": "u-mehrlich [ʊm‿ˈeːɐ̯lɪç]",
+          "type": "linking",
+          "note": "介词 um 尾音与 ehrlich 首元音顺滑连读，减少词间断顿。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +471,21 @@
       "startTime": 87.12,
       "endTime": 89.04,
       "german": "wollte ich das schon immer mal ausprobieren.",
-      "chinese": "我一直想尝试这个。"
+      "chinese": "我一直都挺想试试拳击的。",
+      "liaisons": [
+        {
+          "phrase": "wollte ich",
+          "spoken": "woll-tich [ˈvɔlt‿ɪç]",
+          "type": "linking",
+          "note": "wollte 尾元音弱化并与代词 ich 顺滑连读，接近 woll-tich。"
+        },
+        {
+          "phrase": "mal ausprobieren",
+          "spoken": "ma-lausprobieren [maːl‿ˈaʊ̯spʁoˌbiːʁən]",
+          "type": "linking",
+          "note": "语气词 mal 尾音 -l 与后续元音开头的动词连读为 ma-lausprobieren。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +493,7 @@
       "startTime": 89.64,
       "endTime": 91.72,
       "german": "– Okay. Wann?",
-      "chinese": "- 好的。什么时候？"
+      "chinese": "– 行啊，什么时候？"
     },
     {
       "id": "c30",
@@ -243,7 +501,7 @@
       "startTime": 95.52,
       "endTime": 96.6,
       "german": "– Jetzt?",
-      "chinese": "- 现在？"
+      "chinese": "– 现在？"
     },
     {
       "id": "c31",
@@ -251,7 +509,15 @@
       "startTime": 96.64,
       "endTime": 98.52,
       "german": "– Okay, dann gehen wir!",
-      "chinese": "——好吧，那我们走吧！"
+      "chinese": "– 好啊，那咱们走吧！",
+      "liaisons": [
+        {
+          "phrase": "gehen wir",
+          "spoken": "gehn wir [ɡeːn viːɐ̯]",
+          "type": "elision",
+          "note": "动词 gehen 词尾非重读音节在口语中常缩读为单音节 gehn，更显干脆。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +525,7 @@
       "startTime": 101.24,
       "endTime": 103.0,
       "german": "– Tschüss!",
-      "chinese": "- 再见！"
+      "chinese": "– 拜拜！"
     }
   ]
 }

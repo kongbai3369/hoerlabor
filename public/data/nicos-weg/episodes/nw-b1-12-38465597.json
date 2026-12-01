@@ -11,7 +11,15 @@
       "startTime": 6.92,
       "endTime": 9.32,
       "german": "– Warum werden diese Fahrräder eigentlich nicht mehr gebaut?",
-      "chinese": "– 为什么不再生产这些自行车？"
+      "chinese": "– 说起来，为什么现在不再生产这种自行车了呢？",
+      "liaisons": [
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mehr [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "nicht 在辅音 m 前词尾 -t 常弱读脱落，顺滑带入 mehr。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,21 @@
       "startTime": 9.36,
       "endTime": 12.92,
       "german": "– Die Räder werden nicht mehr gebaut, weil es die Firma nicht mehr gibt.",
-      "chinese": "– 由于公司不复存在，自行车不再生产。"
+      "chinese": "– 这种车不再生产了，是因为那家厂子已经倒闭不在了。",
+      "liaisons": [
+        {
+          "phrase": "weil es",
+          "spoken": "wei-les [vaɪ̯l‿əs]",
+          "type": "linking",
+          "note": "连词 weil 尾音 l 与弱读代词 es 跨词连读，语气连贯。"
+        },
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mehr [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在辅音 m 前常弱读省略。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,7 @@
       "startTime": 13.24,
       "endTime": 15.24,
       "german": "Hierher! – Aber diese …",
-      "chinese": "这里！ ——但是这些……"
+      "chinese": "递到这边来！ – 可是这些……"
     },
     {
       "id": "c4",
@@ -35,7 +57,15 @@
       "startTime": 16.16,
       "endTime": 18.88,
       "german": "Klapp… Klappräder waren doch sehr beliebt?",
-      "chinese": "折叠……折叠自行车很受欢迎，不是吗？"
+      "chinese": "折叠……折叠自行车当时不是挺受欢迎的吗？",
+      "liaisons": [
+        {
+          "phrase": "waren",
+          "spoken": "wa-rn̩ [ˈvaːʁn̩]",
+          "type": "assimilation",
+          "note": "动词 waren 词尾 -en 弱读并与 r 融合成单音节轻读。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +73,7 @@
       "startTime": 18.92,
       "endTime": 22.2,
       "german": "– Ja, in der DDR. Aber nach der Wende",
-      "chinese": "– 是的，在东德。但改变之后"
+      "chinese": "– 是的，在东德的时候是这样。但在时代转折之后，"
     },
     {
       "id": "c6",
@@ -51,7 +81,21 @@
       "startTime": 22.36,
       "endTime": 25.24,
       "german": "wurden viele Firmen in der ehemaligen DDR geschlossen.",
-      "chinese": "前东德的许多公司都被关闭。"
+      "chinese": "前东德的许多企业都关闭了。",
+      "liaisons": [
+        {
+          "phrase": "wurden",
+          "spoken": "wur-dn̩ [ˈvʊʁdn̩]",
+          "type": "assimilation",
+          "note": "动词词尾 -en 弱化为成音节鼻音 n̩，与前面的 d 连缀。"
+        },
+        {
+          "phrase": "geschlossen",
+          "spoken": "ge-schlo-ssn̩ [ɡəˈʃlɔsn̩]",
+          "type": "assimilation",
+          "note": "过去分词词尾 -en 弱读为成音节鼻音，由 s 直接滑入鼻音收尾。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +103,7 @@
       "startTime": 25.28,
       "endTime": 26.68,
       "german": "– Was bedeutet „Wende“?",
-      "chinese": "——“转机”是什么意思？"
+      "chinese": "– “时代转折”是什么意思？"
     },
     {
       "id": "c8",
@@ -67,7 +111,7 @@
       "startTime": 27.64,
       "endTime": 30.08,
       "german": "– So nennt man die Zeit der Wiedervereinigung.",
-      "chinese": "——这就是所谓的统一时期。"
+      "chinese": "– 人们就是这样称呼两德统一那段时期的。"
     },
     {
       "id": "c9",
@@ -75,7 +119,21 @@
       "startTime": 30.24,
       "endTime": 34.16,
       "german": "Das war die Zeit, als aus Ostdeutschland und Westdeutschland ein Land wurde.",
-      "chinese": "那时东德和西德成为一个国家。"
+      "chinese": "也就是东德和西德合并成一个国家的那段时间。",
+      "liaisons": [
+        {
+          "phrase": "als aus",
+          "spoken": "al-saus [als‿aʊ̯s]",
+          "type": "linking",
+          "note": "连词 als 尾音 s 与介词 aus 元音连读，喉塞音弱化。"
+        },
+        {
+          "phrase": "und Westdeutschland",
+          "spoken": "un Westdeutschland [ʊn ˈvɛstˌdɔɪ̯tʃlant]",
+          "type": "elision",
+          "note": "und 在辅音前词尾 -d 常弱读脱落，仅以鼻音衔接后词。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +141,21 @@
       "startTime": 34.4,
       "endTime": 38.48,
       "german": "– Okay. Aber warum mussten diese Firmen schließen? Das versteh ich nicht.",
-      "chinese": "- 好的。但为什么这些公司必须倒闭呢？我不明白。"
+      "chinese": "– 明白。可为什么那些企业非得倒闭呢？我还是不明白。",
+      "liaisons": [
+        {
+          "phrase": "mussten",
+          "spoken": "muss-tn̩ [ˈmʊstn̩]",
+          "type": "assimilation",
+          "note": "动词词尾 -en 弱化为成音节鼻音，直接从 t 过渡到鼻音。"
+        },
+        {
+          "phrase": "versteh ich",
+          "spoken": "ver-steh-ich [fɛɐ̯ˈʃteː‿ɪç]",
+          "type": "elision",
+          "note": "口语中 verstehe 脱落词尾 -e 变为 versteh，再与 ich 连读。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +163,15 @@
       "startTime": 39.36,
       "endTime": 43.12,
       "german": "– Ostdeutschland und Westdeutschland waren nicht nur geteilt.",
-      "chinese": "– 东德和西德不仅分裂。"
+      "chinese": "– 当时东德和西德可不仅仅是地域上被分开了。",
+      "liaisons": [
+        {
+          "phrase": "nicht nur",
+          "spoken": "nich nur [nɪç nuːɐ̯]",
+          "type": "elision",
+          "note": "nicht 在辅音 n 前词尾 -t 常吞音弱读成 nich。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +179,15 @@
       "startTime": 43.32,
       "endTime": 45.92,
       "german": "Es waren zwei total unterschiedliche Länder",
-      "chinese": "他们是两个完全不同的国家"
+      "chinese": "那根本就是两个截然不同的国家，",
+      "liaisons": [
+        {
+          "phrase": "waren",
+          "spoken": "wa-rn̩ [ˈvaːʁn̩]",
+          "type": "assimilation",
+          "note": "助动词 waren 口语常弱读成一音节，词尾 -en 鼻音化。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +195,15 @@
       "startTime": 45.96,
       "endTime": 48.2,
       "german": "mit völlig verschiedenen politischen Systemen.",
-      "chinese": "有着完全不同的政治制度。"
+      "chinese": "有着完全不同的政治制度。",
+      "liaisons": [
+        {
+          "phrase": "verschiedenen",
+          "spoken": "ver-schie-dn̩-n̩ [fɛɐ̯ˈʃiːdənən]",
+          "type": "assimilation",
+          "note": "词尾连续鼻音口语常缩并轻读，节奏轻快带过。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +211,21 @@
       "startTime": 48.24,
       "endTime": 51.48,
       "german": "– Und unterschiedlichen Währungen, und die Menschen in der DDR konnten nicht",
-      "chinese": "– 以及不同的货币，东德人民不能"
+      "chinese": "– 还有不同的货币，而且当时东德的民众也不能",
+      "liaisons": [
+        {
+          "phrase": "und die",
+          "spoken": "un die [ʊn diː]",
+          "type": "elision",
+          "note": "und 在辅音 d 前词尾 -d 常弱读脱落或同化合并。"
+        },
+        {
+          "phrase": "konnten",
+          "spoken": "konn-tn̩ [ˈkɔntn̩]",
+          "type": "assimilation",
+          "note": "动词词尾 -en 弱读为成音节鼻音，顺滑过渡到后面的 nicht。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +233,15 @@
       "startTime": 51.52,
       "endTime": 54.72,
       "german": "so einfach ihre Verwandten oder Freunde im Westen besuchen oder in andere",
-      "chinese": "很容易拜访他们在西方或其他国家的亲戚或朋友"
+      "chinese": "像现在这样随随便便去探望西边的亲友，或者去别的",
+      "liaisons": [
+        {
+          "phrase": "in andere",
+          "spoken": "i-nandere [ɪn‿ˈandəʁə]",
+          "type": "linking",
+          "note": "介词 in 尾音 n 与 andere 词首元音跨词连读。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +249,15 @@
       "startTime": 54.76,
       "endTime": 58.0,
       "german": "westliche Länder reisen so wie heute. Das weiß ich ja alles.",
-      "chinese": "西方国家就像今天一样旅行。我知道这一切。"
+      "chinese": "西方国家旅游。这些我都知道呀。",
+      "liaisons": [
+        {
+          "phrase": "weiß ich",
+          "spoken": "wei-ßich [vaɪ̯s‿ɪç]",
+          "type": "linking",
+          "note": "动词 weiß 尾音 s 与代词 ich 跨词连读，轻快带过。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +265,21 @@
       "startTime": 58.36,
       "endTime": 62.24,
       "german": "– Ja, und irgendwann hatten viele Ostdeutsche genug von der DDR",
-      "chinese": "– 是的，在某些时候，许多东德人受够了东德"
+      "chinese": "– 是的，到了后来，很多东德人受够了当时的体制，",
+      "liaisons": [
+        {
+          "phrase": "und irgendwann",
+          "spoken": "un-dirgendwann [ʊnt‿ˈɪʁɡn̩tvan]",
+          "type": "linking",
+          "note": "und 尾音与元音词 irgendwann 连读，消除词间停顿。"
+        },
+        {
+          "phrase": "hatten",
+          "spoken": "hat-tn̩ [ˈhatn̩]",
+          "type": "assimilation",
+          "note": "动词词尾 -en 弱读为成音节鼻音 n̩，轻快收尾。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +287,15 @@
       "startTime": 62.28,
       "endTime": 64.56,
       "german": "und haben für mehr Freiheit demonstriert.",
-      "chinese": "并展示了更多的自由。"
+      "chinese": "于是纷纷走上街头，为争取更多自由而游行示威。",
+      "liaisons": [
+        {
+          "phrase": "und haben",
+          "spoken": "un ha-bm̩ [ʊn ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "und 尾音弱化脱落，同时 haben 常同化缩读为 ha-bm̩。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +303,15 @@
       "startTime": 64.6,
       "endTime": 66.8,
       "german": "Und als die Grenze dann endlich weg war,",
-      "chinese": "当边界最终消失时，"
+      "chinese": "后来当边界终于拆除开放以后，",
+      "liaisons": [
+        {
+          "phrase": "Und als",
+          "spoken": "un-dals [ʊnt‿als]",
+          "type": "linking",
+          "note": "und 词尾与元音开头的 als 跨词连读，语气连贯。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +319,21 @@
       "startTime": 66.84,
       "endTime": 70.92,
       "german": "da gab es viele Produkte aus der ehemaligen DDR auch nicht mehr.",
-      "chinese": "前东德的许多产品不再可用。"
+      "chinese": "前东德的许多产品也就跟着停产消失了。",
+      "liaisons": [
+        {
+          "phrase": "gab es",
+          "spoken": "ga-bes [ɡaːp‿əs]",
+          "type": "linking",
+          "note": "gab 与弱读代词 es 连读，口语听感近乎 gab’s。"
+        },
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mehr [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "nicht 在辅音 m 前词尾 -t 常弱读脱落，顺滑带入 mehr。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +341,15 @@
       "startTime": 70.96,
       "endTime": 72.76,
       "german": "– Aber die Produkte waren ja nicht schlecht?",
-      "chinese": "– 但产品还不错吧？"
+      "chinese": "– 可那些产品本身并不差吧？",
+      "liaisons": [
+        {
+          "phrase": "nicht schlecht",
+          "spoken": "nich schlecht [nɪç ʃlɛçt]",
+          "type": "elision",
+          "note": "nicht 在擦音 sch 前词尾 -t 常吞音省略，衔接更自然。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +357,15 @@
       "startTime": 72.8,
       "endTime": 78.08,
       "german": "– Nein. Aber die Menschen wollten eben Veränderung. So!",
-      "chinese": "- 不。但人们只是想要改变。所以！"
+      "chinese": "– 不差。但人们当时就是想要改变。好了！",
+      "liaisons": [
+        {
+          "phrase": "wollten eben",
+          "spoken": "woll-tn̩ e-bm̩ [ˈvɔltn̩ ˈeːbm̩]",
+          "type": "assimilation",
+          "note": "两词词尾均弱读为成音节鼻音并顺滑连贯，几乎不停顿。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +373,21 @@
       "startTime": 78.6,
       "endTime": 84.4,
       "german": "Und jetzt bringen wir das Rad mal wieder so richtig auf Vordermann.",
-      "chinese": "现在我们真的让自行车恢复了原状。"
+      "chinese": "现在咱们来把这辆车彻底整修翻新一番吧。",
+      "liaisons": [
+        {
+          "phrase": "Und jetzt",
+          "spoken": "un jetz [ʊn jɛts]",
+          "type": "elision",
+          "note": "und 的 -d 与 jetzt 的 -t 在快语速中常双双弱化脱落。"
+        },
+        {
+          "phrase": "auf Vordermann",
+          "spoken": "auf-Vordermann [aʊ̯f‿ˈfɔʁdɐman]",
+          "type": "assimilation",
+          "note": "前词尾清擦音 f 与后词首清擦音 v[f] 同化合并为一个擦音。"
+        }
+      ]
     }
   ]
 }

@@ -11,7 +11,21 @@
       "startTime": 7.0,
       "endTime": 10.32,
       "german": "– Ich glaub nicht, dass es einfach wird, ’n Kredit zu bekommen.",
-      "chinese": "– 我认为获得贷款并不容易。"
+      "chinese": "– 我觉得想拿到贷款可没那么容易。",
+      "liaisons": [
+        {
+          "phrase": "Ich glaub",
+          "spoken": "ich glaub [ɪç ɡlaʊ̯p]",
+          "type": "elision",
+          "note": "glaube 省略词尾 -e 读作 glaub，是日常口语极高频的省音形式。"
+        },
+        {
+          "phrase": "’n Kredit",
+          "spoken": "n Kredit [n̩ kʁeˈdiːt]",
+          "type": "contraction",
+          "note": "einen 缩略为 ’n，弱读成鼻音成音节后紧贴后面的 Kredit。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,15 @@
       "startTime": 10.88,
       "endTime": 12.6,
       "german": "– Das versteh ich nicht.",
-      "chinese": "– 我不明白。"
+      "chinese": "– 这我就不明白了。",
+      "liaisons": [
+        {
+          "phrase": "versteh ich",
+          "spoken": "verste-hich [fɛɐ̯ˈʃteː‿ɪç]",
+          "type": "elision",
+          "note": "verstehe 省略词尾 -e，随后与 ich 顺滑连读，中间不留停顿。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,15 @@
       "startTime": 13.04,
       "endTime": 15.64,
       "german": "Natürlich bin ich kein reicher Mann,",
-      "chinese": "当然我不是一个有钱人"
+      "chinese": "当然，我并不是什么有钱人，",
+      "liaisons": [
+        {
+          "phrase": "bin ich",
+          "spoken": "bi-nich [bɪn‿ɪç]",
+          "type": "linking",
+          "note": "bin 尾音 n 与 ich 连读，取消喉塞音，听感接近 bi-nich。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +65,21 @@
       "startTime": 15.68,
       "endTime": 20.0,
       "german": "aber es muss trotzdem eine Möglichkeit geben.",
-      "chinese": "但还是得有办法。"
+      "chinese": "但总得有个办法吧。",
+      "liaisons": [
+        {
+          "phrase": "aber es",
+          "spoken": "a-be-res [ˈaːbɐ‿əs]",
+          "type": "linking",
+          "note": "aber 尾音与弱读的 es 连读，口语中常顺滑连成 a-be-res。"
+        },
+        {
+          "phrase": "geben",
+          "spoken": "ge-bm̩ [ˈɡeːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 受双唇音 b 同化，口语常读作双唇鼻音成音节 m̩。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +87,21 @@
       "startTime": 20.68,
       "endTime": 22.16,
       "german": "– Erst einmal gibt es Kredite nur unter",
-      "chinese": "– 首先，贷款只能在"
+      "chinese": "– 首先，贷款必须在",
+      "liaisons": [
+        {
+          "phrase": "Erst einmal",
+          "spoken": "ers-teinmal [ˈeːɐ̯st‿ˈaɪ̯nmaːl]",
+          "type": "linking",
+          "note": "erst 尾音 t 与 einmal 首元音连读，听感接近 ers-teinmal。"
+        },
+        {
+          "phrase": "gibt es",
+          "spoken": "gip-tes [ˈɡiːpt‿əs]",
+          "type": "linking",
+          "note": "gibt 尾音 t 与弱读代词 es 连读，消除停顿，读作 gip-tes。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +109,15 @@
       "startTime": 22.24,
       "endTime": 24.32,
       "german": "bestimmten Voraussetzungen und Konditionen.",
-      "chinese": "一定的要求和条件。"
+      "chinese": "特定的前提和条件下才能发放。",
+      "liaisons": [
+        {
+          "phrase": "bestimmten",
+          "spoken": "bestimm-tn̩ [bəˈʃtɪmtn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读为鼻音成音节，t 与 n 紧密连缀，读作 bestimm-tn̩。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +125,21 @@
       "startTime": 24.36,
       "endTime": 27.64,
       "german": "– Die Konditionen sind mir bekannt und damit bin ich einverstanden.",
-      "chinese": "– 我了解并同意这些条件。"
+      "chinese": "– 这些条件我都清楚，我也接受。",
+      "liaisons": [
+        {
+          "phrase": "bin ich",
+          "spoken": "bi-nich [bɪn‿ɪç]",
+          "type": "linking",
+          "note": "bin 尾音 n 与 ich 顺滑连读，听感接近 bi-nich。"
+        },
+        {
+          "phrase": "ich einverstanden",
+          "spoken": "i-cheinverstanden [ɪç‿ˈaɪ̯nfɛɐ̯ʃtandn̩]",
+          "type": "linking",
+          "note": "ich 尾音与 einverstanden 首元音连读，喉塞音弱化，注意区分清楚。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +147,21 @@
       "startTime": 27.68,
       "endTime": 31.36,
       "german": "– Ja, das ist gut, jedoch muss vor allem die Bank mit dir einverstanden sein.",
-      "chinese": "– 是的，那很好，但最重要的是银行必须同意你的观点。"
+      "chinese": "– 嗯，这很好，但最重要的是银行也得同意才行。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 首元音连读，消除停顿，听感接近 da-sist。"
+        },
+        {
+          "phrase": "vor allem",
+          "spoken": "fo-rallem [foːɐ̯‿ˈaləm]",
+          "type": "linking",
+          "note": "vor 尾音 r 弱化元音化后与 allem 连读，整体过渡自然流畅。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +169,21 @@
       "startTime": 31.44,
       "endTime": 34.52,
       "german": "– Warum soll sie mit mir nicht einverstanden sein?",
-      "chinese": "– 为什么她不同意我的观点？"
+      "chinese": "– 银行凭什么不同意呢？",
+      "liaisons": [
+        {
+          "phrase": "mit mir",
+          "spoken": "mit mir [mɪt‿miːɐ̯]",
+          "type": "assimilation",
+          "note": "mit 尾音 t 与 mir 首音 m 衔接，两词连读紧凑，中间几乎无停顿。"
+        },
+        {
+          "phrase": "nicht einverstanden",
+          "spoken": "nich-teinverstanden [nɪçt‿ˈaɪ̯nfɛɐ̯ʃtandn̩]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与 einverstanden 首元音连读，消除喉塞音。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +191,15 @@
       "startTime": 34.56,
       "endTime": 36.4,
       "german": "– Du kannst deine Liquidität nicht belegen.",
-      "chinese": "– 您无法证明您的流动性。"
+      "chinese": "– 你无法证明自己的资金流动性。",
+      "liaisons": [
+        {
+          "phrase": "nicht belegen",
+          "spoken": "nich belegen [nɪç bəˈleːɡn̩]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在辅音 b 前常脱落，口语读作 nich belegen。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +207,15 @@
       "startTime": 36.44,
       "endTime": 40.08,
       "german": "Außerdem fehlen einkommensnachweisende Unterlagen …",
-      "chinese": "另外，收入证明文件缺失……"
+      "chinese": "另外，你还缺少收入证明材料……",
+      "liaisons": [
+        {
+          "phrase": "fehlen",
+          "spoken": "feh-ln̩ [ˈfeːln̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读，元音 e 脱落，由鼻音 n 直接成音节收尾。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +223,15 @@
       "startTime": 41.16,
       "endTime": 46.12,
       "german": "– Meine Familie und ich sind vor Krieg und Tod geflohen!",
-      "chinese": "– 我和我的家人逃离了战争和死亡！"
+      "chinese": "– 我和家人是为了逃离战火与死亡才逃出来的！",
+      "liaisons": [
+        {
+          "phrase": "und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 尾音与 ich 首元音连读，取消停顿，听感接近 un-dich。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +239,15 @@
       "startTime": 46.16,
       "endTime": 49.72,
       "german": "Die Unterlagen haben wir nicht mitgenommen.",
-      "chinese": "我们没有随身携带文件。"
+      "chinese": "那些证明文件我们根本没带在身上。",
+      "liaisons": [
+        {
+          "phrase": "haben wir",
+          "spoken": "ha-bm̩ wir / ham wir [ˈhaːbm̩ viːɐ̯]",
+          "type": "assimilation",
+          "note": "口语中 haben 常同化为 ha-bm̩ 或缩读为 ham，再与 wir 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +255,7 @@
       "startTime": 49.76,
       "endTime": 51.6,
       "german": "– Hey. Ich bin auf deiner Seite.",
-      "chinese": "-嘿。我站在你这边。"
+      "chinese": "– 嘿，我站在你这边。"
     },
     {
       "id": "c15",
@@ -123,7 +263,15 @@
       "startTime": 51.64,
       "endTime": 54.4,
       "german": "Aber ich kann das System nun mal nicht ändern.",
-      "chinese": "但我无法改变系统。"
+      "chinese": "但我也没法改变这套制度啊。",
+      "liaisons": [
+        {
+          "phrase": "nicht ändern",
+          "spoken": "nich-tändern [nɪçt‿ˈɛndɐn]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与 ändern 首元音连读，喉塞音弱化，读作 nich-tändern。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +279,21 @@
       "startTime": 55.4,
       "endTime": 59.36,
       "german": "– Was brauche ich, damit ich einen Kredit aufnehmen kann?",
-      "chinese": "– 我需要什么才能获得贷款？"
+      "chinese": "– 那我要怎么做才能申请到贷款呢？",
+      "liaisons": [
+        {
+          "phrase": "brauche ich",
+          "spoken": "brau-chich [ˈbʁaʊ̯x‿ɪç]",
+          "type": "linking",
+          "note": "口语中 brauche 词尾 -e 常弱化并连入 ich，听感接近 brau-chich。"
+        },
+        {
+          "phrase": "damit ich",
+          "spoken": "da-mi-tich [daˈmɪt‿ɪç]",
+          "type": "linking",
+          "note": "damit 尾音 t 与 ich 连读，取消停顿，听感接近 da-mi-tich。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +301,15 @@
       "startTime": 59.76,
       "endTime": 64.0,
       "german": "Ich habe alle Unterlagen, aber ... in Syrien.",
-      "chinese": "我有所有文件，但是……在叙利亚。"
+      "chinese": "所有的文件我都有，但……都在叙利亚。",
+      "liaisons": [
+        {
+          "phrase": "habe alle",
+          "spoken": "ha-balle [ˈhaːbə‿ˈalə]",
+          "type": "linking",
+          "note": "habe 词尾 -e 弱化后与 alle 首元音顺滑连读，听感接近 ha-balle。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +317,21 @@
       "startTime": 64.16,
       "endTime": 67.08,
       "german": "– Die Bank braucht eine Versicherung, dass du lange genug in Deutschland bleibst,",
-      "chinese": "– 银行需要您能在德国停留足够长的时间的保险"
+      "chinese": "– 银行需要一份担保，确保你会在德国待足够长的时间，",
+      "liaisons": [
+        {
+          "phrase": "braucht eine",
+          "spoken": "brauch-teine [ˈbʁaʊ̯xt‿aɪ̯nə]",
+          "type": "linking",
+          "note": "braucht 尾音 t 与 eine 首元音连读，消除喉塞音，读作 brauch-teine。"
+        },
+        {
+          "phrase": "genug in",
+          "spoken": "genu-gin [ɡəˈnuːk‿ɪn]",
+          "type": "linking",
+          "note": "genug 尾音与介词 in 首元音连读，听感接近 genu-gin。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +339,15 @@
       "startTime": 67.12,
       "endTime": 69.36,
       "german": "um den Kredit zurückzuzahlen.",
-      "chinese": "偿还贷款。"
+      "chinese": "好把这笔贷款还清。",
+      "liaisons": [
+        {
+          "phrase": "zurückzuzahlen",
+          "spoken": "zurückzuzah-ln̩ [t͡suˈʁʏkt͡sut͡saːln̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读脱落，由鼻音 n 直接成音节收尾，读作 -zah-ln̩。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +355,7 @@
       "startTime": 70.64,
       "endTime": 73.12,
       "german": "– Wie soll diese Versicherung aussehen?",
-      "chinese": "– 该保险应该是什么样的？"
+      "chinese": "– 这种担保要怎么提供呢？"
     },
     {
       "id": "c21",
@@ -171,7 +363,21 @@
       "startTime": 74.36,
       "endTime": 76.28,
       "german": "Es muss eine Lösung geben.",
-      "chinese": "必须有一个解决方案。"
+      "chinese": "总得有个解决办法吧。",
+      "liaisons": [
+        {
+          "phrase": "muss eine",
+          "spoken": "mus-seine [mʊs‿aɪ̯nə]",
+          "type": "linking",
+          "note": "muss 尾音 s 与 eine 首元音连读，取消停顿，听感接近 mus-seine。"
+        },
+        {
+          "phrase": "geben",
+          "spoken": "ge-bm̩ [ˈɡeːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 受双唇音 b 同化，常弱读为双唇鼻音成音节 m̩。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +385,15 @@
       "startTime": 76.8,
       "endTime": 81.0,
       "german": "– Die gibt’s. Ich bürge für dich.",
-      "chinese": "- 有。我为你担保。"
+      "chinese": "– 有办法。我来给你做担保。",
+      "liaisons": [
+        {
+          "phrase": "gibt’s",
+          "spoken": "gips [ɡɪpt͡s]",
+          "type": "contraction",
+          "note": "gibt es 缩略为 gibt’s，口语快读时 b 与 t 常合并弱化，听感接近 gips。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +401,7 @@
       "startTime": 81.2,
       "endTime": 82.24,
       "german": "– Bürgen?",
-      "chinese": "– 担保人？"
+      "chinese": "– 做担保？"
     },
     {
       "id": "c24",
@@ -195,7 +409,15 @@
       "startTime": 82.28,
       "endTime": 87.4,
       "german": "– Ja, das bedeutet, wenn du nicht zahlst, trage ich die Verantwortung.",
-      "chinese": "– 是的，这意味着如果你不付钱，我将负责。"
+      "chinese": "– 对，意思就是如果你不还款，就由我来承担责任。",
+      "liaisons": [
+        {
+          "phrase": "trage ich",
+          "spoken": "tra-gich [ˈtʁaːɡə‿ɪç]",
+          "type": "linking",
+          "note": "trage 词尾 -e 常弱化并连入代词 ich，听感接近 tra-gich。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +425,15 @@
       "startTime": 88.48,
       "endTime": 90.68,
       "german": "– Das würdest du tun?",
-      "chinese": "– 你会这么做吗？"
+      "chinese": "– 你真的愿意这么做吗？",
+      "liaisons": [
+        {
+          "phrase": "würdest du",
+          "spoken": "würdes-tu [ˈvʏʁdəstə]",
+          "type": "contraction",
+          "note": "würdest 与 du 在口语中常连读融合，t 与 d 合并成 würdes-tu。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +441,15 @@
       "startTime": 91.6,
       "endTime": 93.76,
       "german": "– Was soll schon passieren?",
-      "chinese": "– 应该发生什么？"
+      "chinese": "– 能出什么事呢？",
+      "liaisons": [
+        {
+          "phrase": "passieren",
+          "spoken": "passie-rn̩ [paˈsiːɐ̯n]",
+          "type": "elision",
+          "note": "词尾 -en 在 r 后常弱化合并，发音短促紧凑，接近 passie-rn̩。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +457,7 @@
       "startTime": 98.12,
       "endTime": 99.4,
       "german": "– Danke.",
-      "chinese": "- 谢谢。"
+      "chinese": "– 谢谢。"
     },
     {
       "id": "c28",
@@ -227,7 +465,7 @@
       "startTime": 101.16,
       "endTime": 102.52,
       "german": "– Gerne.",
-      "chinese": "- 很高兴。"
+      "chinese": "– 不客气。"
     }
   ]
 }

@@ -27,7 +27,21 @@
       "startTime": 20.48,
       "endTime": 23.76,
       "german": "– Ich finde es ja auch kalt. Aber übertreiben Sie nicht ein bisschen?",
-      "chinese": "– 我也觉得很冷。但你是不是有点夸张了？"
+      "chinese": "– 我也确实觉得挺冷的。不过您是不是有点夸张了？",
+      "liaisons": [
+        {
+          "phrase": "finde es",
+          "spoken": "fin-des [ˈfɪnd‿əs]",
+          "type": "linking",
+          "note": "词尾 -e 弱化并与代词 es 连读，听感接近单音节 fin-des。"
+        },
+        {
+          "phrase": "nicht ein",
+          "spoken": "nich-tein [nɪçt‿aɪ̯n]",
+          "type": "linking",
+          "note": "前词尾清塞音 t 与后词首元音连读，弱化喉塞音，注意 t 顺滑带出 ein。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +49,21 @@
       "startTime": 23.8,
       "endTime": 30.52,
       "german": "– Übertreiben? Ich kann es nicht verstehen, wie man diese lange Kälte aushalten kann.",
-      "chinese": "- 夸张吗？我不明白怎么会有人能忍受这么长时间的寒冷。"
+      "chinese": "– 夸张？我真不明白，人怎么能忍受这么长时间的寒冷。",
+      "liaisons": [
+        {
+          "phrase": "kann es",
+          "spoken": "kan-nes [kan‿əs]",
+          "type": "linking",
+          "note": "尾辅音 n 直接连读弱读代词 es，跳过喉塞音，念作连贯的 kan-nes。"
+        },
+        {
+          "phrase": "nicht verstehen",
+          "spoken": "nich-fer-stehn [nɪç‿fɐˈʃteːn]",
+          "type": "elision",
+          "note": "辅音群前 nicht 词尾 t 常脱落弱读为 nich，顺滑接上 verstehen。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +71,15 @@
       "startTime": 30.84,
       "endTime": 32.64,
       "german": "– Man gewöhnt sich an das Klima.",
-      "chinese": "– 你已经习惯了这里的气候。"
+      "chinese": "– 人慢慢就会习惯这里的气候的。",
+      "liaisons": [
+        {
+          "phrase": "sich an",
+          "spoken": "si-chan [zɪç‿an]",
+          "type": "linking",
+          "note": "sich 词尾擦音 [ç] 直接滑向介词 an，跟读时不要断开停顿。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +87,7 @@
       "startTime": 32.68,
       "endTime": 33.4,
       "german": "– Ich hoffe!",
-      "chinese": "- 我希望！"
+      "chinese": "– 但愿如此！"
     },
     {
       "id": "c7",
@@ -59,7 +95,15 @@
       "startTime": 33.48,
       "endTime": 35.08,
       "german": "– Woher kommen Sie?",
-      "chinese": "- 你从哪来？"
+      "chinese": "– 您从哪儿来？",
+      "liaisons": [
+        {
+          "phrase": "kommen Sie",
+          "spoken": "kom-mn̩ Sie [ˈkɔmn̩‿ziː]",
+          "type": "assimilation",
+          "note": "词尾 -en 吞掉弱读 e，形成鼻音成音节 [n̩]，顺滑衔接 Sie。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +111,15 @@
       "startTime": 35.24,
       "endTime": 36.6,
       "german": "– Ich komme aus Syrien.",
-      "chinese": "– 我来自叙利亚。"
+      "chinese": "– 我来自叙利亚。",
+      "liaisons": [
+        {
+          "phrase": "komme aus",
+          "spoken": "kom-maus [ˈkɔmə‿aʊ̯s]",
+          "type": "linking",
+          "note": "词尾非重读 -e 弱化并直接连向元音开头的 aus，听感近似 kom-maus。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +127,15 @@
       "startTime": 36.72,
       "endTime": 39.04,
       "german": "– Da ist es natürlich meistens wärmer.",
-      "chinese": "– 当然那里通常更温暖。"
+      "chinese": "– 那儿平时一般当然更暖和些。",
+      "liaisons": [
+        {
+          "phrase": "ist es",
+          "spoken": "is-tes [ɪst‿əs]",
+          "type": "linking",
+          "note": "ist 词尾 t 连读弱化的 es，快速口语中中间几乎不留停顿。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +143,15 @@
       "startTime": 39.32,
       "endTime": 43.16,
       "german": "– Nur wärmer? Manchmal ist es richtig heiß.",
-      "chinese": "– 只是暖和一点？有时候真的很热。"
+      "chinese": "– 只是更暖和吗？有时候简直特别热。",
+      "liaisons": [
+        {
+          "phrase": "ist es",
+          "spoken": "is-tes [ɪst‿əs]",
+          "type": "linking",
+          "note": "ist 尾音 t 直接连读代词 es，保持连贯轻快的语流节奏。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +159,15 @@
       "startTime": 44.72,
       "endTime": 46.08,
       "german": "Kennen wir uns?",
-      "chinese": "我们认识吗？"
+      "chinese": "我们认识吗？",
+      "liaisons": [
+        {
+          "phrase": "wir uns",
+          "spoken": "wie-runs [viːɐ̯‿ʊns]",
+          "type": "linking",
+          "note": "词尾弱化 r 与后词首元音 u 连读，避免生硬喉塞音，过渡为 wie-runs。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +175,7 @@
       "startTime": 46.2,
       "endTime": 47.36,
       "german": "– [Nein.]",
-      "chinese": "- [不。]"
+      "chinese": "– [不认识。]"
     },
     {
       "id": "c13",
@@ -107,7 +183,21 @@
       "startTime": 48.52,
       "endTime": 51.28,
       "german": "– Wie kann ich Ihnen denn helfen?",
-      "chinese": "- 我怎么帮你？"
+      "chinese": "– 请问我能帮您做点什么呢？",
+      "liaisons": [
+        {
+          "phrase": "kann ich",
+          "spoken": "kan-nich [kan‿ɪç]",
+          "type": "linking",
+          "note": "尾辅音 n 直接连读 ich，弱化喉塞音，听感如同一个连贯单词。"
+        },
+        {
+          "phrase": "ich Ihnen",
+          "spoken": "i-chIh-nen [ɪç‿ˈiːnən]",
+          "type": "linking",
+          "note": "词尾擦音 [ç] 顺滑带出代词 Ihnen 首元音，保持句中流畅不断音。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +205,21 @@
       "startTime": 51.4,
       "endTime": 56.68,
       "german": "– Ich möchte vielleicht ein gebrauchtes Fahrrad kaufen und mich informieren.",
-      "chinese": "– 我可能想购买一辆二手自行车并了解更多信息。"
+      "chinese": "– 我大概想买辆二手自行车，先过来了解一下。",
+      "liaisons": [
+        {
+          "phrase": "vielleicht ein",
+          "spoken": "viel-leich-tein [fiˈlaɪ̯çt‿aɪ̯n]",
+          "type": "linking",
+          "note": "词尾清塞音 t 连向不定冠词 ein，注意轻柔带过不要过度重爆破。"
+        },
+        {
+          "phrase": "und mich",
+          "spoken": "un-mich [ʊn‿mɪç]",
+          "type": "elision",
+          "note": "连词 und 在辅音 m 前词尾 d 常脱落弱读为 un，顺滑衔接 mich。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +227,15 @@
       "startTime": 56.72,
       "endTime": 58.68,
       "german": "– Das heißt, Sie haben noch keins?",
-      "chinese": "– 这是否意味着你还没有？"
+      "chinese": "– 也就是说，您自己还没有自行车？",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 吞掉弱读 e，受双唇音 b 影响同化为 m̩，快读常近 ham。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +243,15 @@
       "startTime": 58.72,
       "endTime": 62.76,
       "german": "– Genau. Aber meine Tochter Selma. Sie hat ein Fahrrad.",
-      "chinese": "- 确切地。但是我的女儿塞尔玛。她有一辆自行车。"
+      "chinese": "– 对。不过我女儿塞尔玛有一辆自行车。",
+      "liaisons": [
+        {
+          "phrase": "hat ein",
+          "spoken": "ha-tein [hat‿aɪ̯n]",
+          "type": "linking",
+          "note": "词尾 t 与不定冠词 ein 首元音连读，跳过喉塞音念成 ha-tein。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +259,15 @@
       "startTime": 62.8,
       "endTime": 64.4,
       "german": "Sie fährt damit zur Arbeit",
-      "chinese": "她开车去上班"
+      "chinese": "她平时骑这辆车去上班，",
+      "liaisons": [
+        {
+          "phrase": "zur Arbeit",
+          "spoken": "zu-rAr-beit [t͡suːɐ̯‿ˈaʁbaɪ̯t]",
+          "type": "linking",
+          "note": "zur 词尾弱化 r 与 Arbeit 首元音连读，衔接自然不生硬切音。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +275,21 @@
       "startTime": 64.44,
       "endTime": 68.44,
       "german": "und das ist günstiger als eine Monatskarte für die Straßenbahn.",
-      "chinese": "这比电车月票便宜。"
+      "chinese": "而且这比买有轨电车月票划算多了。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sis [das‿ɪs]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 连读，且 ist 词尾 t 在口语中常弱读脱落。"
+        },
+        {
+          "phrase": "günstiger als",
+          "spoken": "güns-ti-ge-rals [ˈɡʏnstɪɡɐ‿als]",
+          "type": "linking",
+          "note": "比较级词尾 -er 顺滑连向 als 首元音，注意 r 轻带过渡。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +297,21 @@
       "startTime": 68.48,
       "endTime": 72.84,
       "german": "– Das verstehe ich. Ich zeig Ihnen mal unsere gebrauchten Räder, ja?",
-      "chinese": "- 我明白。我给你看看我们的二手自行车，好吗？"
+      "chinese": "– 这我理解。我带您看看我们的二手自行车，好吗？",
+      "liaisons": [
+        {
+          "phrase": "verstehe ich",
+          "spoken": "fer-steh-ich [fɛɐ̯ˈʃteː‿ɪç]",
+          "type": "elision",
+          "note": "第一人称词尾 -e 在自然口语中常脱落，并与后面的 ich 直接连读。"
+        },
+        {
+          "phrase": "zeig Ihnen",
+          "spoken": "zei-gIh-nen [t͡saɪ̯k‿ˈiːnən]",
+          "type": "linking",
+          "note": "词尾音连向 Ihnen 首元音，注意 zeig 本身已是词尾 -e 脱落形式。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +319,15 @@
       "startTime": 73.04,
       "endTime": 74.6,
       "german": "– Vielen Dank.",
-      "chinese": "- 谢谢。"
+      "chinese": "– 太感谢了。",
+      "liaisons": [
+        {
+          "phrase": "Vielen Dank",
+          "spoken": "vie-ln̩ Dank [ˈfiːln̩ ˈdaŋk]",
+          "type": "assimilation",
+          "note": "vielen 词尾 -en 弱读吞掉 e 形成鼻音 [n̩]，顺滑过渡到 Dank。"
+        }
+      ]
     }
   ]
 }

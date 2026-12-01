@@ -11,7 +11,15 @@
       "startTime": 11.76,
       "endTime": 13.76,
       "german": "– Hast du kurz Zeit?",
-      "chinese": "– 你有空吗？"
+      "chinese": "– 你现在有空吗？",
+      "liaisons": [
+        {
+          "phrase": "Hast du",
+          "spoken": "has-te / has-du [ˈhastʊ / ˈhastə]",
+          "type": "contraction",
+          "note": "日常快语速中，动词与代词常融合弱读，听感接近 haste，连读时 t 与 d 合并。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,7 @@
       "startTime": 13.88,
       "endTime": 14.64,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 有。"
     },
     {
       "id": "c3",
@@ -27,7 +35,7 @@
       "startTime": 14.68,
       "endTime": 15.24,
       "german": "– Hey!",
-      "chinese": "-嘿！"
+      "chinese": "– 嗨！"
     },
     {
       "id": "c4",
@@ -35,7 +43,7 @@
       "startTime": 15.28,
       "endTime": 15.88,
       "german": "– Hey!",
-      "chinese": "-嘿！"
+      "chinese": "– 嗨！"
     },
     {
       "id": "c5",
@@ -43,7 +51,15 @@
       "startTime": 17.64,
       "endTime": 21.28,
       "german": "Es gibt Neuigkeiten! Wir haben einen Investor!",
-      "chinese": "有消息了！我们有投资人了！"
+      "chinese": "有好消息！我们找到投资人了！",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 的 e 脱落，双唇音 b 将鼻音 n 同化为 m，常听成双唇音收尾的 ham。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +67,7 @@
       "startTime": 21.4,
       "endTime": 22.76,
       "german": "– Yes!",
-      "chinese": "- 是的！"
+      "chinese": "– 太棒了！"
     },
     {
       "id": "c7",
@@ -59,7 +75,7 @@
       "startTime": 23.84,
       "endTime": 26.48,
       "german": "– Was? Einfach so?",
-      "chinese": "- 什么？就这样吗？"
+      "chinese": "– 什么？就这么成了？"
     },
     {
       "id": "c8",
@@ -67,7 +83,21 @@
       "startTime": 26.6,
       "endTime": 28.88,
       "german": "– Nicht ganz. Er gibt uns vier Wochen Zeit.",
-      "chinese": "- 不完全是。他给了我们四个星期的时间。"
+      "chinese": "– 也不算完全成了。他只给了我们四周时间。",
+      "liaisons": [
+        {
+          "phrase": "Nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "日常口语中 nicht 词尾的 t 常弱化脱落，听感短促，仅保留清辅音 ch 收尾。"
+        },
+        {
+          "phrase": "gibt uns",
+          "spoken": "gib-tuns [ˈɡiːpt‿ʊns]",
+          "type": "linking",
+          "note": "gibt 词尾清辅音 t 与后词 uns 词首元音连读，喉塞音弱化，听起来像一个词。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +105,21 @@
       "startTime": 28.92,
       "endTime": 31.48,
       "german": "Das heißt, wir müssen den Lieferservice in einem Monat starten.",
-      "chinese": "这意味着我们必须在一个月内开始送货服务。"
+      "chinese": "也就是说，我们必须在一个月内把外送服务做起来。",
+      "liaisons": [
+        {
+          "phrase": "müssen",
+          "spoken": "müs-sn̩ [ˈmʏsn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 中的 e 弱化脱落，s 后直接接成音节鼻音 n，跟读时收紧舌尖即可。"
+        },
+        {
+          "phrase": "in einem",
+          "spoken": "i-nei-nem [ɪn‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "介词 in 的尾音 n 与 einem 首元音连读，喉塞音减弱，听起来像“i-neinem”。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +127,15 @@
       "startTime": 31.52,
       "endTime": 34.48,
       "german": "– In einem Monat? Wozu soll das denn gut sein?",
-      "chinese": "– 一个月后？那有什么意义呢？"
+      "chinese": "– 一个月内？搞这么急有什么意义啊？",
+      "liaisons": [
+        {
+          "phrase": "In einem",
+          "spoken": "I-nei-nem [ɪn‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "介词 In 与 einem 跨词连音，词首元音喉塞音弱化，连成顺滑的“i-neinem”。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +143,21 @@
       "startTime": 34.52,
       "endTime": 37.04,
       "german": "– Na ja, er will sehen, dass wir es wirklich ernst meinen.",
-      "chinese": "– 嗯，他想看看我们是认真的。"
+      "chinese": "– 嗯，他想看看我们是不是真的动真格的。",
+      "liaisons": [
+        {
+          "phrase": "sehen",
+          "spoken": "sehn [zeːn]",
+          "type": "elision",
+          "note": "双音节动词词尾非重读 e 常脱落，在口语中读成单音节 sehn，节奏更紧凑。"
+        },
+        {
+          "phrase": "wir es",
+          "spoken": "wie-res [viːɐ̯‿ɛs]",
+          "type": "linking",
+          "note": "wir 词尾元音化 r 与弱读代词 es 自然顺滑连读，语流中几乎没有停顿。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +165,27 @@
       "startTime": 37.08,
       "endTime": 41.28,
       "german": "– Wir meinen es ernst! Deshalb brauchen wir auch mehr Zeit zum Planen und so.",
-      "chinese": "– 我们是认真的！这就是为什么我们需要更多时间来计划和处理事情。"
+      "chinese": "– 我们当然是认真的！正因为这样，我们才更需要时间来做规划什么的。",
+      "liaisons": [
+        {
+          "phrase": "wir auch",
+          "spoken": "wie-rauch [viːɐ̯‿aʊ̯x]",
+          "type": "linking",
+          "note": "wir 词尾与 auch 词首元音自然过渡连读，减弱喉塞音断开感，保持语流连贯。"
+        },
+        {
+          "phrase": "zum",
+          "spoken": "zum [t͡sʊm]",
+          "type": "contraction",
+          "note": "介词 zu 与定冠词 dem 缩略融合为一个单音节词，口语中只轻读一拍。"
+        },
+        {
+          "phrase": "und so",
+          "spoken": "un-so [ʊn‿zoː]",
+          "type": "elision",
+          "note": "连词 und 在辅音 s 前词尾 d 常脱落，弱读为 un 并与 so 顺滑衔接。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +193,15 @@
       "startTime": 41.32,
       "endTime": 43.44,
       "german": "Das schaffen wir nie im Leben in vier Wochen!",
-      "chinese": "四个星期内我们永远无法做到这一点！"
+      "chinese": "四周之内我们绝对不可能搞定的！",
+      "liaisons": [
+        {
+          "phrase": "schaffen",
+          "spoken": "schaf-fn̩ [ˈʃafn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 的 e 脱落，f 后直接带出成音节鼻音 n，嘴型不松开直接鼻腔共鸣。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +209,15 @@
       "startTime": 43.68,
       "endTime": 45.64,
       "german": "– Wozu brauchen wir am meisten Zeit?",
-      "chinese": "– 我们最需要时间做什么？"
+      "chinese": "– 哪件事最花时间？",
+      "liaisons": [
+        {
+          "phrase": "wir am",
+          "spoken": "wie-ram [viːɐ̯‿am]",
+          "type": "linking",
+          "note": "wir 词尾弱化 r 与介词 am 词首元音连读，弱读不重停，形成顺滑的过渡。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +225,15 @@
       "startTime": 46.2,
       "endTime": 49.48,
       "german": "– Na ja, wir brauchen bestimmt viel Zeit zum Ausbauen der Küche.",
-      "chinese": "– 嗯，我们确实需要很多时间来扩大厨房。"
+      "chinese": "– 嗯，扩建厨房肯定得花不少时间。",
+      "liaisons": [
+        {
+          "phrase": "zum Ausbauen",
+          "spoken": "zu-maus-bau-n̩ [t͡sʊm‿ˈaʊ̯sbaʊ̯ən]",
+          "type": "linking",
+          "note": "缩略词 zum 词尾 m 与 Ausbauen 词首元音跨词连音，注意减弱喉塞音硬切。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +241,15 @@
       "startTime": 49.56,
       "endTime": 52.76,
       "german": "Das dauert mindestens drei bis vier Wochen – wenn es gut läuft.",
-      "chinese": "如果一切顺利的话，这至少需要三到四个星期。"
+      "chinese": "就算一切顺利，少说也得三到四周。",
+      "liaisons": [
+        {
+          "phrase": "wenn es",
+          "spoken": "wen-nes [ˈvɛn‿əs]",
+          "type": "linking",
+          "note": "连词 wenn 尾音 n 与弱读代词 es 连读，听感接近“wen-nes”，带过即可。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +257,15 @@
       "startTime": 54.24,
       "endTime": 58.28,
       "german": "– Außerdem brauchen wir noch ... ein paar Wochen, um neues Personal einzustellen.",
-      "chinese": "– 我们还需要……几周的时间来雇用新员工。"
+      "chinese": "– 而且我们还需要……几周时间来招聘新员工。",
+      "liaisons": [
+        {
+          "phrase": "einzustellen",
+          "spoken": "ein-zu-stel-ln̩ [ˈaɪ̯nt͡suʃtɛln̩]",
+          "type": "assimilation",
+          "note": "动词不定式词尾 -en 的 e 弱化脱落，l 后直接接成音节鼻音 n，发音干脆。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +273,21 @@
       "startTime": 58.32,
       "endTime": 62.96,
       "german": "Das geht auch nicht so einfach. Die müssen ja auch noch eingearbeitet werden.",
-      "chinese": "这也不是那么容易的。他们仍然需要合并。"
+      "chinese": "这也不是说弄就能弄好的。新人还得培训上手呢。",
+      "liaisons": [
+        {
+          "phrase": "geht auch",
+          "spoken": "geh-tauch [ɡeːt‿aʊ̯x]",
+          "type": "linking",
+          "note": "geht 词尾清辅音 t 与 auch 词首元音连读，听感像“geh-tauch”。"
+        },
+        {
+          "phrase": "nicht so",
+          "spoken": "nich-so [nɪç‿zoː]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在辅音 s 前常弱读脱落，直接由 ch 滑向后面的 so。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +295,21 @@
       "startTime": 63.0,
       "endTime": 64.32,
       "german": "– Und du? Was musst du noch machen?",
-      "chinese": "- 你呢？你还需要做什么？"
+      "chinese": "– 那你呢？你还有什么要做的？",
+      "liaisons": [
+        {
+          "phrase": "Und du",
+          "spoken": "un-du [ʊn‿ˈduː]",
+          "type": "assimilation",
+          "note": "und 词尾 d 与后面 du 的词首 d 相遇合并同化，只发一次清晰舌尖爆破音。"
+        },
+        {
+          "phrase": "musst du",
+          "spoken": "mus-te / mus-tu [ˈmʊstʊ / ˈmʊstə]",
+          "type": "contraction",
+          "note": "第二人称动词词尾 -st 与 du 融合缩读，两个 t/d 合并，快语速常听成 muste。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +317,21 @@
       "startTime": 64.36,
       "endTime": 68.04,
       "german": "– Ich erstelle die App und die Webseite und überarbeite den Businessplan.",
-      "chinese": "– 我创建应用程序和网站并修改业务计划。"
+      "chinese": "– 我要开发手机应用和网站，还得修改商业计划书。",
+      "liaisons": [
+        {
+          "phrase": "und die",
+          "spoken": "un-die [ʊn‿diː]",
+          "type": "elision",
+          "note": "日常连贯表达中 und 词尾 d 常被弱读吞掉或与 die 合并，只保留鼻音 n 过渡。"
+        },
+        {
+          "phrase": "und überarbeite",
+          "spoken": "un-tü-ber-ar-bei-te [ʊnt‿yːbɐˈʔaʁbaɪ̯tə]",
+          "type": "linking",
+          "note": "und 词尾清化辅音 t 与后面元音 ü 跨词连读，减弱喉塞音，语流更自然。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +339,7 @@
       "startTime": 68.12,
       "endTime": 69.84,
       "german": "Aber das geht relativ schnell.",
-      "chinese": "但这发生得相对较快。"
+      "chinese": "不过这些弄起来还算快。"
     },
     {
       "id": "c22",
@@ -179,7 +347,15 @@
       "startTime": 70.12,
       "endTime": 73.92,
       "german": "– Das wird stressig. Ich weiß nicht, ob wir das schaffen.",
-      "chinese": "– 这会带来压力。我不知道我们是否能做到。"
+      "chinese": "– 这下压力可大了。我真不知道我们能不能搞定。",
+      "liaisons": [
+        {
+          "phrase": "weiß nicht",
+          "spoken": "weiß-nich [vaɪ̯s‿nɪç]",
+          "type": "elision",
+          "note": "口语中 nicht 词尾的 t 常弱读脱落，与前面动词紧密衔接，听起来更轻快。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +363,21 @@
       "startTime": 74.0,
       "endTime": 77.0,
       "german": "Die Arbeit im Restaurant ist ja auch noch da. Wir können ja nicht einfach schließen.",
-      "chinese": "餐厅的工作还在。我们不能只是关闭它。"
+      "chinese": "餐厅里的活儿也摆在那儿呢，我们总不能说关门就关门吧。",
+      "liaisons": [
+        {
+          "phrase": "ist ja",
+          "spoken": "is-ja [ɪs‿jaː]",
+          "type": "elision",
+          "note": "口语中 ist 词尾的 t 在辅音 j 前常弱化脱落，直接读成 is-ja，语气更随性。"
+        },
+        {
+          "phrase": "nicht einfach",
+          "spoken": "nich-tein-fach [nɪçt‿ˈaɪ̯nfax]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与 einfach 首元音连读，喉塞音减弱，听感似 nich-teinfach。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +385,15 @@
       "startTime": 77.32,
       "endTime": 79.36,
       "german": "– Können wir den Termin nicht verschieben?",
-      "chinese": "– 我们不能重新安排约会吗？"
+      "chinese": "– 我们不能把期限往后推一推吗？",
+      "liaisons": [
+        {
+          "phrase": "Können",
+          "spoken": "kön-n̩ [ˈkœnən / kœnː]",
+          "type": "assimilation",
+          "note": "口语中双音节词尾 -en 弱化吞并，两个 n 融合为拉长的鼻音，只读一拍半。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +401,15 @@
       "startTime": 79.52,
       "endTime": 83.48,
       "german": "– Nein. Und es gibt noch eine Bedingung …",
-      "chinese": "- 不，还有一个条件..."
+      "chinese": "– 不行。而且他还有另外一个条件……",
+      "liaisons": [
+        {
+          "phrase": "Und es",
+          "spoken": "Un-des [ʊnt‿əs / ʊn‿əs]",
+          "type": "linking",
+          "note": "连词 Und 词尾辅音与弱读代词 es 连读，喉塞音几乎消失，听感接近“un-des”。"
+        }
+      ]
     }
   ]
 }

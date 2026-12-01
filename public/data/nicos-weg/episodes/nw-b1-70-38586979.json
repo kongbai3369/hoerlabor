@@ -11,7 +11,15 @@
       "startTime": 7.44,
       "endTime": 10.52,
       "german": "– Es ist wirklich unglaublich, was du geschafft hast!",
-      "chinese": "– 你所取得的成就真是令人难以置信！"
+      "chinese": "– 你能做到这一步，真是太不可思议了！",
+      "liaisons": [
+        {
+          "phrase": "Es ist",
+          "spoken": "e-sist [ɛs‿ˈɪst]",
+          "type": "linking",
+          "note": "es 尾音 s 与 ist 首元音顺滑连读，取消元音前喉塞音，读作 e-sist。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,21 @@
       "startTime": 10.56,
       "endTime": 13.2,
       "german": "– Ich weiß doch noch gar nicht, ob ich die Prüfung bestanden habe.",
-      "chinese": "– 我什至不知道我是否通过了考试。"
+      "chinese": "– 可我还根本不知道自己到底过没过考试呢。",
+      "liaisons": [
+        {
+          "phrase": "gar nicht",
+          "spoken": "gar nich [ɡaːɐ̯ nɪç]",
+          "type": "elision",
+          "note": "nicht 在句中非重读位置常弱读吞掉词尾 -t，听感接近 nich。"
+        },
+        {
+          "phrase": "ob ich",
+          "spoken": "o-bich [ɔp‿ɪç]",
+          "type": "linking",
+          "note": "连词 ob 与 ich 之间喉塞音弱化，前词尾辅音直接连入 ich，读作 o-bich。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,7 @@
       "startTime": 13.64,
       "endTime": 15.4,
       "german": "– Ich bin überzeugt, dass du bestanden hast.",
-      "chinese": "– 我确信你通过了。"
+      "chinese": "– 我敢肯定你一定通过了。"
     },
     {
       "id": "c4",
@@ -35,7 +57,15 @@
       "startTime": 15.44,
       "endTime": 17.08,
       "german": "– Hoffentlich reicht’s.",
-      "chinese": "– 希望这已经足够了。"
+      "chinese": "– 但愿能及格吧。",
+      "liaisons": [
+        {
+          "phrase": "reicht’s",
+          "spoken": "reichts [ʁaɪ̯çt͡s]",
+          "type": "contraction",
+          "note": "reicht es 在口语中常缩略为 reicht’s，es 的元音完全脱落并与动词融为一体。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +73,21 @@
       "startTime": 19.04,
       "endTime": 22.48,
       "german": "Ich bin mir wegen des Briefs, den ich schreiben musste, nicht sicher.",
-      "chinese": "我不确定我必须写的那封信。"
+      "chinese": "我对自己写的那封信不太有把握。",
+      "liaisons": [
+        {
+          "phrase": "den ich",
+          "spoken": "de-nich [deːn‿ɪç]",
+          "type": "linking",
+          "note": "关系代词 den 尾音 n 与 ich 首元音顺滑连读，听感接近 de-nich。"
+        },
+        {
+          "phrase": "nicht sicher",
+          "spoken": "nich sicher [nɪç ˈzɪçɐ]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在后续辅音 s 前常弱化脱落，口语读作 nich sicher。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +95,21 @@
       "startTime": 22.52,
       "endTime": 25.2,
       "german": "Und ich habe Angst, dass ich im schriftlichen Teil meines Tests",
-      "chinese": "我担心我的笔试部分会不及格"
+      "chinese": "而且我担心在这次考试的笔试部分，",
+      "liaisons": [
+        {
+          "phrase": "dass ich",
+          "spoken": "das-sich [das‿ɪç]",
+          "type": "linking",
+          "note": "连词 dass 尾音 s 与 ich 连读，取消喉塞停顿，听感接近 das-sich。"
+        },
+        {
+          "phrase": "schriftlichen",
+          "spoken": "schrift-li-chn̩ [ˈʃʁɪftlɪçn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读为鼻音成音节 n̩，与前面的 ç 顺滑衔接，避免多余元音。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +117,7 @@
       "startTime": 25.24,
       "endTime": 26.64,
       "german": "zu viele Fehler gemacht habe.",
-      "chinese": "犯了太多错误。"
+      "chinese": "我犯了太多错误。"
     },
     {
       "id": "c8",
@@ -67,7 +125,15 @@
       "startTime": 26.68,
       "endTime": 28.48,
       "german": "– Du wirst wegen ein paar Fehlern schon nicht durchfallen.",
-      "chinese": "– 你不会因为一些错误而失败。"
+      "chinese": "– 你不会因为几个小错误就挂科的。",
+      "liaisons": [
+        {
+          "phrase": "nicht durchfallen",
+          "spoken": "nich durchfallen [nɪç ˈdʊʁçfalən]",
+          "type": "elision",
+          "note": "nicht 尾音 t 在辅音 d 前常脱落，顺滑过渡到 durchfallen，读作 nich durchfallen。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +141,15 @@
       "startTime": 28.52,
       "endTime": 30.28,
       "german": "Du musst dir keine Sorgen machen.",
-      "chinese": "你不必担心。"
+      "chinese": "你不用担心的。",
+      "liaisons": [
+        {
+          "phrase": "machen",
+          "spoken": "ma-chn̩ [ˈmaxn̩]",
+          "type": "assimilation",
+          "note": "动词词尾 -en 的 e 弱读脱落，鼻音 n 直接成音节，听感接近 mach’n。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +157,15 @@
       "startTime": 30.32,
       "endTime": 33.24,
       "german": "– Ich weiß nicht, ob ich es schaffe, mir keine Sorgen zu machen.",
-      "chinese": "– 我不知道我是否能做到不担心。"
+      "chinese": "– 我也不知道自己能不能做到不担心。",
+      "liaisons": [
+        {
+          "phrase": "ob ich es",
+          "spoken": "o-bi-ches [ɔp‿ɪç‿əs]",
+          "type": "linking",
+          "note": "ob、ich 与 es 连续弱化喉塞音，快语速中一气呵成连读为 o-bi-ches。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +173,21 @@
       "startTime": 33.28,
       "endTime": 35.88,
       "german": "– Noch drei Gläser davon und das Problem ist gelöst.",
-      "chinese": "– 再喝三杯，问题就解决了。"
+      "chinese": "– 再喝三杯这个，烦恼就全没了。",
+      "liaisons": [
+        {
+          "phrase": "und das",
+          "spoken": "un das [ʊn das]",
+          "type": "elision",
+          "note": "连词 und 尾音 d 在后续 das 的 d 前合并脱落，弱读为 un 后直接衔接。"
+        },
+        {
+          "phrase": "ist gelöst",
+          "spoken": "is gelöst [ɪs ɡəˈløːst]",
+          "type": "elision",
+          "note": "ist 词尾 t 在辅音 g 前常脱落，轻快读作 is gelöst。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +195,7 @@
       "startTime": 35.96,
       "endTime": 37.36,
       "german": "– Und bald beginnt dann deine Ausbildung.",
-      "chinese": "– 你的训练很快就要开始了。"
+      "chinese": "– 很快你的职业培训就要开始了。"
     },
     {
       "id": "c13",
@@ -107,7 +203,21 @@
       "startTime": 37.36,
       "endTime": 39.6,
       "german": "Da wirst du noch viele Prüfungen machen müssen.",
-      "chinese": "您仍然需要参加很多测试。"
+      "chinese": "到时候你还得参加很多考试呢。",
+      "liaisons": [
+        {
+          "phrase": "wirst du",
+          "spoken": "wirs-tu / wirste [ˈvɪʁstə]",
+          "type": "contraction",
+          "note": "wirst 与 du 在口语中常缩略融合，t 与 d 合并为 wirs-tu 或 wirste。"
+        },
+        {
+          "phrase": "Prüfungen",
+          "spoken": "Prü-fung-n̩ [ˈpʁyːfʊŋn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 常弱读为鼻音成音节，与前面的软腭鼻音 ŋ 连贯收尾。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +225,21 @@
       "startTime": 39.64,
       "endTime": 44.2,
       "german": "– Stimmt. Und ich bin gespannt auf alles, was jetzt kommt.",
-      "chinese": "- 真的。我对接下来发生的一切感到兴奋。"
+      "chinese": "– 没错。我也很期待接下来要发生的一切。",
+      "liaisons": [
+        {
+          "phrase": "gespannt auf",
+          "spoken": "gespann-tauf [ɡəˈʃpant‿aʊ̯f]",
+          "type": "linking",
+          "note": "gespannt 尾音 t 与 auf 首元音连读，喉塞音弱化，听感近似 gespann-tauf。"
+        },
+        {
+          "phrase": "jetzt kommt",
+          "spoken": "jetz kommt [jɛt͡s kɔmt]",
+          "type": "elision",
+          "note": "jetzt 词尾 t 在辅音 k 前常吞音脱落，听感接近 jetz kommt。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +247,15 @@
       "startTime": 45.12,
       "endTime": 48.28,
       "german": "– Diese Prüfung ist der erste Schritt auf deinem neuen Weg.",
-      "chinese": "– 这次考试是您新道路上的第一步。"
+      "chinese": "– 这次考试是你踏上新征程的第一步。",
+      "liaisons": [
+        {
+          "phrase": "ist der",
+          "spoken": "is der [ɪs deːɐ̯]",
+          "type": "elision",
+          "note": "ist 词尾 t 在定冠词 der 的辅音 d 前常脱落，轻快读作 is der。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +263,7 @@
       "startTime": 48.32,
       "endTime": 49.32,
       "german": "Auf Nicos Weg!",
-      "chinese": "尼科正在路上！"
+      "chinese": "为尼科之路干杯！"
     },
     {
       "id": "c17",
@@ -139,7 +271,7 @@
       "startTime": 49.36,
       "endTime": 50.76,
       "german": "– Auf Nicos Weg!",
-      "chinese": "– 尼科正在路上！"
+      "chinese": "– 为尼科之路干杯！"
     }
   ]
 }

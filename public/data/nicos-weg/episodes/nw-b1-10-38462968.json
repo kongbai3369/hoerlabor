@@ -11,7 +11,15 @@
       "startTime": 7.84,
       "endTime": 10.36,
       "german": "– Selma, du hast auch Fotos mitgebracht.",
-      "chinese": "– 塞尔玛，你还带来了照片。"
+      "chinese": "– 塞尔玛，你也带了照片来。",
+      "liaisons": [
+        {
+          "phrase": "hast auch",
+          "spoken": "has-tauch [hast‿aʊ̯x]",
+          "type": "linking",
+          "note": "hast 词尾 -t 与 auch 词首元音弱化喉塞音后连读。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 10.4,
       "endTime": 14.16,
       "german": "– Ja. Also, die Fotos zeigen meine Heimatstadt in Syrien.",
-      "chinese": "- 是的。所以，这些照片显示的是我在叙利亚的家乡。"
+      "chinese": "– 是的。这些照片拍的是我在叙利亚的家乡。",
+      "liaisons": [
+        {
+          "phrase": "zeigen",
+          "spoken": "zei-gn̩ [ˈtsaɪ̯ɡn̩]",
+          "type": "assimilation",
+          "note": "动词词尾 -en 弱读为成音节鼻音 n̩，与前面的 g 顺滑连缀。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,21 @@
       "startTime": 14.76,
       "endTime": 17.56,
       "german": "Das ist die Straße, in der wir gewohnt haben.",
-      "chinese": "这是我们住的街道。"
+      "chinese": "这就是我们以前住过的那条街。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 词首元音连读，且日常语速中 ist 尾音常弱化。"
+        },
+        {
+          "phrase": "gewohnt haben",
+          "spoken": "gewohnt ha-bm̩ [ɡəˈvoːnt ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "haben 口语常同化缩读为 ha-bm̩ 甚至 ham，轻快收尾带过。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +65,27 @@
       "startTime": 18.36,
       "endTime": 22.72,
       "german": "– Wirklich schön. Wenn ich das sehe, denke ich sofort an Urlaub.",
-      "chinese": "- 真的很好。看到这个，我立刻就想到了假期。"
+      "chinese": "– 真的很美。看到这些，我立刻就想到了度假。",
+      "liaisons": [
+        {
+          "phrase": "Wenn ich",
+          "spoken": "we-nnich [vɛn‿ɪç]",
+          "type": "linking",
+          "note": "连词 wenn 与代词 ich 消除喉塞音直接连读，轻快自然。"
+        },
+        {
+          "phrase": "denke ich",
+          "spoken": "den-kich [ˈdɛŋkə‿ɪç]",
+          "type": "linking",
+          "note": "动词词尾弱化元音与代词 ich 融合滑过，减少音节间隔。"
+        },
+        {
+          "phrase": "sofort an",
+          "spoken": "so-for-tan [zoˈfɔʁt‿an]",
+          "type": "linking",
+          "note": "词尾爆破音 t 与介词 an 词首元音自然跨词连读。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +93,15 @@
       "startTime": 22.8,
       "endTime": 26.0,
       "german": "Während Selma spricht, könnt ihr gerne Notizen machen.",
-      "chinese": "塞尔玛讲话时，请随意记笔记。"
+      "chinese": "塞尔玛发言的时候，你们可以做一下笔记。",
+      "liaisons": [
+        {
+          "phrase": "könnt ihr",
+          "spoken": "könn-tihr [kœnt‿iːɐ̯]",
+          "type": "linking",
+          "note": "动词词尾 -t 与人称代词 ihr 元音连读，保持语气连贯。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +109,15 @@
       "startTime": 26.04,
       "endTime": 28.64,
       "german": "– Ja, es gab viele Touristen, als noch Frieden war.",
-      "chinese": "– 是的，在还很和平的时候，有很多游客。"
+      "chinese": "– 是啊，以前和平的时候，这里有很多游客。",
+      "liaisons": [
+        {
+          "phrase": "Frieden",
+          "spoken": "Frie-dn̩ [ˈfʁiːdn̩]",
+          "type": "assimilation",
+          "note": "名词词尾 -en 在鼻音前省略元音，直接由 d 过渡到成音节鼻音 n̩。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +125,21 @@
       "startTime": 28.68,
       "endTime": 30.72,
       "german": "Aber jetzt ist alles anders.",
-      "chinese": "但现在一切都不同了。"
+      "chinese": "但现在一切都变了。",
+      "liaisons": [
+        {
+          "phrase": "jetzt ist",
+          "spoken": "jetz is [jɛts‿ɪst]",
+          "type": "elision",
+          "note": "jetzt 和 ist 的词尾 -t 在快语速中常双双弱化，并顺滑连读。"
+        },
+        {
+          "phrase": "ist alles",
+          "spoken": "is-talles [ɪst‿ˈaləs]",
+          "type": "linking",
+          "note": "ist 尾音 t 与 alles 词首元音连读，流畅不卡顿。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +147,7 @@
       "startTime": 30.84,
       "endTime": 33.28,
       "german": "Viele Häuser und Wohnungen sind zerstört.",
-      "chinese": "许多房屋和公寓被毁。"
+      "chinese": "许多房屋和公寓都被毁了。"
     },
     {
       "id": "c9",
@@ -75,7 +155,7 @@
       "startTime": 33.36,
       "endTime": 35.8,
       "german": "Sehr viele Menschen sind vor dem Krieg geflohen,",
-      "chinese": "很多人逃离战争"
+      "chinese": "大批民众因为战争而逃离，"
     },
     {
       "id": "c10",
@@ -83,7 +163,15 @@
       "startTime": 36.04,
       "endTime": 39.32,
       "german": "und es kommen natürlich auch schon lange keine Touristen mehr.",
-      "chinese": "当然，已经很久没有游客前来了。"
+      "chinese": "当然，也早就有很长一段时间没有游客来了。",
+      "liaisons": [
+        {
+          "phrase": "und es",
+          "spoken": "un-des [ʊnt‿əs]",
+          "type": "linking",
+          "note": "und 词尾辅音与弱读代词 es 跨词连读，整体轻快带过。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +179,27 @@
       "startTime": 39.48,
       "endTime": 43.12,
       "german": "– Willst du wieder zurück? Denkst du oft an deine Heimat?",
-      "chinese": "– 你想回去吗？你是否经常想起自己的家乡？"
+      "chinese": "– 你还想回去吗？你经常想起自己的家乡吗？",
+      "liaisons": [
+        {
+          "phrase": "Willst du",
+          "spoken": "willste / wills-tu [ˈvɪlstə]",
+          "type": "contraction",
+          "note": "第二人称单数动词接 du 时，口语常同化缩略为 willste 或 willstu。"
+        },
+        {
+          "phrase": "Denkst du",
+          "spoken": "denkste / denks-tu [ˈdɛŋkstə]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与 du 口语常融合弱读，轻快带过不必重读 du。"
+        },
+        {
+          "phrase": "oft an",
+          "spoken": "of-tan [ɔft‿an]",
+          "type": "linking",
+          "note": "副词 oft 尾音 t 与介词 an 词首元音自然跨词连读。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +207,15 @@
       "startTime": 43.28,
       "endTime": 45.64,
       "german": "– Ich denke sogar sehr oft an meine Heimat.",
-      "chinese": "– 我什至经常想起我的祖国。"
+      "chinese": "– 我甚至非常频繁地想起我的家乡。",
+      "liaisons": [
+        {
+          "phrase": "oft an",
+          "spoken": "of-tan [ɔft‿an]",
+          "type": "linking",
+          "note": "oft 词尾 t 与介词 an 词首元音跨词连读，喉塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +223,27 @@
       "startTime": 45.96,
       "endTime": 49.36,
       "german": "Hier ist es auch schön, aber ich möchte gerne wieder zurück nach Hause.",
-      "chinese": "这里也很好，但我想回家。"
+      "chinese": "这里也很好，但我还是很想回家。",
+      "liaisons": [
+        {
+          "phrase": "Hier ist",
+          "spoken": "hie-rist [hiːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "hier 尾音弱化 r 与 ist 元音连读，消除词间生硬停顿。"
+        },
+        {
+          "phrase": "ist es",
+          "spoken": "is-tes [ɪst‿əs]",
+          "type": "linking",
+          "note": "ist 与弱读代词 es 合并连读，口语听感近乎 is-əs。"
+        },
+        {
+          "phrase": "nach Hause",
+          "spoken": "na-chause [naːx‿ˈhaʊ̯zə]",
+          "type": "linking",
+          "note": "口语快读时 Hause 词首 h 常弱化，与前面 nach 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +251,15 @@
       "startTime": 49.4,
       "endTime": 51.28,
       "german": "Aber im Moment ist das nicht möglich.",
-      "chinese": "但目前这是不可能的。"
+      "chinese": "不过眼下还做不到。",
+      "liaisons": [
+        {
+          "phrase": "nicht möglich",
+          "spoken": "nich möglich [nɪç ˈmøːklɪç]",
+          "type": "elision",
+          "note": "nicht 在双唇音 m 前词尾 -t 常吞音弱读成 nich。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +267,21 @@
       "startTime": 51.32,
       "endTime": 54.36,
       "german": "Wir versuchen jetzt, hier ein neues Leben zu beginnen.",
-      "chinese": "现在我们正努力在这里开始新的生活。"
+      "chinese": "我们现在正努力在这里开启新的生活。",
+      "liaisons": [
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "日常口语中 jetzt 词尾 -t 常弱读脱落，听感上读如 jetz。"
+        },
+        {
+          "phrase": "hier ein",
+          "spoken": "hie-rein [hiːɐ̯‿aɪ̯n]",
+          "type": "linking",
+          "note": "hier 尾音与不定冠词 ein 元音顺滑连读，语流自然不停顿。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +289,7 @@
       "startTime": 55.36,
       "endTime": 57.28,
       "german": "– Schicke Krone.",
-      "chinese": "– 花哨的皇冠。"
+      "chinese": "– 这顶皇冠真好看。"
     },
     {
       "id": "c17",
@@ -139,7 +297,7 @@
       "startTime": 58.92,
       "endTime": 62.08,
       "german": "– Ja, das war mein sechzehnter Geburtstag.",
-      "chinese": "– 是的，那是我十六岁生日。"
+      "chinese": "– 是的，那是我十六岁生日的时候。"
     },
     {
       "id": "c18",
@@ -147,7 +305,21 @@
       "startTime": 62.12,
       "endTime": 65.12,
       "german": "Daran erinner ich mich gut. Wir haben richtig toll gefeiert.",
-      "chinese": "我记得很清楚。我们庆祝得很好。"
+      "chinese": "那件事我记得清清楚楚。我们那天庆祝得特别热闹开心。",
+      "liaisons": [
+        {
+          "phrase": "erinner ich",
+          "spoken": "e-rinner-ich [ɛɐ̯ˈʔɪnɐ‿ɪç]",
+          "type": "elision",
+          "note": "erinnere 脱落词尾 -e 后与代词 ich 连读，是极地道的口语省略。"
+        },
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "助动词 haben 在语流中常同化缩读为 ha-bm̩ 甚至 ham。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +327,21 @@
       "startTime": 65.16,
       "endTime": 69.08,
       "german": "Es gab so viel zu essen, dass allen ’am Abend ganz schlecht war.",
-      "chinese": "食物太多了，晚上每个人都感到很恶心。"
+      "chinese": "当时准备了太多吃的，到了晚上大家都撑得难受。",
+      "liaisons": [
+        {
+          "phrase": "zu essen",
+          "spoken": "zu-essen [tsu‿ˈɛsn̩]",
+          "type": "linking",
+          "note": "zu 与 essen 词首元音顺滑过渡，essen 词尾则弱化为成音节鼻音。"
+        },
+        {
+          "phrase": "am Abend",
+          "spoken": "a-mAbend [am‿ˈaːbn̩t]",
+          "type": "linking",
+          "note": "介词 am 鼻音 m 与 Abend 词首元音直接连读，不另作停顿。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +349,15 @@
       "startTime": 69.24,
       "endTime": 71.52,
       "german": "– Ist das Ihre Familie?",
-      "chinese": "– 这是你的家人吗？"
+      "chinese": "– 这是您的家人吗？",
+      "liaisons": [
+        {
+          "phrase": "das Ihre",
+          "spoken": "da-sIhre [das‿ˈiːʁə]",
+          "type": "linking",
+          "note": "das 尾音 s 与 Ihre 元音跨词连读，同时将重音落在 Ihre 上。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +365,21 @@
       "startTime": 71.56,
       "endTime": 75.8,
       "german": "– Ja genau. Das ist meine Familie. Das kleine Mädchen bin ich.",
-      "chinese": "- 是的，完全正确。这是我的家人。小女孩就是我。"
+      "chinese": "– 对，没错。这就是我的家人。那个小女孩就是我。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 与 ist 连读成一体，且日常语速中 ist 尾音 t 常弱化。"
+        },
+        {
+          "phrase": "bin ich",
+          "spoken": "bi-nich [bɪn‿ɪç]",
+          "type": "linking",
+          "note": "动词 bin 尾音 n 与主语 ich 消除喉塞音直接连读。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +387,15 @@
       "startTime": 75.96,
       "endTime": 78.44,
       "german": "Das war für mich ein ganz besonderer Tag,",
-      "chinese": "那对我来说是非常特别的一天"
+      "chinese": "对我来说，那是十分特别的一天，",
+      "liaisons": [
+        {
+          "phrase": "mich ein",
+          "spoken": "mi-chein [mɪç‿aɪ̯n]",
+          "type": "linking",
+          "note": "代词 mich 尾音 ch 与不定冠词 ein 连读，顺滑不卡顿。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +403,15 @@
       "startTime": 78.48,
       "endTime": 81.56,
       "german": "weil ich das erste Mal mein neues Kleid anhatte.",
-      "chinese": "因为我第一次穿我的新衣服。"
+      "chinese": "因为那是我第一次穿上我的新裙子。",
+      "liaisons": [
+        {
+          "phrase": "weil ich",
+          "spoken": "wei-lich [vaɪ̯l‿ɪç]",
+          "type": "linking",
+          "note": "连词 weil 尾音 l 与代词 ich 连读，喉塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +419,21 @@
       "startTime": 81.6,
       "endTime": 86.48,
       "german": "Es war etwas Besonderes. Meine Eltern hatten nicht sehr viel Geld damals.",
-      "chinese": "这很特别。那时我的父母并没有很多钱。"
+      "chinese": "那在当时确实很难得，那时候我父母手头并不宽裕。",
+      "liaisons": [
+        {
+          "phrase": "hatten",
+          "spoken": "hat-tn̩ [ˈhatn̩]",
+          "type": "assimilation",
+          "note": "动词词尾 -en 弱化为成音节鼻音 n̩，与前面的 t 紧密连缀。"
+        },
+        {
+          "phrase": "nicht sehr",
+          "spoken": "nich sehr [nɪç zeːɐ̯]",
+          "type": "elision",
+          "note": "nicht 在擦音 s 前词尾 -t 常弱读脱落，令衔接更省力流畅。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +441,21 @@
       "startTime": 88.64,
       "endTime": 91.68,
       "german": "– Vielen Dank für die tollen Geschichten und die Fotos.",
-      "chinese": "– 感谢您提供精彩的故事和照片。"
+      "chinese": "– 非常感谢你们带来的精彩故事和照片。",
+      "liaisons": [
+        {
+          "phrase": "Vielen Dank",
+          "spoken": "vie-ln̩ Dank [ˈfiːlən daŋk]",
+          "type": "assimilation",
+          "note": "vielen 词尾弱读为成音节鼻音，与后面的 Dank 自然连缀。"
+        },
+        {
+          "phrase": "und die",
+          "spoken": "un die [ʊn diː]",
+          "type": "elision",
+          "note": "und 在辅音 d 前词尾 -d 常弱读脱落或同化合并。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +463,21 @@
       "startTime": 91.72,
       "endTime": 92.76,
       "german": "Das war’s auch schon wieder.",
-      "chinese": "又是这样。"
+      "chinese": "今天这堂课到这里就差不多结束了。",
+      "liaisons": [
+        {
+          "phrase": "war’s",
+          "spoken": "war’s [vaːɐ̯s]",
+          "type": "contraction",
+          "note": "war es 的标准口语缩略形式，两词合为一音节。"
+        },
+        {
+          "phrase": "war’s auch",
+          "spoken": "war-sauch [vaːɐ̯s‿aʊ̯x]",
+          "type": "linking",
+          "note": "缩略后的 s 尾音紧接着与 auch 词首元音跨词连读。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +485,27 @@
       "startTime": 92.8,
       "endTime": 95.28,
       "german": "– Darf ich mit Ihnen und Selma noch ein Foto machen?",
-      "chinese": "– 我可以和你和塞尔玛再拍一张照片吗？"
+      "chinese": "– 我可以和您还有塞尔玛一起合张影吗？",
+      "liaisons": [
+        {
+          "phrase": "Darf ich",
+          "spoken": "dar-fich [daʁf‿ɪç]",
+          "type": "linking",
+          "note": "情态动词 darf 尾音 f 与代词 ich 跨词连读，轻快自然。"
+        },
+        {
+          "phrase": "mit Ihnen",
+          "spoken": "mi-tIhnen [mɪt‿ˈiːnən]",
+          "type": "linking",
+          "note": "介词 mit 尾音 t 与 Ihnen 元音顺滑连读，不刻意断开。"
+        },
+        {
+          "phrase": "noch ein",
+          "spoken": "no-chein [nɔx‿aɪ̯n]",
+          "type": "linking",
+          "note": "noch 尾音 ch 与不定冠词 ein 连读，避免逐词生硬停顿。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +513,7 @@
       "startTime": 96.08,
       "endTime": 97.12,
       "german": "– Klar.",
-      "chinese": "- 当然。"
+      "chinese": "– 当然可以。"
     }
   ]
 }

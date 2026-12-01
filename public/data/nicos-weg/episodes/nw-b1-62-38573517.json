@@ -11,7 +11,15 @@
       "startTime": 7.08,
       "endTime": 8.96,
       "german": "– Mir ist das doch vollkommen egal, womit Sie sich",
-      "chinese": "– 我真的不在乎你在处理什么"
+      "chinese": "– 我完全不在乎您",
+      "liaisons": [
+        {
+          "phrase": "ist das",
+          "spoken": "is-das [ɪs das]",
+          "type": "elision",
+          "note": "快语速中 ist 词尾 -t 常在辅音前脱落，读成 is das 更顺口。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 9.0,
       "endTime": 12.4,
       "german": "in Ihrer Freizeit beschäftigen. Aber die Nachbarn haben sich beschwert.",
-      "chinese": "空闲时间很忙。但邻居们却抱怨不已。"
+      "chinese": "空闲时间都在忙些什么。可邻居们都来投诉了。",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm / ham [haːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在双唇音 b 后发生鼻音同化，常弱化读作 ha-bm 甚至 ham。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,7 @@
       "startTime": 12.68,
       "endTime": 14.68,
       "german": "– Wer hat sich beschwert?",
-      "chinese": "– 谁抱怨了？"
+      "chinese": "– 谁投诉了？"
     },
     {
       "id": "c4",
@@ -35,7 +51,7 @@
       "startTime": 15.12,
       "endTime": 16.64,
       "german": "Etwa Herr Murz?",
-      "chinese": "也许是穆尔兹先生？"
+      "chinese": "该不会是穆尔茨先生吧？"
     },
     {
       "id": "c5",
@@ -43,7 +59,7 @@
       "startTime": 16.72,
       "endTime": 18.28,
       "german": "Worüber denn?",
-      "chinese": "关于什么？"
+      "chinese": "到底投诉什么呀？"
     },
     {
       "id": "c6",
@@ -51,7 +67,15 @@
       "startTime": 18.84,
       "endTime": 22.16,
       "german": "– Na ja, es war den ganzen Tag über sehr laut",
-      "chinese": "– 嗯，一整天都很吵"
+      "chinese": "– 呃，一整天都吵得不行，",
+      "liaisons": [
+        {
+          "phrase": "Tag über",
+          "spoken": "Ta-güber [taːk‿ˈyːbɐ]",
+          "type": "linking",
+          "note": "名词尾音 -k 与 über 首元音弱化喉塞音后连读，读作 Ta-güber。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +83,15 @@
       "startTime": 22.2,
       "endTime": 25.44,
       "german": "und da war ein großes Gedränge vor der Eingangstür.",
-      "chinese": "前门有一大群人。"
+      "chinese": "而且门口还挤了一大堆人。",
+      "liaisons": [
+        {
+          "phrase": "war ein",
+          "spoken": "wa-rein [vaːɐ̯‿aɪ̯n]",
+          "type": "linking",
+          "note": "动词 war 与不定冠词 ein 顺滑连读，减少元音前的喉塞顿挫。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +99,7 @@
       "startTime": 25.92,
       "endTime": 27.28,
       "german": "– Ein großes Gedränge.",
-      "chinese": "–一大群人。"
+      "chinese": "– 挤了一大堆人？"
     },
     {
       "id": "c9",
@@ -75,7 +107,7 @@
       "startTime": 27.32,
       "endTime": 30.28,
       "german": "– Ich gebe doch nur wieder, wovon mir berichtet wurde.",
-      "chinese": "– 我只是重复向我报告的内容。"
+      "chinese": "– 我也只是转述别人跟我反映的情况。"
     },
     {
       "id": "c10",
@@ -83,7 +115,7 @@
       "startTime": 31.32,
       "endTime": 32.72,
       "german": "– Ja, natürlich.",
-      "chinese": "- 是的当然。"
+      "chinese": "– 是啊，那当然。"
     },
     {
       "id": "c11",
@@ -91,7 +123,7 @@
       "startTime": 33.48,
       "endTime": 35.72,
       "german": "– Sie hätten mich einfach vorher anrufen können.",
-      "chinese": "– 你可以提前打电话给我。"
+      "chinese": "– 您本来完全可以先给我打个电话的。"
     },
     {
       "id": "c12",
@@ -99,7 +131,15 @@
       "startTime": 35.76,
       "endTime": 38.24,
       "german": "Wofür gibt es heutzutage Handys?",
-      "chinese": "现在的手机是什么？"
+      "chinese": "现在的人有手机是干嘛用的？",
+      "liaisons": [
+        {
+          "phrase": "gibt es",
+          "spoken": "gib-tes / gibt’s [ɡiːpt‿əs]",
+          "type": "contraction",
+          "note": "日常口语中 gibt es 常弱化连读，并常进一步缩略为单音节 gibt’s。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +147,15 @@
       "startTime": 39.4,
       "endTime": 41.92,
       "german": "– Wir haben den Hauseingang extra frei gelassen.",
-      "chinese": "– 我们把房子的入口留得特别干净。"
+      "chinese": "– 我们特意把大门通道留空了。",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm / ham [haːbm̩]",
+          "type": "assimilation",
+          "note": "动词 haben 词尾发生鼻音同化，口语常弱读为 ha-bm 或 ham。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +163,15 @@
       "startTime": 41.96,
       "endTime": 44.6,
       "german": "Und zu den Ruhezeiten war alles wieder abgebaut.",
-      "chinese": "在休息时间，一切都被再次拆除。"
+      "chinese": "而且一到休息时间，所有东西就都收起来了。",
+      "liaisons": [
+        {
+          "phrase": "wieder abgebaut",
+          "spoken": "wie-de-rabgebaut [ˈviːdɐ‿ˈapɡəbaʊ̯t]",
+          "type": "linking",
+          "note": "副词尾音与 abgebaut 首元音顺滑连读，弱化词间喉塞停顿。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +179,7 @@
       "startTime": 45.44,
       "endTime": 46.96,
       "german": "– Sie meinen …?",
-      "chinese": "- 你的意思是…？"
+      "chinese": "– 您的意思是……？"
     },
     {
       "id": "c16",
@@ -131,7 +187,7 @@
       "startTime": 47.16,
       "endTime": 49.2,
       "german": "– Ich habe nichts falsch gemacht.",
-      "chinese": "– 我没有做错任何事。"
+      "chinese": "– 我什么也没做错。"
     },
     {
       "id": "c17",
@@ -147,7 +203,15 @@
       "startTime": 51.12,
       "endTime": 53.28,
       "german": "worüber reden wir hier eigentlich?",
-      "chinese": "我们实际上在谈论什么？"
+      "chinese": "我们这到底在吵些什么呢？",
+      "liaisons": [
+        {
+          "phrase": "hier eigentlich",
+          "spoken": "hie-reigentlich [hiːɐ̯‿ˈaɪ̯ɡn̩tlɪç]",
+          "type": "linking",
+          "note": "hier 尾音 r 弱化后与 eigentlich 首元音自然过渡连读，减少顿挫。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +219,15 @@
       "startTime": 54.04,
       "endTime": 56.4,
       "german": "Haben Sie nichts Besseres zu tun?",
-      "chinese": "你没有更好的事可做吗？"
+      "chinese": "您就没有更正经的事可做吗？",
+      "liaisons": [
+        {
+          "phrase": "Haben Sie",
+          "spoken": "Ha-bm-Sie [ˈhaːbm̩ ziː]",
+          "type": "assimilation",
+          "note": "词尾 -en 鼻音同化为 m̩ 后，快速滑向尊称代词 Sie。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +235,21 @@
       "startTime": 57.28,
       "endTime": 63.12,
       "german": "Wir engagieren uns für Flüchtlinge und Sie interessiert nur der Lärm?",
-      "chinese": "我们致力于难民，而您只对噪音感兴趣？"
+      "chinese": "我们在为难民奔走帮忙，而您只在乎吵不吵？",
+      "liaisons": [
+        {
+          "phrase": "engagieren uns",
+          "spoken": "engagie-re-nuns [ɑ̃ɡaˈʒiːʁən‿ʊns]",
+          "type": "linking",
+          "note": "动词尾音 -n 与代词 uns 跨词连读，减弱停顿使语流更紧凑。"
+        },
+        {
+          "phrase": "und Sie",
+          "spoken": "un-Sie [ʊn ziː]",
+          "type": "elision",
+          "note": "连词 und 词尾 -d 在辅音 s 前常脱落，读作 un Sie 更自然。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +257,7 @@
       "startTime": 64.36,
       "endTime": 67.12,
       "german": "– Überlassen Sie das doch besser den Politikern.",
-      "chinese": "– 最好把它留给政客。"
+      "chinese": "– 这种事您还是交给政客们去操心吧。"
     },
     {
       "id": "c22",
@@ -179,7 +265,7 @@
       "startTime": 67.84,
       "endTime": 71.08,
       "german": "– Ich finde, dass Politiker viel zu wenig tun.",
-      "chinese": "——我认为政客们做得太少了。"
+      "chinese": "– 我觉得政客们做得远远不够。"
     },
     {
       "id": "c23",
@@ -187,7 +273,21 @@
       "startTime": 71.6,
       "endTime": 74.4,
       "german": "Also müssen wir uns eben selbst mehr engagieren.",
-      "chinese": "所以我们自己必须更多地参与进来。"
+      "chinese": "所以我们才更要自己多出份力。",
+      "liaisons": [
+        {
+          "phrase": "müssen",
+          "spoken": "müs-sn [ˈmʏsn̩]",
+          "type": "assimilation",
+          "note": "非重读音节 e 脱落，鼻音 n 成音节收尾，读作 müs-sn。"
+        },
+        {
+          "phrase": "wir uns",
+          "spoken": "wi-runs [viːɐ̯‿ʊns]",
+          "type": "linking",
+          "note": "代词 wir 与 uns 在语流中弱化喉塞音并顺滑连读为 wi-runs。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +295,15 @@
       "startTime": 76.04,
       "endTime": 78.92,
       "german": "– Warum engagieren Sie sich nicht direkt in der Politik?",
-      "chinese": "– 你为什么不直接参与政治？"
+      "chinese": "– 那您为什么不干脆直接从政呢？",
+      "liaisons": [
+        {
+          "phrase": "nicht direkt",
+          "spoken": "nich-direkt [nɪç diˈʁɛkt]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在辅音 d 前常弱化脱落，日常口语读作 nich direkt。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +311,15 @@
       "startTime": 81.0,
       "endTime": 83.32,
       "german": "– Vielleicht mach ich das ja sogar.",
-      "chinese": "– 也许我什至会这么做。"
+      "chinese": "– 说不定我还真会呢。",
+      "liaisons": [
+        {
+          "phrase": "mach ich",
+          "spoken": "ma-chich [max‿ɪç]",
+          "type": "linking",
+          "note": "省略 mache 词尾 -e 后，尾音直接与代词 ich 紧密连读为 ma-chich。"
+        }
+      ]
     }
   ]
 }

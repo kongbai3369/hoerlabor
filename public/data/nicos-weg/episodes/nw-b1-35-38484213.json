@@ -11,7 +11,21 @@
       "startTime": 8.28,
       "endTime": 13.08,
       "german": "– Lisa? Du, es tut uns leid. Wir wollten dich vorhin nicht stören.",
-      "chinese": "——丽莎？你，我们很抱歉。我们不想早些时候打扰您。"
+      "chinese": "– 丽莎？哎，真对不起，我们刚才不是故意打扰你的。",
+      "liaisons": [
+        {
+          "phrase": "tut uns",
+          "spoken": "tu-tuns [ˈtuːt‿ʊns]",
+          "type": "linking",
+          "note": "“tut”尾音[t]与“uns”首元音直接连读成“tu-tuns”，语流连贯不断开。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句中否定词“nicht”在快语速下常吞掉词尾“-t”，轻读为“nich”。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,15 @@
       "startTime": 13.12,
       "endTime": 16.44,
       "german": "– Nein, es ist nur ... mein Arbeitsplan macht mich total verrückt.",
-      "chinese": "– 不，只是...我的工作日程快让我发疯了。"
+      "chinese": "– 没事，只是……我的工作安排快把我逼疯了。",
+      "liaisons": [
+        {
+          "phrase": "es ist",
+          "spoken": "e-sist [ɛs‿ˈɪst]",
+          "type": "linking",
+          "note": "“es”与“ist”之间省去喉塞音直接连读，听感接近“e-sist”。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,21 @@
       "startTime": 16.48,
       "endTime": 18.6,
       "german": "Ich weiß echt nicht, wie ich das alles schaffen soll.",
-      "chinese": "我真的不知道我将如何处理这一切。"
+      "chinese": "我真不知道怎么才能把这些活儿全都做完。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "“nicht”在句中轻读且常脱落词尾“-t”，实际听感接近“nich”。"
+        },
+        {
+          "phrase": "das alles",
+          "spoken": "da-salles [das‿ˈaləs]",
+          "type": "linking",
+          "note": "“das”尾音[s]直接连入“alles”的元音[a]，连读为“da-salles”。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +71,21 @@
       "startTime": 18.64,
       "endTime": 22.56,
       "german": "– Wolltest du nicht ’n paar Sprachkurse absagen? Oder die Privatstunden?",
-      "chinese": "– 你不想取消一些语言课程吗？还是私人课程？"
+      "chinese": "– 你不是打算取消几节语言课吗？或者那些一对一私教课？",
+      "liaisons": [
+        {
+          "phrase": "Wolltest du",
+          "spoken": "woll-tes-te [ˈvɔltəstə]",
+          "type": "contraction",
+          "note": "“Wolltest du”在快语速问句中常融合弱读成“wollteste”，词尾只留轻元音。"
+        },
+        {
+          "phrase": "’n",
+          "spoken": "’n [n̩]",
+          "type": "contraction",
+          "note": "“ein”在“ein paar”中常缩略成单个鼻音“’n”，紧贴前面的“nicht”。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +93,21 @@
       "startTime": 22.72,
       "endTime": 25.72,
       "german": "Ist doch unglaublich stressig, wenn du zu jedem Einzelnen hinmusst.",
-      "chinese": "当你必须去找每个人时，压力会很大。"
+      "chinese": "你得挨个跑去每个人那儿上课，压力实在太大了。",
+      "liaisons": [
+        {
+          "phrase": "Ist doch",
+          "spoken": "is doch [ɪs dɔx]",
+          "type": "elision",
+          "note": "“ist”在辅音“d”前常脱落词尾“-t”，弱读成“is doch”。"
+        },
+        {
+          "phrase": "jedem Einzelnen",
+          "spoken": "je-de-mEin-zel-nen [ˈjeːdm̩‿ˈaɪ̯ntsln̩ən]",
+          "type": "linking",
+          "note": "“jedem”尾音[m]与“Einzelnen”首元音直接连读，听感像“je-de-mEin-zel-nen”。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +115,21 @@
       "startTime": 26.04,
       "endTime": 29.88,
       "german": "– Das ist kein Stress für mich. Außerdem: Mit wem sollen sie denn sonst lernen?",
-      "chinese": "– 这对我来说没有压力。除此之外，他们还应该跟谁学习呢？"
+      "chinese": "– 这对我来说不算什么压力。再说了，不然他们还能跟谁学呢？",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "“Das”与“ist”连读省去喉塞音，听感滑顺地连成“da-sist”。"
+        },
+        {
+          "phrase": "lernen",
+          "spoken": "ler-nn̩ [ˈlɛʁnən]",
+          "type": "assimilation",
+          "note": "词尾“-en”同化为鼻音成音节，“r”元音化，整体顺滑读作“ler-nn̩”。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +137,15 @@
       "startTime": 29.96,
       "endTime": 32.88,
       "german": "– In ’ner Gruppe? Oder zu zweit?",
-      "chinese": "– 在一个团体中？还是情侣关系？"
+      "chinese": "– 分小组上呢？还是两个人一起学？",
+      "liaisons": [
+        {
+          "phrase": "In ’ner",
+          "spoken": "in-ner [ɪn‿nɐ]",
+          "type": "contraction",
+          "note": "“einer”在口语中缩略为“’ner”，与前词“In”的鼻音衔接成一个紧密音群。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +153,21 @@
       "startTime": 33.48,
       "endTime": 37.88,
       "german": "Du könntest dich auch mit ihnen in der Bibliothek treffen … oder ins Café gehen.",
-      "chinese": "你也可以在图书馆遇见他们……或者去咖啡店。"
+      "chinese": "你也可以约他们在图书馆见面……或者去咖啡馆也行。",
+      "liaisons": [
+        {
+          "phrase": "mit ihnen",
+          "spoken": "mi-tih-nen [mɪt‿ˈiːnən]",
+          "type": "linking",
+          "note": "“mit”尾音[t]与“ihnen”长元音[iː]直接连读，“h”不发音，读作“mi-tih-nen”。"
+        },
+        {
+          "phrase": "ins",
+          "spoken": "ins [ɪns]",
+          "type": "contraction",
+          "note": "介词“in”与定冠词“das”的标准口语缩略融合，合成单音节“ins”。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +175,15 @@
       "startTime": 37.92,
       "endTime": 41.12,
       "german": "– Ich weiß, ich muss irgendwas reduzieren. Aber ich …",
-      "chinese": "– 我知道我必须减少一些东西。但我……"
+      "chinese": "– 我知道，我得减少点工作量。可是我……",
+      "liaisons": [
+        {
+          "phrase": "muss irgendwas",
+          "spoken": "mus-sir-gend-was [mʊs‿ˈɪʁɡn̩tvas]",
+          "type": "linking",
+          "note": "“muss”尾音[s]直接滑向“irgendwas”的元音[ɪ]，连读成“mus-sir-gend-was”。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +191,21 @@
       "startTime": 41.24,
       "endTime": 43.08,
       "german": "ich will niemanden im Stich lassen.",
-      "chinese": "我不想让任何人失望。"
+      "chinese": "我不想丢下任何一个人不管。",
+      "liaisons": [
+        {
+          "phrase": "niemanden im",
+          "spoken": "nie-man-de-nim [ˈniːmandn̩‿ɪm]",
+          "type": "linking",
+          "note": "“niemanden”结尾鼻音直接连向“im”，不作停顿，读如“nie-man-de-nim”。"
+        },
+        {
+          "phrase": "lassen",
+          "spoken": "las-sn̩ [ˈlasn̩]",
+          "type": "assimilation",
+          "note": "词尾“-en”在[s]后弱化为鼻音成音节[n̩]，听感轻巧短促。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +213,7 @@
       "startTime": 43.12,
       "endTime": 44.52,
       "german": "– Lisa …",
-      "chinese": "——丽莎……"
+      "chinese": "– 丽莎……"
     },
     {
       "id": "c12",
@@ -99,7 +221,21 @@
       "startTime": 45.2,
       "endTime": 47.24,
       "german": "– Ich weiß, ich weiß. Ich denk drüber nach.",
-      "chinese": "– 我知道，我知道。我正在考虑。"
+      "chinese": "– 我知道，我知道。我会考虑的。",
+      "liaisons": [
+        {
+          "phrase": "Ich denk",
+          "spoken": "ich denk [ɪç dɛŋk]",
+          "type": "elision",
+          "note": "动词“denke”在口语中省去词尾“-e”作“denk”，节奏更干脆。"
+        },
+        {
+          "phrase": "drüber",
+          "spoken": "drü-ber [ˈdʁyːbɐ]",
+          "type": "contraction",
+          "note": "“darüber”在日常口语中常省去中间非重读音节缩略成“drüber”。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +243,27 @@
       "startTime": 47.28,
       "endTime": 48.88,
       "german": "Aber jetzt muss ich erst mal neues Material",
-      "chinese": "但现在我首先需要新材料"
+      "chinese": "不过现在我得先把新资料",
+      "liaisons": [
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "口语中“jetzt”词尾“-t”常脱落，简化为更易发出的“jetz”。"
+        },
+        {
+          "phrase": "muss ich",
+          "spoken": "mus-sich [ˈmʊs‿ɪç]",
+          "type": "linking",
+          "note": "“muss”与“ich”跨词连音读作“mus-sich”，是极常见的主谓倒装连读。"
+        },
+        {
+          "phrase": "erst mal",
+          "spoken": "ers-mal [ˈeːɐ̯s‿maːl]",
+          "type": "elision",
+          "note": "“erst”词尾“-t”在辅音[m]前脱落，直接顺滑连向“mal”，读作“ers-mal”。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +271,15 @@
       "startTime": 48.92,
       "endTime": 51.28,
       "german": "für die nächste Förderstunde zusammensuchen.",
-      "chinese": "聚集在一起参加下一个支持课程。"
+      "chinese": "整理出来，准备下一节辅导课用。",
+      "liaisons": [
+        {
+          "phrase": "zusammensuchen",
+          "spoken": "zu-sam-men-su-chn̩ [tsuˈzamənˌzuːxn̩]",
+          "type": "assimilation",
+          "note": "词尾“-en”在[x]后同化弱读为鼻音成音节[n̩]，收尾不必刻意读出“e”。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +287,15 @@
       "startTime": 51.32,
       "endTime": 52.68,
       "german": "– Was ist das Thema?",
-      "chinese": "– 主题是什么？"
+      "chinese": "– 主题是什么？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist [vas‿ˈɪst]",
+          "type": "linking",
+          "note": "“Was”尾音[s]与“ist”连读，弱化元音前喉塞音，听感类似“wa-sist”。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +303,21 @@
       "startTime": 52.72,
       "endTime": 55.72,
       "german": "– Es geht um Berufe. So, wo sind jetzt meine Notizen?",
-      "chinese": "– 这是关于工作的。那么，我的笔记现在在哪里？"
+      "chinese": "– 主题是“职业”。好了，我的笔记跑哪儿去了？",
+      "liaisons": [
+        {
+          "phrase": "geht um",
+          "spoken": "geh-tum [ˈɡeːt‿ʊm]",
+          "type": "linking",
+          "note": "“geht”尾音[t]直接滑入“um”的元音[ʊ]，连读为“geh-tum”。"
+        },
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "“jetzt”词尾“-t”在快语速中常吞音脱落，听感接近“jetz”。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +325,21 @@
       "startTime": 55.76,
       "endTime": 57.36,
       "german": "Die haben doch eben noch hier gelegen.",
-      "chinese": "他们只是躺在这里。"
+      "chinese": "刚才明明还放在这儿的呀。",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "“haben”在口语中受双唇音[b]同化，常弱读为“ha-bm̩”甚至“ham”。"
+        },
+        {
+          "phrase": "gelegen",
+          "spoken": "ge-le-gn̩ [ɡəˈleːɡn̩]",
+          "type": "assimilation",
+          "note": "词尾“-en”受[ɡ]后同化为鼻音成音节[n̩]，尾音短促轻收。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +347,21 @@
       "startTime": 57.4,
       "endTime": 58.76,
       "german": "Oder hab ich die in der Küche liegen lassen?",
-      "chinese": "或者我把它们留在厨房里了？"
+      "chinese": "还是我忘在厨房里了？",
+      "liaisons": [
+        {
+          "phrase": "hab ich",
+          "spoken": "ha-bich [ˈhaːb‿ɪç]",
+          "type": "linking",
+          "note": "“habe”吞去词尾“-e”作“hab”，再与“ich”连音，读感接近“ha-bich”。"
+        },
+        {
+          "phrase": "liegen lassen",
+          "spoken": "lie-gn̩ las-sn̩ [ˈliːɡn̩ ˈlasn̩]",
+          "type": "assimilation",
+          "note": "两个词尾“-en”分别同化为鼻音成音节[n̩]，双词连缀时节奏轻快连续。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +369,21 @@
       "startTime": 58.8,
       "endTime": 62.04,
       "german": "– Okay. Hör auf zu suchen. Ich hab ’ne Idee!",
-      "chinese": "- 好的。别再找了。我有一个主意！"
+      "chinese": "– 好了，别找了，我有个主意！",
+      "liaisons": [
+        {
+          "phrase": "Hör auf",
+          "spoken": "hö-rauf [ˈhøːɐ̯‿aʊ̯f]",
+          "type": "linking",
+          "note": "“Hör”尾音r元音化为[ɐ]，直接滑入“auf”的双元音，连读为“hö-rauf”。"
+        },
+        {
+          "phrase": "’ne",
+          "spoken": "’ne [nə]",
+          "type": "contraction",
+          "note": "“eine”在口语中缩略成“’ne”，轻读为[nə]，重音留在后面的“Idee”。"
+        }
+      ]
     }
   ]
 }

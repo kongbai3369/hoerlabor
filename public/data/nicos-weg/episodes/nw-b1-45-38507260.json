@@ -11,7 +11,21 @@
       "startTime": 21.2,
       "endTime": 24.76,
       "german": "– Möchtest du ein Plätzchen? Hab ich heute Morgen frisch gebacken.",
-      "chinese": "– 你想要一块饼干吗？我今天早上刚烤的。"
+      "chinese": "– 你想吃块小饼干吗？我今天早上刚烤的。",
+      "liaisons": [
+        {
+          "phrase": "Hab ich",
+          "spoken": "ha-bich [ˈhaːb‿ɪç]",
+          "type": "linking",
+          "note": "词尾 e 脱落，hab 的尾音 b 与 ich 顺滑连读，听起来像一个双音节词。"
+        },
+        {
+          "phrase": "heute Morgen",
+          "spoken": "heu-te Mor-gn̩ [ˈhɔʏtə ˈmɔʁɡn̩]",
+          "type": "assimilation",
+          "note": "Morgen 词尾 -en 常弱化为成音节鼻音 -n̩，紧贴 g 发出，不必刻意读出 e。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,15 @@
       "startTime": 25.2,
       "endTime": 26.56,
       "german": "– Vielen Dank!",
-      "chinese": "- 谢谢你！"
+      "chinese": "– 非常感谢！",
+      "liaisons": [
+        {
+          "phrase": "Vielen Dank",
+          "spoken": "vie-ln̩ Dank [ˈfiːlən ˈdaŋk]",
+          "type": "assimilation",
+          "note": "vielen 词尾 -en 弱读为成音节 n̩，与后面的 Dank 衔接紧凑，重音落在 Dank 上。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,15 @@
       "startTime": 27.88,
       "endTime": 30.08,
       "german": "– Also, ich will auch eins!",
-      "chinese": "– 嗯，我也想要一个！"
+      "chinese": "– 哎，我也想要一块！",
+      "liaisons": [
+        {
+          "phrase": "will auch",
+          "spoken": "wil-lauch [vɪl‿ˈaʊx]",
+          "type": "linking",
+          "note": "will 词尾辅音 l 与 auch 词首元音直接连读，弱化喉塞音，听感连贯流畅。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +65,7 @@
       "startTime": 30.36,
       "endTime": 32.56,
       "german": "– Weil du so lieb Bitte gesagt hast?",
-      "chinese": "——因为你这么甜蜜地说“请”？"
+      "chinese": "– 就因为你这么乖乖说“请”了吗？"
     },
     {
       "id": "c5",
@@ -43,7 +73,7 @@
       "startTime": 36.64,
       "endTime": 38.2,
       "german": "– Hm ...",
-      "chinese": "- 唔..."
+      "chinese": "– 嗯……"
     },
     {
       "id": "c6",
@@ -51,7 +81,21 @@
       "startTime": 39.08,
       "endTime": 40.48,
       "german": "Die sind aber nicht von dir!",
-      "chinese": "但他们不是你的！"
+      "chinese": "但这些可不是你烤的！",
+      "liaisons": [
+        {
+          "phrase": "sind aber",
+          "spoken": "sin-da-ber [zɪnt‿ˈaːbɐ]",
+          "type": "linking",
+          "note": "sind 词尾清化的 d [t] 与 aber 首元音连读，弱化喉塞音，听感接近 sin-ta-ber。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "日常口语中 nicht 词尾的 -t 经常脱落弱读，只保留柔和的清擦音 [ç]。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +103,15 @@
       "startTime": 40.52,
       "endTime": 41.96,
       "german": "– Wieso nicht?",
-      "chinese": "- 为什么不呢？"
+      "chinese": "– 为什么不是？",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末的 nicht 在口语快速提问中词尾 -t 常省略，轻收于 [ç] 音即可。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +119,7 @@
       "startTime": 42.12,
       "endTime": 43.52,
       "german": "– Weil die so wahnsinnig lecker sind.",
-      "chinese": "– 因为它们非常美味。"
+      "chinese": "– 因为它们实在太好吃了。"
     },
     {
       "id": "c9",
@@ -75,7 +127,7 @@
       "startTime": 43.56,
       "endTime": 44.92,
       "german": "– Ja! Lecker!",
-      "chinese": "- 是的！好吃！"
+      "chinese": "– 对！超好吃！"
     },
     {
       "id": "c10",
@@ -83,7 +135,7 @@
       "startTime": 44.96,
       "endTime": 47.64,
       "german": "– Gut. Das war dein letztes.",
-      "chinese": "- 好的。那是你的最后一次。"
+      "chinese": "– 行了，这是你最后一块了。"
     },
     {
       "id": "c11",
@@ -91,7 +143,15 @@
       "startTime": 47.76,
       "endTime": 49.36,
       "german": "Lisa, möchtest du auch ein Plätzchen?",
-      "chinese": "丽莎，你也想要一块饼干吗？"
+      "chinese": "丽莎，你也要吃块小饼干吗？",
+      "liaisons": [
+        {
+          "phrase": "du auch",
+          "spoken": "du‿auch [duː‿ˈaʊx]",
+          "type": "linking",
+          "note": "du 尾元音与 auch 首元音之间喉塞音减弱，两词直接滑音衔接。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +159,7 @@
       "startTime": 49.4,
       "endTime": 50.68,
       "german": "– Danke!",
-      "chinese": "- 谢谢！"
+      "chinese": "– 谢谢！"
     },
     {
       "id": "c13",
@@ -107,7 +167,15 @@
       "startTime": 52.68,
       "endTime": 54.4,
       "german": "– Was machst ’n du da?",
-      "chinese": "- 你在干什么？"
+      "chinese": "– 你在那儿干嘛呢？",
+      "liaisons": [
+        {
+          "phrase": "machst ’n du",
+          "spoken": "machs-tn du [ˈmaxstn̩ duː]",
+          "type": "contraction",
+          "note": "denn 缩略为 ’n 并紧贴 machst，t 与 du 连成一组，是极典型的德语口语缩读。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +183,15 @@
       "startTime": 56.48,
       "endTime": 59.72,
       "german": "– Ich muss morgen das Thema Recycling und Umweltschutz",
-      "chinese": "– 明天我必须谈谈回收和环境保护"
+      "chinese": "– 我明天得把“回收利用与环境保护”这个主题",
+      "liaisons": [
+        {
+          "phrase": "und Umweltschutz",
+          "spoken": "un Umweltschutz [ʊn ˈʊmvɛltʃʊts]",
+          "type": "elision",
+          "note": "连词 und 在口语中常弱读并吞掉词尾 -d，轻读为 un 后迅速接入后面的元音。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +199,21 @@
       "startTime": 59.76,
       "endTime": 62.28,
       "german": "im Unterricht behandeln. Aber ich weiß noch nicht, wie.",
-      "chinese": "课堂上处理。但我还不知道怎么办。"
+      "chinese": "放到课上去讲。但我还不知道该怎么讲。",
+      "liaisons": [
+        {
+          "phrase": "im Unterricht",
+          "spoken": "i-mUnterricht [ɪm‿ˈʊntɐʁɪçt]",
+          "type": "linking",
+          "note": "介词 im 尾音 m 与 Unterricht 词首元音自然连读，避免生硬的喉塞停顿。"
+        },
+        {
+          "phrase": "noch nicht",
+          "spoken": "noch nich [nɔx nɪç]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在口语中常弱化脱落，听感干脆利落，重音落在 noch 或 weiß 上。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +221,15 @@
       "startTime": 62.32,
       "endTime": 64.04,
       "german": "– Und wieso? Wo ist das Problem?",
-      "chinese": "– 为什么？问题出在哪里？"
+      "chinese": "– 为什么呀？难点在哪儿？",
+      "liaisons": [
+        {
+          "phrase": "ist das",
+          "spoken": "is das [ɪs das]",
+          "type": "elision",
+          "note": "快语速中 ist 词尾 -t 常在辅音 d 前脱落弱读成 is，与后面的 das 顺畅衔接。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +237,15 @@
       "startTime": 64.08,
       "endTime": 65.76,
       "german": "– Na, das Thema ist total wichtig.",
-      "chinese": "– 嗯，这个话题真的很重要。"
+      "chinese": "– 嗯，这个主题特别重要。",
+      "liaisons": [
+        {
+          "phrase": "ist total",
+          "spoken": "is total [ɪs toˈtaːl]",
+          "type": "elision",
+          "note": "ist 与 total 相邻时同音 t 合并，听感如同 is total，只需发一次 t 音。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +253,15 @@
       "startTime": 65.8,
       "endTime": 67.48,
       "german": "Aber wenn der Unterricht nicht spannend ist,",
-      "chinese": "但如果课程不令人兴奋"
+      "chinese": "但如果课堂不够生动有趣，",
+      "liaisons": [
+        {
+          "phrase": "nicht spannend",
+          "spoken": "nich spannend [nɪç ˈʃpanənt]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在辅音前常弱读脱落，只留 [ç] 音顺滑接入 spannend。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +269,15 @@
       "startTime": 67.52,
       "endTime": 68.92,
       "german": "dann ist es total langweilig.",
-      "chinese": "那么就完全无聊了。"
+      "chinese": "那就会特别无聊。",
+      "liaisons": [
+        {
+          "phrase": "ist es",
+          "spoken": "is-tes / i-ses [ˈɪst‿əs]",
+          "type": "linking",
+          "note": "ist 尾音 t 与弱读代词 es 跨词连读，es 的 e 极短促，整体类似双音节词。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +285,7 @@
       "startTime": 69.12,
       "endTime": 70.48,
       "german": "– Langweilig?",
-      "chinese": "- 无聊的？"
+      "chinese": "– 无聊？"
     },
     {
       "id": "c21",
@@ -171,7 +293,15 @@
       "startTime": 71.2,
       "endTime": 71.68,
       "german": "Also, pass mal auf:",
-      "chinese": "所以，请注意："
+      "chinese": "来，你听我说：",
+      "liaisons": [
+        {
+          "phrase": "pass mal auf",
+          "spoken": "pass ma-lauf [pas ma‿ˈlaʊf]",
+          "type": "linking",
+          "note": "口语中 mal 与 auf 连读紧密，l 音顺势滑向 auf，整个短语一口气带出。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +309,15 @@
       "startTime": 71.8,
       "endTime": 74.48,
       "german": "Wenn wir unseren Planeten weiterhin so ausbeuten,",
-      "chinese": "如果我们继续这样开发我们的星球"
+      "chinese": "如果我们继续这样掠夺我们的地球，",
+      "liaisons": [
+        {
+          "phrase": "so ausbeuten",
+          "spoken": "so‿ausbeuten [zoː‿ˈaʊsbɔʏtn̩]",
+          "type": "linking",
+          "note": "so 尾元音与 ausbeuten 词首双元音间喉塞音弱化，口型自然过渡即可。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +325,15 @@
       "startTime": 74.52,
       "endTime": 77.32,
       "german": "dann brauchen wir 2030 mindestens zwei Erden.",
-      "chinese": "那么到 2030 年我们至少需要两个地球。"
+      "chinese": "那到 2030 年我们就至少需要两个地球。",
+      "liaisons": [
+        {
+          "phrase": "brauchen wir",
+          "spoken": "brau-chn̩ wir [ˈbʁaʊxn̩ viːɐ̯]",
+          "type": "assimilation",
+          "note": "brauchen 词尾 -en 弱化为成音节 n̩，wir 在非重读时也常轻读为 [vɐ]。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +341,21 @@
       "startTime": 77.36,
       "endTime": 81.36,
       "german": "Und du kannst deinen Schülern auch sagen, dass jeden Tag 130 Tierarten aussterben.",
-      "chinese": "您还可以告诉您的学生每天有 130 种动物灭绝。"
+      "chinese": "而且你还可以告诉你的学生，每天都有 130 种动物灭绝。",
+      "liaisons": [
+        {
+          "phrase": "Und du",
+          "spoken": "un du [ʊn duː]",
+          "type": "assimilation",
+          "note": "und 的尾音 d 与 du 首音 d 合并，只保留鼻音 n 顺滑接出 du。"
+        },
+        {
+          "phrase": "Schülern auch",
+          "spoken": "Schü-ler-nauch [ˈʃyːlɐn‿aʊx]",
+          "type": "linking",
+          "note": "Schülern 尾音 n 与 auch 词首元音跨词连读，不刻意停顿做喉塞音。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +363,7 @@
       "startTime": 81.4,
       "endTime": 82.52,
       "german": "Nur mal so.",
-      "chinese": "就这样。"
+      "chinese": "我就顺便一说。"
     },
     {
       "id": "c26",
@@ -211,7 +371,7 @@
       "startTime": 82.68,
       "endTime": 83.04,
       "german": "– Was?",
-      "chinese": "- 什么？"
+      "chinese": "– 什么？"
     },
     {
       "id": "c27",
@@ -219,7 +379,15 @@
       "startTime": 83.08,
       "endTime": 85.92,
       "german": "– Mhm. Insekten zählen auch dazu.",
-      "chinese": "– 嗯。昆虫也包括在内。"
+      "chinese": "– 嗯哼，昆虫也算在内。",
+      "liaisons": [
+        {
+          "phrase": "zählen auch",
+          "spoken": "zäh-ln̩‿auch [ˈtsɛːlən‿aʊx]",
+          "type": "linking",
+          "note": "zählen 词尾成音节 n 与 auch 首元音连读，过渡自然轻快。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +395,15 @@
       "startTime": 86.16,
       "endTime": 89.56,
       "german": "– Also, je statistischer das Thema, desto langweiliger wird es.",
-      "chinese": "– 所以，这个话题越是统计性的，它就会变得越无聊。"
+      "chinese": "– 可是，这个话题越偏重统计数据，就越显得无聊。",
+      "liaisons": [
+        {
+          "phrase": "wird es",
+          "spoken": "wir-des / wir-ts [ˈvɪʁt‿əs]",
+          "type": "linking",
+          "note": "wird 尾音清化为 [t] 后与弱读的 es 连读，es 常极轻地一带而过。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +411,21 @@
       "startTime": 90.52,
       "endTime": 91.44,
       "german": "– Stimmt überhaupt nicht.",
-      "chinese": "– 根本不是真的。"
+      "chinese": "– 才不是那样呢。",
+      "liaisons": [
+        {
+          "phrase": "Stimmt überhaupt",
+          "spoken": "Stimm-tü-berhaupt [ˈʃtɪmt‿yːbɐˈhaʊpt]",
+          "type": "linking",
+          "note": "stimmt 词尾 t 与 überhaupt 首元音连读，弱化喉塞音，衔接更地道。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 词尾的 -t 在口语中常弱读省略，轻收音即可。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +433,15 @@
       "startTime": 91.48,
       "endTime": 93.12,
       "german": "– Doch, das ist viel zu abstrakt.",
-      "chinese": "– 是的，这太抽象了。"
+      "chinese": "– 就是那样，这太抽象了。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ˈɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 首元音连读，常缩成类似 da-sis 的顺滑听感。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +449,7 @@
       "startTime": 93.16,
       "endTime": 95.48,
       "german": "Meine Schüler sollen ja selber aktiv werden.",
-      "chinese": "我的学生自己应该积极主动。"
+      "chinese": "我得让我的学生自己主动参与进来呀。"
     },
     {
       "id": "c32",
@@ -259,7 +457,15 @@
       "startTime": 95.52,
       "endTime": 97.36,
       "german": "Die sollen ein Umweltbewusstsein entwickeln",
-      "chinese": "他们应该培养环保意识"
+      "chinese": "他们应该培养起环保意识，",
+      "liaisons": [
+        {
+          "phrase": "ein Umweltbewusstsein",
+          "spoken": "ei-nUmweltbewusstsein [aɪn‿ˈʊmvɛltbəvʊstzaɪn]",
+          "type": "linking",
+          "note": "不定冠词 ein 尾音 n 与 Umweltbewusstsein 词首元音连读，中间不加停顿。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +473,15 @@
       "startTime": 97.4,
       "endTime": 100.04,
       "german": "und sich über ihr Konsumverhalten klar werden.",
-      "chinese": "并清楚他们的消费行为。"
+      "chinese": "并且认清自己的消费行为。",
+      "liaisons": [
+        {
+          "phrase": "sich über",
+          "spoken": "si-chü-ber [zɪç‿ˈyːbɐ]",
+          "type": "linking",
+          "note": "sich 尾音 [ç] 与 über 词首元音直接连读，轻快带出后半句。"
+        }
+      ]
     },
     {
       "id": "c34",
@@ -275,7 +489,21 @@
       "startTime": 100.12,
       "endTime": 102.92,
       "german": "– Na ja, es reicht ja eigentlich schon, wenn du mal ’ne Woche kein Plastik kaufst.",
-      "chinese": "– 好吧，其实一周不买塑料就够了。"
+      "chinese": "– 嗯，其实只要你一周不买塑料制品就足够了。",
+      "liaisons": [
+        {
+          "phrase": "reicht ja",
+          "spoken": "reich ja [ˈʁaɪç jaː]",
+          "type": "elision",
+          "note": "reicht 词尾的 t 在辅音 j 前常弱化吞音，听感偏重于 [ç] 顺接 ja。"
+        },
+        {
+          "phrase": "’ne",
+          "spoken": "ne [nə]",
+          "type": "contraction",
+          "note": "eine 的典型口语缩略形式，省略词首 ei-，只轻读为非重读的 ne。"
+        }
+      ]
     },
     {
       "id": "c35",
@@ -283,7 +511,21 @@
       "startTime": 102.96,
       "endTime": 104.8,
       "german": "Das Zeug ist sowas von umweltschädlich.",
-      "chinese": "这些东西对环境来说太糟糕了。"
+      "chinese": "这玩意儿对环境的危害简直太大了。",
+      "liaisons": [
+        {
+          "phrase": "ist sowas",
+          "spoken": "is sowas [ɪs ˈzoːvas]",
+          "type": "elision",
+          "note": "ist 词尾 -t 在 s 前常脱落，与 sowas 连成一片，读作 is sowas。"
+        },
+        {
+          "phrase": "von umweltschädlich",
+          "spoken": "fo-numweltschädlich [fɔn‿ˈʊmvɛltʃɛːtlɪç]",
+          "type": "linking",
+          "note": "介词 von 尾音 n 与后面的元音 u 跨词连读，减少喉塞停顿。"
+        }
+      ]
     },
     {
       "id": "c36",
@@ -291,7 +533,15 @@
       "startTime": 104.84,
       "endTime": 106.2,
       "german": "– Ja, das ist super!",
-      "chinese": "– 是的，那太好了！"
+      "chinese": "– 对，这个主意太棒了！",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "das is [das ɪs]",
+          "type": "elision",
+          "note": "口语快读中 das ist 常省去 ist 的尾音 t，听起来像 da-sis。"
+        }
+      ]
     },
     {
       "id": "c37",
@@ -299,7 +549,21 @@
       "startTime": 106.24,
       "endTime": 109.76,
       "german": "– Ach, das ist super? Das ist ultralangweilig!",
-      "chinese": "– 哦，那太好了？这太无聊了！"
+      "chinese": "– 啊，这很棒吗？这明明无聊透顶！",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ˈɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 首元音紧密连读，带出反问的轻快语气。"
+        },
+        {
+          "phrase": "Das ist ultralangweilig",
+          "spoken": "da-sis-tultralangweilig",
+          "type": "linking",
+          "note": "das、ist 与 ultralangweilig 三词连贯滑读，s-t 直接贴合到首元音 u。"
+        }
+      ]
     },
     {
       "id": "c38",
@@ -307,7 +571,15 @@
       "startTime": 109.8,
       "endTime": 112.52,
       "german": "– Also, wenn die mal eine Woche auf Plastik verzichten würden,",
-      "chinese": "– 所以如果他们放弃塑料一周，"
+      "chinese": "– 不是，要是他们一周都不用塑料制品的话，",
+      "liaisons": [
+        {
+          "phrase": "Woche auf",
+          "spoken": "Wo-che‿auf [ˈvɔxə‿aʊf]",
+          "type": "linking",
+          "note": "Woche 词尾非重读元音与 auf 顺滑过渡，弱化喉塞音使长句更流畅。"
+        }
+      ]
     },
     {
       "id": "c39",
@@ -315,7 +587,21 @@
       "startTime": 112.56,
       "endTime": 114.88,
       "german": "dann würden sie ja merken, was alles aus Plastik ist.",
-      "chinese": "然后他们会注意到一切都是塑料制成的。"
+      "chinese": "那他们就会意识到，生活里有多少东西都是塑料做的。",
+      "liaisons": [
+        {
+          "phrase": "was alles",
+          "spoken": "wa-salles [vas‿ˈaləs]",
+          "type": "linking",
+          "note": "was 尾音 s 与 alles 首元音连读，听感类似一个连贯词。"
+        },
+        {
+          "phrase": "Plastik ist",
+          "spoken": "Plas-ti-kist [ˈplastɪk‿ɪst]",
+          "type": "linking",
+          "note": "Plastik 尾音 k 与 ist 首元音连读，顺势收尾，ist 尾音 t 可轻化。"
+        }
+      ]
     },
     {
       "id": "c40",
@@ -323,7 +609,15 @@
       "startTime": 115.4,
       "endTime": 116.12,
       "german": "Das ist toll!",
-      "chinese": "那太棒了！"
+      "chinese": "这主意真不错！",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "das is [das ɪs]",
+          "type": "elision",
+          "note": "口语短句中 ist 尾音 -t 常弱读脱落，重音主要落在 toll 上。"
+        }
+      ]
     },
     {
       "id": "c41",
@@ -331,7 +625,7 @@
       "startTime": 116.16,
       "endTime": 116.96,
       "german": "– Ja!",
-      "chinese": "- 是的！"
+      "chinese": "– 是吧！"
     },
     {
       "id": "c42",
@@ -339,7 +633,15 @@
       "startTime": 118.12,
       "endTime": 122.32,
       "german": "– Also, hier sitzt ein Mensch mit zwei Gehirnen, ganz klar",
-      "chinese": "– 嗯，当然，这里坐着一个有两个大脑的人"
+      "chinese": "– 看来这儿坐着一位长了两个脑子的人，准没错",
+      "liaisons": [
+        {
+          "phrase": "sitzt ein",
+          "spoken": "sitz-tein [zɪtst‿aɪn]",
+          "type": "linking",
+          "note": "sitzt 词尾的 t 与不定冠词 ein 连读，避免塞擦音后卡顿。"
+        }
+      ]
     },
     {
       "id": "c43",
@@ -347,7 +649,15 @@
       "startTime": 122.88,
       "endTime": 124.64,
       "german": "– und vielen Plätzchen.",
-      "chinese": "– 还有很多饼干。"
+      "chinese": "– 还有一堆小饼干。",
+      "liaisons": [
+        {
+          "phrase": "und vielen",
+          "spoken": "un vie-ln̩ [ʊn ˈfiːlən]",
+          "type": "elision",
+          "note": "und 弱读吞掉词尾 -d，vielen 词尾 -en 缩读为成音节 n̩。"
+        }
+      ]
     },
     {
       "id": "c44",
@@ -355,7 +665,15 @@
       "startTime": 125.6,
       "endTime": 128.04,
       "german": "– Was ist … was ist „Gehirn“?",
-      "chinese": "– 什么是……什么是“大脑”？"
+      "chinese": "– 什么是……什么是“大脑”？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist [vas‿ˈɪst]",
+          "type": "linking",
+          "note": "was 与 ist 紧密连读，日常提问中 ist 的尾音 t 也常轻化。"
+        }
+      ]
     }
   ]
 }

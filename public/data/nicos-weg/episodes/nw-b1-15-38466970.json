@@ -11,7 +11,15 @@
       "startTime": 7.28,
       "endTime": 12.0,
       "german": "– Hallo! Oh, Entschuldigung! Wartest du schon lange?",
-      "chinese": "- 你好！哦，对不起！你是不是已经等了很久了呢？"
+      "chinese": "– 嗨！哎呀，不好意思！你等很久了吗？",
+      "liaisons": [
+        {
+          "phrase": "Wartest du",
+          "spoken": "war-tes-tu / war-tes-te [ˈvaʁtəst‿uː]",
+          "type": "contraction",
+          "note": "一般疑问句中 wartest 与 du 紧缩融合，听起来常像 war-tes-tu 或弱化为 war-tes-te。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 12.04,
       "endTime": 15.68,
       "german": "– Na ja. Wir haben noch Zeit. Warmen Tee?",
-      "chinese": "- 那好吧。我们还有时间。热茶？"
+      "chinese": "– 还好啦，我们还有时间。喝点热茶吗？",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "haben 在日常口语中词尾 -en 发生同化，常念作双唇闭气滑出的 ha-bm̩。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,7 @@
       "startTime": 15.76,
       "endTime": 17.36,
       "german": "– Oh, danke schön.",
-      "chinese": "– 噢，非常感谢。"
+      "chinese": "– 哦，谢谢。"
     },
     {
       "id": "c4",
@@ -35,7 +51,7 @@
       "startTime": 17.4,
       "endTime": 21.36,
       "german": "Ich bin in letzter Zeit ziemlich gestresst, weil einige Kollegen krank sind.",
-      "chinese": "最近我的压力很大，因为一些同事生病了。"
+      "chinese": "我最近压力挺大的，因为好几个同事都生病了。"
     },
     {
       "id": "c5",
@@ -43,7 +59,15 @@
       "startTime": 21.4,
       "endTime": 26.32,
       "german": "– Wirklich nur in letzter Zeit? Wie lange willst du das eigentlich noch machen?",
-      "chinese": "– 真的只是最近吗？你实际上想这样做多久？"
+      "chinese": "– 真的只是最近吗？你到底还打算这样撑多久啊？",
+      "liaisons": [
+        {
+          "phrase": "willst du",
+          "spoken": "wills-tu / wills-te [ˈvɪlst‿uː]",
+          "type": "contraction",
+          "note": "情态动词 willst 后接 du 时高度缩略融合，口语里常听成 wills-te 或 wills-tu。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +75,7 @@
       "startTime": 26.88,
       "endTime": 29.4,
       "german": "Ich finde, du solltest einfach mal weniger arbeiten.",
-      "chinese": "我认为你应该少做点工作。"
+      "chinese": "我觉得，你真该少干点活。"
     },
     {
       "id": "c7",
@@ -59,7 +83,7 @@
       "startTime": 30.04,
       "endTime": 32.24,
       "german": "Du könntest auch mal Nein sagen. Hm?",
-      "chinese": "你也可以说不。嗯？"
+      "chinese": "你也该学会说“不”啊，嗯？"
     },
     {
       "id": "c8",
@@ -75,7 +99,7 @@
       "startTime": 34.92,
       "endTime": 37.88,
       "german": "– Ja, ich bin heute auch gestresst wegen dem Termin.",
-      "chinese": "– 是的，我也对今天的约会感到压力。"
+      "chinese": "– 是啊，我今天也因为这个预约紧张得不行。"
     },
     {
       "id": "c10",
@@ -83,7 +107,15 @@
       "startTime": 38.56,
       "endTime": 41.16,
       "german": "Ich weiß immer noch nicht, ob ich das Kind überhaupt will.",
-      "chinese": "我还是不知道我是否想要这个孩子。"
+      "chinese": "我还是不知道自己到底想不想要这个孩子。",
+      "liaisons": [
+        {
+          "phrase": "ob ich",
+          "spoken": "o-bich [ɔp‿ɪç]",
+          "type": "linking",
+          "note": "引导词 ob 尾音与 ich 跨词连读，取消喉塞音，快读时顺滑带过。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +123,7 @@
       "startTime": 41.4,
       "endTime": 43.36,
       "german": "Sebastian meint, ich muss mich endlich entscheiden.",
-      "chinese": "塞巴斯蒂安说我终于要做出决定了。"
+      "chinese": "塞巴斯蒂安觉得我得赶紧做决定了。"
     },
     {
       "id": "c12",
@@ -99,7 +131,7 @@
       "startTime": 43.4,
       "endTime": 44.88,
       "german": "– Das stimmt.",
-      "chinese": "- 没错。"
+      "chinese": "– 这倒是。"
     },
     {
       "id": "c13",
@@ -107,7 +139,21 @@
       "startTime": 45.68,
       "endTime": 48.88,
       "german": "Aber zum hundertsten Mal, Nina: Du schaffst das!",
-      "chinese": "但尼娜第一百次：你能做到！"
+      "chinese": "不过尼娜，我第一百遍跟你说：你一定没问题的！",
+      "liaisons": [
+        {
+          "phrase": "zum",
+          "spoken": "zum [tsʊm]",
+          "type": "contraction",
+          "note": "介词 zu 与定冠词 dem 融合的标准缩略，日常口语中重读后面的名词或序数词。"
+        },
+        {
+          "phrase": "schaffst das",
+          "spoken": "schaffs das [ʃafs das]",
+          "type": "elision",
+          "note": "schaffst 词尾的 -t 在同部位浊塞音 d 前容易脱落，直接衔接 das。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +161,7 @@
       "startTime": 49.0,
       "endTime": 52.92,
       "german": "Du kannst auch … du kannst auch eine Beratung machen. Vielleicht hilft dir das.",
-      "chinese": "你也可以……你也可以咨询一下。也许这会对你有所帮助。"
+      "chinese": "你也可以……你也可以去做个咨询，说不定能帮到你。"
     },
     {
       "id": "c15",
@@ -123,7 +169,7 @@
       "startTime": 53.8,
       "endTime": 55.04,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好的。"
     },
     {
       "id": "c16",
@@ -131,7 +177,15 @@
       "startTime": 55.28,
       "endTime": 58.4,
       "german": "Aber nur, wenn du einen Yoga-Kurs machst, um etwas gegen deinen Stress zu tun.",
-      "chinese": "但前提是你参加瑜伽课来缓解压力。"
+      "chinese": "但前提是你得去报个瑜伽班，给自己减减压。",
+      "liaisons": [
+        {
+          "phrase": "um etwas",
+          "spoken": "u-metwas [ʊm‿ˈɛtvas]",
+          "type": "linking",
+          "note": "介词 um 与元音开头的 etwas 连读过渡，弱化喉塞音，语流更连贯。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +193,7 @@
       "startTime": 58.76,
       "endTime": 61.4,
       "german": "– Nur, wenn du mitkommst.",
-      "chinese": "– 只要你跟我一起去。"
+      "chinese": "– 除非你陪我一起去。"
     },
     {
       "id": "c18",
@@ -147,7 +201,7 @@
       "startTime": 63.0,
       "endTime": 66.2,
       "german": "– Lisa, du bist auch nur ein Mensch. Vergiss das nicht, ja?",
-      "chinese": "– 丽莎，你只是人类。别忘了这一点，好吗？"
+      "chinese": "– 丽莎，你也是个普通人，别忘了这一点，好吗？"
     },
     {
       "id": "c19",
@@ -155,7 +209,7 @@
       "startTime": 66.56,
       "endTime": 67.68,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 嗯，好。"
     },
     {
       "id": "c20",
@@ -163,7 +217,15 @@
       "startTime": 68.12,
       "endTime": 72.88,
       "german": "– Apropos Mensch: Da ist einer in deinem Bauch, der heute untersucht werden soll.",
-      "chinese": "– 说到人：你的胃里有一个人，今天应该检查一下。"
+      "chinese": "– 说到人：你肚子里可还有个小生命今天要检查呢。",
+      "liaisons": [
+        {
+          "phrase": "ist einer",
+          "spoken": "is-teiner [ɪst‿aɪ̯nɐ]",
+          "type": "linking",
+          "note": "动词 ist 与不定代词 einer 跨词连读，t 音搭上 ei- 音节，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +233,7 @@
       "startTime": 74.64,
       "endTime": 76.04,
       "german": "Oh, das …",
-      "chinese": "哦，那个……"
+      "chinese": "哎呀，那是……"
     },
     {
       "id": "c22",
@@ -179,7 +241,21 @@
       "startTime": 76.08,
       "endTime": 78.92,
       "german": "– Ja, ist okay. Lass uns einfach reingehen und dann schauen wir weiter, ja?",
-      "chinese": "– 是的，没关系。我们进去看看，好吗？"
+      "chinese": "– 好啦，没事的。咱们先进去，到时候再看情况，好吗？",
+      "liaisons": [
+        {
+          "phrase": "ist okay",
+          "spoken": "is okay [ɪs oˈkeː]",
+          "type": "elision",
+          "note": "ist 词尾 -t 常弱读脱落，同时与元音开头的 okay 顺滑连读。"
+        },
+        {
+          "phrase": "Lass uns",
+          "spoken": "las-suns [las‿ʊns]",
+          "type": "linking",
+          "note": "祈使句 Lass 与宾语 uns 连读成一串，跳过喉塞音，口语感十足。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +263,7 @@
       "startTime": 78.96,
       "endTime": 81.24,
       "german": "– Ja. Ich … ich wollte nicht …",
-      "chinese": "- 是的。我……我不想……"
+      "chinese": "– 嗯。我……我其实不是不想……"
     }
   ]
 }

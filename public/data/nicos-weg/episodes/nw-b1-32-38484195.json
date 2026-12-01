@@ -11,7 +11,7 @@
       "startTime": 7.8,
       "endTime": 9.72,
       "german": "– Ja, okay.",
-      "chinese": "– 是的，好的。"
+      "chinese": "– 嗯，好的。"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 11.76,
       "endTime": 13.16,
       "german": "Vielen Dank.",
-      "chinese": "谢谢。"
+      "chinese": "非常感谢。",
+      "liaisons": [
+        {
+          "phrase": "Vielen Dank",
+          "spoken": "vie-ln̩ Dank [ˈfiːln̩ daŋk]",
+          "type": "assimilation",
+          "note": "vielen 词尾 -en 弱化为成音节鼻音 [n̩]，并与 Dank 的首音连缀。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -35,7 +43,7 @@
       "startTime": 17.2,
       "endTime": 18.28,
       "german": "– Und?",
-      "chinese": "- 和？"
+      "chinese": "– 怎么样？"
     },
     {
       "id": "c5",
@@ -43,7 +51,15 @@
       "startTime": 18.92,
       "endTime": 22.8,
       "german": "– Also, es gibt gute Nachrichten und es gibt schlechte Nachrichten.",
-      "chinese": "– 所以，有好消息，也有坏消息。"
+      "chinese": "– 那个，有好消息，也有坏消息。",
+      "liaisons": [
+        {
+          "phrase": "und es",
+          "spoken": "un-des [ʊnt‿əs]",
+          "type": "linking",
+          "note": "und 尾音与弱读代词 es 跨词连读，喉塞音弱化，整体轻读带过。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +67,7 @@
       "startTime": 23.48,
       "endTime": 24.88,
       "german": "Die gute:",
-      "chinese": "好的方面："
+      "chinese": "好消息是："
     },
     {
       "id": "c7",
@@ -59,7 +75,15 @@
       "startTime": 25.24,
       "endTime": 29.84,
       "german": "Wenn eine ärztliche Verordnung vorliegt, dann bezahlt die Versicherung die Reha.",
-      "chinese": "如果有医生处方，保险将支付康复费用。"
+      "chinese": "只要有医生的处方，保险公司就会支付康复治疗的费用。",
+      "liaisons": [
+        {
+          "phrase": "Wenn eine",
+          "spoken": "wen-nei-ne [vɛn‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "wenn 尾音 n 与 eine 首元音跨词连读，喉塞音弱化为 wen-nei-ne。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +91,15 @@
       "startTime": 29.88,
       "endTime": 31.96,
       "german": "– Das ist doch fantastisch.",
-      "chinese": "– 太棒了。"
+      "chinese": "– 那真是太好了。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sis [das‿ɪs]",
+          "type": "elision",
+          "note": "口语中 ist 词尾 t 常脱落，das 与 is 连读成流畅的 da-sis。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +107,21 @@
       "startTime": 32.28,
       "endTime": 35.64,
       "german": "– Ja. Und die schlechte Nachricht ist, dass Sie in dieser Zeit möglicherweise",
-      "chinese": "- 是的。坏消息是在这段时间你可能"
+      "chinese": "– 是的。不过坏消息是，您在这段时间里有可能",
+      "liaisons": [
+        {
+          "phrase": "Und die",
+          "spoken": "un-die [ʊn diː]",
+          "type": "elision",
+          "note": "und 词尾 d 与 die 首音 d 同部位合并脱落，轻读为 un-die。"
+        },
+        {
+          "phrase": "dass Sie",
+          "spoken": "das-sie [das ziː]",
+          "type": "assimilation",
+          "note": "dass 尾音清擦音 [s] 与 Sie 首音浊擦音 [z] 相邻同化，连贯发出。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -91,7 +137,7 @@
       "startTime": 36.84,
       "endTime": 37.6,
       "german": "– Was?",
-      "chinese": "- 什么？"
+      "chinese": "– 什么？"
     },
     {
       "id": "c12",
@@ -99,7 +145,15 @@
       "startTime": 37.64,
       "endTime": 40.04,
       "german": "Aber Papa ist doch krankgeschrieben!",
-      "chinese": "但爸爸请病假了！"
+      "chinese": "可爸爸不是已经开了病假条了吗！",
+      "liaisons": [
+        {
+          "phrase": "ist doch",
+          "spoken": "is-doch [ɪs dɔx]",
+          "type": "elision",
+          "note": "ist 词尾 t 在辅音 d 前常弱化脱落，与语气词 doch 紧凑连读。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +161,21 @@
       "startTime": 40.68,
       "endTime": 44.6,
       "german": "Das Problem ist, dass Sie einen befristeten Arbeitsvertrag haben,",
-      "chinese": "问题是你有固定期限的雇佣合同，"
+      "chinese": "问题在于，您签的是固定期限的劳动合同，",
+      "liaisons": [
+        {
+          "phrase": "dass Sie",
+          "spoken": "das-sie [das ziː]",
+          "type": "assimilation",
+          "note": "dass 尾音 [s] 与 Sie 词首 [z] 相邻顺滑连缀，中间不停顿。"
+        },
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在双唇音 b 后同化为成音节双唇鼻音 [m̩]，常听作 ha-bm。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +183,7 @@
       "startTime": 44.64,
       "endTime": 46.24,
       "german": "der diese Woche ausläuft.",
-      "chinese": "本周到期。"
+      "chinese": "而且这周就要到期了。"
     },
     {
       "id": "c15",
@@ -123,7 +191,15 @@
       "startTime": 46.32,
       "endTime": 47.68,
       "german": "Wenn Sie nicht arbeiten,",
-      "chinese": "如果你不工作，"
+      "chinese": "如果您没法工作，",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在口语中常弱化脱落为 nich，使节奏更自然。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +207,15 @@
       "startTime": 47.72,
       "endTime": 50.84,
       "german": "dann wird Ihr Arbeitgeber den Vertrag bestimmt nicht verlängern.",
-      "chinese": "那么你的雇主肯定不会延长合同。"
+      "chinese": "那您的雇主肯定不会续签这份合同了。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在辅音 f 前常弱化脱落，读作 nich。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +223,21 @@
       "startTime": 50.88,
       "endTime": 53.0,
       "german": "Deshalb muss er Sie auch nicht weiter bezahlen.",
-      "chinese": "这就是为什么他不必再付钱给你了。"
+      "chinese": "因此他也没有义务继续给您发工资。",
+      "liaisons": [
+        {
+          "phrase": "muss er",
+          "spoken": "mus-ser [mʊs‿eːɐ̯]",
+          "type": "linking",
+          "note": "muss 尾音 s 与弱读人称代词 er 跨词连读成 mus-ser。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "口语中 nicht 词尾 t 在半元音 w 前常轻化脱落。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +245,15 @@
       "startTime": 53.04,
       "endTime": 55.88,
       "german": "– Aber Papa hat immer gut gearbeitet. Es gibt keinen Grund …",
-      "chinese": "– 但爸爸总是工作得很好。没有理由..."
+      "chinese": "– 可爸爸一直工作得很卖力啊。没有理由……",
+      "liaisons": [
+        {
+          "phrase": "hat immer",
+          "spoken": "ha-tim-mer [hat‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "hat 尾音 t 与 immer 词首元音连读，喉塞音弱化，读作 ha-tim-mer。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -163,7 +269,15 @@
       "startTime": 56.88,
       "endTime": 58.88,
       "german": "– Nein, das ist ungerecht!",
-      "chinese": "– 不，这不公平！"
+      "chinese": "– 不，这太不公平了！",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 词首元音跨词连读成 da-sist，语速紧凑。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +285,7 @@
       "startTime": 58.92,
       "endTime": 60.56,
       "german": "– Wir können da leider nichts machen.",
-      "chinese": "– 不幸的是我们对此无能为力。"
+      "chinese": "– 很遗憾，对此我们也无能为力。"
     },
     {
       "id": "c22",
@@ -179,7 +293,15 @@
       "startTime": 60.6,
       "endTime": 62.24,
       "german": "– Was ist mit der Unfallversicherung?",
-      "chinese": "– 意外保险怎么样？"
+      "chinese": "– 那意外险呢？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "was 尾音 s 与 ist 词首元音连读，喉塞音弱化为 wa-sist。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +309,7 @@
       "startTime": 62.28,
       "endTime": 64.8,
       "german": "Mein Vater hatte den Herzinfarkt doch während der Arbeit.",
-      "chinese": "我父亲在工作时心脏病发作。"
+      "chinese": "我爸爸是在工作期间突发心肌梗死的呀。"
     },
     {
       "id": "c24",
@@ -195,7 +317,15 @@
       "startTime": 64.84,
       "endTime": 68.6,
       "german": "– Selma, es war aber kein Arbeitsunfall.",
-      "chinese": "– 塞尔玛，但这不是工作中的意外。"
+      "chinese": "– 塞尔玛，但这并不属于工伤事故。",
+      "liaisons": [
+        {
+          "phrase": "war aber",
+          "spoken": "wa-ra-ber [vaːʁ‿ˈaːbɐ]",
+          "type": "linking",
+          "note": "war 尾音 r 在元音前保持轻振或滑音，直接连读为 wa-ra-ber。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +333,7 @@
       "startTime": 68.68,
       "endTime": 71.2,
       "german": "– Und wie sollen wir unsere Miete bezahlen?",
-      "chinese": "– 我们该如何支付房租？"
+      "chinese": "– 那我们的房租该怎么付啊？"
     },
     {
       "id": "c26",
@@ -211,7 +341,15 @@
       "startTime": 72.88,
       "endTime": 74.64,
       "german": "– Das kriegen wir hin.",
-      "chinese": "– 我们可以做到这一点。"
+      "chinese": "– 我们会想出办法的。",
+      "liaisons": [
+        {
+          "phrase": "kriegen wir",
+          "spoken": "krie-gn̩ wir [ˈkʁiːɡn̩ viːɐ̯]",
+          "type": "assimilation",
+          "note": "kriegen 词尾 -en 弱化为成音节鼻音，与后面的 wir 快速连读。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +357,15 @@
       "startTime": 74.68,
       "endTime": 77.08,
       "german": "Wir werden eine Lösung finden.",
-      "chinese": "我们会找到解决方案。"
+      "chinese": "我们一定会找到解决办法的。",
+      "liaisons": [
+        {
+          "phrase": "werden eine",
+          "spoken": "wer-dn̩-ei-ne [ˈveːɐ̯dn̩‿aɪ̯nə]",
+          "type": "linking",
+          "note": "werden 词尾成音节鼻音与 eine 弱化喉塞音后滑接，连贯自然。"
+        }
+      ]
     }
   ]
 }

@@ -11,7 +11,7 @@
       "startTime": 14.96,
       "endTime": 15.92,
       "german": "– Nico …",
-      "chinese": "– 尼科…"
+      "chinese": "– 尼科……"
     },
     {
       "id": "c2",
@@ -19,7 +19,7 @@
       "startTime": 28.88,
       "endTime": 31.52,
       "german": "Ich war die letzten Jahre kein guter Bruder.",
-      "chinese": "这些年来我并不是一个好兄弟。"
+      "chinese": "这几年我不是个好哥哥。"
     },
     {
       "id": "c3",
@@ -27,7 +27,7 @@
       "startTime": 32.6,
       "endTime": 34.6,
       "german": "Ich … ich war nicht für dich da.",
-      "chinese": "我……我不是在你身边。"
+      "chinese": "我……我一直没在你需要的时候陪在你身边。"
     },
     {
       "id": "c4",
@@ -35,7 +35,7 @@
       "startTime": 39.72,
       "endTime": 41.52,
       "german": "Ich hab nur an die Firma gedacht.",
-      "chinese": "我只想着公司。"
+      "chinese": "我满脑子只想着公司。"
     },
     {
       "id": "c5",
@@ -43,7 +43,7 @@
       "startTime": 42.32,
       "endTime": 49.0,
       "german": "Und ... am Anfang lief die auch wirklich gut. Ich … ich hab nicht die ganze Zeit gelogen.",
-      "chinese": "而且……一开始进展得非常顺利。我……我自始至终都没有说谎。"
+      "chinese": "而且……一开始公司确实经营得不错。我……我并不是一直都在撒谎。"
     },
     {
       "id": "c6",
@@ -51,7 +51,7 @@
       "startTime": 50.44,
       "endTime": 51.8,
       "german": "– Vergiss es!",
-      "chinese": "- 忘了它！"
+      "chinese": "– 别提了！"
     },
     {
       "id": "c7",
@@ -59,7 +59,15 @@
       "startTime": 52.92,
       "endTime": 56.28,
       "german": "Ich will nicht mehr zurückschauen. Was passiert ist, ist passiert.",
-      "chinese": "我不想再回头了。发生了什么，发生了。"
+      "chinese": "我不想再回头看了。过去的就让它过去吧。",
+      "liaisons": [
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mehr [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "nicht 词尾的 -t 在双唇鼻音 m 前常弱读脱落，直接念成 nich mehr。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +75,7 @@
       "startTime": 56.84,
       "endTime": 59.6,
       "german": "– Ja … leider.",
-      "chinese": "- 是的，不幸的是。"
+      "chinese": "– 是啊……可惜了。"
     },
     {
       "id": "c9",
@@ -75,7 +83,15 @@
       "startTime": 60.56,
       "endTime": 63.32,
       "german": "– Jetzt sind wir beide hier und fangen neu an.",
-      "chinese": "– 现在我们都在这里并重新开始。"
+      "chinese": "– 现在我们俩都在这儿，一起重新开始吧。",
+      "liaisons": [
+        {
+          "phrase": "und fangen",
+          "spoken": "un fangen [ʊn ˈfaŋən]",
+          "type": "elision",
+          "note": "连词 und 在清擦音 f 前常吞掉末尾 -d，弱读为轻短的 un 后接 fangen。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +99,15 @@
       "startTime": 65.08,
       "endTime": 67.76,
       "german": "– Mach nur nicht den gleichen Fehler wie ich.",
-      "chinese": "– 只是不要犯和我一样的错误。"
+      "chinese": "– 你可千万别犯和我一样的错。",
+      "liaisons": [
+        {
+          "phrase": "nicht den",
+          "spoken": "nich den [nɪç deːn]",
+          "type": "elision",
+          "note": "nicht 在辅音开头的定冠词 den 前常省去尾音 -t，让否定短语听起来更顺滑。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +115,7 @@
       "startTime": 69.08,
       "endTime": 71.28,
       "german": "– Mach dir keine Sorgen.",
-      "chinese": "- 不用担心。"
+      "chinese": "– 别担心。"
     },
     {
       "id": "c12",
@@ -99,7 +123,7 @@
       "startTime": 72.68,
       "endTime": 74.64,
       "german": "Ich helfe meinem Bruder.",
-      "chinese": "我正在帮助我的兄弟。"
+      "chinese": "我会帮我哥哥的。"
     },
     {
       "id": "c13",
@@ -115,7 +139,15 @@
       "startTime": 78.84,
       "endTime": 82.2,
       "german": "Wir passen auf uns auf und unterstützen einander.",
-      "chinese": "我们照顾好自己并互相支持。"
+      "chinese": "我们会互相照应，彼此扶持。",
+      "liaisons": [
+        {
+          "phrase": "auf uns auf",
+          "spoken": "au-funs-auf [aʊ̯f‿ʊns‿aʊ̯f]",
+          "type": "linking",
+          "note": "介词与反身代词及可分前缀连续出现，喉塞音弱化后形成一气呵成的连读串。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +155,21 @@
       "startTime": 83.0,
       "endTime": 87.8,
       "german": "– Ja. Und wir geben nicht auf, versprochen?",
-      "chinese": "- 是的。我们不会放弃，保证吗？"
+      "chinese": "– 对，而且我们绝不放弃，一言为定？",
+      "liaisons": [
+        {
+          "phrase": "geben",
+          "spoken": "ge-bm̩ [ˈɡeːbm̩]",
+          "type": "assimilation",
+          "note": "geben 词尾 -en 受前面双唇音 b 同化，口语中常连带读成鼻音成音节 ge-bm̩。"
+        },
+        {
+          "phrase": "nicht auf",
+          "spoken": "nich-tauf [nɪçt‿aʊ̯f]",
+          "type": "linking",
+          "note": "nicht 尾音与元音开头的 auf 连读过渡，有时也会先轻化或省略喉塞音再衔接。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +177,7 @@
       "startTime": 88.92,
       "endTime": 90.44,
       "german": "Versprich mir das!",
-      "chinese": "答应我吧！"
+      "chinese": "快答应我！"
     },
     {
       "id": "c17",
@@ -139,7 +185,7 @@
       "startTime": 92.84,
       "endTime": 95.24,
       "german": "– Versprochen.",
-      "chinese": "- 答应了。"
+      "chinese": "– 一言为定。"
     }
   ]
 }

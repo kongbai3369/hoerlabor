@@ -11,7 +11,7 @@
       "startTime": 6.8,
       "endTime": 9.68,
       "german": "– Und ich könnte nach der Ausbildung wirklich bei dir arbeiten?",
-      "chinese": "– 培训结束后我真的可以为您工作吗？"
+      "chinese": "– 那我完成职业培训后，真的能在你这儿工作吗？"
     },
     {
       "id": "c2",
@@ -19,7 +19,21 @@
       "startTime": 9.76,
       "endTime": 15.52,
       "german": "– Ja. Das ist mein Angebot. Du müsstest es nur wollen und du müsstest dafür arbeiten.",
-      "chinese": "- 是的。这是我的报价。你只需要想要它并且你必须为之努力。"
+      "chinese": "– 对，这就是我给你的条件。你只要真心想做，并且肯为此努力就行。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "“das”尾音[s]与“ist”首元音直接连读，省去喉塞音，听感接近“da-sist”。"
+        },
+        {
+          "phrase": "und du",
+          "spoken": "un-du [ʊn‿duː]",
+          "type": "assimilation",
+          "note": "“und”词尾“-d”与“du”词首“d-”同化合并，不作两次爆破，连读成“un-du”。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +41,21 @@
       "startTime": 15.56,
       "endTime": 18.12,
       "german": "– Okay, ich will es! Also, wie geht's jetzt weiter?",
-      "chinese": "– 好吧，我想要它！那么接下来呢？"
+      "chinese": "– 好，我愿意！那接下来该怎么办？",
+      "liaisons": [
+        {
+          "phrase": "will es",
+          "spoken": "wil-les [ˈvɪl‿əs]",
+          "type": "linking",
+          "note": "“will”尾音[l]与弱读“es”连读，形成清晰的“wil-les”音节边界。"
+        },
+        {
+          "phrase": "geht's",
+          "spoken": "geht's [ɡeːts]",
+          "type": "contraction",
+          "note": "“geht es”口语常缩略成单音节“geht's”，结尾读作清塞擦音[ts]。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +63,15 @@
       "startTime": 18.16,
       "endTime": 21.64,
       "german": "– Zuerst müsstest du deine spanischen Zeugnisse übersetzen lassen.",
-      "chinese": "– 首先，您必须翻译您的西班牙语证书。"
+      "chinese": "– 首先你得把你的西班牙成绩单拿去翻译。",
+      "liaisons": [
+        {
+          "phrase": "lassen",
+          "spoken": "las-sn̩ [ˈlasn̩]",
+          "type": "assimilation",
+          "note": "词尾“-en”受[s]后弱读成鼻音成音节[n̩]，听感短促，不必把“e”读得饱满。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +79,15 @@
       "startTime": 21.72,
       "endTime": 24.64,
       "german": "Sobald du einen Platz an der Berufsschule hast,",
-      "chinese": "一旦你进入职业学校，"
+      "chinese": "只要你在职业学校拿到了入学名额，",
+      "liaisons": [
+        {
+          "phrase": "Platz an",
+          "spoken": "plat-zan [ˈplats‿an]",
+          "type": "linking",
+          "note": "“Platz”结尾塞擦音[ts]直接滑入“an”的元音[a]，连读为“plat-zan”。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +95,21 @@
       "startTime": 24.68,
       "endTime": 26.48,
       "german": "kannst du mit der Ausbildung beginnen.",
-      "chinese": "你可以开始训练了。"
+      "chinese": "就可以开始职业培训了。",
+      "liaisons": [
+        {
+          "phrase": "kannst du",
+          "spoken": "kanns-te [ˈkanstə]",
+          "type": "contraction",
+          "note": "“kannst du”在日常口语中常弱化融合成“kannste”，[d]轻化脱落。"
+        },
+        {
+          "phrase": "beginnen",
+          "spoken": "be-gin-nn̩ [bəˈɡɪnən]",
+          "type": "assimilation",
+          "note": "词尾“-en”弱读为鼻音成音节[n̩]，与前面的[n]顺滑延长收尾。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +117,7 @@
       "startTime": 26.52,
       "endTime": 28.52,
       "german": "– Und ich kann die Ausbildung wirklich bei dir machen?",
-      "chinese": "– 我真的可以和你一起训练吗？"
+      "chinese": "– 而且我真的可以在你这儿接受职业培训吗？"
     },
     {
       "id": "c8",
@@ -67,7 +125,21 @@
       "startTime": 28.6,
       "endTime": 33.76,
       "german": "– Ja. Mein Fahrradladen ist ein Meisterbetrieb. Ich darf auch ausbilden.",
-      "chinese": "- 是的。我的自行车店是一家大师店。我也可以训练。"
+      "chinese": "– 对，我的自行车店是持有技师资质的正规门店，我也有资格带学徒。",
+      "liaisons": [
+        {
+          "phrase": "ist ein",
+          "spoken": "is-tein [ˈɪst‿aɪ̯n]",
+          "type": "linking",
+          "note": "“ist”与不定冠词“ein”直接连音，喉塞音减弱，连读为“is-tein”。"
+        },
+        {
+          "phrase": "ausbilden",
+          "spoken": "aus-bil-dn̩ [ˈaʊ̯sˌbɪldn̩]",
+          "type": "assimilation",
+          "note": "“-den”在快语速中同化弱读成[dn̩]，省去中间元音“e”，收音紧凑。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +147,7 @@
       "startTime": 34.24,
       "endTime": 36.72,
       "german": "– Und ich wäre nach drei Jahren mit der Ausbildung fertig?",
-      "chinese": "– 三年后我的训练就结束了？"
+      "chinese": "– 那我三年后就能完成培训了吗？"
     },
     {
       "id": "c10",
@@ -83,7 +155,15 @@
       "startTime": 36.76,
       "endTime": 40.84,
       "german": "– Genau. Und ich hätte einen top Mitarbeiter!",
-      "chinese": "- 确切地。我会拥有一名顶级员工！"
+      "chinese": "– 没错。而且我还能收获一名顶尖员工！",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "un-tich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "“und”尾音清化为[t]并与后词“ich”连读，听感类似“un-tich”。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +171,21 @@
       "startTime": 41.0,
       "endTime": 44.64,
       "german": "– Gut. Muss ich bei der Übersetzung der Zeugnisse irgendwas beachten?",
-      "chinese": "- 好的。翻译证书时需要考虑什么吗？"
+      "chinese": "– 好。那翻译成绩证明的时候，我有什么需要注意的吗？",
+      "liaisons": [
+        {
+          "phrase": "Muss ich",
+          "spoken": "mus-sich [ˈmʊs‿ɪç]",
+          "type": "linking",
+          "note": "“Muss”尾音[s]与代词“ich”连读，听感接近“mus-sich”，是高频倒装连读。"
+        },
+        {
+          "phrase": "beachten",
+          "spoken": "be-ach-tn̩ [bəˈʔaxtn̩]",
+          "type": "assimilation",
+          "note": "“-ten”同化为清塞音[t]加鼻音成音节[n̩]，避免重读词尾“en”。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +193,7 @@
       "startTime": 44.72,
       "endTime": 46.08,
       "german": "Ich meine:",
-      "chinese": "我是说："
+      "chinese": "我的意思是："
     },
     {
       "id": "c13",
@@ -107,7 +201,15 @@
       "startTime": 47.32,
       "endTime": 51.16,
       "german": "Sind die deutschen Schulabschlüsse anders als die in Spanien?",
-      "chinese": "德国学校的毕业证书与西班牙的毕业证书不同吗？"
+      "chinese": "德国的中学毕业文凭和西班牙的不一样吗？",
+      "liaisons": [
+        {
+          "phrase": "anders als",
+          "spoken": "an-der-sals [ˈandɐs‿als]",
+          "type": "linking",
+          "note": "“anders”尾音[s]与“als”首元音连读，跳过喉塞音读作“an-der-sals”。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +217,7 @@
       "startTime": 51.28,
       "endTime": 53.2,
       "german": "– Etwas anders schon.",
-      "chinese": "– 一些不同的东西。"
+      "chinese": "– 确实有点不一样。"
     },
     {
       "id": "c15",
@@ -123,7 +225,15 @@
       "startTime": 53.24,
       "endTime": 57.48,
       "german": "Es gibt den Hauptschulabschluss, den Realschulabschluss und das Abitur.",
-      "chinese": "有中学毕业证书、中学毕业证书和高中毕业证书。"
+      "chinese": "这里有普通中学毕业证书、实科中学毕业证书和高级中学毕业证书。",
+      "liaisons": [
+        {
+          "phrase": "und das",
+          "spoken": "un das [ʊn das]",
+          "type": "elision",
+          "note": "“und”在辅音“d”前词尾“-d”常脱落或与后词合并，轻读为“un das”。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +241,21 @@
       "startTime": 57.52,
       "endTime": 59.48,
       "german": "Das kannst du auf dem Gymnasium machen.",
-      "chinese": "你在高中就可以做到这一点。"
+      "chinese": "高级中学毕业证书可以在文理中学考取。",
+      "liaisons": [
+        {
+          "phrase": "kannst du",
+          "spoken": "kanns-te [ˈkanstə]",
+          "type": "contraction",
+          "note": "“kannst du”口语中高频融合弱读为“kannste”，语速快时尤为明显。"
+        },
+        {
+          "phrase": "auf dem",
+          "spoken": "auf-m̩ [ˈaʊ̯fm̩]",
+          "type": "assimilation",
+          "note": "“auf dem”在自然口语中常同化缩并，听感接近“auf-m̩”，介词与冠词连成一体。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +263,7 @@
       "startTime": 59.56,
       "endTime": 62.6,
       "german": "– Aber ich könnte mit meinem spanischen Abschluss hier studieren?",
-      "chinese": "– 但我可以凭借我的西班牙语学位在这里学习吗？"
+      "chinese": "– 不过我凭西班牙的毕业证书也能在这里上大学吗？"
     },
     {
       "id": "c18",
@@ -147,7 +271,15 @@
       "startTime": 62.68,
       "endTime": 64.12,
       "german": "– Das ist kein Problem.",
-      "chinese": "- 那没问题。"
+      "chinese": "– 那没问题。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "“das”尾音[s]直接连向“ist”，省去元音前喉塞音，常听作“da-sist”。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +287,15 @@
       "startTime": 65.16,
       "endTime": 66.92,
       "german": "Aber frag lieber noch mal nach.",
-      "chinese": "不过你最好再问一遍。"
+      "chinese": "不过你最好再去确认问一下。",
+      "liaisons": [
+        {
+          "phrase": "noch mal",
+          "spoken": "noch-mal [ˈnɔx‿maːl]",
+          "type": "assimilation",
+          "note": "“noch”与轻读的“mal”连缀成紧凑短语，中间不停顿，重音落在“noch”。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +303,7 @@
       "startTime": 66.96,
       "endTime": 71.68,
       "german": "– Okay. Ich erkundige mich, ob das mit meinem spanischen Abschluss funktioniert.",
-      "chinese": "- 好的。我想知道这是否适合我的西班牙语学位。"
+      "chinese": "– 好的，我去打听一下凭我的西班牙毕业证书行不行。"
     },
     {
       "id": "c21",
@@ -171,7 +311,21 @@
       "startTime": 72.08,
       "endTime": 77.88,
       "german": "Hier steht noch, dass ich einen Nachweis über meine Deutschkenntnisse brauche.",
-      "chinese": "这里还说我需要证明我的德语能力。"
+      "chinese": "这里还写着，我需要一份德语水平的证明。",
+      "liaisons": [
+        {
+          "phrase": "dass ich",
+          "spoken": "das-sich [das‿ɪç]",
+          "type": "linking",
+          "note": "“dass”尾音[s]与“ich”连读成“das-sich”，从句引导词后衔接极为紧凑。"
+        },
+        {
+          "phrase": "Nachweis über",
+          "spoken": "Nach-wei-sü-ber [ˈnaːxvaɪ̯s‿yːbɐ]",
+          "type": "linking",
+          "note": "“Nachweis”尾音[s]与介词“über”首元音直接连读，形成“Nach-wei-sü-ber”。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +333,15 @@
       "startTime": 77.92,
       "endTime": 80.24,
       "german": "– Du müsstest die B1-Prüfung machen.",
-      "chinese": "– 您必须参加 B1 考试。"
+      "chinese": "– 你得去参加 B1 考试。",
+      "liaisons": [
+        {
+          "phrase": "machen",
+          "spoken": "ma-chn̩ [ˈmaxn̩]",
+          "type": "assimilation",
+          "note": "词尾“-en”在[x]后弱化为鼻音成音节[n̩]，听起来像“ma-chn̩”。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +349,27 @@
       "startTime": 82.08,
       "endTime": 84.48,
       "german": "– Dann muss ich auf jeden Fall noch ’ne Menge lernen …",
-      "chinese": "——那我肯定还有很多东西要学……"
+      "chinese": "– 那我肯定还得学一大堆东西呢……",
+      "liaisons": [
+        {
+          "phrase": "muss ich",
+          "spoken": "mus-sich [ˈmʊs‿ɪç]",
+          "type": "linking",
+          "note": "“muss”与“ich”跨词连读成“mus-sich”，重音在前而“ich”轻带而过。"
+        },
+        {
+          "phrase": "auf jeden Fall",
+          "spoken": "au-fje-dn̩ Fall [aʊ̯f ˈjeːdn̩ fal]",
+          "type": "assimilation",
+          "note": "日常固定搭配高速连缀，“jeden”弱读为[jeːdn̩]，整体一口气滑过。"
+        },
+        {
+          "phrase": "’ne",
+          "spoken": "’ne [nə]",
+          "type": "contraction",
+          "note": "不定冠词“eine”在口语中缩略为“’ne”，只保留鼻音和弱读央元音[nə]。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +377,15 @@
       "startTime": 84.68,
       "endTime": 86.4,
       "german": "– Glaubst du, du kannst das schaffen?",
-      "chinese": "——你认为你能做到吗？"
+      "chinese": "– 你觉得自己能做到吗？",
+      "liaisons": [
+        {
+          "phrase": "Glaubst du",
+          "spoken": "glaubs-te [ˈɡlaʊ̯pstə]",
+          "type": "contraction",
+          "note": "“Glaubst du”在口语提问中常融合为“glaubste”，省去“du”的强爆破。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +393,15 @@
       "startTime": 86.44,
       "endTime": 87.76,
       "german": "– Auf jeden Fall!",
-      "chinese": "- 无论如何！"
+      "chinese": "– 绝对没问题！",
+      "liaisons": [
+        {
+          "phrase": "Auf jeden Fall",
+          "spoken": "au-fje-dn̩ Fall [aʊ̯f ˈjeːdn̩ fal]",
+          "type": "assimilation",
+          "note": "“auf”尾音连向“jeden”，“jeden”弱读成成音节鼻音[dn̩]，三词如同一词。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +409,15 @@
       "startTime": 87.84,
       "endTime": 89.56,
       "german": "– Ich bin stolz auf dich!",
-      "chinese": "- 我为你感到骄傲！"
+      "chinese": "– 我为你感到骄傲！",
+      "liaisons": [
+        {
+          "phrase": "stolz auf",
+          "spoken": "stol-zauf [ˈʃtɔlts‿aʊ̯f]",
+          "type": "linking",
+          "note": "“stolz”结尾[ts]与介词“auf”元音连读，中间无喉塞顿挫，读作“stol-zauf”。"
+        }
+      ]
     }
   ]
 }

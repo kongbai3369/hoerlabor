@@ -11,7 +11,21 @@
       "startTime": 11.84,
       "endTime": 14.36,
       "german": "– Steckt ihr in einer Beziehungskrise?",
-      "chinese": "– 你正处于人际关系危机中吗？"
+      "chinese": "– 你们俩陷入感情危机了吗？",
+      "liaisons": [
+        {
+          "phrase": "Steckt ihr",
+          "spoken": "steck-tihr [ʃtɛkt‿iːɐ̯]",
+          "type": "linking",
+          "note": "动词词尾 t 与人称代词 ihr 首元音连读。"
+        },
+        {
+          "phrase": "in einer",
+          "spoken": "i-neiner [ɪn‿aɪ̯nɐ]",
+          "type": "linking",
+          "note": "介词尾鼻音 n 与不定冠词首双元音连读。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,7 @@
       "startTime": 15.16,
       "endTime": 16.2,
       "german": "– Eine was?",
-      "chinese": "– 什么？"
+      "chinese": "– 陷入什么？"
     },
     {
       "id": "c3",
@@ -27,7 +41,7 @@
       "startTime": 16.4,
       "endTime": 18.4,
       "german": "– Was Nina meint, ist:",
-      "chinese": "——妮娜的意思是："
+      "chinese": "– 妮娜的意思是："
     },
     {
       "id": "c4",
@@ -35,7 +49,21 @@
       "startTime": 19.08,
       "endTime": 21.04,
       "german": "Habt ihr euch gestritten?",
-      "chinese": "你们有争论吗？"
+      "chinese": "你们吵架了吗？",
+      "liaisons": [
+        {
+          "phrase": "Habt ihr",
+          "spoken": "hab-tihr [haːpt‿iːɐ̯]",
+          "type": "linking",
+          "note": "词尾 t 与代词 ihr 首元音跨词连读。"
+        },
+        {
+          "phrase": "ihr euch",
+          "spoken": "ih-reuch [iːɐ̯‿ɔɪ̯ç]",
+          "type": "linking",
+          "note": "前词弱化的 r 音与后词首双元音顺滑连接。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +71,7 @@
       "startTime": 21.56,
       "endTime": 23.08,
       "german": "– Nein.",
-      "chinese": "- 不。"
+      "chinese": "– 没有。"
     },
     {
       "id": "c6",
@@ -51,7 +79,7 @@
       "startTime": 23.36,
       "endTime": 25.0,
       "german": "– Selma antwortet nicht.",
-      "chinese": "– 塞尔玛没有回答。"
+      "chinese": "– 塞尔玛不回我消息。"
     },
     {
       "id": "c7",
@@ -59,7 +87,7 @@
       "startTime": 25.04,
       "endTime": 26.24,
       "german": "Na und?",
-      "chinese": "所以呢？"
+      "chinese": "那又怎样？"
     },
     {
       "id": "c8",
@@ -67,7 +95,15 @@
       "startTime": 26.28,
       "endTime": 28.88,
       "german": "Vielleicht hat sie einfach keine Zeit, mit dir zu schreiben.",
-      "chinese": "也许她只是没有时间给你写信。"
+      "chinese": "也许她只是没空给你发消息。",
+      "liaisons": [
+        {
+          "phrase": "sie einfach",
+          "spoken": "sie‿einfach [ziː‿ˈaɪ̯nfax]",
+          "type": "linking",
+          "note": "代词 sie 与后词首双元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +111,15 @@
       "startTime": 30.4,
       "endTime": 32.36,
       "german": "Und sie arbeitet doch jetzt auch, oder?",
-      "chinese": "她现在也工作了，对吧？"
+      "chinese": "而且她现在也开始上班了，不是吗？",
+      "liaisons": [
+        {
+          "phrase": "jetzt auch",
+          "spoken": "jetz-tauch [jɛt͡st‿aʊ̯x]",
+          "type": "linking",
+          "note": "词尾 t 与 auch 首元音跨词连读。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +127,15 @@
       "startTime": 32.4,
       "endTime": 34.32,
       "german": "– Aber sie geht seit gestern nicht ans Telefon,",
-      "chinese": "– 但她从昨天起就没有接电话，"
+      "chinese": "– 可她从昨天起就一直不接电话，",
+      "liaisons": [
+        {
+          "phrase": "nicht ans",
+          "spoken": "nich-tans [nɪçt‿ans]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与缩合介词 ans 首元音直接拼读。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +143,21 @@
       "startTime": 34.44,
       "endTime": 36.52,
       "german": "obwohl ich dreimal angerufen habe.",
-      "chinese": "尽管我打了三遍电话。"
+      "chinese": "尽管我打了三遍。",
+      "liaisons": [
+        {
+          "phrase": "obwohl ich",
+          "spoken": "obwoh-lich [ɔpˈvoːl‿ɪç]",
+          "type": "linking",
+          "note": "词尾辅音 l 与人称代词 ich 首元音顺滑连读。"
+        },
+        {
+          "phrase": "dreimal angerufen",
+          "spoken": "dreima-langerufen [ˈdʁaɪ̯maːl‿ˈanɡəʁuːfn̩]",
+          "type": "linking",
+          "note": "词尾 l 与后词首元音 a 跨词连读。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +165,15 @@
       "startTime": 36.6,
       "endTime": 38.0,
       "german": "– Ja, das kann tausend Gründe haben.",
-      "chinese": "– 是的，可能有一千个原因。"
+      "chinese": "– 哎，这可能有无数个原因。",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "口语中词尾 -en 受前面双唇音 b 影响同化为成音节 m。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +181,15 @@
       "startTime": 38.04,
       "endTime": 40.56,
       "german": "Wahrscheinlich hat sie einfach keine Zeit.",
-      "chinese": "她可能只是没有时间。"
+      "chinese": "她多半只是没时间而已。",
+      "liaisons": [
+        {
+          "phrase": "sie einfach",
+          "spoken": "sie‿einfach [ziː‿ˈaɪ̯nfax]",
+          "type": "linking",
+          "note": "前词长元音与后词首双元音自然衔接，不停顿。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +197,7 @@
       "startTime": 41.56,
       "endTime": 43.24,
       "german": "– Ich denke ja:",
-      "chinese": "- 我认为是这样："
+      "chinese": "– 我倒觉得："
     },
     {
       "id": "c15",
@@ -123,7 +205,7 @@
       "startTime": 44.0,
       "endTime": 45.72,
       "german": "Sie will dich testen.",
-      "chinese": "她想考验你。"
+      "chinese": "她是在考验你。"
     },
     {
       "id": "c16",
@@ -131,7 +213,7 @@
       "startTime": 46.76,
       "endTime": 48.48,
       "german": "Sie will nicht, dass du aufgibst!",
-      "chinese": "她不想让你放弃！"
+      "chinese": "她不想让你轻易放弃！"
     },
     {
       "id": "c17",
@@ -139,7 +221,21 @@
       "startTime": 48.52,
       "endTime": 49.6,
       "german": "– So ein Unsinn!",
-      "chinese": "——真是胡说八道！"
+      "chinese": "– 净瞎扯！",
+      "liaisons": [
+        {
+          "phrase": "So ein",
+          "spoken": "so‿ein [zoː‿aɪ̯n]",
+          "type": "linking",
+          "note": "两词元音相邻，口语中弱化喉塞音直接连缀。"
+        },
+        {
+          "phrase": "ein Unsinn",
+          "spoken": "ei-nUnsinn [aɪ̯n‿ˈʊnzɪn]",
+          "type": "linking",
+          "note": "鼻音 n 与后词首元音 u 跨词连读。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +243,27 @@
       "startTime": 49.64,
       "endTime": 51.56,
       "german": "– Das ist überhaupt gar kein Unsinn.",
-      "chinese": "——这根本不是废话。"
+      "chinese": "– 这才不是胡说八道呢。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "高频主系词组连读为 da-sist，ist 常偏弱。"
+        },
+        {
+          "phrase": "ist überhaupt",
+          "spoken": "is-tüberhaupt [ɪst‿yːbɐˈhaʊ̯pt]",
+          "type": "linking",
+          "note": "ist 尾音 t 与后词首元音 ü 连读。"
+        },
+        {
+          "phrase": "kein Unsinn",
+          "spoken": "kei-nUnsinn [kaɪ̯n‿ˈʊnzɪn]",
+          "type": "linking",
+          "note": "词尾鼻音 n 与 Unsinn 首元音直接拼读。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +271,15 @@
       "startTime": 51.76,
       "endTime": 53.56,
       "german": "– Selma hat deinen Anruf bestimmt gesehen.",
-      "chinese": "– 塞尔玛肯定看到了你的电话。"
+      "chinese": "– 塞尔玛肯定看到你的来电了。",
+      "liaisons": [
+        {
+          "phrase": "deinen Anruf",
+          "spoken": "dei-ne-nAnruf [ˈdaɪ̯nən‿ˈanʁuːf]",
+          "type": "linking",
+          "note": "词尾鼻音 n 与后词首元音 A 跨词连读。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +287,21 @@
       "startTime": 53.68,
       "endTime": 55.68,
       "german": "Jetzt warte mal ab, sonst nervst du sie nur.",
-      "chinese": "现在等一下，否则你只会惹恼她。"
+      "chinese": "你先等等看，不然只会惹她烦。",
+      "liaisons": [
+        {
+          "phrase": "mal ab",
+          "spoken": "ma-lab [maːl‿ap]",
+          "type": "linking",
+          "note": "词尾 l 与分离前缀 ab 首元音直接拼读。"
+        },
+        {
+          "phrase": "nervst du",
+          "spoken": "nervs-tu / nervs-te [ˈnɛʁfstʊ]",
+          "type": "contraction",
+          "note": "动词词尾与 du 在口语中缩略融合为 nervs-te。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +309,21 @@
       "startTime": 55.72,
       "endTime": 58.92,
       "german": "– Obwohl sie deinen Anruf gesehen hat, geht sie nicht ran.",
-      "chinese": "– 尽管她看到了你的电话，但她没有接听。"
+      "chinese": "– 明明看到了你的来电却不接。",
+      "liaisons": [
+        {
+          "phrase": "deinen Anruf",
+          "spoken": "dei-ne-nAnruf [ˈdaɪ̯nən‿ˈanʁuːf]",
+          "type": "linking",
+          "note": "词尾鼻音 n 与 Anruf 首元音顺滑连读。"
+        },
+        {
+          "phrase": "nicht ran",
+          "spoken": "nich ran [nɪç ʁan]",
+          "type": "elision",
+          "note": "辅音前的 nicht 在口语中常吞掉词尾 -t。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +331,7 @@
       "startTime": 58.96,
       "endTime": 60.24,
       "german": "Komisch.",
-      "chinese": "有趣的。"
+      "chinese": "真奇怪。"
     },
     {
       "id": "c23",
@@ -187,7 +339,7 @@
       "startTime": 60.44,
       "endTime": 62.2,
       "german": "Ich denke,",
-      "chinese": "我认为，"
+      "chinese": "我觉得，"
     },
     {
       "id": "c24",
@@ -195,7 +347,15 @@
       "startTime": 63.24,
       "endTime": 65.4,
       "german": "sie ist doch sauer.",
-      "chinese": "她很生气。"
+      "chinese": "她肯定还是生气了。",
+      "liaisons": [
+        {
+          "phrase": "ist doch",
+          "spoken": "is-doch [ɪs dɔx]",
+          "type": "assimilation",
+          "note": "ist 词尾 -t 在 d- 前弱化脱落，两词自然衔接。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +363,21 @@
       "startTime": 65.92,
       "endTime": 68.32,
       "german": "Vielleicht hast du irgendwas Falsches gesagt.",
-      "chinese": "也许你说错了什么。"
+      "chinese": "也许你说了什么不该说的话。",
+      "liaisons": [
+        {
+          "phrase": "hast du",
+          "spoken": "has-tu / has-te [ˈhastʊ]",
+          "type": "contraction",
+          "note": "日常口语中常把 hast du 缩略连读为 has-te / has-tu。"
+        },
+        {
+          "phrase": "du irgendwas",
+          "spoken": "du‿irgendwas [duː‿ˈɪʁɡn̩tvas]",
+          "type": "linking",
+          "note": "前词元音与后词首元音顺滑过渡，弱化喉塞停顿。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +385,21 @@
       "startTime": 68.52,
       "endTime": 71.4,
       "german": "– Nein, wir haben nur über ihr Praktikum geredet.",
-      "chinese": "– 不，我们只是谈论她的实习。"
+      "chinese": "– 没有啊，我们只聊了聊她的实习。",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在双唇音 b 后常同化为成音节 m。"
+        },
+        {
+          "phrase": "über ihr",
+          "spoken": "ü-be-rihr [ˈyːbɐ‿iːɐ̯]",
+          "type": "linking",
+          "note": "弱化的词尾 r 与代词 ihr 首元音连读。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +407,21 @@
       "startTime": 71.48,
       "endTime": 73.84,
       "german": "– Die Frage ist nicht, worüber ihr gesprochen habt,",
-      "chinese": "– 问题不在于你谈论什么，"
+      "chinese": "– 问题不在于你们聊了什么，",
+      "liaisons": [
+        {
+          "phrase": "ist nicht",
+          "spoken": "is nich [ɪs nɪç]",
+          "type": "elision",
+          "note": "自然语速下 ist 和 nicht 词尾的 -t 均常弱读脱落。"
+        },
+        {
+          "phrase": "worüber ihr",
+          "spoken": "worü-be-rihr [voˈʁyːbɐ‿iːɐ̯]",
+          "type": "linking",
+          "note": "弱化 r 音与代词 ihr 首元音直接拼读。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +429,7 @@
       "startTime": 73.88,
       "endTime": 76.16,
       "german": "sondern was du gesagt hast.",
-      "chinese": "但你说的。"
+      "chinese": "而在于你说了什么。"
     },
     {
       "id": "c29",
@@ -235,7 +437,15 @@
       "startTime": 76.24,
       "endTime": 79.52,
       "german": "Zwischen Männern und Frauen, da gibt’s manchmal …",
-      "chinese": "男人和女人之间，有时..."
+      "chinese": "男人和女人之间嘛，有时候难免会有……",
+      "liaisons": [
+        {
+          "phrase": "gibt’s",
+          "spoken": "gibts [ɡiːpt͡s]",
+          "type": "contraction",
+          "note": "gibt es 的标准口语缩略形式，合读为一音节。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -259,7 +469,7 @@
       "startTime": 83.24,
       "endTime": 85.52,
       "german": "Ja, vielleicht ist Selma sauer,",
-      "chinese": "是的，也许塞尔玛生气了，"
+      "chinese": "是啊，没准塞尔玛就是生气了，"
     },
     {
       "id": "c33",
@@ -267,7 +477,21 @@
       "startTime": 85.56,
       "endTime": 87.72,
       "german": "obwohl für dich alles okay ist.",
-      "chinese": "尽管一切对你来说都很好。"
+      "chinese": "虽然在你看来一切都挺正常的。",
+      "liaisons": [
+        {
+          "phrase": "alles okay",
+          "spoken": "al-le-sokay [ˈaləs‿oˈkeː]",
+          "type": "linking",
+          "note": "词尾 s 与后词首元音 o 跨词连读。"
+        },
+        {
+          "phrase": "okay ist",
+          "spoken": "okay‿ist [oˈkeː‿ɪst]",
+          "type": "linking",
+          "note": "元音结尾词与 ist 顺滑连接，弱化中间喉塞。"
+        }
+      ]
     },
     {
       "id": "c34",
@@ -275,7 +499,21 @@
       "startTime": 88.56,
       "endTime": 89.64,
       "german": "Oder ihr ist irgendwas passiert.",
-      "chinese": "或者她出了什么事情。"
+      "chinese": "或者她出了什么事。",
+      "liaisons": [
+        {
+          "phrase": "ihr ist",
+          "spoken": "ih-rist [iːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "ihr 尾音 r 与 ist 首元音直接连读。"
+        },
+        {
+          "phrase": "ist irgendwas",
+          "spoken": "is-tirgendwas [ɪst‿ˈɪʁɡn̩tvas]",
+          "type": "linking",
+          "note": "ist 尾音 t 与后词首元音 i 跨词拼读。"
+        }
+      ]
     },
     {
       "id": "c35",
@@ -283,7 +521,7 @@
       "startTime": 89.68,
       "endTime": 90.84,
       "german": "Das kann natürlich auch sein.",
-      "chinese": "当然也可以是这样。"
+      "chinese": "当然也有这种可能。"
     },
     {
       "id": "c36",
@@ -291,7 +529,7 @@
       "startTime": 90.88,
       "endTime": 91.68,
       "german": "– Sebastian!",
-      "chinese": "——塞巴斯蒂安！"
+      "chinese": "– 塞巴斯蒂安！"
     },
     {
       "id": "c37",
@@ -299,7 +537,7 @@
       "startTime": 91.72,
       "endTime": 92.56,
       "german": "– Was denn?",
-      "chinese": "- 什么？"
+      "chinese": "– 怎么了嘛？"
     },
     {
       "id": "c38",
@@ -307,7 +545,7 @@
       "startTime": 92.6,
       "endTime": 93.68,
       "german": "– Mann!",
-      "chinese": "- 男人！"
+      "chinese": "– 拜托！"
     },
     {
       "id": "c39",
@@ -315,7 +553,21 @@
       "startTime": 93.8,
       "endTime": 95.68,
       "german": "Du sollst ihn nicht verunsichern, sondern ihm helfen.",
-      "chinese": "你不应该让他不安，而应该帮助他。"
+      "chinese": "你不该让他更加不安，而是要帮他才对。",
+      "liaisons": [
+        {
+          "phrase": "sollst ihn",
+          "spoken": "solls-tihn [zɔlst‿iːn]",
+          "type": "linking",
+          "note": "词尾 t 与弱读的 ihn（h 常不发音）直接连读为 solls-tihn。"
+        },
+        {
+          "phrase": "nicht verunsichern",
+          "spoken": "nich verunsichern [nɪç fɛɐ̯ˈʔʊnzɪçɐn]",
+          "type": "elision",
+          "note": "辅音前的 nicht 在口语中常吞掉词尾 -t。"
+        }
+      ]
     },
     {
       "id": "c40",
@@ -323,7 +575,21 @@
       "startTime": 95.72,
       "endTime": 97.76,
       "german": "– Ich helf ihm doch!",
-      "chinese": "– 我会帮助他！"
+      "chinese": "– 我这不是在帮他嘛！",
+      "liaisons": [
+        {
+          "phrase": "helf",
+          "spoken": "helf [hɛlf]",
+          "type": "elision",
+          "note": "helfe 词尾 -e 在日常口语中脱落，节奏更紧促。"
+        },
+        {
+          "phrase": "helf ihm",
+          "spoken": "hel-fihm [hɛlf‿iːm]",
+          "type": "linking",
+          "note": "省略 -e 后词尾辅音 f 与弱读代词 ihm 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c41",
@@ -331,7 +597,7 @@
       "startTime": 98.56,
       "endTime": 101.0,
       "german": "– Hm. Ich muss das klären.",
-      "chinese": "- 唔。我必须澄清这一点。"
+      "chinese": "– 嗯……我得把这事弄清楚。"
     },
     {
       "id": "c42",
@@ -339,7 +605,15 @@
       "startTime": 105.6,
       "endTime": 107.64,
       "german": "– Also, Basti, du hast wirklich gar keine Ahnung.",
-      "chinese": "– 好吧，巴斯蒂，你真的不知道。"
+      "chinese": "– 话说回来，巴斯蒂，你真是啥也不懂。",
+      "liaisons": [
+        {
+          "phrase": "keine Ahnung",
+          "spoken": "kei-ne‿Ahnung [ˈkaɪ̯nə‿ˈaːnʊŋ]",
+          "type": "linking",
+          "note": "词尾 -e 与后词首元音直接滑音衔接。"
+        }
+      ]
     },
     {
       "id": "c43",
@@ -347,7 +621,7 @@
       "startTime": 107.88,
       "endTime": 108.68,
       "german": "Von nichts!",
-      "chinese": "什么也没有！"
+      "chinese": "什么都不懂！"
     },
     {
       "id": "c44",
@@ -355,7 +629,7 @@
       "startTime": 108.76,
       "endTime": 109.52,
       "german": "– Von nichts.",
-      "chinese": "——从无到有。"
+      "chinese": "– 一窍不通。"
     },
     {
       "id": "c45",
@@ -363,7 +637,7 @@
       "startTime": 109.6,
       "endTime": 110.64,
       "german": "– Von nichts.",
-      "chinese": "——从无到有。"
+      "chinese": "– 真的一窍不通。"
     }
   ]
 }

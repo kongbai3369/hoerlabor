@@ -11,7 +11,7 @@
       "startTime": 7.56,
       "endTime": 10.28,
       "german": "– Und welcher Beruf ist das?",
-      "chinese": "——那是什么工作？"
+      "chinese": "– 那这是什么职业？"
     },
     {
       "id": "c2",
@@ -27,7 +27,7 @@
       "startTime": 11.84,
       "endTime": 13.92,
       "german": "– Im ganzen Satz bitte!",
-      "chinese": "– 请用整个句子！"
+      "chinese": "– 请用完整的句子回答！"
     },
     {
       "id": "c4",
@@ -35,7 +35,15 @@
       "startTime": 16.6,
       "endTime": 22.84,
       "german": "– Die Frau, die den Helm trägt, ist eine Bauarbeiter?",
-      "chinese": "– 戴头盔的女人是建筑工人？"
+      "chinese": "– 这位戴安全帽的女士是一位建筑工人？",
+      "liaisons": [
+        {
+          "phrase": "ist eine",
+          "spoken": "is-tei-ne [ɪst‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "“ist”与“eine”直接跨词连音，喉塞音弱化，连读接近“is-tei-ne”。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +51,7 @@
       "startTime": 23.04,
       "endTime": 26.0,
       "german": "– Bauarbeiter-r-r-r…?",
-      "chinese": "– 建筑工人-r-r-r…？"
+      "chinese": "– 是“女”建筑工……？"
     },
     {
       "id": "c6",
@@ -51,7 +59,7 @@
       "startTime": 26.32,
       "endTime": 27.0,
       "german": "– …rin?",
-      "chinese": "——……凛？"
+      "chinese": "– ……女建筑工人？"
     },
     {
       "id": "c7",
@@ -59,7 +67,7 @@
       "startTime": 27.04,
       "endTime": 28.56,
       "german": "– Sehr gut!",
-      "chinese": "- 非常好！"
+      "chinese": "– 非常好！"
     },
     {
       "id": "c8",
@@ -67,7 +75,27 @@
       "startTime": 28.76,
       "endTime": 33.0,
       "german": "Was ist das Besondere an den Fotos, die ich euch eben gezeigt habe?",
-      "chinese": "我刚才给你看的照片有什么特别之处？"
+      "chinese": "我刚才给你们看的照片有什么特别之处？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist [vas‿ˈɪst]",
+          "type": "linking",
+          "note": "“Was”尾音[s]与“ist”连读，省去喉塞顿挫，听起来像“wa-sist”。"
+        },
+        {
+          "phrase": "Besondere an",
+          "spoken": "Be-son-de-re-an [bəˈzɔndəʁə‿an]",
+          "type": "linking",
+          "note": "“Besondere”词尾弱读元音直接滑向介词“an”，形成连续元音过渡。"
+        },
+        {
+          "phrase": "ich euch",
+          "spoken": "i-cheuch [ɪç‿ɔɪ̯ç]",
+          "type": "linking",
+          "note": "“ich”尾音[ç]直接连入“euch”的双元音，跳过喉塞音读作“i-cheuch”。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +103,7 @@
       "startTime": 34.32,
       "endTime": 36.08,
       "german": "– Alle sind verkleidet?",
-      "chinese": "——大家都盛装打扮了吗？"
+      "chinese": "– 大家都是特意装扮的吗？"
     },
     {
       "id": "c10",
@@ -83,7 +111,7 @@
       "startTime": 36.52,
       "endTime": 37.6,
       "german": "– Wieso?",
-      "chinese": "- 怎么会？"
+      "chinese": "– 为什么这么说？"
     },
     {
       "id": "c11",
@@ -91,7 +119,15 @@
       "startTime": 37.92,
       "endTime": 42.36,
       "german": "– Na ja … Bauarbeiter ist ein Beruf für Männer,",
-      "chinese": "– 嗯……建筑工作是男人的工作，"
+      "chinese": "– 嗯……建筑工人是男人的职业嘛，",
+      "liaisons": [
+        {
+          "phrase": "ist ein",
+          "spoken": "is-tein [ɪst‿aɪ̯n]",
+          "type": "linking",
+          "note": "“ist”尾音[t]与不定冠词“ein”直接连音，读作“is-tein”。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +135,21 @@
       "startTime": 42.4,
       "endTime": 45.28,
       "german": "und im Kindergarten arbeiten meistens nur Frauen.",
-      "chinese": "而且幼儿园里的工作人员大多都是女性。"
+      "chinese": "而且幼儿园里通常只有女性在工作。",
+      "liaisons": [
+        {
+          "phrase": "und im",
+          "spoken": "un-dim [ʊnt‿ɪm]",
+          "type": "linking",
+          "note": "“und”在元音前清晰浊音并直接连向“im”，连读成“un-dim”。"
+        },
+        {
+          "phrase": "arbeiten",
+          "spoken": "ar-bei-tn̩ [ˈaʁbaɪ̯tn̩]",
+          "type": "assimilation",
+          "note": "“-ten”同化弱读为[tn̩]，中间元音省略，听感短促利落。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +157,7 @@
       "startTime": 46.0,
       "endTime": 47.44,
       "german": "– Nicht ganz.",
-      "chinese": "- 不完全是。"
+      "chinese": "– 也不全是这样。"
     },
     {
       "id": "c14",
@@ -115,7 +165,7 @@
       "startTime": 47.48,
       "endTime": 51.76,
       "german": "Viele Männer sind Bauarbeiter. Und viele Frauen sind Kindergärtnerinnen.",
-      "chinese": "许多男性是建筑工人。许多女性都是幼儿园老师。"
+      "chinese": "确实有很多男性是建筑工人，也有很多女性是幼儿园老师。"
     },
     {
       "id": "c15",
@@ -123,7 +173,15 @@
       "startTime": 51.8,
       "endTime": 55.0,
       "german": "Aber das sind Berufe, die im Prinzip jeder lernen kann.",
-      "chinese": "但这些工作原则上是任何人都可以学习的。"
+      "chinese": "但这些职业原则上任何人都可以学。",
+      "liaisons": [
+        {
+          "phrase": "lernen",
+          "spoken": "ler-nn̩ [ˈlɛʁnən]",
+          "type": "assimilation",
+          "note": "词尾“-en”同化为鼻音成音节，“r”弱化为元音，顺滑收作“ler-nn̩”。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +189,15 @@
       "startTime": 55.12,
       "endTime": 58.76,
       "german": "Du, Zora, kannst Bauarbeiterin werden, wenn du gerne möchtest,",
-      "chinese": "你，佐拉，如果你愿意，可以成为一名建筑工人，"
+      "chinese": "佐拉，只要你愿意，你也可以成为女建筑工人，",
+      "liaisons": [
+        {
+          "phrase": "werden",
+          "spoken": "wer-dn̩ [ˈveːɐ̯dn̩]",
+          "type": "assimilation",
+          "note": "“-den”在快语速中同化弱读为[dn̩]，省去元音“e”，收音自然紧凑。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +205,21 @@
       "startTime": 58.84,
       "endTime": 63.4,
       "german": "und du, Alan, kannst Erzieher in einem Kindergarten werden, wenn du willst.",
-      "chinese": "而你，艾伦，如果你愿意的话，可以成为一名幼儿园老师。"
+      "chinese": "而艾伦，只要你想，你也可以去幼儿园当幼教老师。",
+      "liaisons": [
+        {
+          "phrase": "in einem",
+          "spoken": "i-nei-nem [ɪn‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "“in”尾音[n]与“einem”首元音直接连音，听感为“i-nei-nem”。"
+        },
+        {
+          "phrase": "Kindergarten",
+          "spoken": "Kin-der-gar-tn̩ [ˈkɪndɐˌɡaʁtn̩]",
+          "type": "assimilation",
+          "note": "词尾“-ten”同化弱读成清塞音加鼻音成音节[tn̩]，轻收尾音。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +227,15 @@
       "startTime": 63.72,
       "endTime": 66.84,
       "german": "Ihr könnt die Berufe lernen, die euch interessieren",
-      "chinese": "可以学习自己感兴趣的专业"
+      "chinese": "你们可以学习自己感兴趣的职业，",
+      "liaisons": [
+        {
+          "phrase": "lernen",
+          "spoken": "ler-nn̩ [ˈlɛʁnən]",
+          "type": "assimilation",
+          "note": "词尾“-en”弱化为鼻音成音节[n̩]，重音集中在前音节，收尾轻快。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +243,15 @@
       "startTime": 66.88,
       "endTime": 68.76,
       "german": "und die euch Spaß machen.",
-      "chinese": "并且您喜欢。"
+      "chinese": "以及让你们觉得开心的职业。",
+      "liaisons": [
+        {
+          "phrase": "machen",
+          "spoken": "ma-chn̩ [ˈmaxn̩]",
+          "type": "assimilation",
+          "note": "词尾“-en”在[x]后弱化为鼻音成音节[n̩]，读作“ma-chn̩”。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +259,15 @@
       "startTime": 68.8,
       "endTime": 70.28,
       "german": "Egal, was es ist.",
-      "chinese": "不管它是什么。"
+      "chinese": "无论是什么职业都行。",
+      "liaisons": [
+        {
+          "phrase": "was es ist",
+          "spoken": "wa-se-sist [vas‿əs‿ˈɪst]",
+          "type": "linking",
+          "note": "三词连读时“s”与后词元音直接串联，省去喉塞音，读作“wa-se-sist”。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +275,15 @@
       "startTime": 71.76,
       "endTime": 75.32,
       "german": "So, schaut bitte auf die Arbeitsblätter, die ich ausgeteilt habe!",
-      "chinese": "那么请看一下我发的作业单！"
+      "chinese": "好了，请大家看看我发给大家的练习单！",
+      "liaisons": [
+        {
+          "phrase": "die ich",
+          "spoken": "di-ich [diː‿ɪç]",
+          "type": "linking",
+          "note": "两个紧邻前高元音直接滑连，省去“ich”前的喉塞音，连成“di-ich”。"
+        }
+      ]
     }
   ]
 }
