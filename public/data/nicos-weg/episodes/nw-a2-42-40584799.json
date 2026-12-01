@@ -11,7 +11,21 @@
       "startTime": 9.76,
       "endTime": 11.88,
       "german": "– Suchst du jetzt wirklich ’ne neue Wohnung?",
-      "chinese": "– 您现在真的在寻找新公寓吗？"
+      "chinese": "– 你现在真要找新房子吗？",
+      "liaisons": [
+        {
+          "phrase": "Suchst du",
+          "spoken": "suchs-tu / suchs-te [ˈzuːxstu / ˈzuːxstə]",
+          "type": "contraction",
+          "note": "suchst 与 du 融合连读，口语常弱化为 suchs-te，du 失去重读。"
+        },
+        {
+          "phrase": "’ne",
+          "spoken": "ne [nə]",
+          "type": "contraction",
+          "note": "eine 口语缩略为 ’ne，非重读轻读带过，重音在后面名词。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -27,7 +41,15 @@
       "startTime": 13.0,
       "endTime": 15.08,
       "german": "Aber ich interessiere mich für die Angebote.",
-      "chinese": "但我对优惠很感兴趣。"
+      "chinese": "不过我对这些房源还挺感兴趣的。",
+      "liaisons": [
+        {
+          "phrase": "Aber ich",
+          "spoken": "a-be-rich [ˈaːbɐ‿ɪç]",
+          "type": "linking",
+          "note": "aber 尾音与 ich 首元音连读，省去 ich 前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +57,15 @@
       "startTime": 15.44,
       "endTime": 17.16,
       "german": "Mal schauen, was es so gibt.",
-      "chinese": "让我们看看那里有什么。"
+      "chinese": "随便看看都有什么房子。",
+      "liaisons": [
+        {
+          "phrase": "was es",
+          "spoken": "wa-ses [vas‿əs]",
+          "type": "linking",
+          "note": "was 尾音 s 与弱读代词 es 连读，中间无停顿。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +73,15 @@
       "startTime": 18.96,
       "endTime": 20.4,
       "german": "– Die ist doch schön.",
-      "chinese": "– 她很漂亮。"
+      "chinese": "– 这套挺不错的呀。",
+      "liaisons": [
+        {
+          "phrase": "ist doch",
+          "spoken": "is doch [ɪs dɔx]",
+          "type": "elision",
+          "note": "ist 词尾 t 在 d 前常弱读脱落，只留 is 平滑接 doch。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +89,15 @@
       "startTime": 21.52,
       "endTime": 22.48,
       "german": "– Findest du?",
-      "chinese": "- 你找到了吗？"
+      "chinese": "– 你觉得吗？",
+      "liaisons": [
+        {
+          "phrase": "Findest du",
+          "spoken": "fin-des-tu / fin-des-te [ˈfɪndəstu / ˈfɪndəstə]",
+          "type": "contraction",
+          "note": "findest 词尾 t 与 du 融合，口语常听作 fin-des-te。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +105,15 @@
       "startTime": 22.52,
       "endTime": 23.84,
       "german": "– Was kostet die Wohnung?",
-      "chinese": "– 公寓要多少钱？"
+      "chinese": "– 这套房子多少钱？",
+      "liaisons": [
+        {
+          "phrase": "kostet die",
+          "spoken": "kos-tet-die [ˈkɔstət diː]",
+          "type": "assimilation",
+          "note": "kostet 词尾 t 与 die 首音 d 相邻同化，爆破音合并一次释放。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +121,7 @@
       "startTime": 23.88,
       "endTime": 26.6,
       "german": "– 1200 Euro Kaltmiete.",
-      "chinese": "– 1200欧元基本租金。"
+      "chinese": "– 冷租 1200 欧元。"
     },
     {
       "id": "c9",
@@ -75,7 +129,15 @@
       "startTime": 26.72,
       "endTime": 30.44,
       "german": "Inklusive Nebenkosten sind das bestimmt 1500 Euro.",
-      "chinese": "算上额外费用，大概是1500欧元。"
+      "chinese": "算上物业杂费，肯定得 1500 欧元了。",
+      "liaisons": [
+        {
+          "phrase": "sind das",
+          "spoken": "sin-das [zɪn das]",
+          "type": "assimilation",
+          "note": "sind 词尾 d 与 das 首音 d 同化合并，只发一次 d 音。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +145,15 @@
       "startTime": 30.48,
       "endTime": 32.6,
       "german": "– Was? Wo liegt die denn?",
-      "chinese": "- 什么？它在哪里？"
+      "chinese": "– 什么？那房子在哪儿啊？",
+      "liaisons": [
+        {
+          "phrase": "liegt die",
+          "spoken": "lieg-die [liːk diː]",
+          "type": "assimilation",
+          "note": "liegt 词尾 t 在 d 前同化弱化，直接平滑过渡到 die。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +161,21 @@
       "startTime": 32.72,
       "endTime": 37.04,
       "german": "In einem kleinen Vorort. Sehr ruhige Lage, Bauernhöfe in der Nähe …",
-      "chinese": "在一个小郊区。位置非常安静，附近有农场…"
+      "chinese": "在一个小郊区。地段很安静，附近还有农场……",
+      "liaisons": [
+        {
+          "phrase": "In einem",
+          "spoken": "i-neinem [ɪn‿aɪ̯nəm]",
+          "type": "linking",
+          "note": "in 尾音 n 与 einem 首元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "kleinen",
+          "spoken": "klei-nn̩ [ˈklaɪ̯nn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 [n̩]，整体念得紧凑自然。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +183,15 @@
       "startTime": 37.08,
       "endTime": 38.24,
       "german": "– Also stinkt’s.",
-      "chinese": "– 所以很臭。"
+      "chinese": "– 那肯定有股味儿了。",
+      "liaisons": [
+        {
+          "phrase": "stinkt’s",
+          "spoken": "schtin-kts [ʃtɪŋkt͡s]",
+          "type": "contraction",
+          "note": "stinkt es 缩略为 stinkt’s，es 央元音脱落并入词尾清擦音。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +199,15 @@
       "startTime": 38.32,
       "endTime": 40.16,
       "german": "– In der Stadt stinkt es!",
-      "chinese": "– 城市里太臭了！"
+      "chinese": "– 城里才臭呢！",
+      "liaisons": [
+        {
+          "phrase": "stinkt es",
+          "spoken": "schtink-tes [ˈʃtɪŋkt‿əs]",
+          "type": "linking",
+          "note": "stinkt 尾音 t 与弱读代词 es 直接连读，尾音轻收。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +215,15 @@
       "startTime": 41.12,
       "endTime": 42.96,
       "german": "Die Wohnung ist doch süß:",
-      "chinese": "公寓很可爱："
+      "chinese": "这套房子其实挺可爱的：",
+      "liaisons": [
+        {
+          "phrase": "ist doch",
+          "spoken": "is doch [ɪs dɔx]",
+          "type": "elision",
+          "note": "ist 词尾 t 在 d 前弱读脱落，顺滑连向后面的 doch。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +231,7 @@
       "startTime": 43.12,
       "endTime": 47.24,
       "german": "Dachgeschoss, teilweise möbliert, 60 Quadratmeter.",
-      "chinese": "阁楼，部分家具，60平方米。"
+      "chinese": "顶楼，带部分家具，60 平方米。"
     },
     {
       "id": "c16",
@@ -131,7 +239,7 @@
       "startTime": 47.28,
       "endTime": 47.76,
       "german": "– Preis?",
-      "chinese": "- 价格？"
+      "chinese": "– 价格呢？"
     },
     {
       "id": "c17",
@@ -139,7 +247,7 @@
       "startTime": 47.8,
       "endTime": 49.92,
       "german": "– 550 Euro Warmmiete.",
-      "chinese": "– 550 欧元的暖租。"
+      "chinese": "– 暖租 550 欧元。"
     },
     {
       "id": "c18",
@@ -147,7 +255,7 @@
       "startTime": 49.96,
       "endTime": 51.76,
       "german": "– Muss man denn Kaution bezahlen?",
-      "chinese": "– 需要支付押金吗？"
+      "chinese": "– 那需要交押金吗？"
     },
     {
       "id": "c19",
@@ -155,7 +263,7 @@
       "startTime": 51.84,
       "endTime": 54.24,
       "german": "– Sicher. Zwei Kaltmieten.",
-      "chinese": "- 安全的。两间寒冷的出租屋。"
+      "chinese": "– 当然了，两个月冷租。"
     },
     {
       "id": "c20",
@@ -163,7 +271,21 @@
       "startTime": 54.32,
       "endTime": 56.8,
       "german": "– Das klingt gut. Willst du ’ne Besichtigung vereinbaren?",
-      "chinese": "- 听起来很好。您想安排观看吗？"
+      "chinese": "– 听起来不错啊。你想约个看房吗？",
+      "liaisons": [
+        {
+          "phrase": "Willst du",
+          "spoken": "wills-tu / wills-te [ˈvɪlstu / ˈvɪlstə]",
+          "type": "contraction",
+          "note": "willst 与 du 融合连读，常弱化为 wills-te，轻快带过。"
+        },
+        {
+          "phrase": "’ne",
+          "spoken": "ne [nə]",
+          "type": "contraction",
+          "note": "eine 口语缩略为 ’ne，轻读带出后面的 Besichtigung。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +293,21 @@
       "startTime": 57.0,
       "endTime": 59.52,
       "german": "– Nein, ich habe doch gesagt, dass ich nur schaue.",
-      "chinese": "– 不，我说我只是看看。"
+      "chinese": "– 不了，我不是说了嘛，我就随便看看。",
+      "liaisons": [
+        {
+          "phrase": "habe doch",
+          "spoken": "hab doch [hap dɔx]",
+          "type": "elision",
+          "note": "habe 词尾 -e 在快语速中常弱读或脱落，轻快带出 doch。"
+        },
+        {
+          "phrase": "dass ich",
+          "spoken": "da-sich [das‿ɪç]",
+          "type": "linking",
+          "note": "dass 尾音 s 与 ich 首元音连读，弱化 ich 前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +315,15 @@
       "startTime": 59.56,
       "endTime": 62.44,
       "german": "– Manchmal muss man eine Gelegenheit ergreifen.",
-      "chinese": "– 有时你必须抓住机会。"
+      "chinese": "– 有时候机会来了就得抓住。",
+      "liaisons": [
+        {
+          "phrase": "Gelegenheit ergreifen",
+          "spoken": "ge-le-gn̩-hai-ter-grei-fn̩ [ɡəˈleːɡn̩haɪ̯t‿ɛɐ̯ˈɡʁaɪ̯fn̩]",
+          "type": "linking",
+          "note": "Gelegenheit 尾音 t 与 ergreifen 首元音连读，不作硬断。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +331,21 @@
       "startTime": 62.64,
       "endTime": 65.04,
       "german": "– Ja. Und manchmal sagt die Gelegenheit auch:",
-      "chinese": "- 是的。有时机会也说："
+      "chinese": "– 是啊。不过有时候机会也会说：",
+      "liaisons": [
+        {
+          "phrase": "sagt die",
+          "spoken": "sag-die [zaːk diː]",
+          "type": "assimilation",
+          "note": "sagt 尾音 t 与 die 首音 d 同化衔接，不作两次爆破。"
+        },
+        {
+          "phrase": "Gelegenheit auch",
+          "spoken": "ge-le-gn̩-hai-tauch [ɡəˈleːɡn̩haɪ̯t‿aʊ̯x]",
+          "type": "linking",
+          "note": "词尾 t 与 auch 起始双元音连读，语流连贯。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +353,21 @@
       "startTime": 65.08,
       "endTime": 68.64,
       "german": "„Ich erstelle dir keine Webseite, weil du nicht wichtig genug bist.“",
-      "chinese": "“我不会为你建立一个网站，因为你还不够重要。”"
+      "chinese": "“我才不给你做网站呢，因为你还不够重要。”",
+      "liaisons": [
+        {
+          "phrase": "Ich erstelle",
+          "spoken": "i-cher-schtel-le [ɪç‿ɛɐ̯ˈʃtɛlə]",
+          "type": "linking",
+          "note": "ich 尾音与 erstelle 首元音连读，弱化词首喉塞音。"
+        },
+        {
+          "phrase": "nicht wichtig",
+          "spoken": "nich wich-tig [nɪç ˈvɪçtɪç]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在 w 前常弱读脱落，直接顺接 wichtig。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +375,15 @@
       "startTime": 68.76,
       "endTime": 70.76,
       "german": "– Familie ist mir wichtig!",
-      "chinese": "– 家庭对我来说很重要！"
+      "chinese": "– 家人对我来说很重要！",
+      "liaisons": [
+        {
+          "phrase": "ist mir",
+          "spoken": "is mir [ɪs miːɐ̯]",
+          "type": "elision",
+          "note": "ist 词尾 t 在鼻音 m 前常脱落，读成 is mir 更自然。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +391,7 @@
       "startTime": 71.28,
       "endTime": 72.32,
       "german": "– Ach ja?",
-      "chinese": "- 哦是的？"
+      "chinese": "– 哦，是吗？"
     },
     {
       "id": "c27",
@@ -219,7 +399,21 @@
       "startTime": 72.36,
       "endTime": 74.28,
       "german": "– Ja. Und ich kann’s dir beweisen.",
-      "chinese": "- 是的。我可以向你证明这一点。"
+      "chinese": "– 是的。而且我可以向你证明。",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 尾音与 ich 连读，虚词轻读带过。"
+        },
+        {
+          "phrase": "kann’s",
+          "spoken": "kanns [kant͡s]",
+          "type": "contraction",
+          "note": "kann es 缩略为 kann’s，es 失去元音并入词尾 s。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +421,7 @@
       "startTime": 74.44,
       "endTime": 75.2,
       "german": "– Wie denn?",
-      "chinese": "- 怎么会？"
+      "chinese": "– 怎么证明？"
     },
     {
       "id": "c29",
@@ -235,7 +429,15 @@
       "startTime": 75.24,
       "endTime": 77.44,
       "german": "– Ich habe einen Job – für Nico.",
-      "chinese": "– 我有一份工作 – 是给尼科的。"
+      "chinese": "– 我这儿有份工作——是给尼科的。",
+      "liaisons": [
+        {
+          "phrase": "habe einen",
+          "spoken": "ha-bei-nn̩ [haːb‿aɪ̯nən]",
+          "type": "linking",
+          "note": "habe 词尾 -e 弱读与 einen 融合连读，常听作 hab‿ein’n。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -251,7 +453,21 @@
       "startTime": 79.36,
       "endTime": 85.44,
       "german": "– Ja! Und ich wollte dich fragen, ob … ob du … na ja mit …",
-      "chinese": "- 是的！我想问你是否...如果你...很好..."
+      "chinese": "– 对！我想问问你，能……你能不能……就是……",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 尾音直接连向 ich，中间不作停顿。"
+        },
+        {
+          "phrase": "ob du",
+          "spoken": "op-tu [ɔp duː / ɔptu]",
+          "type": "assimilation",
+          "note": "ob 词尾清化 p 与 du 紧密连缀，弱化隔断感。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +475,15 @@
       "startTime": 85.6,
       "endTime": 87.2,
       "german": "– ... ob ich es ihm sage?",
-      "chinese": "——……我要不要告诉他？"
+      "chinese": "– ……让我去告诉他吗？",
+      "liaisons": [
+        {
+          "phrase": "ob ich es ihm",
+          "spoken": "o-bi-che-sihm [ɔp‿ɪç‿əs‿iːm]",
+          "type": "linking",
+          "note": "连续四个短词跨词连音，元音前喉塞音全部弱化，听感一气呵成。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +491,7 @@
       "startTime": 87.24,
       "endTime": 87.96,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 对。"
     },
     {
       "id": "c34",
@@ -275,7 +499,15 @@
       "startTime": 88.48,
       "endTime": 89.84,
       "german": "– Auf keinen Fall.",
-      "chinese": "– 绝对不是。"
+      "chinese": "– 绝对不行。",
+      "liaisons": [
+        {
+          "phrase": "keinen Fall",
+          "spoken": "kei-nn̩ Fall [ˈkaɪ̯nn̩ fal]",
+          "type": "assimilation",
+          "note": "keinen 词尾 -en 弱化为成音节鼻音 [n̩]，迅速带出重读的 Fall。"
+        }
+      ]
     },
     {
       "id": "c35",
@@ -283,7 +515,21 @@
       "startTime": 89.92,
       "endTime": 92.2,
       "german": "– Dich mag er. Mir hört er nicht zu.",
-      "chinese": "– 他喜欢你。他不听我的。"
+      "chinese": "– 他喜欢你，我的话他根本不听。",
+      "liaisons": [
+        {
+          "phrase": "mag er",
+          "spoken": "ma-ger [maːk‿eːɐ̯]",
+          "type": "linking",
+          "note": "mag 尾音与 er 连读，代词 er 轻读略带央化。"
+        },
+        {
+          "phrase": "hört er",
+          "spoken": "hör-ter [høːɐ̯t‿eːɐ̯]",
+          "type": "linking",
+          "note": "hört 尾音 t 与弱读人称代词 er 连读，语速紧凑。"
+        }
+      ]
     },
     {
       "id": "c36",
@@ -291,7 +537,21 @@
       "startTime": 92.44,
       "endTime": 95.32,
       "german": "– Aber ich finde, dass du es selbst versuchen musst.",
-      "chinese": "– 但我认为你必须自己尝试一下。"
+      "chinese": "– 但我觉得你得自己去跟他说。",
+      "liaisons": [
+        {
+          "phrase": "Aber ich",
+          "spoken": "a-be-rich [ˈaːbɐ‿ɪç]",
+          "type": "linking",
+          "note": "aber 尾音与 ich 连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "du es",
+          "spoken": "du-es [duː‿əs]",
+          "type": "linking",
+          "note": "du 与弱读 es 平滑滑音连读，常接近 du’s 的听感。"
+        }
+      ]
     },
     {
       "id": "c37",
@@ -299,7 +559,27 @@
       "startTime": 95.68,
       "endTime": 99.28,
       "german": "Wenn es ein guter Job ist, dann wird er dir auch zuhören.",
-      "chinese": "如果工作好的话，他也会听你的。"
+      "chinese": "如果真是份好工作，他也会听你说的。",
+      "liaisons": [
+        {
+          "phrase": "Wenn es ein",
+          "spoken": "wen-ne-sain [vɛn‿əs‿aɪ̯n]",
+          "type": "linking",
+          "note": "wenn、es、ein 连续跨词连音，虚词连成一串顺滑带过。"
+        },
+        {
+          "phrase": "Job ist",
+          "spoken": "djo-bist [d͡ʒɔp‿ɪst]",
+          "type": "linking",
+          "note": "Job 尾音清辅音与 ist 连读，迅速过渡到后面的陈述。"
+        },
+        {
+          "phrase": "wird er",
+          "spoken": "wir-ter [vɪʁt‿eːɐ̯]",
+          "type": "linking",
+          "note": "wird 尾音 t 与弱读 er 连读，er 轻读带过。"
+        }
+      ]
     }
   ]
 }

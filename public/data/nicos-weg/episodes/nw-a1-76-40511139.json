@@ -11,7 +11,21 @@
       "startTime": 9.64,
       "endTime": 11.52,
       "german": "– Das wünsche ich mir auch.",
-      "chinese": "——我也希望如此。"
+      "chinese": "– 我也真想拥有啊。",
+      "liaisons": [
+        {
+          "phrase": "wünsche ich",
+          "spoken": "wünsch ich [ˈvʏnʃ‿ɪç]",
+          "type": "elision",
+          "note": "快语速中 wünsche 词尾 -e 常弱读或脱落，并与代词 ich 直接连读。"
+        },
+        {
+          "phrase": "mir auch",
+          "spoken": "mi-rauch [miːɐ̯‿aʊ̯x]",
+          "type": "linking",
+          "note": "代词 mir 词尾弱化 r 音顺滑过渡到 auch 首元音，末尾连成一体。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,15 @@
       "startTime": 11.88,
       "endTime": 14.52,
       "german": "– Was? So ein Fahrrad? Das ist meins.",
-      "chinese": "- 什么？这样的自行车？这是我的。"
+      "chinese": "– 什么？这样一辆自行车吗？这是我的。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "指示代词 Das 词尾 s 与 ist 首元音连读，常整体快读过去。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,21 @@
       "startTime": 14.64,
       "endTime": 18.76,
       "german": "– Nein. Ich wünsche mir so einen Laden. Ich hätte gern einen eigenen Laden.",
-      "chinese": "- 不，我想要一家这样的商店。我想拥有自己的店。"
+      "chinese": "– 不是，我想要这样一家店。我很想拥有一家自己的店。",
+      "liaisons": [
+        {
+          "phrase": "so einen",
+          "spoken": "so ’nen / soi-nn̩ [zoː‿nən]",
+          "type": "contraction",
+          "note": "口语中 so einen 常紧缩连读，不定冠词 einen 甚至弱化为 ’nen。"
+        },
+        {
+          "phrase": "einen eigenen",
+          "spoken": "ei-nn̩ ei-gn̩-n̩ [ˈaɪ̯nən ˈaɪ̯ɡənən]",
+          "type": "assimilation",
+          "note": "连续的 -en 词尾弱化为成音节鼻音 n，与周围元音快速衔接。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +71,21 @@
       "startTime": 18.8,
       "endTime": 21.16,
       "german": "– Ja, ich habe auch immer von meinem eigenen Laden geträumt,",
-      "chinese": "– 是的，我也一直梦想着拥有自己的商店，"
+      "chinese": "– 是啊，我以前也一直梦想着拥有一家自己的店、",
+      "liaisons": [
+        {
+          "phrase": "ich habe",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "日常口语中 habe 词尾 -e 常弱化脱落，听感接近 ich hab。"
+        },
+        {
+          "phrase": "habe auch",
+          "spoken": "ha-bauch [haːb‿aʊ̯x]",
+          "type": "linking",
+          "note": "若 habe 省去 -e，词尾辅音与 auch 首元音自然连读。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +93,15 @@
       "startTime": 21.2,
       "endTime": 22.72,
       "german": "von meinem eigenen Restaurant.",
-      "chinese": "来自我自己的餐厅。"
+      "chinese": "一家自己的餐厅。",
+      "liaisons": [
+        {
+          "phrase": "eigenen",
+          "spoken": "ei-gn̩-n̩ [ˈaɪ̯ɡn̩ən]",
+          "type": "assimilation",
+          "note": "多音节词尾非重读元音弱化，连续鼻音 n 合并简化发音。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +109,15 @@
       "startTime": 22.76,
       "endTime": 24.08,
       "german": "Und jetzt habe ich eins.",
-      "chinese": "现在我有了一个。"
+      "chinese": "现在我终于有了一家。",
+      "liaisons": [
+        {
+          "phrase": "habe ich",
+          "spoken": "ha-bich [haːb‿ɪç]",
+          "type": "elision",
+          "note": "口语中 habe 省略词尾 -e，随后与代词 ich 紧密连读成 ha-bich。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +125,21 @@
       "startTime": 24.12,
       "endTime": 28.36,
       "german": "Du musst nur immer fleißig und hart arbeiten, dann funktioniert das auch.",
-      "chinese": "你只需要始终勤奋、努力，就会有效果。"
+      "chinese": "你只要一直勤奋努力地干，就一定能成功的。",
+      "liaisons": [
+        {
+          "phrase": "und hart",
+          "spoken": "un hart [ʊn haʁt]",
+          "type": "elision",
+          "note": "连词 und 在辅音 h 前词尾 d 常弱读脱落，顺势带出重读词 hart。"
+        },
+        {
+          "phrase": "das auch",
+          "spoken": "da-sauch [das‿aʊ̯x]",
+          "type": "linking",
+          "note": "句末 das 词尾 s 与 auch 首元音连读，保持收尾语流的流畅性。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +147,15 @@
       "startTime": 30.52,
       "endTime": 32.04,
       "german": "– Warum ist dein Fahrrad hier?",
-      "chinese": "– 你的自行车为什么在这里？"
+      "chinese": "– 你的自行车怎么在这儿？",
+      "liaisons": [
+        {
+          "phrase": "ist dein",
+          "spoken": "is-dein [ɪs‿daɪ̯n]",
+          "type": "assimilation",
+          "note": "动词 ist 词尾 t 在发音部位相近的 d 前常弱化合并，只爆破一次。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +163,21 @@
       "startTime": 32.64,
       "endTime": 34.92,
       "german": "– Es ist kaputt. Yara wollte es reparieren.",
-      "chinese": "– 它坏了。雅拉想要解决这个问题。"
+      "chinese": "– 它坏了。雅拉本来想修的。",
+      "liaisons": [
+        {
+          "phrase": "Es ist",
+          "spoken": "e-sist [ɛs‿ɪst]",
+          "type": "linking",
+          "note": "Es 与 ist 构成典型跨词连读，语速较快时几乎听作一个词。"
+        },
+        {
+          "phrase": "wollte es",
+          "spoken": "woll-tes / wollt’s [ˈvɔltəs]",
+          "type": "contraction",
+          "note": "过去式 wollte 词尾弱读元音与代词 es 融合成轻快的 woll-tes。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +185,7 @@
       "startTime": 36.2,
       "endTime": 37.32,
       "german": "– Kaputt?",
-      "chinese": "- 破碎的？"
+      "chinese": "– 坏了？"
     },
     {
       "id": "c11",
@@ -91,7 +193,15 @@
       "startTime": 37.36,
       "endTime": 39.8,
       "german": "– Ja, die Bremse hinten funktioniert nicht.",
-      "chinese": "– 是的，后刹车不起作用。"
+      "chinese": "– 对，后刹车不好使了。",
+      "liaisons": [
+        {
+          "phrase": "funktioniert nicht",
+          "spoken": "funk-tio-niert nich [fʊŋkt͡si̯oˈniːɐ̯t nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 在口语中常吞掉词尾 t，听感接近 nich。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +209,15 @@
       "startTime": 42.76,
       "endTime": 44.0,
       "german": "Kennst du dich mit Fahrrädern aus?",
-      "chinese": "你对自行车了解吗？"
+      "chinese": "你对自行车在行吗？",
+      "liaisons": [
+        {
+          "phrase": "Kennst du",
+          "spoken": "kenns-tu / kenns-te [ˈkɛnstʊ / ˈkɛnstə]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与倒装主语 du 同化融合，du 常弱读为 te。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +225,15 @@
       "startTime": 44.04,
       "endTime": 46.32,
       "german": "– Mhm. Einen Moment!",
-      "chinese": "– 嗯。一会儿！"
+      "chinese": "– 嗯。等一下！",
+      "liaisons": [
+        {
+          "phrase": "Einen Moment",
+          "spoken": "’nen Mo-ment [nən moˈmɛnt]",
+          "type": "assimilation",
+          "note": "不定冠词 Einen 在口语中常紧缩为 ’nen，轻快过渡到 Moment。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +241,7 @@
       "startTime": 57.44,
       "endTime": 59.72,
       "german": "So! Fertig.",
-      "chinese": "所以！完全的。"
+      "chinese": "好了！搞定。"
     },
     {
       "id": "c15",
@@ -123,7 +249,7 @@
       "startTime": 67.08,
       "endTime": 70.44,
       "german": "– Nico! Krass!",
-      "chinese": "– 尼科！凉爽的！"
+      "chinese": "– 尼科！太厉害了！"
     },
     {
       "id": "c16",
@@ -131,7 +257,15 @@
       "startTime": 70.88,
       "endTime": 72.52,
       "german": "– Wie fährst du denn?",
-      "chinese": "– 你开车怎么样？"
+      "chinese": "– 你怎么开车的啊？",
+      "liaisons": [
+        {
+          "phrase": "fährst du",
+          "spoken": "fährs-tu / fährs-te [ˈfɛːɐ̯stʊ / ˈfɛːɐ̯stə]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与倒装代词 du 融合，情绪激动时常读作 fährs-te。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +273,21 @@
       "startTime": 72.56,
       "endTime": 76.24,
       "german": "Und dann auch noch hupen! Lern doch mal richtig Auto fahren!",
-      "chinese": "然后也按喇叭！学习正确驾驶汽车！"
+      "chinese": "居然还按喇叭！先学学怎么好好开车吧！",
+      "liaisons": [
+        {
+          "phrase": "Und dann",
+          "spoken": "un dann [ʊn dan]",
+          "type": "assimilation",
+          "note": "连词 Und 词尾 d 与 dann 词首 d 合并，只保留一次浊爆破音。"
+        },
+        {
+          "phrase": "doch mal",
+          "spoken": "doch-mal [dɔx ma(l)]",
+          "type": "assimilation",
+          "note": "高频语气词搭配连读，mal 在非重读位置上元音常略微缩短弱读。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +295,7 @@
       "startTime": 83.32,
       "endTime": 84.16,
       "german": "Nico ...",
-      "chinese": "尼科..."
+      "chinese": "尼科……"
     },
     {
       "id": "c19",
@@ -155,7 +303,7 @@
       "startTime": 84.52,
       "endTime": 85.24,
       "german": "– Yara.",
-      "chinese": "——雅拉。"
+      "chinese": "– 雅拉。"
     },
     {
       "id": "c20",
@@ -163,7 +311,15 @@
       "startTime": 85.96,
       "endTime": 87.32,
       "german": "– Was machst du hier?",
-      "chinese": "– 你在这里做什么？"
+      "chinese": "– 你怎么在这儿？",
+      "liaisons": [
+        {
+          "phrase": "machst du",
+          "spoken": "machs-tu / machs-te [ˈmaxstʊ / ˈmaxstə]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与倒装人称 du 融合弱化，日常问句中极少重读 du。"
+        }
+      ]
     }
   ]
 }

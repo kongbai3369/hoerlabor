@@ -11,7 +11,7 @@
       "startTime": 12.4,
       "endTime": 13.72,
       "german": "– War die Party gut?",
-      "chinese": "– 聚会好吗？"
+      "chinese": "– 派对好玩吗？"
     },
     {
       "id": "c2",
@@ -19,7 +19,7 @@
       "startTime": 13.76,
       "endTime": 16.44,
       "german": "– Sehr gut! Die Party war super!",
-      "chinese": "- 非常好！聚会太棒了！"
+      "chinese": "– 非常好！派对太棒了！"
     },
     {
       "id": "c3",
@@ -27,7 +27,7 @@
       "startTime": 16.6,
       "endTime": 18.44,
       "german": "– International, oder?",
-      "chinese": "– 国际，对吗？"
+      "chinese": "– 挺国际化的，对吧？"
     },
     {
       "id": "c4",
@@ -35,7 +35,21 @@
       "startTime": 18.48,
       "endTime": 24.2,
       "german": "Marc kommt aus Frankreich, Sascha aus Russland und Selma aus Syrien.",
-      "chinese": "马克来自法国，萨沙来自俄罗斯，塞尔玛来自叙利亚。"
+      "chinese": "马克来自法国，萨沙来自俄罗斯，塞尔玛来自叙利亚。",
+      "liaisons": [
+        {
+          "phrase": "kommt aus",
+          "spoken": "komm-taus [kɔmt‿aʊ̯s]",
+          "type": "linking",
+          "note": "kommt 词尾 /t/ 直接与 aus 连读成“komm-taus”。"
+        },
+        {
+          "phrase": "und Selma",
+          "spoken": "un-Selma [ʊn ˈzɛlma]",
+          "type": "elision",
+          "note": "und 在辅音 Selma 前常脱落尾音 /d/，轻读为“un”。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +57,15 @@
       "startTime": 24.24,
       "endTime": 28.76,
       "german": "– Selma – ist sie … refugee?",
-      "chinese": "– 塞尔玛 – 她是……难民吗？"
+      "chinese": "– 塞尔玛——她是……难民吗？",
+      "liaisons": [
+        {
+          "phrase": "ist sie",
+          "spoken": "is-sie [ɪs ziː / ɪsːiː]",
+          "type": "assimilation",
+          "note": "ist 尾音 /t/ 在 /z/ 前常弱化脱落，两个 s 音平滑合并为“is-sie”。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +73,15 @@
       "startTime": 29.0,
       "endTime": 30.56,
       "german": "– Ja, sie ist ein Flüchtling.",
-      "chinese": "– 是的，她是难民。"
+      "chinese": "– 是的，她是难民。",
+      "liaisons": [
+        {
+          "phrase": "ist ein",
+          "spoken": "is-tein [ɪst‿aɪ̯n]",
+          "type": "linking",
+          "note": "ist 尾音 /t/ 与不定冠词 ein 连读成“is-tein”。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -67,7 +97,15 @@
       "startTime": 32.36,
       "endTime": 34.4,
       "german": "– Darf Selma in Deutschland bleiben?",
-      "chinese": "– 塞尔玛可以留在德国吗？"
+      "chinese": "– 塞尔玛可以留在德国吗？",
+      "liaisons": [
+        {
+          "phrase": "Selma in",
+          "spoken": "Sel-ma-in [ˈzɛlma‿ɪn]",
+          "type": "linking",
+          "note": "元音结尾与元音开头连读时喉塞音弱化，自然过渡不停顿。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +113,15 @@
       "startTime": 34.44,
       "endTime": 37.44,
       "german": "– Keine Ahnung. Sie hat noch keine Aufenthaltserlaubnis.",
-      "chinese": "- 不知道。她还没有居留证。"
+      "chinese": "– 我也不知道。她还没有居留许可。",
+      "liaisons": [
+        {
+          "phrase": "Keine Ahnung",
+          "spoken": "kei-ne‿Ahnung [ˈkaɪ̯nə‿aːnʊŋ]",
+          "type": "linking",
+          "note": "前词尾弱读元音 -e 顺滑过渡到 Ahnung，弱化喉塞音使语气更自然。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +129,7 @@
       "startTime": 37.48,
       "endTime": 39.36,
       "german": "– Sie spricht sehr gut Deutsch!",
-      "chinese": "– 她德语说得很好！"
+      "chinese": "– 她德语说得真好！"
     },
     {
       "id": "c11",
@@ -91,7 +137,21 @@
       "startTime": 39.4,
       "endTime": 43.88,
       "german": "– Stimmt. Sie macht einen Deutschkurs und lernt sehr schnell.",
-      "chinese": "- 真的。她正在学习德语课程并且学得很快。"
+      "chinese": "– 没错。她在上一门德语课，而且学得非常快。",
+      "liaisons": [
+        {
+          "phrase": "macht einen",
+          "spoken": "mach-teinen [maxt‿aɪ̯nən]",
+          "type": "linking",
+          "note": "macht 尾音 /t/ 与 einen 连读，且 einen 末尾常弱化为成音节鼻音。"
+        },
+        {
+          "phrase": "und lernt",
+          "spoken": "un-lernt [ʊn lɛɐ̯nt]",
+          "type": "elision",
+          "note": "und 在辅音 /l/ 前词尾 /d/ 常脱落，仅留“un”一带而过。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +159,15 @@
       "startTime": 44.48,
       "endTime": 47.48,
       "german": "Und welche Sprachen sprichst du, Nico?",
-      "chinese": "尼科，你会说什么语言？"
+      "chinese": "那尼科，你会说哪些语言？",
+      "liaisons": [
+        {
+          "phrase": "sprichst du",
+          "spoken": "sprichs-tu [ˈʃpʁɪçstu]",
+          "type": "assimilation",
+          "note": "sprichst 尾音 /t/ 与 du 词首 /d/ 同化融合，听感接近“sprichs-tu”。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +175,15 @@
       "startTime": 48.84,
       "endTime": 51.96,
       "german": "– Englisch. Na ja ... ein bisschen.",
-      "chinese": "- 英语。嗯……一点点。"
+      "chinese": "– 英语。嗯……会一点点。",
+      "liaisons": [
+        {
+          "phrase": "ein bisschen",
+          "spoken": "eim bis-chen [aɪ̯m ˈbɪsçən]",
+          "type": "assimilation",
+          "note": "受后面双唇音 /b/ 影响，ein 尾音 /n/ 常同化为双唇鼻音 /m/。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +191,15 @@
       "startTime": 52.0,
       "endTime": 55.48,
       "german": "– Und Spanisch und ein bisschen Deutsch.",
-      "chinese": "– 还有西班牙语和一点德语。"
+      "chinese": "– 还有西班牙语和一点点德语。",
+      "liaisons": [
+        {
+          "phrase": "und ein",
+          "spoken": "un-dein [ʊnt‿aɪ̯n]",
+          "type": "linking",
+          "note": "und 与元音词 ein 连读成“un-dein”，语流顺畅不顿挫。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +207,21 @@
       "startTime": 55.6,
       "endTime": 62.12,
       "german": "– Ja, ich spreche Spanisch, ein bisschen Englisch und ein bisschen Deutsch.",
-      "chinese": "– 是的，我会说西班牙语、一点英语和一点德语。"
+      "chinese": "– 是的，我会说西班牙语、一点英语和一点德语。",
+      "liaisons": [
+        {
+          "phrase": "ein bisschen",
+          "spoken": "eim bis-chen [aɪ̯m ˈbɪsçən]",
+          "type": "assimilation",
+          "note": "受后面双唇音 /b/ 影响，ein 尾音 /n/ 同化为 /m/，连读如“eim bis-chen”。"
+        },
+        {
+          "phrase": "und ein",
+          "spoken": "un-dein [ʊnt‿aɪ̯n]",
+          "type": "linking",
+          "note": "und 与 ein 连读成“un-dein”，保持轻快流畅的节奏。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +229,15 @@
       "startTime": 63.12,
       "endTime": 64.96,
       "german": "Welche Sprachen sprichst du?",
-      "chinese": "你会说哪几种语言？"
+      "chinese": "你会说哪些语言？",
+      "liaisons": [
+        {
+          "phrase": "sprichst du",
+          "spoken": "sprichs-tu [ˈʃpʁɪçstu]",
+          "type": "assimilation",
+          "note": "sprichst 尾音 /t/ 与 du 的 /d/ 同化合并，听起来像“sprichs-tu”。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +245,15 @@
       "startTime": 65.12,
       "endTime": 70.2,
       "german": "– Ich spreche Deutsch, Englisch und Italienisch, aber sehr schlecht.",
-      "chinese": "– 我会说德语、英语和意大利语，但很差。"
+      "chinese": "– 我会说德语、英语和意大利语，但说得很差。",
+      "liaisons": [
+        {
+          "phrase": "und Italienisch",
+          "spoken": "un-dItalienisch [ʊnt‿iˈtaːli̯eːnɪʃ]",
+          "type": "linking",
+          "note": "und 与元音词 Italienisch 连读，带出连贯的“un-dI”音节。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +261,21 @@
       "startTime": 71.8,
       "endTime": 74.28,
       "german": "– Woher kommst du? Welche Sprachen sprichst du?",
-      "chinese": "- 你从哪里来的？你会说哪几种语言？"
+      "chinese": "– 你来自哪里？你会说哪些语言？",
+      "liaisons": [
+        {
+          "phrase": "kommst du",
+          "spoken": "komms-tu [ˈkɔmstu]",
+          "type": "assimilation",
+          "note": "kommst 尾音 /t/ 与 du 词首 /d/ 同化，口语连读如“komms-tu”。"
+        },
+        {
+          "phrase": "sprichst du",
+          "spoken": "sprichs-tu [ˈʃpʁɪçstu]",
+          "type": "assimilation",
+          "note": "sprichst 尾音 /t/ 与 du 的 /d/ 同化融合，听感接近“sprichs-tu”。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +283,15 @@
       "startTime": 74.32,
       "endTime": 75.56,
       "german": "– Ich komme aus Thailand.",
-      "chinese": "– 我来自泰国。"
+      "chinese": "– 我来自泰国。",
+      "liaisons": [
+        {
+          "phrase": "komme aus",
+          "spoken": "kom-maus [ˈkɔm‿aʊ̯s]",
+          "type": "elision",
+          "note": "komme 词尾弱读 -e 脱落，/m/ 直接与后面的 aus 连读。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +299,15 @@
       "startTime": 75.64,
       "endTime": 81.0,
       "german": "Ich spreche Thai, Chinesisch, Englisch, Deutsch, Französisch und Italienisch.",
-      "chinese": "我会说泰语、汉语、英语、德语、法语和意大利语。"
+      "chinese": "我会说泰语、汉语、英语、德语、法语和意大利语。",
+      "liaisons": [
+        {
+          "phrase": "und Italienisch",
+          "spoken": "un-dItalienisch [ʊnt‿iˈtaːli̯eːnɪʃ]",
+          "type": "linking",
+          "note": "und 与元音开头的 Italienisch 连读，顺滑过渡不停顿。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +315,7 @@
       "startTime": 81.04,
       "endTime": 82.24,
       "german": "– Wow.",
-      "chinese": "-哇。"
+      "chinese": "– 哇。"
     },
     {
       "id": "c22",
@@ -179,7 +323,7 @@
       "startTime": 83.24,
       "endTime": 84.72,
       "german": "– Freunde!",
-      "chinese": "- 朋友们！"
+      "chinese": "– 朋友们！"
     },
     {
       "id": "c23",
@@ -187,7 +331,15 @@
       "startTime": 85.68,
       "endTime": 87.84,
       "german": "So, kommt mal schnell her!",
-      "chinese": "所以，快点过来吧！"
+      "chinese": "好了，大家快过来一下！",
+      "liaisons": [
+        {
+          "phrase": "kommt mal",
+          "spoken": "komm-mal [kɔm maːl]",
+          "type": "assimilation",
+          "note": "kommt 词尾 /t/ 夹在两个 /m/ 之间极易弱化脱落，连读成“komm-mal”。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +347,21 @@
       "startTime": 88.56,
       "endTime": 94.24,
       "german": "Das Foto von deiner Tante Yara. Es gibt eine Antwort und eine Adresse.",
-      "chinese": "你雅拉阿姨的照片。有一个答案和一个地址。"
+      "chinese": "你雅拉阿姨那张照片有消息了，对方发来了回复和地址。",
+      "liaisons": [
+        {
+          "phrase": "gibt eine",
+          "spoken": "gib-teine [ɡɪpt‿aɪ̯nə]",
+          "type": "linking",
+          "note": "gibt 尾音 /t/ 直接与 eine 连读成“gib-teine”，中间不顿开。"
+        },
+        {
+          "phrase": "und eine",
+          "spoken": "un-deine [ʊnt‿aɪ̯nə]",
+          "type": "linking",
+          "note": "und 与 eine 连读成“un-deine”，句末核心词 Adresse 重读。"
+        }
+      ]
     }
   ]
 }

@@ -11,7 +11,7 @@
       "startTime": 7.24,
       "endTime": 9.16,
       "german": "– Was brauchen wir noch?",
-      "chinese": "- 我们还需要什么？"
+      "chinese": "– 我们还需要带什么？"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 9.24,
       "endTime": 10.84,
       "german": "– Wir müssen die Ballpumpe noch mitnehmen!",
-      "chinese": "– 我们还是得带着球泵！"
+      "chinese": "– 我们还得带上打气筒！",
+      "liaisons": [
+        {
+          "phrase": "mitnehmen",
+          "spoken": "mit-ne-hm̩ [ˈmɪtneːm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在鼻音 m 后发生同化弱读，m 后直接带出成音节鼻音，跟读时尾音收干脆。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,15 @@
       "startTime": 10.88,
       "endTime": 11.8,
       "german": "– Hab ich schon.",
-      "chinese": "- 我已经有了。"
+      "chinese": "– 我已经带上了。",
+      "liaisons": [
+        {
+          "phrase": "Hab ich",
+          "spoken": "ha-bich [haːb‿ɪç]",
+          "type": "linking",
+          "note": "habe 弱读省去词尾 -e 后，尾音 b 直接与 ich 连读，听起来像一个双音节词。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +51,15 @@
       "startTime": 11.92,
       "endTime": 13.4,
       "german": "– Und die Fußbälle.",
-      "chinese": "– 还有足球。"
+      "chinese": "– 还有足球。",
+      "liaisons": [
+        {
+          "phrase": "Und die",
+          "spoken": "un-die [ʊn‿diː]",
+          "type": "assimilation",
+          "note": "und 词尾清化音 t 在同部位辅音 d 前脱落同化，连读成 un-die，只发一次 d 音。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +67,15 @@
       "startTime": 14.32,
       "endTime": 15.84,
       "german": "– Sie liegen hinter dir.",
-      "chinese": "– 他们在你身后。"
+      "chinese": "– 它们就在你身后呢。",
+      "liaisons": [
+        {
+          "phrase": "liegen",
+          "spoken": "lie-gŋ̍ [ˈliːɡŋ̍]",
+          "type": "assimilation",
+          "note": "词尾 -en 在软腭音 g 后同化为成音节鼻音 [ŋ̍]，省去中间元音，气流从鼻腔自然送出。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +83,7 @@
       "startTime": 16.6,
       "endTime": 17.56,
       "german": "– Oh!",
-      "chinese": "-哦！"
+      "chinese": "– 哦！"
     },
     {
       "id": "c7",
@@ -59,7 +91,21 @@
       "startTime": 19.4,
       "endTime": 22.72,
       "german": "– Ich hab zwei neue gekauft und Würste zum Grillen,",
-      "chinese": "– 我买了两个新的和烤香肠，"
+      "chinese": "– 我买了两个新球，还有烤香肠，",
+      "liaisons": [
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hab [ɪç‿hap]",
+          "type": "elision",
+          "note": "口语中第一人称动词 hab 常省去词尾 -e，短促收尾，比书面语 habe 更轻快自然。"
+        },
+        {
+          "phrase": "zum",
+          "spoken": "zum [t͡sʊm]",
+          "type": "contraction",
+          "note": "介词 zu 与定冠词 dem 缩略融合为 zum，读作短促轻读的 [t͡sʊm]，重心在后面的名词上。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +113,15 @@
       "startTime": 22.76,
       "endTime": 25.16,
       "german": "Getränke und Hütchen zum Trainieren.",
-      "chinese": "训练用饮料和甜筒。"
+      "chinese": "饮料和训练用的标志桶。",
+      "liaisons": [
+        {
+          "phrase": "zum",
+          "spoken": "zum [t͡sʊm]",
+          "type": "contraction",
+          "note": "zu 与 dem 缩略为 zum，弱读轻带过，将重音放到后面的动词名词化成分 Trainieren 上。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +129,7 @@
       "startTime": 25.32,
       "endTime": 27.56,
       "german": "– Toll! Waren die Fußbälle teuer?",
-      "chinese": "- 伟大的！足球贵吗？"
+      "chinese": "– 太棒了！这些足球贵吗？"
     },
     {
       "id": "c10",
@@ -83,7 +137,15 @@
       "startTime": 27.72,
       "endTime": 29.32,
       "german": "– Nein, die waren superbillig.",
-      "chinese": "– 不，它们非常便宜。"
+      "chinese": "– 不，特别便宜。",
+      "liaisons": [
+        {
+          "phrase": "waren",
+          "spoken": "wa-rn̩ [ˈvaːʁn̩]",
+          "type": "elision",
+          "note": "词尾 -en 中的非重读元音 e 常弱化脱落，r 与 n 紧连带过，口语中常接近单音节。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +153,15 @@
       "startTime": 29.4,
       "endTime": 32.64,
       "german": "Ein Ball hat 4,99 Euro gekostet, weniger als die Getränke.",
-      "chinese": "一个球的价格是 4.99 欧元，比饮料还便宜。"
+      "chinese": "一个球才花了 4.99 欧元，比饮料还便宜。",
+      "liaisons": [
+        {
+          "phrase": "weniger als",
+          "spoken": "we-ni-gɐ‿als [ˈveːnɪɡɐ‿als]",
+          "type": "linking",
+          "note": "weniger 词尾 -er 弱化为央元音 [ɐ] 后直接滑向 als 词首元音，减少喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +169,15 @@
       "startTime": 32.76,
       "endTime": 35.12,
       "german": "– Tja, Verpflegung ist immer am teuersten.",
-      "chinese": "– 嗯，食物总是最贵的。"
+      "chinese": "– 嗯，吃喝补给总是最贵的。",
+      "liaisons": [
+        {
+          "phrase": "ist immer",
+          "spoken": "is-tim-mɐ [ɪs(t)‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "ist 词尾 t 常弱读或轻擦化，与后面 immer 的词首元音连读，听感接近 is-immer。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +185,7 @@
       "startTime": 36.2,
       "endTime": 37.04,
       "german": "Hey, Nico.",
-      "chinese": "嘿，尼科。"
+      "chinese": "嗨，尼科。"
     },
     {
       "id": "c14",
@@ -115,7 +193,7 @@
       "startTime": 37.08,
       "endTime": 37.68,
       "german": "– Hey.",
-      "chinese": "-嘿。"
+      "chinese": "– 嗨。"
     },
     {
       "id": "c15",
@@ -123,7 +201,15 @@
       "startTime": 37.72,
       "endTime": 38.72,
       "german": "– Bist du bereit?",
-      "chinese": "- 你准备好了吗？"
+      "chinese": "– 你准备好了吗？",
+      "liaisons": [
+        {
+          "phrase": "Bist du",
+          "spoken": "bis-tu / bis-te [ˈbɪstə]",
+          "type": "contraction",
+          "note": "bist 与 du 在快语速中常发生音节缩合，t 与 d 合并，常弱读成 biste。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +217,21 @@
       "startTime": 38.84,
       "endTime": 42.64,
       "german": "– Na ja, ich hab keine Fußballschuhe mit, aber es geht schon.",
-      "chinese": "– 嗯，我没有带足球鞋，但没关系。"
+      "chinese": "– 唔，我没带足球鞋，不过凑合踢没问题。",
+      "liaisons": [
+        {
+          "phrase": "ich hab",
+          "spoken": "ich hab [ɪç‿hap]",
+          "type": "elision",
+          "note": "口语中 habe 省略词尾 -e 变为 hab，与主语 ich 紧凑连读，节奏更轻快。"
+        },
+        {
+          "phrase": "aber es",
+          "spoken": "a-bɐ‿es [ˈaːbɐ‿ɛs]",
+          "type": "linking",
+          "note": "aber 词尾 -er 读作央元音 [ɐ]，直接与 es 连读过渡，中间不刻意断开。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +239,15 @@
       "startTime": 42.68,
       "endTime": 43.8,
       "german": "– Welche Schuhgröße hast du?",
-      "chinese": "– 您的鞋码是多少？"
+      "chinese": "– 你穿多大码的鞋？",
+      "liaisons": [
+        {
+          "phrase": "hast du",
+          "spoken": "has-tu / has-te [ˈhastə]",
+          "type": "contraction",
+          "note": "hast 与 du 连读并缩合，t 与 d 同化只发一次 t 音，du 常弱化为 te。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +255,7 @@
       "startTime": 43.84,
       "endTime": 45.8,
       "german": "– Warte! Warte!",
-      "chinese": "- 等待！等待！"
+      "chinese": "– 等等！等一下！"
     },
     {
       "id": "c19",
@@ -155,7 +263,7 @@
       "startTime": 47.04,
       "endTime": 47.8,
       "german": "– Hepp!",
-      "chinese": "- 嘿！"
+      "chinese": "– 嘿！"
     },
     {
       "id": "c20",
@@ -163,7 +271,21 @@
       "startTime": 50.2,
       "endTime": 54.08,
       "german": "Hey, nicht schlecht. Du bist ja viel zu gut für uns.",
-      "chinese": "嘿，还不错。你对我们来说太好了。"
+      "chinese": "嘿，不错嘛！你对我们来说太强了。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "日常口语中 nicht 词尾的清塞音 -t 经常脱落，轻读为 nich，顺滑带出后面的形容词。"
+        },
+        {
+          "phrase": "für uns",
+          "spoken": "fü-runs [fyːɐ̯‿ʊns]",
+          "type": "linking",
+          "note": "介词 für 尾音与元音开头的 uns 连读，r 轻滑向 u，保持语流不断开。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +293,7 @@
       "startTime": 54.16,
       "endTime": 56.56,
       "german": "– Probier die mal. Eins, zwei …",
-      "chinese": "– 试试这些。一二……"
+      "chinese": "– 你试试这双。一、二……"
     },
     {
       "id": "c22",
@@ -179,7 +301,15 @@
       "startTime": 58.32,
       "endTime": 61.84,
       "german": "– Pflaster und Verbände. Irgendeiner verletzt sich immer.",
-      "chinese": "– 膏药和绷带。总会有人受伤。"
+      "chinese": "– 创可贴和绷带。总会有人受伤的。",
+      "liaisons": [
+        {
+          "phrase": "sich immer",
+          "spoken": "si-chim-mɐ [zɪç‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "反身代词 sich 词尾擦音与 immer 词首元音连读，弱化喉塞音，听感像 sich-immer。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +317,21 @@
       "startTime": 61.92,
       "endTime": 63.96,
       "german": "Tarek hat sich beim letzten Mal am Knie verletzt.",
-      "chinese": "塔里克上次膝盖受伤了。"
+      "chinese": "塔里克上次就伤到膝盖了。",
+      "liaisons": [
+        {
+          "phrase": "beim",
+          "spoken": "beim [baɪ̯m]",
+          "type": "contraction",
+          "note": "介词 bei 与定冠词 dem 缩略为 beim，读作紧凑单音节 [baɪ̯m]。"
+        },
+        {
+          "phrase": "letzten Mal",
+          "spoken": "letz-tn̩ Mal [ˈlɛt͡stn̩ maːl]",
+          "type": "assimilation",
+          "note": "letzten 词尾 -en 在 t 后弱化为成音节鼻音 [n̩]，顺滑过渡到后面的 Mal。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +339,15 @@
       "startTime": 64.0,
       "endTime": 65.44,
       "german": "– Ich konnte zwei Tage nicht laufen.",
-      "chinese": "– 我已经两天不能走路了。"
+      "chinese": "– 我有两天都走不了路。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "口语快读中 nicht 词尾的 -t 常被吞掉，弱读成 nich，直接衔接后面的 laufen。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +355,15 @@
       "startTime": 66.0,
       "endTime": 67.4,
       "german": "– Die Schuhe passen. Vielen Dank!",
-      "chinese": "– 鞋子合脚。谢谢你！"
+      "chinese": "– 这双鞋很合脚。非常感谢！",
+      "liaisons": [
+        {
+          "phrase": "Vielen Dank",
+          "spoken": "vie-ln̩ Dank [ˈfiːlən daŋk]",
+          "type": "assimilation",
+          "note": "vielen 词尾 -en 弱化为成音节鼻音 [n̩]，与后面的 d 同部位顺滑连缀。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +371,7 @@
       "startTime": 67.52,
       "endTime": 68.52,
       "german": "– Perfekt!",
-      "chinese": "- 完美的！"
+      "chinese": "– 完美！"
     },
     {
       "id": "c27",
@@ -219,7 +379,21 @@
       "startTime": 68.92,
       "endTime": 70.36,
       "german": "Ich find’s super, dass du mitkommst!",
-      "chinese": "我认为你能和我们一起去真是太好了！"
+      "chinese": "你能一起来真是太棒了！",
+      "liaisons": [
+        {
+          "phrase": "find’s",
+          "spoken": "finds [fɪnt͡s]",
+          "type": "contraction",
+          "note": "动词 finde 省略词尾 -e 并与 es 缩略为 find’s，注意撇号后发紧凑的 [t͡s] 音。"
+        },
+        {
+          "phrase": "dass du",
+          "spoken": "das-tu / das-te [ˈdastə]",
+          "type": "contraction",
+          "note": "连词 dass 与代词 du 在口语中常连读缩合，du 弱化为 te，跟读时一气呵成。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +401,7 @@
       "startTime": 73.6,
       "endTime": 75.0,
       "german": "– Es geht los!",
-      "chinese": "- 开始了！"
+      "chinese": "– 我们开始吧！"
     }
   ]
 }

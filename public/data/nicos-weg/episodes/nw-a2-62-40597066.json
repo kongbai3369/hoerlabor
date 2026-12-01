@@ -19,7 +19,7 @@
       "startTime": 10.4,
       "endTime": 11.84,
       "german": "– Ja?",
-      "chinese": "- 是的？"
+      "chinese": "– 嗯？"
     },
     {
       "id": "c3",
@@ -27,7 +27,7 @@
       "startTime": 15.2,
       "endTime": 19.16,
       "german": "– Lisa hat mir gesagt, dass Selma bald Geburtstag hat.",
-      "chinese": "– 丽莎告诉我塞尔玛的生日快到了。"
+      "chinese": "– 丽莎跟我说，塞尔玛快过生日了。"
     },
     {
       "id": "c4",
@@ -43,7 +43,15 @@
       "startTime": 20.72,
       "endTime": 22.72,
       "german": "– Eine Freundin von mir. Ich möchte ihr etwas schenken.",
-      "chinese": "– 我的一个朋友。我想给她一些东西。"
+      "chinese": "– 我的一个朋友。我想送她件礼物。",
+      "liaisons": [
+        {
+          "phrase": "möchte ihr",
+          "spoken": "möcht ihr [ˈmœçt‿iːɐ̯]",
+          "type": "elision",
+          "note": "möchte 词尾 -e 在日常口语中常轻化，直接与 ihr 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +59,7 @@
       "startTime": 22.8,
       "endTime": 24.08,
       "german": "– Aha.",
-      "chinese": "– 啊。"
+      "chinese": "– 哦，这样啊。"
     },
     {
       "id": "c7",
@@ -59,7 +67,15 @@
       "startTime": 24.76,
       "endTime": 26.44,
       "german": "– Ich möchte ihr ein Fahrrad schenken.",
-      "chinese": "– 我想给她一辆自行车。"
+      "chinese": "– 我想送她一辆自行车。",
+      "liaisons": [
+        {
+          "phrase": "ihr ein",
+          "spoken": "ih-rein [iːɐ̯‿aɪ̯n]",
+          "type": "linking",
+          "note": "ihr 与不定冠词 ein 在快语速中弱化喉塞音并连读。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +83,7 @@
       "startTime": 26.84,
       "endTime": 27.48,
       "german": "– Was?",
-      "chinese": "- 什么？"
+      "chinese": "– 什么？"
     },
     {
       "id": "c9",
@@ -75,7 +91,21 @@
       "startTime": 27.52,
       "endTime": 29.4,
       "german": "Das kannst du dir doch gar nicht leisten.",
-      "chinese": "你根本买不起。"
+      "chinese": "你根本负担不起呀。",
+      "liaisons": [
+        {
+          "phrase": "kannst du",
+          "spoken": "kanns-tu / kanns-te [ˈkanstə]",
+          "type": "contraction",
+          "note": "kannst du 在口语中常缩略融合为 kannste，d 音弱化。"
+        },
+        {
+          "phrase": "gar nicht",
+          "spoken": "gar nich [ɡaːɐ̯ nɪç]",
+          "type": "elision",
+          "note": "口语中 nicht 词尾 -t 常弱读脱落，听起来像 gar nich。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +113,7 @@
       "startTime": 29.44,
       "endTime": 31.2,
       "german": "– Es muss ja auch kein neues Fahrrad sein.",
-      "chinese": "– 它不一定是一辆新自行车。"
+      "chinese": "– 也不一定要买新的自行车嘛。"
     },
     {
       "id": "c11",
@@ -91,7 +121,15 @@
       "startTime": 31.68,
       "endTime": 33.12,
       "german": "– Du meinst ein gebrauchtes?",
-      "chinese": "– 你是说二手的吗？"
+      "chinese": "– 你是说二手的？",
+      "liaisons": [
+        {
+          "phrase": "meinst ein",
+          "spoken": "meins-tein [ˈmaɪ̯nst‿aɪ̯n]",
+          "type": "linking",
+          "note": "meinst 尾音 -t 与 ein 首元音弱化喉塞音后连读成 meins-tein。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +137,21 @@
       "startTime": 33.16,
       "endTime": 35.6,
       "german": "– Ja, ich schenke ihr ein gebrauchtes Fahrrad.",
-      "chinese": "– 是的，我会给她一辆二手自行车。"
+      "chinese": "– 对，我想送她一辆二手自行车。",
+      "liaisons": [
+        {
+          "phrase": "schenke ihr",
+          "spoken": "schenk ihr [ˈʃɛŋk‿iːɐ̯]",
+          "type": "elision",
+          "note": "schenke 词尾 -e 常轻化脱落，直接与 ihr 连读。"
+        },
+        {
+          "phrase": "ihr ein",
+          "spoken": "ih-rein [iːɐ̯‿aɪ̯n]",
+          "type": "linking",
+          "note": "ihr 与 ein 紧接连读，弱化喉塞音使节奏更流畅。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +159,21 @@
       "startTime": 36.12,
       "endTime": 39.56,
       "german": "– Das ist aber immer noch ziemlich teuer für ein Geburtstagsgeschenk.",
-      "chinese": "– 但这对于生日礼物来说还是相当昂贵的。"
+      "chinese": "– 不过作为生日礼物，那也还是挺贵的。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 跨词连读成 da-sist，减少词间停顿。"
+        },
+        {
+          "phrase": "für ein",
+          "spoken": "fü-rein [fyːɐ̯‿aɪ̯n]",
+          "type": "linking",
+          "note": "介词 für 与 ein 连读，弱化喉塞音后顺滑衔接。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -123,7 +189,15 @@
       "startTime": 42.36,
       "endTime": 44.32,
       "german": "– Das ist wirklich nett von dir.",
-      "chinese": "– 你真是太好了。"
+      "chinese": "– 你人真好。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 与 ist 连读成 da-sist，日常口语极少分开停顿。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +205,15 @@
       "startTime": 44.84,
       "endTime": 48.76,
       "german": "Aber du solltest vielleicht mehr Zeit mit der Suche nach einer Arbeit verbringen.",
-      "chinese": "但您可能想花更多时间找工作。"
+      "chinese": "但你也许该多花点时间找份工作。",
+      "liaisons": [
+        {
+          "phrase": "nach einer",
+          "spoken": "na-cheiner [naːx‿ˈaɪ̯nɐ]",
+          "type": "linking",
+          "note": "nach 尾辅音 ch 与 einer 首元音连读，读作 na-cheiner。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +221,15 @@
       "startTime": 48.8,
       "endTime": 51.4,
       "german": "– Mach dir keine Sorgen. Ich finde bald etwas.",
-      "chinese": "- 不用担心。我很快就会找到一些东西。"
+      "chinese": "– 别担心，我很快就会找到工作的。",
+      "liaisons": [
+        {
+          "phrase": "bald etwas",
+          "spoken": "bal-detwas [balt‿ˈɛtvas]",
+          "type": "linking",
+          "note": "bald 尾音 d 清化为 [t] 并与 etwas 首元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +237,7 @@
       "startTime": 51.44,
       "endTime": 52.36,
       "german": "– Bestimmt.",
-      "chinese": "- 当然。"
+      "chinese": "– 肯定的。"
     },
     {
       "id": "c19",
@@ -155,7 +245,15 @@
       "startTime": 52.96,
       "endTime": 56.12,
       "german": "Bis dahin musst du deinen Freundinnen eben preiswerte Geschenke kaufen.",
-      "chinese": "在那之前，你只需要给你的朋友买便宜的礼物就可以了。"
+      "chinese": "在那之前，你只好给朋友们买些实惠的礼物喽。",
+      "liaisons": [
+        {
+          "phrase": "musst du",
+          "spoken": "muss-tu / muss-te [ˈmʊstə]",
+          "type": "contraction",
+          "note": "musst du 在口语中常融合为 musste，d 音被同化弱读。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +261,15 @@
       "startTime": 56.72,
       "endTime": 59.64,
       "german": "– Bitte, Tante Yara. Du kannst doch bestimmt ein …",
-      "chinese": "– 拜托，亚拉阿姨。你当然可以……"
+      "chinese": "– 求你了，亚拉阿姨。你肯定能……",
+      "liaisons": [
+        {
+          "phrase": "bestimmt ein",
+          "spoken": "bestimm-tein [bəˈʃtɪmt‿aɪ̯n]",
+          "type": "linking",
+          "note": "bestimmt 尾音 -t 与 ein 首元音连读，减弱喉塞音顺滑过渡。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +277,15 @@
       "startTime": 60.32,
       "endTime": 61.8,
       "german": "gebrauchtes Fahrrad finden.",
-      "chinese": "找到一辆二手自行车。"
+      "chinese": "找到一辆二手自行车的。",
+      "liaisons": [
+        {
+          "phrase": "finden",
+          "spoken": "fin-dn̩ [ˈfɪndn̩]",
+          "type": "assimilation",
+          "note": "finden 词尾 -en 在口语中常同化为成音节鼻音 [n̩]。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +293,15 @@
       "startTime": 61.84,
       "endTime": 64.84,
       "german": "Ich zahle dir das Geld auch so schnell wie möglich zurück.",
-      "chinese": "我也会尽快把钱还给你。"
+      "chinese": "我也会尽快把钱还给你的。",
+      "liaisons": [
+        {
+          "phrase": "zahle dir",
+          "spoken": "zahl dir [ˈt͡saːl diːɐ̯]",
+          "type": "elision",
+          "note": "zahle 词尾 -e 在日常快语速中常弱化脱落，顺滑连向 dir。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +309,15 @@
       "startTime": 66.28,
       "endTime": 67.88,
       "german": "– Wann ist denn der Geburtstag?",
-      "chinese": "- 你的生日是什么时候？"
+      "chinese": "– 那她什么时候过生日？",
+      "liaisons": [
+        {
+          "phrase": "ist denn",
+          "spoken": "is denn [ɪs dɛn]",
+          "type": "elision",
+          "note": "ist 在 denn 前词尾 -t 常同化脱落，连说成 is denn。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +325,21 @@
       "startTime": 68.36,
       "endTime": 70.84,
       "german": "– Bald. Ich finde es heut noch heraus!",
-      "chinese": "- 很快。我今天就知道了！"
+      "chinese": "– 很快了。我今天就去打听清楚！",
+      "liaisons": [
+        {
+          "phrase": "finde es",
+          "spoken": "find es / find’s [ˈfɪnd‿əs]",
+          "type": "linking",
+          "note": "finde 尾音 -e 弱化，与弱读代词 es 连读，听感偏紧凑。"
+        },
+        {
+          "phrase": "heut",
+          "spoken": "heut [hɔɪ̯t]",
+          "type": "elision",
+          "note": "heute 词尾 -e 脱落后的口语常用形式，节奏更短促。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +347,7 @@
       "startTime": 70.88,
       "endTime": 72.52,
       "german": "– Na schön.",
-      "chinese": "- 好的。"
+      "chinese": "– 那好吧。"
     },
     {
       "id": "c26",
@@ -211,7 +355,7 @@
       "startTime": 73.6,
       "endTime": 75.8,
       "german": "– Danke, danke, danke, danke, danke, danke!",
-      "chinese": "– 谢谢你，谢谢你，谢谢你，谢谢你，谢谢你，谢谢你！"
+      "chinese": "– 谢谢，谢谢，谢谢，谢谢，谢谢，谢谢！"
     },
     {
       "id": "c27",
@@ -219,7 +363,21 @@
       "startTime": 75.84,
       "endTime": 78.52,
       "german": "– Ja. Ja, ist gut. Und jetzt pack mit an!",
-      "chinese": "- 是的。是的，这很好。现在就参与其中吧！"
+      "chinese": "– 行了，行了，知道了。现在赶紧搭把手干活吧！",
+      "liaisons": [
+        {
+          "phrase": "ist gut",
+          "spoken": "is gut [ɪs ɡuːt]",
+          "type": "elision",
+          "note": "口语中 ist 在辅音前词尾 -t 常弱读脱落，读成 is gut。"
+        },
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛt͡s]",
+          "type": "elision",
+          "note": "jetzt 词尾 -t 在快语速中常弱化脱落为 jetz。"
+        }
+      ]
     }
   ]
 }

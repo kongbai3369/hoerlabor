@@ -19,7 +19,15 @@
       "startTime": 15.48,
       "endTime": 18.28,
       "german": "– Hallo, Nico. Was ist denn los?",
-      "chinese": "– 你好，尼科。那么到底是怎么回事呢？"
+      "chinese": "– 嗨，尼科。怎么回事啊？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "Was 尾音与 ist 首元音连读，弱化喉塞音，听起来像一个音节。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,7 @@
       "startTime": 18.44,
       "endTime": 21.64,
       "german": "Ich musste bei meinen Eltern schon wieder einen Sprachkurs vorschieben.",
-      "chinese": "我不得不推迟与父母一起参加的另一门语言课程。"
+      "chinese": "我又不得不跟我爸妈拿去上语言课当借口了。"
     },
     {
       "id": "c4",
@@ -35,7 +43,7 @@
       "startTime": 21.76,
       "endTime": 22.96,
       "german": "– Das tut mir leid.",
-      "chinese": "- 我对此感到抱歉。"
+      "chinese": "– 真是难为你了。"
     },
     {
       "id": "c5",
@@ -43,7 +51,7 @@
       "startTime": 23.08,
       "endTime": 26.24,
       "german": "– Sie werden sehr wütend, wenn sie herausfinden, wo ich wirklich bin.",
-      "chinese": "– 当他们知道我到底在哪里时，他们会非常生气。"
+      "chinese": "– 要是他们发现我真正去了哪儿，肯定会气坏的。"
     },
     {
       "id": "c6",
@@ -51,7 +59,15 @@
       "startTime": 26.36,
       "endTime": 28.76,
       "german": "– Ich bin froh, dass du trotzdem gekommen bist.",
-      "chinese": "– 不管怎样我很高兴你能来。"
+      "chinese": "– 不过你能来，我还是很开心。",
+      "liaisons": [
+        {
+          "phrase": "gekommen bist",
+          "spoken": "gekomm’n bist [ɡəˈkɔm̩ bɪst]",
+          "type": "assimilation",
+          "note": "词尾 -en 在鼻音 m 后弱化同化，直接读成紧凑鼻音收尾。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +75,15 @@
       "startTime": 28.84,
       "endTime": 30.96,
       "german": "– Ich freu mich auch, dich zu sehen.",
-      "chinese": "– 我也很高兴见到你。"
+      "chinese": "– 我也很高兴见到你。",
+      "liaisons": [
+        {
+          "phrase": "freu",
+          "spoken": "freu [fʁɔɪ̯]",
+          "type": "elision",
+          "note": "第一人称动词 freue 口语常吞掉词尾 -e，直接读作单音节 freu。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +91,15 @@
       "startTime": 31.64,
       "endTime": 34.2,
       "german": "– Einen Moment! Nicht bewegen!",
-      "chinese": "- 等一下！别动！"
+      "chinese": "– 等一下！别动！",
+      "liaisons": [
+        {
+          "phrase": "Nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "口语中 nicht 在辅音前常省去词尾 -t，听感接近短促的 nich。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +107,15 @@
       "startTime": 48.88,
       "endTime": 51.08,
       "german": "Alles Gute zum Geburtstag!",
-      "chinese": "生日快乐！"
+      "chinese": "祝你生日快乐！",
+      "liaisons": [
+        {
+          "phrase": "zum",
+          "spoken": "zum [tsʊm]",
+          "type": "contraction",
+          "note": "介词 zu 与定冠词 dem 缩合为 zum，日常口语固定连读短音。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +123,7 @@
       "startTime": 51.92,
       "endTime": 53.48,
       "german": "– Mein Gott!",
-      "chinese": "- 我的上帝！"
+      "chinese": "– 我的天哪！"
     },
     {
       "id": "c11",
@@ -91,7 +131,15 @@
       "startTime": 54.8,
       "endTime": 56.64,
       "german": "– Ich hatte das Gefühl, du kannst es brauchen.",
-      "chinese": "– 我有预感你可能需要它。"
+      "chinese": "– 我有种预感，你正好用得上它。",
+      "liaisons": [
+        {
+          "phrase": "kannst es",
+          "spoken": "kann-stes [kanst‿əs]",
+          "type": "linking",
+          "note": "kannst 尾音 t 与弱读代词 es 连读，跟读时勿停顿。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +147,7 @@
       "startTime": 63.48,
       "endTime": 65.04,
       "german": "– Ich bin so glücklich!",
-      "chinese": "- 我太高兴了！"
+      "chinese": "– 我太开心了！"
     },
     {
       "id": "c13",
@@ -107,7 +155,7 @@
       "startTime": 65.08,
       "endTime": 66.72,
       "german": "So ein schönes Fahrrad!",
-      "chinese": "多么漂亮的自行车啊！"
+      "chinese": "多漂亮的自行车啊！"
     },
     {
       "id": "c14",
@@ -115,7 +163,15 @@
       "startTime": 67.44,
       "endTime": 69.16,
       "german": "Ist das wirklich für mich? – Mhm.",
-      "chinese": "这真的是为了我吗？ – 嗯。"
+      "chinese": "这真的是送给我的吗？ – 嗯。",
+      "liaisons": [
+        {
+          "phrase": "Ist das",
+          "spoken": "is-das [ɪs das]",
+          "type": "elision",
+          "note": "Ist 词尾 -t 在浊辅音 d 前常被同化省去，快语速连成 is das。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +179,15 @@
       "startTime": 69.2,
       "endTime": 71.72,
       "german": "Das Fahrrad ist toll!",
-      "chinese": "自行车很棒！"
+      "chinese": "这辆自行车太棒了！",
+      "liaisons": [
+        {
+          "phrase": "ist toll",
+          "spoken": "is-toll [ɪs tɔl]",
+          "type": "assimilation",
+          "note": "前词尾 t 与后词首 t 同化合并，避免重复爆破，只发一个清晰 t。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +195,15 @@
       "startTime": 73.28,
       "endTime": 75.4,
       "german": "Und wenn meine Eltern fragen, woher ich es habe?",
-      "chinese": "如果我的父母问我从哪里得到它？"
+      "chinese": "可要是我爸妈问我这是哪儿来的怎么办？",
+      "liaisons": [
+        {
+          "phrase": "ich es",
+          "spoken": "i-ches [ɪç‿əs]",
+          "type": "linking",
+          "note": "ich 尾音 ç 与弱读代词 es 跨词连读，自然滑向后一元音。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +211,15 @@
       "startTime": 75.48,
       "endTime": 77.4,
       "german": "– Wenn deine Eltern fragen, woher du es hast,",
-      "chinese": "– 当你的父母问你从哪里得到它时，"
+      "chinese": "– 要是你爸妈问起这是从哪儿来的，",
+      "liaisons": [
+        {
+          "phrase": "fragen",
+          "spoken": "fra-gn̩ [ˈfʁaːɡŋ̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在软腭音 g 后常发生鼻音同化，弱读成成音节鼻音。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +227,21 @@
       "startTime": 77.44,
       "endTime": 79.96,
       "german": "dann sag einfach, es ist von Lisa.",
-      "chinese": "然后就说是丽莎发来的。"
+      "chinese": "你就直接说是丽莎送的。",
+      "liaisons": [
+        {
+          "phrase": "sag einfach",
+          "spoken": "sa-geinfach [zaːk‿ˈaɪ̯nfax]",
+          "type": "linking",
+          "note": "sag 尾辅音清化后与 einfach 首元音连读，弱化元音前喉塞音。"
+        },
+        {
+          "phrase": "es ist",
+          "spoken": "e-sist [ɛs‿ɪst]",
+          "type": "linking",
+          "note": "es 尾音 s 与 ist 首元音连读，同时注意 ist 句中可轻读。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +249,7 @@
       "startTime": 80.36,
       "endTime": 83.36,
       "german": "– Aber wenn meine Eltern sich bei ihr für das Fahrrad bedanken,",
-      "chinese": "– 但是当我的父母感谢她送来的自行车时，"
+      "chinese": "– 可要是我爸妈因为这辆自行车去谢她，"
     },
     {
       "id": "c20",
@@ -163,7 +257,7 @@
       "startTime": 83.4,
       "endTime": 84.8,
       "german": "dann wird sie sich doch wundern.",
-      "chinese": "那么她会感到惊讶。"
+      "chinese": "那她肯定会觉得莫名其妙啊。"
     },
     {
       "id": "c21",
@@ -171,7 +265,7 @@
       "startTime": 84.84,
       "endTime": 86.08,
       "german": "– Lisa weiß Bescheid.",
-      "chinese": "– 丽莎知道。"
+      "chinese": "– 丽莎事先知情。"
     },
     {
       "id": "c22",
@@ -179,7 +273,15 @@
       "startTime": 86.32,
       "endTime": 88.2,
       "german": "– Das ist fantastisch!",
-      "chinese": "- 这太棒了！"
+      "chinese": "– 这真是太棒了！",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 首元音跨词连读，是德语口语高频连音组合。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +289,21 @@
       "startTime": 88.4,
       "endTime": 91.72,
       "german": "Und heute Nachmittag darf ich eislaufen gehen. Das wird so cool!",
-      "chinese": "今天下午我可以去滑冰。这会太酷了！"
+      "chinese": "而且今天下午我还可以去滑冰。这简直太酷了！",
+      "liaisons": [
+        {
+          "phrase": "darf ich",
+          "spoken": "dar-fich [daʁf‿ɪç]",
+          "type": "linking",
+          "note": "darf 尾辅音 f 与 ich 首元音顺滑连读，省去喉塞音切分。"
+        },
+        {
+          "phrase": "gehen",
+          "spoken": "gehn [ɡeːn]",
+          "type": "elision",
+          "note": "动词不定式词尾 -en 在长元音后常吞音缩成单音节 gehn。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +311,15 @@
       "startTime": 91.8,
       "endTime": 93.76,
       "german": "– Dein Vater hat das erlaubt?",
-      "chinese": "– 你父亲允许这样做吗？"
+      "chinese": "– 你爸爸居然准你去了？",
+      "liaisons": [
+        {
+          "phrase": "das erlaubt",
+          "spoken": "da-serlaubt [das‿ɛɐ̯ˈlaʊ̯pt]",
+          "type": "linking",
+          "note": "das 尾音 s 与 erlaubt 首元音连读，跟读时把 s 带到下个音节。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +327,15 @@
       "startTime": 95.72,
       "endTime": 98.4,
       "german": "– Das ist der beste Geburtstag seit Langem!",
-      "chinese": "– 这是很长一段时间以来最好的生日！"
+      "chinese": "– 这是好久以来我过得最棒的一个生日！",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 首元音直接连读，整体轻快一气呵成。"
+        }
+      ]
     }
   ]
 }

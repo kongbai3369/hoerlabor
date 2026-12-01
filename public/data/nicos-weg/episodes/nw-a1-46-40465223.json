@@ -11,7 +11,7 @@
       "startTime": 15.64,
       "endTime": 17.96,
       "german": "– Hallo, ihr Lieben. Kommt rein!",
-      "chinese": "- 你好，亲爱的。进来！"
+      "chinese": "– 你们好呀！快请进！"
     },
     {
       "id": "c2",
@@ -19,7 +19,7 @@
       "startTime": 18.0,
       "endTime": 18.52,
       "german": "– Hallo!",
-      "chinese": "- 你好！"
+      "chinese": "– 您好！"
     },
     {
       "id": "c3",
@@ -27,7 +27,7 @@
       "startTime": 18.56,
       "endTime": 19.32,
       "german": "– Danke schön!",
-      "chinese": "- 非常感谢！"
+      "chinese": "– 谢谢您！"
     },
     {
       "id": "c4",
@@ -35,7 +35,15 @@
       "startTime": 19.36,
       "endTime": 21.72,
       "german": "– Wo sind deine Sachen? Ist das alles?",
-      "chinese": "– 你的东西在哪里？就这样？"
+      "chinese": "– 你的行李呢？就这些吗？",
+      "liaisons": [
+        {
+          "phrase": "Ist das",
+          "spoken": "is das [ɪs das]",
+          "type": "elision",
+          "note": "ist 词尾 -t 在辅音 d- 前常省音脱落，连读为 is das。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +51,7 @@
       "startTime": 21.76,
       "endTime": 22.28,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 对。"
     },
     {
       "id": "c6",
@@ -51,7 +59,7 @@
       "startTime": 22.32,
       "endTime": 24.0,
       "german": "– Ach herrje!",
-      "chinese": "- 哦亲爱的！"
+      "chinese": "– 哎呀天哪！"
     },
     {
       "id": "c7",
@@ -59,7 +67,15 @@
       "startTime": 24.04,
       "endTime": 26.76,
       "german": "– Danke noch mal, dass Nico ein paar Tage bei Ihnen wohnen kann.",
-      "chinese": "– 再次感谢您允许 Nico 与您一起度过几天。"
+      "chinese": "– 再次感谢您让尼科在您这儿住几天。",
+      "liaisons": [
+        {
+          "phrase": "noch mal",
+          "spoken": "noch-mal [nɔx maːl]",
+          "type": "assimilation",
+          "note": "noch 与 mal 顺滑连缀成一体，日常重音落在后面的 mal。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +83,15 @@
       "startTime": 26.8,
       "endTime": 28.76,
       "german": "– Ja, ja. Das ist doch kein Problem.",
-      "chinese": "– 是的，是的。那不是问题。"
+      "chinese": "– 没事没事，这完全不是问题。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 -s 与 ist 首元音连读，听感接近 da-sist。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +99,7 @@
       "startTime": 28.8,
       "endTime": 30.92,
       "german": "Möchten Sie etwas trinken?",
-      "chinese": "你想喝点什么吗？"
+      "chinese": "您想喝点儿什么吗？"
     },
     {
       "id": "c10",
@@ -83,7 +107,15 @@
       "startTime": 30.96,
       "endTime": 35.48,
       "german": "– Ich muss leider sofort wieder gehen. Ich fahre heute noch in Urlaub.",
-      "chinese": "– 不幸的是，我必须立即回去。我今天要去度假。"
+      "chinese": "– 真不巧，我得马上走了。我今天就要去度假了。",
+      "liaisons": [
+        {
+          "phrase": "in Urlaub",
+          "spoken": "i-nurlaub [ɪn‿ˈuːɐ̯laʊ̯p]",
+          "type": "linking",
+          "note": "介词 in 尾音 -n 与 Urlaub 首元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +123,7 @@
       "startTime": 37.6,
       "endTime": 38.76,
       "german": "Ich komme bald wieder.",
-      "chinese": "我很快就会回来。"
+      "chinese": "我很快就会回来的。"
     },
     {
       "id": "c12",
@@ -99,7 +131,7 @@
       "startTime": 38.8,
       "endTime": 41.8,
       "german": "– Okay. Danke, Lisa, für alles.",
-      "chinese": "- 好的。谢谢你，丽莎，所做的一切。"
+      "chinese": "– 好的。丽莎，非常感谢您帮的忙。"
     },
     {
       "id": "c13",
@@ -107,7 +139,7 @@
       "startTime": 42.32,
       "endTime": 43.12,
       "german": "– Tschüss!",
-      "chinese": "- 再见！"
+      "chinese": "– 拜拜！"
     },
     {
       "id": "c14",
@@ -115,7 +147,7 @@
       "startTime": 43.16,
       "endTime": 44.92,
       "german": "– Wiedersehen.",
-      "chinese": "- 再见。"
+      "chinese": "– 再见。"
     },
     {
       "id": "c15",
@@ -123,7 +155,15 @@
       "startTime": 46.04,
       "endTime": 49.04,
       "german": "So, und du! Was möchtest du denn trinken?",
-      "chinese": "那么，还有你！你想喝点什么？"
+      "chinese": "好啦，到你了！你想喝点儿什么呢？",
+      "liaisons": [
+        {
+          "phrase": "und du",
+          "spoken": "un du [ʊn duː]",
+          "type": "elision",
+          "note": "und 词尾 -d 在相同辅音 d- 前脱落，连读为 un du。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +171,15 @@
       "startTime": 49.08,
       "endTime": 53.76,
       "german": "Möchtest du Apfelsaft oder lieber eine Apfelsaftschorle?",
-      "chinese": "您想要苹果汁还是苹果汁雪碧？"
+      "chinese": "你想喝纯苹果汁，还是苹果气泡水？",
+      "liaisons": [
+        {
+          "phrase": "Apfelsaft oder",
+          "spoken": "Apfelsaf-toder [ˈapfəlzaft‿ˈoːdɐ]",
+          "type": "linking",
+          "note": "Apfelsaft 尾音 -t 与 oder 首元音连读，过渡自然顺滑。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +187,15 @@
       "startTime": 53.8,
       "endTime": 56.08,
       "german": "– Schorle? Was ist das?",
-      "chinese": "– 雪碧？那是什么？"
+      "chinese": "– 气泡水？那是什么？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "was 尾音 -s 与 ist 首元音连读，听感接近连续的 wa-sist。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +203,15 @@
       "startTime": 56.44,
       "endTime": 60.0,
       "german": "– Das ist Saft mit Mineralwasser.",
-      "chinese": "– 这是加了矿泉水的果汁。"
+      "chinese": "– 就是果汁兑矿泉气泡水。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 词尾 -s 与 ist 首元音连读，弱化喉塞音成 da-sist。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +219,15 @@
       "startTime": 61.36,
       "endTime": 63.0,
       "german": "– Dann nehme ich eine Schorle bitte.",
-      "chinese": "– 那么请给我一杯雪碧。"
+      "chinese": "– 那请给我来一杯果汁气泡水。",
+      "liaisons": [
+        {
+          "phrase": "nehme ich",
+          "spoken": "neh-mich [ˈneːm‿ɪç]",
+          "type": "linking",
+          "note": "nehme 词尾弱读音节与 ich 连读，口语常听作 neh-mich。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +235,7 @@
       "startTime": 63.04,
       "endTime": 64.12,
       "german": "– Gut.",
-      "chinese": "- 好的。"
+      "chinese": "– 好的。"
     },
     {
       "id": "c21",
@@ -171,7 +243,15 @@
       "startTime": 64.24,
       "endTime": 66.88,
       "german": "– Möchtest du auch etwas essen?",
-      "chinese": "– 你也想吃点东西吗？"
+      "chinese": "– 你也想吃点儿东西吗？",
+      "liaisons": [
+        {
+          "phrase": "auch etwas",
+          "spoken": "au-chetwas [aʊ̯x‿ˈɛtvas]",
+          "type": "linking",
+          "note": "auch 尾音 ch 与 etwas 首元音 e- 跨词连读，减弱停顿。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +259,7 @@
       "startTime": 67.56,
       "endTime": 68.24,
       "german": "– Jetzt?",
-      "chinese": "- 现在？"
+      "chinese": "– 现在吗？"
     },
     {
       "id": "c23",
@@ -187,7 +267,15 @@
       "startTime": 68.28,
       "endTime": 70.44,
       "german": "– Ja, was magst du denn?",
-      "chinese": "– 是的，你喜欢什么？"
+      "chinese": "– 对呀，你喜欢吃什么？",
+      "liaisons": [
+        {
+          "phrase": "magst du",
+          "spoken": "mag-stu / mag-ste [maːkst‿duː]",
+          "type": "assimilation",
+          "note": "magst 词尾 -st 与 du 连缀同化，口语常弱读接近 mag-ste。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +283,15 @@
       "startTime": 70.48,
       "endTime": 71.44,
       "german": "– Was gibt es denn?",
-      "chinese": "– 那儿有什么？"
+      "chinese": "– 都有什么吃的呢？",
+      "liaisons": [
+        {
+          "phrase": "gibt es",
+          "spoken": "gib-tes / gib-ts [ɡiːpt‿ɛs]",
+          "type": "contraction",
+          "note": "gibt 与 es 在日常口语中常连读缩略成 gib-ts。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +299,15 @@
       "startTime": 71.48,
       "endTime": 77.68,
       "german": "– Es gibt Fleisch, Fisch und Gemüse. Magst du Karotten?",
-      "chinese": "– 有肉、鱼和蔬菜。你喜欢胡萝卜吗？"
+      "chinese": "– 有肉、鱼和蔬菜。你喜欢吃胡萝卜吗？",
+      "liaisons": [
+        {
+          "phrase": "Magst du",
+          "spoken": "mag-stu [maːkst‿duː]",
+          "type": "assimilation",
+          "note": "magst 与 du 齿音连缀，d- 轻化，听感接近 mag-stu。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -219,7 +323,15 @@
       "startTime": 78.88,
       "endTime": 81.36,
       "german": "– Ich esse gerne Karotten. Und du?",
-      "chinese": "– 我喜欢吃胡萝卜。你呢？"
+      "chinese": "– 我挺喜欢吃胡萝卜的。你呢？",
+      "liaisons": [
+        {
+          "phrase": "Und du",
+          "spoken": "un du [ʊn duː]",
+          "type": "elision",
+          "note": "und 词尾 -d 在辅音 d- 前脱落，连读为 un du。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +339,7 @@
       "startTime": 81.4,
       "endTime": 84.64,
       "german": "– Ich esse auch gern Karotten, aber Tomaten …",
-      "chinese": "– 我也喜欢吃胡萝卜，但是西红柿……"
+      "chinese": "– 我也喜欢吃胡萝卜，不过西红柿……"
     },
     {
       "id": "c29",
@@ -243,7 +355,7 @@
       "startTime": 88.56,
       "endTime": 90.92,
       "german": "– Ja, ich esse lieber Tomaten.",
-      "chinese": "– 是的，我更喜欢吃西红柿。"
+      "chinese": "– 是的，我更爱吃西红柿。"
     },
     {
       "id": "c31",
@@ -251,7 +363,15 @@
       "startTime": 90.96,
       "endTime": 94.6,
       "german": "– Und Kohlrabi? Isst du Kohlrabi am liebsten?",
-      "chinese": "– 大头菜呢？你最喜欢吃大头菜吗？"
+      "chinese": "– 那大头菜呢？你最喜欢吃大头菜吗？",
+      "liaisons": [
+        {
+          "phrase": "Isst du",
+          "spoken": "is-stu / is-te [ɪst‿duː]",
+          "type": "assimilation",
+          "note": "isst 与 du 齿音连缀合并，听感接近 is-stu 或 is-te。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +379,15 @@
       "startTime": 94.64,
       "endTime": 98.8,
       "german": "– Nein, ich finde Kohlrabi nicht so lecker.",
-      "chinese": "– 不，我不认为大头菜那么好吃。"
+      "chinese": "– 不，我觉得大头菜没那么好吃。",
+      "liaisons": [
+        {
+          "phrase": "nicht so",
+          "spoken": "nich so [nɪç zoː]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在辅音前常弱读脱落，听起来像 nich so。"
+        }
+      ]
     }
   ]
 }

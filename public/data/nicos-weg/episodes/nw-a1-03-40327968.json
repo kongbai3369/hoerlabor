@@ -11,7 +11,7 @@
       "startTime": 6.84,
       "endTime": 9.32,
       "german": "– Tschüss, Martina. Gute Reise!",
-      "chinese": "– 再见，玛蒂娜。旅行愉快！"
+      "chinese": "– 拜拜，玛蒂娜。祝你旅途愉快！"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 9.36,
       "endTime": 11.88,
       "german": "– Mach’s gut, Herbert. Bis bald!",
-      "chinese": "– 保重，赫伯特。再见！"
+      "chinese": "– 多保重，赫伯特。回头见！",
+      "liaisons": [
+        {
+          "phrase": "Mach’s gut",
+          "spoken": "machs gut [maxs ɡuːt]",
+          "type": "contraction",
+          "note": "mach es 缩略为 mach’s，尾音 x 与 s 迅速收束后紧接 gut。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,7 @@
       "startTime": 11.92,
       "endTime": 13.0,
       "german": "– Tschüss!",
-      "chinese": "- 再见！"
+      "chinese": "– 拜拜！"
     },
     {
       "id": "c4",
@@ -35,7 +43,15 @@
       "startTime": 17.0,
       "endTime": 18.96,
       "german": "– Auf Wiedersehen, Herr Tillmanns. Gute Reise!",
-      "chinese": "– 再见，蒂尔曼斯先生。旅行愉快！"
+      "chinese": "– 再见，蒂尔曼斯先生。祝您旅途愉快！",
+      "liaisons": [
+        {
+          "phrase": "Auf Wiedersehen",
+          "spoken": "auf Wiedersehn [aʊ̯f ˈviːdɐˌzeːn]",
+          "type": "elision",
+          "note": "Wiedersehen 词尾 -en 在口语中常弱读合并为长元音接 n，读作 -sehn。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +59,15 @@
       "startTime": 19.0,
       "endTime": 20.84,
       "german": "Danke schön! Auf Wiedersehen, Frau Scholl.",
-      "chinese": "非常感谢！再见，绍尔女士。"
+      "chinese": "非常感谢！再见，绍尔女士。",
+      "liaisons": [
+        {
+          "phrase": "Auf Wiedersehen",
+          "spoken": "auf Wiedersehn [aʊ̯f ˈviːdɐˌzeːn]",
+          "type": "elision",
+          "note": "Wiedersehen 结尾的 -ehen 常弱化合音为 -ehn，听感更轻快自然。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +75,15 @@
       "startTime": 32.12,
       "endTime": 33.6,
       "german": "– Alles okay?",
-      "chinese": "- 一切还好吧？"
+      "chinese": "– 一切都还好吗？",
+      "liaisons": [
+        {
+          "phrase": "Alles okay",
+          "spoken": "a-lles‿okay [ˈaləs‿oˈkeː]",
+          "type": "linking",
+          "note": "Alles 词尾 s 弱化喉塞音后与 okay 首元音连读，形成连续听感。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +91,15 @@
       "startTime": 35.48,
       "endTime": 37.28,
       "german": "Brauchst du Hilfe?",
-      "chinese": "您需要帮助吗？"
+      "chinese": "你需要帮忙吗？",
+      "liaisons": [
+        {
+          "phrase": "Brauchst du",
+          "spoken": "brauchst-du / brauchste [ˈbʁaʊ̯xst duː / ˈbʁaʊ̯xstə]",
+          "type": "assimilation",
+          "note": "动词尾音 st 与 du 连缀，快语速下 du 常弱读，听起来像 brauchste。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +107,7 @@
       "startTime": 39.2,
       "endTime": 41.6,
       "german": "Hilfe, help? Do you need help?",
-      "chinese": "帮忙，帮忙？您需要帮助吗？"
+      "chinese": "帮忙，你需要帮忙吗？"
     },
     {
       "id": "c9",
@@ -75,7 +115,7 @@
       "startTime": 42.52,
       "endTime": 43.88,
       "german": "– Ja! Hilfe!",
-      "chinese": "- 是的！帮助！"
+      "chinese": "– 是的！帮帮我！"
     },
     {
       "id": "c10",
@@ -83,7 +123,15 @@
       "startTime": 44.16,
       "endTime": 45.24,
       "german": "– Wo ist die Tasche?",
-      "chinese": "– 包在哪里？"
+      "chinese": "– 包在哪里？",
+      "liaisons": [
+        {
+          "phrase": "Wo ist",
+          "spoken": "wo-ist [voː‿ɪst]",
+          "type": "linking",
+          "note": "Wo 长元音后弱化 ist 前的喉塞音，两词平滑衔接，ist 常轻读。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -99,7 +147,21 @@
       "startTime": 51.8,
       "endTime": 53.28,
       "german": "– Die Tasche ist weg in dem Taxi?",
-      "chinese": "– 包在出租车上不见了？"
+      "chinese": "– 包留在出租车里不见了？",
+      "liaisons": [
+        {
+          "phrase": "ist weg",
+          "spoken": "is weg [ɪs vɛk]",
+          "type": "elision",
+          "note": "ist 在辅音 w 前常省略尾音 t，只发 is，直接过渡到重读的 weg。"
+        },
+        {
+          "phrase": "in dem",
+          "spoken": "in-nem [ɪn‿dəm]",
+          "type": "assimilation",
+          "note": "in 与 dem 快速连读时，d 在鼻音 n 后常被轻化或同化，节奏紧凑。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +169,15 @@
       "startTime": 58.2,
       "endTime": 59.4,
       "german": "Wohin willst du?",
-      "chinese": "你想去哪里？"
+      "chinese": "你想去哪里？",
+      "liaisons": [
+        {
+          "phrase": "willst du",
+          "spoken": "willst-du / willste [ˈvɪlst duː / ˈvɪlstə]",
+          "type": "assimilation",
+          "note": "willst 尾音 st 与 du 快速连缀，口语中 du 常弱读近乎 -te。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +185,21 @@
       "startTime": 61.16,
       "endTime": 64.08,
       "german": "Wohin? Willst du ins Zentrum?",
-      "chinese": "在哪里？你想去中心吗？"
+      "chinese": "去哪里？你想去市中心吗？",
+      "liaisons": [
+        {
+          "phrase": "Willst du",
+          "spoken": "willst-du / willste [ˈvɪlst duː / ˈvɪlstə]",
+          "type": "assimilation",
+          "note": "willst 尾音与 du 连缀，快语速下 du 弱读并与前词融合成 willste。"
+        },
+        {
+          "phrase": "ins Zentrum",
+          "spoken": "ins Zentrum [ɪns ˈt͡sɛntʁʊm]",
+          "type": "contraction",
+          "note": "in das 缩略为 ins，作为非重读前置词快速带出 Zentrum。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +207,7 @@
       "startTime": 64.12,
       "endTime": 65.8,
       "german": "– Zentrum, ja!",
-      "chinese": "– 中心，是的！"
+      "chinese": "– 市中心，对！"
     }
   ]
 }

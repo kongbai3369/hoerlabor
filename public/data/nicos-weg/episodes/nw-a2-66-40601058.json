@@ -11,7 +11,21 @@
       "startTime": 7.0,
       "endTime": 14.44,
       "german": "– In Ordnung, so machen wir’s. Vielen, vielen Dank! Ja, euch auch! Ciao.",
-      "chinese": "– 好吧，我们就是这么做的。多谢！是的，你也是！再见。"
+      "chinese": "– 好的，那就这么定了。非常感谢！嗯，祝你们也顺利！拜拜。",
+      "liaisons": [
+        {
+          "phrase": "machen wir’s",
+          "spoken": "ma-chn̩ wias [ˈmaχn̩ viːɐ̯s]",
+          "type": "contraction",
+          "note": "wir es 缩略为 wir’s，machen 尾音弱化为成音节鼻音，紧接轻读的 wir’s。"
+        },
+        {
+          "phrase": "Vielen, vielen Dank",
+          "spoken": "vie-ln̩ vie-ln̩ Dank [ˈfiːln̩ ˈfiːln̩ daŋk]",
+          "type": "assimilation",
+          "note": "vielen 词尾 -en 省略元音同化为鼻音 [n̩]，高频致谢表达语速较快。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,7 @@
       "startTime": 15.52,
       "endTime": 16.64,
       "german": "– Und?",
-      "chinese": "- 和？"
+      "chinese": "– 怎么样？"
     },
     {
       "id": "c3",
@@ -27,7 +41,15 @@
       "startTime": 20.08,
       "endTime": 23.68,
       "german": "– Ab nächster Woche bist du offiziell in der Filmbranche tätig.",
-      "chinese": "– 从下周开始你将正式在电影行业工作。"
+      "chinese": "– 从下周起，你就正式踏入影视行业工作了。",
+      "liaisons": [
+        {
+          "phrase": "bist du",
+          "spoken": "bis-te / bis-tu [bɪst‿duː]",
+          "type": "contraction",
+          "note": "bist 尾音 /t/ 与 du 融合同化，口语中常连读成紧凑的 bis-tu。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +57,15 @@
       "startTime": 24.16,
       "endTime": 27.32,
       "german": "– Cool. Und du sagst, es ist eine Serie.",
-      "chinese": "- 凉爽的。你说这是一个系列。"
+      "chinese": "– 太酷了。而且你刚说，这是一部电视剧。",
+      "liaisons": [
+        {
+          "phrase": "es ist eine",
+          "spoken": "e-sis-teine [ɛs‿ɪst‿aɪ̯nə]",
+          "type": "linking",
+          "note": "es、ist、eine 三个高频词跨词连音，喉塞音弱化，口语中一气呵成。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +73,21 @@
       "startTime": 27.36,
       "endTime": 29.24,
       "german": "Weißt du noch mehr darüber? Worum geht es?",
-      "chinese": "你还知道更多关于它的事情吗？这是关于什么的？"
+      "chinese": "你还知道更多细节吗？这剧讲的是什么？",
+      "liaisons": [
+        {
+          "phrase": "Weißt du",
+          "spoken": "weiß-tu [vaɪ̯st‿duː]",
+          "type": "assimilation",
+          "note": "weißt 词尾 /t/ 与 du 词首 /d/ 融合连读，清浊同化听感像 weiß-tu。"
+        },
+        {
+          "phrase": "geht es",
+          "spoken": "geh-tes [ˈɡeːt‿ɛs]",
+          "type": "linking",
+          "note": "geht 尾音 /t/ 直接连向 es，常伴随 es 轻读甚至缩略为 geht’s 的听感。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +95,21 @@
       "startTime": 29.28,
       "endTime": 31.24,
       "german": "– Es ist ’ne Krimiserie, aber nicht so ernst.",
-      "chinese": "– 这是一个犯罪系列，但没那么严重。"
+      "chinese": "– 是部刑侦剧，不过没那么严肃。",
+      "liaisons": [
+        {
+          "phrase": "Es ist ’ne",
+          "spoken": "e-sis ne [ɛs‿ɪs nə]",
+          "type": "contraction",
+          "note": "eine 缩略为 ’ne，ist 尾音 /t/ 常弱化脱落，三词连成轻快短语。"
+        },
+        {
+          "phrase": "nicht so",
+          "spoken": "nich so [nɪç zoː]",
+          "type": "elision",
+          "note": "日常口语中 nicht 词尾的 -t 在辅音前极易脱落，读成轻短的 nich。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +117,15 @@
       "startTime": 31.28,
       "endTime": 32.88,
       "german": "Mehr ’ne Krimikomödie.",
-      "chinese": "更像是一部犯罪喜剧。"
+      "chinese": "更偏向刑侦喜剧。",
+      "liaisons": [
+        {
+          "phrase": "Mehr ’ne",
+          "spoken": "mea ne [meːɐ̯ nə]",
+          "type": "contraction",
+          "note": "mehr 尾音 r 元音化，与缩略不定冠词 ’ne 紧密衔接。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +133,7 @@
       "startTime": 32.92,
       "endTime": 34.32,
       "german": "– Eine Krimikomödie.",
-      "chinese": "– 犯罪喜剧。"
+      "chinese": "– 刑侦喜剧。"
     },
     {
       "id": "c9",
@@ -75,7 +141,7 @@
       "startTime": 34.36,
       "endTime": 37.08,
       "german": "– Ja. Komödie. Una comedia.",
-      "chinese": "- 是的。喜剧。一部喜剧。"
+      "chinese": "– 对，喜剧，一部喜剧。"
     },
     {
       "id": "c10",
@@ -83,7 +149,15 @@
       "startTime": 37.24,
       "endTime": 38.8,
       "german": "In der Serie geht es um einen Kommissar,",
-      "chinese": "该系列讲述的是一名检查员，"
+      "chinese": "这部剧讲的是一位警探，",
+      "liaisons": [
+        {
+          "phrase": "geht es um",
+          "spoken": "geh-te-sum [ˈɡeːt‿ɛs‿ʊm]",
+          "type": "linking",
+          "note": "geht、es、um 连续跨词连音，前词尾辅音直接带出后词元音，节奏紧凑。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +165,15 @@
       "startTime": 38.84,
       "endTime": 41.0,
       "german": "der mit seinem Gegner zusammenarbeiten muss.",
-      "chinese": "谁必须与他的对手合作。"
+      "chinese": "他必须和自己的对手联手合作。",
+      "liaisons": [
+        {
+          "phrase": "zusammenarbeiten",
+          "spoken": "zu-sammn̩-arbeiten [tsuˈzamn̩ˌʔaʁbaɪ̯tn̩]",
+          "type": "assimilation",
+          "note": "复合词中 zusammen 的 -en 缩略为鼻音，连读后半段 arbeiten 时更紧凑。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +181,21 @@
       "startTime": 41.04,
       "endTime": 44.64,
       "german": "Meistens ist das sehr komisch. Hin und wieder wird es aber auch tragisch.",
-      "chinese": "大多数时候都是非常有趣的。但有时它会变得悲惨。"
+      "chinese": "大部分时候都特别搞笑，不过偶尔也会有点悲情。",
+      "liaisons": [
+        {
+          "phrase": "Hin und wieder",
+          "spoken": "hin un wieda [hɪn‿ʊn ˈviːdɐ]",
+          "type": "elision",
+          "note": "固定短语中 und 弱读并吞掉尾音 d，与前后词平滑连成一体。"
+        },
+        {
+          "phrase": "wird es aber",
+          "spoken": "wir-de-saber [vɪʁt‿ɛs‿ˈaːbɐ]",
+          "type": "linking",
+          "note": "wird 尾音清化为 /t/ 连向 es，es 尾音 /s/ 再连向 aber，一气呵成。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +203,21 @@
       "startTime": 44.92,
       "endTime": 48.92,
       "german": "Ich schau die Serie eigentlich ganz gern – wenn gerade keine Dokus laufen …",
-      "chinese": "事实上，我真的很喜欢看这个系列——当没有纪录片的时候……"
+      "chinese": "其实我还挺爱看这部剧的——只要当时没在放纪录片……",
+      "liaisons": [
+        {
+          "phrase": "Ich schau",
+          "spoken": "ich schau [ɪç ʃaʊ̯]",
+          "type": "elision",
+          "note": "口语中动词 schaue 省去词尾 -e，直接读作单音节 schau。"
+        },
+        {
+          "phrase": "wenn gerade",
+          "spoken": "wenn gra-de [vɛn ˈɡʁaːdə]",
+          "type": "elision",
+          "note": "口语高频副词 gerade 中第一个非重读元音 e 常脱落，听起来接近 grade。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +225,7 @@
       "startTime": 49.56,
       "endTime": 51.32,
       "german": "– Das klingt ja spannend.",
-      "chinese": "– 听起来很令人兴奋。"
+      "chinese": "– 听起来真精彩啊。"
     },
     {
       "id": "c15",
@@ -123,7 +233,15 @@
       "startTime": 51.36,
       "endTime": 54.68,
       "german": "– Ich glaube sogar, das Drehbuch basiert auf einem Roman.",
-      "chinese": "– 我什至认为这个剧本是根据小说改编的。"
+      "chinese": "– 我甚至觉得这剧本是根据小说改编的。",
+      "liaisons": [
+        {
+          "phrase": "auf einem",
+          "spoken": "au-feinem [aʊ̯f‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "介词 auf 尾音 /f/ 直接与 einem 首元音连读，弱化了中间的停顿。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +249,15 @@
       "startTime": 54.72,
       "endTime": 57.12,
       "german": "Die Serie ist also eine Buchverfilmung.",
-      "chinese": "该系列是根据书籍改编的。"
+      "chinese": "所以这部剧是由原著小说改编的。",
+      "liaisons": [
+        {
+          "phrase": "ist also eine",
+          "spoken": "is-tal-so-ne [ɪst‿ˈalzoː‿nə]",
+          "type": "linking",
+          "note": "ist 尾音连向 also，后面的 eine 在快速口语中常弱化为轻短的 ne。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +265,7 @@
       "startTime": 57.16,
       "endTime": 58.64,
       "german": "– Und wo läuft die Serie denn?",
-      "chinese": "– 该系列在哪里播出？"
+      "chinese": "– 那这部剧在哪儿播出呢？"
     },
     {
       "id": "c18",
@@ -147,7 +273,21 @@
       "startTime": 58.68,
       "endTime": 61.6,
       "german": "– Ja, im Fernsehen. Und im Internet auch, glaub ich.",
-      "chinese": "– 是的，在电视上。我想在互联网上也是如此。"
+      "chinese": "– 电视上啊，我记得网上好像也能看。",
+      "liaisons": [
+        {
+          "phrase": "im Internet auch",
+          "spoken": "im In-ternet-auch [ɪm ˈɪntɐnɛt‿aʊ̯χ]",
+          "type": "linking",
+          "note": "Internet 词尾 /t/ 与 auch 首元音连读，句尾轻读带过。"
+        },
+        {
+          "phrase": "glaub ich",
+          "spoken": "glau-bich [ˈɡlaʊ̯b‿ɪç]",
+          "type": "elision",
+          "note": "glaube 词尾 -e 脱落并直接与 ich 连读，是口语插入语典型读法。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +295,15 @@
       "startTime": 61.64,
       "endTime": 64.92,
       "german": "– Gut. Dann fange ich gleich an, die Serie zu schauen.",
-      "chinese": "- 好的。然后我会立即开始观看该系列节目。"
+      "chinese": "– 太好了，那我现在就开始追这部剧。",
+      "liaisons": [
+        {
+          "phrase": "fange ich",
+          "spoken": "fan-ge-ich / fang-ich [ˈfaŋ‿ɪç]",
+          "type": "linking",
+          "note": "口语中 fange 词尾 -e 常弱化甚至脱落，后鼻音 /ŋ/ 直接连向 ich。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +311,15 @@
       "startTime": 64.96,
       "endTime": 67.04,
       "german": "– Sehr gut! Vorbereitung ist wichtig.",
-      "chinese": "- 非常好！准备很重要。"
+      "chinese": "– 很好！提前做好功课很重要。",
+      "liaisons": [
+        {
+          "phrase": "Vorbereitung ist",
+          "spoken": "Vor-berei-tung is [ˈfoːɐ̯bəʁaɪ̯tʊŋ ɪs]",
+          "type": "elision",
+          "note": "句中 ist 词尾 -t 常弱化不送气或脱落，读作轻短的 is。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +327,7 @@
       "startTime": 67.64,
       "endTime": 69.2,
       "german": "– Filmbranche …",
-      "chinese": "– 电影业……"
+      "chinese": "– 影视圈啊……"
     }
   ]
 }

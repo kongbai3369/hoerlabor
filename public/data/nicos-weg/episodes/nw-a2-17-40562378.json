@@ -11,7 +11,7 @@
       "startTime": 6.84,
       "endTime": 7.92,
       "german": "– Ven, Nico.",
-      "chinese": "–文，尼科。"
+      "chinese": "– 过来，尼科。"
     },
     {
       "id": "c2",
@@ -19,7 +19,7 @@
       "startTime": 7.96,
       "endTime": 10.4,
       "german": "– Ich spreche hier kein Spanisch.",
-      "chinese": "– 我在这里不会说西班牙语。"
+      "chinese": "– 我在这儿不说西班牙语。"
     },
     {
       "id": "c3",
@@ -27,7 +27,21 @@
       "startTime": 11.12,
       "endTime": 14.08,
       "german": "– Wie du willst! Komm mit! Wir fliegen zurück nach Spanien.",
-      "chinese": "——如你所愿！跟我来吧！我们飞回西班牙。"
+      "chinese": "– 随你便！跟我走！我们飞回西班牙。",
+      "liaisons": [
+        {
+          "phrase": "Komm mit",
+          "spoken": "komm-mit [kɔm‿mɪt]",
+          "type": "assimilation",
+          "note": "相邻双唇鼻音 /m/ 合并延长为一个持续鼻音，中间不停顿，跟读时一气呵成。"
+        },
+        {
+          "phrase": "fliegen",
+          "spoken": "flie-gn̩ [ˈfliːɡn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读并同化为成音节鼻音，省略中间央元音，收尾轻柔带过。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +49,21 @@
       "startTime": 14.32,
       "endTime": 17.28,
       "german": "– Nein, ich komme nicht mit. Ich bleibe hier in Deutschland.",
-      "chinese": "– 不，我不会和你一起去。我住在德国。"
+      "chinese": "– 不，我不跟你走。我要留在德国。",
+      "liaisons": [
+        {
+          "phrase": "nicht mit",
+          "spoken": "nich mit [nɪç mɪt]",
+          "type": "elision",
+          "note": "副词 nicht 在辅音前词尾 -t 常脱落弱读，直接过渡到后面的 mit。"
+        },
+        {
+          "phrase": "hier in",
+          "spoken": "hie-rin [hiːɐ̯‿ɪn]",
+          "type": "linking",
+          "note": "hier 尾音与 in 词首元音减弱喉塞音后自然连读，听感顺滑不断开。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +71,21 @@
       "startTime": 17.56,
       "endTime": 19.6,
       "german": "– Ich bin extra aus München gekommen.",
-      "chinese": "– 我特意从慕尼黑来的。"
+      "chinese": "– 我是特意从慕尼黑赶过来的。",
+      "liaisons": [
+        {
+          "phrase": "extra aus",
+          "spoken": "ex-tra-aus [ˈɛkstʁa‿aʊ̯s]",
+          "type": "linking",
+          "note": "前词尾元音与后词首双元音减弱喉塞音，滑音过渡衔接，避免生硬切分。"
+        },
+        {
+          "phrase": "gekommen",
+          "spoken": "ge-komm̩ [ɡəˈkɔm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 被前面的 /m/ 同化为成音节鼻音，双唇闭合直接发鼻音收尾。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +93,21 @@
       "startTime": 20.12,
       "endTime": 22.6,
       "german": "Zuerst wollte ich fliegen, aber der Flug ist ausgefallen.",
-      "chinese": "起初我想坐飞机，但航班被取消了。"
+      "chinese": "本来我想坐飞机的，但航班取消了。",
+      "liaisons": [
+        {
+          "phrase": "wollte ich",
+          "spoken": "woll-te-ich [ˈvɔltə‿ɪç]",
+          "type": "linking",
+          "note": "快语速中 wollte 词尾轻读并与 ich 连读，整体压缩为一拍带过。"
+        },
+        {
+          "phrase": "ist ausgefallen",
+          "spoken": "is-taus-ge-falln̩ [ɪst‿ˈaʊ̯sɡəfaln̩]",
+          "type": "linking",
+          "note": "ist 尾音与 ausgefallen 首元音跨词连读，末尾 -en 弱化成鼻音。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +115,27 @@
       "startTime": 22.68,
       "endTime": 25.64,
       "german": "Dann musste ich mit dem Bus hierherfahren und konnte unterwegs nicht schlafen.",
-      "chinese": "然后我只好坐公交车到这里，途中睡不着觉。"
+      "chinese": "后来我只好坐长途大巴过来，一路上都没法睡觉。",
+      "liaisons": [
+        {
+          "phrase": "musste ich",
+          "spoken": "muss-te-ich [ˈmʊstə‿ɪç]",
+          "type": "linking",
+          "note": "musste 词尾弱元音与代词 ich 顺滑连读，代词轻读依附于动词之后。"
+        },
+        {
+          "phrase": "und konnte",
+          "spoken": "un konn-te [ʊn ˈkɔntə]",
+          "type": "elision",
+          "note": "辅音前 und 词尾 -d 常弱读脱落，听起来像 un，直接接后续辅音。"
+        },
+        {
+          "phrase": "nicht schlafen",
+          "spoken": "nich schla-fn̩ [nɪç ˈʃlaːfn̩]",
+          "type": "elision",
+          "note": "nicht 尾音 -t 在擦音前脱落，且 schlafen 尾音弱化为成音节鼻音。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +143,21 @@
       "startTime": 26.2,
       "endTime": 28.44,
       "german": "Ich bin ziemlich müde. Also bitte lass uns einfach gehen!",
-      "chinese": "我很累了。所以请让我们走吧！"
+      "chinese": "我现在累坏了。所以拜托了，咱们这就走吧！",
+      "liaisons": [
+        {
+          "phrase": "lass uns",
+          "spoken": "las-suns [las‿ʊns]",
+          "type": "linking",
+          "note": "词尾 /s/ 与 uns 词首元音跨词连读，喉塞音弱化，听感近似一个词。"
+        },
+        {
+          "phrase": "gehen",
+          "spoken": "gehn [ɡeːn]",
+          "type": "elision",
+          "note": "双音节词尾 -en 在口语中常紧缩为单音节，央元音脱落，轻快利落收尾。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +165,21 @@
       "startTime": 28.52,
       "endTime": 32.4,
       "german": "– Nein. Du kannst gerne gehen. Ich hab schon mit Papa telefoniert.",
-      "chinese": "- 不，欢迎你去。我已经和爸爸通电话了。"
+      "chinese": "– 不行。要走你尽管走好了。我已经跟爸爸通过电话了。",
+      "liaisons": [
+        {
+          "phrase": "kannst gerne",
+          "spoken": "kanns ger-ne [kans ˈɡɛʁnə]",
+          "type": "elision",
+          "note": "辅音群末尾的 -t 在下一词辅音前弱读脱落，由 /s/ 直接过渡到 /ɡ/。"
+        },
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "第一人称现在时 hab 省略词尾 -e，已是口语高频缩略形式。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +187,15 @@
       "startTime": 32.44,
       "endTime": 33.84,
       "german": "– Ich glaube, du verstehst es nicht.",
-      "chinese": "– 我认为你不明白。"
+      "chinese": "– 我看你还是没搞明白。",
+      "liaisons": [
+        {
+          "phrase": "verstehst es",
+          "spoken": "ver-stehs-tes [fɛɐ̯ˈʃteːst‿əs]",
+          "type": "linking",
+          "note": "动词词尾 -st 与弱读代词 es 跨词连读，es 央元音化并轻读依附。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +203,21 @@
       "startTime": 33.88,
       "endTime": 36.4,
       "german": "Papa hat mir gesagt, dass ich dich zurückholen soll.",
-      "chinese": "爸爸叫我送你回去。"
+      "chinese": "爸爸叫我把你接回去。",
+      "liaisons": [
+        {
+          "phrase": "dass ich",
+          "spoken": "das-sich [das‿ɪç]",
+          "type": "linking",
+          "note": "从句连词 dass 尾音 /s/ 与 ich 词首元音跨词连读，语调平稳连贯。"
+        },
+        {
+          "phrase": "zurückholen",
+          "spoken": "zu-rück-holn̩ [t͡suˈʁʏkˌhoːln̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 /n̩/，舌尖抵齿龈直接由 /l/ 滑向 /n/。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +225,21 @@
       "startTime": 36.6,
       "endTime": 38.4,
       "german": "Wahrscheinlich geht der nächste Flug morgen Vormittag",
-      "chinese": "下一趟航班可能是明天早上"
+      "chinese": "下一班飞机大概是明天上午",
+      "liaisons": [
+        {
+          "phrase": "geht der",
+          "spoken": "gehd-der [ɡeːt‿deːɐ̯]",
+          "type": "assimilation",
+          "note": "同部位清浊塞音 /t/ 与 /d/ 相遇时合成一次闭塞，冠词 der 轻读弱化。"
+        },
+        {
+          "phrase": "morgen",
+          "spoken": "mor-gn̩ [ˈmɔʁɡn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 同化为成音节鼻音，发音时先发浊软腭音 /ɡ/ 再直接鼻腔爆破。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +247,7 @@
       "startTime": 38.44,
       "endTime": 41.96,
       "german": "über Madrid oder Barcelona nach Sevilla. Also?",
-      "chinese": "经马德里或巴塞罗那前往塞维利亚。所以？"
+      "chinese": "经马德里或巴塞罗那飞往塞维利亚。怎么样？"
     },
     {
       "id": "c14",
@@ -115,7 +255,15 @@
       "startTime": 42.04,
       "endTime": 44.64,
       "german": "– Also: Guten Flug.",
-      "chinese": "– 那么：祝您飞行愉快。"
+      "chinese": "– 那：祝你一路顺风。",
+      "liaisons": [
+        {
+          "phrase": "Guten",
+          "spoken": "gu-tn̩ [ˈɡuːtn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 /n̩/，舌尖不离开上齿龈直接鼻腔出气。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +271,15 @@
       "startTime": 46.16,
       "endTime": 48.24,
       "german": "– Hör zu, mir ist das völlig egal, was du machst!",
-      "chinese": "– 听着，我才不在乎你做什么！"
+      "chinese": "– 听着，你做什么我完全不在乎！",
+      "liaisons": [
+        {
+          "phrase": "mir ist",
+          "spoken": "mie-rist [miːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "mir 尾音与 ist 首元音减弱喉塞音后顺滑连读，ist 词尾 -t 可轻读。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +287,21 @@
       "startTime": 48.28,
       "endTime": 50.32,
       "german": "Aber unsere Eltern machen sich Sorgen!",
-      "chinese": "但我们的父母却很担心！"
+      "chinese": "但咱爸妈都在担心你！",
+      "liaisons": [
+        {
+          "phrase": "unsere Eltern",
+          "spoken": "uns-re El-tern [ˈʊnzʁə ˈɛltɐn]",
+          "type": "elision",
+          "note": "代词 unsere 中间非重读央元音 -e- 在口语中常脱落，读成两音节 unsre。"
+        },
+        {
+          "phrase": "machen",
+          "spoken": "ma-chn̩ [ˈmaxn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读为成音节鼻音 /n̩/，由小舌擦音 /x/ 直接带出鼻音收尾。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +309,15 @@
       "startTime": 50.88,
       "endTime": 52.4,
       "german": "Du machst immer nur Probleme, Nico!",
-      "chinese": "你总是制造麻烦，尼科！"
+      "chinese": "尼科，你总是净添麻烦！",
+      "liaisons": [
+        {
+          "phrase": "machst immer",
+          "spoken": "machs-tim-mer [maxst‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "动词词尾 -st 与 immer 首元音跨词连读，消除喉塞停顿使节奏紧凑。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +325,21 @@
       "startTime": 52.44,
       "endTime": 54.12,
       "german": "– Ich bitte Sie, jetzt zu gehen.",
-      "chinese": "– 我请你现在离开。"
+      "chinese": "– 我请您现在离开。",
+      "liaisons": [
+        {
+          "phrase": "jetzt zu",
+          "spoken": "jetz zu [jɛt͡s‿t͡suː]",
+          "type": "elision",
+          "note": "jetzt 词尾 -t 脱落并与后词首音 /t͡s/ 合并，中间不重复送气爆破。"
+        },
+        {
+          "phrase": "gehen",
+          "spoken": "gehn [ɡeːn]",
+          "type": "elision",
+          "note": "动词词尾 -en 弱读紧缩为单音节，不刻意分开发两个元音，语调干脆。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +347,21 @@
       "startTime": 58.16,
       "endTime": 59.96,
       "german": "– Wir klären das morgen!",
-      "chinese": "– 我们明天会解决这个问题！"
+      "chinese": "– 我们明天再把这事说清楚！",
+      "liaisons": [
+        {
+          "phrase": "klären",
+          "spoken": "klä-rn̩ [ˈklɛːʁn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读为成音节鼻音，直接衔接前音后轻柔收尾。"
+        },
+        {
+          "phrase": "morgen",
+          "spoken": "mor-gn̩ [ˈmɔʁɡn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 同化为成音节鼻音，发音时先发 /ɡ/ 再顺势转入鼻腔共鸣。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +369,15 @@
       "startTime": 66.16,
       "endTime": 68.36,
       "german": "– Trotz allem – prost!",
-      "chinese": "– 尽管发生了一切 – 干杯！"
+      "chinese": "– 不管怎样——干杯！",
+      "liaisons": [
+        {
+          "phrase": "Trotz allem",
+          "spoken": "trot-zal-lem [t͡ʁɔt͡s‿ˈaləm]",
+          "type": "linking",
+          "note": "前词尾塞擦音 /t͡s/ 与 allem 首元音连读，弱化喉塞音使短语整体紧凑。"
+        }
+      ]
     }
   ]
 }

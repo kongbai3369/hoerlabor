@@ -11,7 +11,15 @@
       "startTime": 8.96,
       "endTime": 11.2,
       "german": "– Max, Tarek. Wie geht’s?",
-      "chinese": "– 麦克斯，塔里克。你好吗？"
+      "chinese": "– 马克斯，塔雷克，最近怎么样？",
+      "liaisons": [
+        {
+          "phrase": "geht’s",
+          "spoken": "gehts [ɡeːt͡s]",
+          "type": "contraction",
+          "note": "`geht es` 缩略为 `geht’s`，读作单音节的 `[ɡeːt͡s]`，是德语日常打招呼最常见的融合形式。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 11.24,
       "endTime": 13.56,
       "german": "– Hallo, Yanis! Uns geht’s gut, danke. Wie geht’s euch?",
-      "chinese": "– 你好，雅尼斯！我们很好，谢谢。你好吗？"
+      "chinese": "– 嗨，雅尼斯！我们挺好的，谢谢。你们呢？",
+      "liaisons": [
+        {
+          "phrase": "geht’s euch",
+          "spoken": "geht-seuch [ɡeːt͡s‿ɔɪ̯ç]",
+          "type": "linking",
+          "note": "`geht es` 缩略为 `geht’s` 后，词尾 `s` 直接与 `euch` 的双元音连读，听感像 `geht-seuch`。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,7 @@
       "startTime": 13.6,
       "endTime": 14.56,
       "german": "– Sehr gut, danke.",
-      "chinese": "- 非常好，谢谢。"
+      "chinese": "– 很好，谢谢。"
     },
     {
       "id": "c4",
@@ -35,7 +51,7 @@
       "startTime": 14.6,
       "endTime": 17.72,
       "german": "Wir hätten gern zweimal das Mittagsmenü mit Fisch.",
-      "chinese": "我们想吃两次有鱼的午餐菜单。"
+      "chinese": "我们要两份鱼肉午市套餐。"
     },
     {
       "id": "c5",
@@ -43,7 +59,15 @@
       "startTime": 17.76,
       "endTime": 19.24,
       "german": "– Sehr gerne. Setzt euch!",
-      "chinese": "- 非常高兴。坐下！"
+      "chinese": "– 好的，请坐！",
+      "liaisons": [
+        {
+          "phrase": "Setzt euch",
+          "spoken": "setz-teuch [zɛt͡st‿ɔɪ̯ç]",
+          "type": "linking",
+          "note": "`setzt` 词尾 `t` 与 `euch` 首元音连读，弱化喉塞音，快语速下听起来像 `setz-teuch`。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +75,7 @@
       "startTime": 19.28,
       "endTime": 20.28,
       "german": "– Getränke wie immer?",
-      "chinese": "– 像往常一样喝酒吗？"
+      "chinese": "– 饮料还是老样子吗？"
     },
     {
       "id": "c7",
@@ -59,7 +83,7 @@
       "startTime": 20.32,
       "endTime": 22.4,
       "german": "– Wie immer, Tarek!",
-      "chinese": "– 一如既往，塔里克！"
+      "chinese": "– 老样子，塔雷克！"
     },
     {
       "id": "c8",
@@ -67,7 +91,15 @@
       "startTime": 23.2,
       "endTime": 24.64,
       "german": "– Sind das deine Freunde?",
-      "chinese": "– 这些是你的朋友吗？"
+      "chinese": "– 他们是你的朋友吗？",
+      "liaisons": [
+        {
+          "phrase": "Sind das",
+          "spoken": "sin-das [zɪn‿das]",
+          "type": "assimilation",
+          "note": "`sind` 词尾 `d` 与 `das` 词首 `d` 相遇时发生同化合并，只需发一次 `d` 音，读作 `sin-das`。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -83,7 +115,15 @@
       "startTime": 28.44,
       "endTime": 32.32,
       "german": "– Apropos, Max. Wann spielen wir mal wieder zusammen Fußball? Diese Woche?",
-      "chinese": "——说到这里，麦克斯。我们什么时候再一起踢足球？本星期？"
+      "chinese": "– 对了，马克斯，我们什么时候再一起踢场球啊？这周怎么样？",
+      "liaisons": [
+        {
+          "phrase": "spielen wir",
+          "spoken": "spie-ln̩ wir / spie-lm wa",
+          "type": "assimilation",
+          "note": "`spielen` 词尾 `-en` 常同化为成音节鼻音 `n̩`，并与轻读的 `wir` 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +131,21 @@
       "startTime": 32.36,
       "endTime": 37.52,
       "german": "– Nein, diese Woche kann ich nicht. Aber nächste Woche geht’s.",
-      "chinese": "– 不，这周我不能。但那是下周了。"
+      "chinese": "– 不行，这周我没空，不过下周可以。",
+      "liaisons": [
+        {
+          "phrase": "kann ich",
+          "spoken": "kan-nich [kan‿ɪç]",
+          "type": "linking",
+          "note": "情态动词 `kann` 尾音 `n` 与 `ich` 直接连读，弱化喉塞音，听感接近 `kan-nich`。"
+        },
+        {
+          "phrase": "geht’s",
+          "spoken": "gehts [ɡeːt͡s]",
+          "type": "contraction",
+          "note": "`geht es` 缩略为 `geht’s`，合并成一个音节读出，语调自然收尾。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -107,7 +161,15 @@
       "startTime": 38.96,
       "endTime": 39.84,
       "german": "– Samstag kann ich nicht.",
-      "chinese": "– 周六我不能这么做。"
+      "chinese": "– 周六我没空。",
+      "liaisons": [
+        {
+          "phrase": "kann ich",
+          "spoken": "kan-nich [kan‿ɪç]",
+          "type": "linking",
+          "note": "`kann` 尾音 `n` 与 `ich` 连音成 `kan-nich`，句末 `nicht` 常轻读为 `nich`。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +177,15 @@
       "startTime": 39.88,
       "endTime": 42.12,
       "german": "Da treffe ich Anna nachmittags im Schwimmbad.",
-      "chinese": "下午我在游泳池遇见了安娜。"
+      "chinese": "那天下午我要去游泳馆见安娜。",
+      "liaisons": [
+        {
+          "phrase": "treffe ich",
+          "spoken": "tref-fich [ˈtʁɛf‿ɪç]",
+          "type": "linking",
+          "note": "口语中 `treffe` 词尾 `-e` 常脱落，使 `treff` 与 `ich` 连读成紧凑的 `tref-fich`。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +193,15 @@
       "startTime": 42.16,
       "endTime": 43.96,
       "german": "– Dann treffen wir uns am Freitag. Geht das?",
-      "chinese": "– 那么我们周五见面。这可能吗？"
+      "chinese": "– 那我们周五碰头吧，行吗？",
+      "liaisons": [
+        {
+          "phrase": "uns am",
+          "spoken": "un-sam [ʊns‿am]",
+          "type": "linking",
+          "note": "`uns` 词尾 `s` 与介词 `am` 首元音连读，弱化喉塞音，听起来像 `un-sam`。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +209,15 @@
       "startTime": 44.0,
       "endTime": 46.68,
       "german": "– Ja, das geht. Ah nee, Moment! Das geht doch nicht.",
-      "chinese": "- 是的，有效。啊不，等等！那是行不通的。"
+      "chinese": "– 行，可以。啊不对，等一下！那天还真不行。",
+      "liaisons": [
+        {
+          "phrase": "geht doch",
+          "spoken": "geh-doch [ɡeː‿dɔx]",
+          "type": "assimilation",
+          "note": "两个齿龈塞音 `t` 与 `d` 相邻时发生阻塞合并，前一个 `t` 不爆破，连成 `geh-doch`。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +225,15 @@
       "startTime": 46.72,
       "endTime": 48.04,
       "german": "Robert kann am Freitag nicht.",
-      "chinese": "罗伯特星期五不能这么做。"
+      "chinese": "罗伯特周五来不了。",
+      "liaisons": [
+        {
+          "phrase": "kann am",
+          "spoken": "kan-nam [kan‿am]",
+          "type": "linking",
+          "note": "`kann` 尾音 `n` 与介词 `am` 连读成 `kan-nam`，介词短语重音落在 `Freitag` 上。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +241,7 @@
       "startTime": 48.08,
       "endTime": 48.6,
       "german": "– Ah!",
-      "chinese": "- 呃！"
+      "chinese": "– 哎呀！"
     },
     {
       "id": "c19",
@@ -155,7 +249,15 @@
       "startTime": 48.68,
       "endTime": 56.92,
       "german": "– Dann sind wir nur sieben, oder? Max, Julius, Linus, Daniel, Yanis, Lasse und ich.",
-      "chinese": "——那我们只有七个人吧？马克斯、朱利叶斯、莱纳斯、丹尼尔、雅尼斯、莱塞和我。"
+      "chinese": "– 那我们就只有七个人了，对吧？马克斯、尤利乌斯、利努斯、丹尼尔、雅尼斯、拉瑟，还有我。",
+      "liaisons": [
+        {
+          "phrase": "und ich",
+          "spoken": "un-tich / un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "`und` 尾音过渡后直接与 `ich` 连读，快语速下几乎无停顿，听感像 `un-tich`。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +265,15 @@
       "startTime": 57.52,
       "endTime": 59.72,
       "german": "Wir brauchen eine achte Person.",
-      "chinese": "我们需要第八个人。"
+      "chinese": "我们还差第八个人。",
+      "liaisons": [
+        {
+          "phrase": "brauchen eine",
+          "spoken": "brau-chn̩ ei-ne",
+          "type": "assimilation",
+          "note": "`brauchen` 词尾 `-en` 弱化同化为成音节 `chn̩`，随后与 `eine` 顺滑衔接。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +281,27 @@
       "startTime": 62.04,
       "endTime": 64.24,
       "german": "– Spielst du mit uns Fußball? Hast du Lust?",
-      "chinese": "– 你和我们一起踢足球吗？你觉得像吗？"
+      "chinese": "– 你和我们一起踢足球吗？有兴趣吗？",
+      "liaisons": [
+        {
+          "phrase": "Spielst du",
+          "spoken": "spiels-du / spiels-te",
+          "type": "contraction",
+          "note": "`spielst` 尾音 `t` 在 `du` 前常省去，连读成 `spiels-du` 或弱化为 `spiels-te`。"
+        },
+        {
+          "phrase": "mit uns",
+          "spoken": "mi-tuns [mɪt‿ʊns]",
+          "type": "linking",
+          "note": "介词 `mit` 尾音 `t` 与 `uns` 首元音连读，弱化喉塞音，听感接近 `mi-tuns`。"
+        },
+        {
+          "phrase": "Hast du",
+          "spoken": "has-du / has-te [hast‿duː]",
+          "type": "contraction",
+          "note": "高频口语搭配 `hast du` 中 `t` 常弱化脱落，快读时像 `has-du` 或 `has-te`。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +309,7 @@
       "startTime": 66.4,
       "endTime": 68.76,
       "german": "– Fußball? Ja, wann?",
-      "chinese": "- 足球？是的，什么时候？"
+      "chinese": "– 踢足球？好啊，什么时候？"
     },
     {
       "id": "c23",
@@ -187,7 +317,15 @@
       "startTime": 68.8,
       "endTime": 72.52,
       "german": "– Wir treffen uns nächste Woche am Freitag. Um wie viel Uhr, Max? Um eins?",
-      "chinese": "– 我们将于下周周五见面。几点了，麦克斯？一时？"
+      "chinese": "– 我们下周五碰头。马克斯，几点集合？一点吗？",
+      "liaisons": [
+        {
+          "phrase": "Um eins",
+          "spoken": "u-meins [ʊm‿ˈaɪ̯ns]",
+          "type": "linking",
+          "note": "介词 `um` 尾音 `m` 与 `eins` 首元音连读，减少喉塞停顿，听起来像 `u-meins`。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +333,15 @@
       "startTime": 72.56,
       "endTime": 74.4,
       "german": "– Das ist zu früh. Ich kann erst um zwei.",
-      "chinese": "– 那还太早了。两点之前我不能。"
+      "chinese": "– 那太早了，我两点才能到。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ˈɪst]",
+          "type": "linking",
+          "note": "`das` 尾音 `s` 与 `ist` 连读成 `da-sist`，且 `ist` 尾音 `t` 在快读时常轻读。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +349,7 @@
       "startTime": 74.44,
       "endTime": 77.52,
       "german": "– Also nächste Woche Freitag um zwei Uhr!",
-      "chinese": "– 所以下周周五两点！"
+      "chinese": "– 那就定在下周五两点吧！"
     },
     {
       "id": "c26",
@@ -211,7 +357,7 @@
       "startTime": 77.56,
       "endTime": 78.64,
       "german": "– Und wo?",
-      "chinese": "- 哪里？"
+      "chinese": "– 在哪儿集合？"
     },
     {
       "id": "c27",
@@ -219,7 +365,7 @@
       "startTime": 78.68,
       "endTime": 81.08,
       "german": "– Wir treffen uns hier im Restaurant.",
-      "chinese": "– 我们在餐厅见面。"
+      "chinese": "– 我们就在餐厅这儿碰头。"
     },
     {
       "id": "c28",
@@ -227,7 +373,7 @@
       "startTime": 81.24,
       "endTime": 84.6,
       "german": "– Okay! Ich spiele gerne Fußball!",
-      "chinese": "- 好的！我喜欢踢足球！"
+      "chinese": "– 太好了！我很喜欢踢足球！"
     },
     {
       "id": "c29",
@@ -235,7 +381,7 @@
       "startTime": 84.64,
       "endTime": 85.32,
       "german": "– Super!",
-      "chinese": "- 伟大的！"
+      "chinese": "– 太棒了！"
     },
     {
       "id": "c30",
@@ -243,7 +389,7 @@
       "startTime": 85.56,
       "endTime": 88.36,
       "german": "– Oh, Nico! Entschuldigung, ich bin viel zu spät!",
-      "chinese": "– 哦，尼科！对不起，我来晚了！"
+      "chinese": "– 哎呀，尼科！真抱歉，我迟到太久了！"
     }
   ]
 }

@@ -19,7 +19,15 @@
       "startTime": 8.72,
       "endTime": 11.24,
       "german": "– Papa! Alles in Ordnung?",
-      "chinese": "- 爸爸！一切都好吗？"
+      "chinese": "– 爸爸！一切都还好吗？",
+      "liaisons": [
+        {
+          "phrase": "Alles in",
+          "spoken": "al-le-sin [ˈaləs‿ɪn]",
+          "type": "linking",
+          "note": "alles 尾音 s 与 in 连读，弱化 in 前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,15 @@
       "startTime": 11.28,
       "endTime": 13.76,
       "german": "– Ja. Der Helfer ist sehr nett.",
-      "chinese": "- 是的。帮手非常好。"
+      "chinese": "– 嗯，这位帮忙的小伙子人真好。",
+      "liaisons": [
+        {
+          "phrase": "ist sehr",
+          "spoken": "is sehr [ɪs zeːɐ̯]",
+          "type": "elision",
+          "note": "ist 词尾 t 在 s 前弱读脱落，听感近 is sehr。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +51,15 @@
       "startTime": 13.84,
       "endTime": 15.36,
       "german": "– Papa, streng dich bitte nicht an!",
-      "chinese": "– 爸爸，请不要让自己太紧张！"
+      "chinese": "– 爸爸，您可千万别太劳累！",
+      "liaisons": [
+        {
+          "phrase": "nicht an",
+          "spoken": "nich-tan [nɪçt‿an]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与重读可分前缀 an 连读，不作中断。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +67,15 @@
       "startTime": 15.4,
       "endTime": 18.56,
       "german": "Du weißt, dass du dich ausruhen musst. Du warst im Krankenhaus.",
-      "chinese": "你知道你需要休息。你当时在医院。"
+      "chinese": "你知道自己必须好好休息，你刚住过院呢。",
+      "liaisons": [
+        {
+          "phrase": "dich ausruhen",
+          "spoken": "di-chaus-ru-hn̩ [dɪç‿ˈaʊ̯sʁuːən]",
+          "type": "linking",
+          "note": "dich 尾音与 ausruhen 起始元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +83,7 @@
       "startTime": 18.6,
       "endTime": 19.6,
       "german": "– Keine Sorge.",
-      "chinese": "- 不用担心。"
+      "chinese": "– 别担心。"
     },
     {
       "id": "c7",
@@ -59,7 +91,15 @@
       "startTime": 19.72,
       "endTime": 21.96,
       "german": "Entschuldigung, helfen Sie auch mit?",
-      "chinese": "打扰一下，你也能帮忙吗？"
+      "chinese": "不好意思，您也是来一起帮忙的吗？",
+      "liaisons": [
+        {
+          "phrase": "helfen Sie",
+          "spoken": "hel-fn̩-Sie [ˈhɛlfn̩ ziː]",
+          "type": "assimilation",
+          "note": "helfen 词尾 -en 弱化为成音节鼻音 [n̩]，迅速带出 Sie。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +107,15 @@
       "startTime": 22.2,
       "endTime": 24.28,
       "german": "Ich habe Sie noch gar nicht gesehen.",
-      "chinese": "我还没见过你呢。"
+      "chinese": "我刚才一直没见到您呢。",
+      "liaisons": [
+        {
+          "phrase": "gar nicht",
+          "spoken": "gar nich [ɡaːɐ̯ nɪç]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在 g 前常弱读脱落，快速过渡到 gesehen。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +123,21 @@
       "startTime": 24.56,
       "endTime": 27.48,
       "german": "– Der Mann ist gerade vorbeigekommen und hat gefragt, ob er helfen kann.",
-      "chinese": "– 那个人刚刚走过来问他是否可以帮忙。"
+      "chinese": "– 这位先生刚巧路过，问能不能帮把手。",
+      "liaisons": [
+        {
+          "phrase": "ist gerade",
+          "spoken": "is gra-de [ɪs ˈɡʁaːdə]",
+          "type": "elision",
+          "note": "ist 尾音 t 脱落，gerade 首音节弱读常听作 grade。"
+        },
+        {
+          "phrase": "ob er",
+          "spoken": "o-ber [ɔp‿eːɐ̯]",
+          "type": "linking",
+          "note": "ob 尾音与弱读代词 er 连读，不加停顿。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +145,15 @@
       "startTime": 27.6,
       "endTime": 29.4,
       "german": "– Ja, das mach ich sehr gerne.",
-      "chinese": "– 是的，我真的很喜欢这样做。"
+      "chinese": "– 是的，我很乐意帮忙。",
+      "liaisons": [
+        {
+          "phrase": "mach ich",
+          "spoken": "ma-chich [max‿ɪç]",
+          "type": "linking",
+          "note": "mache 省去词尾 -e 为 mach，尾音直接与 ich 连读。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +161,15 @@
       "startTime": 30.44,
       "endTime": 31.84,
       "german": "– Das ist wirklich sehr freundlich.",
-      "chinese": "– 这真的非常友好。"
+      "chinese": "– 您真是太热心了。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 连读，弱化元音前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +177,21 @@
       "startTime": 31.88,
       "endTime": 33.16,
       "german": "– Aber es geht nicht!",
-      "chinese": "——但这不起作用！"
+      "chinese": "– 可这不行啊！",
+      "liaisons": [
+        {
+          "phrase": "Aber es",
+          "spoken": "a-be-res [ˈaːbɐ‿əs]",
+          "type": "linking",
+          "note": "aber 尾音与弱读 es 平滑连读，语流连贯。"
+        },
+        {
+          "phrase": "geht nicht",
+          "spoken": "geht nich [ɡeːt nɪç]",
+          "type": "elision",
+          "note": "nicht 句末词尾 t 常弱读吞音，气息轻收。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +199,7 @@
       "startTime": 34.16,
       "endTime": 35.12,
       "german": "– Warum nicht?",
-      "chinese": "- 为什么不呢？"
+      "chinese": "– 为什么不行？"
     },
     {
       "id": "c14",
@@ -115,7 +207,15 @@
       "startTime": 35.2,
       "endTime": 38.32,
       "german": "– Weil du nicht versichert bist. Es könnte etwas passieren.",
-      "chinese": "– 因为你没有保险。可能会发生一些事情。"
+      "chinese": "– 因为你没有保险啊，万一出点什么事怎么办。",
+      "liaisons": [
+        {
+          "phrase": "könnte etwas",
+          "spoken": "könn-tet-was [ˈkœntə‿ˈɛtvas]",
+          "type": "linking",
+          "note": "词尾 -e 与 etwas 起始元音连读，快语速中弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +223,15 @@
       "startTime": 38.36,
       "endTime": 40.52,
       "german": "– Das ist kein Problem. Mir passiert sicher nichts.",
-      "chinese": "- 那没问题。我确信我不会发生什么事。"
+      "chinese": "– 没关系的，我肯定不会出事。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 跨词连音，几乎合为一词。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +239,15 @@
       "startTime": 40.6,
       "endTime": 41.52,
       "german": "– Das denkt man immer.",
-      "chinese": "– 你总是这么想。"
+      "chinese": "– 人总是这么以为的。",
+      "liaisons": [
+        {
+          "phrase": "man immer",
+          "spoken": "ma-nim-mer [man‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "man 尾音 n 与 immer 首元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +255,21 @@
       "startTime": 41.56,
       "endTime": 44.72,
       "german": "Aber ein Umzug ist gefährlich, weil man sich ganz schnell verletzen kann.",
-      "chinese": "但移动是危险的，因为你很快就会受伤。"
+      "chinese": "不过搬家其实挺危险的，一不小心就容易受伤。",
+      "liaisons": [
+        {
+          "phrase": "Aber ein",
+          "spoken": "a-be-rain [ˈaːbɐ‿aɪ̯n]",
+          "type": "linking",
+          "note": "aber 尾音与 ein 连读，省去 ein 前喉塞音。"
+        },
+        {
+          "phrase": "Umzug ist",
+          "spoken": "um-t͡su-gist [ˈʊmt͡suːk‿ɪst]",
+          "type": "linking",
+          "note": "Umzug 尾音与 ist 连读，迅速过渡不卡顿。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +277,21 @@
       "startTime": 48.48,
       "endTime": 50.32,
       "german": "Du kannst dich am Kopf verletzen.",
-      "chinese": "你可能会伤到你的头。"
+      "chinese": "你可能会撞伤头。",
+      "liaisons": [
+        {
+          "phrase": "dich am",
+          "spoken": "di-cham [dɪç‿am]",
+          "type": "linking",
+          "note": "dich 尾音与 am 首元音连读，不作硬隔断。"
+        },
+        {
+          "phrase": "verletzen",
+          "spoken": "fer-let-sn̩ [fɛɐ̯ˈlɛt͡sn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 [n̩]，发音省力自然。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +299,21 @@
       "startTime": 50.36,
       "endTime": 52.4,
       "german": "Ein Schrank kann dir auf den Fuß fallen.",
-      "chinese": "橱柜可能会掉落到您的脚上。"
+      "chinese": "柜子可能会砸到你的脚。",
+      "liaisons": [
+        {
+          "phrase": "auf den",
+          "spoken": "auf-dn̩ [aʊ̯f dn̩]",
+          "type": "assimilation",
+          "note": "介词短语中的 den 极度弱读，常缩为鼻音 [dn̩]。"
+        },
+        {
+          "phrase": "fallen",
+          "spoken": "fal-ln̩ [ˈfaln̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 [n̩]，收尾轻柔。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +321,15 @@
       "startTime": 52.44,
       "endTime": 54.44,
       "german": "Du kannst auf der Treppe stürzen.",
-      "chinese": "你可能会摔倒在楼梯上。"
+      "chinese": "你可能会在楼梯上摔倒。",
+      "liaisons": [
+        {
+          "phrase": "auf der",
+          "spoken": "auf-dɐ [aʊ̯f dɐ]",
+          "type": "assimilation",
+          "note": "介词 auf 与弱读冠词 der 快速连缀，重音落在 Treppe。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +337,21 @@
       "startTime": 54.48,
       "endTime": 56.28,
       "german": "Du kannst dich an Glas schneiden.",
-      "chinese": "您可能会被玻璃割伤。"
+      "chinese": "你可能会被玻璃割伤。",
+      "liaisons": [
+        {
+          "phrase": "dich an",
+          "spoken": "di-chan [dɪç‿an]",
+          "type": "linking",
+          "note": "dich 尾音与 an 起始元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "schneiden",
+          "spoken": "schnei-dn̩ [ˈʃnaɪ̯dn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 同化为成音节鼻音 [n̩]，衔接紧凑。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +359,21 @@
       "startTime": 56.32,
       "endTime": 59.56,
       "german": "Ich habe sogar schon gesehen, dass sich jemand an der Heizung verbrannt hat.",
-      "chinese": "我什至看到有人被暖气烫伤了。"
+      "chinese": "我甚至还见过有人被暖气片烫伤过呢。",
+      "liaisons": [
+        {
+          "phrase": "dass sich",
+          "spoken": "da-sich [daˈsɪç]",
+          "type": "assimilation",
+          "note": "dass 尾音 s 与 sich 首音 s 相遇合并，只发一次长擦音。"
+        },
+        {
+          "phrase": "jemand an",
+          "spoken": "je-man-tan [ˈjeːmant‿an]",
+          "type": "linking",
+          "note": "jemand 尾音 t 与 an 首元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -195,7 +389,7 @@
       "startTime": 60.76,
       "endTime": 62.04,
       "german": "– Wirklich!",
-      "chinese": "- 真的吗！"
+      "chinese": "– 真的！"
     },
     {
       "id": "c25",
@@ -203,7 +397,15 @@
       "startTime": 62.64,
       "endTime": 65.68,
       "german": "– Okay, dann ... viel Erfolg noch.",
-      "chinese": "– 好吧，那么……祝你好运。"
+      "chinese": "– 好吧，那……祝你们一切顺利。",
+      "liaisons": [
+        {
+          "phrase": "viel Erfolg",
+          "spoken": "vie-ler-folg [fiːl‿ɛɐ̯ˈfɔlk]",
+          "type": "linking",
+          "note": "viel 尾音 l 与 Erfolg 首元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +413,15 @@
       "startTime": 66.32,
       "endTime": 69.28,
       "german": "– Du lebst dich aber gut ein, Selma.",
-      "chinese": "– 你已经适应得很好了，塞尔玛。"
+      "chinese": "– 塞尔玛，你在这边倒是融入得挺快的嘛。",
+      "liaisons": [
+        {
+          "phrase": "gut ein",
+          "spoken": "gu-tain [ɡuːt‿aɪ̯n]",
+          "type": "linking",
+          "note": "gut 尾音 t 与重读可分前缀 ein 连读，不加硬停顿。"
+        }
+      ]
     }
   ]
 }

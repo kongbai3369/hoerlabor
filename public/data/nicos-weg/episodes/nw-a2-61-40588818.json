@@ -11,7 +11,7 @@
       "startTime": 6.96,
       "endTime": 11.32,
       "german": "– Schau mal hier: Wer schenkt wem was?",
-      "chinese": "– 看看这里：谁给了谁什么？"
+      "chinese": "– 看这里：谁送给谁什么？"
     },
     {
       "id": "c2",
@@ -19,7 +19,21 @@
       "startTime": 11.36,
       "endTime": 15.52,
       "german": "Ich mache mal ein Beispiel: Ich schenke dir einen Stift.",
-      "chinese": "让我举个例子：我给你一支笔。"
+      "chinese": "我举个例子：我送给你一支笔。",
+      "liaisons": [
+        {
+          "phrase": "mache mal",
+          "spoken": "mach mal [ˈmax maːl]",
+          "type": "elision",
+          "note": "口语中动词词尾 -e 常脱落弱读，与后面的 mal 连贯带过。"
+        },
+        {
+          "phrase": "mal ein",
+          "spoken": "ma-lein [maːl‿aɪ̯n]",
+          "type": "linking",
+          "note": "mal 尾音 l 与元音开头的 ein 连读，弱化喉塞音顺滑衔接。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +41,15 @@
       "startTime": 16.6,
       "endTime": 22.44,
       "german": "– Okay, jetzt ich. Ich schenke dir … ein Wörterbuch.",
-      "chinese": "– 好吧，现在是我。我给你……一本字典。"
+      "chinese": "– 好的，现在轮到我了。我送给你……一本词典。",
+      "liaisons": [
+        {
+          "phrase": "jetzt ich",
+          "spoken": "jetz-tich [jɛt͡st‿ɪç]",
+          "type": "linking",
+          "note": "jetzt 尾音 t 轻化并与元音开头的 ich 连读，避免生硬停顿。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +57,21 @@
       "startTime": 22.52,
       "endTime": 24.56,
       "german": "– Vielen Dank. Das hast du gut gemacht.",
-      "chinese": "- 谢谢。你做得很好。"
+      "chinese": "– 非常感谢。你做得很好。",
+      "liaisons": [
+        {
+          "phrase": "Vielen Dank",
+          "spoken": "vie-ln̩ Dank [ˈfiːln̩ daŋk]",
+          "type": "assimilation",
+          "note": "vielen 词尾 -en 常同化为成音节鼻音 [n̩]，紧接 Dank 顺滑读出。"
+        },
+        {
+          "phrase": "hast du",
+          "spoken": "has-tu / has-te [ˈhastə]",
+          "type": "contraction",
+          "note": "日常快语速中 hast du 常缩略融合为 haste，d 音弱化。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +79,21 @@
       "startTime": 25.04,
       "endTime": 28.68,
       "german": "Weiter geht’s: Was schenkst du deinem Vater?",
-      "chinese": "继续：你给你父亲什么？"
+      "chinese": "我们继续：你送给你爸爸什么？",
+      "liaisons": [
+        {
+          "phrase": "geht’s",
+          "spoken": "gehts [ɡeːt͡s]",
+          "type": "contraction",
+          "note": "geht es 固定缩略为 geht’s，口语中作为整体快速连读。"
+        },
+        {
+          "phrase": "schenkst du",
+          "spoken": "schenks-tu / schenks-te [ˈʃɛŋkstə]",
+          "type": "contraction",
+          "note": "schenkst du 在自然语速中常融合为 schenkste，d 音被同化弱读。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +101,7 @@
       "startTime": 29.24,
       "endTime": 31.0,
       "german": "– Moment ...",
-      "chinese": "- 等一下..."
+      "chinese": "– 等一下……"
     },
     {
       "id": "c7",
@@ -67,7 +117,15 @@
       "startTime": 32.6,
       "endTime": 37.04,
       "german": "„der Vater“ ist ein maskulines Nomen.",
-      "chinese": "“父亲”是一个阳性名词。"
+      "chinese": "“der Vater”是一个阳性名词。",
+      "liaisons": [
+        {
+          "phrase": "ist ein",
+          "spoken": "is-tein [ɪst‿aɪ̯n]",
+          "type": "linking",
+          "note": "ist 尾音 t 与 ein 词首元音弱化喉塞音后连读，听感连贯。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +133,7 @@
       "startTime": 37.44,
       "endTime": 40.24,
       "german": "Das Personalpronomen heißt „er“.",
-      "chinese": "人称代词是“他”。"
+      "chinese": "人称代词是“er”。"
     },
     {
       "id": "c10",
@@ -83,7 +141,15 @@
       "startTime": 40.28,
       "endTime": 44.2,
       "german": "Jetzt brauche ich die Dativform für „er“ – genau: „ihm“.",
-      "chinese": "现在我需要“呃”的与格形式——确切地说：“他”。"
+      "chinese": "现在我需要“er”的与格形式——对了，就是“ihm”。",
+      "liaisons": [
+        {
+          "phrase": "brauche ich",
+          "spoken": "brau-chich [ˈbʁaʊ̯x‿ɪç]",
+          "type": "linking",
+          "note": "brauche 词尾 -e 常轻化脱落，辅音 ch 直接与 ich 连读。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +157,21 @@
       "startTime": 44.24,
       "endTime": 48.04,
       "german": "Also: Ich schenke ihm ein Ticket fürs Theater.",
-      "chinese": "所以：我会给他一张剧院的票。"
+      "chinese": "那么：我送给他一张剧院门票。",
+      "liaisons": [
+        {
+          "phrase": "schenke ihm",
+          "spoken": "schenk ihm [ˈʃɛŋk‿iːm]",
+          "type": "elision",
+          "note": "口语中 schenke 词尾 -e 常轻化脱落，直接顺滑衔接 ihm。"
+        },
+        {
+          "phrase": "fürs",
+          "spoken": "fürs [fyːɐ̯s]",
+          "type": "contraction",
+          "note": "für das 的口语常用缩略形式，需轻快一气读出，不可拆开。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +179,7 @@
       "startTime": 48.08,
       "endTime": 49.2,
       "german": "– Prima!",
-      "chinese": "- 伟大的！"
+      "chinese": "– 太棒了！"
     },
     {
       "id": "c13",
@@ -107,7 +187,21 @@
       "startTime": 49.84,
       "endTime": 55.24,
       "german": "Mach ruhig weiter. Was schenkst du deiner Mutter zum Geburtstag?",
-      "chinese": "前进。你给你妈妈送什么生日礼物？"
+      "chinese": "继续说吧。你打算送给你妈妈什么生日礼物？",
+      "liaisons": [
+        {
+          "phrase": "schenkst du",
+          "spoken": "schenks-tu / schenks-te [ˈʃɛŋkstə]",
+          "type": "contraction",
+          "note": "schenkst du 在快语速中常融合为 schenkste，d 音弱化。"
+        },
+        {
+          "phrase": "zum",
+          "spoken": "zum [t͡sʊm]",
+          "type": "contraction",
+          "note": "zu dem 缩略为 zum，日常口语中作非重读介词快速带过。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +209,15 @@
       "startTime": 56.2,
       "endTime": 59.96,
       "german": "– Ich schenke ihr eine DVD.",
-      "chinese": "– 我会给她一张 DVD。"
+      "chinese": "– 我送给她一张 DVD。",
+      "liaisons": [
+        {
+          "phrase": "schenke ihr",
+          "spoken": "schenk ihr [ˈʃɛŋk‿iːɐ̯]",
+          "type": "elision",
+          "note": "schenke 词尾 -e 在日常对话中常弱化脱落，直接连向 ihr。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +225,15 @@
       "startTime": 60.44,
       "endTime": 63.24,
       "german": "– Sehr gut. Und was schenkst du Nico?",
-      "chinese": "- 非常好。你给尼科什么？"
+      "chinese": "– 非常好。那你送给尼科什么呢？",
+      "liaisons": [
+        {
+          "phrase": "schenkst du",
+          "spoken": "schenks-tu / schenks-te [ˈʃɛŋkstə]",
+          "type": "contraction",
+          "note": "schenkst du 连说时常缩略融合为 schenkste，节省口舌动作。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +241,15 @@
       "startTime": 68.28,
       "endTime": 70.2,
       "german": "– Guten Tag.",
-      "chinese": "– 您好。"
+      "chinese": "– 您好。",
+      "liaisons": [
+        {
+          "phrase": "Guten Tag",
+          "spoken": "gu-tn̩ Tag [ˈɡuːtn̩ taːk]",
+          "type": "assimilation",
+          "note": "guten 词尾 -en 常同化为成音节鼻音 [n̩]，问候时语速轻快。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +257,7 @@
       "startTime": 71.32,
       "endTime": 73.8,
       "german": "– Hallo, Mama. – Hallo, Selma.",
-      "chinese": "- 你好妈妈。 – 你好，塞尔玛。"
+      "chinese": "– 嗨，妈妈。 – 嗨，塞尔玛。"
     },
     {
       "id": "c18",
@@ -147,7 +265,15 @@
       "startTime": 78.08,
       "endTime": 85.0,
       "german": "– Also, Selma, eine letzte Frage: Wen lädst du zu deinem Geburtstag ein?",
-      "chinese": "– 那么，塞尔玛，最后一个问题：你要邀请谁来参加你的生日？"
+      "chinese": "– 那么，塞尔玛，最后一个问题：你要邀请谁来参加你的生日聚会？",
+      "liaisons": [
+        {
+          "phrase": "lädst du",
+          "spoken": "läds-tu / läds-te [ˈlɛːt͡stə]",
+          "type": "contraction",
+          "note": "lädst du 在日常口语中常融合为 lädste，d 音弱化合并。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +281,7 @@
       "startTime": 85.44,
       "endTime": 91.2,
       "german": "– „einladen“ ... Moment. „einladen“ benutzt man mit Akkusativ.",
-      "chinese": "– “邀请”……等等。 “邀请”与宾格一起使用。"
+      "chinese": "– “einladen”……等一下。“einladen”后面要搭配宾格。"
     },
     {
       "id": "c20",
@@ -163,7 +289,15 @@
       "startTime": 91.32,
       "endTime": 94.28,
       "german": "Also: Ich lade dich ein.",
-      "chinese": "所以：我邀请你。"
+      "chinese": "那么：我邀请你。",
+      "liaisons": [
+        {
+          "phrase": "lade dich",
+          "spoken": "lad dich [ˈlaːt dɪç]",
+          "type": "elision",
+          "note": "口语中 lade 词尾 -e 常轻化或脱落，与后面的 dich 紧凑连读。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +305,15 @@
       "startTime": 94.32,
       "endTime": 96.4,
       "german": "– Sehr gut! Und vielen Dank.",
-      "chinese": "- 非常好！非常感谢。"
+      "chinese": "– 非常好！非常感谢。",
+      "liaisons": [
+        {
+          "phrase": "vielen Dank",
+          "spoken": "vie-ln̩ Dank [ˈfiːln̩ daŋk]",
+          "type": "assimilation",
+          "note": "vielen 词尾 -en 同化为成音节鼻音 [n̩]，与 Dank 顺滑连缀。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +321,15 @@
       "startTime": 96.68,
       "endTime": 99.44,
       "german": "– Ich kann jetzt Einladungen schreiben für meinen Geburtstag.",
-      "chinese": "– 我现在可以写生日请柬了。"
+      "chinese": "– 我现在可以写生日请柬了。",
+      "liaisons": [
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛt͡s]",
+          "type": "elision",
+          "note": "jetzt 词尾 -t 在日常快语速中常弱读脱落，听感接近 jetz。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +337,15 @@
       "startTime": 99.52,
       "endTime": 100.8,
       "german": "– Wann hast du denn Geburtstag?",
-      "chinese": "- 你的生日是什么时候？"
+      "chinese": "– 那你什么时候过生日呀？",
+      "liaisons": [
+        {
+          "phrase": "hast du",
+          "spoken": "has-tu / has-te [ˈhastə]",
+          "type": "contraction",
+          "note": "hast du 在口语中常融合为 haste，d 音被同化弱读。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +353,15 @@
       "startTime": 100.84,
       "endTime": 101.88,
       "german": "– In ein paar Wochen.",
-      "chinese": "– 几周后。"
+      "chinese": "– 再过几周。",
+      "liaisons": [
+        {
+          "phrase": "In ein",
+          "spoken": "i-nein [ɪn‿aɪ̯n]",
+          "type": "linking",
+          "note": "in 尾音 n 与 ein 首元音跳过喉塞音连读，轻快带出时间状语。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +369,15 @@
       "startTime": 101.92,
       "endTime": 103.68,
       "german": "– Ach was! Hast du schon etwas geplant?",
-      "chinese": "- 哦什么！你已经计划好一些事情了吗？"
+      "chinese": "– 真的吗！你已经有什么安排了吗？",
+      "liaisons": [
+        {
+          "phrase": "Hast du",
+          "spoken": "has-tu / has-te [ˈhastə]",
+          "type": "contraction",
+          "note": "Hast du 在快语速问句中常融合为 haste，d 音轻化。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +385,15 @@
       "startTime": 103.72,
       "endTime": 105.44,
       "german": "– Ich würde gerne eislaufen gehen.",
-      "chinese": "– 我想去滑冰。"
+      "chinese": "– 我想去滑冰。",
+      "liaisons": [
+        {
+          "phrase": "würde gerne",
+          "spoken": "würd gern [vʏʁt ɡɛʁn]",
+          "type": "elision",
+          "note": "口语中 würde 和 gerne 词尾 -e 均常弱化脱落，听起来更紧凑。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +401,7 @@
       "startTime": 105.48,
       "endTime": 106.28,
       "german": "– Eislaufen?",
-      "chinese": "- 溜冰？"
+      "chinese": "– 滑冰？"
     },
     {
       "id": "c28",
@@ -227,7 +409,27 @@
       "startTime": 106.32,
       "endTime": 109.8,
       "german": "– Ja, das habe ich noch nie gemacht. Ich möchte es mal ausprobieren.",
-      "chinese": "– 是的，我以前从未这样做过。我想尝试一下。"
+      "chinese": "– 是的，我以前从来没滑过。我想去试试看。",
+      "liaisons": [
+        {
+          "phrase": "habe ich",
+          "spoken": "ha-bich [ˈhaːb‿ɪç]",
+          "type": "linking",
+          "note": "habe 词尾 -e 脱落，辅音 b 直接与 ich 连读成 ha-bich。"
+        },
+        {
+          "phrase": "möchte es",
+          "spoken": "möch-tes [ˈmœçtə‿s]",
+          "type": "linking",
+          "note": "möchte 与弱读代词 es 紧接连读，语速快时呈 möcht’s 听感。"
+        },
+        {
+          "phrase": "mal ausprobieren",
+          "spoken": "ma-lausprobieren [maːl‿ˈaʊ̯spʁoˌbiːʁən]",
+          "type": "linking",
+          "note": "mal 尾音 l 与 aus- 词首元音弱化喉塞音后连读成 ma-laus。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +437,7 @@
       "startTime": 110.04,
       "endTime": 112.44,
       "german": "– Selmas Vater muss noch Ja sagen.",
-      "chinese": "– 塞尔玛的父亲仍然必须答应。"
+      "chinese": "– 塞尔玛的爸爸还得点头同意才行。"
     },
     {
       "id": "c30",
@@ -243,7 +445,21 @@
       "startTime": 112.52,
       "endTime": 115.0,
       "german": "– Ach ja, wie geht es ihm denn? Hat er den Job bekommen?",
-      "chinese": "– 哦，是的，他怎么样？他得到那份工作了吗？"
+      "chinese": "– 对了，他最近怎么样？拿到那份工作了吗？",
+      "liaisons": [
+        {
+          "phrase": "geht es",
+          "spoken": "geh-tes / geht’s [ˈɡeːt‿əs / ɡeːt͡s]",
+          "type": "linking",
+          "note": "geht 与弱读的 es 跨词连读，快说时常缩成近 geht’s 的音。"
+        },
+        {
+          "phrase": "Hat er",
+          "spoken": "ha-ter [ˈhat‿ɐ]",
+          "type": "linking",
+          "note": "hat 尾音 t 与弱读的 er 连读，er 弱化为央元音 [ɐ]。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +467,15 @@
       "startTime": 115.04,
       "endTime": 116.64,
       "german": "– Ja. Er arbeitet jetzt.",
-      "chinese": "- 是的。他现在正在工作。"
+      "chinese": "– 嗯，他已经开始工作了。",
+      "liaisons": [
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛt͡s]",
+          "type": "elision",
+          "note": "句末 jetzt 词尾 -t 在日常口语中常轻化或脱落。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +483,7 @@
       "startTime": 117.2,
       "endTime": 118.48,
       "german": "– Ah, sehr gut.",
-      "chinese": "– 啊，很好。"
+      "chinese": "– 啊，太好了。"
     },
     {
       "id": "c33",
@@ -267,7 +491,21 @@
       "startTime": 118.52,
       "endTime": 121.28,
       "german": "Ja, wir sind fertig für heute. Bis zum nächsten Mal.",
-      "chinese": "是的，我们今天就结束了。下次见。"
+      "chinese": "好了，我们今天就上到这里吧。下次见。",
+      "liaisons": [
+        {
+          "phrase": "zum",
+          "spoken": "zum [t͡sʊm]",
+          "type": "contraction",
+          "note": "zu dem 缩略为 zum，日常道别语中轻读带过。"
+        },
+        {
+          "phrase": "nächsten Mal",
+          "spoken": "nächs-tn̩ Mal [ˈnɛːçstn̩ maːl]",
+          "type": "assimilation",
+          "note": "nächsten 词尾 -en 同化为成音节鼻音 [n̩]，顺滑连向 Mal。"
+        }
+      ]
     },
     {
       "id": "c34",
@@ -275,7 +513,21 @@
       "startTime": 124.44,
       "endTime": 126.64,
       "german": "Sie können stolz auf Ihre Tochter sein.",
-      "chinese": "你可以为你的女儿感到骄傲。"
+      "chinese": "您可以为您的女儿感到骄傲。",
+      "liaisons": [
+        {
+          "phrase": "können",
+          "spoken": "kön-n̩ [ˈkœnn̩]",
+          "type": "assimilation",
+          "note": "können 词尾 -en 在口语中常同化为长鼻音 [n̩]，衔接自然。"
+        },
+        {
+          "phrase": "stolz auf",
+          "spoken": "stol-zauf [ˈʃtɔlt͡s‿aʊ̯f]",
+          "type": "linking",
+          "note": "stolz 尾音 z [t͡s] 与 auf 首元音连读，减弱喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c35",
@@ -283,7 +535,7 @@
       "startTime": 126.76,
       "endTime": 128.28,
       "german": "– Ich weiß.",
-      "chinese": "- 我知道。"
+      "chinese": "– 我知道。"
     }
   ]
 }

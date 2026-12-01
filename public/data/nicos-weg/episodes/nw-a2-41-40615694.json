@@ -11,7 +11,21 @@
       "startTime": 7.32,
       "endTime": 10.04,
       "german": "– Ich hätte gerne einen Kaffee. Aber zum Mitnehmen bitte.",
-      "chinese": "– 我想要一些咖啡。但请带走。"
+      "chinese": "– 我想要一杯咖啡，请帮我打包带走。",
+      "liaisons": [
+        {
+          "phrase": "zum",
+          "spoken": "zum [t͡sʊm]",
+          "type": "contraction",
+          "note": "介词与冠词 zu dem 缩略为 zum，发音短促紧实，直接连向后面的 Mitnehmen。"
+        },
+        {
+          "phrase": "Mitnehmen",
+          "spoken": "mit-ne-hm̩ [ˈmɪtneːmn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在口语中常弱化为成音节鼻音 [n̩]，收尾轻柔连贯。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,21 @@
       "startTime": 10.08,
       "endTime": 11.48,
       "german": "Das ist mir zu laut hier.",
-      "chinese": "这里对我来说太吵了。"
+      "chinese": "这里对我来说太吵了。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "Das 尾音 s 与 ist 首元音跨词连读，快语速中常略去元音前喉塞音。"
+        },
+        {
+          "phrase": "ist mir",
+          "spoken": "is mir [ɪs miːɐ̯]",
+          "type": "elision",
+          "note": "ist 词尾 t 在鼻音 m 前常弱读脱落，听感类似 is mir，跟读时轻带过。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +55,27 @@
       "startTime": 11.52,
       "endTime": 14.68,
       "german": "– Das verstehe ich. Ich mach Ihnen den Kaffee gleich fertig.",
-      "chinese": "- 我明白。我马上给你煮咖啡。"
+      "chinese": "– 我理解。我马上为您做好咖啡。",
+      "liaisons": [
+        {
+          "phrase": "verstehe ich",
+          "spoken": "fer-schte-ich [fɛɐ̯ˈʃteː‿ɪç]",
+          "type": "linking",
+          "note": "词尾元音与 ich 自然滑音衔接，不作生硬停顿，整体带过。"
+        },
+        {
+          "phrase": "Ich mach",
+          "spoken": "ich mach [ɪç max]",
+          "type": "elision",
+          "note": "动词第一人称词尾 -e（原形 mache）在口语中省音脱落，直接读 mach。"
+        },
+        {
+          "phrase": "mach Ihnen",
+          "spoken": "ma-chih-nen [max‿ˈiːnən]",
+          "type": "linking",
+          "note": "mach 尾音 ch 与 Ihnen 首元音直接连读，语流顺滑无硬断。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +83,15 @@
       "startTime": 14.88,
       "endTime": 19.8,
       "german": "Diese Stadt macht mich wahnsinnig! Also? Was willst du hier?",
-      "chinese": "这座城市让我发疯！所以？你在这里想要什么？"
+      "chinese": "这座城市简直要把我逼疯了！说吧，你来这儿干嘛？",
+      "liaisons": [
+        {
+          "phrase": "willst du",
+          "spoken": "wills-tu / wills-te [ˈvɪlstu / ˈvɪlstə]",
+          "type": "contraction",
+          "note": "willst 与 du 融合连读，日常语速下 du 常弱化为 -te，听感近 wills-te。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +99,15 @@
       "startTime": 19.92,
       "endTime": 21.48,
       "german": "– Ich hab dir Blumen mitgebracht.",
-      "chinese": "– 我给你带来了花。"
+      "chinese": "– 我给你带了花。",
+      "liaisons": [
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hap [ɪç hap]",
+          "type": "elision",
+          "note": "habe 口语省去词尾 -e 读作 hab，句中 b 轻微清化近似 p。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +115,15 @@
       "startTime": 21.64,
       "endTime": 22.88,
       "german": "– Weil du ein schlechtes Gewissen hast?",
-      "chinese": "– 因为你良心不好？"
+      "chinese": "– 因为你心虚了吗？",
+      "liaisons": [
+        {
+          "phrase": "Gewissen",
+          "spoken": "ge-wis-sn̩ [ɡəˈvɪsn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 [n̩]，e 几乎听不到，舌尖抵住上齿龈收尾。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +131,15 @@
       "startTime": 22.92,
       "endTime": 24.32,
       "german": "– Weil ich nicht mehr mit dir streiten will.",
-      "chinese": "– 因为我不想再和你争论了。"
+      "chinese": "– 因为我不想再跟你吵了。",
+      "liaisons": [
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mehr [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在鼻音 m 前极易脱落，直接平滑过渡到 mehr。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +147,7 @@
       "startTime": 24.36,
       "endTime": 25.24,
       "german": "– Aha …",
-      "chinese": "– 啊…"
+      "chinese": "– 哦……"
     },
     {
       "id": "c9",
@@ -75,7 +155,15 @@
       "startTime": 29.84,
       "endTime": 32.36,
       "german": "– Und? Wie läuft's sonst so?",
-      "chinese": "- 和？否则事情进展如何？"
+      "chinese": "– 对了，最近其他方面都怎么样？",
+      "liaisons": [
+        {
+          "phrase": "läuft's",
+          "spoken": "läufts [lɔɪ̯ft͡s]",
+          "type": "contraction",
+          "note": "läuft es 口语缩略为 läuft's，es 失去元音并入词尾清擦音。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +171,21 @@
       "startTime": 32.68,
       "endTime": 35.12,
       "german": "– Na, mehr Kunden, als ich jetzt schon habe,",
-      "chinese": "– 嗯，比我现有的客户还要多，"
+      "chinese": "– 唉，想比现在吸引更多客人，",
+      "liaisons": [
+        {
+          "phrase": "als ich",
+          "spoken": "al-sich [als‿ɪç]",
+          "type": "linking",
+          "note": "als 尾音 s 与 ich 首元音连读，弱化元音前喉塞音。"
+        },
+        {
+          "phrase": "jetzt schon",
+          "spoken": "jetz schon [jɛt͡s ʃoːn]",
+          "type": "elision",
+          "note": "jetzt 词尾 t 在 sch 前常弱读脱落，只留 ts 后直接接 schon。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +193,21 @@
       "startTime": 35.16,
       "endTime": 37.28,
       "german": "bekomme ich bei diesem Lärm auch nicht mehr.",
-      "chinese": "我再也受不了这种噪音了。"
+      "chinese": "在这种噪音下也是不可能了。",
+      "liaisons": [
+        {
+          "phrase": "bekomme ich",
+          "spoken": "be-kom-mich [bəˈkɔm‿ɪç]",
+          "type": "linking",
+          "note": "词尾 -e 弱化甚至脱落，与 ich 连成 bekomm-ich，衔接紧凑。"
+        },
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mehr [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在 m 前常弱读吞音，跟读时轻带而过。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +215,21 @@
       "startTime": 37.52,
       "endTime": 40.16,
       "german": "Es ist hier so laut wie auf einer Autobahn.",
-      "chinese": "这里的声音和高速公路上一样吵。"
+      "chinese": "这儿吵得跟高速公路上一样。",
+      "liaisons": [
+        {
+          "phrase": "Es ist",
+          "spoken": "e-sist [ɛs‿ɪst]",
+          "type": "linking",
+          "note": "es 尾音 s 与 ist 首元音连读，快语速中弱化喉塞音。"
+        },
+        {
+          "phrase": "auf einer",
+          "spoken": "au-feiner [aʊ̯f‿aɪ̯nɐ]",
+          "type": "linking",
+          "note": "介词 auf 尾音 f 与 einer 首元音跨词连读，不定冠词轻读。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +237,21 @@
       "startTime": 40.52,
       "endTime": 43.24,
       "german": "Nein, es ist sogar so laut wie auf einem Flughafen!",
-      "chinese": "不，跟机场一样吵！"
+      "chinese": "不，简直跟机场一样吵！",
+      "liaisons": [
+        {
+          "phrase": "es ist",
+          "spoken": "e-sist [ɛs‿ɪst]",
+          "type": "linking",
+          "note": "es 与 ist 跨词连读，语速快时几乎合为一词。"
+        },
+        {
+          "phrase": "auf einem",
+          "spoken": "au-feinem [aʊ̯f‿aɪ̯nəm]",
+          "type": "linking",
+          "note": "auf 尾音 f 直接连向 einem 起始元音，不定冠词弱读带过。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +259,15 @@
       "startTime": 43.36,
       "endTime": 45.48,
       "german": "Ich glaube, ich ziehe aufs Land.",
-      "chinese": "我想我会搬到乡下去。"
+      "chinese": "我觉得我要搬到乡下去住了。",
+      "liaisons": [
+        {
+          "phrase": "aufs",
+          "spoken": "aufs [aʊ̯fs]",
+          "type": "contraction",
+          "note": "auf das 缩略为 aufs，整体轻读，重音落在后面的 Land 上。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +275,21 @@
       "startTime": 45.56,
       "endTime": 47.72,
       "german": "Da sind die Mieten auch günstiger als hier.",
-      "chinese": "那里的房租也比这里便宜。"
+      "chinese": "那儿的房租也比这里便宜。",
+      "liaisons": [
+        {
+          "phrase": "sind die",
+          "spoken": "sin-die [zɪn diː]",
+          "type": "assimilation",
+          "note": "sind 词尾 d 与 die 首音 d 同化合并，只发一个清晰的 d。"
+        },
+        {
+          "phrase": "günstiger als",
+          "spoken": "güns-ti-ge-rals [ˈɡʏnstɪɡɐ‿als]",
+          "type": "linking",
+          "note": "词尾 -er 央元音自然滑向 als，省去 als 前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +297,15 @@
       "startTime": 47.76,
       "endTime": 48.76,
       "german": "– Meinst du das ernst?",
-      "chinese": "- 你是认真的吗？"
+      "chinese": "– 你说真的吗？",
+      "liaisons": [
+        {
+          "phrase": "Meinst du",
+          "spoken": "meins-tu / meins-te [ˈmaɪ̯nstu / ˈmaɪ̯nstə]",
+          "type": "contraction",
+          "note": "meinst 词尾 t 与 du 融合连读，常弱读成 meins-te。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +313,21 @@
       "startTime": 48.8,
       "endTime": 52.16,
       "german": "– Ich finde es viel schöner auf dem Land, weil es dort weniger Verkehr gibt.",
-      "chinese": "– 我认为乡村要好得多，因为那里的交通较少。"
+      "chinese": "– 我觉得乡下好多了，因为那儿车少。",
+      "liaisons": [
+        {
+          "phrase": "finde es",
+          "spoken": "fin-des [ˈfɪndə‿əs]",
+          "type": "linking",
+          "note": "finde 词尾 -e 与弱读代词 es 连读，快语速中常听作 fin-des。"
+        },
+        {
+          "phrase": "weil es",
+          "spoken": "wei-les [vaɪ̯l‿əs]",
+          "type": "linking",
+          "note": "weil 尾音 l 与弱读代词 es 自然连读，不作中断。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +335,21 @@
       "startTime": 52.24,
       "endTime": 56.72,
       "german": "Außerdem ist die Luft besser, und es ist mit Sicherheit auch viel leiser als hier.",
-      "chinese": "另外，空气更好，肯定比这里安静很多。"
+      "chinese": "而且空气更好，肯定也比这儿安静得多。",
+      "liaisons": [
+        {
+          "phrase": "und es ist",
+          "spoken": "un-de-sist [ʊnt‿ɛs‿ɪst]",
+          "type": "linking",
+          "note": "und、es、ist 连续跨词连音，虚词整体弱读快带过。"
+        },
+        {
+          "phrase": "leiser als",
+          "spoken": "lei-se-rals [ˈlaɪ̯zɐ‿als]",
+          "type": "linking",
+          "note": "比较级词尾 -er 与 als 连读衔接，顺滑过渡不卡顿。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +357,7 @@
       "startTime": 56.8,
       "endTime": 58.6,
       "german": "Keine Baustellen, kein Stau …",
-      "chinese": "没有建筑工地，没有交通拥堵……"
+      "chinese": "没有施工工地，也不堵车……"
     },
     {
       "id": "c20",
@@ -163,7 +365,21 @@
       "startTime": 58.64,
       "endTime": 61.36,
       "german": "– Ich leb doch viel lieber in der Stadt als auf dem Land.",
-      "chinese": "– 与乡村相比，我更喜欢住在城市。"
+      "chinese": "– 可我还是更喜欢住在城里，而不是乡下。",
+      "liaisons": [
+        {
+          "phrase": "Ich leb",
+          "spoken": "ich lep [ɪç leːp]",
+          "type": "elision",
+          "note": "lebe 词尾 -e 在口语中省音脱落，只读单音节 leb。"
+        },
+        {
+          "phrase": "Stadt als",
+          "spoken": "schta-tals [ʃtat‿als]",
+          "type": "linking",
+          "note": "Stadt 尾音 t 与 als 连读，顺势带出后面的对比短语。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +387,21 @@
       "startTime": 61.4,
       "endTime": 63.92,
       "german": "Für mich ist es wichtig, dass ich abends mal schnell rausgehen",
-      "chinese": "晚上快速出去对我来说很重要"
+      "chinese": "对我来说很重要的是，晚上随时能出门",
+      "liaisons": [
+        {
+          "phrase": "ist es",
+          "spoken": "is-tes [ɪst‿əs]",
+          "type": "linking",
+          "note": "ist 尾音 t 与弱读 es 连读，整体节奏轻快。"
+        },
+        {
+          "phrase": "dass ich",
+          "spoken": "da-sich [das‿ɪç]",
+          "type": "linking",
+          "note": "连词 dass 尾音 s 直接连向 ich，弱化 ich 前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +409,21 @@
       "startTime": 63.96,
       "endTime": 66.04,
       "german": "und Freunde treffen oder ins Kino gehen kann.",
-      "chinese": "和朋友见面或者去看电影。"
+      "chinese": "见见朋友或者去看看电影。",
+      "liaisons": [
+        {
+          "phrase": "ins",
+          "spoken": "ins [ɪns]",
+          "type": "contraction",
+          "note": "in das 缩略为 ins，轻量带过，重音落在后面的 Kino。"
+        },
+        {
+          "phrase": "gehen",
+          "spoken": "ge-hn̩ / gen [ˈɡeːən / ɡeːn]",
+          "type": "assimilation",
+          "note": "词尾 -en 在口语中常弱化合并，听感接近单音节 gehn。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +431,15 @@
       "startTime": 66.08,
       "endTime": 67.6,
       "german": "Das ist ein klarer Vorteil der Stadt.",
-      "chinese": "这是这座城市的明显优势。"
+      "chinese": "这是城市一个很明显的优势。",
+      "liaisons": [
+        {
+          "phrase": "Das ist ein",
+          "spoken": "da-sis-tain [das‿ɪst‿aɪ̯n]",
+          "type": "linking",
+          "note": "Das、ist、ein 三个高频词连续跨词连读，几乎合为一串。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +447,21 @@
       "startTime": 67.64,
       "endTime": 71.0,
       "german": "– Du kannst auf dem Land genauso gut abends weggehen wie hier in der Stadt.",
-      "chinese": "– 您可以像在城市一样轻松地在乡村度过一个晚上。"
+      "chinese": "– 你在乡下晚上也一样可以像在城里这样出门消遣啊。",
+      "liaisons": [
+        {
+          "phrase": "gut abends",
+          "spoken": "gu-ta-bends [ɡuːt‿ˈaːbn̩t͡s]",
+          "type": "linking",
+          "note": "gut 尾音 t 与 abends 首元音连读，中间不作硬停顿。"
+        },
+        {
+          "phrase": "in der",
+          "spoken": "in-der [ɪn dɐ]",
+          "type": "assimilation",
+          "note": "介词短语 in der 快速弱读连缀，重音留在后面的 Stadt。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +469,15 @@
       "startTime": 71.08,
       "endTime": 72.88,
       "german": "Dann gehst du eben zu deinen Nachbarn.",
-      "chinese": "然后你就去找你的邻居。"
+      "chinese": "那你就去邻居家串串门呗。",
+      "liaisons": [
+        {
+          "phrase": "gehst du",
+          "spoken": "gehs-tu / gehs-te [ˈɡeːstu / ˈɡeːstə]",
+          "type": "contraction",
+          "note": "gehst 词尾 t 与 du 融合，日常口语常弱读为 gehs-te。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +485,21 @@
       "startTime": 73.12,
       "endTime": 74.6,
       "german": "– Ich kenn meine Nachbarn doch gar nicht.",
-      "chinese": "– 我什至不认识我的邻居。"
+      "chinese": "– 可我根本就不认识我的邻居啊。",
+      "liaisons": [
+        {
+          "phrase": "Ich kenn",
+          "spoken": "ich kenn [ɪç kɛn]",
+          "type": "elision",
+          "note": "kenne 词尾 -e 口语省音脱落，直接读成单音节 kenn。"
+        },
+        {
+          "phrase": "gar nicht",
+          "spoken": "gar nich [ɡaːɐ̯ nɪç]",
+          "type": "elision",
+          "note": "nicht 句末词尾 t 常弱读或脱落，收尾轻柔不刻意爆破。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +507,15 @@
       "startTime": 74.76,
       "endTime": 78.16,
       "german": "– Ja, hier in der Stadt nicht, aber auf dem Land kennt jeder jeden.",
-      "chinese": "– 是的，不是在城市，而是在乡村，每个人都认识每个人。"
+      "chinese": "– 是啊，在城里是不认识，但在乡下大家彼此都认识。",
+      "liaisons": [
+        {
+          "phrase": "hier in",
+          "spoken": "hie-rin [hiːɐ̯‿ɪn]",
+          "type": "linking",
+          "note": "hier 尾音与 in 连读，省去 in 前喉塞音，顺滑带过。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +523,21 @@
       "startTime": 78.2,
       "endTime": 83.12,
       "german": "– Aber auf dem Land gibt’s keine Kinos und keine Theater, keine Bars …",
-      "chinese": "– 但在乡村没有电影院，没有剧院，没有酒吧......"
+      "chinese": "– 可乡下没有电影院，没有剧院，也没有酒吧……",
+      "liaisons": [
+        {
+          "phrase": "gibt’s",
+          "spoken": "gipts [ɡɪpt͡s]",
+          "type": "contraction",
+          "note": "gibt es 缩略为 gibt’s，发音紧凑，浊音 b 清化近 p。"
+        },
+        {
+          "phrase": "und keine",
+          "spoken": "un keine [ʊn ˈkaɪ̯nə]",
+          "type": "elision",
+          "note": "und 词尾 d 在 k 前弱读脱落，听感类似 un 后接 keine。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +545,7 @@
       "startTime": 84.52,
       "endTime": 85.96,
       "german": "– Ja, ja …",
-      "chinese": "– 是的，是的……"
+      "chinese": "– 行啦行啦……"
     },
     {
       "id": "c30",
@@ -243,7 +553,7 @@
       "startTime": 90.48,
       "endTime": 92.44,
       "german": "2,30 Euro bitte.",
-      "chinese": "请 2.30 欧元。"
+      "chinese": "请付 2.30 欧元。"
     }
   ]
 }

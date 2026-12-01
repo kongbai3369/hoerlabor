@@ -11,7 +11,15 @@
       "startTime": 7.0,
       "endTime": 9.32,
       "german": "– Und? Wie fandest du die Ausstellung?",
-      "chinese": "- 和？您对这次展览有何感想？"
+      "chinese": "– 怎么样？你觉得那个展览如何？",
+      "liaisons": [
+        {
+          "phrase": "fandest du",
+          "spoken": "fan-des-du / fan-des-te [ˈfandəst‿duː]",
+          "type": "assimilation",
+          "note": "fandest 尾音 t 遇 d 时常同化不爆破，与 du 顺滑连成一体。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,7 @@
       "startTime": 9.36,
       "endTime": 11.6,
       "german": "– Es geht. Das Stadtschloss war beeindruckend,",
-      "chinese": "- 有用。城市宫殿令人印象深刻，"
+      "chinese": "– 还行吧。城市宫殿确实挺令人震撼的，"
     },
     {
       "id": "c3",
@@ -27,7 +35,7 @@
       "startTime": 11.64,
       "endTime": 14.4,
       "german": "aber die Ausstellung war relativ uninteressant.",
-      "chinese": "但展览相对无趣。"
+      "chinese": "但那个展览相对来说没什么意思。"
     },
     {
       "id": "c4",
@@ -35,7 +43,15 @@
       "startTime": 14.88,
       "endTime": 17.04,
       "german": "– Du bist kaum vier Stunden hier und es ist wie früher,",
-      "chinese": "– 你来这里才四个小时，就和以前一样了，"
+      "chinese": "– 你来这儿才四个小时，可一切就像回到了从前，",
+      "liaisons": [
+        {
+          "phrase": "und es ist",
+          "spoken": "un-de-sist [ʊnt‿ɛs‿ɪst]",
+          "type": "linking",
+          "note": "und、es、ist 连续弱读并跨词连音，消除喉塞音后一气呵成。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +59,15 @@
       "startTime": 17.08,
       "endTime": 18.56,
       "german": "als wir noch in der Ausbildung waren.",
-      "chinese": "当我们还在训练的时候。"
+      "chinese": "就像我们当年还在参加职业培训那会儿一样。",
+      "liaisons": [
+        {
+          "phrase": "in der",
+          "spoken": "in-der [ɪn dɛɐ̯]",
+          "type": "linking",
+          "note": "介词与定冠词非重读连读，der 词尾央化为 [ɐ]，轻快带过即可。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +75,7 @@
       "startTime": 18.76,
       "endTime": 20.08,
       "german": "– Stimmt!",
-      "chinese": "- 真的！"
+      "chinese": "– 确实是啊！"
     },
     {
       "id": "c7",
@@ -59,7 +83,15 @@
       "startTime": 20.72,
       "endTime": 22.28,
       "german": "– Wie lange bleibst du eigentlich?",
-      "chinese": "– 你实际上要待多久？"
+      "chinese": "– 对了，你这次打算待多久？",
+      "liaisons": [
+        {
+          "phrase": "bleibst du",
+          "spoken": "bleibs-du / bleibs-te [blaɪ̯psdu]",
+          "type": "assimilation",
+          "note": "bleibst 尾音 t 在 d 前同化弱化，常连读作 bleibs-du。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +99,7 @@
       "startTime": 22.32,
       "endTime": 23.2,
       "german": "– Nicht lange.",
-      "chinese": "- 不长。"
+      "chinese": "– 待不了多久。"
     },
     {
       "id": "c9",
@@ -75,7 +107,21 @@
       "startTime": 23.24,
       "endTime": 27.04,
       "german": "Ich reise gerade herum und dachte, ich komme dich besuchen und sage kurz Hallo.",
-      "chinese": "我现在正在到处旅行，想来拜访一下你并向你打个招呼。"
+      "chinese": "我最近正四处旅行，想着顺道来看看你，打声招呼。",
+      "liaisons": [
+        {
+          "phrase": "gerade",
+          "spoken": "grade [ˈɡʁaːdə]",
+          "type": "elision",
+          "note": "口语中 gerade 首音节非重读元音 e 常脱落，读成单辅音群开头的 grade。"
+        },
+        {
+          "phrase": "und dachte",
+          "spoken": "un dach-te [ʊn ˈdaxtə]",
+          "type": "assimilation",
+          "note": "und 尾音 d 与 dachte 首音 d 相遇同化合并，只需发一次 d 音。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +129,15 @@
       "startTime": 28.84,
       "endTime": 31.36,
       "german": "– Schön, dass es dir wieder besser geht.",
-      "chinese": "– 很高兴你又感觉好多了。"
+      "chinese": "– 看到你现在好多了，真为你高兴。",
+      "liaisons": [
+        {
+          "phrase": "dass es",
+          "spoken": "das-ses [das‿ɛs]",
+          "type": "linking",
+          "note": "连词 dass 尾音 s 直接连向人称代词 es，减弱停顿，轻读流畅。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +145,7 @@
       "startTime": 32.36,
       "endTime": 34.64,
       "german": "– Ich vermisse meinen Vater sehr, Yara.",
-      "chinese": "– 我非常想念我的父亲，雅拉。"
+      "chinese": "– 雅拉，我真的很想念我父亲。"
     },
     {
       "id": "c12",
@@ -99,7 +153,21 @@
       "startTime": 35.76,
       "endTime": 40.88,
       "german": "Aber ... er wollte immer, dass ich die Welt sehe, und jetzt … mach ich es.",
-      "chinese": "但是……他一直想让我看看这个世界，现在……我愿意了。"
+      "chinese": "不过……他一直希望我去看看这个世界，所以现在……我迈出这一步了。",
+      "liaisons": [
+        {
+          "phrase": "dass ich",
+          "spoken": "das-sich [das‿ɪç]",
+          "type": "linking",
+          "note": "dass 尾音 s 与 ich 首元音连读，去掉喉塞停顿，读感像 das-sich。"
+        },
+        {
+          "phrase": "mach ich es",
+          "spoken": "ma-chi-ches / ma-chichs [max‿ɪç‿ɛs]",
+          "type": "linking",
+          "note": "mache 省去 -e 后与 ich、es 连续连音，语速稍快常缩为 ma-chichs。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +175,7 @@
       "startTime": 42.84,
       "endTime": 45.04,
       "german": "Danke für die letzten Wochen.",
-      "chinese": "感谢过去几周的陪伴。"
+      "chinese": "谢谢你这几周的陪伴。"
     },
     {
       "id": "c14",
@@ -115,7 +183,15 @@
       "startTime": 45.4,
       "endTime": 47.8,
       "german": "Ich bin so froh, dass du da warst.",
-      "chinese": "我很高兴你在那里。"
+      "chinese": "有你在我身边，我真的很庆幸。",
+      "liaisons": [
+        {
+          "phrase": "dass du",
+          "spoken": "das-du [das duː]",
+          "type": "assimilation",
+          "note": "dass 与 du 紧邻，快读时常轻短带过主从句衔接，重音落在 da。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +199,15 @@
       "startTime": 51.24,
       "endTime": 52.68,
       "german": "Was schauen wir uns jetzt an?",
-      "chinese": "我们现在在看什么？"
+      "chinese": "我们接下来去看什么？",
+      "liaisons": [
+        {
+          "phrase": "jetzt an",
+          "spoken": "jetz-tan [jɛtst‿an]",
+          "type": "linking",
+          "note": "jetzt 尾音 t 顺滑连向可分动词前缀 an，重音仍落在 an 上。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +215,15 @@
       "startTime": 54.2,
       "endTime": 56.88,
       "german": "– Es gibt hier ein kleines Museum, das dir bestimmt gut gefällt.",
-      "chinese": "– 这里有一个小博物馆，你一定会喜欢的。"
+      "chinese": "– 这儿有家小博物馆，你一定会喜欢的。",
+      "liaisons": [
+        {
+          "phrase": "gibt hier",
+          "spoken": "gib-thier / gip-tier [ɡiːpt‿hiːɐ̯]",
+          "type": "linking",
+          "note": "gibt 与 hier 连读时 h 声门擦音常弱化，听感靠近 gip-tier。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +231,15 @@
       "startTime": 56.92,
       "endTime": 59.16,
       "german": "Ein bekannter Komponist aus dieser Stadt hat dort gelebt.",
-      "chinese": "这个城市的一位著名作曲家住在那里。"
+      "chinese": "这座城市的一位著名作曲家曾经住在那儿。",
+      "liaisons": [
+        {
+          "phrase": "Komponist aus",
+          "spoken": "Kom-po-nis-taus [kɔmpoˈnɪst‿aʊ̯s]",
+          "type": "linking",
+          "note": "Komponist 尾音 t 直接连向介词 aus 的双元音，减少词间停顿。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +247,15 @@
       "startTime": 59.2,
       "endTime": 62.76,
       "german": "Er schrieb viele Stücke für Geige und Klavier",
-      "chinese": "他写了很多小提琴和钢琴作品"
+      "chinese": "他创作过许多小提琴和钢琴曲，",
+      "liaisons": [
+        {
+          "phrase": "und Klavier",
+          "spoken": "un Kla-vier [ʊn klaˈviːɐ̯]",
+          "type": "elision",
+          "note": "und 在辅音 K 前常脱落词尾 d，轻读为 un 并迅速滑向 Klavier。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +263,21 @@
       "startTime": 63.08,
       "endTime": 65.04,
       "german": "und, er ist vor ’n paar Jahren gestorben.",
-      "chinese": "而且，他几年前去世了。"
+      "chinese": "而且，他是在几年前去世的。",
+      "liaisons": [
+        {
+          "phrase": "’n paar",
+          "spoken": "n paar [n̩ paːɐ̯]",
+          "type": "contraction",
+          "note": "ein 口语缩略为 ’n，仅保留轻短的鼻音 n 附着在 paar 前起音。"
+        },
+        {
+          "phrase": "er ist",
+          "spoken": "e-rist [eːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "er 与 ist 连读时弱化喉塞音，并常略去 ist 尾音 t，顺滑带过。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +285,15 @@
       "startTime": 65.08,
       "endTime": 67.16,
       "german": "Ich war noch nie da. Sollen wir uns das mal anschauen?",
-      "chinese": "我从来没有去过那里。我们来看看这个吗？"
+      "chinese": "我还没去过呢。咱们去逛逛看怎么样？",
+      "liaisons": [
+        {
+          "phrase": "mal anschauen",
+          "spoken": "ma-lan-schau-en [maːl‿ˈanʃaʊ̯ən]",
+          "type": "linking",
+          "note": "mal 尾音 l 与动词重读前缀 an 直接连读，去掉喉塞停顿一气带出。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +301,7 @@
       "startTime": 67.2,
       "endTime": 68.88,
       "german": "– Ja, okay.",
-      "chinese": "– 是的，好的。"
+      "chinese": "– 好呀。"
     }
   ]
 }

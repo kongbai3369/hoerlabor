@@ -11,7 +11,7 @@
       "startTime": 14.56,
       "endTime": 15.92,
       "german": "– Für das Fahrrad.",
-      "chinese": "– 对于自行车。"
+      "chinese": "– 这是买自行车的钱。"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 16.0,
       "endTime": 17.56,
       "german": "– Du hast deinen Lohn bekommen.",
-      "chinese": "– 你得到了你的奖励。"
+      "chinese": "– 你拿到工资啦。",
+      "liaisons": [
+        {
+          "phrase": "Du hast deinen",
+          "spoken": "du has-dein [duː has‿daɪ̯nən]",
+          "type": "elision",
+          "note": "hast 词尾 -t 在 deinen 的 /d/ 前常弱化，deinen 也常轻读略缩。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,15 @@
       "startTime": 17.68,
       "endTime": 21.28,
       "german": "– Mhm. Und ein sehr gutes Praktikumszeugnis.",
-      "chinese": "– 嗯。还有一份非常好的实习证书。"
+      "chinese": "– 嗯，还有一份评价很高的实习证明。",
+      "liaisons": [
+        {
+          "phrase": "Und ein",
+          "spoken": "un-tain [ʊnt‿aɪ̯n]",
+          "type": "linking",
+          "note": "und 尾音清化为 /t/ 直接连向 ein 首元音，口语中轻快带过。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +51,7 @@
       "startTime": 21.32,
       "endTime": 23.28,
       "german": "– Wow. Glückwunsch!",
-      "chinese": "-哇。恭喜！"
+      "chinese": "– 哇，恭喜你！"
     },
     {
       "id": "c5",
@@ -43,7 +59,7 @@
       "startTime": 23.64,
       "endTime": 25.08,
       "german": "Gut gemacht!",
-      "chinese": "干得好！"
+      "chinese": "干得漂亮！"
     },
     {
       "id": "c6",
@@ -51,7 +67,7 @@
       "startTime": 25.4,
       "endTime": 26.8,
       "german": "– Danke.",
-      "chinese": "- 谢谢。"
+      "chinese": "– 谢谢。"
     },
     {
       "id": "c7",
@@ -59,7 +75,15 @@
       "startTime": 29.04,
       "endTime": 32.64,
       "german": "Ich habe mir überlegt, ich möchte weiter beim Film arbeiten.",
-      "chinese": "我心里想，我想继续从事电影工作。"
+      "chinese": "我考虑了一下，想继续从事影视工作。",
+      "liaisons": [
+        {
+          "phrase": "Ich habe mir",
+          "spoken": "ich hab mia [ɪç hap miːɐ̯]",
+          "type": "elision",
+          "note": "口语中 habe 常省去尾音 -e 缩读为 hab，与 mir 快速衔接。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +91,7 @@
       "startTime": 32.68,
       "endTime": 33.36,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好的。"
     },
     {
       "id": "c9",
@@ -75,7 +99,7 @@
       "startTime": 33.84,
       "endTime": 35.04,
       "german": "– Ich könnte Schauspieler werden.",
-      "chinese": "– 我可以成为一名演员。"
+      "chinese": "– 我可以去当一名演员。"
     },
     {
       "id": "c10",
@@ -83,7 +107,15 @@
       "startTime": 35.12,
       "endTime": 37.84,
       "german": "Es gibt ziemlich gute Schauspielschulen hier in Deutschland.",
-      "chinese": "德国有相当不错的表演学校。"
+      "chinese": "德国这边有相当不错的戏剧表演学校。",
+      "liaisons": [
+        {
+          "phrase": "hier in",
+          "spoken": "hie-rin [hiːɐ̯‿ɪn]",
+          "type": "linking",
+          "note": "hier 尾音 r 弱化后与介词 in 的首元音连读，衔接平滑。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +123,15 @@
       "startTime": 37.88,
       "endTime": 39.6,
       "german": "– Stopp mal!",
-      "chinese": "– 停下来！"
+      "chinese": "– 先等一下！",
+      "liaisons": [
+        {
+          "phrase": "Stopp mal",
+          "spoken": "stopp-mal [ʃtɔp‿maːl]",
+          "type": "assimilation",
+          "note": "stopp 尾音 /p/ 与 mal 的鼻音 /m/ 同为双唇音，不完全爆破直接顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +139,15 @@
       "startTime": 42.72,
       "endTime": 45.0,
       "german": "Hast du dir das gut überlegt?",
-      "chinese": "你有认真思考过这个问题吗？"
+      "chinese": "这事你考虑清楚了吗？",
+      "liaisons": [
+        {
+          "phrase": "Hast du",
+          "spoken": "has-tu / has-te [ˈhast‿duː]",
+          "type": "contraction",
+          "note": "hast du 是高频融合组合，词尾 /t/ 与 /d/ 合并读作紧凑的 has-tu。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +155,7 @@
       "startTime": 45.2,
       "endTime": 46.96,
       "german": "– Na ja, es …",
-      "chinese": "– 嗯，它……"
+      "chinese": "– 嗯，其实……"
     },
     {
       "id": "c14",
@@ -115,7 +163,15 @@
       "startTime": 47.48,
       "endTime": 48.64,
       "german": "es macht mir Spaß.",
-      "chinese": "我很享受。"
+      "chinese": "我觉得挺有意思的。",
+      "liaisons": [
+        {
+          "phrase": "macht mir",
+          "spoken": "mach-mia [maχt‿miːɐ̯]",
+          "type": "assimilation",
+          "note": "macht 词尾 /t/ 在鼻音 /m/ 前常弱化不送气，与轻读的 mir 快速连缀。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +179,15 @@
       "startTime": 48.68,
       "endTime": 50.56,
       "german": "– Ich habe einen Freund, der Schauspieler ist.",
-      "chinese": "– 我有一个朋友，他是一名演员。"
+      "chinese": "– 我有个朋友就是演员。",
+      "liaisons": [
+        {
+          "phrase": "habe einen",
+          "spoken": "hab-n / ha-beinen [ˈhaːb‿aɪ̯nən]",
+          "type": "elision",
+          "note": "habe 词尾 -e 弱读脱落并与 einen 连读，einen 口语常轻读缩略。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +195,15 @@
       "startTime": 51.32,
       "endTime": 53.0,
       "german": "Er ist sogar ziemlich berühmt",
-      "chinese": "他其实很有名"
+      "chinese": "他甚至还挺出名的，",
+      "liaisons": [
+        {
+          "phrase": "Er ist",
+          "spoken": "e-rist [eːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "er 尾音弱化后直接连向 ist，句首代词与系动词合为一体。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +211,21 @@
       "startTime": 53.04,
       "endTime": 56.0,
       "german": "und hat für eine Rolle mal einen Filmpreis gewonnen.",
-      "chinese": "并曾因角色获得电影奖。"
+      "chinese": "而且曾凭一个角色拿过电影奖。",
+      "liaisons": [
+        {
+          "phrase": "für eine",
+          "spoken": "fü-reine [fyːɐ̯‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "für 尾音与 eine 首元音直接连读，eine 整体轻读带过。"
+        },
+        {
+          "phrase": "mal einen",
+          "spoken": "ma-nen [maːl‿nən]",
+          "type": "elision",
+          "note": "口语中 mal 后接 einen 时，einen 常弱读成轻短的 -nen。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -155,7 +241,21 @@
       "startTime": 57.48,
       "endTime": 60.2,
       "german": "– Ja. Und seit einem Jahr hat er keine Aufträge mehr.",
-      "chinese": "- 是的。而且他已经一年没有收到任何订单了。"
+      "chinese": "– 对。可他已经整整一年没接到戏约了。",
+      "liaisons": [
+        {
+          "phrase": "seit einem",
+          "spoken": "sei-teinem [zaɪ̯t‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "seit 词尾 /t/ 越过词界直接与 einem 连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "hat er",
+          "spoken": "ha-tea [hat‿eːɐ̯]",
+          "type": "linking",
+          "note": "hat 词尾 /t/ 与轻读代词 er 连成一音，节奏十分紧凑。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +263,7 @@
       "startTime": 62.68,
       "endTime": 63.8,
       "german": "– Was?",
-      "chinese": "- 什么？"
+      "chinese": "– 什么？"
     },
     {
       "id": "c21",
@@ -171,7 +271,7 @@
       "startTime": 63.84,
       "endTime": 65.96,
       "german": "– Die meisten Schauspieler verdienen so wenig Geld,",
-      "chinese": "– 大多数演员赚的钱很少，"
+      "chinese": "– 大多数演员赚得很少，"
     },
     {
       "id": "c22",
@@ -179,7 +279,15 @@
       "startTime": 66.0,
       "endTime": 68.2,
       "german": "dass sie mehrere Jobs machen müssen.",
-      "chinese": "他们必须做多项工作。"
+      "chinese": "不得不同时打好几份工。",
+      "liaisons": [
+        {
+          "phrase": "machen müssen",
+          "spoken": "ma-chn̩ müssn̩ [ˈmaχn̩ ˈmʏsn̩]",
+          "type": "assimilation",
+          "note": "动词不定式词尾 -en 均缩略为成音节鼻音，两词连读节奏利落。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -195,7 +303,15 @@
       "startTime": 71.88,
       "endTime": 73.96,
       "german": "Wenn es das ist, was du willst, dann ...",
-      "chinese": "如果这就是你想要的那么..."
+      "chinese": "如果这就是你真正想要的，那……",
+      "liaisons": [
+        {
+          "phrase": "Wenn es das ist",
+          "spoken": "wenn-s da-sis [vɛns das‿ɪs]",
+          "type": "linking",
+          "note": "wenn es 口语常轻读缩略，das 与 ist 连读且 ist 尾音 /t/ 常弱化。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +319,15 @@
       "startTime": 74.0,
       "endTime": 75.48,
       "german": "kriegen wir das hin.",
-      "chinese": "我们会完成它的。"
+      "chinese": "我们总能想办法搞定的。",
+      "liaisons": [
+        {
+          "phrase": "kriegen wir das",
+          "spoken": "krie-gn̩ wa das [ˈkʁiːɡn̩ vɐ das]",
+          "type": "assimilation",
+          "note": "kriegen 词尾鼻音化，wir 在句中极度轻读为 wa，整句连贯顺滑。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +335,15 @@
       "startTime": 76.28,
       "endTime": 78.84,
       "german": "Aber ist es das, was du willst?",
-      "chinese": "但这是你想要的吗？"
+      "chinese": "但这真的是你想要的吗？",
+      "liaisons": [
+        {
+          "phrase": "ist es das",
+          "spoken": "is-tes das [ɪst‿ɛs das]",
+          "type": "linking",
+          "note": "倒装疑问句中 ist 尾音 /t/ 直接连向弱读的 es，轻快自然。"
+        }
+      ]
     }
   ]
 }

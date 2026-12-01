@@ -11,7 +11,15 @@
       "startTime": 11.52,
       "endTime": 15.0,
       "german": "– Selma schreibt: „Meinem Vater geht es gut.",
-      "chinese": "– 塞尔玛写道：“我父亲很好。"
+      "chinese": "– 塞尔玛发消息说：“我爸爸情况很好。",
+      "liaisons": [
+        {
+          "phrase": "geht es",
+          "spoken": "geh-tes [ɡeːt‿əs]",
+          "type": "linking",
+          "note": "动词词尾 -t 与代词 es 弱化喉塞音直接连读，听感接近 geht’s，跟读时一气呵成。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 15.04,
       "endTime": 19.72,
       "german": "Er darf morgen wieder nach Hause. LG, Selma“.",
-      "chinese": "他明天就可以回家了。 LG、塞尔玛。”"
+      "chinese": "他明天就可以回家了。祝好，塞尔玛。”",
+      "liaisons": [
+        {
+          "phrase": "nach Hause",
+          "spoken": "na-chause [naːx‿ˈhaʊ̯zə]",
+          "type": "linking",
+          "note": "快语速中 nach 词尾软腭擦音 [x] 常顺滑带出 Hause，词首 h 弱化，注意两词连贯不断开。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,15 @@
       "startTime": 20.6,
       "endTime": 21.92,
       "german": "– Zum Glück …",
-      "chinese": "- 幸运的是 …"
+      "chinese": "– 幸好……",
+      "liaisons": [
+        {
+          "phrase": "Zum",
+          "spoken": "zum [t͡sʊm]",
+          "type": "contraction",
+          "note": "介词 zu 与冠词 dem 融合缩略为 zum，是高频固定缩合词，重音落在后面的 Glück 上。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +59,7 @@
       "startTime": 22.36,
       "endTime": 23.6,
       "german": "– Hi.",
-      "chinese": "-你好。"
+      "chinese": "– 嗨。"
     },
     {
       "id": "c5",
@@ -43,7 +67,7 @@
       "startTime": 23.96,
       "endTime": 24.8,
       "german": "– Hey. – Hallo.",
-      "chinese": "-嘿。 - 你好。"
+      "chinese": "– 嘿。 – 你好。"
     },
     {
       "id": "c6",
@@ -51,7 +75,15 @@
       "startTime": 24.84,
       "endTime": 26.32,
       "german": "– Nico, schön, dich zu sehen.",
-      "chinese": "– 尼科，很高兴见到你。"
+      "chinese": "– 尼科，很高兴见到你。",
+      "liaisons": [
+        {
+          "phrase": "sehen",
+          "spoken": "sehn [zeːn]",
+          "type": "elision",
+          "note": "双音节动词词尾 -en 前的弱读 e 在口语中常脱落，常听作单音节 sehn，跟读时无需刻意分两拍。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +91,21 @@
       "startTime": 26.72,
       "endTime": 28.6,
       "german": "Sag mal, ist das euer Ernst eigentlich?",
-      "chinese": "告诉我，你真的是认真的吗？"
+      "chinese": "说真的，你们俩该不会是认真的吧？",
+      "liaisons": [
+        {
+          "phrase": "Sag mal",
+          "spoken": "sach-mal [zaːk‿maːl]",
+          "type": "assimilation",
+          "note": "sag 词尾清辅音在 m 前常弱化并顺滑连缀后面的 mal，语气词 mal 轻读带过。"
+        },
+        {
+          "phrase": "ist das",
+          "spoken": "is-das [ɪs‿das]",
+          "type": "elision",
+          "note": "快语速中 ist 词尾 -t 在 das 前常弱读脱落，听感接近 is das，节奏紧凑。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +113,7 @@
       "startTime": 28.76,
       "endTime": 30.0,
       "german": "– Was denn?",
-      "chinese": "- 什么？"
+      "chinese": "– 怎么了？"
     },
     {
       "id": "c9",
@@ -75,7 +121,7 @@
       "startTime": 30.08,
       "endTime": 32.16,
       "german": "– Na das! Das Chaos.",
-      "chinese": "– 嗯，那个！混乱。"
+      "chinese": "– 你看这儿啊！乱成这样。"
     },
     {
       "id": "c10",
@@ -83,7 +129,21 @@
       "startTime": 33.36,
       "endTime": 34.8,
       "german": "– Darf ich vielleicht später aufräumen?",
-      "chinese": "– 我可以稍后再清理吗？"
+      "chinese": "– 我能晚点再收拾吗？",
+      "liaisons": [
+        {
+          "phrase": "Darf ich",
+          "spoken": "dar-fich [daʁf‿ɪç]",
+          "type": "linking",
+          "note": "Darf 词尾辅音 -f 越过弱化的喉塞音直接连读 ich，是德语日常高频跨词连音。"
+        },
+        {
+          "phrase": "später aufräumen",
+          "spoken": "spä-te-raufräumen [ˈʃpɛːtɐ‿ˈaʊ̯fʁɔɪ̯mən]",
+          "type": "linking",
+          "note": "später 词尾 -er 呈央元音，快读时顺滑连向元音开头的 aufräumen，避免生硬停顿。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +151,15 @@
       "startTime": 34.84,
       "endTime": 36.12,
       "german": "– Oh, also in einem Monat?",
-      "chinese": "– 哦，那么一个月后？"
+      "chinese": "– 哦，那就是一个月后再收拾呗？",
+      "liaisons": [
+        {
+          "phrase": "in einem",
+          "spoken": "i-neinem [ɪn‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "介词 in 词尾 -n 直接连读后面的元音开头冠词 einem，喉塞音弱化，听起来像一个整体词。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +167,21 @@
       "startTime": 36.48,
       "endTime": 37.44,
       "german": "– Jetzt bleib doch mal ruhig.",
-      "chinese": "– 现在保持冷静。"
+      "chinese": "– 先别这么激动嘛。",
+      "liaisons": [
+        {
+          "phrase": "Jetzt",
+          "spoken": "jetz [jɛt͡s]",
+          "type": "elision",
+          "note": "jetzt 在辅音 b 前词尾 -t 常弱读脱落，口语常读作 jetz，缩短辅音群以保持流畅。"
+        },
+        {
+          "phrase": "doch mal",
+          "spoken": "doch-mal [dɔx‿maːl]",
+          "type": "assimilation",
+          "note": "两个语气词连用时连缀平滑，doch 尾音轻滑过渡到轻读的 mal，整体语调自然缓和。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +189,21 @@
       "startTime": 37.48,
       "endTime": 40.12,
       "german": "– Nee! Du willst seit Wochen saugen und ich seh nichts davon.",
-      "chinese": "- 没有！你已经想用吸尘器打扫好几个星期了，但我什么也没看到。"
+      "chinese": "– 才不是呢！你几个星期前就说要吸尘了，我到现在也没见你动过。",
+      "liaisons": [
+        {
+          "phrase": "und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "连接词 und 词尾辅音与代词 ich 直接连读，喉塞音弱化，常听作 un-dich 或 u-nich。"
+        },
+        {
+          "phrase": "nichts davon",
+          "spoken": "nichs davon [nɪçt͡s daˈfɔn]",
+          "type": "elision",
+          "note": "nichts 在快语速口语中中间的 t 常弱化脱落，听感接近 nix，随后顺滑衔接 davon。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +211,21 @@
       "startTime": 40.16,
       "endTime": 42.96,
       "german": "Und den Müll habt ihr auch schon wieder nicht rausgebracht. Mann, Leute!",
-      "chinese": "而且你也没有再倒垃圾。伙计们，人们！"
+      "chinese": "而且垃圾你们又没倒！拜托，各位！",
+      "liaisons": [
+        {
+          "phrase": "habt ihr",
+          "spoken": "hab-tihr [haːpt‿iːɐ̯]",
+          "type": "linking",
+          "note": "动词词尾 -t 与后面元音开头的代词 ihr 直接连读，注意听出人称变位 -t 的连音过渡。"
+        },
+        {
+          "phrase": "nicht rausgebracht",
+          "spoken": "nich rausgebracht [nɪç ˈʁaʊ̯sɡəˌbʁaxt]",
+          "type": "elision",
+          "note": "nicht 在辅音 r 前常吞掉词尾 -t，弱读为 nich，重音顺势落在后面的动词前缀 raus 上。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +233,15 @@
       "startTime": 43.0,
       "endTime": 44.24,
       "german": "Ich hab euch gestern gesagt:",
-      "chinese": "我昨天告诉过你："
+      "chinese": "我昨天就跟你们说过：",
+      "liaisons": [
+        {
+          "phrase": "hab euch",
+          "spoken": "ha-beuch [haːp‿ɔɪ̯ç]",
+          "type": "linking",
+          "note": "habe 省去词尾 -e 缩略为 hab，紧接着词尾辅音直接连读元音开头的 euch，听感紧凑。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +249,21 @@
       "startTime": 44.28,
       "endTime": 47.84,
       "german": "„Bitte, bitte bringt den Müll raus, räumt auf, putzt das Badezimmer!",
-      "chinese": "“请把垃圾倒掉，打扫干净，把浴室打扫干净！”"
+      "chinese": "“求你们了，把垃圾倒了，收拾一下房间，再把浴室打扫干净！",
+      "liaisons": [
+        {
+          "phrase": "räumt auf",
+          "spoken": "räum-tauf [ʁɔɪ̯mt‿ˈaʊ̯f]",
+          "type": "linking",
+          "note": "可分动词词尾 -t 与后面的分离前缀 auf 直接连读，喉塞音弱化，读作连续的一组音。"
+        },
+        {
+          "phrase": "putzt das",
+          "spoken": "putz-das [pʊt͡s‿das]",
+          "type": "elision",
+          "note": "putzt 在后面的 das 前简化末尾 -t，与 das 词首 d- 顺滑衔接，避免多余停顿。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +271,15 @@
       "startTime": 47.88,
       "endTime": 49.24,
       "german": "Und jemand muss die Pfandflaschen wegbringen.“",
-      "chinese": "而且必须有人拿走可回收的瓶子。”"
+      "chinese": "还有，总得有人把押金瓶拿去退了。”",
+      "liaisons": [
+        {
+          "phrase": "Pfandflaschen",
+          "spoken": "Pfan-flaschn̩ [ˈpfantˌflaʃn̩]",
+          "type": "assimilation",
+          "note": "复合词中 Pfand 的尾音 d 在 f 前弱化脱落，同时词尾 -en 变为成音节鼻音 [n̩]。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +287,15 @@
       "startTime": 49.28,
       "endTime": 52.4,
       "german": "Aber nein! Kann ich ja alles machen. Kein Ding.",
-      "chinese": "但不！我可以做一切事情。没有什么。"
+      "chinese": "结果呢！到头来全得我一个人做。小事一桩嘛。",
+      "liaisons": [
+        {
+          "phrase": "Kann ich",
+          "spoken": "kan-nich [kan‿ɪç]",
+          "type": "linking",
+          "note": "情态动词 kann 词尾 -n 直接连读后面的 ich，喉塞音弱化，是口语最高频的连音之一。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +303,21 @@
       "startTime": 53.12,
       "endTime": 56.56,
       "german": "– Ja, Nina, tut uns leid. Wir hatten keine Zeit.",
-      "chinese": "– 是的，尼娜，我们很抱歉。我们没有时间。"
+      "chinese": "– 对不起嘛，尼娜，我们实在是没时间。",
+      "liaisons": [
+        {
+          "phrase": "tut uns",
+          "spoken": "tu-tuns [tuːt‿ʊns]",
+          "type": "linking",
+          "note": "tut 词尾 -t 直接连读元音开头的 uns，两词之间不留喉塞音停顿。"
+        },
+        {
+          "phrase": "hatten",
+          "spoken": "hat-tn̩ [ˈhatn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 吞掉弱读元音 e 变为成音节鼻音 [n̩]，听起来接近两拍轻收。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +325,15 @@
       "startTime": 58.16,
       "endTime": 59.52,
       "german": "– Kann ich helfen?",
-      "chinese": "- 我可以帮忙吗？"
+      "chinese": "– 需要我帮忙吗？",
+      "liaisons": [
+        {
+          "phrase": "Kann ich",
+          "spoken": "kan-nich [kan‿ɪç]",
+          "type": "linking",
+          "note": "kann 词尾 -n 顺滑连向代词 ich，注意将重音放在后面的 helfen 上。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +341,21 @@
       "startTime": 59.68,
       "endTime": 61.8,
       "german": "– Nein, Nico. Wir wohnen hier. Das schaffen wir schon selber.",
-      "chinese": "– 不，尼科。我们住在这里。我们可以自己做。"
+      "chinese": "– 不用，尼科。是我们住在这儿，这点事我们自己能搞定。",
+      "liaisons": [
+        {
+          "phrase": "schaffen",
+          "spoken": "schaf-fn̩ [ˈʃafn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化吞音并同化为成音节鼻音 [n̩]，避免把尾音 -en 读得过重。"
+        },
+        {
+          "phrase": "wir schon",
+          "spoken": "wia-schon [viːɐ̯ ʃoːn]",
+          "type": "elision",
+          "note": "代词 wir 词尾 r 央化为 [ɐ]，快语速中轻滑带向 schon，自身不占重音。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +363,21 @@
       "startTime": 64.32,
       "endTime": 67.16,
       "german": "– Aber wir haben auch ein Zimmer frei, oder?",
-      "chinese": "– 但我们还有空房，对吧？"
+      "chinese": "– 不过我们还有一间空房，对吧？",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "haben 词尾 -en 受双唇音 b 影响常同化缩读为 ha-bm̩ 或 ham，是德语日常高频弱读。"
+        },
+        {
+          "phrase": "auch ein",
+          "spoken": "au-chein [aʊ̯x‿aɪ̯n]",
+          "type": "linking",
+          "note": "auch 词尾摩擦音 -ch 直接连读元音开头的 ein，喉塞音弱化，听感自然顺滑。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +385,21 @@
       "startTime": 69.28,
       "endTime": 70.48,
       "german": "– Das ist 'ne gute Idee!",
-      "chinese": "– 这是个好主意！"
+      "chinese": "– 这倒是个好主意！",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist / da-sis [das‿ɪs]",
+          "type": "linking",
+          "note": "das 词尾 s 与 ist 连读，且口语中 ist 尾音 t 常弱化脱落，整组听感接近 da-sis。"
+        },
+        {
+          "phrase": "'ne",
+          "spoken": "’ne [nə]",
+          "type": "contraction",
+          "note": "不定冠词 eine 在口语中高频缩略为 ’ne，轻读带过并直接依附在后面的 gute 前。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +407,7 @@
       "startTime": 77.4,
       "endTime": 78.56,
       "german": "– Was ist?",
-      "chinese": "- 什么是？"
+      "chinese": "– 怎么了？"
     },
     {
       "id": "c25",
@@ -203,7 +415,21 @@
       "startTime": 79.44,
       "endTime": 83.76,
       "german": "– Nico, möchtest du bei uns einziehen?",
-      "chinese": "– 尼科，你想搬来和我们一起住吗？"
+      "chinese": "– 尼科，你想搬来跟我们一起住吗？",
+      "liaisons": [
+        {
+          "phrase": "möchtest du",
+          "spoken": "möchtes-tu [ˈmœçtəst‿duː]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与后面的主语代词 du 在快语速中融合同化，d 音清化接近 -tu 或 -te。"
+        },
+        {
+          "phrase": "bei uns",
+          "spoken": "bei-juns [baɪ̯‿ʊns]",
+          "type": "linking",
+          "note": "双元音 ei 结尾顺滑过渡到元音开头的 uns，中间省去生硬的喉塞音停顿。"
+        }
+      ]
     }
   ]
 }

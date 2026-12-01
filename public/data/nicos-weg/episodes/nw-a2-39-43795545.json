@@ -11,7 +11,15 @@
       "startTime": 8.68,
       "endTime": 11.68,
       "german": "– Inge! Du solltest antworten.",
-      "chinese": "——英格！你应该回答。"
+      "chinese": "– 英格！你该回复他一下。",
+      "liaisons": [
+        {
+          "phrase": "antworten",
+          "spoken": "ant-wor-tn̩ [ˈantvɔʁtn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 [n̩]，避免把末尾音节念满。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 11.72,
       "endTime": 13.4,
       "german": "– Ach ich weiß nicht …",
-      "chinese": "– 哦，我不知道……"
+      "chinese": "– 唉，我也不知道该怎么办……",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句尾 nicht 在日常口语中常吞掉 -t，读作轻短的 nich。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,15 @@
       "startTime": 13.44,
       "endTime": 16.72,
       "german": "– Aber du hast doch gesagt, Jacques ist ein charmanter, netter Mann.",
-      "chinese": "– 但你说雅克是一个迷人的好男人。"
+      "chinese": "– 可你自己不是说过，雅克是个很有魅力、人又好的男士嘛。",
+      "liaisons": [
+        {
+          "phrase": "ist ein",
+          "spoken": "is-tein [ɪst‿aɪ̯n]",
+          "type": "linking",
+          "note": "ist 尾音 [t] 与不定冠词 ein 首元音跨词连读，减弱喉塞音。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +59,15 @@
       "startTime": 16.76,
       "endTime": 18.4,
       "german": "– Ja, das stimmt auch alles.",
-      "chinese": "– 是的，这都是真的。"
+      "chinese": "– 是啊，这倒都没错。",
+      "liaisons": [
+        {
+          "phrase": "auch alles",
+          "spoken": "au-chal-les [aʊ̯x‿ˈaləs]",
+          "type": "linking",
+          "note": "auch 尾音 [x] 与 alles 首元音连读，注意擦音向元音平滑过渡。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +75,21 @@
       "startTime": 18.52,
       "endTime": 20.96,
       "german": "Und wir hatten einen wunderbaren Abend zusammen.",
-      "chinese": "我们一起度过了一个美好的夜晚。"
+      "chinese": "而且我们俩一起度过了一个非常美好的夜晚。",
+      "liaisons": [
+        {
+          "phrase": "hatten einen",
+          "spoken": "hat-tn̩‿ei-nen [ˈhatn̩‿ˈaɪ̯nən]",
+          "type": "linking",
+          "note": "hatten 鼻音尾音与 einen 首元音连读，中间不刻意停顿。"
+        },
+        {
+          "phrase": "wunderbaren Abend",
+          "spoken": "wun-der-ba-rn̩‿A-bent [ˈvʊndɐbaːʁən‿ˈaːbn̩t]",
+          "type": "linking",
+          "note": "wunderbaren 词尾 -n 与 Abend 首元音跨词连读，声门塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +97,7 @@
       "startTime": 21.0,
       "endTime": 22.04,
       "german": "– Also?",
-      "chinese": "- 所以？"
+      "chinese": "– 那怎么了？"
     },
     {
       "id": "c7",
@@ -59,7 +105,15 @@
       "startTime": 22.68,
       "endTime": 24.96,
       "german": "– Jacques erinnert mich so an Günther.",
-      "chinese": "– 雅克让我想起了冈瑟。"
+      "chinese": "– 雅克总让我想起京特。",
+      "liaisons": [
+        {
+          "phrase": "so an",
+          "spoken": "so‿an [zoː‿an]",
+          "type": "linking",
+          "note": "so 与 an 两个元音间喉塞音弱化，顺滑连读过渡。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +121,15 @@
       "startTime": 25.88,
       "endTime": 28.24,
       "german": "– Er erinnert dich an deinen Ehemann?",
-      "chinese": "– 他让你想起你的丈夫吗？"
+      "chinese": "– 他让你想起了你的丈夫吗？",
+      "liaisons": [
+        {
+          "phrase": "dich an",
+          "spoken": "di-chan [dɪç‿an]",
+          "type": "linking",
+          "note": "dich 尾辅音 [ç] 与 an 首元音跨词连读，听感近似 di-chan。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +137,21 @@
       "startTime": 28.64,
       "endTime": 33.24,
       "german": "– Günther war nicht nur mein Ehemann. Er war auch mein bester Freund.",
-      "chinese": "– 冈瑟不仅仅是我的丈夫。他也是我最好的朋友。"
+      "chinese": "– 京特不只是我的丈夫，他也是我最好的朋友。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "口语中 nicht 词尾 -t 常弱读脱落，读作 nich。"
+        },
+        {
+          "phrase": "war auch",
+          "spoken": "wa-rauch [vaːɐ̯‿aʊ̯x]",
+          "type": "linking",
+          "note": "war 尾音与 auch 首元音弱化喉塞音后连读，听感柔和连贯。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +159,15 @@
       "startTime": 33.52,
       "endTime": 35.88,
       "german": "Zuerst haben wir Freundschaft geschlossen",
-      "chinese": "一开始我们成为朋友"
+      "chinese": "一开始我们先是成了朋友，",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在双唇音 b 后同化为成音节鼻音 [m̩]，常读作 ha-bm̩。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +175,21 @@
       "startTime": 35.96,
       "endTime": 37.6,
       "german": "und dann haben wir uns verliebt.",
-      "chinese": "然后我们相爱了。"
+      "chinese": "后来就相爱了。",
+      "liaisons": [
+        {
+          "phrase": "und dann",
+          "spoken": "un-dan [ʊnˈdan]",
+          "type": "assimilation",
+          "note": "und 尾音 d 与 dann 词首 d 合并同化，听感常为 un-dan。"
+        },
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在 b 后同化为成音节鼻音 [m̩]，自然口语中常轻读带过。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +197,15 @@
       "startTime": 37.64,
       "endTime": 41.0,
       "german": "Und wir hatten eine wunderbare gemeinsame Zeit.",
-      "chinese": "我们在一起度过了一段美好的时光。"
+      "chinese": "我们一起度过了一段无比美好的时光。",
+      "liaisons": [
+        {
+          "phrase": "hatten eine",
+          "spoken": "hat-tn̩‿ei-ne [ˈhatn̩‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "hatten 鼻音成音节与 eine 首元音连读，语流连贯不停顿。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +213,15 @@
       "startTime": 41.04,
       "endTime": 42.68,
       "german": "– Wann habt ihr geheiratet?",
-      "chinese": "– 你什么时候结婚的？"
+      "chinese": "– 你们是什么时候结婚的？",
+      "liaisons": [
+        {
+          "phrase": "habt ihr",
+          "spoken": "hap-tihr [hapt‿iːɐ̯]",
+          "type": "linking",
+          "note": "habt 尾音 [pt] 与 ihr 弱化喉塞音后连读，听感近似 hap-tihr。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +229,7 @@
       "startTime": 43.04,
       "endTime": 44.12,
       "german": "– Ziemlich spät.",
-      "chinese": "– 很晚了。"
+      "chinese": "– 结得挺晚的。"
     },
     {
       "id": "c15",
@@ -131,7 +245,15 @@
       "startTime": 46.2,
       "endTime": 49.28,
       "german": "Geheiratet haben wir 1993.",
-      "chinese": "我们于1993年结婚。"
+      "chinese": "我们是1993年结的婚。",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在 b 后同化为成音节 [m̩]，助动词此处需轻读。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +261,7 @@
       "startTime": 49.32,
       "endTime": 50.76,
       "german": "– 93?",
-      "chinese": "– 93？"
+      "chinese": "– 93年？"
     },
     {
       "id": "c18",
@@ -147,7 +269,27 @@
       "startTime": 50.8,
       "endTime": 55.08,
       "german": "– Ich trag immer noch seinen Ehering. Hab mich so dran gewöhnt.",
-      "chinese": "– 我仍然戴着他的结婚戒指。我已经习惯了。"
+      "chinese": "– 我现在还一直戴着他的婚戒。已经习惯了。",
+      "liaisons": [
+        {
+          "phrase": "Ich trag immer",
+          "spoken": "ich tra-gim-mer [ɪç ˈtʁaːk‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "trag（省 -e）尾音清化后直接与 immer 连读，紧凑自然。"
+        },
+        {
+          "phrase": "Hab mich",
+          "spoken": "hap mich [hap mɪç]",
+          "type": "assimilation",
+          "note": "hab 省去 -e 后与 mich 紧促连缀，双唇音顺滑过渡。"
+        },
+        {
+          "phrase": "dran",
+          "spoken": "dran [dʁan]",
+          "type": "contraction",
+          "note": "daran 的口语缩略形式，跳过第一个元音，重音落在后半。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +297,15 @@
       "startTime": 56.68,
       "endTime": 58.08,
       "german": "– Was ist mit Jacques?",
-      "chinese": "——雅克呢？"
+      "chinese": "– 那雅克呢？",
+      "liaisons": [
+        {
+          "phrase": "ist mit",
+          "spoken": "is mit [ɪs mɪt]",
+          "type": "elision",
+          "note": "快语速中 ist 词尾 -t 常弱读脱落，直接过渡到 mit。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +313,21 @@
       "startTime": 59.16,
       "endTime": 63.76,
       "german": "– Ich glaub, er hat gesagt, er ist geschieden. Seine Frau hat ihn verlassen.",
-      "chinese": "– 我想他说他离婚了。他的妻子离开了他。"
+      "chinese": "– 我记得他说过他离过婚，是他妻子离开了他。",
+      "liaisons": [
+        {
+          "phrase": "Ich glaub",
+          "spoken": "ich glaub [ɪç ɡlaʊ̯p]",
+          "type": "elision",
+          "note": "口语中 glaube 省略词尾 -e，读作短促的 ich glaub。"
+        },
+        {
+          "phrase": "hat ihn",
+          "spoken": "ha-tihn [hat‿iːn]",
+          "type": "linking",
+          "note": "ihn 词首 h 不发音，hat 尾音 [t] 直接与长元音 i 连读。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +335,15 @@
       "startTime": 63.88,
       "endTime": 65.96,
       "german": "Sie hatten viel Streit.",
-      "chinese": "他们有很多争论。"
+      "chinese": "他们以前经常吵架。",
+      "liaisons": [
+        {
+          "phrase": "hatten",
+          "spoken": "hat-tn̩ [ˈhatn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 [n̩]，避免念出多余的元音。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +351,27 @@
       "startTime": 67.2,
       "endTime": 73.24,
       "german": "– Ihr seid also beide allein. Inge, das Leben geht weiter.",
-      "chinese": "– 所以你们都是孤独的。英格，生活还要继续。"
+      "chinese": "– 也就是说，你们俩现在都是一个人。英格，生活还得继续往前看。",
+      "liaisons": [
+        {
+          "phrase": "seid also",
+          "spoken": "sei-tal-so [zaɪ̯t‿ˈalzo]",
+          "type": "linking",
+          "note": "seid 尾音清化为 [t] 并与 also 首元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "beide allein",
+          "spoken": "bei-de‿al-lein [ˈbaɪ̯də‿aˈlaɪ̯n]",
+          "type": "linking",
+          "note": "beide 尾元音与 allein 首元音间喉塞音弱化，过渡顺滑。"
+        },
+        {
+          "phrase": "Leben",
+          "spoken": "Le-bm̩ [ˈleːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在双唇音 b 后同化为成音节鼻音 [m̩]，读作 Le-bm̩。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +379,15 @@
       "startTime": 73.64,
       "endTime": 75.72,
       "german": "– Das hat Günther auch immer gesagt.",
-      "chinese": "– 这就是冈特总是说的。"
+      "chinese": "– 京特以前也老这么说。",
+      "liaisons": [
+        {
+          "phrase": "auch immer",
+          "spoken": "au-chim-mer [aʊ̯x‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "auch 尾辅音 [x] 与 immer 首元音跨词连读，听感近似 au-chim-mer。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +395,7 @@
       "startTime": 75.76,
       "endTime": 77.2,
       "german": "– Na also!",
-      "chinese": "- 所以呢！"
+      "chinese": "– 这不就对了嘛！"
     }
   ]
 }

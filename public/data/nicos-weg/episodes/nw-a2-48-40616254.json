@@ -19,7 +19,7 @@
       "startTime": 13.08,
       "endTime": 14.2,
       "german": "– Wie? – Bremsen!",
-      "chinese": "- 如何？ – 刹车！"
+      "chinese": "– 怎么弄？ – 刹车！"
     },
     {
       "id": "c3",
@@ -27,7 +27,7 @@
       "startTime": 14.24,
       "endTime": 16.0,
       "german": "– Wie? – Da! Ziehen, ziehen, ziehen, ziehen!",
-      "chinese": "- 如何？ - 那里！拉，拉，拉，拉！"
+      "chinese": "– 怎么刹？ – 这儿！捏紧，捏紧，捏紧，快捏紧！"
     },
     {
       "id": "c4",
@@ -35,7 +35,7 @@
       "startTime": 19.32,
       "endTime": 20.32,
       "german": "– Sorry …",
-      "chinese": "- 对不起…"
+      "chinese": "– 不好意思……"
     },
     {
       "id": "c5",
@@ -43,7 +43,7 @@
       "startTime": 20.36,
       "endTime": 21.4,
       "german": "– Kein Problem.",
-      "chinese": "- 没问题。"
+      "chinese": "– 没关系。"
     },
     {
       "id": "c6",
@@ -51,7 +51,15 @@
       "startTime": 24.96,
       "endTime": 26.8,
       "german": "– Und? Was sagst du?",
-      "chinese": "- 和？你怎么说？"
+      "chinese": "– 怎么样？你觉得我骑得如何？",
+      "liaisons": [
+        {
+          "phrase": "sagst du",
+          "spoken": "sags-tu / sagste [zaːkst‿duː]",
+          "type": "contraction",
+          "note": "sagst 的 st 与 du 融合，口语常弱读成 sagste。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +67,7 @@
       "startTime": 26.88,
       "endTime": 28.56,
       "german": "– Perfekt. Nach einer Woche ...",
-      "chinese": "- 完美的。一周后..."
+      "chinese": "– 完美。才练了一个星期……"
     },
     {
       "id": "c8",
@@ -67,7 +75,15 @@
       "startTime": 28.64,
       "endTime": 30.4,
       "german": "Lernst du immer so schnell?",
-      "chinese": "你总是学得那么快吗？"
+      "chinese": "你学东西一向这么快吗？",
+      "liaisons": [
+        {
+          "phrase": "Lernst du",
+          "spoken": "lerns-tu / lernste [lɛʁnst‿duː]",
+          "type": "contraction",
+          "note": "Lernst 的 st 与 du 融合连读，听感接近 lernste。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +91,21 @@
       "startTime": 32.2,
       "endTime": 36.08,
       "german": "Hast du früher Sport gemacht? Also, bei euch in Syrien, mein ich.",
-      "chinese": "你过去常做运动吗？嗯，我是说，你在叙利亚。"
+      "chinese": "你以前做过运动吗？我是说，以前在你们叙利亚的时候。",
+      "liaisons": [
+        {
+          "phrase": "Hast du",
+          "spoken": "has-tu / has-te [hast‿duː / hastə]",
+          "type": "contraction",
+          "note": "hast du 在自然口语中常融合读作 haste，注意听辨。"
+        },
+        {
+          "phrase": "mein ich",
+          "spoken": "mei-nich [maɪ̯n‿ɪç]",
+          "type": "elision",
+          "note": "meine 省去词尾 -e 并与 ich 连读，听感直接融成 mein-ich。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +113,21 @@
       "startTime": 36.64,
       "endTime": 39.76,
       "german": "– Na ja, ich habe mit meinen Freundinnen ein bisschen Basketball gespielt.",
-      "chinese": "– 嗯，我和朋友们打了一会儿篮球。"
+      "chinese": "– 嗯，我跟闺蜜们打过一点篮球。",
+      "liaisons": [
+        {
+          "phrase": "habe",
+          "spoken": "hab [haːp]",
+          "type": "elision",
+          "note": "口语中 ich habe 常省略词尾 -e，轻快读作 hab。"
+        },
+        {
+          "phrase": "Freundinnen ein",
+          "spoken": "Freun-din-ne-nein [ˈfʁɔʏ̯ndɪnən‿aɪ̯n]",
+          "type": "linking",
+          "note": "Freundinnen 尾音 n 直接滑向 ein 首元音，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +135,21 @@
       "startTime": 39.8,
       "endTime": 42.32,
       "german": "– Basketball? Ist das nicht verboten?",
-      "chinese": "- 篮球？这不是禁止的吗？"
+      "chinese": "– 篮球？那不是被禁止的吗？",
+      "liaisons": [
+        {
+          "phrase": "Ist das",
+          "spoken": "Is-das [ɪs‿das]",
+          "type": "elision",
+          "note": "ist 尾音 t 在 das 前弱读脱落，常直接连读成 is-das。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "nicht 在辅音前尾音 t 常弱读脱落，读感接近 nich。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +157,21 @@
       "startTime": 42.36,
       "endTime": 44.96,
       "german": "– Nein. Aber es ist nicht sehr üblich.",
-      "chinese": "- 不，但这并不常见。"
+      "chinese": "– 不是，不过确实不太常见。",
+      "liaisons": [
+        {
+          "phrase": "es ist",
+          "spoken": "e-sist [ɛs‿ˈɪst]",
+          "type": "linking",
+          "note": "es 尾音 s 与 ist 首元音跨词连读，听感融成 e-sist。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "nicht 尾音 t 在快语速中常弱读脱落，听感接近 nich。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +179,15 @@
       "startTime": 45.16,
       "endTime": 47.72,
       "german": "– Und hast du sonst keinen Sport gemacht?",
-      "chinese": "– 你没有做过其他运动吗？"
+      "chinese": "– 那你没做过其他运动了吗？",
+      "liaisons": [
+        {
+          "phrase": "hast du",
+          "spoken": "has-tu / has-te [hast‿duː / hastə]",
+          "type": "contraction",
+          "note": "hast du 在口语问句中常融合读作 haste，连成一气。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +195,15 @@
       "startTime": 47.76,
       "endTime": 49.84,
       "german": "– Doch. Ich habe viele Jahre getanzt.",
-      "chinese": "- 但。我跳舞很多年了。"
+      "chinese": "– 有啊，我跳了好多年舞呢。",
+      "liaisons": [
+        {
+          "phrase": "habe",
+          "spoken": "hab [haːp]",
+          "type": "elision",
+          "note": "快语速下 ich habe 常省去词尾 -e，弱读为 hab。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -131,7 +219,7 @@
       "startTime": 50.64,
       "endTime": 51.4,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 对呀。"
     },
     {
       "id": "c17",
@@ -139,7 +227,15 @@
       "startTime": 51.76,
       "endTime": 53.2,
       "german": "– Los, zeig mir einen Tanz!",
-      "chinese": "– 来吧，给我跳支舞吧！"
+      "chinese": "– 来，给我跳支舞看看！",
+      "liaisons": [
+        {
+          "phrase": "einen",
+          "spoken": "'nen [nən]",
+          "type": "elision",
+          "note": "快语速中 einen 常弱读省去首音节，听感接近轻读的 'nen。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +243,7 @@
       "startTime": 53.32,
       "endTime": 54.6,
       "german": "– Was? Hier?",
-      "chinese": "- 什么？这里？"
+      "chinese": "– 什么？在这儿？"
     },
     {
       "id": "c19",
@@ -155,7 +251,7 @@
       "startTime": 54.64,
       "endTime": 55.64,
       "german": "– Ja klar!",
-      "chinese": "- 是的当然！"
+      "chinese": "– 对呀，当然啦！"
     },
     {
       "id": "c20",
@@ -163,7 +259,15 @@
       "startTime": 55.76,
       "endTime": 59.24,
       "german": "– Auf keinen Fall. Ohne Musik geht das sowieso nicht.",
-      "chinese": "– 绝对不是。无论如何，没有音乐它就行不通。"
+      "chinese": "– 绝对不行！而且没有音乐本来也跳不了啊。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 尾音 t 在口语中常弱读脱落，读感接近 nich。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +275,15 @@
       "startTime": 65.52,
       "endTime": 67.08,
       "german": "Was machst du?",
-      "chinese": "你在干什么？"
+      "chinese": "你在干嘛呢？",
+      "liaisons": [
+        {
+          "phrase": "machst du",
+          "spoken": "machs-tu / machste [maxst‿duː]",
+          "type": "contraction",
+          "note": "machst 的 st 与 du 融合连读，听感接近 machste。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +291,15 @@
       "startTime": 77.52,
       "endTime": 79.4,
       "german": "– Ich mache Musik.",
-      "chinese": "– 我做音乐。"
+      "chinese": "– 我在配音乐呀。",
+      "liaisons": [
+        {
+          "phrase": "mache",
+          "spoken": "mach [max]",
+          "type": "elision",
+          "note": "口语中 ich mache 常省去词尾 -e，读作短促的 mach。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +307,7 @@
       "startTime": 102.92,
       "endTime": 104.64,
       "german": "– Ich muss los.",
-      "chinese": "- 我得走了。"
+      "chinese": "– 我得走了。"
     },
     {
       "id": "c24",
@@ -195,7 +315,15 @@
       "startTime": 106.12,
       "endTime": 111.16,
       "german": "– Okay. Und ... wann üben wir weiter?",
-      "chinese": "- 好的。还有……我们什么时候继续练习？"
+      "chinese": "– 好的。那……我们什么时候再接着练？",
+      "liaisons": [
+        {
+          "phrase": "üben",
+          "spoken": "ü-bm̩ [ˈyːbm̩]",
+          "type": "assimilation",
+          "note": "-ben 同化为双唇鼻音成音节 bm̩，口型由 b 直接闭唇入鼻音。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +331,15 @@
       "startTime": 111.92,
       "endTime": 113.2,
       "german": "– Ich melde mich bei dir.",
-      "chinese": "- 我会回复你的。"
+      "chinese": "– 我回头联系你。",
+      "liaisons": [
+        {
+          "phrase": "melde",
+          "spoken": "meld [mɛlt]",
+          "type": "elision",
+          "note": "口语中第一人称词尾 -e 常弱读脱落，听感接近 meld。"
+        }
+      ]
     }
   ]
 }

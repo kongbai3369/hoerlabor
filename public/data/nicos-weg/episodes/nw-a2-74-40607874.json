@@ -11,7 +11,15 @@
       "startTime": 6.8,
       "endTime": 9.96,
       "german": "– Tja, und zum Schluss müssen die Leute nur noch bestellen.",
-      "chinese": "– 好吧，最后人们只需要点菜即可。"
+      "chinese": "– 好了，最后顾客只需要下单就行。",
+      "liaisons": [
+        {
+          "phrase": "und zum",
+          "spoken": "un zum [ʊn tsʊm]",
+          "type": "elision",
+          "note": "und 在辅音前弱读脱落词尾 -d，与缩略词 zum 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 10.2,
       "endTime": 14.44,
       "german": "– Also kurz gesagt: Zuerst entwickelt deine Firma eine App für unser Angebot.",
-      "chinese": "– 简而言之：首先，贵公司为我们的产品开发一个应用程序。"
+      "chinese": "– 也就是说，首先由你的公司为我们这个项目开发一款应用程序。",
+      "liaisons": [
+        {
+          "phrase": "eine App",
+          "spoken": "ei-nApp [aɪ̯nə‿ɛp]",
+          "type": "linking",
+          "note": "eine 词尾非重读 -e 弱化后与元音开头的 App 顺滑衔接。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,15 @@
       "startTime": 14.48,
       "endTime": 17.52,
       "german": "– Richtig. Und wir werden einen Flyer und eine Website erstellen.",
-      "chinese": "- 正确的。我们将创建一个传单和一个网站。"
+      "chinese": "– 没错。我们还会制作传单并搭建一个网站。",
+      "liaisons": [
+        {
+          "phrase": "und eine",
+          "spoken": "un-deine [ʊnt‿aɪ̯nə]",
+          "type": "linking",
+          "note": "und 词尾辅音与 eine 首元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +59,15 @@
       "startTime": 17.56,
       "endTime": 21.32,
       "german": "Aber ... ja, die Gerichte werden von den Kunden bestimmt über die App bestellt.",
-      "chinese": "但是......是的，顾客肯定是通过应用程序点菜的。"
+      "chinese": "不过……没错，顾客肯定主要是通过应用程序来点餐。",
+      "liaisons": [
+        {
+          "phrase": "von den",
+          "spoken": "fon-dn̩ / fonn̩ [fɔn‿deːn]",
+          "type": "assimilation",
+          "note": "von 的鼻音与 den 顺滑同化连读，词尾 -en 弱化成鼻音。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +75,7 @@
       "startTime": 21.36,
       "endTime": 23.2,
       "german": "– Okay. Die Leute bestellen über die App",
-      "chinese": "- 好的。人们通过应用程序订购"
+      "chinese": "– 好。大家通过应用程序下单，"
     },
     {
       "id": "c6",
@@ -51,7 +83,21 @@
       "startTime": 23.24,
       "endTime": 26.16,
       "german": "und dann wird es mit Yaras Fahrrädern ausgeliefert.",
-      "chinese": "然后它将与雅苒的自行车一起交付。"
+      "chinese": "然后用雅拉的自行车来配送。",
+      "liaisons": [
+        {
+          "phrase": "und dann",
+          "spoken": "un dann [ʊn dan]",
+          "type": "assimilation",
+          "note": "und 在 d 前脱落词尾 -d 并同化合并，口语读如 un dann。"
+        },
+        {
+          "phrase": "wird es",
+          "spoken": "wir-tes / wir-des [vɪʁt‿əs]",
+          "type": "linking",
+          "note": "wird 词尾辅音与弱读代词 es 跨词连读，过渡流畅。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +105,15 @@
       "startTime": 26.2,
       "endTime": 27.6,
       "german": "– Im Prinzip ist das richtig.",
-      "chinese": "– 原则上这是正确的。"
+      "chinese": "– 原则上是这样没错。",
+      "liaisons": [
+        {
+          "phrase": "ist das",
+          "spoken": "is das [ɪs das]",
+          "type": "elision",
+          "note": "ist 在辅音 das 前常弱读脱落词尾 -t，连成 is das。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +121,7 @@
       "startTime": 27.72,
       "endTime": 28.72,
       "german": "– Aber das Besondere ist:",
-      "chinese": "– 但特别的是："
+      "chinese": "– 不过特别之处在于："
     },
     {
       "id": "c9",
@@ -75,7 +129,15 @@
       "startTime": 28.76,
       "endTime": 31.24,
       "german": "Die Leute können wählen, ob sie eine fertige Mahlzeit bestellen wollen",
-      "chinese": "人们可以选择点现成餐食"
+      "chinese": "顾客可以选择直接点做好的成品菜，",
+      "liaisons": [
+        {
+          "phrase": "sie eine",
+          "spoken": "sie-eine [ziː‿aɪ̯nə]",
+          "type": "linking",
+          "note": "两个元音词尾与词首之间弱化喉塞音，气流不断顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +145,7 @@
       "startTime": 31.28,
       "endTime": 32.6,
       "german": "oder nur die Zutaten.",
-      "chinese": "或者只是成分。"
+      "chinese": "或者只买食材。"
     },
     {
       "id": "c11",
@@ -91,7 +153,15 @@
       "startTime": 32.64,
       "endTime": 34.84,
       "german": "– Meinst du wirklich, dass das Angebot angenommen wird?",
-      "chinese": "– 你真的认为这个提议会被接受吗？"
+      "chinese": "– 你真觉得这种服务大家会买账吗？",
+      "liaisons": [
+        {
+          "phrase": "Meinst du",
+          "spoken": "meins-te / meins-tu [ˈmaɪ̯nstə]",
+          "type": "contraction",
+          "note": "动词词尾 -t 与 du 融合并伴随弱读，口语常缩读作 meinste。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +169,7 @@
       "startTime": 34.88,
       "endTime": 36.0,
       "german": "– Na klar.",
-      "chinese": "- 当然，当然。"
+      "chinese": "– 那当然。"
     },
     {
       "id": "c13",
@@ -107,7 +177,15 @@
       "startTime": 36.12,
       "endTime": 40.0,
       "german": "Außerdem wird in der App gezeigt, welche Gerichte es für Vegetarier oder Veganer gibt",
-      "chinese": "该应用程序还显示哪些菜肴适合素食者或严格素食者"
+      "chinese": "此外，应用程序里还会标注哪些菜适合素食者、纯素食者，",
+      "liaisons": [
+        {
+          "phrase": "Gerichte es",
+          "spoken": "Ge-rich-tes [ɡəˈʁɪçtə‿əs]",
+          "type": "linking",
+          "note": "词尾弱读元音 -e 与代词 es 融合连读，减弱喉塞音。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +193,15 @@
       "startTime": 40.04,
       "endTime": 43.52,
       "german": "oder Menschen mit Laktoseintoleranz. Darauf wird dann auch geachtet.",
-      "chinese": "或患有乳糖不耐症的人。这也会被考虑在内。"
+      "chinese": "或者乳糖不耐受人群。这些细节都会考虑进去。",
+      "liaisons": [
+        {
+          "phrase": "dann auch",
+          "spoken": "da-nauch [dan‿aʊ̯x]",
+          "type": "linking",
+          "note": "前词鼻音 n 与 auch 首双元音跨词连读，顺滑带出元音。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +209,21 @@
       "startTime": 44.04,
       "endTime": 45.6,
       "german": "– Das hab ich so wirklich noch nicht gesehen.",
-      "chinese": "– 我以前真的没见过。"
+      "chinese": "– 这样的点子我还真没见过。",
+      "liaisons": [
+        {
+          "phrase": "hab ich",
+          "spoken": "ha-bich [hab‿ɪç]",
+          "type": "linking",
+          "note": "hab 词尾辅音 b 与 ich 跨词连读，弱化元音前喉塞音。"
+        },
+        {
+          "phrase": "noch nicht",
+          "spoken": "noch nich [nɔx nɪç]",
+          "type": "elision",
+          "note": "口语中 nicht 词尾 -t 常弱读脱落，念作 nich。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +231,15 @@
       "startTime": 47.0,
       "endTime": 51.28,
       "german": "– Ja, das ist super. Aber ... wozu brauchen wir einen Investor?",
-      "chinese": "– 是的，那太好了。但是...为什么我们需要投资者？"
+      "chinese": "– 是啊，这太棒了。不过……我们干嘛需要投资人呢？",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "s 与 ist 首元音跨词连读，减弱喉塞音。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +247,21 @@
       "startTime": 51.4,
       "endTime": 52.92,
       "german": "Ich mein, so teuer ist das Ganze doch gar nicht.",
-      "chinese": "我的意思是，它并没有那么贵。"
+      "chinese": "我是说，整个项目其实也没那么花钱啊。",
+      "liaisons": [
+        {
+          "phrase": "Ich mein",
+          "spoken": "ich mein [ɪç maɪ̯n]",
+          "type": "elision",
+          "note": "口语中第一人称动词 meine 常脱落词尾 -e，缩略为 mein。"
+        },
+        {
+          "phrase": "gar nicht",
+          "spoken": "gar nich [ɡaːɐ̯ nɪç]",
+          "type": "elision",
+          "note": "句末快语速中 nicht 常弱读脱落词尾 -t，收音轻短。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +269,15 @@
       "startTime": 52.96,
       "endTime": 56.16,
       "german": "– Wenn das Konzept funktioniert, könnten andere Restaurants einsteigen.",
-      "chinese": "– 如果这个概念有效，其他餐厅可以加入。"
+      "chinese": "– 如果这套模式跑通了，其他餐厅也可以加入进来。",
+      "liaisons": [
+        {
+          "phrase": "könnten andere",
+          "spoken": "könn-tn̩ an-dre [ˈkœntn̩‿ˈandəʁə]",
+          "type": "linking",
+          "note": "词尾 -en 弱化为成音节鼻音后，直接与 andere 首元音连读。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +285,15 @@
       "startTime": 56.2,
       "endTime": 57.36,
       "german": "So könnten wir in der ganzen Stadt",
-      "chinese": "这样我们就可以走遍整个城市"
+      "chinese": "这样我们就能覆盖全城，",
+      "liaisons": [
+        {
+          "phrase": "in der",
+          "spoken": "in-der / in-ner [ɪn dɛɐ̯]",
+          "type": "assimilation",
+          "note": "n 与齿龈音 d 同化连读，日常快读常听起来像 inner。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +301,15 @@
       "startTime": 57.4,
       "endTime": 60.28,
       "german": "und irgendwann vielleicht im ganzen Land liefern.",
-      "chinese": "也许最终会交付到全国各地。"
+      "chinese": "甚至有朝一日把外卖送到全国各地。",
+      "liaisons": [
+        {
+          "phrase": "und irgendwann",
+          "spoken": "un-dir-gend-wann [ʊnt‿ˈɪʁɡn̩tvan]",
+          "type": "linking",
+          "note": "und 词尾辅音与 irgendwann 首元音跨词连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +317,15 @@
       "startTime": 64.92,
       "endTime": 66.12,
       "german": "– Ich weiß nicht …",
-      "chinese": "- 我不知道 …"
+      "chinese": "– 我不太确定……",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "犹豫停顿前 nicht 词尾 -t 常弱读脱落，念成 nich。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +333,21 @@
       "startTime": 66.64,
       "endTime": 69.56,
       "german": "– Tarek, komm schon. Das ist unsere Chance!",
-      "chinese": "– 塔里克，来吧。这是我们的机会！"
+      "chinese": "– 塔里克，别犹豫了，这可是我们的机会！",
+      "liaisons": [
+        {
+          "phrase": "komm schon",
+          "spoken": "komm-schon [kɔm ʃoːn]",
+          "type": "assimilation",
+          "note": "双唇鼻音 m 顺滑过渡到 schon，整体连贯紧凑。"
+        },
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "s 与 ist 首元音连读，快语速中弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +355,7 @@
       "startTime": 70.64,
       "endTime": 73.56,
       "german": "– Dieser Investor, wann können wir den treffen?",
-      "chinese": "——这位投资人，我们什么时候可以见到他？"
+      "chinese": "– 你说的那位投资人，我们什么时候能跟他见面？"
     },
     {
       "id": "c24",
@@ -195,7 +363,15 @@
       "startTime": 74.24,
       "endTime": 76.44,
       "german": "– Wenn du willst und Zeit hast, sofort.",
-      "chinese": "– 如果您愿意并且有时间，请立即。"
+      "chinese": "– 只要你愿意又有时间，现在就能去。",
+      "liaisons": [
+        {
+          "phrase": "und Zeit",
+          "spoken": "un Zeit [ʊn tsaɪ̯t]",
+          "type": "elision",
+          "note": "und 在辅音 z 前词尾 -d 常弱读脱落，直接连向 Zeit。"
+        }
+      ]
     }
   ]
 }

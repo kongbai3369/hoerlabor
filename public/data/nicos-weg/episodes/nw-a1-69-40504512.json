@@ -11,7 +11,15 @@
       "startTime": 12.64,
       "endTime": 14.88,
       "german": "– Alles okay, Nico? Geht es dir gut?",
-      "chinese": "– 你还好吗，尼科？你还好吗？"
+      "chinese": "– 没事吧，尼科？你还好吗？",
+      "liaisons": [
+        {
+          "phrase": "Geht es",
+          "spoken": "geh-tes / geht's [ɡeːt‿əs]",
+          "type": "linking",
+          "note": "geht 尾音 t 与弱读 es 连读，省去喉塞音，快语速常近乎 geht's。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,7 @@
       "startTime": 15.36,
       "endTime": 17.0,
       "german": "– Ich habe Schmerzen.",
-      "chinese": "- 我很痛苦。"
+      "chinese": "– 我好疼。"
     },
     {
       "id": "c3",
@@ -27,7 +35,21 @@
       "startTime": 17.76,
       "endTime": 18.8,
       "german": "– Wir sehen uns das mal an.",
-      "chinese": "——我们来看看吧。"
+      "chinese": "– 我们来看看吧。",
+      "liaisons": [
+        {
+          "phrase": "sehen uns",
+          "spoken": "sehn‿uns [ˈzeːn‿ʊns]",
+          "type": "elision",
+          "note": "sehen 吞掉中间不发音的 h 并缩读为单音节 sehn，顺畅连向 uns。"
+        },
+        {
+          "phrase": "mal an",
+          "spoken": "ma-lan [maːl‿an]",
+          "type": "linking",
+          "note": "mal 尾音 l 直接滑向副词 an 的元音，消除停顿感，轻快收尾。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +57,21 @@
       "startTime": 18.84,
       "endTime": 22.12,
       "german": "Wo tut es denn genau weh? Ist es das Knie oder das Bein?",
-      "chinese": "具体是哪里痛呢？是膝盖还是腿？"
+      "chinese": "具体是哪里疼呢？是膝盖还是腿？",
+      "liaisons": [
+        {
+          "phrase": "tut es",
+          "spoken": "tu-tes [tuːt‿əs]",
+          "type": "linking",
+          "note": "tut 的尾音 t 直接连读弱化代词 es，听感上紧凑成 tu-tes。"
+        },
+        {
+          "phrase": "Ist es",
+          "spoken": "is-tes [ɪst‿əs]",
+          "type": "linking",
+          "note": "疑问句首 ist 与 es 连读，s 与 t 顺滑过渡，不单独重读。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +79,7 @@
       "startTime": 22.4,
       "endTime": 23.56,
       "german": "– Der Fuß.",
-      "chinese": "- 脚。"
+      "chinese": "– 是脚。"
     },
     {
       "id": "c6",
@@ -51,7 +87,7 @@
       "startTime": 26.8,
       "endTime": 28.36,
       "german": "– Autsch.",
-      "chinese": "– 哎呀。"
+      "chinese": "– 哎哟。"
     },
     {
       "id": "c7",
@@ -59,7 +95,21 @@
       "startTime": 29.68,
       "endTime": 31.08,
       "german": "– Haben wir etwas zum Kühlen?",
-      "chinese": "– 我们有什么可以冷却的吗？"
+      "chinese": "– 我们有什么可以冰敷的东西吗？",
+      "liaisons": [
+        {
+          "phrase": "Haben wir",
+          "spoken": "ha-bm̩ wia [ˈhaːbm̩ viːɐ̯]",
+          "type": "assimilation",
+          "note": "haben 口语常唇鼻音同化缩读成 ha-bm̩，wir 尾音弱化为央元音。"
+        },
+        {
+          "phrase": "zum",
+          "spoken": "zum [tsʊm]",
+          "type": "contraction",
+          "note": "zu 与定冠词 dem 的标准缩略，短促轻读后引出重音词 Kühlen。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +117,7 @@
       "startTime": 31.2,
       "endTime": 32.88,
       "german": "– Ja. Ich hole was.",
-      "chinese": "- 是的。我会得到一些东西。"
+      "chinese": "– 有。我去拿点东西。"
     },
     {
       "id": "c9",
@@ -75,7 +125,21 @@
       "startTime": 35.0,
       "endTime": 39.08,
       "german": "– Ich hab mich vor ein paar Wochen auch verletzt.",
-      "chinese": "– 几周前我也受伤了。"
+      "chinese": "– 几周前我也受伤了。",
+      "liaisons": [
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "口语中 habe 脱落词尾 -e 读作单音节 hab，与 ich 紧凑相连。"
+        },
+        {
+          "phrase": "vor ein",
+          "spoken": "vo-rein [foːɐ̯‿aɪ̯n]",
+          "type": "linking",
+          "note": "vor 尾音 r 轻滑过渡到 ein，省去硬喉塞音，快读接近 vo-r'n。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +147,27 @@
       "startTime": 39.24,
       "endTime": 43.2,
       "german": "Ich hatte sehr starke Schmerzen am Arm und bin zum Arzt gegangen.",
-      "chinese": "我的手臂非常疼痛，于是去看了医生。"
+      "chinese": "我当时手臂疼得厉害，于是去看了医生。",
+      "liaisons": [
+        {
+          "phrase": "am Arm",
+          "spoken": "a-mArm [am‿aʁm]",
+          "type": "linking",
+          "note": "am 闭唇鼻音 m 直接连向 Arm 开口元音，词间不停顿。"
+        },
+        {
+          "phrase": "und bin",
+          "spoken": "un bin [ʊn bɪn]",
+          "type": "elision",
+          "note": "und 在辅音 b 前常脱落词尾 d，轻读成 un 以加快语流。"
+        },
+        {
+          "phrase": "zum Arzt",
+          "spoken": "zu-mArzt [tsʊm‿aːɐ̯tst]",
+          "type": "contraction",
+          "note": "zu 与 dem 缩略成 zum，并顺势连读后续词首元音 Arzt。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +175,27 @@
       "startTime": 43.28,
       "endTime": 48.2,
       "german": "Ich glaube, ich hab noch Schmerztabletten. Ich schau gleich mal nach.",
-      "chinese": "我想我还有止痛药。我马上去看看。"
+      "chinese": "我想我还有止痛药，我马上去找找看。",
+      "liaisons": [
+        {
+          "phrase": "ich hab",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "habe 省去词尾 -e 读成 hab，日常高频第一人称弱读形式。"
+        },
+        {
+          "phrase": "Ich schau",
+          "spoken": "ich schau [ɪç ʃaʊ̯]",
+          "type": "elision",
+          "note": "动词 schaue 词尾 -e 脱落缩为 schau，与 ich 紧连读出。"
+        },
+        {
+          "phrase": "mal nach",
+          "spoken": "mal nach [maːl naːx]",
+          "type": "assimilation",
+          "note": "舌尖边音 l 与鼻音 n 发音部位相近，顺滑过渡不卡顿。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +203,7 @@
       "startTime": 49.0,
       "endTime": 50.2,
       "german": "– Danke.",
-      "chinese": "- 谢谢。"
+      "chinese": "– 谢谢。"
     },
     {
       "id": "c13",
@@ -107,7 +211,15 @@
       "startTime": 57.48,
       "endTime": 59.56,
       "german": "Wir bringen dich zum Arzt.",
-      "chinese": "我们会带你去看医生。"
+      "chinese": "我们送你去看医生。",
+      "liaisons": [
+        {
+          "phrase": "zum",
+          "spoken": "zum [tsʊm]",
+          "type": "contraction",
+          "note": "zu 与 dem 缩略成 zum，在句中轻读过渡到重音词 Arzt。"
+        }
+      ]
     }
   ]
 }

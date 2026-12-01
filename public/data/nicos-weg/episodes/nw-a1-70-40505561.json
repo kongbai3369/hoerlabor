@@ -11,7 +11,15 @@
       "startTime": 14.24,
       "endTime": 17.64,
       "german": "– Vorsicht, Nico. Du darfst nicht so stark auftreten.",
-      "chinese": "– 小心点，尼科。你不能表现得那么坚强。"
+      "chinese": "– 小心点，尼科。你可不能太用力踩地。",
+      "liaisons": [
+        {
+          "phrase": "nicht so",
+          "spoken": "nich so [nɪç zoː]",
+          "type": "elision",
+          "note": "nicht 在辅音 s 前常吞掉词尾 t 读作 nich，顺滑带出 so。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 17.68,
       "endTime": 19.36,
       "german": "– Schon gut. Ich kann alleine laufen.",
-      "chinese": "- 没什么。我可以一个人走。"
+      "chinese": "– 没事的，我可以自己走。",
+      "liaisons": [
+        {
+          "phrase": "kann alleine",
+          "spoken": "kan-na-llei-ne [kan‿aˈlaɪ̯nə]",
+          "type": "linking",
+          "note": "kann 尾音 n 直接连向 alleine 词首元音，减弱喉塞音。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,21 @@
       "startTime": 19.44,
       "endTime": 22.6,
       "german": "– Der Arzt schaut sich den Fuß jetzt erst mal an.",
-      "chinese": "– 医生现在会检查脚部。"
+      "chinese": "– 医生现在先给你看看脚。",
+      "liaisons": [
+        {
+          "phrase": "jetzt erst",
+          "spoken": "jetz‿erst [jɛts‿eːɐ̯st]",
+          "type": "elision",
+          "note": "jetzt 词尾 t 在快语速中常脱落成 jetz，并顺势连读 erst。"
+        },
+        {
+          "phrase": "mal an",
+          "spoken": "ma-lan [maːl‿an]",
+          "type": "linking",
+          "note": "mal 尾音 l 与可分前缀 an 连读，消除词间停顿，语流自然。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +65,15 @@
       "startTime": 22.96,
       "endTime": 25.16,
       "german": "– Hoffentlich müssen wir nicht lange warten.",
-      "chinese": "– 希望我们不必等待太久。"
+      "chinese": "– 希望我们不用等太久。",
+      "liaisons": [
+        {
+          "phrase": "nicht lange",
+          "spoken": "nich lan-ge [nɪç ˈlaŋə]",
+          "type": "elision",
+          "note": "nicht 在辅音 l 前弱化脱落词尾 t，连读起来更省力。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +81,21 @@
       "startTime": 25.32,
       "endTime": 28.08,
       "german": "– Das glaube ich nicht. Wir haben ja einen Termin.",
-      "chinese": "- 我不相信。我们有个约会。"
+      "chinese": "– 我看不会。毕竟我们有预约。",
+      "liaisons": [
+        {
+          "phrase": "glaube ich",
+          "spoken": "glau-be‿ich [ˈɡlaʊ̯bə‿ɪç]",
+          "type": "linking",
+          "note": "glaube 词尾轻读并直接滑向 ich，快语速常近乎 glaub ich。"
+        },
+        {
+          "phrase": "haben ja",
+          "spoken": "ha-bm̩ ja [ˈhaːbm̩ jaː]",
+          "type": "assimilation",
+          "note": "haben 鼻音成音节同化为 ha-bm̩，轻快带过语气词 ja。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +103,7 @@
       "startTime": 30.76,
       "endTime": 32.16,
       "german": "– Hallo! – Hallo!",
-      "chinese": "- 你好！ - 你好！"
+      "chinese": "– 你好！ – 你好！"
     },
     {
       "id": "c7",
@@ -59,7 +111,21 @@
       "startTime": 32.28,
       "endTime": 34.2,
       "german": "– Hallo, guten Tag! Haben Sie einen Termin?",
-      "chinese": "- 嗨，下午好！你有预约吗？"
+      "chinese": "– 您好！请问您有预约吗？",
+      "liaisons": [
+        {
+          "phrase": "guten Tag",
+          "spoken": "gu-tn̩ Tak [ˈɡuːtn̩ taːk]",
+          "type": "assimilation",
+          "note": "guten 词尾 -en 弱化为成音节鼻音 [tn̩]，切勿逐字重读。"
+        },
+        {
+          "phrase": "Haben Sie",
+          "spoken": "ha-bm̩ Sie [ˈhaːbm̩ ziː]",
+          "type": "assimilation",
+          "note": "haben 唇鼻音同化读作 ha-bm̩，自然衔接敬称 Sie。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +133,21 @@
       "startTime": 34.24,
       "endTime": 35.4,
       "german": "– Ja, ich hab angerufen.",
-      "chinese": "– 是的，我打电话了。"
+      "chinese": "– 有的，我打过电话了。",
+      "liaisons": [
+        {
+          "phrase": "ich hab",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "habe 省去词尾 -e 读作单音节 hab，与 ich 紧凑连读。"
+        },
+        {
+          "phrase": "hab angerufen",
+          "spoken": "ha-ban-ge-ru-fen [haːp‿ˈanɡəˌʁuːfn̩]",
+          "type": "linking",
+          "note": "hab 尾音直接连读 angerufen 词首元音，减弱喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +155,15 @@
       "startTime": 35.92,
       "endTime": 38.8,
       "german": "Unser Freund, Nico González, hat Schmerzen am Fuß.",
-      "chinese": "我们的朋友尼科·冈萨雷斯 (Nico González) 脚部疼痛。"
+      "chinese": "我们的朋友尼科·冈萨雷斯脚疼。",
+      "liaisons": [
+        {
+          "phrase": "am Fuß",
+          "spoken": "am Fuß [am fuːs]",
+          "type": "contraction",
+          "note": "an 与 dem 缩略为 am，短促轻读后引出重音词 Fuß。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +171,21 @@
       "startTime": 40.04,
       "endTime": 41.76,
       "german": "– Der Fuß sieht nicht gut aus.",
-      "chinese": "– 脚看起来不太好。"
+      "chinese": "– 这只脚看起来不太妙啊。",
+      "liaisons": [
+        {
+          "phrase": "nicht gut",
+          "spoken": "nich gut [nɪç ɡuːt]",
+          "type": "elision",
+          "note": "nicht 在辅音 g 前常吞掉尾音 t 读作 nich，听感轻快。"
+        },
+        {
+          "phrase": "gut aus",
+          "spoken": "gu-taus [ɡuːt‿aʊ̯s]",
+          "type": "linking",
+          "note": "gut 尾音 t 与可分前缀 aus 顺畅连读，两词紧密结合。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +193,15 @@
       "startTime": 41.88,
       "endTime": 43.4,
       "german": "– Haben Sie starke Schmerzen?",
-      "chinese": "– 你感到剧烈疼痛吗？"
+      "chinese": "– 您觉得疼得厉害吗？",
+      "liaisons": [
+        {
+          "phrase": "Haben Sie",
+          "spoken": "ha-bm̩ Sie [ˈhaːbm̩ ziː]",
+          "type": "assimilation",
+          "note": "haben 缩读为鼻音同化的 ha-bm̩，快速顺滑衔接 Sie。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +209,7 @@
       "startTime": 43.72,
       "endTime": 44.84,
       "german": "– Es tut weh.",
-      "chinese": "- 好痛。"
+      "chinese": "– 挺疼的。"
     },
     {
       "id": "c13",
@@ -107,7 +217,15 @@
       "startTime": 44.88,
       "endTime": 46.64,
       "german": "– Der Arzt schaut sich das gleich an.",
-      "chinese": "– 医生会立即查看。"
+      "chinese": "– 医生马上就给您看看。",
+      "liaisons": [
+        {
+          "phrase": "gleich an",
+          "spoken": "glei-chan [ɡlaɪ̯ç‿an]",
+          "type": "linking",
+          "note": "gleich 尾音 [ç] 直接滑向可分前缀 an 的元音，连贯不生硬。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +233,21 @@
       "startTime": 46.76,
       "endTime": 49.96,
       "german": "Er muss den Fuß sicher auch röntgen. Vielleicht ist er gebrochen.",
-      "chinese": "他可能还得给脚做X光检查。也许他坏了。"
+      "chinese": "医生肯定还得给脚拍个X光片，说不定骨折了。",
+      "liaisons": [
+        {
+          "phrase": "sicher auch",
+          "spoken": "si-che-rauch [ˈzɪçɐ‿aʊ̯x]",
+          "type": "linking",
+          "note": "sicher 词尾元音化的 r 直接滑向 auch，省去生硬停顿。"
+        },
+        {
+          "phrase": "ist er",
+          "spoken": "is-ter [ɪst‿eːɐ̯]",
+          "type": "linking",
+          "note": "ist 尾音 t 与弱读代词 er 连读成 is-ter，er 常轻读为 [ɐ]。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +255,7 @@
       "startTime": 50.08,
       "endTime": 51.68,
       "german": "– Gebrochen?",
-      "chinese": "- 破碎的？"
+      "chinese": "– 骨折？"
     },
     {
       "id": "c16",
@@ -131,7 +263,7 @@
       "startTime": 52.8,
       "endTime": 54.56,
       "german": "– Was heißt „gebrochen“?",
-      "chinese": "– “破碎”是什么意思？"
+      "chinese": "– “骨折”是什么意思？"
     },
     {
       "id": "c17",
@@ -139,7 +271,7 @@
       "startTime": 55.64,
       "endTime": 56.44,
       "german": "– Egal.",
-      "chinese": "- 没关系。"
+      "chinese": "– 别管它了。"
     },
     {
       "id": "c18",
@@ -147,7 +279,21 @@
       "startTime": 56.52,
       "endTime": 58.92,
       "german": "– Keine Sorge. Das steht ja auch noch gar nicht fest.",
-      "chinese": "- 不用担心。这还不确定。"
+      "chinese": "– 别担心，这都还不确定呢。",
+      "liaisons": [
+        {
+          "phrase": "ja auch",
+          "spoken": "ja‿auch [jaː‿aʊ̯x]",
+          "type": "linking",
+          "note": "两个相邻元音之间喉塞音弱化，连读时滑音自然过渡。"
+        },
+        {
+          "phrase": "nicht fest",
+          "spoken": "nich fest [nɪç fɛst]",
+          "type": "elision",
+          "note": "nicht 在辅音 f 前常脱落词尾 t 读成 nich，紧凑收尾。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +301,15 @@
       "startTime": 59.4,
       "endTime": 61.44,
       "german": "Sie waren noch nie hier in der Praxis, oder?",
-      "chinese": "你以前从来没有来过这里练习吧？"
+      "chinese": "您以前从没来过我们诊所吧？",
+      "liaisons": [
+        {
+          "phrase": "in der",
+          "spoken": "in da [ɪn dɐ]",
+          "type": "elision",
+          "note": "定冠词 der 在介词后弱读为 [dɐ]，与 in 紧凑连读。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +317,15 @@
       "startTime": 61.84,
       "endTime": 63.68,
       "german": "Dann hätte ich gern Ihre Versichertenkarte.",
-      "chinese": "那我想要你的保险卡。"
+      "chinese": "那麻烦请出示一下您的医保卡。",
+      "liaisons": [
+        {
+          "phrase": "hätte ich",
+          "spoken": "hät-te‿ich [ˈhɛtə‿ɪç]",
+          "type": "linking",
+          "note": "hätte 词尾 -e 常极轻读或略去，直接连向后续代词 ich。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +333,21 @@
       "startTime": 65.32,
       "endTime": 67.24,
       "german": "Sie haben doch eine Krankenversicherung?",
-      "chinese": "您有健康保险吗？"
+      "chinese": "您有医疗保险吧？",
+      "liaisons": [
+        {
+          "phrase": "haben doch",
+          "spoken": "ha-bm̩ doch [ˈhaːbm̩ dɔx]",
+          "type": "assimilation",
+          "note": "haben 经唇鼻音同化读作 ha-bm̩，轻快带出语气词 doch。"
+        },
+        {
+          "phrase": "doch eine",
+          "spoken": "do-chei-ne [dɔx‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "doch 的擦音 [x] 直接连向 eine 首元音，减弱词间停顿。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -187,7 +363,7 @@
       "startTime": 70.8,
       "endTime": 71.68,
       "german": "– Hier.",
-      "chinese": "- 这里。"
+      "chinese": "– 在这儿。"
     },
     {
       "id": "c24",
@@ -195,7 +371,7 @@
       "startTime": 71.84,
       "endTime": 73.0,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 是的。"
     },
     {
       "id": "c25",
@@ -203,7 +379,7 @@
       "startTime": 74.72,
       "endTime": 75.88,
       "german": "– Danke!",
-      "chinese": "- 谢谢！"
+      "chinese": "– 谢谢！"
     },
     {
       "id": "c26",
@@ -211,7 +387,21 @@
       "startTime": 76.12,
       "endTime": 78.08,
       "german": "Bitte gehen Sie schon mal in den Behandlungsraum.",
-      "chinese": "请去治疗室。"
+      "chinese": "请您先到治疗室去吧。",
+      "liaisons": [
+        {
+          "phrase": "gehen Sie",
+          "spoken": "gehn Sie [ˈɡeːn ziː]",
+          "type": "elision",
+          "note": "gehen 常吞掉中间非重读元音并略去 h，缩读为单音节 gehn。"
+        },
+        {
+          "phrase": "mal in",
+          "spoken": "ma-lin [maːl‿ɪn]",
+          "type": "linking",
+          "note": "mal 尾音 l 与介词 in 连读成 ma-lin，语流顺畅连贯。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +409,7 @@
       "startTime": 78.12,
       "endTime": 79.56,
       "german": "Der Arzt ist gleich bei Ihnen.",
-      "chinese": "医生很快就会来找您。"
+      "chinese": "医生马上就过来。"
     },
     {
       "id": "c28",
@@ -227,7 +417,7 @@
       "startTime": 79.6,
       "endTime": 80.48,
       "german": "– Okay. Danke!",
-      "chinese": "- 好的。谢谢！"
+      "chinese": "– 好的，谢谢！"
     },
     {
       "id": "c29",
@@ -235,7 +425,27 @@
       "startTime": 80.6,
       "endTime": 82.84,
       "german": "– Bitte. Einmal hier lang. Die brauch ich noch. Die bring ich Ihnen.",
-      "chinese": "- 请。就这样一次。我仍然需要那个。我会把它带给你。"
+      "chinese": "– 不客气，这边请。这张卡我还要登记一下，待会儿给您送过去。",
+      "liaisons": [
+        {
+          "phrase": "brauch ich",
+          "spoken": "brau-chich [bʁaʊ̯x‿ɪç]",
+          "type": "elision",
+          "note": "brauche 脱落词尾 -e 读作 brauch，并与 ich 紧密连读。"
+        },
+        {
+          "phrase": "bring ich",
+          "spoken": "brin-gich [bʁɪŋ‿ɪç]",
+          "type": "elision",
+          "note": "bringe 省去词尾 -e，后鼻音 [ŋ] 顺滑连向代词 ich。"
+        },
+        {
+          "phrase": "ich Ihnen",
+          "spoken": "i-chIh-nen [ɪç‿ˈiːnən]",
+          "type": "linking",
+          "note": "ich 擦音 [ç] 直接连读 Ihnen 的长元音，词间不停顿。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +453,7 @@
       "startTime": 83.28,
       "endTime": 84.88,
       "german": "– Komm!",
-      "chinese": "- 来！"
+      "chinese": "– 来吧！"
     }
   ]
 }

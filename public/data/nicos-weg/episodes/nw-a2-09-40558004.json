@@ -11,7 +11,7 @@
       "startTime": 19.2,
       "endTime": 20.52,
       "german": "– Hallo?",
-      "chinese": "- 你好？"
+      "chinese": "– 喂？"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 22.84,
       "endTime": 24.48,
       "german": "Ich bin bei meinem Sprachkurs.",
-      "chinese": "我正在上语言课。"
+      "chinese": "我在上语言课呢。",
+      "liaisons": [
+        {
+          "phrase": "meinem",
+          "spoken": "mei-nm̩ [ˈmaɪ̯nm̩]",
+          "type": "assimilation",
+          "note": "词尾 -em 在自然语速中弱化同化，直接收成双唇鼻音 m，一带而过。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,15 @@
       "startTime": 24.52,
       "endTime": 26.36,
       "german": "Das weißt du doch.",
-      "chinese": "你知道的。"
+      "chinese": "这你不是知道嘛。",
+      "liaisons": [
+        {
+          "phrase": "weißt du",
+          "spoken": "weiß-tu / weiß-te [ˈvaɪ̯stə]",
+          "type": "contraction",
+          "note": "weißt 的词尾 t 与 du 的 d 融合，避免二次爆破，轻快滑出。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +51,15 @@
       "startTime": 28.12,
       "endTime": 29.6,
       "german": "Ja, mach ich.",
-      "chinese": "是的，我愿意。"
+      "chinese": "好的，我会的。",
+      "liaisons": [
+        {
+          "phrase": "mach ich",
+          "spoken": "ma-chich [ˈmax‿ɪç]",
+          "type": "linking",
+          "note": "mache 省略词尾 -e，ch 与 ich 首元音直接连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -51,7 +75,15 @@
       "startTime": 32.36,
       "endTime": 34.36,
       "german": "– Hast du mit deinem Vater telefoniert?",
-      "chinese": "– 你和你父亲通过电话吗？"
+      "chinese": "– 你和你爸爸通电话了吗？",
+      "liaisons": [
+        {
+          "phrase": "Hast du",
+          "spoken": "has-tu / has-te [ˈhastə]",
+          "type": "contraction",
+          "note": "口语高频融合，hast 与 du 连成一体，常弱读为轻快的 haste。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +91,7 @@
       "startTime": 34.52,
       "endTime": 35.76,
       "german": "– Nein, das war meine Mutter.",
-      "chinese": "– 不，那是我的母亲。"
+      "chinese": "– 不是，是我妈妈。"
     },
     {
       "id": "c8",
@@ -67,7 +99,21 @@
       "startTime": 35.8,
       "endTime": 38.28,
       "german": "Sie macht sich Sorgen, weil ich nicht angerufen habe.",
-      "chinese": "她很担心，因为我没有打电话。"
+      "chinese": "她很担心，因为我没打电话。",
+      "liaisons": [
+        {
+          "phrase": "weil ich",
+          "spoken": "wei-lich [ˈvaɪ̯l‿ɪç]",
+          "type": "linking",
+          "note": "weil 词尾 l 与 ich 首元音顺滑连读，省去元音前的生硬停顿。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "日常口语中 nicht 词尾的 t 常弱读脱落，听感更像 nich。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +121,21 @@
       "startTime": 38.32,
       "endTime": 41.48,
       "german": "Ich habe ihr aber gesagt, dass ich beim Sprachkurs bin.",
-      "chinese": "但我告诉她我正在上语言课。"
+      "chinese": "可我跟她说了，我在上语言课。",
+      "liaisons": [
+        {
+          "phrase": "habe ihr",
+          "spoken": "ha-bihr [ˈhaːbə‿iːɐ̯]",
+          "type": "linking",
+          "note": "habe 尾元音与 ihr 顺滑过渡，弱化代词前的喉塞音。"
+        },
+        {
+          "phrase": "dass ich",
+          "spoken": "das-sich [ˈdas‿ɪç]",
+          "type": "linking",
+          "note": "dass 词尾 s 直接滑入 ich，两个短词连成一个节奏单元。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +143,21 @@
       "startTime": 42.2,
       "endTime": 44.56,
       "german": "– Vielleicht hat sie es ja nur vergessen.",
-      "chinese": "– 也许她只是忘记了。"
+      "chinese": "– 也许她只是忘了而已。",
+      "liaisons": [
+        {
+          "phrase": "sie es",
+          "spoken": "sie-es / sie’s [ziː‿əs]",
+          "type": "linking",
+          "note": "两个代词元音相邻，快速口语中滑音连读，常接近 sie’s。"
+        },
+        {
+          "phrase": "vergessen",
+          "spoken": "ver-ges-sn̩ [fɛɐ̯ˈɡɛsn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化脱落中间元音，s 直接接成音节鼻音 n。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +165,15 @@
       "startTime": 44.68,
       "endTime": 47.48,
       "german": "– Ja, zum hundertsten Mal.",
-      "chinese": "– 是的，第一百次了。"
+      "chinese": "– 对啊，都第一百次了。",
+      "liaisons": [
+        {
+          "phrase": "zum",
+          "spoken": "zum [tsʊm]",
+          "type": "contraction",
+          "note": "介词 zu 与定冠词 dem 融合缩略为 zum，发音短促饱满。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +181,21 @@
       "startTime": 48.84,
       "endTime": 51.16,
       "german": "– Ich kenne das. Meine Eltern hören mir auch nie zu.",
-      "chinese": "- 我知道。我的父母也从来不听我的。"
+      "chinese": "– 我懂。我爸妈也从来不听我说话。",
+      "liaisons": [
+        {
+          "phrase": "hören",
+          "spoken": "hö-rn̩ [ˈhøːʁn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 n，与前面的小舌音轻快衔接。"
+        },
+        {
+          "phrase": "mir auch",
+          "spoken": "mi-rauch [miːɐ̯‿aʊ̯x]",
+          "type": "linking",
+          "note": "mir 词尾弱化为央元音后与 auch 连读，不必在词间断开。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +203,21 @@
       "startTime": 51.24,
       "endTime": 53.76,
       "german": "Es ist ihnen egal, was ich denke.",
-      "chinese": "他们不在乎我的想法。"
+      "chinese": "我怎么想，他们根本不在乎。",
+      "liaisons": [
+        {
+          "phrase": "Es ist",
+          "spoken": "e-sist [ɛs‿ˈɪst]",
+          "type": "linking",
+          "note": "句首 es 词尾 s 直接与 ist 首元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "was ich",
+          "spoken": "wa-sich [ˈvas‿ɪç]",
+          "type": "linking",
+          "note": "was 词尾 s 与 ich 连成一体，轻读带过即可。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +225,15 @@
       "startTime": 55.72,
       "endTime": 58.24,
       "german": "– Aber du darfst allein in Deutschland sein.",
-      "chinese": "– 但你可以独自一人在德国。"
+      "chinese": "– 不过你一个人待在德国，挺自由的啊。",
+      "liaisons": [
+        {
+          "phrase": "allein in",
+          "spoken": "al-lei-nin [aˈlaɪ̯n‿ɪn]",
+          "type": "linking",
+          "note": "allein 词尾鼻音 n 顺滑连入介词 in，避免中间生硬停顿。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +241,7 @@
       "startTime": 58.48,
       "endTime": 60.08,
       "german": "– Ich bin abgehauen.",
-      "chinese": "– 我逃跑了。"
+      "chinese": "– 我是偷跑出来的。"
     },
     {
       "id": "c16",
@@ -131,7 +249,21 @@
       "startTime": 61.04,
       "endTime": 64.08,
       "german": "Außerdem bin ich erwachsen. Ich darf sein, wo ich will.",
-      "chinese": "再说了，我已经是成年人了。我可以去任何我想去的地方。"
+      "chinese": "再说了，我已经成年了。我想待在哪儿就待在哪儿。",
+      "liaisons": [
+        {
+          "phrase": "bin ich",
+          "spoken": "bi-nich [bɪn‿ɪç]",
+          "type": "linking",
+          "note": "bin 词尾 n 与 ich 连读，在快语速中读作一个连贯音群。"
+        },
+        {
+          "phrase": "erwachsen",
+          "spoken": "er-wach-sn̩ [ɛɐ̯ˈvaksn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 脱落中间元音，直接同化为成音节鼻音 n。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +271,15 @@
       "startTime": 64.4,
       "endTime": 66.04,
       "german": "Du doch auch.",
-      "chinese": "你也是。"
+      "chinese": "你不也一样嘛。",
+      "liaisons": [
+        {
+          "phrase": "doch auch",
+          "spoken": "do-chauch [dɔx‿aʊ̯x]",
+          "type": "linking",
+          "note": "doch 词尾小舌擦音直接过渡到 auch，省略元音前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +287,15 @@
       "startTime": 68.0,
       "endTime": 71.16,
       "german": "– Ich würde meine Familie nie verlassen.",
-      "chinese": "– 我永远不会离开我的家人。"
+      "chinese": "– 我永远不会离开我的家人。",
+      "liaisons": [
+        {
+          "phrase": "verlassen",
+          "spoken": "ver-las-sn̩ [fɛɐ̯ˈlasn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在口语中弱化为成音节鼻音 n，尾音收得轻巧。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +303,7 @@
       "startTime": 71.56,
       "endTime": 72.92,
       "german": "– Okay …",
-      "chinese": "- 好的…"
+      "chinese": "– 好吧……"
     }
   ]
 }

@@ -11,7 +11,15 @@
       "startTime": 6.88,
       "endTime": 8.96,
       "german": "– So, hier. Hier ist Yaras Fahrradladen.",
-      "chinese": "– 所以，在这里。这是 Yara 的自行车店。"
+      "chinese": "– 好啦，到了，这就是雅拉的自行车店。",
+      "liaisons": [
+        {
+          "phrase": "Hier ist",
+          "spoken": "hie-rist [hiːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "hier 尾音与 ist 首元音跨词连读，减弱元音前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,7 @@
       "startTime": 9.0,
       "endTime": 9.92,
       "german": "– Also dann …",
-      "chinese": "- 那么……"
+      "chinese": "– 那我们就……"
     },
     {
       "id": "c3",
@@ -27,7 +35,27 @@
       "startTime": 11.0,
       "endTime": 13.68,
       "german": "– Und wie kommt ihr jetzt nach Hause? Fahrt ihr nicht mit dem Bus?",
-      "chinese": "– 你现在回家怎么样？你不坐公交车吗？"
+      "chinese": "– 那你们现在怎么回家？不坐公交车吗？",
+      "liaisons": [
+        {
+          "phrase": "kommt ihr",
+          "spoken": "komm-tihr [ˈkɔmt‿iːɐ̯]",
+          "type": "linking",
+          "note": "kommt 尾音 t 与 ihr 跨词连读，听感顺滑。"
+        },
+        {
+          "phrase": "Fahrt ihr",
+          "spoken": "fahr-tihr [ˈfaːɐ̯t‿iːɐ̯]",
+          "type": "linking",
+          "note": "fahrt 尾音 t 与 ihr 连读，弱化元音前喉塞音。"
+        },
+        {
+          "phrase": "nach Hause",
+          "spoken": "nach-Hau-se [naːx ˈhaʊ̯zə]",
+          "type": "linking",
+          "note": "固定搭配中 nach 与 Hause 轻柔连缀，h 音不重读。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +63,21 @@
       "startTime": 13.72,
       "endTime": 17.0,
       "german": "– Wir fahren mit der U-Bahn bis zur Uni. Den Rest gehen wir dann zu Fuß.",
-      "chinese": "– 我们乘地铁去大学。然后我们步行走完剩下的路。"
+      "chinese": "– 我们坐地铁到大学站，剩下的路步行回去。",
+      "liaisons": [
+        {
+          "phrase": "mit der",
+          "spoken": "mit-der [mɪt dɐ]",
+          "type": "assimilation",
+          "note": "der 在 mit 后轻读弱化，形成紧凑的介宾短语节奏。"
+        },
+        {
+          "phrase": "gehen wir",
+          "spoken": "gehn̩ wir [ˈɡeːn viːɐ̯]",
+          "type": "assimilation",
+          "note": "gehen 弱化压缩后与 wir 紧凑衔接，节奏轻快。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +85,15 @@
       "startTime": 17.08,
       "endTime": 18.72,
       "german": "Oder fahren wir mit der Straßenbahn, Emma?",
-      "chinese": "或者我们坐电车吗，艾玛？"
+      "chinese": "或者我们坐有轨电车，艾玛，好不好？",
+      "liaisons": [
+        {
+          "phrase": "fahren wir",
+          "spoken": "fahrn̩ wir [ˈfaːʁn̩ viːɐ̯]",
+          "type": "assimilation",
+          "note": "fahren 词尾 -en 弱化为成音节鼻音 [n̩]，与 wir 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +101,7 @@
       "startTime": 18.76,
       "endTime": 19.8,
       "german": "– Straßenbahn!",
-      "chinese": "– 电车！"
+      "chinese": "– 坐有轨电车！"
     },
     {
       "id": "c7",
@@ -59,7 +109,15 @@
       "startTime": 19.84,
       "endTime": 23.52,
       "german": "– Okay, also, die nächste Haltestelle ist direkt hinter der Kreuzung.",
-      "chinese": "– 好的，下一站就在十字路口后面。"
+      "chinese": "– 好，那最近的车站就在十字路口后面。",
+      "liaisons": [
+        {
+          "phrase": "Haltestelle ist",
+          "spoken": "Hal-te-stel-le-ist [ˈhaltəʃtɛlə‿ɪst]",
+          "type": "linking",
+          "note": "词尾弱读元音 -e 与 ist 滑音衔接，减弱词间停顿。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +125,15 @@
       "startTime": 23.56,
       "endTime": 25.4,
       "german": "– Ja, das weiß ich doch, das weiß ich doch. – Die nächste Straße links und ...",
-      "chinese": "– 是的，我知道，我知道。 – 左边的下一条街......"
+      "chinese": "– 好啦，我知道，我知道啦。 – 下一条街左转，然后……",
+      "liaisons": [
+        {
+          "phrase": "weiß ich",
+          "spoken": "wei-ßich [ˈvaɪ̯s‿ɪç]",
+          "type": "linking",
+          "note": "动词尾音 ß 与 ich 跨词连读，减弱喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +141,21 @@
       "startTime": 25.44,
       "endTime": 27.0,
       "german": "– Emma, du musst dich jetzt verabschieden.",
-      "chinese": "– 艾玛，你现在必须说再见了。"
+      "chinese": "– 艾玛，你现在该跟大家道别啦。",
+      "liaisons": [
+        {
+          "phrase": "musst dich",
+          "spoken": "muss dich [mʊs dɪç]",
+          "type": "elision",
+          "note": "连续辅音 st 与 d 相接时，musst 词尾 -t 常省读简化。"
+        },
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛt͡s]",
+          "type": "elision",
+          "note": "快语速口语中 jetzt 词尾 -t 常弱读脱落，读感接近 jetz。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +163,15 @@
       "startTime": 27.04,
       "endTime": 28.56,
       "german": "– Muss ich?",
-      "chinese": "- 我必须？"
+      "chinese": "– 一定要道别吗？",
+      "liaisons": [
+        {
+          "phrase": "Muss ich",
+          "spoken": "mus-sich [ˈmʊs‿ɪç]",
+          "type": "linking",
+          "note": "动词尾音 ss 与 ich 跨词连读，听感顺滑。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +179,15 @@
       "startTime": 30.4,
       "endTime": 33.32,
       "german": "– Tschüss, Emma. Es war hoffentlich schön bei mir. Kommst du bald wieder?",
-      "chinese": "– 再见，艾玛。希望这对我来说很好。你很快回来吗？"
+      "chinese": "– 再见，艾玛。希望你在我这儿玩得开心，过段时间再来好吗？",
+      "liaisons": [
+        {
+          "phrase": "Kommst du",
+          "spoken": "komms-te / komms-tu [ˈkɔmstə]",
+          "type": "contraction",
+          "note": "动词尾 -st 与 du 在口语中缩略融合，听感接近 kommste。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +195,15 @@
       "startTime": 33.36,
       "endTime": 35.48,
       "german": "– Ja! Bei dir ist es immer cool.",
-      "chinese": "- 是的！和你在一起总是很酷。"
+      "chinese": "– 好！在你这儿总是超酷的！",
+      "liaisons": [
+        {
+          "phrase": "ist es immer",
+          "spoken": "is-te-sim-mer [ˈɪst‿əs‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "ist 尾音连读弱读的 es，再滑向 immer 首元音，一气呵成。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +211,7 @@
       "startTime": 35.56,
       "endTime": 37.16,
       "german": "– Okay. Tschüss.",
-      "chinese": "- 好的。再见。"
+      "chinese": "– 好的，再见。"
     },
     {
       "id": "c14",
@@ -115,7 +219,15 @@
       "startTime": 39.16,
       "endTime": 41.08,
       "german": "– Sehen wir uns wieder?",
-      "chinese": "– 我们还会再见吗？"
+      "chinese": "– 我们还会再见面吗？",
+      "liaisons": [
+        {
+          "phrase": "wir uns",
+          "spoken": "wie-runs [viːɐ̯‿ʊns]",
+          "type": "linking",
+          "note": "wir 尾音与 uns 首元音连贯滑读，减弱喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +235,21 @@
       "startTime": 41.64,
       "endTime": 43.12,
       "german": "– Ich weiß es nicht.",
-      "chinese": "- 我不知道。"
+      "chinese": "– 我不知道。",
+      "liaisons": [
+        {
+          "phrase": "weiß es",
+          "spoken": "wei-ßes [ˈvaɪ̯s‿əs]",
+          "type": "linking",
+          "note": "动词尾音 ß 与弱读代词 es 连读成 wei-ßes。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 在口语中常弱化脱落词尾 -t，读作 nich。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +257,7 @@
       "startTime": 49.2,
       "endTime": 50.96,
       "german": "– Viel Glück!",
-      "chinese": "- 祝你好运！"
+      "chinese": "– 祝你好运！"
     },
     {
       "id": "c17",
@@ -139,7 +265,7 @@
       "startTime": 51.04,
       "endTime": 52.4,
       "german": "– Danke!",
-      "chinese": "- 谢谢！"
+      "chinese": "– 谢谢！"
     },
     {
       "id": "c18",
@@ -147,7 +273,7 @@
       "startTime": 53.16,
       "endTime": 55.08,
       "german": "– Ciao! – Tschüss!",
-      "chinese": "——再见！ - 再见！"
+      "chinese": "– 拜拜！ – 再见！"
     }
   ]
 }

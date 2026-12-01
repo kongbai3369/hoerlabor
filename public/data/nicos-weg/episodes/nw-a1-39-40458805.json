@@ -11,7 +11,15 @@
       "startTime": 10.28,
       "endTime": 13.6,
       "german": "– Hallo, guten Tag. Ich suche Lisa Brunner.",
-      "chinese": "- 嗨，下午好。我在找丽莎·布伦纳。"
+      "chinese": "– 您好！我在找丽莎·布伦纳。",
+      "liaisons": [
+        {
+          "phrase": "guten Tag",
+          "spoken": "gu-tn̩ Tag [ˈɡuːtn̩ taːk]",
+          "type": "assimilation",
+          "note": "guten 词尾 -en 弱化为成音节鼻音 n̩，与后面的 Tag 紧接着读出。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 14.0,
       "endTime": 15.6,
       "german": "– Entschuldigung, wen suchen Sie?",
-      "chinese": "– 打扰一下，您要找谁？"
+      "chinese": "– 不好意思，请问您要找谁？",
+      "liaisons": [
+        {
+          "phrase": "suchen Sie",
+          "spoken": "su-chn̩ Sie [ˈzuːxn̩ ziː]",
+          "type": "assimilation",
+          "note": "suchen 词尾 -en 弱化吞掉 e，紧接着过渡到浊擦音 Sie。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,7 @@
       "startTime": 15.64,
       "endTime": 16.52,
       "german": "– Lisa Brunner.",
-      "chinese": "——丽莎·布伦纳。"
+      "chinese": "– 丽莎·布伦纳。"
     },
     {
       "id": "c4",
@@ -35,7 +51,15 @@
       "startTime": 16.56,
       "endTime": 19.68,
       "german": "– Hallo, Max Stöpel mein Name. Wir suchen eine Lisa Brunner.",
-      "chinese": "– 你好，马克斯·斯托佩尔，我的名字。我们正在寻找丽莎·布伦纳。"
+      "chinese": "– 您好，我叫马克斯·斯托佩尔。我们在找一位叫丽莎·布伦纳的女士。",
+      "liaisons": [
+        {
+          "phrase": "suchen eine",
+          "spoken": "su-chneine [ˈzuːxn̩‿ˈaɪnə]",
+          "type": "linking",
+          "note": "suchen 尾音 n 弱化后与 eine 的双元音 ei 跨词连读。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +67,21 @@
       "startTime": 19.72,
       "endTime": 21.64,
       "german": "Sie hat hier um vierzehn Uhr ein Bewerbungsgespräch.",
-      "chinese": "她下午两点在这里有一个工作面试。"
+      "chinese": "她下午两点在这里有个求职面试。",
+      "liaisons": [
+        {
+          "phrase": "hier um",
+          "spoken": "hie-rum [hiːɐ‿ʊm]",
+          "type": "linking",
+          "note": "hier 词尾弱化 r 与 um 的元音 u 顺滑连读，不断开声门。"
+        },
+        {
+          "phrase": "Uhr ein",
+          "spoken": "uh-rein [uːɐ‿aɪn]",
+          "type": "linking",
+          "note": "Uhr 尾音与 ein 首元音连读，连续读出 um vierzehn Uh-rein。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +89,15 @@
       "startTime": 21.68,
       "endTime": 26.04,
       "german": "– Also, die Bewerbungsgespräche finden normalerweise im Besprechungsraum statt.",
-      "chinese": "– 嗯，采访通常在会议室进行。"
+      "chinese": "– 嗯，求职面试通常是在会议室进行的。",
+      "liaisons": [
+        {
+          "phrase": "finden",
+          "spoken": "fin-dn̩ [ˈfɪndn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化成成音节鼻音 n̩，日常语速中省去中间元音 e。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +105,15 @@
       "startTime": 26.08,
       "endTime": 28.0,
       "german": "– Wo finden wir den Besprechungsraum?",
-      "chinese": "– 我们在哪里可以找到会议室？"
+      "chinese": "– 我们在哪里能找到会议室？",
+      "liaisons": [
+        {
+          "phrase": "finden wir",
+          "spoken": "fin-dn̩ wir [ˈfɪndn̩ viːɐ]",
+          "type": "assimilation",
+          "note": "finden 词尾 -en 弱化为 n̩，直接滑向后面的 wir。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +121,15 @@
       "startTime": 28.04,
       "endTime": 29.4,
       "german": "– In der dritten Etage.",
-      "chinese": "– 在三楼。"
+      "chinese": "– 在三楼。",
+      "liaisons": [
+        {
+          "phrase": "dritten Etage",
+          "spoken": "drit-tn̩-etage [ˈdʁɪtn̩‿eˈtaːʒə]",
+          "type": "linking",
+          "note": "dritten 词尾成音节鼻音 n̩ 直接与 Etage 首元音 e 连读。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +137,15 @@
       "startTime": 29.96,
       "endTime": 31.4,
       "german": "Aber nein, warten Sie!",
-      "chinese": "但不，等等！"
+      "chinese": "哦不对，请等一下！",
+      "liaisons": [
+        {
+          "phrase": "warten Sie",
+          "spoken": "war-tn̩ Sie [ˈvaʁtn̩ ziː]",
+          "type": "assimilation",
+          "note": "warten 词尾 -en 弱化为成音节 n̩，与后面的 Sie 紧贴读出。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +153,15 @@
       "startTime": 31.44,
       "endTime": 33.6,
       "german": "Ich glaube, heute finden die Bewerbungsgespräche",
-      "chinese": "我认为采访是在今天进行的"
+      "chinese": "我想起来了，今天的求职面试",
+      "liaisons": [
+        {
+          "phrase": "Ich glaube",
+          "spoken": "ich glaub [ɪç ɡlaʊp]",
+          "type": "elision",
+          "note": "日常口语中 glaube 词尾 -e 常弱读或省略，顺滑带过。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +169,15 @@
       "startTime": 33.64,
       "endTime": 36.24,
       "german": "in der vierten Etage neben der Kantine statt.",
-      "chinese": "地点在四楼食堂旁边。"
+      "chinese": "改在四楼食堂旁边进行了。",
+      "liaisons": [
+        {
+          "phrase": "vierten Etage",
+          "spoken": "vier-tn̩-etage [ˈfiːɐtn̩‿eˈtaːʒə]",
+          "type": "linking",
+          "note": "vierten 弱化后的尾音 n 与 Etage 词首元音 e 连读，避免断句。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +185,7 @@
       "startTime": 36.28,
       "endTime": 37.36,
       "german": "– Aha.",
-      "chinese": "– 啊。"
+      "chinese": "– 哦，这样啊。"
     },
     {
       "id": "c13",
@@ -107,7 +193,21 @@
       "startTime": 37.6,
       "endTime": 40.8,
       "german": "– Sie nehmen den Aufzug, fahren in die vierte Etage.",
-      "chinese": "– 你乘电梯到四楼。"
+      "chinese": "– 您坐电梯到四楼。",
+      "liaisons": [
+        {
+          "phrase": "nehmen den",
+          "spoken": "nehm-dn̩ [ˈneːmən deːn]",
+          "type": "assimilation",
+          "note": "nehmen 词尾受双唇鼻音影响常弱读压缩，快速衔接定冠词 den。"
+        },
+        {
+          "phrase": "fahren in",
+          "spoken": "fahrn-in [ˈfaːʁn̩‿ɪn]",
+          "type": "linking",
+          "note": "fahren 弱化为单音节 fahrn，尾音 n 与介词 in 直接连读。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +215,21 @@
       "startTime": 40.96,
       "endTime": 44.84,
       "german": "Da gehen Sie links, dann rechts und wieder links.",
-      "chinese": "然后你向左走，然后向右走，再向左走。"
+      "chinese": "到了那儿您往左拐，然后往右，再往左。",
+      "liaisons": [
+        {
+          "phrase": "gehen Sie",
+          "spoken": "gehn-Sie [ˈɡeːn ziː]",
+          "type": "assimilation",
+          "note": "gehen 词尾 -en 压缩弱读成单音节 gehn，直接连接 Sie。"
+        },
+        {
+          "phrase": "und wieder",
+          "spoken": "un wieder [ʊn ˈviːdɐ]",
+          "type": "elision",
+          "note": "在辅音 w 前，und 词尾的 d 常弱化脱落，只读作 un。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +237,15 @@
       "startTime": 44.92,
       "endTime": 47.16,
       "german": "Der Besprechungsraum ist rechts.",
-      "chinese": "会议室位于右侧。"
+      "chinese": "会议室就在右边。",
+      "liaisons": [
+        {
+          "phrase": "ist rechts",
+          "spoken": "is rechts [ɪs ˈʁɛçts]",
+          "type": "elision",
+          "note": "快语速中 ist 词尾的 t 常轻微弱化，由 s 直接滑向 r。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +253,7 @@
       "startTime": 47.2,
       "endTime": 49.92,
       "german": "Zimmer 431.",
-      "chinese": "431室。"
+      "chinese": "431 室。"
     },
     {
       "id": "c17",
@@ -139,7 +261,15 @@
       "startTime": 49.96,
       "endTime": 52.64,
       "german": "– 431. Vielen Dank!",
-      "chinese": "– 431.谢谢！"
+      "chinese": "– 431。非常感谢！",
+      "liaisons": [
+        {
+          "phrase": "Vielen Dank",
+          "spoken": "vie-ln̩ Dank [ˈfiːln̩ daŋk]",
+          "type": "assimilation",
+          "note": "vielen 词尾 -en 弱化为成音节 n̩，与 Dank 的首音 d 顺滑相连。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +277,15 @@
       "startTime": 54.4,
       "endTime": 58.56,
       "german": "– 431, 431, wo ist die 431?",
-      "chinese": "– 431、431，431在哪里？"
+      "chinese": "– 431，431，431 在哪儿呢？",
+      "liaisons": [
+        {
+          "phrase": "wo ist",
+          "spoken": "wo-ist [voː‿ɪst]",
+          "type": "linking",
+          "note": "wo 末尾元音 o 直接滑向 ist 首元音 i，中间不加停顿。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +293,7 @@
       "startTime": 58.84,
       "endTime": 60.44,
       "german": "– Da, ein Lageplan!",
-      "chinese": "– 那里，有一张地图！"
+      "chinese": "– 看那儿，有张平面图！"
     },
     {
       "id": "c20",
@@ -163,7 +301,15 @@
       "startTime": 60.48,
       "endTime": 64.48,
       "german": "Wir sind hier, neben den Toiletten.",
-      "chinese": "我们到了，就在厕所旁边。"
+      "chinese": "我们现在在这儿，洗手间旁边。",
+      "liaisons": [
+        {
+          "phrase": "neben den",
+          "spoken": "ne-bm̩ den [ˈneːbm̩ deːn]",
+          "type": "assimilation",
+          "note": "neben 词尾 -en 受 b 同化读作 bm̩，紧接着连读 den。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +317,15 @@
       "startTime": 65.52,
       "endTime": 67.08,
       "german": "– Da. Zwischen den …",
-      "chinese": "- 那里。之间…"
+      "chinese": "– 这儿。在……之间……",
+      "liaisons": [
+        {
+          "phrase": "Zwischen den",
+          "spoken": "zwischn-den [ˈtsvɪʃn̩ deːn]",
+          "type": "assimilation",
+          "note": "zwischen 词尾弱化为成音节 n̩，快速接向后面的 den。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +333,7 @@
       "startTime": 67.12,
       "endTime": 71.52,
       "german": "– … Konferenzräumen. Da lang!",
-      "chinese": "– ……会议室。那样！"
+      "chinese": "– ……会议室之间。往这边走！"
     },
     {
       "id": "c23",
@@ -187,7 +341,7 @@
       "startTime": 73.92,
       "endTime": 75.68,
       "german": "– Nein, da lang!",
-      "chinese": "– 不，那边！"
+      "chinese": "– 不对，是往这边！"
     },
     {
       "id": "c24",
@@ -203,7 +357,15 @@
       "startTime": 79.64,
       "endTime": 81.48,
       "german": "– Du hast deine Bewerbungsunterlagen vergessen.",
-      "chinese": "– 您忘记了申请文件。"
+      "chinese": "– 你忘了带求职申请材料。",
+      "liaisons": [
+        {
+          "phrase": "vergessen",
+          "spoken": "verges-sn̩ [fɛɐˈɡɛsn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化吞掉 e，由 s 直接过渡到成音节鼻音 n̩。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +373,7 @@
       "startTime": 81.52,
       "endTime": 84.96,
       "german": "– Oh mein Gott! Ihr seid meine Retter! Danke, danke, danke, danke!",
-      "chinese": "- 我的天啊！你们是我的救星！谢谢，谢谢，谢谢，谢谢！"
+      "chinese": "– 我的天啊！你们真是我的救星！谢谢，谢谢，谢谢，谢谢！"
     }
   ]
 }

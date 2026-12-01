@@ -11,7 +11,7 @@
       "startTime": 10.72,
       "endTime": 12.64,
       "german": "– Danke, Tarek. Sehr, sehr lecker! – Mhm!",
-      "chinese": "– 谢谢你，塔里克。非常非常好吃！ – 嗯！"
+      "chinese": "– 谢谢，塔里克。实在太美味了！ – 嗯！"
     },
     {
       "id": "c2",
@@ -19,7 +19,21 @@
       "startTime": 12.72,
       "endTime": 14.36,
       "german": "– Freut mich, dass es euch geschmeckt hat!",
-      "chinese": "– 我很高兴你喜欢它！"
+      "chinese": "– 很高兴合你们胃口！",
+      "liaisons": [
+        {
+          "phrase": "dass es",
+          "spoken": "das-ses [das‿ɛs]",
+          "type": "linking",
+          "note": "连词 dass 与 es 跨词连读，听感接近 das-ses。"
+        },
+        {
+          "phrase": "es euch",
+          "spoken": "e-seuch [ɛs‿ɔɪ̯ç]",
+          "type": "linking",
+          "note": "两个代词连续连读，s 音自然滑向后词双元音 euch。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +41,21 @@
       "startTime": 14.4,
       "endTime": 18.52,
       "german": "– Es ist schön, wieder hier zu sein. Ich hatte fast ein bisschen Heimweh.",
-      "chinese": "– 很高兴再次来到这里。我几乎有点想家了。"
+      "chinese": "– 能回到这儿真好。我甚至都快有点想家了。",
+      "liaisons": [
+        {
+          "phrase": "Es ist",
+          "spoken": "e-sist [ɛs‿ɪst]",
+          "type": "linking",
+          "note": "高频句首连读，es 尾音 s 直接带出后面的 ist。"
+        },
+        {
+          "phrase": "fast ein",
+          "spoken": "fas-tain [fast‿aɪ̯n]",
+          "type": "linking",
+          "note": "词尾 -t 与不定冠词 ein 跨词连读，弱化喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +63,7 @@
       "startTime": 18.88,
       "endTime": 21.36,
       "german": "– Heimweh? Du hast Spanien vermisst?",
-      "chinese": "–想家吗？你想念西班牙吗？"
+      "chinese": "– 想家？你想念西班牙了吗？"
     },
     {
       "id": "c5",
@@ -43,7 +71,7 @@
       "startTime": 21.68,
       "endTime": 23.8,
       "german": "– Nein. Spanien ist mein Heimatland.",
-      "chinese": "- 不，西班牙是我的祖国。"
+      "chinese": "– 不，西班牙是我的祖国。"
     },
     {
       "id": "c6",
@@ -51,7 +79,15 @@
       "startTime": 23.92,
       "endTime": 27.52,
       "german": "Ich komme aus Spanien, aber mein Zuhause ist Deutschland.",
-      "chinese": "我来自西班牙，但我的家乡是德国。"
+      "chinese": "我来自西班牙，但德国才是我的家。",
+      "liaisons": [
+        {
+          "phrase": "komme aus",
+          "spoken": "komm-aus [ˈkɔm‿aʊ̯s]",
+          "type": "linking",
+          "note": "口语中 komme 词尾 -e 弱化并与 aus 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +95,15 @@
       "startTime": 27.88,
       "endTime": 29.8,
       "german": "Und Deutschland hab ich vermisst.",
-      "chinese": "我也想念德国。"
+      "chinese": "我想念的是德国。",
+      "liaisons": [
+        {
+          "phrase": "hab ich",
+          "spoken": "ha-bich [haːp‿ɪç]",
+          "type": "linking",
+          "note": "倒装语序中省略 -e 的 hab 与 ich 紧密连读为 ha-bich。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +111,15 @@
       "startTime": 29.92,
       "endTime": 32.88,
       "german": "– Ja, das verstehe ich. Deutschland ist auch mein Zuhause.",
-      "chinese": "– 是的，我明白。德国也是我的家。"
+      "chinese": "– 是啊，我懂。德国也是我的家。",
+      "liaisons": [
+        {
+          "phrase": "verstehe ich",
+          "spoken": "versteh-ich [fɛɐ̯ˈʃteː‿ɪç]",
+          "type": "elision",
+          "note": "口语中词尾 -e 常弱读脱落，直接与 ich 连读成一气。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +127,15 @@
       "startTime": 32.96,
       "endTime": 37.84,
       "german": "Ich komme zwar aus der Türkei, aber ich wohn schon sehr lange hier.",
-      "chinese": "我来自土耳其，但我在这里住了很长时间。"
+      "chinese": "我虽然来自土耳其，但在这儿住了很久了。",
+      "liaisons": [
+        {
+          "phrase": "ich wohn",
+          "spoken": "ich wohn [ɪç voːn]",
+          "type": "elision",
+          "note": "动词第一人称词尾 -e 口语脱落，短促收尾后紧接后词。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +143,21 @@
       "startTime": 37.96,
       "endTime": 39.8,
       "german": "– Wie lange lebst du schon in Deutschland?",
-      "chinese": "– 您在德国住了多久？"
+      "chinese": "– 你在德国生活多久了？",
+      "liaisons": [
+        {
+          "phrase": "lebst du",
+          "spoken": "lebs-te [ˈleːpstuː]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与 du 缩略融合，口语常弱化为 lebs-te。"
+        },
+        {
+          "phrase": "schon in",
+          "spoken": "scho-nin [ʃoːn‿ɪn]",
+          "type": "linking",
+          "note": "副词 schon 尾音 n 与介词 in 顺滑跨词连读。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +165,15 @@
       "startTime": 40.16,
       "endTime": 43.6,
       "german": "– Ich bin vor 30 Jahren mit meinen Eltern hierhergekommen.",
-      "chinese": "– 30年前我和父母一起来到这里。"
+      "chinese": "– 我30年前跟着父母来到这里的。",
+      "liaisons": [
+        {
+          "phrase": "meinen Eltern",
+          "spoken": "mein-n̩ Eltern [ˈmaɪ̯nən‿ˈɛltɐn]",
+          "type": "linking",
+          "note": "meinen 尾音节弱化为成音节 n，再与 Eltern 连读。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +181,15 @@
       "startTime": 43.8,
       "endTime": 47.24,
       "german": "– Ich bin vor 15 Jahren als Au-pair-Mädchen nach Deutschland gekommen.",
-      "chinese": "– 15 年前我作为互惠生来到德国。"
+      "chinese": "– 我15年前是作为互惠生来到德国的。",
+      "liaisons": [
+        {
+          "phrase": "als Au-pair-Mädchen",
+          "spoken": "al-sAu-pair [als‿oˈpɛːɐ̯]",
+          "type": "linking",
+          "note": "als 词尾 s 与 Au-pair 词首元音跨词连读不中断。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +197,15 @@
       "startTime": 47.4,
       "endTime": 51.0,
       "german": "Das Land war fremd, die Sprache auch. Ich meine, ich war froh.",
-      "chinese": "这个国家是外国的，语言也是外国的。我是说，我很高兴。"
+      "chinese": "这个国家很陌生，语言也是。不过我是说，当时我还是很开心的。",
+      "liaisons": [
+        {
+          "phrase": "Sprache auch",
+          "spoken": "Sprach-auch [ˈʃpʁaːx‿aʊ̯x]",
+          "type": "linking",
+          "note": "快语速中词尾 -e 弱化，顺滑过渡到后词元音 auch。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +213,15 @@
       "startTime": 51.08,
       "endTime": 53.6,
       "german": "Ich wollte Spanien verlassen und in Deutschland studieren.",
-      "chinese": "我想离开西班牙去德国学习。"
+      "chinese": "我想离开西班牙，来德国上大学。",
+      "liaisons": [
+        {
+          "phrase": "und in",
+          "spoken": "un-tin [ʊnt‿ɪn]",
+          "type": "linking",
+          "note": "连词 und 尾音与介词 in 跨词连读，听感接近 un-tin。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +229,21 @@
       "startTime": 53.68,
       "endTime": 56.72,
       "german": "Aber es war nicht immer leicht. Alles war neu.",
-      "chinese": "但这并不总是那么容易。一切都是新的。"
+      "chinese": "但事情并不总是那么容易，一切都是全新的。",
+      "liaisons": [
+        {
+          "phrase": "Aber es",
+          "spoken": "abe-res [ˈaːbɐ‿ɛs]",
+          "type": "linking",
+          "note": "aber 尾音弱化为央元音后与 es 顺滑连读，避免生硬停顿。"
+        },
+        {
+          "phrase": "nicht immer",
+          "spoken": "nich-timmer [nɪçt‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "词尾 -t 与 immer 跨词连读，听感接近 nich-timmer。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +251,7 @@
       "startTime": 56.84,
       "endTime": 58.56,
       "german": "Ich hatte Glück. Ich hatte Hilfe.",
-      "chinese": "我很幸运。我有帮助。"
+      "chinese": "不过我很幸运，有人帮我。"
     },
     {
       "id": "c17",
@@ -139,7 +259,21 @@
       "startTime": 58.64,
       "endTime": 61.08,
       "german": "Es ist wichtig, dass man Hilfe hat in so einer Situation.",
-      "chinese": "在这种情况下获得帮助非常重要。"
+      "chinese": "在那种处境下，有人伸出援手非常重要。",
+      "liaisons": [
+        {
+          "phrase": "Es ist",
+          "spoken": "e-sist [ɛs‿ɪst]",
+          "type": "linking",
+          "note": "高频句首连读，弱化 ist 前的喉塞音一气呵成。"
+        },
+        {
+          "phrase": "hat in",
+          "spoken": "ha-tin [hat‿ɪn]",
+          "type": "linking",
+          "note": "动词 hat 尾音 -t 与介词 in 连读，听感接近 ha-tin。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +281,7 @@
       "startTime": 61.32,
       "endTime": 62.56,
       "german": "Ich hatte meine Freundin.",
-      "chinese": "我有我的女朋友。"
+      "chinese": "那时我有我的好朋友陪着我。"
     },
     {
       "id": "c19",
@@ -155,7 +289,7 @@
       "startTime": 62.6,
       "endTime": 64.08,
       "german": "– Du meinst Sarah? – Mhm.",
-      "chinese": "– 你是说莎拉？ – 嗯。"
+      "chinese": "– 你说的是莎拉吗？ – 嗯。"
     },
     {
       "id": "c20",
@@ -163,7 +297,15 @@
       "startTime": 64.12,
       "endTime": 65.44,
       "german": "– Wer ist Sarah?",
-      "chinese": "– 莎拉是谁？"
+      "chinese": "– 莎拉是谁？",
+      "liaisons": [
+        {
+          "phrase": "Wer ist",
+          "spoken": "we-rist [veːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "疑问词 wer 与 ist 连读，弱化 r 音直接滑向 ist。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +313,7 @@
       "startTime": 65.56,
       "endTime": 67.2,
       "german": "– Meine beste Freundin.",
-      "chinese": "- 我最好的女朋友。"
+      "chinese": "– 我最好的朋友。"
     },
     {
       "id": "c22",
@@ -179,7 +321,15 @@
       "startTime": 67.32,
       "endTime": 69.32,
       "german": "Vor fünf Jahren ist sie in die Schweiz zurückgegangen.",
-      "chinese": "五年前她回到瑞士。"
+      "chinese": "五年前她回瑞士去了。",
+      "liaisons": [
+        {
+          "phrase": "ist sie",
+          "spoken": "is-sie [ɪs‿ziː]",
+          "type": "assimilation",
+          "note": "ist 词尾 -t 在 s 前常弱读脱落，与 sie 连缀成 is-sie。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +337,27 @@
       "startTime": 69.52,
       "endTime": 71.92,
       "german": "Vor ein paar Wochen habe ich einen Anruf von Sarah bekommen.",
-      "chinese": "几周前，我接到莎拉的电话。"
+      "chinese": "几周前我接到了莎拉的电话。",
+      "liaisons": [
+        {
+          "phrase": "ein paar",
+          "spoken": "eim paar [aɪ̯m paːɐ̯]",
+          "type": "assimilation",
+          "note": "鼻音 n 在双唇音 p 前同化为 m，实际听感接近 eim paar。"
+        },
+        {
+          "phrase": "habe ich",
+          "spoken": "ha-bich [haːp‿ɪç]",
+          "type": "linking",
+          "note": "自然语速中 habe 词尾 -e 弱化脱落并与 ich 紧密连读。"
+        },
+        {
+          "phrase": "einen Anruf",
+          "spoken": "ei-nen‿Anruf [aɪ̯nən‿ˈanʁuːf]",
+          "type": "linking",
+          "note": "不定冠词尾音 n 与 Anruf 元音跨词连读，过渡自然。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +365,15 @@
       "startTime": 71.96,
       "endTime": 73.12,
       "german": "Ihr Vater ist gestorben.",
-      "chinese": "你父亲死了。"
+      "chinese": "她的父亲去世了。",
+      "liaisons": [
+        {
+          "phrase": "ist gestorben",
+          "spoken": "is gestorben [ɪs ɡəˈʃtɔʁbn̩]",
+          "type": "elision",
+          "note": "ist 在辅音 g 前常省去词尾 -t，轻读作 is gestorben。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +381,7 @@
       "startTime": 73.64,
       "endTime": 74.32,
       "german": "– Oh nein.",
-      "chinese": "- 哦不。"
+      "chinese": "– 哦，不……"
     },
     {
       "id": "c26",
@@ -211,7 +389,7 @@
       "startTime": 74.36,
       "endTime": 77.88,
       "german": "– Mhm. Es war schlimm. Sie hat meine Hilfe gebraucht.",
-      "chinese": "– 嗯。很糟糕。她需要我的帮助。"
+      "chinese": "– 嗯，情况很糟，她当时需要我的帮助。"
     },
     {
       "id": "c27",
@@ -219,7 +397,21 @@
       "startTime": 77.92,
       "endTime": 80.68,
       "german": "Ich hab meine Sachen gepackt und bin nach Zürich geflogen.",
-      "chinese": "我收拾好行李，飞往苏黎世。"
+      "chinese": "我收拾好东西就飞去苏黎世了。",
+      "liaisons": [
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "口语中省略 habe 词尾 -e，短促有力并带出后词。"
+        },
+        {
+          "phrase": "und bin",
+          "spoken": "um-bin [ʊm bɪn]",
+          "type": "assimilation",
+          "note": "und 尾音脱落且鼻音受双唇音 b 同化为 m，读作 um bin。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +419,15 @@
       "startTime": 80.76,
       "endTime": 82.24,
       "german": "– Warum hast du denn nichts gesagt?",
-      "chinese": "——你为什么不说话？"
+      "chinese": "– 那你当时怎么什么都不说一声呢？",
+      "liaisons": [
+        {
+          "phrase": "hast du",
+          "spoken": "has-te [ˈhastuː]",
+          "type": "contraction",
+          "note": "高频助动词与 du 口语缩略融合，常轻读为 has-te。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +435,21 @@
       "startTime": 83.08,
       "endTime": 85.96,
       "german": "– Und was ist mit dir? Wie lang willst du eigentlich bleiben?",
-      "chinese": "– 那你呢？您实际上想停留多久？"
+      "chinese": "– 那你呢？你到底打算待多久？",
+      "liaisons": [
+        {
+          "phrase": "was ist",
+          "spoken": "wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "疑问词 was 与 ist 跨词连读，听感接近 wa-sist。"
+        },
+        {
+          "phrase": "willst du",
+          "spoken": "wills-te [ˈvɪlstuː]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与 du 融合缩略，听感接近 wills-te。"
+        }
+      ]
     }
   ]
 }

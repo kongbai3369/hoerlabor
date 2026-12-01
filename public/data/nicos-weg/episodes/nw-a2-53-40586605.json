@@ -11,7 +11,21 @@
       "startTime": 13.2,
       "endTime": 15.16,
       "german": "– Gehst du gerne ins Theater?",
-      "chinese": "– 你喜欢去剧院吗？"
+      "chinese": "– 你喜欢去剧院看戏吗？",
+      "liaisons": [
+        {
+          "phrase": "Gehst du",
+          "spoken": "gehs-du [ɡeːs‿du]",
+          "type": "assimilation",
+          "note": "Gehst du 连读时 t 弱化不爆破，顺滑连向 du，可轻读作 gehs-du。"
+        },
+        {
+          "phrase": "ins",
+          "spoken": "ins [ɪns]",
+          "type": "contraction",
+          "note": "in 与中性定冠词 das 缩略为 ins，读作紧凑的 [ɪns]，切勿拆开。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,15 @@
       "startTime": 15.2,
       "endTime": 17.16,
       "german": "– Eigentlich schon, aber ich hab kaum Zeit.",
-      "chinese": "– 事实上，是的，但我几乎没有时间。"
+      "chinese": "– 其实挺喜欢的，但我几乎没时间。",
+      "liaisons": [
+        {
+          "phrase": "ich hab",
+          "spoken": "ich hab [ɪç hap]",
+          "type": "elision",
+          "note": "habe 口语常省去词尾 -e 缩为 hab，节奏更紧凑，末尾 b 清化近 [p]。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,7 @@
       "startTime": 17.84,
       "endTime": 18.84,
       "german": "– Oh …",
-      "chinese": "-哦..."
+      "chinese": "– 哦……"
     },
     {
       "id": "c4",
@@ -35,7 +57,7 @@
       "startTime": 18.88,
       "endTime": 20.92,
       "german": "Entschuldigung, ich habe nur wiederholt.",
-      "chinese": "抱歉，我只是重复了一遍。"
+      "chinese": "不好意思，我只是在复述刚才那句。"
     },
     {
       "id": "c5",
@@ -43,7 +65,7 @@
       "startTime": 20.96,
       "endTime": 22.6,
       "german": "– Ach so.",
-      "chinese": "- 哦，对了。"
+      "chinese": "– 原来如此。"
     },
     {
       "id": "c6",
@@ -51,7 +73,15 @@
       "startTime": 24.48,
       "endTime": 26.72,
       "german": "Das Thema der Lektion ist Theater?",
-      "chinese": "这节课的主题是戏剧？"
+      "chinese": "这节课的主题是戏剧吗？",
+      "liaisons": [
+        {
+          "phrase": "Lektion ist",
+          "spoken": "Lek-tio-nist [lɛkˈtsi̯oːn‿ɪst]",
+          "type": "linking",
+          "note": "前词尾鼻音 n 与后词首元音 i 弱化喉塞音连读，听起来像 Lek-tio-nist。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +89,15 @@
       "startTime": 26.76,
       "endTime": 28.08,
       "german": "– Kunst und Kultur.",
-      "chinese": "– 艺术和文化。"
+      "chinese": "– 艺术与文化。",
+      "liaisons": [
+        {
+          "phrase": "und Kultur",
+          "spoken": "un Kul-tur [ʊn kʊlˈtuːɐ̯]",
+          "type": "elision",
+          "note": "und 在辅音 K 前常弱读并脱落词尾 d，轻读成 un 顺滑过渡到 Kultur。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +105,21 @@
       "startTime": 28.12,
       "endTime": 31.44,
       "german": "Es geht um Literatur, Theater und Malerei,",
-      "chinese": "这是关于文学、戏剧和绘画的，"
+      "chinese": "内容涉及文学、戏剧和绘画，",
+      "liaisons": [
+        {
+          "phrase": "geht um",
+          "spoken": "geh-tum [ɡeːt‿ʊm]",
+          "type": "linking",
+          "note": "动词词尾 t 与介词 um 首元音连读，弱化喉塞音，合读成紧凑的 geh-tum。"
+        },
+        {
+          "phrase": "und Malerei",
+          "spoken": "un Ma-le-rei [ʊn maːləˈʁaɪ̯]",
+          "type": "elision",
+          "note": "und 在辅音 M 前词尾 d 脱落，弱读为轻快的 un，避免词间生硬停顿。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +127,27 @@
       "startTime": 31.48,
       "endTime": 33.36,
       "german": "es geht aber auch um ...",
-      "chinese": "但这也与..."
+      "chinese": "不过也包括……",
+      "liaisons": [
+        {
+          "phrase": "geht aber",
+          "spoken": "geh-ta-ber [ɡeːt‿ˈaːbɐ]",
+          "type": "linking",
+          "note": "geht 词尾 t 直接滑向 aber 元音 a，减弱喉塞音，跟读时连成一片。"
+        },
+        {
+          "phrase": "aber auch",
+          "spoken": "a-be-rauch [ˈaːbɐ‿aʊ̯x]",
+          "type": "linking",
+          "note": "aber 尾音 -er 央化为 [ɐ] 后与 auch 顺滑衔接，不用刻意断音。"
+        },
+        {
+          "phrase": "auch um",
+          "spoken": "au-chum [aʊ̯x‿ʊm]",
+          "type": "linking",
+          "note": "摩擦音 ch [x] 与后词元音 um 自然连读，保持气流连续不断开。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +155,15 @@
       "startTime": 33.48,
       "endTime": 34.48,
       "german": "Gedichte und Romane.",
-      "chinese": "诗歌和小说。"
+      "chinese": "诗歌和小说。",
+      "liaisons": [
+        {
+          "phrase": "und Romane",
+          "spoken": "un Ro-ma-ne [ʊn ʁoˈmaːnə]",
+          "type": "elision",
+          "note": "und 处于两词之间常弱读，尾音 d 脱落为 un，轻快带过即可。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +171,7 @@
       "startTime": 34.52,
       "endTime": 35.52,
       "german": "– Cool.",
-      "chinese": "- 凉爽的。"
+      "chinese": "– 太酷了！"
     },
     {
       "id": "c12",
@@ -99,7 +179,7 @@
       "startTime": 35.72,
       "endTime": 37.16,
       "german": "– Na ja …",
-      "chinese": "- 那好吧 …"
+      "chinese": "– 也就那样吧……"
     },
     {
       "id": "c13",
@@ -107,7 +187,15 @@
       "startTime": 38.6,
       "endTime": 40.88,
       "german": "– Du interessierst dich nicht für Kultur?",
-      "chinese": "– 你对文化不感兴趣？"
+      "chinese": "– 你对文化不感兴趣吗？",
+      "liaisons": [
+        {
+          "phrase": "nicht für",
+          "spoken": "nich für [nɪç fyːɐ̯]",
+          "type": "elision",
+          "note": "口语中 nicht 词尾 t 在辅音前常吞音，读作 nich，重心落在重读词上。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +203,21 @@
       "startTime": 40.92,
       "endTime": 44.68,
       "german": "– Ich gehe ganz gerne ins Kino, aber Theater finde ich ziemlich langweilig.",
-      "chinese": "– 我真的很喜欢去电影院，但我觉得剧院很无聊。"
+      "chinese": "– 我平时挺喜欢去电影院的，不过我觉得看戏挺无聊的。",
+      "liaisons": [
+        {
+          "phrase": "ins Kino",
+          "spoken": "ins Ki-no [ɪns ˈkiːno]",
+          "type": "contraction",
+          "note": "in das 缩略为 ins，与 Kino 连成一体，轻读介词部分，重音落在 Ki-。"
+        },
+        {
+          "phrase": "finde ich",
+          "spoken": "fin-dich / fin-de-ich [ˈfɪndə‿ɪç]",
+          "type": "linking",
+          "note": "finde 与 ich 快读时词尾 -e 易弱化并直接连向 ich，听感近似 fin-dich。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +225,21 @@
       "startTime": 44.88,
       "endTime": 47.48,
       "german": "– Was ist mit Musik? Du interessierst dich doch auch für Musik.",
-      "chinese": "– 音乐呢？你也对音乐感兴趣。"
+      "chinese": "– 那音乐呢？你不是也很喜欢音乐嘛。",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist / wa-sis [vas‿ɪst]",
+          "type": "linking",
+          "note": "Was 词尾 s 与 ist 首元音连读，且常略去 ist 尾音 t，听感像 wa-sis。"
+        },
+        {
+          "phrase": "doch auch",
+          "spoken": "do-chauch [dɔx‿aʊ̯x]",
+          "type": "linking",
+          "note": "doch 词尾 ch 与 auch 连续发声，减弱元音前喉塞音，保持自然语流。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +247,7 @@
       "startTime": 47.52,
       "endTime": 49.28,
       "german": "– Ja, total!",
-      "chinese": "– 是的，完全可以！"
+      "chinese": "– 对，超喜欢的！"
     },
     {
       "id": "c17",
@@ -139,7 +255,21 @@
       "startTime": 49.76,
       "endTime": 52.04,
       "german": "– Bist du schon mal auf einem Festival gewesen?",
-      "chinese": "– 你参加过节日吗？"
+      "chinese": "– 你以前去过音乐节吗？",
+      "liaisons": [
+        {
+          "phrase": "Bist du",
+          "spoken": "bis-du / bis-te [bɪsdu / bɪstə]",
+          "type": "assimilation",
+          "note": "Bist du 连读时 t 易弱化或与 du 融合，快语速常听成 bis-te 或 bis-du。"
+        },
+        {
+          "phrase": "auf einem",
+          "spoken": "au-feinem [aʊ̯f‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "介词 auf 尾音 f 与不定冠词 einem 首音连读，减弱停顿，读成 au-feinem。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +277,15 @@
       "startTime": 52.12,
       "endTime": 55.88,
       "german": "– Nein. Aber ich möchte nächsten Sommer unbedingt auf ein Open-Air-Festival gehen.",
-      "chinese": "- 不。但我真的很想去参加明年夏天的露天音乐节。"
+      "chinese": "– 没去过。不过我明年夏天一定要去一次露天音乐节。",
+      "liaisons": [
+        {
+          "phrase": "auf ein",
+          "spoken": "au-fein [aʊ̯f‿aɪ̯n]",
+          "type": "linking",
+          "note": "auf 的尾音 f 直接滑向 ein，不加喉塞停顿，轻读成一体 au-fein。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -163,7 +301,15 @@
       "startTime": 58.64,
       "endTime": 60.24,
       "german": "Die Band hat abgesagt.",
-      "chinese": "乐队取消了。"
+      "chinese": "乐队临时取消演出了。",
+      "liaisons": [
+        {
+          "phrase": "hat abgesagt",
+          "spoken": "ha-tab-ge-sagt [hat‿ˈapɡəzaːkt]",
+          "type": "linking",
+          "note": "hat 尾音 t 与 abgesagt 首元音 a 连读，减弱喉塞音使助动词与分词紧密相连。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +317,7 @@
       "startTime": 60.28,
       "endTime": 61.16,
       "german": "– Was, jetzt?",
-      "chinese": "- 现在怎么办？"
+      "chinese": "– 什么，现在才说？"
     },
     {
       "id": "c22",
@@ -179,7 +325,15 @@
       "startTime": 61.2,
       "endTime": 63.12,
       "german": "Unsere Gäste kommen schon in ein paar Stunden.",
-      "chinese": "我们的客人将在几个小时后抵达。"
+      "chinese": "再过几个小时客人们就要到了。",
+      "liaisons": [
+        {
+          "phrase": "in ein",
+          "spoken": "i-nein [ɪn‿aɪ̯n]",
+          "type": "linking",
+          "note": "in 词尾鼻音 n 与 ein 首元音直接连读，消除喉塞停顿，顺滑读出 i-nein。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +341,15 @@
       "startTime": 63.16,
       "endTime": 65.44,
       "german": "– Ja, ich weiß. Aber der Sänger ist krank.",
-      "chinese": "- 是的，我知道。但这位歌手病了。"
+      "chinese": "– 是啊，我知道。但主唱病了。",
+      "liaisons": [
+        {
+          "phrase": "ist krank",
+          "spoken": "is krank [ɪs kʁaŋk]",
+          "type": "elision",
+          "note": "ist 在辅音 k 前常省去词尾 t，弱读为 is，让动词与表语衔接更紧凑。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +357,7 @@
       "startTime": 66.64,
       "endTime": 67.84,
       "german": "– Welche Band?",
-      "chinese": "– 哪个乐队？"
+      "chinese": "– 哪支乐队？"
     },
     {
       "id": "c25",
@@ -203,7 +365,15 @@
       "startTime": 67.88,
       "endTime": 70.12,
       "german": "– Das Restaurant hat doch zehnjähriges Jubiläum,",
-      "chinese": "– 餐厅迎来成立十周年，"
+      "chinese": "– 咱们餐厅不是十周年店庆嘛，",
+      "liaisons": [
+        {
+          "phrase": "hat doch",
+          "spoken": "ha-doch [ha‿dɔx]",
+          "type": "assimilation",
+          "note": "hat 尾音 t 遇同部位浊辅音 d 时常不爆破，直接并入 doch 的起音。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +381,15 @@
       "startTime": 70.16,
       "endTime": 72.24,
       "german": "und wir haben dafür eine Band bestellt.",
-      "chinese": "我们为此聘请了一支乐队。"
+      "chinese": "为此我们特意请了一支乐队。",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [haːbm̩ / ham]",
+          "type": "assimilation",
+          "note": "口语中 haben 词尾 -en 常与 b 同化为双唇鼻音 ha-bm̩，甚至缩为 ham。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +397,21 @@
       "startTime": 72.28,
       "endTime": 73.64,
       "german": "– Jetzt haben wir kein Programm?",
-      "chinese": "– 现在我们还没有节目吗？"
+      "chinese": "– 那现在岂不是没有节目了？",
+      "liaisons": [
+        {
+          "phrase": "Jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "Jetzt 词尾塞音 t 在口语中常脱落，仅发到 z [ts]，轻快起句即可。"
+        },
+        {
+          "phrase": "haben wir",
+          "spoken": "ha-bm̩ wir / ham wa [ham vɪɐ̯]",
+          "type": "assimilation",
+          "note": "haben 发生鼻音同化缩读为 ham，与后面的 wir 快速连缀。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +419,15 @@
       "startTime": 73.68,
       "endTime": 75.72,
       "german": "– So kurzfristig finden wir keinen …",
-      "chinese": "– 我们在这么短的时间内找不到任何人......"
+      "chinese": "– 这么仓促，我们一时半会儿找不到……",
+      "liaisons": [
+        {
+          "phrase": "finden",
+          "spoken": "fin-dn̩ [ˈfɪndn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在 d 后失去元音，成音节鼻音 dn̩ 直接由 d 鼻腔除阻读出。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +435,7 @@
       "startTime": 75.8,
       "endTime": 77.52,
       "german": "Ersatz.",
-      "chinese": "代替。"
+      "chinese": "替补啊。"
     },
     {
       "id": "c30",
@@ -243,7 +443,7 @@
       "startTime": 77.92,
       "endTime": 79.28,
       "german": "– Ah …",
-      "chinese": "- 呃……"
+      "chinese": "– 啊……"
     },
     {
       "id": "c31",
@@ -251,7 +451,7 @@
       "startTime": 79.72,
       "endTime": 80.28,
       "german": "– Oh!",
-      "chinese": "-哦！"
+      "chinese": "– 哦！"
     },
     {
       "id": "c32",
@@ -259,7 +459,15 @@
       "startTime": 80.32,
       "endTime": 81.92,
       "german": "Nein! Nein, auf keinen Fall!",
-      "chinese": "不！不，绝对不！"
+      "chinese": "不行！不行，绝对不行！",
+      "liaisons": [
+        {
+          "phrase": "auf keinen Fall",
+          "spoken": "auf kein’n Fall [aʊ̯f ˈkaɪ̯nən fal]",
+          "type": "assimilation",
+          "note": "keinen 快读时词尾鼻音常缩合，并与介词、名词连成固定短语整体重读。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -275,7 +483,7 @@
       "startTime": 82.68,
       "endTime": 83.12,
       "german": "– [Nein]",
-      "chinese": "- [不]"
+      "chinese": "– [不]"
     },
     {
       "id": "c35",
@@ -283,7 +491,7 @@
       "startTime": 83.16,
       "endTime": 83.72,
       "german": "– Komm schon.",
-      "chinese": "- 快点。"
+      "chinese": "– 拜托嘛。"
     },
     {
       "id": "c36",
@@ -291,7 +499,7 @@
       "startTime": 83.76,
       "endTime": 85.0,
       "german": "– [Nein]",
-      "chinese": "- [不]"
+      "chinese": "– [不]"
     }
   ]
 }

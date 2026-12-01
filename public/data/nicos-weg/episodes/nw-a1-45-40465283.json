@@ -11,7 +11,7 @@
       "startTime": 10.12,
       "endTime": 11.0,
       "german": "– So!",
-      "chinese": "——就这样！"
+      "chinese": "– 好啦！"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 11.96,
       "endTime": 16.0,
       "german": "Ich glaube, der Kühlschrank ist zu klein für all das.",
-      "chinese": "我认为冰箱对于所有这些来说太小了。"
+      "chinese": "我觉得冰箱太小了，装不下这么多东西。",
+      "liaisons": [
+        {
+          "phrase": "ist zu",
+          "spoken": "is zu [ɪs t͡suː]",
+          "type": "elision",
+          "note": "ist 在辅音 z 前常弱读省去词尾 -t，连贯滑向 zu。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,15 @@
       "startTime": 22.88,
       "endTime": 26.0,
       "german": "Ah, das sind die Birnen meiner Schwester.",
-      "chinese": "啊，这些是我姐姐的梨。"
+      "chinese": "啊，这是我姐姐的梨。",
+      "liaisons": [
+        {
+          "phrase": "sind die",
+          "spoken": "sin die [zɪn diː]",
+          "type": "elision",
+          "note": "sind 词尾 -d 与后面 die 的 d- 合并脱落，连读为 sin die。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +51,7 @@
       "startTime": 26.52,
       "endTime": 30.88,
       "german": "Na ja, das waren die Birnen von meiner Schwester.",
-      "chinese": "嗯，那些是我姐姐的梨。"
+      "chinese": "好吧，那原本是我姐姐的梨。"
     },
     {
       "id": "c5",
@@ -43,7 +59,7 @@
       "startTime": 31.96,
       "endTime": 33.92,
       "german": "Entschuldige, Klara.",
-      "chinese": "对不起，克拉拉。"
+      "chinese": "抱歉啦，克拉拉。"
     },
     {
       "id": "c6",
@@ -51,7 +67,21 @@
       "startTime": 33.96,
       "endTime": 39.52,
       "german": "So! Jetzt ... das hier ist das Obst.",
-      "chinese": "所以！现在……这就是果实。"
+      "chinese": "好了！现在……这些是水果。",
+      "liaisons": [
+        {
+          "phrase": "Jetzt",
+          "spoken": "jetz [jɛt͡s]",
+          "type": "elision",
+          "note": "jetzt 词尾 -t 在日常停顿前常弱读脱落，口语多读成 jetz。"
+        },
+        {
+          "phrase": "hier ist",
+          "spoken": "hie-rist [hiːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "hier 尾音与 ist 首元音跨词连读，喉塞音弱化，听感近 hie-rist。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +89,15 @@
       "startTime": 39.56,
       "endTime": 48.28,
       "german": "Die Äpfel … Die Orangen und die Birnen kommen auf den Teller.",
-      "chinese": "苹果……橙子和梨都放在盘子里。"
+      "chinese": "苹果……橙子和梨放到盘子里。",
+      "liaisons": [
+        {
+          "phrase": "und die",
+          "spoken": "un die [ʊn diː]",
+          "type": "elision",
+          "note": "und 词尾 -d 在辅音 d- 前弱读脱落，顺滑连读为 un die。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +105,15 @@
       "startTime": 50.56,
       "endTime": 55.16,
       "german": "Das Fleisch kommt hier oben hin.",
-      "chinese": "肉就到这里来了。"
+      "chinese": "肉放到最上面这层。",
+      "liaisons": [
+        {
+          "phrase": "hier oben",
+          "spoken": "hie-roben [hiːɐ̯‿ˈoːbm̩]",
+          "type": "linking",
+          "note": "hier 尾音与 oben 首元音 o- 跨词连读，减弱喉塞音直接过渡。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +121,15 @@
       "startTime": 56.12,
       "endTime": 59.32,
       "german": "Was ist das? Ach, der Käse.",
-      "chinese": "那是什么？哦，奶酪。"
+      "chinese": "这是什么？哦，原来是奶酪。",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "was 词尾 -s 与 ist 首元音连读，听感接近连续的 wa-sist。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +137,7 @@
       "startTime": 60.56,
       "endTime": 61.92,
       "german": "So!",
-      "chinese": "所以！"
+      "chinese": "搞定！"
     },
     {
       "id": "c11",
@@ -91,7 +145,15 @@
       "startTime": 61.96,
       "endTime": 64.36,
       "german": "Jetzt die Sachen für das Frühstück:",
-      "chinese": "现在早餐的东西："
+      "chinese": "接下来是早餐的食物：",
+      "liaisons": [
+        {
+          "phrase": "Jetzt",
+          "spoken": "jetz [jɛt͡s]",
+          "type": "elision",
+          "note": "jetzt 词尾 -t 在辅音前常省音脱落，快读接近 jetz。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +161,15 @@
       "startTime": 64.4,
       "endTime": 69.6,
       "german": "die Marmelade, die Butter, der Quark und der Schinken.",
-      "chinese": "果酱、黄油、夸克和火腿。"
+      "chinese": "果酱、黄油、夸克奶酪和火腿。",
+      "liaisons": [
+        {
+          "phrase": "und der",
+          "spoken": "un der [ʊn dɐ]",
+          "type": "elision",
+          "note": "und 词尾 -d 在辅音 d- 前脱落，快速连读为 un der。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -115,7 +185,7 @@
       "startTime": 75.08,
       "endTime": 77.84,
       "german": "Ich bekomme heute nämlich Besuch, Günther.",
-      "chinese": "今天有客人来访，冈瑟。"
+      "chinese": "因为我今天要来客人了，冈瑟。"
     },
     {
       "id": "c15",
@@ -123,7 +193,7 @@
       "startTime": 78.12,
       "endTime": 80.0,
       "german": "Für ein paar Tage.",
-      "chinese": "持续了几天。"
+      "chinese": "要来住上几天。"
     },
     {
       "id": "c16",
@@ -131,7 +201,15 @@
       "startTime": 80.04,
       "endTime": 82.0,
       "german": "Von einem jungen Mann.",
-      "chinese": "来自一个年轻人。"
+      "chinese": "来的是一位年轻小伙子。",
+      "liaisons": [
+        {
+          "phrase": "Von einem",
+          "spoken": "vo-neinem [fɔn‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "von 词尾 -n 与 einem 首音 ei- 连读，听感接近 vo-neinem。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +217,15 @@
       "startTime": 83.04,
       "endTime": 85.4,
       "german": "Ich hoffe, das ist okay.",
-      "chinese": "我希望没关系。"
+      "chinese": "希望这样没问题。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 词尾 -s 与 ist 首元音连读，弱化喉塞音成 da-sist。"
+        }
+      ]
     }
   ]
 }

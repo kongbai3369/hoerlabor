@@ -11,7 +11,15 @@
       "startTime": 11.8,
       "endTime": 15.08,
       "german": "– Mädels, es reicht doch aus, wenn wir nur alle zwei Wochen das Bad putzen.",
-      "chinese": "– 女孩们，我们每两周打扫一次浴室就足够了。"
+      "chinese": "– 姑娘们，咱们每两周打扫一次浴室就够了吧。",
+      "liaisons": [
+        {
+          "phrase": "doch aus",
+          "spoken": "do-chaus [dɔx‿aʊ̯s]",
+          "type": "linking",
+          "note": "doch 词尾擦音直接滑向 aus，将修饰语与后词连成一体。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,7 @@
       "startTime": 15.2,
       "endTime": 16.76,
       "german": "– Alle zwei Wochen? – Ja!",
-      "chinese": "– 每两周一次？ - 是的！"
+      "chinese": "– 每两周一次？ – 是啊！"
     },
     {
       "id": "c3",
@@ -27,7 +35,15 @@
       "startTime": 17.48,
       "endTime": 19.2,
       "german": "– Vergiss es! Wir müssen öfter putzen.",
-      "chinese": "- 忘了它！我们必须更频繁地清洁。"
+      "chinese": "– 想都别想！咱们得勤打扫点。",
+      "liaisons": [
+        {
+          "phrase": "Vergiss es",
+          "spoken": "Vergis-ses [fɛɐ̯ˈɡɪs‿əs]",
+          "type": "linking",
+          "note": "Vergiss 词尾 s 直接连读弱化代词 es，听感近似 Vergis-ses。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +51,15 @@
       "startTime": 19.24,
       "endTime": 21.12,
       "german": "– Lisa, ich gratuliere dir. Du hast noch einen Job.",
-      "chinese": "– 丽莎，我祝贺你。你还有工作。"
+      "chinese": "– 丽莎，恭喜你呀，你又多了一份“工作”。",
+      "liaisons": [
+        {
+          "phrase": "noch einen",
+          "spoken": "no-cheinen [nɔx‿ˈaɪ̯nən]",
+          "type": "linking",
+          "note": "noch 词尾小舌擦音连入 einen 首元音，避免明显喉塞停顿。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +67,7 @@
       "startTime": 21.16,
       "endTime": 22.92,
       "german": "Du kannst täglich das Bad putzen.",
-      "chinese": "你可以每天打扫浴室。"
+      "chinese": "你可以天天打扫浴室了。"
     },
     {
       "id": "c6",
@@ -51,7 +75,7 @@
       "startTime": 23.0,
       "endTime": 23.6,
       "german": "– Witzig!",
-      "chinese": "- 有趣的！"
+      "chinese": "– 真好笑！"
     },
     {
       "id": "c7",
@@ -59,7 +83,21 @@
       "startTime": 23.64,
       "endTime": 26.6,
       "german": "– Hört auf! Ich weiß grad nicht, wie ich das hier alles schaffen soll.",
-      "chinese": "– 停下来！我不知道我将如何管理这里的一切。"
+      "chinese": "– 别闹了！我现在都不知道怎么才能把这堆事忙过来。",
+      "liaisons": [
+        {
+          "phrase": "Hört auf",
+          "spoken": "Hör-tauf [høːɐ̯t‿aʊ̯f]",
+          "type": "linking",
+          "note": "Hört 词尾 -t 顺滑连读可分前缀 auf，读作 Hör-tauf。"
+        },
+        {
+          "phrase": "grad nicht",
+          "spoken": "gra(d) nich [ɡʁaːt nɪç]",
+          "type": "elision",
+          "note": "grad 为 gerade 的口语缩略，后续 nicht 亦常吞掉 -t 读作 nich。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +105,7 @@
       "startTime": 26.92,
       "endTime": 27.68,
       "german": "– Was denn?",
-      "chinese": "- 什么？"
+      "chinese": "– 怎么了？"
     },
     {
       "id": "c9",
@@ -75,7 +113,7 @@
       "startTime": 28.24,
       "endTime": 30.48,
       "german": "– Die Sprachkurse, die ehrenamtlichen Sachen.",
-      "chinese": "– 语言课程，志愿者活动。"
+      "chinese": "– 语言课，还有志愿者的那些活儿。"
     },
     {
       "id": "c10",
@@ -83,7 +121,7 @@
       "startTime": 30.52,
       "endTime": 32.84,
       "german": "Ich will mich ja weiter engagieren. Die Arbeit gefällt mir,",
-      "chinese": "我想继续参与其中。我喜欢这份工作，"
+      "chinese": "我是真想继续做下去，我很喜欢这份工作，"
     },
     {
       "id": "c11",
@@ -91,7 +129,15 @@
       "startTime": 32.88,
       "endTime": 34.8,
       "german": "aber durch den Job hab ich einfach keine Zeit mehr.",
-      "chinese": "但因为我的工作，我已经没有时间了。"
+      "chinese": "但现在有了正职工作，我实在抽不出时间了。",
+      "liaisons": [
+        {
+          "phrase": "hab ich",
+          "spoken": "ha-bich [hap‿ɪç]",
+          "type": "linking",
+          "note": "hab 省去词尾 -e 后直接连读 ich，听感清晰如 ha-bich。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +145,15 @@
       "startTime": 34.84,
       "endTime": 36.6,
       "german": "– Entschuldigung, ich bin etwas zu spät.",
-      "chinese": "– 抱歉，我来晚了一点。"
+      "chinese": "– 抱歉，我稍微来晚了点。",
+      "liaisons": [
+        {
+          "phrase": "bin etwas",
+          "spoken": "bi-netwas [bɪn‿ˈɛtvas]",
+          "type": "linking",
+          "note": "bin 词尾鼻音 n 顺滑连入 etwas，弱化元音前的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +161,21 @@
       "startTime": 36.64,
       "endTime": 39.04,
       "german": "– Ja, kein Problem. Wir haben hier sowieso nix zu sagen, Nico.",
-      "chinese": "- 是的，没问题。无论如何，我们在这里没什么可说的，尼科。"
+      "chinese": "– 没事，反正咱们俩在这儿也说不上话，尼科。",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "日常语速中 haben 词尾 -en 常同化为成音节鼻音，甚至缩读为 ham。"
+        },
+        {
+          "phrase": "nix",
+          "spoken": "nix [nɪks]",
+          "type": "elision",
+          "note": "nix 是 nichts 在日常口语中的高频吞音缩略形式，省去词尾 -ts。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +183,7 @@
       "startTime": 39.08,
       "endTime": 41.24,
       "german": "– Hier: der neue WG-Plan.",
-      "chinese": "– 这里：新的共享公寓计划。"
+      "chinese": "– 给，这是新的合租值日表。"
     },
     {
       "id": "c15",
@@ -123,7 +191,7 @@
       "startTime": 43.24,
       "endTime": 45.12,
       "german": "– Der Plan sieht fair aus.",
-      "chinese": "– 这个计划看起来很公平。"
+      "chinese": "– 这份值日表看着挺公平的。"
     },
     {
       "id": "c16",
@@ -131,7 +199,15 @@
       "startTime": 46.36,
       "endTime": 47.36,
       "german": "– Siehst du?",
-      "chinese": "- 你看到了吗？"
+      "chinese": "– 你看吧？",
+      "liaisons": [
+        {
+          "phrase": "Siehst du",
+          "spoken": "Siehs-te / Siehs-tu [ziːstə]",
+          "type": "contraction",
+          "note": "Siehst du 在口语中高频缩合为 Siehs-te/Siehs-tu，语调自然上扬。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +215,7 @@
       "startTime": 49.56,
       "endTime": 51.2,
       "german": "Lisa, wie können wir dir helfen?",
-      "chinese": "丽莎，我们能为你做些什么吗？"
+      "chinese": "丽莎，我们能怎么帮你呢？"
     },
     {
       "id": "c18",
@@ -147,7 +223,7 @@
       "startTime": 51.44,
       "endTime": 52.88,
       "german": "– Ich weiß nicht.",
-      "chinese": "- 我不知道。"
+      "chinese": "– 我也不知道。"
     },
     {
       "id": "c19",
@@ -155,7 +231,15 @@
       "startTime": 54.4,
       "endTime": 56.84,
       "german": "– Na ja, vielleicht könnten wir erst mal deine Aufgaben in der WG übernehmen –",
-      "chinese": "——嗯，也许我们可以先接手你在合租公寓的工作——"
+      "chinese": "– 嗯，要不我们先暂时接手你在合租公寓里的活儿——",
+      "liaisons": [
+        {
+          "phrase": "erst mal",
+          "spoken": "ers-mal [eːɐ̯s maːl]",
+          "type": "elision",
+          "note": "erst mal 中间塞音 -t 在 m 前常弱读脱落，听感接近 ers-mal。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +247,7 @@
       "startTime": 56.88,
       "endTime": 58.44,
       "german": "für die ersten Wochen.",
-      "chinese": "最初几周。"
+      "chinese": "先替你干头几周。"
     },
     {
       "id": "c21",
@@ -171,7 +255,7 @@
       "startTime": 58.88,
       "endTime": 60.72,
       "german": "Sebastian kann für dich das Bad putzen.",
-      "chinese": "塞巴斯蒂安可以为您打扫浴室。"
+      "chinese": "塞巴斯蒂安可以帮你打扫浴室。"
     },
     {
       "id": "c22",
@@ -179,7 +263,7 @@
       "startTime": 60.8,
       "endTime": 61.68,
       "german": "– Was?",
-      "chinese": "- 什么？"
+      "chinese": "– 什么？"
     },
     {
       "id": "c23",
@@ -187,7 +271,27 @@
       "startTime": 61.72,
       "endTime": 64.36,
       "german": "– Ach, das würd dir nicht schaden und mit mehr Übung putzt du auch schneller.",
-      "chinese": "– 哦，那不会伤害你，多加练习，你会清理得更快。"
+      "chinese": "– 哎呀，这又累不着你，而且多练练你打扫得也更快嘛。",
+      "liaisons": [
+        {
+          "phrase": "würd dir",
+          "spoken": "wür-dir [vʏʁt‿diːɐ̯]",
+          "type": "elision",
+          "note": "würd 省去词尾 -e，且尾音 d 与 dir 首音合流顺滑过渡。"
+        },
+        {
+          "phrase": "putzt du",
+          "spoken": "putz-te / putz-tu [pʊtstə]",
+          "type": "contraction",
+          "note": "putzt du 在口语中融合读成 putz-te/putz-tu，重叠辅音合为一拍。"
+        },
+        {
+          "phrase": "du auch",
+          "spoken": "du-auch [duː‿aʊ̯x]",
+          "type": "linking",
+          "note": "代词 du 滑向 auch 时弱化停顿，两词自然连贯成一体。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +299,7 @@
       "startTime": 64.68,
       "endTime": 65.84,
       "german": "– Sehr witzig!",
-      "chinese": "- 很搞笑！"
+      "chinese": "– 真是太好笑了！"
     },
     {
       "id": "c25",
@@ -203,7 +307,15 @@
       "startTime": 66.16,
       "endTime": 67.6,
       "german": "– Nico, was sagst du dazu?",
-      "chinese": "– 尼科，你对此有何看法？"
+      "chinese": "– 尼科，你觉得呢？",
+      "liaisons": [
+        {
+          "phrase": "sagst du",
+          "spoken": "sags-te / sags-tu [zaːkstə]",
+          "type": "contraction",
+          "note": "sagst du 口语常缩合为 sags-te/sags-tu，-t 与 d 融合弱化。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +323,7 @@
       "startTime": 67.64,
       "endTime": 68.88,
       "german": "– Ja! Klar!",
-      "chinese": "- 是的！清除！"
+      "chinese": "– 好啊！当然没问题！"
     },
     {
       "id": "c27",
@@ -219,7 +331,7 @@
       "startTime": 68.96,
       "endTime": 70.96,
       "german": "– Nico, warum ...?",
-      "chinese": "– 尼科，为什么……？"
+      "chinese": "– 尼科，你怎么……？"
     },
     {
       "id": "c28",
@@ -227,7 +339,21 @@
       "startTime": 71.2,
       "endTime": 73.08,
       "german": "– Danke, Leute! Das ist nur für ’n paar Wochen.",
-      "chinese": "– 谢谢，伙计们！这只是几周的时间。"
+      "chinese": "– 谢谢大家！也就这几周而已。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "Da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "Das 词尾清擦音 s 顺滑连入 ist，读作 Da-sist，几乎无停顿。"
+        },
+        {
+          "phrase": "für ’n",
+          "spoken": "für’n [fyːɐ̯‿n]",
+          "type": "contraction",
+          "note": "ein 在口语中缩略为 ’n 并紧附于介词 für 之后，读作 für’n。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +361,15 @@
       "startTime": 73.12,
       "endTime": 74.36,
       "german": "Ich mach das wieder gut.",
-      "chinese": "我会弥补你的。"
+      "chinese": "回头我一定会好好报答你们的。",
+      "liaisons": [
+        {
+          "phrase": "Ich mach",
+          "spoken": "Ich mach [ɪç max]",
+          "type": "elision",
+          "note": "第一人称 mache 口语中常吞掉词尾 -e，直接读作单音节 mach。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +377,7 @@
       "startTime": 74.48,
       "endTime": 75.48,
       "german": "– Gerne!",
-      "chinese": "- 很高兴！"
+      "chinese": "– 不客气！"
     }
   ]
 }

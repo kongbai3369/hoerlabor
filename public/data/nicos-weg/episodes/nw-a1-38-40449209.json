@@ -11,7 +11,15 @@
       "startTime": 9.24,
       "endTime": 11.4,
       "german": "– Tschüss, ihr Lieben! Der Fisch war sehr lecker.",
-      "chinese": "– 再见，亲爱的！鱼很好吃。"
+      "chinese": "– 拜拜，各位！鱼非常好吃。",
+      "liaisons": [
+        {
+          "phrase": "ihr Lieben",
+          "spoken": "ihr Lie-bm̩ [iːɐ ˈliːbm̩]",
+          "type": "assimilation",
+          "note": "Lieben 词尾 -en 受双唇音 b 同化，常弱读成鼻音化的 bm̩，收唇即可。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,21 @@
       "startTime": 11.44,
       "endTime": 13.68,
       "german": "– Das freut uns. Wir sehen uns nächste Woche beim Fußball.",
-      "chinese": "– 我们对此感到高兴。下周足球赛见。"
+      "chinese": "– 很高兴你喜欢。下周踢球时见。",
+      "liaisons": [
+        {
+          "phrase": "freut uns",
+          "spoken": "freu-tuns [ˈfʁɔʏt‿ʊns]",
+          "type": "linking",
+          "note": "freut 词尾 t 与 uns 的元音 u 直接连读，喉塞音弱化。"
+        },
+        {
+          "phrase": "sehen uns",
+          "spoken": "se-hnuns [ˈzeːən‿ʊns]",
+          "type": "linking",
+          "note": "sehen 词尾弱化成鼻音 n 后直接连读 uns，听起来像 sehn-uns。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,15 @@
       "startTime": 13.72,
       "endTime": 15.36,
       "german": "– Ja, bis dann! Am Freitag um eins.",
-      "chinese": "– 是的，到时候见！星期五一点。"
+      "chinese": "– 好，到时候见！周五一点。",
+      "liaisons": [
+        {
+          "phrase": "um eins",
+          "spoken": "u-meins [ʊm‿aɪns]",
+          "type": "linking",
+          "note": "介词 um 的鼻音 m 与 eins 词首双元音连读，不停顿直接滑入。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +65,15 @@
       "startTime": 15.44,
       "endTime": 17.56,
       "german": "– Nein, Yanis, wir sehen uns am Freitag um zwei.",
-      "chinese": "– 不，Yanis，周五两点见。"
+      "chinese": "– 不对，亚尼斯，我们是周五两点见。",
+      "liaisons": [
+        {
+          "phrase": "sehen uns",
+          "spoken": "se-hnuns [ˈzeːən‿ʊns]",
+          "type": "linking",
+          "note": "sehen 词尾轻声收在 n 上，随即顺滑连读后面的 uns。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +81,7 @@
       "startTime": 24.04,
       "endTime": 24.72,
       "german": "– Max?",
-      "chinese": "- 最大限度？"
+      "chinese": "– 马克斯？"
     },
     {
       "id": "c6",
@@ -51,7 +89,7 @@
       "startTime": 24.76,
       "endTime": 25.6,
       "german": "– Ja?",
-      "chinese": "- 是的？"
+      "chinese": "– 怎么了？"
     },
     {
       "id": "c7",
@@ -59,7 +97,15 @@
       "startTime": 26.28,
       "endTime": 28.4,
       "german": "– Was muss ein Bankkaufmann machen?",
-      "chinese": "– 银行职员必须做什么？"
+      "chinese": "– 银行职员都要做些什么？",
+      "liaisons": [
+        {
+          "phrase": "muss ein",
+          "spoken": "mus-sein [mʊs‿aɪn]",
+          "type": "linking",
+          "note": "muss 词尾 s 与 ein 的双元音 ei 跨词连读，避免中间停顿。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +113,7 @@
       "startTime": 28.44,
       "endTime": 30.08,
       "german": "– Ein Bankkaufmann?",
-      "chinese": "– 银行职员？"
+      "chinese": "– 银行职员吗？"
     },
     {
       "id": "c9",
@@ -75,7 +121,15 @@
       "startTime": 32.28,
       "endTime": 33.52,
       "german": "– Geld zählen?",
-      "chinese": "– 数钱？"
+      "chinese": "– 数钱吗？",
+      "liaisons": [
+        {
+          "phrase": "zählen",
+          "spoken": "zäh-ln̩ [ˈtsɛːln̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化吞掉 e，由舌尖音 l 直接过渡到成音节鼻音 n̩。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +137,15 @@
       "startTime": 33.56,
       "endTime": 36.2,
       "german": "– Ja, manchmal muss ein Bankkaufmann auch Geld zählen.",
-      "chinese": "– 是的，有时银行家必须数钱。"
+      "chinese": "– 对，有时候银行职员也得数钱。",
+      "liaisons": [
+        {
+          "phrase": "muss ein",
+          "spoken": "mus-sein [mʊs‿aɪn]",
+          "type": "linking",
+          "note": "muss 词尾 s 与 ein 连读，作为非重读部分快速滑过。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +153,21 @@
       "startTime": 36.24,
       "endTime": 40.44,
       "german": "Und ein Bankkaufmann muss Kunden beraten, er muss Finanzen überprüfen",
-      "chinese": "银行职员必须向客户提供建议并检查财务状况"
+      "chinese": "而且银行职员还得给客户提供咨询、核查财务状况，",
+      "liaisons": [
+        {
+          "phrase": "Und ein",
+          "spoken": "un-dein [ʊnt‿aɪn]",
+          "type": "linking",
+          "note": "und 词尾 d/t 与 ein 词首元音连读，听感类似 un-dein。"
+        },
+        {
+          "phrase": "beraten",
+          "spoken": "bera-tn̩ [bəˈʁaːtn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化，t 直接接成音节鼻音 n̩，省去中间的弱读 e。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +175,15 @@
       "startTime": 40.48,
       "endTime": 42.6,
       "german": "und Termine mit Kunden organisieren.",
-      "chinese": "并安排与客户的约会。"
+      "chinese": "还要安排和客户的预约面谈。",
+      "liaisons": [
+        {
+          "phrase": "Kunden organisieren",
+          "spoken": "kun-dn̩-organisiern [ˈkʊndn̩‿ɔʁɡaniˈziːʁn̩]",
+          "type": "linking",
+          "note": "Kunden 尾音 n 弱化后与 organisieren 首元音连读，中间不停顿。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +191,7 @@
       "startTime": 42.64,
       "endTime": 43.92,
       "german": "– Ah, okay.",
-      "chinese": "– 啊，好吧。"
+      "chinese": "– 啊，明白了。"
     },
     {
       "id": "c14",
@@ -115,7 +199,15 @@
       "startTime": 43.96,
       "endTime": 46.12,
       "german": "– Es ist viel Büroarbeit.",
-      "chinese": "– 有很多办公室工作。"
+      "chinese": "– 主要是大量的办公室文书工作。",
+      "liaisons": [
+        {
+          "phrase": "Es ist",
+          "spoken": "e-sist [ɛs‿ɪst]",
+          "type": "linking",
+          "note": "es 词尾 s 与 ist 的元音 i 连读，听感如同单个双音节词 e-sist。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -131,7 +223,7 @@
       "startTime": 49.12,
       "endTime": 50.96,
       "german": "– Ja, Büroarbeit.",
-      "chinese": "– 是的，办公室工作。"
+      "chinese": "– 对，办公室工作。"
     },
     {
       "id": "c17",
@@ -139,7 +231,15 @@
       "startTime": 51.44,
       "endTime": 53.4,
       "german": "Du musst zum Beispiel …",
-      "chinese": "例如，你必须..."
+      "chinese": "比如说，你得……",
+      "liaisons": [
+        {
+          "phrase": "zum",
+          "spoken": "zum [tsʊm]",
+          "type": "contraction",
+          "note": "介词 zu 与定冠词 dem 的标准缩略，重音落在后面的名词上。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +247,15 @@
       "startTime": 54.68,
       "endTime": 57.52,
       "german": "E-Mails schreiben und Verträge unterschreiben.",
-      "chinese": "写电子邮件并签署合同。"
+      "chinese": "写电子邮件、签合同。",
+      "liaisons": [
+        {
+          "phrase": "schreiben",
+          "spoken": "schrei-bm̩ [ˈʃʁaɪbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 受双唇音 b 同化，常弱读为鼻音化的 bm̩。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +263,7 @@
       "startTime": 57.56,
       "endTime": 60.68,
       "german": "Und natürlich immer schön freundlich sein!",
-      "chinese": "当然，始终保持友好！"
+      "chinese": "而且当然要一直保持友好客气！"
     },
     {
       "id": "c20",
@@ -163,7 +271,15 @@
       "startTime": 60.72,
       "endTime": 62.32,
       "german": "– Das müssen wir im Restaurant auch.",
-      "chinese": "– 我们也必须在餐厅里这样做。"
+      "chinese": "– 我们在餐厅里也得这样。",
+      "liaisons": [
+        {
+          "phrase": "müssen wir",
+          "spoken": "müssn-wir [ˈmʏsn̩ viːɐ]",
+          "type": "assimilation",
+          "note": "müssen 词尾 -en 弱化为成音节 n̩，随后轻快带出 wir。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +287,15 @@
       "startTime": 62.36,
       "endTime": 64.2,
       "german": "– Ja, aber nicht immer.",
-      "chinese": "– 是的，但并非总是如此。"
+      "chinese": "– 是啊，不过也不总是这样。",
+      "liaisons": [
+        {
+          "phrase": "nicht immer",
+          "spoken": "nich-timmer [nɪçt‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "nicht 词尾 t 与 immer 词首元音 i 连读，注意不吞掉 t 而是顺势送气。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +303,15 @@
       "startTime": 64.8,
       "endTime": 65.72,
       "german": "– Und ein Elektriker?",
-      "chinese": "– 还有电工？"
+      "chinese": "– 那电工呢？",
+      "liaisons": [
+        {
+          "phrase": "Und ein",
+          "spoken": "un-dein [ʊnt‿aɪn]",
+          "type": "linking",
+          "note": "und 尾音与 ein 首元音连读，喉塞音弱化，连接成 un-dein。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +319,15 @@
       "startTime": 66.2,
       "endTime": 71.24,
       "german": "– Ein Elektriker muss Geräte installieren oder er repariert etwas.",
-      "chinese": "– 电工必须安装设备或修理某些东西。"
+      "chinese": "– 电工得安装设备，或者维修东西。",
+      "liaisons": [
+        {
+          "phrase": "repariert etwas",
+          "spoken": "reparier-tetwas [ʁepaˈʁiːɐt‿ˈɛtvas]",
+          "type": "linking",
+          "note": "动词词尾 t 与 etwas 词首元音连读，形成平滑的跨词过渡。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +335,7 @@
       "startTime": 71.96,
       "endTime": 73.04,
       "german": "– Das klingt cool!",
-      "chinese": "– 听起来很酷！"
+      "chinese": "– 听起来真酷！"
     },
     {
       "id": "c25",
@@ -203,7 +343,15 @@
       "startTime": 73.08,
       "endTime": 74.48,
       "german": "– Das ist es auch.",
-      "chinese": "——也是这样。"
+      "chinese": "– 确实挺酷的。",
+      "liaisons": [
+        {
+          "phrase": "Das ist es",
+          "spoken": "da-sis-tes [das‿ɪst‿ɛs]",
+          "type": "linking",
+          "note": "三个短词连续跨词连音，前词尾辅音逐个与后词首元音相连，一气呵成。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +359,21 @@
       "startTime": 74.6,
       "endTime": 79.36,
       "german": "Aber Max hat recht. Hier sind wir die Chefs. Das ist besser. Das mag ich.",
-      "chinese": "但马克斯是对的。我们是这里的老板。这样更好。我喜欢这样。"
+      "chinese": "不过马克斯说得对。在这里我们自己当老板，这样更好，我喜欢这样。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "s 与后面的元音 i 连读，消除喉塞音停顿。"
+        },
+        {
+          "phrase": "mag ich",
+          "spoken": "ma-gich [maːk‿ɪç]",
+          "type": "linking",
+          "note": "mag 词尾辅音直接过渡到代词 ich，听感紧凑连贯。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +381,21 @@
       "startTime": 79.56,
       "endTime": 83.76,
       "german": "– Ja. Wir müssen viel arbeiten. Aber die Arbeit ist super.",
-      "chinese": "- 是的。我们必须做很多工作。但工作很棒。"
+      "chinese": "– 是啊。我们得干很多活，但这份工作棒极了。",
+      "liaisons": [
+        {
+          "phrase": "arbeiten",
+          "spoken": "arbei-tn̩ [ˈaʁbaɪtn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化，t 直接接成音节鼻音 n̩，无需明显发出元音 e。"
+        },
+        {
+          "phrase": "Arbeit ist",
+          "spoken": "arbei-tist [ˈaʁbaɪt‿ɪst]",
+          "type": "linking",
+          "note": "Arbeit 词尾 t 与 ist 词首元音连读，节奏连贯。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +403,7 @@
       "startTime": 84.16,
       "endTime": 84.8,
       "german": "– Cool.",
-      "chinese": "- 凉爽的。"
+      "chinese": "– 酷。"
     },
     {
       "id": "c29",
@@ -235,7 +411,15 @@
       "startTime": 85.2,
       "endTime": 86.76,
       "german": "– Was ist das denn?",
-      "chinese": "- 那是什么？"
+      "chinese": "– 哎，那是什么？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "was 词尾 s 与 ist 的元音 i 连读成 wa-sist。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +427,15 @@
       "startTime": 89.4,
       "endTime": 92.6,
       "german": "Oh nein. Das ist Lisas Mappe. Die braucht sie.",
-      "chinese": "哦不。这是丽莎的文件夹。她需要那个。"
+      "chinese": "哦不。这是丽莎的文件夹，她肯定要用。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "s 与元音 i 连读，快语速中轻读带过。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +443,7 @@
       "startTime": 92.72,
       "endTime": 95.48,
       "german": "– Ja, na los! Bringt Lisa die Mappe!",
-      "chinese": "– 是的，来吧！把文件夹交给丽莎！"
+      "chinese": "– 对，快去！把文件夹给丽莎送过去！"
     },
     {
       "id": "c32",
@@ -259,7 +451,7 @@
       "startTime": 95.68,
       "endTime": 96.6,
       "german": "– Komm!",
-      "chinese": "- 来！"
+      "chinese": "– 快走！"
     }
   ]
 }

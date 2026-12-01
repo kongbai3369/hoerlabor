@@ -11,7 +11,7 @@
       "startTime": 9.52,
       "endTime": 11.12,
       "german": "– Unsere Öffnungszeiten?",
-      "chinese": "– 我们的营业时间？"
+      "chinese": "– 我们的营业时间吗？"
     },
     {
       "id": "c2",
@@ -19,7 +19,21 @@
       "startTime": 11.16,
       "endTime": 16.4,
       "german": "Wir haben von Dienstag bis Sonntag von neun bis dreiundzwanzig Uhr geöffnet.",
-      "chinese": "我们的营业时间为周二至周日上午 9 点至晚上 10 点。"
+      "chinese": "我们周二至周日从早上九点营业到晚上十一点。",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 `-en` 在双唇音 `b` 后发生鼻音同化，常弱读成 `ha-bm̩` 甚至 `ham`，不要念重。"
+        },
+        {
+          "phrase": "dreiundzwanzig",
+          "spoken": "drei-un-zwan-zich",
+          "type": "elision",
+          "note": "数字连读中 `und` 尾音 `d` 常弱化脱落，词尾 `-ig` 发轻擦音 `[ɪç]`，连贯快读即可。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +41,15 @@
       "startTime": 16.92,
       "endTime": 19.04,
       "german": "Am Montag haben wir leider geschlossen.",
-      "chinese": "不幸的是我们周一休息。"
+      "chinese": "很遗憾，我们周一休息。",
+      "liaisons": [
+        {
+          "phrase": "haben wir",
+          "spoken": "ha-bm̩ wir / ham wa",
+          "type": "assimilation",
+          "note": "日常快语速中 `haben` 常同化为 `ham`，与后面的 `wir` 顺滑连读，注意轻量带过。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +57,7 @@
       "startTime": 19.36,
       "endTime": 19.96,
       "german": "Ja!",
-      "chinese": "是的！"
+      "chinese": "好的！"
     },
     {
       "id": "c5",
@@ -59,7 +81,21 @@
       "startTime": 23.08,
       "endTime": 25.16,
       "german": "– Magst du noch eine Limonade, Nico?",
-      "chinese": "– 尼科，你想再来一杯柠檬水吗？"
+      "chinese": "– 尼科，你想再来一杯柠檬汽水吗？",
+      "liaisons": [
+        {
+          "phrase": "Magst du",
+          "spoken": "mags-du / mag-stu",
+          "type": "contraction",
+          "note": "动词词尾 `st` 与 `du` 紧邻时 `t` 常弱化脱落，连读成 `mags-du`，跟读时轻含 `t` 即可。"
+        },
+        {
+          "phrase": "noch eine",
+          "spoken": "no-chei-ne [nɔx‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "`noch` 尾音 `[x]` 与元音开头的 `eine` 弱化喉塞音直接连读，听起来像 `no-cheine`。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +103,15 @@
       "startTime": 25.44,
       "endTime": 27.68,
       "german": "– Ja, ich nehme noch eine Limonade.",
-      "chinese": "– 是的，我要再来一杯柠檬水。"
+      "chinese": "– 好的，我再来一杯柠檬汽水。",
+      "liaisons": [
+        {
+          "phrase": "noch eine",
+          "spoken": "no-chei-ne [nɔx‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "副词 `noch` 的擦音 `[x]` 与 `eine` 连缀，弱化元音前的喉塞音，顺滑过渡。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +119,15 @@
       "startTime": 28.6,
       "endTime": 31.36,
       "german": "– So! Es ist zwölf Uhr.",
-      "chinese": "——就这样！现在是十二点了。"
+      "chinese": "– 好啦！十二点了。",
+      "liaisons": [
+        {
+          "phrase": "Es ist",
+          "spoken": "e-sist [ɛs‿ˈɪst]",
+          "type": "linking",
+          "note": "`es` 尾音 `s` 与 `ist` 首元音连读，且句末 `ist` 尾音 `t` 常轻读，听感接近 `e-sis`。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +135,15 @@
       "startTime": 32.12,
       "endTime": 34.64,
       "german": "Und das Mittagsangebot beginnt jetzt.",
-      "chinese": "特别午餐现在开始。"
+      "chinese": "午市特惠套餐现在开始了。",
+      "liaisons": [
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛt͡s]",
+          "type": "elision",
+          "note": "词尾复辅音 `-tzt` 在日常口语中常省略末尾的 `t`，读作 `jetz`，收音干脆不拖沓。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +151,7 @@
       "startTime": 34.68,
       "endTime": 35.2,
       "german": "– Ja!",
-      "chinese": "- 是的！"
+      "chinese": "– 好啊！"
     },
     {
       "id": "c12",
@@ -99,7 +159,15 @@
       "startTime": 35.44,
       "endTime": 36.96,
       "german": "– Was gibt’s denn heute?",
-      "chinese": "– 今天有什么事吗？"
+      "chinese": "– 今天有什么菜呀？",
+      "liaisons": [
+        {
+          "phrase": "gibt’s",
+          "spoken": "gibs [ɡɪps]",
+          "type": "contraction",
+          "note": "`gibt es` 缩略为 `gibt’s` 后，口语中 `t` 音常被省略，直接读成 `gibs`，短促收尾。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +175,21 @@
       "startTime": 37.0,
       "endTime": 41.52,
       "german": "– Heute gibt es Rouladen mit Rotkraut und Kartoffeln",
-      "chinese": "– 今天我们有红甘蓝和土豆卷饼"
+      "chinese": "– 今天有德式牛肉卷配紫甘蓝和土豆",
+      "liaisons": [
+        {
+          "phrase": "gibt es",
+          "spoken": "gib-tes / gip-tes [ɡɪpt‿ɛs]",
+          "type": "linking",
+          "note": "快语速下 `gibt` 尾音清化后与 `es` 连读，弱化 `es` 前的喉塞音，顺滑带过。"
+        },
+        {
+          "phrase": "und",
+          "spoken": "un [ʊn]",
+          "type": "elision",
+          "note": "连词 `und` 在辅音 `k` 前常弱读并省去词尾 `d`，读作轻短的 `un`，起到连接节奏作用。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +197,7 @@
       "startTime": 41.96,
       "endTime": 43.32,
       "german": "oder Fisch mit Gemüse",
-      "chinese": "或鱼配蔬菜"
+      "chinese": "，或者鱼肉配蔬菜"
     },
     {
       "id": "c15",
@@ -123,7 +205,7 @@
       "startTime": 43.68,
       "endTime": 46.52,
       "german": "oder die türkische Linsensuppe.",
-      "chinese": "或土耳其扁豆汤。"
+      "chinese": "，或者土耳其扁豆汤。"
     },
     {
       "id": "c16",
@@ -131,7 +213,15 @@
       "startTime": 47.16,
       "endTime": 50.12,
       "german": "– Vielleicht nehme ich die … den Fisch ...",
-      "chinese": "– 也许我会带...鱼..."
+      "chinese": "– 要不我点那个……鱼……",
+      "liaisons": [
+        {
+          "phrase": "nehme ich",
+          "spoken": "neh-mich [ˈneːm‿ɪç]",
+          "type": "linking",
+          "note": "动词词尾 `-e` 在口语中常脱落，使 `nehm` 的尾音 `m` 直接与 `ich` 连读成 `neh-mich`。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +229,7 @@
       "startTime": 50.4,
       "endTime": 51.92,
       "german": "Nein, die Suppe …",
-      "chinese": "不，汤..."
+      "chinese": "不，还是点汤吧……"
     },
     {
       "id": "c18",
@@ -147,7 +237,7 @@
       "startTime": 52.08,
       "endTime": 53.4,
       "german": "Oder warte!",
-      "chinese": "或者等等！"
+      "chinese": "还是等等！"
     },
     {
       "id": "c19",
@@ -155,7 +245,7 @@
       "startTime": 53.44,
       "endTime": 56.76,
       "german": "Die Rouladen, ich nehme die Rouladen.",
-      "chinese": "肉卷，我要吃肉卷。"
+      "chinese": "牛肉卷，我要点牛肉卷。"
     },
     {
       "id": "c20",
@@ -163,7 +253,7 @@
       "startTime": 56.8,
       "endTime": 57.72,
       "german": "– Sicher?",
-      "chinese": "- 安全的？"
+      "chinese": "– 确定吗？"
     },
     {
       "id": "c21",
@@ -171,7 +261,7 @@
       "startTime": 58.28,
       "endTime": 59.32,
       "german": "– Bitte schön.",
-      "chinese": "- 请。"
+      "chinese": "– 请慢用。"
     },
     {
       "id": "c22",
@@ -179,7 +269,15 @@
       "startTime": 59.56,
       "endTime": 63.04,
       "german": "– Danke schön. Entschuldigung, wie viel Uhr ist es?",
-      "chinese": "- 非常感谢。打扰一下，现在几点了？"
+      "chinese": "– 非常感谢。不好意思，现在几点了？",
+      "liaisons": [
+        {
+          "phrase": "ist es",
+          "spoken": "is-tes [ɪst‿ɛs]",
+          "type": "linking",
+          "note": "问句末尾 `ist` 的尾音 `t` 与 `es` 连读，弱化 `es` 前喉塞音，常连成紧凑的 `is-tes`。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +285,15 @@
       "startTime": 63.08,
       "endTime": 64.72,
       "german": "– Es ist zwölf Uhr.",
-      "chinese": "– 现在十二点了。"
+      "chinese": "– 现在十二点了。",
+      "liaisons": [
+        {
+          "phrase": "Es ist",
+          "spoken": "e-sist [ɛs‿ˈɪst]",
+          "type": "linking",
+          "note": "句首 `Es` 尾音 `s` 与 `ist` 连读成 `e-sist`，注意 `ist` 末尾 `t` 轻读。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +301,15 @@
       "startTime": 64.88,
       "endTime": 66.28,
       "german": "Du wartest auf Lisa, oder?",
-      "chinese": "你在等丽莎，对吗？"
+      "chinese": "你在等丽莎，对吧？",
+      "liaisons": [
+        {
+          "phrase": "wartest auf",
+          "spoken": "war-tes-tauf [ˈvaʁtəst‿aʊ̯f]",
+          "type": "linking",
+          "note": "动词词尾 `st` 与介词 `auf` 元音连读，弱化喉塞音，整句语调在句末 `oder` 上扬。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -211,7 +325,15 @@
       "startTime": 66.92,
       "endTime": 69.24,
       "german": "– Kommt sie um Viertel nach zwölf oder um halb eins?",
-      "chinese": "– 她是十二点十五分还是十二点半来的？"
+      "chinese": "– 她是十二点十五分来，还是十二点半来？",
+      "liaisons": [
+        {
+          "phrase": "halb eins",
+          "spoken": "hal-beins [halp‿ˈaɪ̯ns]",
+          "type": "linking",
+          "note": "`halb` 虽单独读作清音 `p` 结尾，但快读与 `eins` 连音时常带出轻浊化过渡，像 `hal-beins`。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -227,7 +349,15 @@
       "startTime": 70.68,
       "endTime": 74.04,
       "german": "– Oh, normalerweise ist sie pünktlich.",
-      "chinese": "– 哦，她通常都很准时。"
+      "chinese": "– 哦，她平时都很准时的。",
+      "liaisons": [
+        {
+          "phrase": "ist sie",
+          "spoken": "is-sie [ɪs‿ziː]",
+          "type": "assimilation",
+          "note": "两个齿龈音相邻，`ist` 尾音 `t` 在 `sie` 前常脱落同化，连读成干脆的 `is-sie`。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +365,15 @@
       "startTime": 74.64,
       "endTime": 76.92,
       "german": "– „Das Marek“. Hier ist Tarek.",
-      "chinese": "– “马立克”。这是塔里克。"
+      "chinese": "– 您好，“Das Marek”餐厅，我是塔雷克。",
+      "liaisons": [
+        {
+          "phrase": "Hier ist",
+          "spoken": "hie-rist [hiːɐ̯‿ˈɪst]",
+          "type": "linking",
+          "note": "`Hier` 词尾央化过渡到 `ist` 首元音，弱化喉塞音，听感接近 `hie-rist`。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -251,7 +389,7 @@
       "startTime": 79.96,
       "endTime": 81.4,
       "german": "Nico?",
-      "chinese": "尼科？"
+      "chinese": "尼科吗？"
     },
     {
       "id": "c32",
@@ -259,7 +397,15 @@
       "startTime": 82.2,
       "endTime": 83.92,
       "german": "Ja, der ist hier.",
-      "chinese": "是的，他在这里。"
+      "chinese": "对，他就在这儿。",
+      "liaisons": [
+        {
+          "phrase": "ist hier",
+          "spoken": "is hier [ɪs hiːɐ̯]",
+          "type": "elision",
+          "note": "高频词 `ist` 在快语速中常省去词尾 `t`，弱读为 `is`，与后面的 `hier` 自然衔接。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +413,15 @@
       "startTime": 84.52,
       "endTime": 89.0,
       "german": "Okay. Ich sage es Nico. Bis gleich! Tschüss!",
-      "chinese": "好的。我会告诉尼科。再见！再见！"
+      "chinese": "好的，我跟尼科说一声。待会儿见！拜拜！",
+      "liaisons": [
+        {
+          "phrase": "sage es",
+          "spoken": "sa-ges [ˈzaːɡ‿əs]",
+          "type": "elision",
+          "note": "口语中动词 `sage` 词尾 `-e` 常弱化或直接与 `es` 融合成 `sa-ges`，读起来更紧凑。"
+        }
+      ]
     },
     {
       "id": "c34",
@@ -275,7 +429,7 @@
       "startTime": 89.6,
       "endTime": 90.52,
       "german": "– War das Lisa?",
-      "chinese": "——那是丽莎吗？"
+      "chinese": "– 是丽莎打来的吗？"
     },
     {
       "id": "c35",
@@ -283,7 +437,15 @@
       "startTime": 90.56,
       "endTime": 96.08,
       "german": "– Ja. Sie kommt um Viertel vor eins, also um 12:45 Uhr.",
-      "chinese": "- 是的。她在一点点一刻到达，即中午 12 点 45 分。"
+      "chinese": "– 对，她差一刻一点过来，也就是十二点四十五分。",
+      "liaisons": [
+        {
+          "phrase": "vor eins",
+          "spoken": "vo-reins [foːɐ̯‿ˈaɪ̯ns]",
+          "type": "linking",
+          "note": "介词 `vor` 词尾弱化 `r` 与 `eins` 直接连读，听感如同 `vo-reins`，避免生硬停顿。"
+        }
+      ]
     },
     {
       "id": "c36",
@@ -291,7 +453,7 @@
       "startTime": 97.84,
       "endTime": 102.76,
       "german": "Ich meine: Sie kommt in 45 Minuten. Das Bewerbungsgespräch dauert länger.",
-      "chinese": "我的意思是：她 45 分钟后就来。面试时间比较长。"
+      "chinese": "我是说：她四十五分钟后才到。求职面试时间比较长。"
     },
     {
       "id": "c37",
@@ -299,7 +461,7 @@
       "startTime": 102.8,
       "endTime": 104.64,
       "german": "– Okay, ich verstehe.",
-      "chinese": "– 好吧，我明白了。"
+      "chinese": "– 好的，我明白了。"
     },
     {
       "id": "c38",
@@ -307,7 +469,15 @@
       "startTime": 104.68,
       "endTime": 105.92,
       "german": "– Ich bin übrigens Tarek.",
-      "chinese": "– 顺便说一句，我是塔里克。"
+      "chinese": "– 对了，我叫塔雷克。",
+      "liaisons": [
+        {
+          "phrase": "bin übrigens",
+          "spoken": "bi-nü-bri-gens [bɪn‿ˈyːbʁɪɡn̩s]",
+          "type": "linking",
+          "note": "系动词 `bin` 尾音 `n` 与 `übrigens` 首元音 `ü` 自然连读，听感接近 `bi-nübrigens`。"
+        }
+      ]
     },
     {
       "id": "c39",
@@ -323,7 +493,15 @@
       "startTime": 109.68,
       "endTime": 112.4,
       "german": "– Oh, Nico, kannst du mir helfen?",
-      "chinese": "– 哦，尼科，你能帮我吗？"
+      "chinese": "– 哦，尼科，你能帮我个忙吗？",
+      "liaisons": [
+        {
+          "phrase": "kannst du",
+          "spoken": "kanns-du / kanns-te [kanst‿duː]",
+          "type": "contraction",
+          "note": "`kannst` 尾音 `t` 在 `du` 前常弱化脱落，口语连读为 `kanns-du` 或弱读成 `kanns-te`。"
+        }
+      ]
     },
     {
       "id": "c41",
@@ -331,7 +509,7 @@
       "startTime": 112.44,
       "endTime": 114.08,
       "german": "– Ja, gerne.",
-      "chinese": "- 是的，很高兴。"
+      "chinese": "– 好的，很乐意！"
     }
   ]
 }

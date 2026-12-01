@@ -11,7 +11,15 @@
       "startTime": 7.08,
       "endTime": 10.36,
       "german": "– Also, Nico. Für was interessierst du dich?",
-      "chinese": "– 那么，尼科。你对什么感兴趣？"
+      "chinese": "– 那么，尼科，你对什么感兴趣？",
+      "liaisons": [
+        {
+          "phrase": "interessierst du",
+          "spoken": "interessiers-tu [ɪntəʁəˈsiːɐ̯stu]",
+          "type": "contraction",
+          "note": "词尾 -t 与 du 相遇常发生清浊融合，听感接近 -stu，跟读时顺滑带过。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 10.84,
       "endTime": 13.2,
       "german": "– Ich interessiere mich für Fußball.",
-      "chinese": "– 我对足球感兴趣。"
+      "chinese": "– 我对足球感兴趣。",
+      "liaisons": [
+        {
+          "phrase": "Ich interessiere",
+          "spoken": "I-chinteressiere [ɪç‿ɪntəʁəˈsiːʁə]",
+          "type": "linking",
+          "note": "Ich 词尾软腭擦音轻巧滑向后词元音 i，弱化喉塞音以保持语流连贯。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,15 @@
       "startTime": 13.28,
       "endTime": 16.4,
       "german": "– Er interessiert sich für Fußball. Noch einer!",
-      "chinese": "– 他对足球感兴趣。再来一个！"
+      "chinese": "– 他对足球感兴趣。又是一个！",
+      "liaisons": [
+        {
+          "phrase": "Noch einer",
+          "spoken": "No-cheiner [nɔx‿ˈaɪ̯nɐ]",
+          "type": "linking",
+          "note": "Noch 词尾小舌擦音直接连读 einer 的起始元音，不作停顿。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +59,7 @@
       "startTime": 16.44,
       "endTime": 17.96,
       "german": "– Ja, sorry. Ich mag Fußball.",
-      "chinese": "– 是的，抱歉。我喜欢足球。"
+      "chinese": "– 是啊，抱歉。我喜欢足球。"
     },
     {
       "id": "c5",
@@ -43,7 +67,7 @@
       "startTime": 18.0,
       "endTime": 19.68,
       "german": "– Wie alle Männer.",
-      "chinese": "– 像所有男人一样。"
+      "chinese": "– 跟所有男人一样。"
     },
     {
       "id": "c6",
@@ -51,7 +75,15 @@
       "startTime": 20.72,
       "endTime": 22.44,
       "german": "– Du kannst Nico auch fragen,",
-      "chinese": "– 你也可以问尼科，"
+      "chinese": "– 你也可以问问尼科，",
+      "liaisons": [
+        {
+          "phrase": "kannst Nico",
+          "spoken": "kanns Nico [kans ˈniːko]",
+          "type": "elision",
+          "note": "kannst 夹在辅音间的词尾 -t 在快速口语中常弱化脱落，听感接近 kanns。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +91,21 @@
       "startTime": 22.48,
       "endTime": 24.72,
       "german": "ob er sich noch für andere Dinge interessiert.",
-      "chinese": "他是否对其他事情感兴趣。"
+      "chinese": "他是否还对别的事情感兴趣。",
+      "liaisons": [
+        {
+          "phrase": "ob er",
+          "spoken": "o-ber [ɔp‿eːɐ̯]",
+          "type": "linking",
+          "note": "ob 词尾塞音顺滑连入 er，弱化元音前喉塞音。"
+        },
+        {
+          "phrase": "für andere",
+          "spoken": "fü-randere [fyːɐ̯‿ˈandəʁə]",
+          "type": "linking",
+          "note": "für 卷舌音/元音化 r 轻柔过渡到 andere，保持词组一体感。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +113,7 @@
       "startTime": 25.56,
       "endTime": 27.08,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好的。"
     },
     {
       "id": "c9",
@@ -75,7 +121,15 @@
       "startTime": 27.72,
       "endTime": 30.56,
       "german": "Interessierst du dich für …",
-      "chinese": "您对……感兴趣吗？"
+      "chinese": "你对……感兴趣吗？",
+      "liaisons": [
+        {
+          "phrase": "Interessierst du",
+          "spoken": "Interessiers-tu [ɪntəʁəˈsiːɐ̯stu]",
+          "type": "contraction",
+          "note": "动词二单尾音 -t 与 du 融合成轻短的 -tu/-te，跟读时不要刻意断开。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -91,7 +145,7 @@
       "startTime": 33.96,
       "endTime": 35.24,
       "german": "– Literatur?",
-      "chinese": "- 文学？"
+      "chinese": "– 文学？"
     },
     {
       "id": "c12",
@@ -99,7 +153,21 @@
       "startTime": 35.52,
       "endTime": 37.8,
       "german": "– Ja. Liest du gerne? Oder hast du viele Bücher?",
-      "chinese": "- 是的。你喜欢读书吗？或者你有很多书吗？"
+      "chinese": "– 是啊，你喜欢读书吗？或者你有很多书吗？",
+      "liaisons": [
+        {
+          "phrase": "Liest du",
+          "spoken": "Lies-tu [liːstu]",
+          "type": "contraction",
+          "note": "动词尾音 -t 与代词 du 连用时发生清浊融合，常读作轻短的 -tu。"
+        },
+        {
+          "phrase": "hast du",
+          "spoken": "has-te / has-tu [hastə]",
+          "type": "contraction",
+          "note": "日常高频疑问句中 hast du 常缩合为 has-te 或 has-tu，弱读流畅。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +175,7 @@
       "startTime": 37.84,
       "endTime": 40.48,
       "german": "Zum Beispiel Romane oder Krimis …",
-      "chinese": "比如小说或者犯罪小说……"
+      "chinese": "比如小说或者悬疑推理小说……"
     },
     {
       "id": "c14",
@@ -115,7 +183,7 @@
       "startTime": 40.56,
       "endTime": 41.92,
       "german": "– Natürlich.",
-      "chinese": "- 当然。"
+      "chinese": "– 当然。"
     },
     {
       "id": "c15",
@@ -123,7 +191,7 @@
       "startTime": 42.56,
       "endTime": 44.24,
       "german": "Ich habe mich …",
-      "chinese": "我有……我自己……"
+      "chinese": "我……"
     },
     {
       "id": "c16",
@@ -131,7 +199,15 @@
       "startTime": 44.88,
       "endTime": 45.76,
       "german": "– ... schon immer ...?",
-      "chinese": "- ... 总是 ...？"
+      "chinese": "– ……一直……？",
+      "liaisons": [
+        {
+          "phrase": "schon immer",
+          "spoken": "scho-nimmer [ʃoːn‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "schon 词尾鼻音 n 直接连读 immer，避免在 i 前加入生硬喉塞音。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +215,15 @@
       "startTime": 45.84,
       "endTime": 48.28,
       "german": "– Ich habe mich schon immer für Bücher interessiert.",
-      "chinese": "– 我一直对书籍很感兴趣。"
+      "chinese": "– 我一直都对书籍很感兴趣。",
+      "liaisons": [
+        {
+          "phrase": "schon immer",
+          "spoken": "scho-nimmer [ʃoːn‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "schon 词尾 n 与 immer 首元音自然连音，语流连贯平顺。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +231,21 @@
       "startTime": 48.96,
       "endTime": 52.6,
       "german": "– Du beschäftigst dich sicher auch gerne mit Politik, oder?",
-      "chinese": "– 你可能也喜欢处理政治，对吧？"
+      "chinese": "– 你平时肯定也很关注政治吧，对吗？",
+      "liaisons": [
+        {
+          "phrase": "beschäftigst dich",
+          "spoken": "beschäftigs-dich [bəˈʃɛftɪçst‿dɪç]",
+          "type": "assimilation",
+          "note": "词尾 -st 与 dich 起始辅音 d 相邻同化，听感上双齿龈塞音合并为一拍。"
+        },
+        {
+          "phrase": "sicher auch",
+          "spoken": "siche-rauch [ˈzɪçɐ‿aʊ̯x]",
+          "type": "linking",
+          "note": "sicher 词尾弱化 r 与 auch 的元音直接过渡连读，喉塞音大幅减弱。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -163,7 +261,15 @@
       "startTime": 54.44,
       "endTime": 56.8,
       "german": "– Weil alle Politiker so viel lügen.",
-      "chinese": "– 因为所有政客都撒谎太多。"
+      "chinese": "– 因为政客们都很爱撒谎啊。",
+      "liaisons": [
+        {
+          "phrase": "Weil alle",
+          "spoken": "Wei-lalle [vaɪ̯l‿ˈalə]",
+          "type": "linking",
+          "note": "weil 词尾舌侧音 l 顺滑带出 alle，将两词连成同一音步。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +277,15 @@
       "startTime": 58.32,
       "endTime": 62.64,
       "german": "– Letzte Frage: Selma, was kannst du besonders gut?",
-      "chinese": "– 最后一个问题：Selma，你特别擅长什么？"
+      "chinese": "– 最后一个问题：塞尔玛，你特别擅长什么？",
+      "liaisons": [
+        {
+          "phrase": "kannst du",
+          "spoken": "kanns-te / kanns-tu [kanstə]",
+          "type": "contraction",
+          "note": "kannst du 在口语中高频缩合为 kanns-te/kanns-tu，代词重音大幅弱化。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +293,7 @@
       "startTime": 63.92,
       "endTime": 65.24,
       "german": "– Hm …",
-      "chinese": "- 唔…"
+      "chinese": "– 嗯……"
     },
     {
       "id": "c23",
@@ -187,7 +301,15 @@
       "startTime": 65.28,
       "endTime": 66.48,
       "german": "– Kannst du Fahrrad fahren?",
-      "chinese": "– 你会骑自行车吗？"
+      "chinese": "– 你会骑自行车吗？",
+      "liaisons": [
+        {
+          "phrase": "Kannst du",
+          "spoken": "Kanns-te / Kanns-tu [kanstə]",
+          "type": "contraction",
+          "note": "疑问句首 Kannst du 常融合连读成 kanns-te，-t 与 d 合流。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +317,15 @@
       "startTime": 67.6,
       "endTime": 69.36,
       "german": "– Ich kann nicht Fahrrad fahren.",
-      "chinese": "– 我不会骑自行车。"
+      "chinese": "– 我不会骑自行车。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "日常口语中 nicht 在辅音前常省去词尾 -t 弱读为 nich，听感轻快。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +333,7 @@
       "startTime": 70.16,
       "endTime": 70.96,
       "german": "– Wirklich?",
-      "chinese": "- 真的吗？"
+      "chinese": "– 真的吗？"
     },
     {
       "id": "c26",
@@ -211,7 +341,7 @@
       "startTime": 71.4,
       "endTime": 72.0,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 是的。"
     },
     {
       "id": "c27",
@@ -219,7 +349,21 @@
       "startTime": 72.12,
       "endTime": 74.64,
       "german": "– Aber das geht nicht. Hier fahren alle Fahrrad!",
-      "chinese": "– 但这是行不通的。这里人人都骑自行车！"
+      "chinese": "– 那可不行，这里人人都骑自行车！",
+      "liaisons": [
+        {
+          "phrase": "geht nicht",
+          "spoken": "geht nich [ɡeːt nɪç]",
+          "type": "elision",
+          "note": "句尾 nicht 在快速说话时常弱读吞掉尾音 -t，接近 nich。"
+        },
+        {
+          "phrase": "fahren alle",
+          "spoken": "fahr-nalle [ˈfaːʁn̩‿ˈalə]",
+          "type": "linking",
+          "note": "fahren 词尾 -en 弱读为鼻音 n 后直接连向 alle，不作停顿。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +371,21 @@
       "startTime": 74.68,
       "endTime": 76.48,
       "german": "Ich bringe es dir bei. Ich verspreche es dir.",
-      "chinese": "我来教你。我向你保证。"
+      "chinese": "我来教你，我向你保证。",
+      "liaisons": [
+        {
+          "phrase": "bringe es",
+          "spoken": "bring-es [ˈbʁɪŋə‿əs]",
+          "type": "linking",
+          "note": "bringe 词尾非重读 -e 与 es 紧邻时常弱化连读，听感近似 bring-es。"
+        },
+        {
+          "phrase": "verspreche es",
+          "spoken": "versprech-es [fɛɐ̯ˈʃpʁɛçə‿əs]",
+          "type": "linking",
+          "note": "verspreche 词尾弱元音与 es 顺滑融合，es 弱读成轻声 -s。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +393,15 @@
       "startTime": 76.52,
       "endTime": 77.96,
       "german": "Hast du morgen Zeit?",
-      "chinese": "明天你有时间吗？"
+      "chinese": "你明天有时间吗？",
+      "liaisons": [
+        {
+          "phrase": "Hast du",
+          "spoken": "Has-te / Has-tu [hastə]",
+          "type": "contraction",
+          "note": "Hast du 口语常融合缩略为 has-te 或 has-tu，语调自然上扬。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +409,7 @@
       "startTime": 80.24,
       "endTime": 81.16,
       "german": "– Okay …",
-      "chinese": "- 好的…"
+      "chinese": "– 好吧……"
     },
     {
       "id": "c31",
@@ -259,7 +425,21 @@
       "startTime": 83.88,
       "endTime": 87.56,
       "german": "Nico muss erst sagen, was er nicht gut kann.",
-      "chinese": "尼科首先得说他不擅长什么。"
+      "chinese": "尼科得先说说他不擅长什么。",
+      "liaisons": [
+        {
+          "phrase": "was er",
+          "spoken": "wa-ser [vas‿eːɐ̯]",
+          "type": "linking",
+          "note": "was 词尾清擦音 s 顺滑连入弱读的 er，几乎听不到喉塞音。"
+        },
+        {
+          "phrase": "nicht gut",
+          "spoken": "nich gut [nɪç ɡuːt]",
+          "type": "elision",
+          "note": "nicht 在辅音 g 前常脱落尾音 -t 读作 nich，使衔接更省力。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +447,15 @@
       "startTime": 87.96,
       "endTime": 89.92,
       "german": "Ich glaube, er kann nicht gut singen?",
-      "chinese": "我觉得他唱歌不好听？"
+      "chinese": "我猜，他不太会唱歌吧？",
+      "liaisons": [
+        {
+          "phrase": "nicht gut",
+          "spoken": "nich gut [nɪç ɡuːt]",
+          "type": "elision",
+          "note": "nicht 在辅音前常吞去词尾 -t 弱读成 nich，跟读时轻带过即可。"
+        }
+      ]
     },
     {
       "id": "c34",
@@ -275,7 +463,21 @@
       "startTime": 91.84,
       "endTime": 94.8,
       "german": "– Du hast gesagt, du bringst uns ein Weihnachtslied bei. Hm?",
-      "chinese": "– 你说过你会教我们一首圣诞歌曲。嗯？"
+      "chinese": "– 你之前说过要教我们一首圣诞歌的，嗯？",
+      "liaisons": [
+        {
+          "phrase": "hast gesagt",
+          "spoken": "has gesagt [has ɡəˈzaːkt]",
+          "type": "elision",
+          "note": "hast 词尾 -t 在塞音 g 前常弱化或失去除阻，只保留短促停顿。"
+        },
+        {
+          "phrase": "uns ein",
+          "spoken": "un-sein [ʊns‿aɪ̯n]",
+          "type": "linking",
+          "note": "uns 词尾 s 直接滑向不定冠词 ein，形成连音 un-sein。"
+        }
+      ]
     },
     {
       "id": "c35",
@@ -283,7 +485,7 @@
       "startTime": 95.04,
       "endTime": 96.08,
       "german": "– Ja …",
-      "chinese": "- 是的…"
+      "chinese": "– 是啊……"
     },
     {
       "id": "c36",
@@ -291,7 +493,7 @@
       "startTime": 96.12,
       "endTime": 97.04,
       "german": "– Na dann …",
-      "chinese": "- 那么……"
+      "chinese": "– 那好吧……"
     }
   ]
 }

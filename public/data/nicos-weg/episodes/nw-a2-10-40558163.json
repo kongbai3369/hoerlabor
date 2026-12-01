@@ -11,7 +11,21 @@
       "startTime": 25.28,
       "endTime": 27.6,
       "german": "– Was ist das für ein Lied, Sebastian?",
-      "chinese": "– 这是什么样的歌曲，塞巴斯蒂安？"
+      "chinese": "– 塞巴斯蒂安，这是什么歌呀？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist [vas‿ˈɪst]",
+          "type": "linking",
+          "note": "was 词尾 s 与 ist 首元音连读，弱化喉塞音，语调自然上扬。"
+        },
+        {
+          "phrase": "für ein",
+          "spoken": "fü-rein [fyːɐ̯‿aɪ̯n]",
+          "type": "linking",
+          "note": "für 词尾弱化后直接滑入 ein，整体轻读带过。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,7 @@
       "startTime": 27.72,
       "endTime": 29.28,
       "german": "– „Stille Nacht, heilige Nacht“.",
-      "chinese": "– “平安夜，神圣的夜晚”。"
+      "chinese": "– 《平安夜，圣善夜》。"
     },
     {
       "id": "c3",
@@ -27,7 +41,15 @@
       "startTime": 29.36,
       "endTime": 31.2,
       "german": "Das ist ein deutsches Weihnachtslied.",
-      "chinese": "这是一首德国圣诞歌曲。"
+      "chinese": "这是一首德国圣诞歌曲。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ˈɪst]",
+          "type": "linking",
+          "note": "极高频句首连读，das 尾音 s 直接滑入 ist，不留停顿。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +57,7 @@
       "startTime": 31.24,
       "endTime": 32.2,
       "german": "– Das klingt schön.",
-      "chinese": "– 听起来不错。"
+      "chinese": "– 听起来真好听。"
     },
     {
       "id": "c5",
@@ -43,7 +65,7 @@
       "startTime": 32.24,
       "endTime": 33.32,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 是啊。"
     },
     {
       "id": "c6",
@@ -51,7 +73,21 @@
       "startTime": 33.44,
       "endTime": 36.68,
       "german": "– Wir können das Lied in der nächsten Stunde übersetzen und lernen.",
-      "chinese": "– 我们可以在下一课翻译和学习这首歌。"
+      "chinese": "– 我们下节课可以来翻译和学唱这首歌。",
+      "liaisons": [
+        {
+          "phrase": "können",
+          "spoken": "kön-n̩ [ˈkœnn̩]",
+          "type": "assimilation",
+          "note": "können 词尾 -en 常同化并入前鼻音，连贯轻读。"
+        },
+        {
+          "phrase": "und",
+          "spoken": "un [ʊn]",
+          "type": "elision",
+          "note": "连词 und 在辅音 l 前常吞掉词尾 d，弱读为轻短的 un。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +95,15 @@
       "startTime": 36.72,
       "endTime": 37.32,
       "german": "Habt ihr Lust?",
-      "chinese": "你喜欢吗？"
+      "chinese": "你们想学吗？",
+      "liaisons": [
+        {
+          "phrase": "Habt ihr",
+          "spoken": "hab-tihr [haːpt‿iːɐ̯]",
+          "type": "linking",
+          "note": "动词词尾 t 与复数代词 ihr 连读，避免在 ihr 前重新起音。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +111,7 @@
       "startTime": 37.36,
       "endTime": 37.96,
       "german": "– Klar.",
-      "chinese": "- 当然。"
+      "chinese": "– 当然想。"
     },
     {
       "id": "c9",
@@ -75,7 +119,7 @@
       "startTime": 38.0,
       "endTime": 39.28,
       "german": "– Klar.",
-      "chinese": "- 当然。"
+      "chinese": "– 当然想。"
     },
     {
       "id": "c10",
@@ -83,7 +127,7 @@
       "startTime": 40.0,
       "endTime": 41.32,
       "german": "– Die Bilder sind toll!",
-      "chinese": "– 照片很棒！"
+      "chinese": "– 这些照片拍得真棒！"
     },
     {
       "id": "c11",
@@ -91,7 +135,7 @@
       "startTime": 41.36,
       "endTime": 43.28,
       "german": "– Ja, coole Fotos.",
-      "chinese": "– 是的，很酷的照片。"
+      "chinese": "– 是啊，照片超酷的。"
     },
     {
       "id": "c12",
@@ -99,7 +143,15 @@
       "startTime": 43.36,
       "endTime": 44.08,
       "german": "Machst du auch …",
-      "chinese": "你是否也..."
+      "chinese": "你也拍……",
+      "liaisons": [
+        {
+          "phrase": "Machst du",
+          "spoken": "machs-tu / machs-te [ˈmaxstə]",
+          "type": "contraction",
+          "note": "词尾 t 与 du 融合缩略，快语速中常弱化为 machste。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +159,7 @@
       "startTime": 44.52,
       "endTime": 45.96,
       "german": "– Porträts? – Mhm.",
-      "chinese": "– 肖像？ – 嗯。"
+      "chinese": "– 人像照吗？ – 嗯。"
     },
     {
       "id": "c14",
@@ -115,7 +167,15 @@
       "startTime": 46.36,
       "endTime": 48.92,
       "german": "– Nein, ich ... ich hab auch noch ein anderes Projekt.",
-      "chinese": "– 不，我...我还有另一个项目。"
+      "chinese": "– 不，我……我还有另一个摄影项目。",
+      "liaisons": [
+        {
+          "phrase": "hab auch",
+          "spoken": "ha-bauch [haːb‿aʊ̯x]",
+          "type": "linking",
+          "note": "habe 吞掉词尾 -e 后，b 直接与 auch 连读，自然顺滑。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +183,7 @@
       "startTime": 49.0,
       "endTime": 50.08,
       "german": "Das wird super.",
-      "chinese": "这会很棒。"
+      "chinese": "一定会很棒的。"
     },
     {
       "id": "c16",
@@ -131,7 +191,15 @@
       "startTime": 50.12,
       "endTime": 51.76,
       "german": "– Was für ein Projekt?",
-      "chinese": "– 什么样的项目？"
+      "chinese": "– 什么样的项目呀？",
+      "liaisons": [
+        {
+          "phrase": "für ein",
+          "spoken": "fü-rein [fyːɐ̯‿aɪ̯n]",
+          "type": "linking",
+          "note": "für 与不定冠词 ein 连读，作为功能词组合轻快滑过。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +207,21 @@
       "startTime": 51.8,
       "endTime": 53.28,
       "german": "– Das sag ich noch nicht!",
-      "chinese": "——我还没说呢！"
+      "chinese": "– 这我先保密！",
+      "liaisons": [
+        {
+          "phrase": "sag ich",
+          "spoken": "sa-gich [ˈzaːɡ‿ɪç]",
+          "type": "linking",
+          "note": "sage 省略词尾 -e 后，g 直接与 ich 首元音连读。"
+        },
+        {
+          "phrase": "noch nicht",
+          "spoken": "noch nich [nɔx nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 词尾的 t 常弱读脱落，口语听感近乎 nich。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +229,15 @@
       "startTime": 53.32,
       "endTime": 57.8,
       "german": "– Sebastian, können wir die Sprachübungen heute mit deinen neuen Fotos machen?",
-      "chinese": "– 塞巴斯蒂安，我们今天可以用你的新照片做语言练习吗？"
+      "chinese": "– 塞巴斯蒂安，我们今天可以用你的新照片来做语言练习吗？",
+      "liaisons": [
+        {
+          "phrase": "können wir",
+          "spoken": "kön-n̩ wir [ˈkœnn̩ viːɐ̯]",
+          "type": "assimilation",
+          "note": "können 鼻音弱化后与轻读的 wir 连缀，节奏紧凑。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +245,7 @@
       "startTime": 57.84,
       "endTime": 58.68,
       "german": "– Klar.",
-      "chinese": "- 当然。"
+      "chinese": "– 当然可以。"
     },
     {
       "id": "c20",
@@ -163,7 +253,15 @@
       "startTime": 58.76,
       "endTime": 59.88,
       "german": "Warum nicht?",
-      "chinese": "为什么不呢？"
+      "chinese": "有什么不可以的？",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "问句结尾的 nicht 在自然口语中常弱化或省去词尾 t。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +269,15 @@
       "startTime": 59.92,
       "endTime": 60.76,
       "german": "Worum geht’s?",
-      "chinese": "这是关于什么的？"
+      "chinese": "要做什么练习？",
+      "liaisons": [
+        {
+          "phrase": "geht’s",
+          "spoken": "geht’s [ɡeːts]",
+          "type": "contraction",
+          "note": "动词 geht 与代词 es 缩略为 geht’s，尾音读作紧凑的 ts。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +285,15 @@
       "startTime": 60.88,
       "endTime": 62.64,
       "german": "– Am Anfang Wiederholungen.",
-      "chinese": "– 开头重复。"
+      "chinese": "– 先做点复习。",
+      "liaisons": [
+        {
+          "phrase": "Am Anfang",
+          "spoken": "a-mAnfang [am‿ˈanfaŋ]",
+          "type": "linking",
+          "note": "介词 am 的鼻音 m 顺滑过渡到 Anfang，弱化词首喉塞音。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +301,7 @@
       "startTime": 62.68,
       "endTime": 67.24,
       "german": "Selma, bitte beschreibe eines von Sebastians Porträts.",
-      "chinese": "塞尔玛，请描述一下塞巴斯蒂安的一幅肖像。"
+      "chinese": "塞尔玛，请你描述一下塞巴斯蒂安拍的其中一张人像照。"
     },
     {
       "id": "c24",
@@ -195,7 +309,15 @@
       "startTime": 71.68,
       "endTime": 76.08,
       "german": "– Das sind zwei ältere Männer mit grauen Haaren.",
-      "chinese": "– 这是两个头发花白的老人。"
+      "chinese": "– 画面里是两位头发花白的老人。",
+      "liaisons": [
+        {
+          "phrase": "sind",
+          "spoken": "sin [zɪn]",
+          "type": "elision",
+          "note": "sind 处于无重音位置，词尾 d 在快速口语中常弱读脱落。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +325,15 @@
       "startTime": 76.68,
       "endTime": 79.52,
       "german": "Der Mann mit der braunen Hose ist groß",
-      "chinese": "穿棕色裤子的男人很高"
+      "chinese": "穿棕色裤子的那位男士个子很高，",
+      "liaisons": [
+        {
+          "phrase": "Hose ist",
+          "spoken": "Ho-se-ist [ˈhoːzə‿ɪst]",
+          "type": "linking",
+          "note": "Hose 词尾元音与 ist 自然滑音衔接，避免生硬切分。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +341,21 @@
       "startTime": 79.56,
       "endTime": 81.92,
       "german": "und sieht ein bisschen traurig aus.",
-      "chinese": "看起来有点悲伤。"
+      "chinese": "看起来有点难过。",
+      "liaisons": [
+        {
+          "phrase": "ein bisschen",
+          "spoken": "ein bis-sjen [aɪ̯n ˈbɪsçn̩]",
+          "type": "assimilation",
+          "note": "bisschen 词尾 -en 同化为成音节鼻音，前接 ein 也常轻读带过。"
+        },
+        {
+          "phrase": "traurig aus",
+          "spoken": "trau-ri-gaus [ˈtʁaʊ̯ʁɪɡ‿aʊ̯s]",
+          "type": "linking",
+          "note": "词尾辅音直接连向可分前缀 aus，保持句尾连贯。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +363,15 @@
       "startTime": 82.0,
       "endTime": 84.8,
       "german": "Der Mann mit dem schwarzen Mantel ist kleiner.",
-      "chinese": "穿黑外套的男人个子要小一些。"
+      "chinese": "穿黑大衣的那位个子矮一些。",
+      "liaisons": [
+        {
+          "phrase": "Mantel ist",
+          "spoken": "Man-te-list [ˈmantl̩‿ɪst]",
+          "type": "linking",
+          "note": "Mantel 词尾 l 顺滑连入 ist，弱化 ist 前的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +379,7 @@
       "startTime": 84.84,
       "endTime": 86.04,
       "german": "– Sehr gut.",
-      "chinese": "- 非常好。"
+      "chinese": "– 非常好。"
     },
     {
       "id": "c29",
@@ -235,7 +387,21 @@
       "startTime": 86.24,
       "endTime": 88.16,
       "german": "Nico, kannst du das auch?",
-      "chinese": "妮可，你也能做到吗？"
+      "chinese": "尼科，你也能这样描述吗？",
+      "liaisons": [
+        {
+          "phrase": "kannst du",
+          "spoken": "kanns-tu / kanns-te [ˈkanstə]",
+          "type": "contraction",
+          "note": "kannst 与 du 在口语中高度融合，常弱化读作 kannste。"
+        },
+        {
+          "phrase": "das auch",
+          "spoken": "da-sauch [das‿aʊ̯x]",
+          "type": "linking",
+          "note": "das 词尾 s 与 auch 连读，省去中间停顿。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +409,15 @@
       "startTime": 89.12,
       "endTime": 90.44,
       "german": "– Nicht so gut!",
-      "chinese": "- 不太好！"
+      "chinese": "– 我不太擅长！",
+      "liaisons": [
+        {
+          "phrase": "Nicht so",
+          "spoken": "nich so [nɪç zoː]",
+          "type": "elision",
+          "note": "nicht 在辅音 s 前常脱落词尾 t，听感接近 nich so。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +425,15 @@
       "startTime": 90.56,
       "endTime": 92.68,
       "german": "– Probier’s! Beschreibe deine Familie.",
-      "chinese": "– 尝试一下！描述一下你的家庭。"
+      "chinese": "– 试试看嘛！介绍一下你的家人。",
+      "liaisons": [
+        {
+          "phrase": "Probier’s",
+          "spoken": "pro-bier’s [pʁoˈbiːɐ̯s]",
+          "type": "contraction",
+          "note": "祈使动词 probier 与 es 缩略为 probier’s，尾音加 s 即可。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +441,7 @@
       "startTime": 92.72,
       "endTime": 94.52,
       "german": "Wer gehört dazu?",
-      "chinese": "包括谁？"
+      "chinese": "家里都有哪些人？"
     },
     {
       "id": "c33",
@@ -283,7 +465,15 @@
       "startTime": 100.16,
       "endTime": 101.68,
       "german": "einen Bruder",
-      "chinese": "一个兄弟"
+      "chinese": "一个哥哥，",
+      "liaisons": [
+        {
+          "phrase": "einen",
+          "spoken": "ei-n̩ [ˈaɪ̯nn̩]",
+          "type": "assimilation",
+          "note": "口语中 einen 常将词尾 -en 同化缩读为拉长的鼻音 n。"
+        }
+      ]
     },
     {
       "id": "c36",
@@ -291,7 +481,15 @@
       "startTime": 102.16,
       "endTime": 103.72,
       "german": "und drei Tanten.",
-      "chinese": "和三个阿姨。"
+      "chinese": "还有三个阿姨。",
+      "liaisons": [
+        {
+          "phrase": "und",
+          "spoken": "un [ʊn]",
+          "type": "elision",
+          "note": "und 在辅音 d 前常省去词尾 d，弱读成短促的 un。"
+        }
+      ]
     },
     {
       "id": "c37",
@@ -299,7 +497,7 @@
       "startTime": 103.92,
       "endTime": 105.56,
       "german": "Eine Tante hat zwei Söhne.",
-      "chinese": "一位阿姨有两个儿子。"
+      "chinese": "其中一位阿姨有两个儿子。"
     },
     {
       "id": "c38",
@@ -307,7 +505,7 @@
       "startTime": 105.6,
       "endTime": 106.6,
       "german": "– Deine Cousins.",
-      "chinese": "– 你的表兄弟姐妹。"
+      "chinese": "– 那就是你的表兄弟。"
     },
     {
       "id": "c39",
@@ -315,7 +513,7 @@
       "startTime": 106.64,
       "endTime": 108.0,
       "german": "– Meine Cousins, ja.",
-      "chinese": "– 我的表兄弟姐妹，是的。"
+      "chinese": "– 对，我的表兄弟。"
     },
     {
       "id": "c40",
@@ -323,7 +521,15 @@
       "startTime": 108.84,
       "endTime": 111.12,
       "german": "– Und wie sieht dein Bruder aus?",
-      "chinese": "– 你哥哥长什么样？"
+      "chinese": "– 那你哥哥长什么样？",
+      "liaisons": [
+        {
+          "phrase": "Bruder aus",
+          "spoken": "Bru-de-raus [ˈbʁuːdɐ‿aʊ̯s]",
+          "type": "linking",
+          "note": "Bruder 词尾弱化元音直接滑入可分前缀 aus，中间不断开。"
+        }
+      ]
     },
     {
       "id": "c41",
@@ -331,7 +537,7 @@
       "startTime": 112.84,
       "endTime": 114.6,
       "german": "– Er hat dunkle Haare.",
-      "chinese": "– 他有一头黑发。"
+      "chinese": "– 他有一头深色头发。"
     },
     {
       "id": "c42",
@@ -339,7 +545,7 @@
       "startTime": 115.56,
       "endTime": 117.04,
       "german": "– Und?",
-      "chinese": "- 和？"
+      "chinese": "– 还有呢？"
     },
     {
       "id": "c43",
@@ -347,7 +553,7 @@
       "startTime": 118.32,
       "endTime": 119.32,
       "german": "– Keine Ahnung.",
-      "chinese": "- 不知道。"
+      "chinese": "– 不知道啊。"
     },
     {
       "id": "c44",
@@ -355,7 +561,15 @@
       "startTime": 121.04,
       "endTime": 122.56,
       "german": "Er sieht ganz normal aus.",
-      "chinese": "他看起来完全正常。"
+      "chinese": "他就长得很普通啊。",
+      "liaisons": [
+        {
+          "phrase": "normal aus",
+          "spoken": "nor-ma-laus [nɔʁˈmaːl‿aʊ̯s]",
+          "type": "linking",
+          "note": "normal 词尾 l 与可分前缀 aus 连读，语流顺畅自然。"
+        }
+      ]
     },
     {
       "id": "c45",
@@ -371,7 +585,7 @@
       "startTime": 134.44,
       "endTime": 136.16,
       "german": "– Das Foto ...",
-      "chinese": "- 照片..."
+      "chinese": "– 这张照片……"
     },
     {
       "id": "c47",
@@ -379,7 +593,7 @@
       "startTime": 136.2,
       "endTime": 138.0,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好了。"
     }
   ]
 }

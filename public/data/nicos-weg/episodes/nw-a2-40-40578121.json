@@ -11,7 +11,15 @@
       "startTime": 6.84,
       "endTime": 10.72,
       "german": "– So! Damit gehört Lisa offiziell zum Restaurant.",
-      "chinese": "——就这样！丽莎现在正式成为餐厅的一部分。"
+      "chinese": "– 好了！这样一来，丽莎就正式成为我们餐厅的一员了。",
+      "liaisons": [
+        {
+          "phrase": "zum",
+          "spoken": "zum [tsʊm]",
+          "type": "contraction",
+          "note": "zu dem 的标准缩略形式，跟读时轻短带过即可。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,7 @@
       "startTime": 10.76,
       "endTime": 11.24,
       "german": "– Yeah!",
-      "chinese": "-是的！"
+      "chinese": "– 耶！"
     },
     {
       "id": "c3",
@@ -35,7 +43,15 @@
       "startTime": 19.48,
       "endTime": 21.92,
       "german": "– Das sind aber viele neue Fotos jetzt.",
-      "chinese": "– 现在有很多新照片。"
+      "chinese": "– 不过现在墙上多了好多新照片啊。",
+      "liaisons": [
+        {
+          "phrase": "sind aber",
+          "spoken": "zin-ta-ber [zɪnt‿ˈaːbɐ]",
+          "type": "linking",
+          "note": "sind 尾音清化为 [t]，弱化喉塞音后与 aber 连读为 zin-ta-ber。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +59,21 @@
       "startTime": 22.2,
       "endTime": 24.08,
       "german": "– Ja, wir haben die Wand ein bisschen erweitert.",
-      "chinese": "– 是的，我们稍微扩大了墙。"
+      "chinese": "– 是啊，我们把照片墙稍微扩了一点。",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在 b 后同化为成音节鼻音 [m̩]，常读作 ha-bm̩。"
+        },
+        {
+          "phrase": "bisschen",
+          "spoken": "bis-çn̩ [ˈbɪsçn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 [n̩]，注意前接擦音 [ç] 轻滑过渡。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +81,21 @@
       "startTime": 25.04,
       "endTime": 28.0,
       "german": "– Sagt mal, wie lange gibt's das Restaurant eigentlich schon?",
-      "chinese": "– 告诉我，这家餐厅实际上已经开业多久了？"
+      "chinese": "– 对了，你们这家餐厅其实开了多久啦？",
+      "liaisons": [
+        {
+          "phrase": "Sagt mal",
+          "spoken": "sak-mal [ˈzaːk‿maːl]",
+          "type": "assimilation",
+          "note": "sagt 与 mal 连缀时，辅音 t 在 m 前常弱化，过渡更顺滑。"
+        },
+        {
+          "phrase": "gibt's",
+          "spoken": "gip-ts [ɡiːpts]",
+          "type": "contraction",
+          "note": "gibt es 口语缩略为 gibt's，音节紧凑，爆破与擦音连续发出。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +103,15 @@
       "startTime": 28.04,
       "endTime": 31.44,
       "german": "– Oh, das müssten jetzt zehn Jahre sein.",
-      "chinese": "– 哦，那已经是十年了。"
+      "chinese": "– 哦，算起来现在应该有十年了。",
+      "liaisons": [
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "快语速中 jetzt 词尾 -t 常弱读脱落，听感近 jetz。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +119,15 @@
       "startTime": 31.96,
       "endTime": 35.84,
       "german": "– Ja. Das sind ziemlich genau zehn Jahre.",
-      "chinese": "- 是的。那几乎整整十年了。"
+      "chinese": "– 对，差不多正好十年了。",
+      "liaisons": [
+        {
+          "phrase": "Das sind",
+          "spoken": "da-sind [das‿zɪnt]",
+          "type": "assimilation",
+          "note": "相邻擦音 [s] 与 [z] 顺滑合并连缀，不需中间停顿。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +135,21 @@
       "startTime": 36.76,
       "endTime": 40.12,
       "german": "– Ach Wahnsinn! Das heißt, wir haben bald zehnjähriges Jubiläum!",
-      "chinese": "– 哦疯狂！这意味着我们即将庆祝我们的十周年纪念日！"
+      "chinese": "– 哇，太不可思议了！也就是说，我们很快就要迎来十周年店庆了！",
+      "liaisons": [
+        {
+          "phrase": "Das heißt",
+          "spoken": "das heiß [das haɪ̯s]",
+          "type": "elision",
+          "note": "快语速下 heißt 词尾 -t 常弱读脱落，听感近 das heiß。"
+        },
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在 b 后同化为成音节鼻音 [m̩]，轻读带过。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +157,21 @@
       "startTime": 40.16,
       "endTime": 43.0,
       "german": "– Das heißt, wir haben das Jubiläum beide fast vergessen!",
-      "chinese": "– 这意味着我们都几乎忘记了周年纪念日！"
+      "chinese": "– 也就是说，咱俩差点把周年庆这事给忘了！",
+      "liaisons": [
+        {
+          "phrase": "Das heißt",
+          "spoken": "das heiß [das haɪ̯s]",
+          "type": "elision",
+          "note": "快语速下 heißt 词尾 -t 常弱读省略，衔接更紧凑。"
+        },
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 同化为成音节鼻音 [m̩]，助动词在此轻读。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +179,15 @@
       "startTime": 43.12,
       "endTime": 47.52,
       "german": "– Heiratet bloß nicht. Ihr vergesst bestimmt den Hochzeitstag.",
-      "chinese": "– 只是不要结婚。你可能忘记了你的婚礼那天。"
+      "chinese": "– 你们可千万别结婚啊，保准会把结婚纪念日给忘得一干二净。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "口语中 nicht 词尾 -t 常弱读脱落，读作 nich。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +195,21 @@
       "startTime": 50.0,
       "endTime": 52.12,
       "german": "Was wünscht ihr euch denn zum Jubiläum?",
-      "chinese": "周年纪念日你想要什么？"
+      "chinese": "那你们周年庆想要什么呀？",
+      "liaisons": [
+        {
+          "phrase": "wünscht ihr euch",
+          "spoken": "wünsch-tihr‿euch [vʏnʃt‿iːɐ̯‿ɔɪ̯ç]",
+          "type": "linking",
+          "note": "wünscht 尾音 [t] 与 ihr、euch 连续跨词连读，声门塞音弱化。"
+        },
+        {
+          "phrase": "zum",
+          "spoken": "zum [tsʊm]",
+          "type": "contraction",
+          "note": "zu dem 的缩略形式，跟读时轻短处理。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +217,15 @@
       "startTime": 52.28,
       "endTime": 53.16,
       "german": "– Boah, keine Ahnung.",
-      "chinese": "– 哇，不知道。"
+      "chinese": "– 哇，这还真没想过。",
+      "liaisons": [
+        {
+          "phrase": "keine Ahnung",
+          "spoken": "kei-ne‿Ah-nung [ˈkaɪ̯nə‿ˈaːnʊŋ]",
+          "type": "linking",
+          "note": "keine 尾元音与 Ahnung 首元音间喉塞音弱化，顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +233,15 @@
       "startTime": 53.2,
       "endTime": 56.52,
       "german": "– Doch, ich wünsche mir ein Fest mit Gästen und Musik.",
-      "chinese": "– 是的，我想要一场有嘉宾和音乐的庆祝活动。"
+      "chinese": "– 我倒是有想法，我想办一场有宾客还有音乐的庆祝派对。",
+      "liaisons": [
+        {
+          "phrase": "mir ein",
+          "spoken": "mi-rein [miːɐ̯‿aɪ̯n]",
+          "type": "linking",
+          "note": "mir 与 ein 之间弱化喉塞音，顺滑连读过渡。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +249,15 @@
       "startTime": 56.56,
       "endTime": 58.24,
       "german": "– Hm. Hört sich gut an.",
-      "chinese": "- 唔。听起来不错。"
+      "chinese": "– 嗯，听起来不错啊。",
+      "liaisons": [
+        {
+          "phrase": "gut an",
+          "spoken": "gu-tan [ɡuːt‿an]",
+          "type": "linking",
+          "note": "gut 尾音 [t] 与 an 首元音跨词连读，合成 gu-tan。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -139,7 +273,15 @@
       "startTime": 60.24,
       "endTime": 61.96,
       "german": "wir haben hier noch etwas vergessen.",
-      "chinese": "我们在这里忘记了一些东西。"
+      "chinese": "我们这儿还忘了一样东西呢。",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在 b 后同化为成音节鼻音 [m̩]，助动词轻读带过。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +289,7 @@
       "startTime": 62.0,
       "endTime": 65.16,
       "german": "Ein Foto von unserem Fußballhelden.",
-      "chinese": "我们的足球英雄的照片。"
+      "chinese": "一张我们足球英雄的照片。"
     },
     {
       "id": "c19",
@@ -155,7 +297,21 @@
       "startTime": 66.16,
       "endTime": 67.4,
       "german": "– Ist nicht schlimm …",
-      "chinese": "- 还不错……"
+      "chinese": "– 没关系的……",
+      "liaisons": [
+        {
+          "phrase": "Ist",
+          "spoken": "is [ɪs]",
+          "type": "elision",
+          "note": "句首 ist 在快语速中常弱读省去 -t，轻快起句。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "nicht 尾音 -t 在辅音前常弱读脱落，读作 nich。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +319,15 @@
       "startTime": 67.48,
       "endTime": 68.48,
       "german": "– Ah, wir meinen nicht dich.",
-      "chinese": "– 啊，我们不是指你。"
+      "chinese": "– 啊，我们说的不是你。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "口语中 nicht 词尾 -t 常弱读吞音，听感近 nich。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +335,7 @@
       "startTime": 68.96,
       "endTime": 69.96,
       "german": "– Oh …",
-      "chinese": "-哦..."
+      "chinese": "– 哦……"
     },
     {
       "id": "c22",
@@ -179,7 +343,15 @@
       "startTime": 70.52,
       "endTime": 72.64,
       "german": "– Natürlich meinen wir dich. Inge!",
-      "chinese": "– 当然我们指的是你。英格！"
+      "chinese": "– 当然说的是你啦。英格！",
+      "liaisons": [
+        {
+          "phrase": "meinen",
+          "spoken": "mei-n̩ [ˈmaɪ̯nən]",
+          "type": "assimilation",
+          "note": "词尾 -en 在鼻音 n 后弱化融合，轻读顺滑收尾。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +359,27 @@
       "startTime": 72.68,
       "endTime": 74.08,
       "german": "Kannst du ein Foto von uns dreien machen?",
-      "chinese": "可以给我们三人拍一张照片吗？"
+      "chinese": "你能帮我们仨拍张照片吗？",
+      "liaisons": [
+        {
+          "phrase": "Kannst du ein",
+          "spoken": "kanns-te‿ein [ˈkanstə‿aɪ̯n]",
+          "type": "contraction",
+          "note": "kannst du 口语缩略弱化为 kanns-te，并与后面的 ein 顺滑连读。"
+        },
+        {
+          "phrase": "von uns",
+          "spoken": "fo-nuns [fɔn‿ʊns]",
+          "type": "linking",
+          "note": "von 尾鼻音 [n] 与 uns 首元音跨词连读，听感近似 fo-nuns。"
+        },
+        {
+          "phrase": "machen",
+          "spoken": "ma-chn̩ [ˈmaxn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 [n̩]，注意不要把尾音读重。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +387,7 @@
       "startTime": 74.12,
       "endTime": 74.72,
       "german": "– Klar!",
-      "chinese": "- 当然！"
+      "chinese": "– 当然可以！"
     },
     {
       "id": "c25",
@@ -203,7 +395,15 @@
       "startTime": 77.4,
       "endTime": 78.92,
       "german": "– Komm in die Mitte!",
-      "chinese": "– 到中间来！"
+      "chinese": "– 到中间来！",
+      "liaisons": [
+        {
+          "phrase": "Komm in",
+          "spoken": "kom-min [kɔm‿ɪn]",
+          "type": "linking",
+          "note": "komm 尾双唇鼻音 [m] 与 in 首元音跨词连读，合成 kom-min。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +411,7 @@
       "startTime": 79.44,
       "endTime": 81.48,
       "german": "– Ja, ja, ja, ja, ja.",
-      "chinese": "– 是的，是的，是的，是的，是的。"
+      "chinese": "– 好好好，来啦来啦。"
     }
   ]
 }

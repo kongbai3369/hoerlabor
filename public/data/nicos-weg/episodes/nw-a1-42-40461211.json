@@ -11,7 +11,7 @@
       "startTime": 10.84,
       "endTime": 13.36,
       "german": "– Oh, Emma, Vorsicht!",
-      "chinese": "– 哦，艾玛，小心点！"
+      "chinese": "– 哎呀，艾玛，小心！"
     },
     {
       "id": "c2",
@@ -19,7 +19,7 @@
       "startTime": 13.56,
       "endTime": 14.64,
       "german": "– Hallo, Papa!",
-      "chinese": "- 嗨爸爸！"
+      "chinese": "– 嗨，爸爸！"
     },
     {
       "id": "c3",
@@ -27,7 +27,7 @@
       "startTime": 14.68,
       "endTime": 16.44,
       "german": "– Hallo, Lisa!",
-      "chinese": "– 你好，丽莎！"
+      "chinese": "– 嗨，丽莎！"
     },
     {
       "id": "c4",
@@ -35,7 +35,7 @@
       "startTime": 17.36,
       "endTime": 19.16,
       "german": "War die Woche schön bei Tante Lisa?",
-      "chinese": "这一周在丽莎阿姨家过得愉快吗？"
+      "chinese": "这周在丽莎阿姨家过得开心吗？"
     },
     {
       "id": "c5",
@@ -43,7 +43,21 @@
       "startTime": 19.2,
       "endTime": 20.72,
       "german": "– Ja! Das machen wir jetzt öfter.",
-      "chinese": "- 是的！我们现在更经常这样做。"
+      "chinese": "– 开心！我们以后要经常这样。",
+      "liaisons": [
+        {
+          "phrase": "machen wir",
+          "spoken": "ma-chn̩ wir [ˈmaxn̩ viːɐ̯]",
+          "type": "assimilation",
+          "note": "machen 词尾 -en 弱化为成音节鼻音 [n̩]，与 wir 紧凑相连。"
+        },
+        {
+          "phrase": "jetzt öfter",
+          "spoken": "jetz-töf-ter [jɛt͡st‿ˈœftɐ]",
+          "type": "linking",
+          "note": "喉塞音弱化时，jetzt 尾音 t 与 öfter 首元音自然连读。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +65,7 @@
       "startTime": 20.76,
       "endTime": 22.4,
       "german": "– Ja klar!",
-      "chinese": "- 是的当然！"
+      "chinese": "– 那当然啦！"
     },
     {
       "id": "c7",
@@ -59,7 +73,15 @@
       "startTime": 23.24,
       "endTime": 25.2,
       "german": "– Herr González. Wie geht es Ihnen?",
-      "chinese": "– 冈萨雷斯先生。你好吗？"
+      "chinese": "– 冈萨雷斯先生，您好吗？",
+      "liaisons": [
+        {
+          "phrase": "geht es Ihnen",
+          "spoken": "geh-te-sIh-nen [ɡeːt‿əs‿ˈiːnən]",
+          "type": "linking",
+          "note": "geht 尾音与弱读的 es 相连，再顺滑带出 Ihnen 的元音。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +89,7 @@
       "startTime": 25.24,
       "endTime": 26.96,
       "german": "– Es geht mir gut, danke!",
-      "chinese": "- 我很好，谢谢！"
+      "chinese": "– 我很好，谢谢！"
     },
     {
       "id": "c9",
@@ -75,7 +97,15 @@
       "startTime": 27.0,
       "endTime": 29.2,
       "german": "– Hallo, haben Sie Nicos Tasche gefunden?",
-      "chinese": "– 你好，你找到尼科的包了吗？"
+      "chinese": "– 您好，您找到尼科的包了吗？",
+      "liaisons": [
+        {
+          "phrase": "haben Sie",
+          "spoken": "ha-bm̩ Sie [ˈhaːbm̩ ziː]",
+          "type": "assimilation",
+          "note": "haben 词尾 -en 在 b 后同化为双唇鼻音 [m̩]，与 Sie 顺接。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +113,21 @@
       "startTime": 29.24,
       "endTime": 32.2,
       "german": "– Leider nicht. Aber ich hab den Fahrradladen gefunden.",
-      "chinese": "- 不幸的是没有。但我找到了自行车店。"
+      "chinese": "– 很遗憾，没有。不过我找到那家自行车店了。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "日常口语中 nicht 词尾 -t 常弱读脱落，听感接近 nich。"
+        },
+        {
+          "phrase": "ich hab",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "habe 省去词尾 -e 缩略为 hab，使语流节奏更紧凑。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +135,7 @@
       "startTime": 32.24,
       "endTime": 33.0,
       "german": "– Was?",
-      "chinese": "- 什么？"
+      "chinese": "– 什么？"
     },
     {
       "id": "c12",
@@ -99,7 +143,21 @@
       "startTime": 33.04,
       "endTime": 36.8,
       "german": "– Ja. Es gibt zumindest eine Yara González, die einen Fahrradladen hat.",
-      "chinese": "- 是的。至少有一位雅拉·冈萨雷斯 (Yara González) 拥有一家自行车店。"
+      "chinese": "– 对，确实有一位叫雅拉·冈萨雷斯（Yara González）的人开了一家自行车店。",
+      "liaisons": [
+        {
+          "phrase": "zumindest eine",
+          "spoken": "zu-min-des-tei-ne [t͡suˈmɪndəst‿aɪ̯nə]",
+          "type": "linking",
+          "note": "前词尾音 -t 与后词首元音 ei 跨词连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "einen",
+          "spoken": "ein’n [aɪ̯n̩]",
+          "type": "elision",
+          "note": "einen 在口语中常将词尾 -en 压缩融合成鼻音化的 ein’n。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +165,15 @@
       "startTime": 36.92,
       "endTime": 38.72,
       "german": "– Ja, das ist sie!",
-      "chinese": "– 是的，就是她！"
+      "chinese": "– 对，就是她！",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sis [das‿ɪs(t)]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 连读，且 ist 尾音 -t 在 sie 前常弱化。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +181,15 @@
       "startTime": 38.76,
       "endTime": 42.28,
       "german": "– Der Fahrradladen ist in der Adalbert-Stifter-Straße 43.",
-      "chinese": "– 自行车店位于 Adalbert-Stifter-Straße 43。"
+      "chinese": "– 这家自行车店在 Adalbert-Stifter-Straße 43 号。",
+      "liaisons": [
+        {
+          "phrase": "ist in",
+          "spoken": "is-tin [ɪst‿ɪn]",
+          "type": "linking",
+          "note": "ist 尾音 t 与 in 首元音跨词连读，减弱元音前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +197,21 @@
       "startTime": 42.36,
       "endTime": 45.2,
       "german": "Das ist im Zentrum in der Nähe vom Arbeitsamt.",
-      "chinese": "这是在就业办公室附近的中心。"
+      "chinese": "就在市中心，劳动局附近。",
+      "liaisons": [
+        {
+          "phrase": "Das ist im",
+          "spoken": "da-sis-tim [das‿ɪst‿ɪm]",
+          "type": "linking",
+          "note": "das 与 ist、im 连续跨词连读，听感常一气呵成连成 da-sis-tim。"
+        },
+        {
+          "phrase": "vom Arbeitsamt",
+          "spoken": "vo-mAr-beits-amt [fɔm‿ˈaʁbaɪ̯t͡sʔamt]",
+          "type": "linking",
+          "note": "vom 尾音 m 顺滑连向 Arbeitsamt 词首元音，减弱停顿。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +219,7 @@
       "startTime": 45.24,
       "endTime": 45.8,
       "german": "– Und?",
-      "chinese": "- 和？"
+      "chinese": "– 然后呢？"
     },
     {
       "id": "c17",
@@ -139,7 +227,7 @@
       "startTime": 45.88,
       "endTime": 47.32,
       "german": "– Ich war da.",
-      "chinese": "- 我在那里。"
+      "chinese": "– 我去过了。"
     },
     {
       "id": "c18",
@@ -147,7 +235,21 @@
       "startTime": 47.36,
       "endTime": 49.4,
       "german": "Das ist der Laden auf dem Foto.",
-      "chinese": "这就是照片中的商店。"
+      "chinese": "就是照片里的那家店。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 跨词连读，形成连续流畅的起句节奏。"
+        },
+        {
+          "phrase": "Laden auf",
+          "spoken": "La-dn̩-auf [ˈlaːdn̩‿aʊf]",
+          "type": "linking",
+          "note": "Laden 词尾弱化为成音节鼻音 [n̩] 后，直接与 auf 连读。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +257,7 @@
       "startTime": 49.64,
       "endTime": 50.52,
       "german": "– Ja!",
-      "chinese": "- 是的！"
+      "chinese": "– 太好了！"
     },
     {
       "id": "c20",
@@ -163,7 +265,15 @@
       "startTime": 51.76,
       "endTime": 53.72,
       "german": "– Und wie kommen wir da hin?",
-      "chinese": "– 我们如何到达那里？"
+      "chinese": "– 那我们怎么去那儿呢？",
+      "liaisons": [
+        {
+          "phrase": "kommen wir",
+          "spoken": "kom-mn̩ wir [ˈkɔmən viːɐ̯]",
+          "type": "assimilation",
+          "note": "kommen 词尾 -en 弱化同化，紧接 wir 读出轻快节奏。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +281,21 @@
       "startTime": 53.76,
       "endTime": 56.4,
       "german": "– Zuerst fahrt ihr mit dem Bus bis zum Grafenplatz.",
-      "chinese": "– 首先您乘坐巴士前往Grafenplatz。"
+      "chinese": "– 你们先坐公交车到格拉芬广场（Grafenplatz）。",
+      "liaisons": [
+        {
+          "phrase": "fahrt ihr",
+          "spoken": "fahr-tihr [ˈfaːɐ̯t‿iːɐ̯]",
+          "type": "linking",
+          "note": "动词尾音 t 与代词 ihr 跨词连读，减弱喉塞音停顿。"
+        },
+        {
+          "phrase": "mit dem",
+          "spoken": "mi-tem / mit-dm̩ [mɪt dəm]",
+          "type": "assimilation",
+          "note": "介词短语连读时 dem 轻读弱化，两词节奏紧凑合并。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +303,15 @@
       "startTime": 56.44,
       "endTime": 58.56,
       "german": "– Mit dem Bus zum Grafenplatz.",
-      "chinese": "– 乘巴士前往格拉芬广场 (Grafenplatz)。"
+      "chinese": "– 坐公交车到格拉芬广场。",
+      "liaisons": [
+        {
+          "phrase": "Mit dem",
+          "spoken": "mi-tem / mit-dm̩ [mɪt dəm]",
+          "type": "assimilation",
+          "note": "dem 在 mit 后常轻读弱化，复述路名时一气带过。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +319,15 @@
       "startTime": 58.6,
       "endTime": 59.96,
       "german": "Okay, den kenne ich. Und weiter?",
-      "chinese": "好吧，我认识他。更进一步呢？"
+      "chinese": "好，那儿我知道。然后呢？",
+      "liaisons": [
+        {
+          "phrase": "kenne ich",
+          "spoken": "kenn-ich [ˈkɛn‿ɪç]",
+          "type": "elision",
+          "note": "口语中 kenne 词尾 -e 常弱读脱落，直接与 ich 连读。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +335,21 @@
       "startTime": 60.0,
       "endTime": 63.04,
       "german": "– Dann geht ihr über den Grafenplatz und kommt in die Krugstraße.",
-      "chinese": "– 然后穿过格拉芬广场 (Grafenplatz) 来到克鲁格大街 (Krugstrasse)。"
+      "chinese": "– 然后你们穿过格拉芬广场，就会走到 Krugstraße。",
+      "liaisons": [
+        {
+          "phrase": "geht ihr",
+          "spoken": "geh-tihr [ˈɡeːt‿iːɐ̯]",
+          "type": "linking",
+          "note": "geht 尾音 t 与 ihr 跨词连读，喉塞音明显弱化。"
+        },
+        {
+          "phrase": "kommt in",
+          "spoken": "komm-tin [ˈkɔmt‿ɪn]",
+          "type": "linking",
+          "note": "kommt 尾音 t 与 in 首元音连贯滑读，听感接近 komm-tin。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +357,7 @@
       "startTime": 63.48,
       "endTime": 64.72,
       "german": "– In die Krugstraße?",
-      "chinese": "– 去克鲁格大街？"
+      "chinese": "– 走到 Krugstraße？"
     },
     {
       "id": "c26",
@@ -211,7 +365,7 @@
       "startTime": 64.76,
       "endTime": 65.72,
       "german": "– Ja, genau.",
-      "chinese": "- 是的，完全正确。"
+      "chinese": "– 对，没错。"
     },
     {
       "id": "c27",
@@ -219,7 +373,15 @@
       "startTime": 65.88,
       "endTime": 70.16,
       "german": "Geht die Krugstraße entlang, überquert die große Kreuzung,",
-      "chinese": "沿着Krugstrasse步行，穿过大十字路口，"
+      "chinese": "你们沿着 Krugstraße 往前走，穿过大十字路口，",
+      "liaisons": [
+        {
+          "phrase": "Krugstraße entlang",
+          "spoken": "Krug-stra-ßent-lang [ˈkʁuːkʃtʁaːsə‿ɛntˈlaŋ]",
+          "type": "linking",
+          "note": "词尾弱读元音 -e 与后续元音 e 滑音连读，减弱停顿。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +389,21 @@
       "startTime": 70.52,
       "endTime": 74.92,
       "german": "dann geht ihr am Theater vorbei und an der nächsten Ampel rechts.",
-      "chinese": "然后你经过剧院并在下一个红绿灯处右转。"
+      "chinese": "接着经过剧院，然后在下一个红绿灯路口右转。",
+      "liaisons": [
+        {
+          "phrase": "geht ihr",
+          "spoken": "geh-tihr [ˈɡeːt‿iːɐ̯]",
+          "type": "linking",
+          "note": "geht 尾音 t 与 ihr 跨词连读，过渡顺滑。"
+        },
+        {
+          "phrase": "und an",
+          "spoken": "u-nan [ʊn‿an]",
+          "type": "elision",
+          "note": "und 词尾 -d 在口语中常弱读脱落，直接与 an 连读成 un-an。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +411,15 @@
       "startTime": 74.96,
       "endTime": 76.28,
       "german": "Weißt du, wo?",
-      "chinese": "你知道在哪里吗？"
+      "chinese": "你知道在哪儿吗？",
+      "liaisons": [
+        {
+          "phrase": "Weißt du",
+          "spoken": "weiß-te / weiß-tu [ˈvaɪ̯stə]",
+          "type": "contraction",
+          "note": "动词尾 -t 与 du 常在快语速中融合缩略，听感接近 weißte。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +427,21 @@
       "startTime": 76.36,
       "endTime": 77.6,
       "german": "– Ja, ja. Das ist nicht weit.",
-      "chinese": "– 是的，是的。那并不远。"
+      "chinese": "– 知道，知道，那儿不远。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sis [das‿ɪs(t)]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 连读，且 ist 尾音 -t 在 nicht 前常轻化。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "日常口语中 nicht 词尾 -t 常弱读脱落，读感轻巧。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +449,21 @@
       "startTime": 77.64,
       "endTime": 81.44,
       "german": "Am Theater vorbei und dann die zweite Ampel rechts …",
-      "chinese": "经过剧院，然后右边第二个红绿灯......"
+      "chinese": "经过剧院，然后在第二个红绿灯路口右转……",
+      "liaisons": [
+        {
+          "phrase": "und dann",
+          "spoken": "un dann [ʊn dan]",
+          "type": "assimilation",
+          "note": "und 尾音 d 与 dann 词首 d 同化合并，读成顺滑的 un dann。"
+        },
+        {
+          "phrase": "zweite Ampel",
+          "spoken": "zwei-te-Ampel [ˈt͡svaɪ̯tə‿ˈampəl]",
+          "type": "linking",
+          "note": "zweite 尾音 -e 轻滑入 Ampel 首元音，减弱喉塞音。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +471,15 @@
       "startTime": 81.48,
       "endTime": 82.88,
       "german": "– [Nein], noch mal …",
-      "chinese": "– [不]，再一次……"
+      "chinese": "– 不是，我再说一遍……",
+      "liaisons": [
+        {
+          "phrase": "noch mal",
+          "spoken": "noch-mal [nɔx maːl]",
+          "type": "assimilation",
+          "note": "口语常把 noch mal 紧连成一气，词间过渡顺滑。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +487,15 @@
       "startTime": 82.92,
       "endTime": 85.4,
       "german": "– Nein, Papa, schon okay. Ich schau im Handy nach.",
-      "chinese": "– 不，爸爸，没关系。我会检查一下我的手机。"
+      "chinese": "– 不用啦，爸爸，没关系，我在手机上查一下。",
+      "liaisons": [
+        {
+          "phrase": "schau im",
+          "spoken": "schau-im [ˈʃaʊ̯‿ɪm]",
+          "type": "linking",
+          "note": "schaue 先省去词尾 -e，再与后续 im 元音顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c34",
@@ -275,7 +503,15 @@
       "startTime": 87.4,
       "endTime": 89.88,
       "german": "Also, gehen Sie bis zum Grafenplatz.",
-      "chinese": "那么，去格拉芬广场吧。"
+      "chinese": "好的，请您一直走到格拉芬广场。",
+      "liaisons": [
+        {
+          "phrase": "gehen Sie",
+          "spoken": "gehn̩ Sie [ˈɡeːn ziː]",
+          "type": "assimilation",
+          "note": "gehen 常弱化压缩为近单音节 gehn，顺滑衔接 Sie。"
+        }
+      ]
     },
     {
       "id": "c35",
@@ -283,7 +519,15 @@
       "startTime": 89.92,
       "endTime": 92.0,
       "german": "Biegen Sie dann links in die Krugstraße.",
-      "chinese": "然后左转进入克鲁格大街。"
+      "chinese": "然后请您左转进入 Krugstraße。",
+      "liaisons": [
+        {
+          "phrase": "links in",
+          "spoken": "link-sin [lɪŋks‿ɪn]",
+          "type": "linking",
+          "note": "links 尾音 s 与 in 首元音跨词连读，减弱喉塞音。"
+        }
+      ]
     },
     {
       "id": "c36",
@@ -291,7 +535,15 @@
       "startTime": 92.04,
       "endTime": 93.96,
       "german": "Überqueren Sie die Schlossstraße",
-      "chinese": "十字王宫大街"
+      "chinese": "请您穿过 Schlossstraße，",
+      "liaisons": [
+        {
+          "phrase": "Überqueren Sie",
+          "spoken": "ü-ber-que-rn̩ Sie [yːbɐˈkveːʁn̩ ziː]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 [n̩]，与 Sie 紧凑衔接。"
+        }
+      ]
     },
     {
       "id": "c37",
@@ -299,7 +551,21 @@
       "startTime": 94.0,
       "endTime": 97.88,
       "german": "und biegen Sie an der nächsten Kreuzung rechts in die Adalbert-Stifter-Straße.",
-      "chinese": "在下一个路口右转进入 Adalbert-Stifter-Straße。"
+      "chinese": "然后在下一个十字路口右转进入 Adalbert-Stifter-Straße。",
+      "liaisons": [
+        {
+          "phrase": "biegen Sie",
+          "spoken": "bie-gn̩ Sie [ˈbiːɡn̩ ziː]",
+          "type": "assimilation",
+          "note": "biegen 词尾 -en 弱化为成音节鼻音，顺滑连向 Sie。"
+        },
+        {
+          "phrase": "rechts in",
+          "spoken": "recht-sin [ˈʁɛçt͡s‿ɪn]",
+          "type": "linking",
+          "note": "rechts 尾音 s 与 in 首元音跨词连读，听感接近 recht-sin。"
+        }
+      ]
     },
     {
       "id": "c38",
@@ -307,7 +573,7 @@
       "startTime": 97.92,
       "endTime": 98.64,
       "german": "– Okay!",
-      "chinese": "- 好的！"
+      "chinese": "– 好的！"
     },
     {
       "id": "c39",
@@ -315,7 +581,15 @@
       "startTime": 99.36,
       "endTime": 101.08,
       "german": "– Alles klar! Los geht’s!",
-      "chinese": "- 明白了！我们走吧！"
+      "chinese": "– 明白了！我们出发吧！",
+      "liaisons": [
+        {
+          "phrase": "geht’s",
+          "spoken": "geht’s [ɡeːt͡s]",
+          "type": "contraction",
+          "note": "geht es 缩略为单音节 geht’s，口语发音干脆利落。"
+        }
+      ]
     }
   ]
 }

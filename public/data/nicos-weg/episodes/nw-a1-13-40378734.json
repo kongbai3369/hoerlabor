@@ -11,7 +11,7 @@
       "startTime": 7.36,
       "endTime": 8.4,
       "german": "– Hi.",
-      "chinese": "-你好。"
+      "chinese": "– 嗨。"
     },
     {
       "id": "c2",
@@ -19,7 +19,7 @@
       "startTime": 8.44,
       "endTime": 9.2,
       "german": "– Hi.",
-      "chinese": "-你好。"
+      "chinese": "– 嗨。"
     },
     {
       "id": "c3",
@@ -27,7 +27,15 @@
       "startTime": 9.24,
       "endTime": 12.16,
       "german": "– Hi, Lisa! Wer ist denn das?",
-      "chinese": "– 嗨，丽莎！那是谁？"
+      "chinese": "– 嗨，丽莎！这位是谁呀？",
+      "liaisons": [
+        {
+          "phrase": "Wer ist",
+          "spoken": "we-rist / we-ris [veːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "前词尾小舌音弱化与后词首元音连读，语速快时词尾 t 常脱落。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +43,15 @@
       "startTime": 12.2,
       "endTime": 13.56,
       "german": "– Das ist Nico.",
-      "chinese": "– 这是尼科。"
+      "chinese": "– 这是尼科。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "词尾 s 与后词首元音连读，不要在 ist 前刻意停顿加喉塞音。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -51,7 +67,15 @@
       "startTime": 15.72,
       "endTime": 20.08,
       "german": "– Hallo, Nico. Ich bin Sebastian. Was machst du hier?",
-      "chinese": "– 你好，尼科。我是塞巴斯蒂安。你在这里做什么？"
+      "chinese": "– 你好，尼科。我是塞巴斯蒂安。你来这儿做什么？",
+      "liaisons": [
+        {
+          "phrase": "machst du",
+          "spoken": "machs-tu / machs-te [ˈmaxstə]",
+          "type": "contraction",
+          "note": "词尾 t 与人称代词 du 融合，听感接近单清音后接弱化元音。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +83,15 @@
       "startTime": 20.96,
       "endTime": 22.24,
       "german": "– Ich habe ein Problem:",
-      "chinese": "- 我有一个问题："
+      "chinese": "– 我遇到点麻烦：",
+      "liaisons": [
+        {
+          "phrase": "habe ein",
+          "spoken": "ha-b‿ein [haːb‿aɪ̯n]",
+          "type": "elision",
+          "note": "口语中第一人称词尾 e 常脱落，直接与后面的 ein 连读。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +99,21 @@
       "startTime": 23.08,
       "endTime": 27.96,
       "german": "Meine Tasche ist weg und mein Handy und mein Pass sind auch weg.",
-      "chinese": "我的包不见了，手机和护照也不见了。"
+      "chinese": "我的包丢了，手机和护照也都不见了。",
+      "liaisons": [
+        {
+          "phrase": "und mein",
+          "spoken": "un mein [ʊn maɪ̯n]",
+          "type": "elision",
+          "note": "und 在辅音前词尾 d 常弱化脱落，听感变成轻快的 un。"
+        },
+        {
+          "phrase": "sind auch",
+          "spoken": "sin-dauch [zɪnt‿aʊ̯x]",
+          "type": "linking",
+          "note": "词尾清化后的 t 与后词首元音顺滑连读，避免生硬断开。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +121,15 @@
       "startTime": 28.0,
       "endTime": 30.28,
       "german": "Und Yaras Adresse ist auch weg.",
-      "chinese": "雅拉的地址也不见了。"
+      "chinese": "而且雅拉的地址也丢了。",
+      "liaisons": [
+        {
+          "phrase": "ist auch",
+          "spoken": "is-tauch [ɪst‿aʊ̯x]",
+          "type": "linking",
+          "note": "ist 词尾 t 与元音开头的 auch 连读，形成顺滑的过渡音节。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +137,27 @@
       "startTime": 30.72,
       "endTime": 35.8,
       "german": "– Okay, das ist nicht so gut. Und woher kommst du?",
-      "chinese": "– 好吧，那不太好。你来自哪里？"
+      "chinese": "– 好吧，那可不太妙。那你从哪儿来的？",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 与 ist 跨词连读，语流中中间不加喉塞音停顿。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "日常口语中 nicht 词尾的 t 极易脱落，听起来像 nich。"
+        },
+        {
+          "phrase": "kommst du",
+          "spoken": "komms-tu / komms-te [ˈkɔmstə]",
+          "type": "contraction",
+          "note": "词尾 t 与 du 融合缩略，du 的元音常弱化为央元音 e。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +165,21 @@
       "startTime": 36.96,
       "endTime": 39.76,
       "german": "– Ich komme aus Spanien. Ich wohne in Sevilla.",
-      "chinese": "- 我来自西班牙。我住在塞维利亚。"
+      "chinese": "– 我来自西班牙，住在塞维利亚。",
+      "liaisons": [
+        {
+          "phrase": "komme aus",
+          "spoken": "komm aus [kɔm‿aʊ̯s]",
+          "type": "elision",
+          "note": "第一人称词尾 e 在快语速中脱落，m 直接向 aus 滑入连读。"
+        },
+        {
+          "phrase": "wohne in",
+          "spoken": "wohn in [voːn‿ɪn]",
+          "type": "elision",
+          "note": "wohne 词尾 e 弱化脱落，鼻音 n 直接与介词 in 相连。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +187,15 @@
       "startTime": 40.64,
       "endTime": 44.32,
       "german": "– Schön. Und wer ist Yara?",
-      "chinese": "- 好的。雅拉是谁？"
+      "chinese": "– 挺好的。那雅拉是谁？",
+      "liaisons": [
+        {
+          "phrase": "wer ist",
+          "spoken": "we-rist [veːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "wer 词尾弱化后与 ist 首元音连读，疑问句语调上扬时更流畅。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +203,7 @@
       "startTime": 44.56,
       "endTime": 47.44,
       "german": "– Yara ist Nicos Tante. Er hat gesagt, sie hat hier",
-      "chinese": "– 雅拉是尼科的阿姨。他说她这里有"
+      "chinese": "– 雅拉是尼科的阿姨。他说她在这里"
     },
     {
       "id": "c14",
@@ -115,7 +211,21 @@
       "startTime": 47.48,
       "endTime": 49.88,
       "german": "einen Fahrradladen. Aber er hat die Adresse nicht.",
-      "chinese": "一家自行车店。但他没有地址。"
+      "chinese": "有一家自行车店，但他手里没有地址。",
+      "liaisons": [
+        {
+          "phrase": "einen",
+          "spoken": "ei-nn̩ / ’nen [nən]",
+          "type": "elision",
+          "note": "不定冠词词尾 en 常弱化为成音节鼻音，甚至缩略成 ’nen。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末否定词 nicht 常弱读吞掉词尾 t，收音落在 ch 上。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +233,21 @@
       "startTime": 50.6,
       "endTime": 54.24,
       "german": "– Auch nicht so gut. Und wie alt bist du?",
-      "chinese": "– 也不太好。你几岁了？"
+      "chinese": "– 这也不太妙啊。那你多大了？",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在辅音 s 前常被吞音，听感接近 nich so。"
+        },
+        {
+          "phrase": "bist du",
+          "spoken": "bis-tu / bis-te [ˈbɪstə]",
+          "type": "contraction",
+          "note": "bist 与 du 在口语问句中紧密融合，du 弱化为轻读音节。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +255,15 @@
       "startTime": 54.32,
       "endTime": 58.64,
       "german": "– Ich bin 22 Jahre alt. Und du? Kommst du aus Deutschland?",
-      "chinese": "– 我今年 22 岁。你呢？你来自德国吗？"
+      "chinese": "– 我 22 岁。你呢？你是德国人吗？",
+      "liaisons": [
+        {
+          "phrase": "Kommst du",
+          "spoken": "komms-tu / komms-te [ˈkɔmstə]",
+          "type": "contraction",
+          "note": "动词词尾 t 与主语 du 融合成连贯音节，语速快时尾音弱化。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +271,15 @@
       "startTime": 59.04,
       "endTime": 63.28,
       "german": "– Ich bin 25 Jahre. Und ja, ich komme aus Deutschland.",
-      "chinese": "– 我今年 25 岁。是的，我来自德国。"
+      "chinese": "– 我 25 岁。是的，我来自德国。",
+      "liaisons": [
+        {
+          "phrase": "komme aus",
+          "spoken": "komm aus [kɔm‿aʊ̯s]",
+          "type": "elision",
+          "note": "动词词尾 e 脱落，双唇鼻音 m 直接连向后词首元音 aus。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +287,21 @@
       "startTime": 64.4,
       "endTime": 66.72,
       "german": "– Und ich heiße Nina. Ich komme auch aus Deutschland",
-      "chinese": "– 我的名字是尼娜。我也来自德国"
+      "chinese": "– 我叫尼娜。我也来自德国，",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 词尾清化辅音与 ich 首元音连读，听感接近一个词。"
+        },
+        {
+          "phrase": "komme auch",
+          "spoken": "komm auch [kɔm‿aʊ̯x]",
+          "type": "elision",
+          "note": "komme 词尾 e 常在口语中省去，直接与后面的 auch 连读。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +309,15 @@
       "startTime": 66.76,
       "endTime": 68.76,
       "german": "und bin 23 Jahre alt. Hi!",
-      "chinese": "我今年 23 岁。你好！"
+      "chinese": "今年 23 岁。嗨！",
+      "liaisons": [
+        {
+          "phrase": "und bin",
+          "spoken": "un bin [ʊn bɪn]",
+          "type": "elision",
+          "note": "und 在双唇音 b 前词尾 d 脱落，直接顺滑过渡到 bin。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +325,7 @@
       "startTime": 70.28,
       "endTime": 72.48,
       "german": "– Kann Nico zwei Tage hier wohnen?",
-      "chinese": "– 尼科可以在这里住两天吗？"
+      "chinese": "– 尼科能在这儿住两天吗？"
     },
     {
       "id": "c21",
@@ -171,7 +333,7 @@
       "startTime": 73.44,
       "endTime": 75.04,
       "german": "– Klar. – Kein Problem!",
-      "chinese": "- 当然。 - 没问题！"
+      "chinese": "– 当然可以。 – 没问题！"
     },
     {
       "id": "c22",
@@ -187,7 +349,7 @@
       "startTime": 76.48,
       "endTime": 78.44,
       "german": "– Danke schön! – Herzlich willkommen!",
-      "chinese": "- 非常感谢！ - 欢迎！"
+      "chinese": "– 非常感谢！ – 热烈欢迎！"
     },
     {
       "id": "c24",
@@ -195,7 +357,21 @@
       "startTime": 79.4,
       "endTime": 81.8,
       "german": "– Und es gibt eine Party?",
-      "chinese": "– 还有一个聚会吗？"
+      "chinese": "– 你们这儿要开派对吗？",
+      "liaisons": [
+        {
+          "phrase": "Und es",
+          "spoken": "un-des [ʊnt‿ɛs]",
+          "type": "linking",
+          "note": "und 词尾清化辅音与代词 es 连读，口语听感顺滑不断裂。"
+        },
+        {
+          "phrase": "gibt eine",
+          "spoken": "gib-teine / gib-t’ne [ɡiːpt‿aɪ̯nə]",
+          "type": "linking",
+          "note": "gibt 词尾 t 与弱读的 eine 相连，口语常缩略听成 gib-t’ne。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +379,15 @@
       "startTime": 81.84,
       "endTime": 85.04,
       "german": "– Ja, aber wir haben ein kleines Problem.",
-      "chinese": "– 是的，但是我们有一个小问题。"
+      "chinese": "– 是的，不过我们碰上了一点小麻烦。",
+      "liaisons": [
+        {
+          "phrase": "haben ein",
+          "spoken": "ha-bm̩ ein / ham ’n [ham‿aɪ̯n]",
+          "type": "assimilation",
+          "note": "haben 鼻音同化缩略为 ham，再与轻读的 ein 连成一句。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +395,15 @@
       "startTime": 85.08,
       "endTime": 86.72,
       "german": "– Die Lampe ist kaputt.",
-      "chinese": "- 灯坏了。"
+      "chinese": "– 灯坏了。",
+      "liaisons": [
+        {
+          "phrase": "ist",
+          "spoken": "is [ɪs]",
+          "type": "elision",
+          "note": "ist 在辅音 k 前词尾 t 常弱读脱落，只保留轻快的 is。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +411,15 @@
       "startTime": 86.76,
       "endTime": 88.0,
       "german": "– Kann ich?",
-      "chinese": "- 我可以吗？"
+      "chinese": "– 我能试试吗？",
+      "liaisons": [
+        {
+          "phrase": "Kann ich",
+          "spoken": "kan-nich [kan‿ɪç]",
+          "type": "linking",
+          "note": "情态动词尾鼻音 n 与 ich 首元音连读，不要刻意加停顿。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +427,21 @@
       "startTime": 88.04,
       "endTime": 93.44,
       "german": "– Klar. Hat am Flughafen alles geklappt? Geht’s Emma gut?",
-      "chinese": "- 当然。机场一切顺利吗？艾玛还好吗？"
+      "chinese": "– 当然。机场那边一切顺利吗？艾玛还好吗？",
+      "liaisons": [
+        {
+          "phrase": "Hat am",
+          "spoken": "ha-tam [hat‿am]",
+          "type": "linking",
+          "note": "助动词尾 t 与介词 am 首元音自然连读，节奏紧凑。"
+        },
+        {
+          "phrase": "Geht’s",
+          "spoken": "geht’s [ɡeːts]",
+          "type": "contraction",
+          "note": "geht 与 es 缩略融合为单音节 geht’s，是高频口语形式。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +449,27 @@
       "startTime": 93.48,
       "endTime": 97.56,
       "german": "– Ja. Emmas Mutter sitzt im Flugzeug und Emma geht es gut, die ist bei Lotte.",
-      "chinese": "- 是的。艾玛的母亲在飞机上，艾玛很好，她和乐天在一起。"
+      "chinese": "– 顺利。艾玛的妈妈已经上飞机了，艾玛也挺好的，她现在和洛特在一起。",
+      "liaisons": [
+        {
+          "phrase": "sitzt im",
+          "spoken": "sitz-tim [zɪtst‿ɪm]",
+          "type": "linking",
+          "note": "词尾 t 与介词 im 首元音连读，注意不要在 im 前重读停顿。"
+        },
+        {
+          "phrase": "geht es",
+          "spoken": "geh-tes [ɡeːt‿əs]",
+          "type": "linking",
+          "note": "geht 与 es 在语流中紧密连读，听感接近单音节的 geht’s。"
+        },
+        {
+          "phrase": "und Emma",
+          "spoken": "un-dEmma [ʊnt‿ˈɛma]",
+          "type": "linking",
+          "note": "und 与专有名词 Emma 连读，前词尾辅音直接带出元音 E。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +477,7 @@
       "startTime": 98.84,
       "endTime": 102.32,
       "german": "– Ey ... Wow, die Lampe funktioniert wieder.",
-      "chinese": "– 嘿...哇，灯又亮了。"
+      "chinese": "– 哎呀……哇，灯又亮了！"
     },
     {
       "id": "c31",
@@ -251,7 +485,15 @@
       "startTime": 102.36,
       "endTime": 106.4,
       "german": "– Super, Nico! Danke! Möchtest du etwas trinken?",
-      "chinese": "– 太棒了，尼科！谢谢！你想喝点什么吗？"
+      "chinese": "– 太棒了，尼科！谢谢！你想喝点什么吗？",
+      "liaisons": [
+        {
+          "phrase": "Möchtest du",
+          "spoken": "möchtes-tu / möchtes-te [ˈmœçtəstə]",
+          "type": "contraction",
+          "note": "词尾 t 与 du 缩略融合，du 常弱化为轻声的 te。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +501,7 @@
       "startTime": 106.44,
       "endTime": 107.44,
       "german": "– Trinken?",
-      "chinese": "- 喝？"
+      "chinese": "– 喝点什么？"
     },
     {
       "id": "c33",
@@ -267,7 +509,7 @@
       "startTime": 107.48,
       "endTime": 109.84,
       "german": "– Ja, trinken, ein Getränk!",
-      "chinese": "– 是的，喝一杯，喝一杯！"
+      "chinese": "– 对，喝东西，来杯饮料！"
     },
     {
       "id": "c34",
@@ -275,7 +517,7 @@
       "startTime": 110.88,
       "endTime": 111.96,
       "german": "– Oder zwei.",
-      "chinese": "– 或两个。"
+      "chinese": "– 或者两杯。"
     },
     {
       "id": "c35",
@@ -283,7 +525,7 @@
       "startTime": 112.96,
       "endTime": 114.4,
       "german": "– Oder drei.",
-      "chinese": "– 或者三个。"
+      "chinese": "– 或者三杯。"
     }
   ]
 }

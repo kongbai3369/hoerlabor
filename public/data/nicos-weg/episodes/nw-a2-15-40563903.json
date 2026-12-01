@@ -11,7 +11,21 @@
       "startTime": 8.4,
       "endTime": 11.64,
       "german": "– Hm, riecht das gut! Darf ich mal probieren?",
-      "chinese": "– 嗯，闻起来很香！我可以尝试一下吗？"
+      "chinese": "– 嗯，好香啊！我能尝一口吗？",
+      "liaisons": [
+        {
+          "phrase": "riecht das",
+          "spoken": "riech-das [ʁiːçt‿das]",
+          "type": "assimilation",
+          "note": "riecht 词尾 -t 在 das 前弱化并顺滑并入 d-，听感紧凑自然。"
+        },
+        {
+          "phrase": "Darf ich",
+          "spoken": "dar-fich [daʁf‿ɪç]",
+          "type": "linking",
+          "note": "Darf 词尾 -f 直接连读后面的 ich，喉塞音弱化，读作一气呵成的 dar-fich。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,7 @@
       "startTime": 11.68,
       "endTime": 13.28,
       "german": "– Ja klar.",
-      "chinese": "- 是的当然。"
+      "chinese": "– 当然可以。"
     },
     {
       "id": "c3",
@@ -27,7 +41,21 @@
       "startTime": 25.6,
       "endTime": 27.0,
       "german": "– Was ist los? Alles in Ordnung?",
-      "chinese": "- 这是怎么回事？一切都好吗？"
+      "chinese": "– 怎么了？你还好吧？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist / wa-sis [vas‿ɪs]",
+          "type": "linking",
+          "note": "was 词尾 -s 与 ist 连读，且 ist 尾音 t 在后面的辅音 l 前常弱读脱落。"
+        },
+        {
+          "phrase": "Alles in Ordnung",
+          "spoken": "alle-si-nOrdnung [ˈaləs‿ɪn‿ˈɔʁdnʊŋ]",
+          "type": "linking",
+          "note": "Alles 尾音 s 连读 in，in 尾音 n 再连读 Ordnung，连续跨词连音非常地道。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +63,7 @@
       "startTime": 27.04,
       "endTime": 28.16,
       "german": "– Ja, warum?",
-      "chinese": "- 是的，为什么？"
+      "chinese": "– 没事啊，干嘛这么问？"
     },
     {
       "id": "c5",
@@ -43,7 +71,27 @@
       "startTime": 28.6,
       "endTime": 31.52,
       "german": "– Warum? Ich seh doch, dass es dir nicht gut geht.",
-      "chinese": "- 为什么？我看得出你心情不太好。"
+      "chinese": "– 干嘛这么问？我一眼就看出你状态不对了。",
+      "liaisons": [
+        {
+          "phrase": "Ich seh",
+          "spoken": "ich seh [ɪç zeː]",
+          "type": "elision",
+          "note": "口语中动词 sehe 常省去词尾 -e 读作 ich seh，紧接着轻带出语气词 doch。"
+        },
+        {
+          "phrase": "dass es",
+          "spoken": "da-sses [das‿əs]",
+          "type": "linking",
+          "note": "dass 词尾 -ss 越过喉塞音直接连读代词 es，听感连续不断。"
+        },
+        {
+          "phrase": "nicht gut",
+          "spoken": "nich gut [nɪç ɡuːt]",
+          "type": "elision",
+          "note": "nicht 在辅音 g 前常吞掉词尾 -t 弱读为 nich，重音落在后面的 gut 上。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +99,21 @@
       "startTime": 31.56,
       "endTime": 36.44,
       "german": "– Ja, ich weiß. Ich habe vorhin ein bisschen überreagiert.",
-      "chinese": "- 是的，我知道。我之前反应有点过激了。"
+      "chinese": "– 是啊，我知道。我刚才有点反应过度了。",
+      "liaisons": [
+        {
+          "phrase": "Ich habe",
+          "spoken": "ich hab(e) [ɪç haːp]",
+          "type": "elision",
+          "note": "自然口语中 ich habe 常常弱读吞掉词尾 -e 听作 ich hab，节奏轻快。"
+        },
+        {
+          "phrase": "bisschen überreagiert",
+          "spoken": "bis-sche-nüberreagiert [ˈbɪsçən‿ˈyːbɐʁeaˌɡiːɐ̯t]",
+          "type": "linking",
+          "note": "bisschen 词尾 -n 直接连读长复合动词前缀 über-，避免词间生硬停顿。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +121,15 @@
       "startTime": 39.32,
       "endTime": 41.12,
       "german": "– Das war nicht meine Frage.",
-      "chinese": "——那不是我的问题。"
+      "chinese": "– 我问的不是这个。",
+      "liaisons": [
+        {
+          "phrase": "nicht meine",
+          "spoken": "nich meine [nɪç ˈmaɪ̯nə]",
+          "type": "elision",
+          "note": "nicht 在辅音 m 前词尾 -t 常弱读脱落，听感接近 nich meine。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +137,7 @@
       "startTime": 44.04,
       "endTime": 45.24,
       "german": "– Lisa …",
-      "chinese": "——丽莎……"
+      "chinese": "– 丽莎……"
     },
     {
       "id": "c9",
@@ -83,7 +153,7 @@
       "startTime": 51.64,
       "endTime": 52.96,
       "german": "– Wow!",
-      "chinese": "-哇！"
+      "chinese": "– 天哪！"
     },
     {
       "id": "c11",
@@ -91,7 +161,21 @@
       "startTime": 53.0,
       "endTime": 58.0,
       "german": "– Ja, wow. Was soll ich denn jetzt machen?",
-      "chinese": "– 是的，哇。我现在该怎么办？"
+      "chinese": "– 是啊，天哪。我现在该怎么办才好？",
+      "liaisons": [
+        {
+          "phrase": "soll ich",
+          "spoken": "sol-lich [zɔl‿ɪç]",
+          "type": "linking",
+          "note": "soll 词尾 -l 直接连读后面的 ich，喉塞音弱化，读作紧凑的 sol-lich。"
+        },
+        {
+          "phrase": "jetzt machen",
+          "spoken": "jetz ma-chn̩ [jɛt͡s ˈmaxn̩]",
+          "type": "elision",
+          "note": "jetzt 在辅音 m 前吞掉尾音 -t，machen 词尾 -en 弱化为鼻音，连贯省力。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +183,21 @@
       "startTime": 58.04,
       "endTime": 64.12,
       "german": "– Ja, Nina, freu dich! Du bekommst ein Kind, das ist toll!",
-      "chinese": "– 是的，尼娜，要快乐！你有孩子了，太好了！"
+      "chinese": "– 哎呀，尼娜，高兴点嘛！你要有宝宝了，这多棒啊！",
+      "liaisons": [
+        {
+          "phrase": "bekommst ein",
+          "spoken": "bekomm-stein [bəˈkɔmst‿aɪ̯n]",
+          "type": "linking",
+          "note": "动词词尾 -st 与后面的不定冠词 ein 直接连读，喉塞音弱化，注意 -t 音自然衔接。"
+        },
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist / da-sis [das‿ɪs]",
+          "type": "linking",
+          "note": "das 尾音 s 连读 ist，口语中 ist 尾音 t 常弱化，听感接近 da-sis。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +205,21 @@
       "startTime": 65.56,
       "endTime": 67.68,
       "german": "Du darfst jetzt nicht die Nerven verlieren.",
-      "chinese": "你现在不能失去勇气。"
+      "chinese": "你现在可不能慌了阵脚。",
+      "liaisons": [
+        {
+          "phrase": "darfst jetzt",
+          "spoken": "darfs-jetzt [daʁfst‿jɛt͡s]",
+          "type": "elision",
+          "note": "darfst 词尾在辅音 j 前常简化 -st 辅音群，听感接近 darfs-jetzt。"
+        },
+        {
+          "phrase": "nicht die",
+          "spoken": "nich die [nɪç diː]",
+          "type": "elision",
+          "note": "nicht 在定冠词 die 前吞掉词尾 -t，弱读为 nich 并顺滑衔接后面的名词短语。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +227,7 @@
       "startTime": 67.72,
       "endTime": 68.92,
       "german": "– Ach ja.",
-      "chinese": "- 哦是的。"
+      "chinese": "– 哦，是啊。"
     },
     {
       "id": "c15",
@@ -123,7 +235,15 @@
       "startTime": 69.12,
       "endTime": 70.56,
       "german": "– Wer ist denn der Vater?",
-      "chinese": "– 父亲是谁？"
+      "chinese": "– 那孩子爸爸是谁呀？",
+      "liaisons": [
+        {
+          "phrase": "ist denn",
+          "spoken": "is-denn [ɪs‿dɛn]",
+          "type": "elision",
+          "note": "ist 在 denn 前常脱落尾音 -t，弱读为 is 并与后面的 denn 紧密衔接。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +251,7 @@
       "startTime": 70.92,
       "endTime": 72.24,
       "german": "– Dario.",
-      "chinese": "——达里奥。"
+      "chinese": "– 达里奥。"
     },
     {
       "id": "c17",
@@ -139,7 +259,21 @@
       "startTime": 72.64,
       "endTime": 74.36,
       "german": "– Aber ihr seid doch erst seit ein paar Wochen zusammen.",
-      "chinese": "– 但你们才在一起几周。"
+      "chinese": "– 可你们俩才在一起几个星期啊。",
+      "liaisons": [
+        {
+          "phrase": "seid doch",
+          "spoken": "sei-doch [zaɪ̯t‿dɔx]",
+          "type": "assimilation",
+          "note": "seid 词尾清化辅音与 doch 词首同部位 d 合并，只保留一次清晰过渡。"
+        },
+        {
+          "phrase": "seit ein",
+          "spoken": "sei-tein [zaɪ̯t‿aɪ̯n]",
+          "type": "linking",
+          "note": "介词 seit 词尾 -t 直接连读后面的 ein，喉塞音弱化，读作 sei-tein。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +281,7 @@
       "startTime": 74.4,
       "endTime": 75.36,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 是啊。"
     },
     {
       "id": "c19",
@@ -155,7 +289,15 @@
       "startTime": 76.44,
       "endTime": 77.84,
       "german": "- Du musst es ihm sagen.",
-      "chinese": "- 你必须告诉他。"
+      "chinese": "– 你必须得告诉他。",
+      "liaisons": [
+        {
+          "phrase": "musst es ihm",
+          "spoken": "muss-te-sihm [mʊst‿əs‿iːm]",
+          "type": "linking",
+          "note": "musst、es 与 ihm 连续跨词连读，t 与 es、s 与 ihm 顺滑衔接，重心在 musst。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +305,21 @@
       "startTime": 77.88,
       "endTime": 80.24,
       "german": "– Ich weiß doch noch nicht mal, ob ich das Kind überhaupt …",
-      "chinese": "– 我什至不知道我是否可以拥有这个孩子......"
+      "chinese": "– 可我连到底要不要留着这个孩子都还没……",
+      "liaisons": [
+        {
+          "phrase": "nicht mal",
+          "spoken": "nich mal [nɪç maːl]",
+          "type": "elision",
+          "note": "nicht 在 mal 前常弱读脱落尾音 -t，整体轻快带过。"
+        },
+        {
+          "phrase": "ob ich",
+          "spoken": "o-bich [ɔp‿ɪç]",
+          "type": "linking",
+          "note": "连词 ob 词尾辅音直接连读后面的 ich，喉塞音弱化，听感近似 o-bich。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +327,21 @@
       "startTime": 82.04,
       "endTime": 84.24,
       "german": "Wie soll ich das denn schaffen?",
-      "chinese": "我该怎么做呢？"
+      "chinese": "我到底该怎么应付得过来啊？",
+      "liaisons": [
+        {
+          "phrase": "soll ich",
+          "spoken": "sol-lich [zɔl‿ɪç]",
+          "type": "linking",
+          "note": "soll 词尾 -l 直接连读代词 ich，喉塞音弱化，节奏紧凑。"
+        },
+        {
+          "phrase": "schaffen",
+          "spoken": "schaf-fn̩ [ˈʃafn̩]",
+          "type": "assimilation",
+          "note": "schaffen 词尾 -en 吞掉弱读 e 变为成音节鼻音 [n̩]，避免把尾音拖长。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +349,21 @@
       "startTime": 84.52,
       "endTime": 87.64,
       "german": "Ich kann doch jetzt kein Kind erziehen, Mann. Ich bin doch in der Ausbildung.",
-      "chinese": "我现在无法抚养孩子，伙计。我正在训练中。"
+      "chinese": "拜托，我现在哪养得了孩子啊。我还在做职业培训呢。",
+      "liaisons": [
+        {
+          "phrase": "jetzt kein",
+          "spoken": "jetz kein [jɛt͡s kaɪ̯n]",
+          "type": "elision",
+          "note": "jetzt 在辅音 k 前词尾 -t 常弱化脱落，简读为 jetz kein 以保证语速流畅。"
+        },
+        {
+          "phrase": "Kind erziehen",
+          "spoken": "Kin-derziehen [kɪnt‿ɛɐ̯ˈt͡siːən]",
+          "type": "linking",
+          "note": "Kind 词尾辅音越过弱化的喉塞音直接连读 erziehen，听感自然连贯。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +371,15 @@
       "startTime": 87.8,
       "endTime": 91.8,
       "german": "– Komm, Nina. Es gibt Kindergärten, Tagesmütter.",
-      "chinese": "– 来吧，尼娜。有幼儿园和保姆。"
+      "chinese": "– 别这样，尼娜。不是还有幼儿园和日托保姆嘛。",
+      "liaisons": [
+        {
+          "phrase": "Kindergärten",
+          "spoken": "Kin-der-gär-tn̩ [ˈkɪndɐˌɡɛʁtn̩]",
+          "type": "assimilation",
+          "note": "复数词尾 -en 在 t 后弱化为成音节鼻音 [n̩]，听感接近 Kin-der-gär-tn̩。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +387,21 @@
       "startTime": 91.96,
       "endTime": 94.08,
       "german": "Andere Mütter schaffen das doch auch.",
-      "chinese": "其他妈妈也可以这样做。"
+      "chinese": "别的妈妈不也都挺过来了吗。",
+      "liaisons": [
+        {
+          "phrase": "schaffen",
+          "spoken": "schaf-fn̩ [ˈʃafn̩]",
+          "type": "assimilation",
+          "note": "schaffen 词尾 -en 弱化为成音节鼻音 [n̩]，轻读收尾。"
+        },
+        {
+          "phrase": "doch auch",
+          "spoken": "do-chauch [dɔx‿aʊ̯x]",
+          "type": "linking",
+          "note": "doch 词尾软腭擦音 -ch 直接连读元音开头的 auch，喉塞音弱化，读作 do-chauch。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +409,21 @@
       "startTime": 94.32,
       "endTime": 97.28,
       "german": "Du darfst dir nicht so viele Sorgen machen.",
-      "chinese": "你不应该太担心。"
+      "chinese": "你别胡思乱想、给自己太大压力了。",
+      "liaisons": [
+        {
+          "phrase": "nicht so",
+          "spoken": "nich so [nɪç zoː]",
+          "type": "elision",
+          "note": "nicht 在清擦音 s 前常吞掉词尾 -t，弱读为 nich 并紧贴轻读的 so。"
+        },
+        {
+          "phrase": "Sorgen machen",
+          "spoken": "Sor-gn̩ ma-chn̩ [ˈzɔʁɡn̩ ˈmaxn̩]",
+          "type": "assimilation",
+          "note": "Sorgen 与 machen 词尾 -en 均弱化为成音节鼻音 [n̩]，整体语流松弛自然。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +431,15 @@
       "startTime": 98.28,
       "endTime": 102.08,
       "german": "Ich weiß nämlich, dass du eine ganz, ganz tolle Mutti wirst.",
-      "chinese": "我知道你会成为一个非常非常伟大的妈妈。"
+      "chinese": "因为我知道，你一定会成为一个特别特别棒的妈妈。",
+      "liaisons": [
+        {
+          "phrase": "dass du",
+          "spoken": "dass-tu [das‿duː]",
+          "type": "assimilation",
+          "note": "dass 词尾清擦音与后面的 du 紧密连缀，常导致 d 轻微清化，听感类似 das-tu。"
+        }
+      ]
     }
   ]
 }

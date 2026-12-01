@@ -11,7 +11,21 @@
       "startTime": 7.0,
       "endTime": 9.28,
       "german": "– Wo ist Dr. Grube gerade?",
-      "chinese": "– 皮特博士现在在哪里？"
+      "chinese": "– 格鲁布医生现在在哪儿？",
+      "liaisons": [
+        {
+          "phrase": "Wo ist",
+          "spoken": "wo‿ist [voː‿ɪst]",
+          "type": "linking",
+          "note": "wo 与 ist 之间喉塞音弱化，滑音过渡且 ist 轻读。"
+        },
+        {
+          "phrase": "gerade",
+          "spoken": "gra-de [ˈɡʁaːdə]",
+          "type": "elision",
+          "note": "gerade 口语中第一音节非重读 e 极常脱落，读成两音节 grade。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,21 @@
       "startTime": 10.04,
       "endTime": 12.2,
       "german": "Ah, er ist noch beim Patienten.",
-      "chinese": "啊，他还在病人身边。"
+      "chinese": "啊，他还在给病人看病呢。",
+      "liaisons": [
+        {
+          "phrase": "er ist",
+          "spoken": "e-rist [eːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "er 尾音弱化成央元音后轻滑向 ist，ist 常弱读。"
+        },
+        {
+          "phrase": "beim",
+          "spoken": "beim [baɪ̯m]",
+          "type": "contraction",
+          "note": "介词 bei 与定冠词 dem 缩略成 beim，轻快带出后词。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +55,15 @@
       "startTime": 12.4,
       "endTime": 13.36,
       "german": "– Guten Tag.",
-      "chinese": "– 您好。"
+      "chinese": "– 您好。",
+      "liaisons": [
+        {
+          "phrase": "Guten Tag",
+          "spoken": "gu-tn̩ Tak [ˈɡuːtn̩ taːk]",
+          "type": "assimilation",
+          "note": "guten 词尾 -en 弱化为成音节鼻音 [tn̩]，自然衔接 Tag。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +71,15 @@
       "startTime": 13.4,
       "endTime": 14.96,
       "german": "Guten Tag. Was kann ich für Sie tun?",
-      "chinese": "您好。我能为你做什么？"
+      "chinese": "您好，请问有什么可以帮您的吗？",
+      "liaisons": [
+        {
+          "phrase": "kann ich",
+          "spoken": "kan-nich [kan‿ɪç]",
+          "type": "linking",
+          "note": "kann 鼻音 n 直接连向 ich 词首元音，消除喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +87,21 @@
       "startTime": 15.0,
       "endTime": 18.16,
       "german": "– Ich suche einen Patienten – Nico González. Ist der hier?",
-      "chinese": "– 我正在寻找病人 – 尼科·冈萨雷斯。这是这里吗？"
+      "chinese": "– 我找一位病人，叫尼科·冈萨雷斯。他在这儿吗？",
+      "liaisons": [
+        {
+          "phrase": "suche einen",
+          "spoken": "su-che‿ei-nən [ˈzuːxə‿ˈaɪ̯nən]",
+          "type": "linking",
+          "note": "suche 词尾 -e 在快语速中轻化滑向 einen，-en 弱成鼻音。"
+        },
+        {
+          "phrase": "Ist der",
+          "spoken": "is der [ɪs dɐ]",
+          "type": "elision",
+          "note": "ist 在辅音 d 前常脱落词尾 t 读成 is，顺畅连向 der。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +109,15 @@
       "startTime": 18.4,
       "endTime": 20.6,
       "german": "– Ja, im Behandlungszimmer 2.",
-      "chinese": "– 是的，在 2 号治疗室。"
+      "chinese": "– 是的，在2号治疗室。",
+      "liaisons": [
+        {
+          "phrase": "im",
+          "spoken": "im [ɪm]",
+          "type": "contraction",
+          "note": "in 与 dem 缩略融合为 im，短促轻读后衔接长复合词。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +125,15 @@
       "startTime": 20.68,
       "endTime": 22.84,
       "german": "– Okay, wo ist Zimmer 2?",
-      "chinese": "– 好吧，2 号房间在哪里？"
+      "chinese": "– 好的，请问2号诊室在哪儿？",
+      "liaisons": [
+        {
+          "phrase": "wo ist",
+          "spoken": "wo‿ist [voː‿ɪst]",
+          "type": "linking",
+          "note": "wo 与 ist 连读时省去硬喉塞音，ist 轻快顺带过去。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +141,21 @@
       "startTime": 22.92,
       "endTime": 25.92,
       "german": "– Ach so … Einmal da den Flur lang und dann auf der rechten Seite.",
-      "chinese": "– 哦，对了……沿着走廊，然后在右侧。"
+      "chinese": "– 哦，往那边沿着走廊一直走，就在右手边。",
+      "liaisons": [
+        {
+          "phrase": "Ach so",
+          "spoken": "ach-so [ax zoː]",
+          "type": "assimilation",
+          "note": "语气词连用时擦音 [x] 顺滑过渡到 so，语调先降后扬。"
+        },
+        {
+          "phrase": "und dann",
+          "spoken": "un dann [ʊn dan]",
+          "type": "elision",
+          "note": "und 尾音 d 在相同发音部位的 d 前脱落融合，读作 un dann。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -83,7 +171,7 @@
       "startTime": 26.88,
       "endTime": 28.28,
       "german": "– Gern geschehen.",
-      "chinese": "- 不客气。"
+      "chinese": "– 不客气。"
     },
     {
       "id": "c11",
@@ -91,7 +179,7 @@
       "startTime": 33.6,
       "endTime": 35.44,
       "german": "– Ah, hier …",
-      "chinese": "– 啊，这里……"
+      "chinese": "– 啊，在这儿……"
     },
     {
       "id": "c12",
@@ -107,7 +195,21 @@
       "startTime": 39.24,
       "endTime": 41.36,
       "german": "Oh mein Gott! Nico, das sieht ja schlimm aus!",
-      "chinese": "我的天啊！尼科，看起来很糟糕！"
+      "chinese": "天哪！尼科，这看起来也太严重了吧！",
+      "liaisons": [
+        {
+          "phrase": "sieht ja",
+          "spoken": "sieht ja [ziːt jaː]",
+          "type": "assimilation",
+          "note": "sieht 的 t 轻拍后紧接半元音 j，语气紧凑自然。"
+        },
+        {
+          "phrase": "schlimm aus",
+          "spoken": "schlim-maus [ʃlɪm‿aʊ̯s]",
+          "type": "linking",
+          "note": "schlimm 闭唇鼻音 m 直接连向可分前缀 aus 的双元音。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +217,15 @@
       "startTime": 41.68,
       "endTime": 43.32,
       "german": "Was ist passiert?",
-      "chinese": "发生了什么？"
+      "chinese": "出什么事了？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "was is [vas ɪs]",
+          "type": "elision",
+          "note": "ist 在辅音 p 前常吞掉词尾 t 读成 is，紧接 was 读出。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +233,7 @@
       "startTime": 45.36,
       "endTime": 46.64,
       "german": "Oh …",
-      "chinese": "哦..."
+      "chinese": "啊……"
     },
     {
       "id": "c16",
@@ -131,7 +241,7 @@
       "startTime": 47.92,
       "endTime": 50.6,
       "german": "Das tut mir leid, sehr leid.",
-      "chinese": "对不起，非常抱歉。"
+      "chinese": "真抱歉，实在太抱歉了。"
     },
     {
       "id": "c17",
@@ -139,7 +249,15 @@
       "startTime": 51.08,
       "endTime": 53.52,
       "german": "Entschuldigung!",
-      "chinese": "打扰一下！"
+      "chinese": "实在不好意思！",
+      "liaisons": [
+        {
+          "phrase": "Entschuldigung",
+          "spoken": "(en)tschul-di-gung [ɛntˈʃʊldɪɡʊŋ]",
+          "type": "elision",
+          "note": "快语速道歉时词首非重读 Ent- 常极度弱化，重音落在 schul。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +265,7 @@
       "startTime": 56.32,
       "endTime": 57.84,
       "german": "Gute Besserung!",
-      "chinese": "快点好起来！"
+      "chinese": "祝您早日康复！"
     },
     {
       "id": "c19",
@@ -155,7 +273,7 @@
       "startTime": 59.52,
       "endTime": 61.6,
       "german": "Das war das falsche Zimmer.",
-      "chinese": "那是错误的房间。"
+      "chinese": "刚才走错房间了。"
     },
     {
       "id": "c20",
@@ -163,7 +281,7 @@
       "startTime": 65.84,
       "endTime": 67.44,
       "german": "– Ja?",
-      "chinese": "- 是的？"
+      "chinese": "– 请进。"
     },
     {
       "id": "c21",
@@ -187,7 +305,15 @@
       "startTime": 70.96,
       "endTime": 74.36,
       "german": "– Nico! Geht es dir gut?",
-      "chinese": "– 尼科！你还好吗？"
+      "chinese": "– 尼科！你还好吗？",
+      "liaisons": [
+        {
+          "phrase": "Geht es",
+          "spoken": "geh-tes / geht's [ɡeːt‿əs]",
+          "type": "linking",
+          "note": "geht 尾音 t 与弱读代词 es 连读，听感接近单音节 geht's。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +321,7 @@
       "startTime": 75.36,
       "endTime": 76.48,
       "german": "– Na ja ...",
-      "chinese": "- 那好吧 ..."
+      "chinese": "– 唉，也就那样吧……"
     }
   ]
 }

@@ -11,7 +11,15 @@
       "startTime": 7.12,
       "endTime": 8.52,
       "german": "– Was ist?",
-      "chinese": "- 什么是？"
+      "chinese": "– 怎么了？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "Wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "词尾 -s 与 ist 首元音连读，日常提问时喉塞音弱化并快速带过。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 9.52,
       "endTime": 13.04,
       "german": "– Meine Kollegin Manja ist krank. Ich mache morgen Manjas Unterricht.",
-      "chinese": "– 我的同事 Manja 病了。明天我要上 Manja 的课。"
+      "chinese": "– 我的同事曼雅病了。明天我得去代曼雅的课。",
+      "liaisons": [
+        {
+          "phrase": "ist krank",
+          "spoken": "is krank [ɪs kʁaŋk]",
+          "type": "elision",
+          "note": "ist 在辅音丛前词尾 -t 常弱读脱落，与 krank 衔接更省力。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,15 @@
       "startTime": 13.08,
       "endTime": 14.24,
       "german": "– Das ist doch super.",
-      "chinese": "- 那太棒了。"
+      "chinese": "– 那不是挺好的嘛。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "Da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "Das 词尾 -s 与 ist 首元音连读，快语速中弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +59,21 @@
       "startTime": 14.28,
       "endTime": 16.36,
       "german": "– Ja und was mache ich mit Emma?",
-      "chinese": "– 是的，我该怎么办艾玛？"
+      "chinese": "– 是啊，那艾玛怎么办呢？",
+      "liaisons": [
+        {
+          "phrase": "mache ich",
+          "spoken": "mach ich [ˈmax‿ɪç]",
+          "type": "elision",
+          "note": "口语中第一人称动词词尾 -e 常省音并与 ich 连读，听感如 ma-chich。"
+        },
+        {
+          "phrase": "mit Emma",
+          "spoken": "mi-tEmma [mɪt‿ˈɛma]",
+          "type": "linking",
+          "note": "介词 mit 词尾 -t 与人名 Emma 首元音轻度连读，弱化停顿。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -59,7 +97,15 @@
       "startTime": 21.4,
       "endTime": 23.12,
       "german": "Das geht nicht.",
-      "chinese": "那是行不通的。"
+      "chinese": "这可不行。",
+      "liaisons": [
+        {
+          "phrase": "geht nicht",
+          "spoken": "geht nich [ɡeːt nɪç]",
+          "type": "elision",
+          "note": "日常口语中 nicht 词尾 -t 常弱读脱落，听起来接近 nich。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +113,15 @@
       "startTime": 23.16,
       "endTime": 24.68,
       "german": "– Wann arbeitest du morgen?",
-      "chinese": "– 明天你什么时候上班？"
+      "chinese": "– 你明天什么时候上班？",
+      "liaisons": [
+        {
+          "phrase": "arbeitest du",
+          "spoken": "arbeites-tu [ˈaʁbaɪ̯təstʊ]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与 du 缩合连读，双辅音合并并常弱化为 -tu/-te。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +129,15 @@
       "startTime": 24.72,
       "endTime": 28.76,
       "german": "– Ich arbeite morgen von acht bis zwölf.",
-      "chinese": "– 我明天八点到十二点工作。"
+      "chinese": "– 我明天从八点上班到十二点。",
+      "liaisons": [
+        {
+          "phrase": "von acht",
+          "spoken": "vo-nacht [fɔn‿ˈaxt]",
+          "type": "linking",
+          "note": "介词 von 词尾 -n 与 acht 首元音顺滑连读，喉塞音减弱。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +145,15 @@
       "startTime": 29.28,
       "endTime": 31.36,
       "german": "Und nach dem Mittagessen hab ich Volleyballtraining",
-      "chinese": "午饭后我有排球练习"
+      "chinese": "午饭后我还有排球训练，",
+      "liaisons": [
+        {
+          "phrase": "hab ich",
+          "spoken": "ha-bich [ˈhap‿ɪç]",
+          "type": "linking",
+          "note": "habe 省去词尾 -e 后，词尾 -b 直接与 ich 连读成 ha-bich。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +161,15 @@
       "startTime": 31.4,
       "endTime": 34.48,
       "german": "und das Training ist von zwei bis vier.",
-      "chinese": "训练是从二到四。"
+      "chinese": "训练是从两点到四点。",
+      "liaisons": [
+        {
+          "phrase": "ist von",
+          "spoken": "is von [ɪs fɔn]",
+          "type": "elision",
+          "note": "ist 在擦音 v 前词尾 -t 常弱读脱落，口语快速滑过为 is von。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +177,15 @@
       "startTime": 37.24,
       "endTime": 39.4,
       "german": "– Und du, Nawin? Wann hast du morgen Uni?",
-      "chinese": "– 那你呢，纳温？明天你什么时候上大学？"
+      "chinese": "– 那你呢，纳温？你明天什么时候有课？",
+      "liaisons": [
+        {
+          "phrase": "hast du",
+          "spoken": "has-tu / has-te [ˈhastʊ / ˈhastə]",
+          "type": "contraction",
+          "note": "hast du 在口语中高频缩合，du 常弱读为 -tu 或 -te，跟读需一气呵成。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +193,15 @@
       "startTime": 39.44,
       "endTime": 42.52,
       "german": "– Ich bin von neun bis fünf in der Uni.",
-      "chinese": "– 我从九点到五点在大学。"
+      "chinese": "– 我九点到五点都在学校。",
+      "liaisons": [
+        {
+          "phrase": "fünf in",
+          "spoken": "fün-fin [fʏnf‿ɪn]",
+          "type": "linking",
+          "note": "fünf 词尾 -f 与介词 in 首元音连读，弱化元音前的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +209,15 @@
       "startTime": 42.56,
       "endTime": 44.72,
       "german": "Also den ganzen Tag. Tut mir Leid.",
-      "chinese": "就这样一整天。对不起。"
+      "chinese": "也就是说一整天都不行。抱歉啊。",
+      "liaisons": [
+        {
+          "phrase": "den ganzen",
+          "spoken": "den ganzn̩ [deːn ˈɡantsn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在 z 后非重读元音脱落，直接同化为成音节鼻音 [n̩]。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +225,7 @@
       "startTime": 45.08,
       "endTime": 46.6,
       "german": "– Was macht Nina morgen?",
-      "chinese": "– 尼娜明天要做什么？"
+      "chinese": "– 妮娜明天要做什么？"
     },
     {
       "id": "c16",
@@ -131,7 +233,21 @@
       "startTime": 46.68,
       "endTime": 51.32,
       "german": "– Nina hat morgen um acht einen Termin beim Arzt.",
-      "chinese": "– 尼娜约了明天八点去看医生。"
+      "chinese": "– 妮娜明天八点预约了看医生。",
+      "liaisons": [
+        {
+          "phrase": "um acht",
+          "spoken": "u-macht [ʊm‿ˈaxt]",
+          "type": "linking",
+          "note": "介词 um 词尾 -m 与 acht 首元音连读，喉塞音弱化。"
+        },
+        {
+          "phrase": "beim Arzt",
+          "spoken": "bei-mArzt [baɪ̯m‿ˈaːɐ̯tst]",
+          "type": "linking",
+          "note": "缩合介词 beim 尾音 -m 与 Arzt 首元音连读，顺滑过渡。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +255,15 @@
       "startTime": 52.24,
       "endTime": 56.2,
       "german": "– Und danach ist sie von zehn bis drei in der Schule.",
-      "chinese": "– 然后她从十点到三点在学校。"
+      "chinese": "– 然后她十点到三点都在学校。",
+      "liaisons": [
+        {
+          "phrase": "ist sie",
+          "spoken": "is sie [ɪs ziː]",
+          "type": "elision",
+          "note": "ist 在代词 sie 前词尾 -t 常弱读脱落，连贯读作 is-sie。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +271,7 @@
       "startTime": 58.56,
       "endTime": 59.76,
       "german": "– Hm …",
-      "chinese": "- 唔…"
+      "chinese": "– 嗯……"
     },
     {
       "id": "c19",
@@ -155,7 +279,15 @@
       "startTime": 61.08,
       "endTime": 64.72,
       "german": "– Es gibt keine Lösung. Ich rufe Manja an. Wir sagen den Unterricht ab.",
-      "chinese": "– 没有解决办法。我会打电话给曼雅。我们取消课程。"
+      "chinese": "– 实在没办法了。我给曼雅打个电话，把课取消吧。",
+      "liaisons": [
+        {
+          "phrase": "Unterricht ab",
+          "spoken": "Unterrich-tab [ˈʊntɐʁɪçt‿ap]",
+          "type": "linking",
+          "note": "名词词尾 -t 与分离前缀 ab 首元音连读，轻化中间停顿。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +295,15 @@
       "startTime": 65.0,
       "endTime": 66.48,
       "german": "– Nico ist doch da.",
-      "chinese": "– 尼科在这里。"
+      "chinese": "– 尼科不是在吗。",
+      "liaisons": [
+        {
+          "phrase": "ist doch",
+          "spoken": "is doch [ɪs dɔx]",
+          "type": "elision",
+          "note": "ist 在塞音 d 前词尾 -t 易弱读脱落，听感上直接接 doch。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +311,7 @@
       "startTime": 71.48,
       "endTime": 72.6,
       "german": "– Wie bitte?",
-      "chinese": "- 对不起，什么？"
+      "chinese": "– 什么？"
     },
     {
       "id": "c22",
@@ -179,7 +319,21 @@
       "startTime": 72.64,
       "endTime": 75.52,
       "german": "– Nico, passt du morgen auf Emma auf?",
-      "chinese": "– 尼科，你明天会照顾艾玛吗？"
+      "chinese": "– 尼科，你明天帮忙照看一下艾玛好吗？",
+      "liaisons": [
+        {
+          "phrase": "passt du",
+          "spoken": "pas-tu / pas-te [ˈpastʊ / ˈpastə]",
+          "type": "contraction",
+          "note": "passt 与 du 融合同化，t 与 d 合并且 du 常弱读为 -te。"
+        },
+        {
+          "phrase": "auf Emma",
+          "spoken": "au-fEmma [aʊ̯f‿ˈɛma]",
+          "type": "linking",
+          "note": "介词 auf 词尾 -f 与 Emma 首元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +341,7 @@
       "startTime": 75.56,
       "endTime": 76.64,
       "german": "– Emma?",
-      "chinese": "——艾玛？"
+      "chinese": "– 艾玛？"
     },
     {
       "id": "c24",
@@ -195,7 +349,7 @@
       "startTime": 76.76,
       "endTime": 78.0,
       "german": "– Babysitting.",
-      "chinese": "– 保姆。"
+      "chinese": "– 帮忙带小孩。"
     },
     {
       "id": "c25",
@@ -203,7 +357,7 @@
       "startTime": 78.16,
       "endTime": 80.52,
       "german": "– Ja! Gerne!",
-      "chinese": "- 是的！乐意！"
+      "chinese": "– 好啊！我很乐意！"
     }
   ]
 }

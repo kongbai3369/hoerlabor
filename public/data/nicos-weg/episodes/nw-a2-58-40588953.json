@@ -11,7 +11,21 @@
       "startTime": 6.96,
       "endTime": 10.12,
       "german": "– St. Patrick’s Day feiert man in Irland, und Halloween kommt aus den USA.",
-      "chinese": "– 爱尔兰庆祝圣帕特里克节，美国庆祝万圣节。"
+      "chinese": "– 圣帕特里克节是在爱尔兰过的，万圣节则是从美国传过来的。",
+      "liaisons": [
+        {
+          "phrase": "man in",
+          "spoken": "ma-nin [man‿ɪn]",
+          "type": "linking",
+          "note": "man 尾音 n 与 in 首元音连读，弱化喉塞音使语流更连贯。"
+        },
+        {
+          "phrase": "kommt aus",
+          "spoken": "komm-taus [kɔmt‿aʊ̯s]",
+          "type": "linking",
+          "note": "kommt 尾音 t 直接滑向 aus 元音，听感近似 komm-taus。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,21 @@
       "startTime": 10.16,
       "endTime": 12.52,
       "german": "Wir müssen auch mal ’n paar deutsche Volksfeste feiern.",
-      "chinese": "我们还要庆祝一些德国民间节日。"
+      "chinese": "我们也得找机会办几个德国传统民间节日呀。",
+      "liaisons": [
+        {
+          "phrase": "auch mal",
+          "spoken": "auch-ma [aʊ̯x‿maː]",
+          "type": "elision",
+          "note": "口语中 mal 尾音 l 常弱读脱落，与 auch 紧连成 auch-ma。"
+        },
+        {
+          "phrase": "’n",
+          "spoken": "n [n̩]",
+          "type": "contraction",
+          "note": "不定冠词 ein 口语缩略为成音节鼻音 ’n，极轻读带过。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +55,7 @@
       "startTime": 12.56,
       "endTime": 13.88,
       "german": "– Du meinst Karneval?",
-      "chinese": "– 你是说嘉年华吗？"
+      "chinese": "– 你是指狂欢节吗？"
     },
     {
       "id": "c4",
@@ -35,7 +63,21 @@
       "startTime": 13.96,
       "endTime": 18.32,
       "german": "Jeder, der in einem Kostüm kommt, bekommt ein Getränk umsonst.",
-      "chinese": "任何穿着服装前来的人都可以获得一杯免费饮料。"
+      "chinese": "凡是穿变装服饰来的人，都能免费获赠一杯饮品。",
+      "liaisons": [
+        {
+          "phrase": "in einem",
+          "spoken": "i-neinem [ɪn‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "介词 in 与 einem 首元音连读，消弱喉塞音听感如 i-neinem。"
+        },
+        {
+          "phrase": "ein Getränk",
+          "spoken": "eiŋ-Getränk [aɪ̯ŋ‿ɡəˈtʁɛŋk]",
+          "type": "assimilation",
+          "note": "ein 词尾 n 受后续 g 影响，顺滑同化为后鼻音 ŋ。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +85,15 @@
       "startTime": 18.36,
       "endTime": 20.84,
       "german": "– Oder ein Weinfest. Das könnten wir im Frühjahr machen.",
-      "chinese": "– 或者葡萄酒节。我们可以在春天做到这一点。"
+      "chinese": "– 或者办个葡萄酒节，我们可以安排在春天。",
+      "liaisons": [
+        {
+          "phrase": "könnten wir",
+          "spoken": "könn-tn̩-wia [ˈkœntn̩‿viːɐ̯]",
+          "type": "assimilation",
+          "note": "könnten 词尾 -en 弱化为成音节鼻音，轻快带出后面的 wir。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +101,15 @@
       "startTime": 20.96,
       "endTime": 23.84,
       "german": "Wir bieten eine Woche lang Weine aus der Region an, die ganz jung sind.",
-      "chinese": "我们提供来自该地区的陈酿一周的葡萄酒。"
+      "chinese": "我们推出为期一周的本地新酿葡萄酒。",
+      "liaisons": [
+        {
+          "phrase": "Weine aus",
+          "spoken": "Wei-ne-aus [ˈvaɪ̯nə‿aʊ̯s]",
+          "type": "linking",
+          "note": "Weine 词尾弱化元音与 aus 连读，保持句中语流不断开。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +117,21 @@
       "startTime": 23.92,
       "endTime": 25.6,
       "german": "– Wie wär’s mit einem Oktoberfest?",
-      "chinese": "– 慕尼黑啤酒节怎么样？"
+      "chinese": "– 办个慕尼黑啤酒节怎么样？",
+      "liaisons": [
+        {
+          "phrase": "wär’s",
+          "spoken": "wärs [vɛːɐ̯s]",
+          "type": "contraction",
+          "note": "wäre es 口语缩略为单音节 wär’s，轻快自然地引出建议。"
+        },
+        {
+          "phrase": "mit einem",
+          "spoken": "mi-teinem [mɪt‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "mit 尾音 t 与 einem 首元音连读，跳过喉塞音更顺畅。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +139,21 @@
       "startTime": 25.64,
       "endTime": 27.84,
       "german": "– Ja, dann kommst du aber in Lederhosen.",
-      "chinese": "– 是的，那么你穿着皮短裤进来。"
+      "chinese": "– 行啊，不过那你得穿皮短裤来。",
+      "liaisons": [
+        {
+          "phrase": "kommst du",
+          "spoken": "komm-stu / komms-te [ˈkɔmst‿duː]",
+          "type": "contraction",
+          "note": "kommst 与 du 快语速下常融合成 komm-stu 或 komms-te。"
+        },
+        {
+          "phrase": "aber in",
+          "spoken": "a-bɐ-rin [ˈaːbɐ‿ɪn]",
+          "type": "linking",
+          "note": "aber 词尾弱化为央元音，在 in 前常顺滑连缀。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +161,15 @@
       "startTime": 27.88,
       "endTime": 30.2,
       "german": "Oder du ziehst dir ’n schickes Dirndl an.",
-      "chinese": "或者你可以穿上别致的连衣裙。"
+      "chinese": "或者你穿上一套漂亮的巴伐利亚传统连衣裙也行。",
+      "liaisons": [
+        {
+          "phrase": "’n",
+          "spoken": "n [n̩]",
+          "type": "contraction",
+          "note": "不定冠词 ein 口语缩略为 ’n，附在 dir 后轻快带过。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +177,21 @@
       "startTime": 30.28,
       "endTime": 32.72,
       "german": "– Das ist dann wohl eher ein Kostüm für Halloween …",
-      "chinese": "– 这可能更像是万圣节的服装……"
+      "chinese": "– 那倒更像是万圣节的装扮了……",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "高频句首连读，das 尾音 s 直接拼入 ist 首元音。"
+        },
+        {
+          "phrase": "ist dann",
+          "spoken": "is-dann [ɪs‿dan]",
+          "type": "elision",
+          "note": "ist 词尾 -t 在辅音 d 前常脱落弱读，使语速更顺滑。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +199,7 @@
       "startTime": 32.76,
       "endTime": 33.88,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 是啊。"
     },
     {
       "id": "c12",
@@ -99,7 +207,21 @@
       "startTime": 35.68,
       "endTime": 39.52,
       "german": "– So, das ist erst mal für euch beiden Hübschen.",
-      "chinese": "– 好吧，那是专门为你们两位美女准备的。"
+      "chinese": "– 来，这先给你们两位大美女。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 首元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "ist erst",
+          "spoken": "is-terst [ɪst‿eːɐ̯st]",
+          "type": "linking",
+          "note": "ist 尾音与 erst 元音顺滑连读，注意重音落在 erst 上。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +229,7 @@
       "startTime": 39.56,
       "endTime": 40.0,
       "german": "– Danke.",
-      "chinese": "- 谢谢。"
+      "chinese": "– 谢谢。"
     },
     {
       "id": "c14",
@@ -115,7 +237,7 @@
       "startTime": 40.04,
       "endTime": 42.72,
       "german": "– Und ... Sarah, Yara, Lisa, kommt rüber!",
-      "chinese": "– 还有……莎拉、雅拉、丽莎，过来！"
+      "chinese": "– 还有……莎拉、雅拉、丽莎，快过来！"
     },
     {
       "id": "c15",
@@ -131,7 +253,7 @@
       "startTime": 49.2,
       "endTime": 51.64,
       "german": "Zehn Jahre „Das Marek“. Zum Wohl!",
-      "chinese": "“达斯马立克”十年。为了利益！"
+      "chinese": "庆祝“Das Marek”十周年！干杯！"
     },
     {
       "id": "c17",
@@ -139,7 +261,7 @@
       "startTime": 51.72,
       "endTime": 53.24,
       "german": "– Prost. Zum Wohl!",
-      "chinese": "– 干杯。为了利益！"
+      "chinese": "– 干杯！敬大家！"
     },
     {
       "id": "c18",
@@ -147,7 +269,7 @@
       "startTime": 53.48,
       "endTime": 54.28,
       "german": "– Was denn?",
-      "chinese": "- 什么？"
+      "chinese": "– 怎么了？"
     },
     {
       "id": "c19",
@@ -155,7 +277,15 @@
       "startTime": 54.36,
       "endTime": 55.36,
       "german": "– Bist du wahnsinnig?",
-      "chinese": "- 你疯了？"
+      "chinese": "– 你疯了吗？",
+      "liaisons": [
+        {
+          "phrase": "Bist du",
+          "spoken": "bis-tu / bis-te [ˈbɪst‿duː]",
+          "type": "contraction",
+          "note": "口语中 bist du 常紧密融合为 bis-tu 或弱读作 bis-te。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +293,21 @@
       "startTime": 55.4,
       "endTime": 56.56,
       "german": "– Sag mal, spinnst du?",
-      "chinese": "– 告诉我，你疯了吗？"
+      "chinese": "– 拜托，你糊涂了吗？",
+      "liaisons": [
+        {
+          "phrase": "Sag mal",
+          "spoken": "sak-ma [zaːk‿maː]",
+          "type": "assimilation",
+          "note": "Sag 尾音清化后与 mal 连缀，mal 尾音 l 口语常弱化。"
+        },
+        {
+          "phrase": "spinnst du",
+          "spoken": "spinn-stu / spinns-te [ˈʃpɪnst‿duː]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与 du 融合成 spinn-stu，反问语气更强。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +315,21 @@
       "startTime": 56.6,
       "endTime": 59.2,
       "german": "– Du bist schwanger! Du darfst nichts trinken!",
-      "chinese": "– 你怀孕了！不许你喝任何东西！"
+      "chinese": "– 你怀孕了！绝对不能喝酒！",
+      "liaisons": [
+        {
+          "phrase": "darfst nichts",
+          "spoken": "darfs-nichs [daʁfs‿nɪçts]",
+          "type": "elision",
+          "note": "高频辅音群简化，darfst 与 nichts 词尾 t 口语常脱落。"
+        },
+        {
+          "phrase": "trinken",
+          "spoken": "triŋ-kn̩ [ˈtʁɪŋkn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化脱落，鼻音与 k 同化为成音节鼻音。"
+        }
+      ]
     }
   ]
 }

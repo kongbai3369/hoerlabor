@@ -11,7 +11,7 @@
       "startTime": 35.52,
       "endTime": 37.08,
       "german": "– Du bist so still.",
-      "chinese": "– 你很安静。"
+      "chinese": "– 你怎么这么安静。"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 47.64,
       "endTime": 49.16,
       "german": "Was ist denn?",
-      "chinese": "它是什么？"
+      "chinese": "怎么了？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "was 词尾 s 与 ist 的元音 i 直接连读，喉塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,21 @@
       "startTime": 50.36,
       "endTime": 53.16,
       "german": "– Ich will nicht mehr studieren. Nie wieder.",
-      "chinese": "– 我不想再学习了。再也不会了。"
+      "chinese": "– 我不想再上大学了。再也不想了。",
+      "liaisons": [
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mehr [nɪç meːɐ]",
+          "type": "elision",
+          "note": "辅音 m 前，nicht 词尾的 t 在口语中常吞音省略，只发 nich。"
+        },
+        {
+          "phrase": "studieren",
+          "spoken": "studiern [ʃtuˈdiːʁn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化压缩，r 后直接收在鼻音 n 上。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +57,15 @@
       "startTime": 53.64,
       "endTime": 55.2,
       "german": "Ich hasse es.",
-      "chinese": "我恨它。"
+      "chinese": "我讨厌透了。",
+      "liaisons": [
+        {
+          "phrase": "hasse es",
+          "spoken": "hass-es [ˈhasə‿ɛs]",
+          "type": "linking",
+          "note": "hasse 词尾弱读 -e 与后面的 es 滑音连读，语速快时几乎合并。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +73,7 @@
       "startTime": 56.4,
       "endTime": 57.56,
       "german": "– Aber?",
-      "chinese": "- 但？"
+      "chinese": "– 可是……？"
     },
     {
       "id": "c6",
@@ -51,7 +81,15 @@
       "startTime": 59.16,
       "endTime": 60.88,
       "german": "– Aber meine Eltern wollen das.",
-      "chinese": "– 但我父母想要那样。"
+      "chinese": "– 可我爸妈想让我这样。",
+      "liaisons": [
+        {
+          "phrase": "wollen das",
+          "spoken": "wol-ln̩ das [ˈvɔln̩ das]",
+          "type": "assimilation",
+          "note": "wollen 词尾 -en 弱化为成音节 n̩，直接滑向后面的 das。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +97,21 @@
       "startTime": 61.36,
       "endTime": 63.4,
       "german": "Mein Vater sagt immer, ich muss studieren.",
-      "chinese": "我父亲总是说我必须学习。"
+      "chinese": "我爸爸总说，我必须上大学。",
+      "liaisons": [
+        {
+          "phrase": "sagt immer",
+          "spoken": "sag-timmer [zaːkt‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "sagt 词尾 t 与 immer 词首元音 i 连读，避免中间出现停顿。"
+        },
+        {
+          "phrase": "studieren",
+          "spoken": "studiern [ʃtuˈdiːʁn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 压缩弱读，由 r 直接连向鼻音 n。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +119,15 @@
       "startTime": 63.88,
       "endTime": 65.72,
       "german": "– Bist du deshalb in Deutschland?",
-      "chinese": "– 这就是你来德国的原因吗？"
+      "chinese": "– 你是因为这个才来德国的吗？",
+      "liaisons": [
+        {
+          "phrase": "Bist du",
+          "spoken": "bis-tu / bis-te [ˈbɪstə]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与 du 缩略连读，d 音弱化，常听起来像 bis-te。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -83,7 +143,7 @@
       "startTime": 70.36,
       "endTime": 72.0,
       "german": "Weit weg!",
-      "chinese": "离这很远！"
+      "chinese": "离得远远的！"
     },
     {
       "id": "c11",
@@ -91,7 +151,21 @@
       "startTime": 72.72,
       "endTime": 74.64,
       "german": "– Und was willst du hier machen?",
-      "chinese": "– 你想在这里做什么？"
+      "chinese": "– 那你打算在这里做什么呢？",
+      "liaisons": [
+        {
+          "phrase": "willst du",
+          "spoken": "wills-tu / wills-te [ˈvɪlstə]",
+          "type": "contraction",
+          "note": "词尾 t 与 du 的 d 融合弱化，常连读成接近 wills-te 的音。"
+        },
+        {
+          "phrase": "machen",
+          "spoken": "ma-chn̩ [ˈmaxn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 n̩，听感上省去中间元音 e。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +173,7 @@
       "startTime": 83.16,
       "endTime": 84.48,
       "german": "– Und?",
-      "chinese": "- 和？"
+      "chinese": "– 怎么样？"
     },
     {
       "id": "c13",
@@ -107,7 +181,15 @@
       "startTime": 85.56,
       "endTime": 86.44,
       "german": "– Ich hab den Job!",
-      "chinese": "– 我有工作！"
+      "chinese": "– 我拿到这份工作了！",
+      "liaisons": [
+        {
+          "phrase": "hab",
+          "spoken": "hab [haːp]",
+          "type": "elision",
+          "note": "habe 省略词尾 -e 的口语缩略读法，读得短促并紧接后面的 den。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +197,7 @@
       "startTime": 86.48,
       "endTime": 87.76,
       "german": "– Ja!",
-      "chinese": "- 是的！"
+      "chinese": "– 太棒了！"
     }
   ]
 }

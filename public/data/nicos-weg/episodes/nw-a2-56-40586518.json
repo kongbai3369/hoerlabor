@@ -11,7 +11,15 @@
       "startTime": 8.04,
       "endTime": 11.8,
       "german": "– Also, es gibt heute Abend mehrere Veranstaltungen.",
-      "chinese": "– 所以，今晚有几件事。"
+      "chinese": "– 那好，今晚有好几场活动。",
+      "liaisons": [
+        {
+          "phrase": "heute Abend",
+          "spoken": "heu-te‿A-bend [ˈhɔɪ̯tə‿ˈaːbənt]",
+          "type": "linking",
+          "note": "时间短语快读时 heute 尾音 -e 常弱化并直接连向 Abend，过渡平滑。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 12.6,
       "endTime": 14.96,
       "german": "Im Heimathaus gibt’s Volksmusik …",
-      "chinese": "家乡的房子里有民间音乐……"
+      "chinese": "乡土文化馆有民俗音乐演出……",
+      "liaisons": [
+        {
+          "phrase": "gibt’s",
+          "spoken": "gibs / gip-ts [ɡiːpts]",
+          "type": "contraction",
+          "note": "gibt es 缩略为 gibt’s，口语中极其高频，b 清化且 t 常弱化近 gips。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,15 @@
       "startTime": 15.4,
       "endTime": 17.84,
       "german": "– Auf keinen Fall!",
-      "chinese": "– 绝对不是！"
+      "chinese": "– 绝对不去！",
+      "liaisons": [
+        {
+          "phrase": "Auf keinen Fall",
+          "spoken": "auf kein’n Fall [aʊ̯f ˈkaɪ̯nən fal]",
+          "type": "assimilation",
+          "note": "keinen 快读时词尾鼻音常缩合，整组否定短语连贯加重以表坚决拒绝。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +59,7 @@
       "startTime": 18.76,
       "endTime": 21.32,
       "german": "– Dann hier … Rockmusik im Club.",
-      "chinese": "– 然后这里......俱乐部里的摇滚音乐。"
+      "chinese": "– 那看这个……俱乐部里有摇滚乐演出。"
     },
     {
       "id": "c5",
@@ -43,7 +67,7 @@
       "startTime": 21.72,
       "endTime": 23.52,
       "german": "– Das hört sich schon besser an.",
-      "chinese": "– 听起来好多了。"
+      "chinese": "– 这听起来好多了。"
     },
     {
       "id": "c6",
@@ -51,7 +75,15 @@
       "startTime": 23.64,
       "endTime": 25.72,
       "german": "– Ja, aber die Sängerin ist ziemlich populär.",
-      "chinese": "– 是的，但是这位歌手很受欢迎。"
+      "chinese": "– 是啊，不过那位女歌手现在特别火。",
+      "liaisons": [
+        {
+          "phrase": "ist ziemlich",
+          "spoken": "is ziem-lich [ɪs ˈtsiːmlɪç]",
+          "type": "elision",
+          "note": "ist 在塞擦音 z 前常脱落词尾 t，弱读为 is，重音落在后面的程度词。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +91,15 @@
       "startTime": 25.76,
       "endTime": 27.6,
       "german": "Ich denke, die Tickets sind ausverkauft.",
-      "chinese": "我想票已经卖完了。"
+      "chinese": "我想门票应该已经卖光了。",
+      "liaisons": [
+        {
+          "phrase": "sind ausverkauft",
+          "spoken": "sin-daus-ver-kauft [zɪnt‿ˈaʊ̯sfɛɐ̯kaʊ̯ft]",
+          "type": "linking",
+          "note": "sind 尾音与 ausverkauft 首元音连读，去掉喉塞停顿使句子更连贯。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +107,21 @@
       "startTime": 27.64,
       "endTime": 29.96,
       "german": "– Gibt es keine Tickets an der Abendkasse?",
-      "chinese": "– 售票处没有票吗？"
+      "chinese": "– 现场售票处没有票了吗？",
+      "liaisons": [
+        {
+          "phrase": "Gibt es",
+          "spoken": "gib-tes / gip-ts [ɡiːpt‿ɛs]",
+          "type": "linking",
+          "note": "Gibt 尾音 t 与 es 首元音连读，口语中也常直接缩略为 gibt’s。"
+        },
+        {
+          "phrase": "an der",
+          "spoken": "an-der [an dɛɐ̯]",
+          "type": "linking",
+          "note": "介词与冠词组合轻读连缀，der 尾音央化为 [ɐ]，轻带过即可。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +129,15 @@
       "startTime": 30.28,
       "endTime": 31.72,
       "german": "– Ich glaube nicht …",
-      "chinese": "- 我不相信……"
+      "chinese": "– 估计没有了……",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 在口语中常弱化省去尾音 t，以轻量擦音 [ç] 自然收尾。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +145,15 @@
       "startTime": 32.2,
       "endTime": 35.24,
       "german": "– Schade. Was gibt’s denn sonst noch?",
-      "chinese": "- 太糟糕了。还有什么？"
+      "chinese": "– 真可惜。那还有别的活动吗？",
+      "liaisons": [
+        {
+          "phrase": "gibt’s",
+          "spoken": "gibs / gip-ts [ɡiːpts]",
+          "type": "contraction",
+          "note": "gibt es 缩略成单音节 gibt’s，在疑问句中读得短促轻快。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +161,21 @@
       "startTime": 35.96,
       "endTime": 40.2,
       "german": "– Es gibt noch ein Musical oder wir können ins Theater gehen.",
-      "chinese": "– 还有另一部音乐剧，或者我们可以去剧院。"
+      "chinese": "– 还有一场音乐剧，或者咱们也可以去剧院看戏。",
+      "liaisons": [
+        {
+          "phrase": "noch ein",
+          "spoken": "no-chein [nɔx‿aɪ̯n]",
+          "type": "linking",
+          "note": "noch 尾音 ch [x] 与 ein 直接连读，去掉喉塞停顿，顺滑读出 no-chein。"
+        },
+        {
+          "phrase": "ins",
+          "spoken": "ins [ɪns]",
+          "type": "contraction",
+          "note": "in + das 缩略为 ins，紧接名词连贯读出，避免拆成两个词。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +183,15 @@
       "startTime": 40.36,
       "endTime": 42.76,
       "german": "An der Theaterkasse gibt es bestimmt noch Tickets.",
-      "chinese": "剧院售票处肯定还有票。"
+      "chinese": "剧院售票处肯定还有余票。",
+      "liaisons": [
+        {
+          "phrase": "gibt es",
+          "spoken": "gib-tes / gip-ts [ɡiːpt‿ɛs]",
+          "type": "linking",
+          "note": "动词与形式主语 es 紧邻连读，实际口语中常趋近缩略音 gip-ts。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -115,7 +207,15 @@
       "startTime": 50.6,
       "endTime": 52.88,
       "german": "– Hast du Lust, meinen Neffen Nico kennenzulernen?",
-      "chinese": "– 你想见见我的侄子尼科吗？"
+      "chinese": "– 你想认识一下我侄子尼科吗？",
+      "liaisons": [
+        {
+          "phrase": "Hast du",
+          "spoken": "has-du / has-te [hast‿duː / hastə]",
+          "type": "contraction",
+          "note": "Hast du 口语高频缩合，t 常弱化不爆破，du 轻读近 has-te。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +223,7 @@
       "startTime": 53.44,
       "endTime": 55.2,
       "german": "– Ja. Warum nicht?",
-      "chinese": "- 是的。为什么不呢？"
+      "chinese": "– 好啊，为什么不呢？"
     },
     {
       "id": "c16",
@@ -131,7 +231,7 @@
       "startTime": 68.36,
       "endTime": 71.08,
       "german": "– Sorry, sorry, sorry, sorry … – Lisa!",
-      "chinese": "– 对不起，对不起，对不起，对不起…… – 丽莎！"
+      "chinese": "– 抱歉，抱歉，真不好意思…… – 丽莎！"
     },
     {
       "id": "c17",
@@ -139,7 +239,7 @@
       "startTime": 77.12,
       "endTime": 78.8,
       "german": "– Liebe Gäste, liebe Gäste,",
-      "chinese": "– 亲爱的客人，亲爱的客人，"
+      "chinese": "– 各位来宾，亲爱的朋友们，"
     },
     {
       "id": "c18",
@@ -147,7 +247,21 @@
       "startTime": 78.84,
       "endTime": 83.48,
       "german": "und jetzt ein kleines Konzert von unseren guten Freunden:",
-      "chinese": "现在是我们好朋友的小型音乐会："
+      "chinese": "接下来请欣赏由我们的好朋友带来的小型音乐会：",
+      "liaisons": [
+        {
+          "phrase": "und jetzt",
+          "spoken": "un jetz [ʊn jɛts]",
+          "type": "elision",
+          "note": "und 尾音 d 与 jetzt 尾音 t 在口语中均易省略，轻快衔接后词。"
+        },
+        {
+          "phrase": "jetzt ein",
+          "spoken": "jetz-tein [jɛtst‿aɪ̯n]",
+          "type": "linking",
+          "note": "jetzt 尾音与 ein 首元音直接连读，去掉喉塞停顿一气呵成。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +269,15 @@
       "startTime": 83.52,
       "endTime": 88.12,
       "german": "Lisa, Sebastian und Nico!",
-      "chinese": "丽莎、塞巴斯蒂安和尼科！"
+      "chinese": "丽莎、塞巴斯蒂安和尼科！",
+      "liaisons": [
+        {
+          "phrase": "und Nico",
+          "spoken": "un Ni-co [ʊn ˈniːko]",
+          "type": "elision",
+          "note": "und 处于人名之间弱读，词尾 d 脱落为 un，轻带过并突出人名。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +285,7 @@
       "startTime": 88.16,
       "endTime": 89.56,
       "german": "Viel Spaß!",
-      "chinese": "玩得开心！"
+      "chinese": "祝大家玩得开心！"
     }
   ]
 }

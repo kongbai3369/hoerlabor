@@ -11,7 +11,21 @@
       "startTime": 12.08,
       "endTime": 14.0,
       "german": "– Schönen guten Tag! Wie geht es Ihnen?",
-      "chinese": "- 美好的一天！你好吗？"
+      "chinese": "– 您好！您近来好吗？",
+      "liaisons": [
+        {
+          "phrase": "guten Tag",
+          "spoken": "gu-tn̩ Tag [ˈɡuːtn̩ taːk]",
+          "type": "assimilation",
+          "note": "guten 词尾 -en 弱化为成音节鼻音 [n̩]，与后面的 Tag 紧凑连缀，口语感很强。"
+        },
+        {
+          "phrase": "geht es Ihnen",
+          "spoken": "geh-te-sihnen [ɡeːt‿əs‿ˈiːnən]",
+          "type": "linking",
+          "note": "连续三个词弱化喉塞音，t 与 es、s 与 Ihnen 顺滑连读，整句听感流畅自然。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,15 @@
       "startTime": 14.04,
       "endTime": 15.52,
       "german": "– Schönen guten Tag!",
-      "chinese": "- 美好的一天！"
+      "chinese": "– 您好！",
+      "liaisons": [
+        {
+          "phrase": "guten Tag",
+          "spoken": "gu-tn̩ Tag [ˈɡuːtn̩ taːk]",
+          "type": "assimilation",
+          "note": "guten 词尾 -en 弱化吞掉 e 变为成音节鼻音 [n̩]，常与后面的 Tag 紧凑连读。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,15 @@
       "startTime": 15.6,
       "endTime": 16.76,
       "german": "Sehen Sie mal da!",
-      "chinese": "看那儿！"
+      "chinese": "您快看那边！",
+      "liaisons": [
+        {
+          "phrase": "Sehen Sie",
+          "spoken": "sehn Sie [zeːn ziː]",
+          "type": "elision",
+          "note": "动词 sehen 中间弱读的 -e- 在口语中常脱落并合为一拍，听感接近单音节 sehn Sie。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +65,21 @@
       "startTime": 16.84,
       "endTime": 19.76,
       "german": "Schon wieder steht diese Mülltonne direkt vor meinem Laden.",
-      "chinese": "我的店门口又出现了这个垃圾桶。"
+      "chinese": "这个垃圾桶又直接摆在我店门口了。",
+      "liaisons": [
+        {
+          "phrase": "direkt vor",
+          "spoken": "direk-vor [diˈʁɛk foːɐ̯]",
+          "type": "elision",
+          "note": "direkt 词尾 -t 在辅音 v 前常弱化脱落，简化 kt 辅音群以保持句中节奏流畅。"
+        },
+        {
+          "phrase": "meinem Laden",
+          "spoken": "meinem La-dn̩ [ˈmaɪ̯nəm ˈlaːdn̩]",
+          "type": "assimilation",
+          "note": "Laden 词尾 -en 弱化为成音节鼻音 [n̩]，顺滑收尾不过分重读。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +87,15 @@
       "startTime": 20.28,
       "endTime": 24.2,
       "german": "Der Nachbar, Herr Murz, stellt sie immer wieder genau vor mein Fenster!",
-      "chinese": "邻居穆尔兹先生一直把它们放在我的窗前！"
+      "chinese": "隔壁邻居穆尔茨先生老是把垃圾桶正对着摆在我家橱窗前！",
+      "liaisons": [
+        {
+          "phrase": "stellt sie",
+          "spoken": "stell-tsie [ʃtɛlt‿ziː]",
+          "type": "assimilation",
+          "note": "stellt 词尾 -t 与后面 sie 词首清浊衔接并轻读融合，连读时注意不要把 -t 爆破过重。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +103,7 @@
       "startTime": 24.32,
       "endTime": 25.08,
       "german": "– Und?",
-      "chinese": "- 和？"
+      "chinese": "– 然后呢？"
     },
     {
       "id": "c7",
@@ -59,7 +111,15 @@
       "startTime": 25.68,
       "endTime": 27.96,
       "german": "– Na ja … Sie sind doch der Vermieter hier.",
-      "chinese": "– 嗯……你是这里的房东。"
+      "chinese": "– 哎呀……您毕竟是这儿的房东嘛。",
+      "liaisons": [
+        {
+          "phrase": "sind doch",
+          "spoken": "sin-doch [zɪnt‿dɔx]",
+          "type": "assimilation",
+          "note": "sind 词尾清化辅音与 doch 词首同部位辅音 d 合并，只保留一次清晰释放。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +127,21 @@
       "startTime": 28.2,
       "endTime": 30.04,
       "german": "Können Sie ihm nicht mal sagen, dass das so nicht geht",
-      "chinese": "你不能直接告诉他这样行不通吗？"
+      "chinese": "您能不能去跟他说一声，这样做不行，",
+      "liaisons": [
+        {
+          "phrase": "Können Sie",
+          "spoken": "kön-n̩ Sie [ˈkœnən ziː]",
+          "type": "assimilation",
+          "note": "können 词尾 -en 弱化并同化为成音节鼻音，听感接近两拍轻收的 kön-n̩ Sie。"
+        },
+        {
+          "phrase": "nicht mal",
+          "spoken": "nich mal [nɪç maːl]",
+          "type": "elision",
+          "note": "nicht 在辅音 m 前常吞掉词尾 -t，弱读为 nich 并紧接着轻读的 mal。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +149,21 @@
       "startTime": 30.12,
       "endTime": 32.76,
       "german": "und dass er Rücksicht auf seine Nachbarn nehmen soll?",
-      "chinese": "他应该体谅他的邻居吗？"
+      "chinese": "让他多体谅一下邻居呢？",
+      "liaisons": [
+        {
+          "phrase": "und dass",
+          "spoken": "un-dass [ʊnt‿das]",
+          "type": "assimilation",
+          "note": "und 词尾 -d 与 dass 词首 d 合并，口语中常弱读连缀为 un-dass。"
+        },
+        {
+          "phrase": "Rücksicht auf",
+          "spoken": "Rücksich-tauf [ˈʁʏkzɪçt‿aʊ̯f]",
+          "type": "linking",
+          "note": "Rücksicht 词尾 -t 越过喉塞音直接连读介词 auf，保持短语完整不割裂。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +171,15 @@
       "startTime": 32.8,
       "endTime": 33.8,
       "german": "Auf mich hört er nicht.",
-      "chinese": "他不听我的。"
+      "chinese": "他根本不听我的。",
+      "liaisons": [
+        {
+          "phrase": "hört er",
+          "spoken": "hör-ter [høːɐ̯t‿eːɐ̯]",
+          "type": "linking",
+          "note": "动词词尾 -t 直接连读后面元音开头的代词 er，喉塞音弱化，听感连贯。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +187,15 @@
       "startTime": 33.88,
       "endTime": 36.4,
       "german": "– So schlimm ist das doch nicht.",
-      "chinese": "– 没那么糟糕。"
+      "chinese": "– 这也没那么严重吧。",
+      "liaisons": [
+        {
+          "phrase": "ist das",
+          "spoken": "is-das [ɪs‿das]",
+          "type": "elision",
+          "note": "快语速中 ist 词尾 -t 在 das 前常弱化脱落，听感接近 is-das。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +203,21 @@
       "startTime": 36.48,
       "endTime": 38.44,
       "german": "Regen Sie sich doch nicht immer so auf!",
-      "chinese": "别总是这么心烦意乱！"
+      "chinese": "您别老这么动气嘛！",
+      "liaisons": [
+        {
+          "phrase": "Regen Sie",
+          "spoken": "re-gn̩ Sie [ˈʁeːɡn̩ ziː]",
+          "type": "assimilation",
+          "note": "regen 词尾 -en 受 g 影响同化为成音节鼻音 [n̩]/[ŋ̩]，后接 Sie 流畅连读。"
+        },
+        {
+          "phrase": "nicht immer",
+          "spoken": "nich-timmer [nɪçt‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "nicht 词尾 -t 直接连读后面的元音开头词 immer，注意此时 -t 不吞音而是充当连音桥梁。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +225,15 @@
       "startTime": 38.72,
       "endTime": 40.2,
       "german": "– Ich rege mich nicht auf.",
-      "chinese": "– 我不会生气。"
+      "chinese": "– 我没有生气。",
+      "liaisons": [
+        {
+          "phrase": "nicht auf",
+          "spoken": "nich-tauf [nɪçt‿ˈaʊ̯f]",
+          "type": "linking",
+          "note": "nicht 词尾 -t 越过喉塞音直接连读可分前缀 auf，重音落在后面的 auf 上。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +241,21 @@
       "startTime": 40.6,
       "endTime": 43.0,
       "german": "Aber ich brauche Kunden, um meine Miete zu bezahlen.",
-      "chinese": "但我需要客户来支付我的租金。"
+      "chinese": "可我得有顾客光顾，才能付得起房租啊。",
+      "liaisons": [
+        {
+          "phrase": "Aber ich",
+          "spoken": "a-be-rich [ˈaːbɐ‿ɪç]",
+          "type": "linking",
+          "note": "aber 词尾央化的 -er 在快语速中顺滑连向轻读的 ich，中间不停顿。"
+        },
+        {
+          "phrase": "Kunden",
+          "spoken": "Kun-dn̩ [ˈkʊndn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 吞掉弱读 e 变为成音节鼻音 [n̩]，是双音节名词的典型口语弱读。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +263,21 @@
       "startTime": 43.04,
       "endTime": 44.68,
       "german": "Das ist doch auch in Ihrem Sinn, oder?",
-      "chinese": "你也是这么想的，不是吗？"
+      "chinese": "这不也符合您的利益吗，对吧？",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 词尾 s 与 ist 顺滑连读，口语中 ist 尾音 t 常轻化甚至脱落。"
+        },
+        {
+          "phrase": "in Ihrem",
+          "spoken": "i-nIhrem [ɪn‿ˈiːʁəm]",
+          "type": "linking",
+          "note": "介词 in 词尾 -n 直接连读后面的物主代词 Ihrem，喉塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +285,15 @@
       "startTime": 44.72,
       "endTime": 46.68,
       "german": "– Ich … spreche mal mit ihm.",
-      "chinese": "– 我……和他说话。"
+      "chinese": "– 我……去跟他说说吧。",
+      "liaisons": [
+        {
+          "phrase": "mit ihm",
+          "spoken": "mi-tihm [mɪt‿iːm]",
+          "type": "linking",
+          "note": "介词 mit 词尾 -t 直接连读代词 ihm，听感合并为平滑的 mi-tihm。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +301,15 @@
       "startTime": 46.72,
       "endTime": 48.56,
       "german": "Ich will hier keinen Streit unter Nachbarn.",
-      "chinese": "我不希望邻居之间发生任何争执。"
+      "chinese": "我可不想看到邻居之间闹矛盾。",
+      "liaisons": [
+        {
+          "phrase": "Streit unter",
+          "spoken": "Strei-tunter [ʃtʁaɪ̯t‿ˈʊntɐ]",
+          "type": "linking",
+          "note": "Streit 词尾 -t 越过弱化的喉塞音直接连读介词 unter，两词衔接紧密。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +317,21 @@
       "startTime": 48.64,
       "endTime": 50.6,
       "german": "– Ich will mich auch nicht mit ihm streiten,",
-      "chinese": "– 我也不想和他争论，"
+      "chinese": "– 我也不想跟他吵，",
+      "liaisons": [
+        {
+          "phrase": "auch nicht",
+          "spoken": "auch nich [aʊ̯x nɪç]",
+          "type": "elision",
+          "note": "auch 后接 nicht 时，nicht 词尾 -t 常在后续辅音前弱读脱落为 nich。"
+        },
+        {
+          "phrase": "mit ihm",
+          "spoken": "mi-tihm [mɪt‿iːm]",
+          "type": "linking",
+          "note": "介词 mit 词尾 -t 直接连读代词 ihm，听感接近一个连贯的双音节词。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +339,21 @@
       "startTime": 50.64,
       "endTime": 52.4,
       "german": "aber er sucht den Streit mit mir!",
-      "chinese": "但他却想跟我打架！"
+      "chinese": "可分明是他故意找我茬！",
+      "liaisons": [
+        {
+          "phrase": "sucht den",
+          "spoken": "such-ten / such-den [zuːxt‿deːn]",
+          "type": "assimilation",
+          "note": "sucht 词尾 -t 与后面冠词 den 词首 d 合并同化，只作一次释放，听感紧凑。"
+        },
+        {
+          "phrase": "mit mir",
+          "spoken": "mit-mir [mɪt‿miːɐ̯]",
+          "type": "assimilation",
+          "note": "mit 词尾 -t 在 m 前不完全爆破，顺滑连缀后面的 mir，节奏短促。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +361,21 @@
       "startTime": 52.48,
       "endTime": 56.28,
       "german": "Er parkt sein Auto vor dem Laden, hört superlaut Musik,",
-      "chinese": "他把车停在商店门前，大声地听音乐，"
+      "chinese": "他把车停在店门口，把音乐开得震天响，",
+      "liaisons": [
+        {
+          "phrase": "parkt sein",
+          "spoken": "park-sein [paʁkt‿zaɪ̯n]",
+          "type": "elision",
+          "note": "parkt 词尾 -t 在辅音 z 前常弱读脱落，简化 ktz 辅音群以保持语流顺畅。"
+        },
+        {
+          "phrase": "Laden",
+          "spoken": "La-dn̩ [ˈlaːdn̩]",
+          "type": "assimilation",
+          "note": "Laden 词尾 -en 弱化为成音节鼻音 [n̩]，跟读时轻收即可。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +383,15 @@
       "startTime": 56.32,
       "endTime": 57.88,
       "german": "ist unhöflich und …",
-      "chinese": "很粗鲁而且..."
+      "chinese": "态度又没礼貌，而且……",
+      "liaisons": [
+        {
+          "phrase": "ist unhöflich",
+          "spoken": "is-tunhöflich [ɪst‿ˈʊnhøːflɪç]",
+          "type": "linking",
+          "note": "动词 ist 词尾 -t 直接连读形容词否定前缀 un-，喉塞音弱化，连贯紧凑。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +399,15 @@
       "startTime": 57.92,
       "endTime": 59.76,
       "german": "– Ja, ja, Probleme haben wir alle.",
-      "chinese": "– 是的，是的，我们都有问题。"
+      "chinese": "– 是啊是啊，大家都有各自的烦心事。",
+      "liaisons": [
+        {
+          "phrase": "haben wir",
+          "spoken": "ha-bm̩-wir / ham-wir [ˈhaːbm̩ viːɐ̯]",
+          "type": "assimilation",
+          "note": "haben 词尾 -en 同化缩读为 ha-bm̩ 或 ham，与后面的轻读 wir 紧凑连缀。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +415,21 @@
       "startTime": 59.88,
       "endTime": 62.64,
       "german": "Ich muss noch mit Ihnen über etwas sprechen,",
-      "chinese": "我还有事要和你说"
+      "chinese": "我还有件事得跟您谈谈，",
+      "liaisons": [
+        {
+          "phrase": "mit Ihnen",
+          "spoken": "mi-tIhnen [mɪt‿ˈiːnən]",
+          "type": "linking",
+          "note": "介词 mit 词尾 -t 直接连读敬称代词 Ihnen，喉塞音弱化，听感自然。"
+        },
+        {
+          "phrase": "über etwas",
+          "spoken": "ü-be-retwas [ˈyːbɐ‿ˈɛtvas]",
+          "type": "linking",
+          "note": "über 词尾央化的 -er 顺滑连向后面的 etwas，两词之间不停顿。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +437,15 @@
       "startTime": 62.68,
       "endTime": 65.72,
       "german": "aber … das hat Zeit.",
-      "chinese": "但是……这需要时间。"
+      "chinese": "不过……这事不急。",
+      "liaisons": [
+        {
+          "phrase": "hat Zeit",
+          "spoken": "hat-Zeit [hat‿t͡saɪ̯t]",
+          "type": "assimilation",
+          "note": "hat 词尾 -t 与 Zeit 词首塞擦音 [t͡s] 同化合并，只保留一次清晰过渡。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +453,21 @@
       "startTime": 65.76,
       "endTime": 66.88,
       "german": "Wir machen das ein andermal.",
-      "chinese": "我们下次再这样做。"
+      "chinese": "我们改天再说吧。",
+      "liaisons": [
+        {
+          "phrase": "machen",
+          "spoken": "ma-chn̩ [ˈmaxn̩]",
+          "type": "assimilation",
+          "note": "machen 词尾 -en 弱化吞音变为成音节鼻音 [n̩]，听感柔和轻短。"
+        },
+        {
+          "phrase": "ein andermal",
+          "spoken": "ei-nandermal [aɪ̯n‿ˈandɐmaːl]",
+          "type": "linking",
+          "note": "ein 词尾 -n 直接连读后面的 andermal，喉塞音弱化，读如一体。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +475,15 @@
       "startTime": 66.96,
       "endTime": 69.24,
       "german": "Schön, dass Sie wieder da sind, Frau González!",
-      "chinese": "很高兴您回来，冈萨雷斯女士！"
+      "chinese": "很高兴您回来了，冈萨雷斯女士！",
+      "liaisons": [
+        {
+          "phrase": "dass Sie",
+          "spoken": "das-Sie [das‿ziː]",
+          "type": "assimilation",
+          "note": "dass 词尾 -ss 与后面的 Sie 词首浊擦音顺滑同化融合，保持气流不断。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +491,7 @@
       "startTime": 69.32,
       "endTime": 70.56,
       "german": "– Hallo. – Hallo.",
-      "chinese": "- 你好。 - 你好。"
+      "chinese": "– 嗨。 – 你好。"
     },
     {
       "id": "c28",
@@ -227,7 +499,21 @@
       "startTime": 70.6,
       "endTime": 71.8,
       "german": "– Guten Tag. – Wiedersehen.",
-      "chinese": "– 您好。 - 再见。"
+      "chinese": "– 您好。 – 再见。",
+      "liaisons": [
+        {
+          "phrase": "Guten Tag",
+          "spoken": "Gu-tn̩ Tag [ˈɡuːtn̩ taːk]",
+          "type": "assimilation",
+          "note": "Guten 词尾 -en 弱化为成音节鼻音 [n̩]，与后面的 Tag 紧凑连缀。"
+        },
+        {
+          "phrase": "Wiedersehen",
+          "spoken": "Wie-der-sehn [ˈviːdɐˌzeːn]",
+          "type": "elision",
+          "note": "口语中 -sehen 中间的弱读 e 常脱落，听感接近三音节 Wie-der-sehn。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +521,7 @@
       "startTime": 77.12,
       "endTime": 78.36,
       "german": "– Wer war das?",
-      "chinese": "- 那是谁？"
+      "chinese": "– 那位是谁呀？"
     },
     {
       "id": "c30",
@@ -243,7 +529,7 @@
       "startTime": 78.44,
       "endTime": 80.72,
       "german": "– Mein Vermieter, Herr Friese.",
-      "chinese": "– 我的房东弗里斯先生。"
+      "chinese": "– 我的房东，弗里泽先生。"
     },
     {
       "id": "c31",
@@ -251,7 +537,21 @@
       "startTime": 80.8,
       "endTime": 83.24,
       "german": "Ich habe mich bei ihm über meinen Nachbarn beschwert.",
-      "chinese": "我向他抱怨我的邻居。"
+      "chinese": "我刚向他投诉了我的邻居。",
+      "liaisons": [
+        {
+          "phrase": "ihm über",
+          "spoken": "ih-müber [iːm‿ˈyːbɐ]",
+          "type": "linking",
+          "note": "代词 ihm 词尾 -m 直接连读介词 über，喉塞音弱化，听感流畅。"
+        },
+        {
+          "phrase": "meinen",
+          "spoken": "mei-n̩ [ˈmaɪ̯nən]",
+          "type": "assimilation",
+          "note": "meinen 词尾 -en 在鼻音 n 后弱化融合为延长的成音节鼻音 [n̩]。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +559,21 @@
       "startTime": 83.32,
       "endTime": 86.68,
       "german": "Er stellt immer seinen Müll vor meinen Laden.",
-      "chinese": "他总是把垃圾放在我的店门口。"
+      "chinese": "他老是把垃圾摆在我店门口。",
+      "liaisons": [
+        {
+          "phrase": "stellt immer",
+          "spoken": "stell-timmer [ʃtɛlt‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "stellt 词尾 -t 越过喉塞音直接连读副词 immer，节奏紧凑连贯。"
+        },
+        {
+          "phrase": "meinen Laden",
+          "spoken": "mei-n̩ La-dn̩ [ˈmaɪ̯nən ˈlaːdn̩]",
+          "type": "assimilation",
+          "note": "meinen Laden 中两个词尾 -en 均弱化为成音节鼻音 [n̩]，整体语流柔和。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +581,21 @@
       "startTime": 88.12,
       "endTime": 90.08,
       "german": "– Du bist schon sehr deutsch geworden!",
-      "chinese": "– 你已经变得非常德国了！"
+      "chinese": "– 你现在真是越来越像德国人了！",
+      "liaisons": [
+        {
+          "phrase": "bist schon",
+          "spoken": "bis-schon [bɪs‿ʃoːn]",
+          "type": "elision",
+          "note": "bist 词尾 -t 在 schon 前常弱读脱落，同时词尾 s 顺滑过渡到 sch。"
+        },
+        {
+          "phrase": "geworden",
+          "spoken": "ge-wor-dn̩ [ɡəˈvɔʁdn̩]",
+          "type": "assimilation",
+          "note": "geworden 词尾 -en 吞掉弱读 e 变为成音节鼻音 [n̩]，轻收尾即可。"
+        }
+      ]
     },
     {
       "id": "c34",
@@ -275,7 +603,15 @@
       "startTime": 91.04,
       "endTime": 92.28,
       "german": "– Bin ich nicht!",
-      "chinese": "- 我不是！"
+      "chinese": "– 我才没有呢！",
+      "liaisons": [
+        {
+          "phrase": "Bin ich",
+          "spoken": "bi-nich [bɪn‿ɪç]",
+          "type": "linking",
+          "note": "bin 词尾 -n 直接连读代词 ich，喉塞音弱化，是德语反驳短句的典型连音。"
+        }
+      ]
     },
     {
       "id": "c35",
@@ -283,7 +619,7 @@
       "startTime": 92.76,
       "endTime": 94.6,
       "german": "– Oh doch!",
-      "chinese": "- 哦但是！"
+      "chinese": "– 哦，你明明就是！"
     }
   ]
 }

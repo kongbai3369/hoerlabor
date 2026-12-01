@@ -11,7 +11,15 @@
       "startTime": 16.16,
       "endTime": 18.24,
       "german": "– Lisa! Hallo! Und Emma!",
-      "chinese": "——丽莎！你好！还有艾玛！"
+      "chinese": "– 丽莎！你好！还有艾玛！",
+      "liaisons": [
+        {
+          "phrase": "Und Emma",
+          "spoken": "un-temma [ʊnt‿ˈɛma]",
+          "type": "linking",
+          "note": "und 词尾清化辅音 t 与后词首元音跨词连读，听起来像连贯的 un-temma。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,7 @@
       "startTime": 18.28,
       "endTime": 19.12,
       "german": "– Hallo!",
-      "chinese": "- 你好！"
+      "chinese": "– 你好！"
     },
     {
       "id": "c3",
@@ -27,7 +35,7 @@
       "startTime": 19.16,
       "endTime": 20.04,
       "german": "– Emma?!",
-      "chinese": "——艾玛？！"
+      "chinese": "– 艾玛？！"
     },
     {
       "id": "c4",
@@ -35,7 +43,7 @@
       "startTime": 20.16,
       "endTime": 21.96,
       "german": "– Lotte! Tschüss, Lisa.",
-      "chinese": "——乐天！再见，丽莎。"
+      "chinese": "– 洛特！再见，丽莎。"
     },
     {
       "id": "c5",
@@ -43,7 +51,7 @@
       "startTime": 22.0,
       "endTime": 24.52,
       "german": "– Tschüss, meine Süße. Hab viel Spaß, ja!",
-      "chinese": "– 再见，亲爱的。玩得开心，是的！"
+      "chinese": "– 再见，小宝贝。玩得开心点哦！"
     },
     {
       "id": "c6",
@@ -51,7 +59,21 @@
       "startTime": 24.96,
       "endTime": 28.04,
       "german": "– Herzlichen Glückwunsch, Lotte! Wie alt ist Lotte jetzt?",
-      "chinese": "– 恭喜你，乐天！乐天现在几岁了？"
+      "chinese": "– 生日快乐，洛特！洛特现在几岁了？",
+      "liaisons": [
+        {
+          "phrase": "Wie alt",
+          "spoken": "wie-alt [viː‿alt]",
+          "type": "linking",
+          "note": "两词元音相邻时词间停顿与喉塞音弱化，自然滑音连读为 wie-alt。"
+        },
+        {
+          "phrase": "ist Lotte",
+          "spoken": "is Lotte [ɪs ˈlɔtə]",
+          "type": "elision",
+          "note": "ist 词尾 t 在辅音 l 前常弱读脱落，直接顺滑过渡到 Lotte。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +81,15 @@
       "startTime": 28.12,
       "endTime": 29.16,
       "german": "– Sie ist acht.",
-      "chinese": "– 她八岁了。"
+      "chinese": "– 她八岁了。",
+      "liaisons": [
+        {
+          "phrase": "ist acht",
+          "spoken": "is-tacht [ɪst‿axt]",
+          "type": "linking",
+          "note": "ist 词尾 t 与 acht 词首元音相连，削弱喉塞音后听感如 is-tacht。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +97,21 @@
       "startTime": 29.24,
       "endTime": 33.6,
       "german": "– Ah, Emma ist auch acht Jahre alt. Ich hab hier Emmas Schlafsack",
-      "chinese": "– 啊，艾玛也八岁了。我这里有艾玛的睡袋"
+      "chinese": "– 啊，艾玛也八岁了。我这儿带着艾玛的睡袋",
+      "liaisons": [
+        {
+          "phrase": "ist auch",
+          "spoken": "is-tauch [ɪst‿aʊ̯x]",
+          "type": "linking",
+          "note": "ist 词尾 t 与 auch 词首元音跨词连读，几乎不留停顿，听作 is-tauch。"
+        },
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "口语中 habe 省略词尾 -e 变为单音节 hab，节奏更轻快紧凑。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +119,15 @@
       "startTime": 33.64,
       "endTime": 35.16,
       "german": "und ihre Isomatte.",
-      "chinese": "和她的睡垫。"
+      "chinese": "还有她的防潮垫。",
+      "liaisons": [
+        {
+          "phrase": "und ihre",
+          "spoken": "un-tihre [ʊnt‿ˈiːʁə]",
+          "type": "linking",
+          "note": "und 词尾清化 t 与 ihre 词首元音连读，削弱停顿后常听作 un-tihre。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -91,7 +143,15 @@
       "startTime": 36.36,
       "endTime": 38.08,
       "german": "– Wo hast du deine Traumfrau kennengelernt?",
-      "chinese": "– 你在哪里遇见你的梦中情人？"
+      "chinese": "– 你是在哪儿认识你的梦中情人的？",
+      "liaisons": [
+        {
+          "phrase": "hast du",
+          "spoken": "has-tu / haste [ˈhastə]",
+          "type": "contraction",
+          "note": "口语中 hast 与 du 常融合连读，仅发一次 t 音且 du 弱化为轻音。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +159,15 @@
       "startTime": 38.64,
       "endTime": 39.6,
       "german": "– Im Fundbüro.",
-      "chinese": "– 在失物招领处。"
+      "chinese": "– 在失物招领处。",
+      "liaisons": [
+        {
+          "phrase": "Im",
+          "spoken": "im [ɪm]",
+          "type": "contraction",
+          "note": "介词 in 与冠词 dem 标准缩合为 Im，口语中短促轻读带出后面名词。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +175,21 @@
       "startTime": 39.68,
       "endTime": 43.52,
       "german": "– Im Fundbüro? Hat sie jemand abgegeben?",
-      "chinese": "– 在失物招领处？有人交了吗？"
+      "chinese": "– 在失物招领处？是有人把她捡去交公了吗？",
+      "liaisons": [
+        {
+          "phrase": "Im",
+          "spoken": "im [ɪm]",
+          "type": "contraction",
+          "note": "in 与 dem 缩合为 Im，非重读位置轻读滑向后面的复合名词。"
+        },
+        {
+          "phrase": "Hat sie",
+          "spoken": "hat-sie [hat‿ziː]",
+          "type": "assimilation",
+          "note": "hat 词尾清塞音 t 与 sie 词首擦音迅速顺滑衔接，sie 易出现轻度清化。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +197,15 @@
       "startTime": 44.2,
       "endTime": 46.04,
       "german": "– Nein, auf gar keinen Fall.",
-      "chinese": "– 不，绝对不。"
+      "chinese": "– 不，绝对不是。",
+      "liaisons": [
+        {
+          "phrase": "keinen Fall",
+          "spoken": "kein-n̩ Fall [kaɪ̯n̩ fal]",
+          "type": "assimilation",
+          "note": "keinen 词尾 -en 常弱化同化为鼻音成音节，与 Fall 连读轻快。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +213,15 @@
       "startTime": 46.08,
       "endTime": 50.32,
       "german": "Nein, sie arbeitet da. Ich habe meine Tasche verloren",
-      "chinese": "不，她在那里工作。我丢了包"
+      "chinese": "不是，她在那儿工作。我把包弄丢了，",
+      "liaisons": [
+        {
+          "phrase": "Ich habe",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "日常快语速中 habe 词尾 -e 常弱读或近乎脱落，轻读带过。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +229,21 @@
       "startTime": 50.36,
       "endTime": 54.44,
       "german": "und ein Mann hat sie abgegeben. Dieser Mann war unser Amor.",
-      "chinese": "一个男人送来了它。这个人就是我们的丘比特。"
+      "chinese": "有位男士捡到并交了过去。这位先生就是我们的爱神丘比特。",
+      "liaisons": [
+        {
+          "phrase": "und ein",
+          "spoken": "un-tein [ʊnt‿aɪ̯n]",
+          "type": "linking",
+          "note": "und 词尾 t 与 ein 词首元音跨词连读，中间不加喉塞顿挫。"
+        },
+        {
+          "phrase": "hat sie",
+          "spoken": "hat-sie [hat‿ziː]",
+          "type": "assimilation",
+          "note": "hat 词尾 t 与 sie 迅速顺滑过渡，几乎不留空隙。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +251,21 @@
       "startTime": 54.48,
       "endTime": 57.12,
       "german": "– Und den Finder der Tasche willst du suchen?",
-      "chinese": "– 你想寻找找到包的人吗？"
+      "chinese": "– 所以你想找那位捡到包的好心人？",
+      "liaisons": [
+        {
+          "phrase": "Und den",
+          "spoken": "un den [ʊn deːn]",
+          "type": "elision",
+          "note": "und 词尾 d 在辅音 d 前吞音，与 den 词首 d 同化连读，轻读带过。"
+        },
+        {
+          "phrase": "willst du",
+          "spoken": "wills-tu / willste [ˈvɪlstə]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与代词 du 口语融合为单音节，仅发一次 t 且 du 弱化。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -155,7 +281,21 @@
       "startTime": 57.96,
       "endTime": 62.16,
       "german": "– Ganz genau. Er hat mein Leben verändert und ich würde mich gerne bedanken.",
-      "chinese": "- 确切地。他改变了我的生活，我要感谢你。"
+      "chinese": "– 没错。他改变了我的人生，我想好好感谢他。",
+      "liaisons": [
+        {
+          "phrase": "Leben",
+          "spoken": "le-bm̩ [ˈleːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在双唇音 b 后同化为双唇鼻音 m 成音节，听感接近 le-bm̩。"
+        },
+        {
+          "phrase": "und ich",
+          "spoken": "un-tich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 词尾 t 与 ich 词首元音顺滑连读，听感如紧凑的 un-tich。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +303,21 @@
       "startTime": 62.2,
       "endTime": 67.8,
       "german": "– Also, wenn du das hörst, edler Finder, dann greif zum Telefon und ruf an.",
-      "chinese": "– 因此，当您听到这句话时，高贵的发现者，请拿起电话拨打。"
+      "chinese": "– 那么，好心的拾包人，如果你听到了这期节目，请拿起电话打给我们吧。",
+      "liaisons": [
+        {
+          "phrase": "zum",
+          "spoken": "zum [t͡sʊm]",
+          "type": "contraction",
+          "note": "介词 zu 与定冠词 dem 缩合为 zum，口语中轻快带过不重读。"
+        },
+        {
+          "phrase": "ruf an",
+          "spoken": "ru-fan [ʁuːf‿an]",
+          "type": "linking",
+          "note": "ruf 词尾 f 与可分前缀 an 词首元音紧密连读，听感接近 ru-fan。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +325,7 @@
       "startTime": 67.84,
       "endTime": 74.0,
       "german": "Die Telefonnummer ist 08007773344.",
-      "chinese": "电话号码是08007773344。"
+      "chinese": "电话号码是 0800 777 33 44。"
     },
     {
       "id": "c22",
@@ -179,7 +333,21 @@
       "startTime": 74.04,
       "endTime": 80.52,
       "german": "Und noch mal: 0800, dann dreimal die Sieben, zweimal die Drei, zweimal die Vier.",
-      "chinese": "又是：0800，然后三次七，两次三，两次四。"
+      "chinese": "我再报一遍：0800，然后三个 7，两个 3，两个 4。",
+      "liaisons": [
+        {
+          "phrase": "noch mal",
+          "spoken": "noch-mal [nɔx maːl]",
+          "type": "assimilation",
+          "note": "高频固定口语短语，两词连成一体快速吐出，作整体节奏连读。"
+        },
+        {
+          "phrase": "Sieben",
+          "spoken": "sie-bm̩ [ˈziːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在 b 后同化为双唇鼻音 m 成音节，报号时省去中间元音。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +355,27 @@
       "startTime": 81.12,
       "endTime": 85.12,
       "german": "Wir machen kurz Werbung und dann wollen wir wissen, wen ihr sucht!",
-      "chinese": "我们会做简短的广告，然后我们想知道您要找谁！"
+      "chinese": "我们先插播一小段广告，回来后我们想听听你们都在找谁！",
+      "liaisons": [
+        {
+          "phrase": "machen",
+          "spoken": "ma-chn̩ [ˈmaxn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 常弱化为成音节鼻音 n，缩短非重读尾音节。"
+        },
+        {
+          "phrase": "und dann",
+          "spoken": "un-dann [ʊn dan]",
+          "type": "assimilation",
+          "note": "und 词尾 d 与 dann 词首 d 同化合并并弱读，只发一个 d 音。"
+        },
+        {
+          "phrase": "wollen wir",
+          "spoken": "wolln wa [vɔln vɐ]",
+          "type": "elision",
+          "note": "口语中 wollen 词尾常弱化缩音，wir 也轻读滑过，连作 wolln wa。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +383,15 @@
       "startTime": 85.16,
       "endTime": 86.48,
       "german": "Ruft an!",
-      "chinese": "称呼！"
+      "chinese": "快来电吧！",
+      "liaisons": [
+        {
+          "phrase": "Ruft an",
+          "spoken": "ruf-tan [ʁuːft‿an]",
+          "type": "linking",
+          "note": "Ruft 词尾 t 与 an 词首元音跨词连读，听感接近有力的 ruf-tan。"
+        }
+      ]
     }
   ]
 }

@@ -11,7 +11,7 @@
       "startTime": 10.44,
       "endTime": 13.04,
       "german": "– Polizeirevier Ost, Brunner hier.",
-      "chinese": "– 东警察局，布伦纳在这里。"
+      "chinese": "– 东区警察局，我是布伦纳。"
     },
     {
       "id": "c2",
@@ -19,7 +19,27 @@
       "startTime": 13.08,
       "endTime": 18.16,
       "german": "Ah, hallo, Lisa. Wie geht’s dir? Was ist los? Geht es Emma nicht gut?",
-      "chinese": "啊，你好，丽莎。你好吗？这是怎么回事？艾玛不舒服吗？"
+      "chinese": "啊，你好，丽莎。你怎么样？怎么了？艾玛不舒服吗？",
+      "liaisons": [
+        {
+          "phrase": "geht’s",
+          "spoken": "geht’s [ɡeːts]",
+          "type": "contraction",
+          "note": "geht es 缩略融合为 geht’s，ts 音紧收干脆，是高频寒暄缩略。"
+        },
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "was 词尾 s 与 ist 首元音连读成 wa-sist，省去中间的喉塞音。"
+        },
+        {
+          "phrase": "Geht es",
+          "spoken": "geh-tes [ɡeːt‿əs]",
+          "type": "linking",
+          "note": "geht 词尾 t 与非重读 es 顺滑连读为 geh-tes，与 geht’s 仅差轻微元音。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +47,21 @@
       "startTime": 18.36,
       "endTime": 22.2,
       "german": "– Doch, keine Sorge! Emma geht es gut. Aber Nico hat ein Problem.",
-      "chinese": "– 是的，别担心！艾玛很好。但尼科有一个问题。"
+      "chinese": "– 没有，别担心！艾玛很好。不过尼科遇到了麻烦。",
+      "liaisons": [
+        {
+          "phrase": "geht es",
+          "spoken": "geh-tes [ɡeːt‿əs]",
+          "type": "linking",
+          "note": "geht 词尾 t 与代词 es 跨词连读为 geh-tes，整体轻快流畅。"
+        },
+        {
+          "phrase": "hat ein",
+          "spoken": "ha-tein [hat‿aɪ̯n]",
+          "type": "linking",
+          "note": "hat 词尾 t 与不定冠词 ein 连读成 ha-tein，切勿在 ein 前刻意停顿。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +69,21 @@
       "startTime": 22.28,
       "endTime": 25.2,
       "german": "Er war auch am Flughafen. Er kommt aus Spanien.",
-      "chinese": "他当时也在机场。他来自西班牙。"
+      "chinese": "他当时也在机场。他来自西班牙。",
+      "liaisons": [
+        {
+          "phrase": "war auch",
+          "spoken": "wa-rauch [vaːɐ̯‿aʊ̯x]",
+          "type": "linking",
+          "note": "war 词尾弱化 r 平滑过渡到 auch，连读为 wa-rauch。"
+        },
+        {
+          "phrase": "kommt aus",
+          "spoken": "komm-taus [kɔmt‿aʊ̯s]",
+          "type": "linking",
+          "note": "kommt 词尾 t 与 aus 跨词连读成 komm-taus，去掉 aus 前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +91,27 @@
       "startTime": 27.28,
       "endTime": 31.08,
       "german": "Ja, genau. Er kommt aus Spanien und er hat ein Problem.",
-      "chinese": "是的，完全正确。他来自西班牙，他有一个问题。"
+      "chinese": "对，没错。他来自西班牙，现在遇到了点麻烦。",
+      "liaisons": [
+        {
+          "phrase": "kommt aus",
+          "spoken": "komm-taus [kɔmt‿aʊ̯s]",
+          "type": "linking",
+          "note": "kommt 词尾 t 与 aus 连读成 komm-taus，跟读时把 t 归入下一音节。"
+        },
+        {
+          "phrase": "und er",
+          "spoken": "un-der [ʊnt‿eːɐ̯]",
+          "type": "linking",
+          "note": "und 词尾清化辅音与 er 连读成 un-der，er 常轻读接近短音。"
+        },
+        {
+          "phrase": "hat ein",
+          "spoken": "ha-tein [hat‿aɪ̯n]",
+          "type": "linking",
+          "note": "hat 词尾 t 与 ein 连读成 ha-tein，口语中非常自然高频。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +119,27 @@
       "startTime": 31.16,
       "endTime": 33.64,
       "german": "Seine Tasche ist weg und er spricht nicht gut Deutsch.",
-      "chinese": "他的包不见了，而且他德语说得不好。"
+      "chinese": "他的包丢了，而且他德语说得不太好。",
+      "liaisons": [
+        {
+          "phrase": "ist weg",
+          "spoken": "is weg [ɪs vɛk]",
+          "type": "elision",
+          "note": "ist 在辅音 w 前常省略词尾 t，听感接近 is weg。"
+        },
+        {
+          "phrase": "und er",
+          "spoken": "un-der [ʊnt‿eːɐ̯]",
+          "type": "linking",
+          "note": "und 词尾与代词 er 跨词连读成 un-der，弱化喉塞音。"
+        },
+        {
+          "phrase": "nicht gut",
+          "spoken": "nich gut [nɪç ɡuːt]",
+          "type": "elision",
+          "note": "nicht 在辅音 g 前常吞掉词尾 t，听起来像 nich gut。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +147,21 @@
       "startTime": 33.68,
       "endTime": 36.96,
       "german": "– Hat er Papiere? Einen Ausweis oder einen Pass?",
-      "chinese": "– 他有证件吗？身份证还是护照？"
+      "chinese": "– 他有证件吗？身份证或者护照？",
+      "liaisons": [
+        {
+          "phrase": "Hat er",
+          "spoken": "ha-ter [hat‿eːɐ̯]",
+          "type": "linking",
+          "note": "hat 词尾 t 与代词 er 连读为 ha-ter，er 轻读成弱化央元音。"
+        },
+        {
+          "phrase": "Einen Ausweis",
+          "spoken": "ei-ne-nAusweis [aɪ̯nən‿ˈaʊ̯svaɪ̯s]",
+          "type": "linking",
+          "note": "einen 词尾 n 与 Ausweis 首元音连读，弱化后也可听成 ’nen Ausweis。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +169,21 @@
       "startTime": 37.04,
       "endTime": 40.44,
       "german": "– Hast du einen Pass? Passport?",
-      "chinese": "– 你有护照吗？护照？"
+      "chinese": "– 你有护照吗？护照？",
+      "liaisons": [
+        {
+          "phrase": "Hast du",
+          "spoken": "has-tu / has-te [hast‿uː]",
+          "type": "contraction",
+          "note": "hast 与 du 融合成一音节，常读作 has-tu 或弱读为 has-te。"
+        },
+        {
+          "phrase": "einen",
+          "spoken": "’nen / ein’n [nən]",
+          "type": "elision",
+          "note": "不定冠词 einen 在日常口语中常吞掉前半部分，缩读成 ’nen。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +191,15 @@
       "startTime": 41.12,
       "endTime": 44.8,
       "german": "Nein. Nicos Pass ist in seiner Tasche.",
-      "chinese": "不，尼科的护照在他的口袋里。"
+      "chinese": "没有。尼科的护照在他的包里。",
+      "liaisons": [
+        {
+          "phrase": "ist in",
+          "spoken": "is-tin [ɪst‿ɪn]",
+          "type": "linking",
+          "note": "ist 词尾 t 与介词 in 跨词连读成 is-tin，弱化 in 前的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +207,15 @@
       "startTime": 45.44,
       "endTime": 47.48,
       "german": "Aber er hat ein Foto von seiner Tante.",
-      "chinese": "但他有一张他姨妈的照片。"
+      "chinese": "不过他有一张他姨妈的照片。",
+      "liaisons": [
+        {
+          "phrase": "hat ein",
+          "spoken": "ha-tein [hat‿aɪ̯n]",
+          "type": "linking",
+          "note": "hat 词尾 t 与 ein 连读为 ha-tein，是陈述句中极高频的连音。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +223,27 @@
       "startTime": 47.52,
       "endTime": 50.68,
       "german": "Sie wohnt auch hier in Deutschland, aber Nico hat die Adresse nicht.",
-      "chinese": "她也住在德国，但尼科不知道地址。"
+      "chinese": "她也住在德国，但尼科没有她的地址。",
+      "liaisons": [
+        {
+          "phrase": "wohnt auch",
+          "spoken": "wohn-tauch [voːnt‿aʊ̯x]",
+          "type": "linking",
+          "note": "wohnt 词尾 t 跨词连读到 auch，听感接近 wohn-tauch。"
+        },
+        {
+          "phrase": "hier in",
+          "spoken": "hie-rin [hiːɐ̯‿ɪn]",
+          "type": "linking",
+          "note": "hier 词尾弱化 r 与介词 in 平滑连读为 hie-rin，不留喉塞音停顿。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 在口语中常吞掉词尾 t，收尾在轻擦音 ch 上。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +251,7 @@
       "startTime": 50.92,
       "endTime": 54.04,
       "german": "– Meine Tante … She has a bicycle shop.",
-      "chinese": "– 我的阿姨……她有一家自行车店。"
+      "chinese": "– 我姨妈……她开了一家自行车店。"
     },
     {
       "id": "c13",
@@ -107,7 +259,15 @@
       "startTime": 54.6,
       "endTime": 57.88,
       "german": "– Seine Tante hat ein Geschäft, ein Fahrradgeschäft.",
-      "chinese": "– 他的姨妈有一家商店，一家自行车店。"
+      "chinese": "– 他的姨妈有一家店，一家自行车店。",
+      "liaisons": [
+        {
+          "phrase": "hat ein",
+          "spoken": "ha-tein [hat‿aɪ̯n]",
+          "type": "linking",
+          "note": "hat 词尾 t 与 ein 跨词连读成 ha-tein，过渡连贯自然。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +275,21 @@
       "startTime": 57.92,
       "endTime": 62.88,
       "german": "– Wir suchen also eine Adresse. Die Frau hat ein Fahrradgeschäft. Richtig?",
-      "chinese": "– 所以我们正在寻找一个地址。这位女士拥有一家自行车店。正确的？"
+      "chinese": "– 也就是说我们要找一个地址。这位女士开了一家自行车店，对吗？",
+      "liaisons": [
+        {
+          "phrase": "suchen also",
+          "spoken": "su-chn̩-also [ˈzuːxn̩‿ˈalzo]",
+          "type": "linking",
+          "note": "suchen 词尾弱化成成音节鼻音后直接连向 also，听感接近 su-chn̩-also。"
+        },
+        {
+          "phrase": "hat ein",
+          "spoken": "ha-tein [hat‿aɪ̯n]",
+          "type": "linking",
+          "note": "hat 词尾 t 与不定冠词 ein 连读成 ha-tein，省去喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +297,15 @@
       "startTime": 62.96,
       "endTime": 65.96,
       "german": "Okay. Dann komm doch mit Nico zur Polizei.",
-      "chinese": "好的。然后和尼科一起去警察局。"
+      "chinese": "好的。那你带尼科来一趟警察局吧。",
+      "liaisons": [
+        {
+          "phrase": "zur",
+          "spoken": "zur [tsʊɐ̯]",
+          "type": "contraction",
+          "note": "介词 zu 与定冠词 der 缩略成 zur，日常常轻读作 tsuɐ̯。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -139,7 +321,7 @@
       "startTime": 67.2,
       "endTime": 68.36,
       "german": "– Gerne. Bis später.",
-      "chinese": "- 很高兴。稍后见。"
+      "chinese": "– 不客气。待会儿见。"
     },
     {
       "id": "c18",
@@ -147,7 +329,7 @@
       "startTime": 68.4,
       "endTime": 69.76,
       "german": "– Bis später!",
-      "chinese": "- 稍后见！"
+      "chinese": "– 待会儿见！"
     },
     {
       "id": "c19",
@@ -155,7 +337,7 @@
       "startTime": 70.68,
       "endTime": 71.28,
       "german": "– Und?",
-      "chinese": "- 和？"
+      "chinese": "– 怎么样？"
     },
     {
       "id": "c20",
@@ -163,7 +345,21 @@
       "startTime": 71.32,
       "endTime": 73.96,
       "german": "Vielleicht kann mein Vater uns helfen.",
-      "chinese": "也许我父亲可以帮助我们。"
+      "chinese": "也许我爸爸能帮我们。",
+      "liaisons": [
+        {
+          "phrase": "Vater uns",
+          "spoken": "Va-te-runs [ˈfaːtɐ‿ʊns]",
+          "type": "linking",
+          "note": "Vater 词尾弱化 r 与 uns 平滑连读成 Va-te-runs，弱化喉塞音。"
+        },
+        {
+          "phrase": "helfen",
+          "spoken": "hel-fn̩ [ˈhɛlfn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在 f 后弱化为成音节鼻音 n̩，中间的 e 不再单独发声。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +367,7 @@
       "startTime": 74.12,
       "endTime": 76.44,
       "german": "Er hilft. He helps.",
-      "chinese": "他帮忙。他帮忙。"
+      "chinese": "他会帮忙的。"
     },
     {
       "id": "c22",
@@ -179,7 +375,7 @@
       "startTime": 77.6,
       "endTime": 78.88,
       "german": "– Super! – Danke!",
-      "chinese": "- 伟大的！ - 谢谢！"
+      "chinese": "– 太棒了！ – 谢谢！"
     },
     {
       "id": "c23",
@@ -187,7 +383,15 @@
       "startTime": 80.28,
       "endTime": 82.28,
       "german": "– Mach’s gut, Lisa. Ciao, Emma.",
-      "chinese": "– 保重，丽莎。你好，艾玛。"
+      "chinese": "– 保重，丽莎。拜拜，艾玛。",
+      "liaisons": [
+        {
+          "phrase": "Mach’s",
+          "spoken": "mach’s [maxs]",
+          "type": "contraction",
+          "note": "mache es 缩略为 Mach’s，词尾连成干脆的清擦音组合 chs。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +399,7 @@
       "startTime": 82.32,
       "endTime": 83.0,
       "german": "– Tschüss, Max!",
-      "chinese": "– 再见，麦克斯！"
+      "chinese": "– 拜拜，麦克斯！"
     },
     {
       "id": "c25",
@@ -203,7 +407,15 @@
       "startTime": 83.04,
       "endTime": 85.12,
       "german": "– Ciao, Nico. Viel Erfolg!",
-      "chinese": "–再见，尼科。祝你好运！"
+      "chinese": "– 拜拜，尼科。祝你顺利！",
+      "liaisons": [
+        {
+          "phrase": "Viel Erfolg",
+          "spoken": "vie-lErfolg [fiːl‿ɛɐ̯ˈfɔlk]",
+          "type": "linking",
+          "note": "viel 词尾 l 跨词连向 Erfolg 首元音，连读成 vie-lErfolg。"
+        }
+      ]
     }
   ]
 }

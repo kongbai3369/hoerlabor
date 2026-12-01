@@ -11,7 +11,7 @@
       "startTime": 9.52,
       "endTime": 10.68,
       "german": "– Hallo.",
-      "chinese": "- 你好。"
+      "chinese": "– 你好。"
     },
     {
       "id": "c2",
@@ -19,7 +19,21 @@
       "startTime": 11.12,
       "endTime": 14.96,
       "german": "– Guten Tag, Ihre Bestellung. Zahlen Sie zusammen oder getrennt?",
-      "chinese": "– 您好，您的订单。你们是一起付款还是分开付款？"
+      "chinese": "– 您好，这是您的外卖。请问是一起付还是分开付？",
+      "liaisons": [
+        {
+          "phrase": "Guten Tag",
+          "spoken": "gu-tn̩ Tag [ɡuːtn̩ taːk]",
+          "type": "assimilation",
+          "note": "guten 词尾发生鼻音同化缩成 tn̩，是常见问候语连读。"
+        },
+        {
+          "phrase": "zusammen oder",
+          "spoken": "zusam-mn‿oder [tsuˈzamn̩‿oːdɐ]",
+          "type": "linking",
+          "note": "zusammen 词尾 n 与 oder 首元音连读，中间不要停顿。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +41,7 @@
       "startTime": 15.0,
       "endTime": 17.0,
       "german": "– Zusammen. Was kostet das?",
-      "chinese": "- 一起。这要花多少钱？"
+      "chinese": "– 一起付。一共多少钱？"
     },
     {
       "id": "c4",
@@ -35,7 +49,7 @@
       "startTime": 17.12,
       "endTime": 23.6,
       "german": "– Gut, Moment. Die drei Pizzen mit Salami sind 22,50.",
-      "chinese": "– 好的，等一下。三份萨拉米披萨22.50。"
+      "chinese": "– 好的，请稍等。三份萨拉米香肠披萨是 22.50 欧元。"
     },
     {
       "id": "c5",
@@ -43,7 +57,15 @@
       "startTime": 24.4,
       "endTime": 28.88,
       "german": "Dann haben wir eine Pizza Thunfisch, eine Pizza Hawaii ohne Schinken: 18 Euro.",
-      "chinese": "然后我们点了金枪鱼披萨，没有火腿的夏威夷披萨：18欧元。"
+      "chinese": "另外还有一份金枪鱼披萨和一份不加火腿的夏威夷披萨：18 欧元。",
+      "liaisons": [
+        {
+          "phrase": "haben wir",
+          "spoken": "ha-bm̩ wir / ham wa [ham vɪɐ̯]",
+          "type": "assimilation",
+          "note": "haben 鼻音双唇同化缩略为 ha-bm̩/ham，与 wir 快速连读。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +73,15 @@
       "startTime": 28.92,
       "endTime": 32.32,
       "german": "Das macht zusammen 40,50 Euro. Zahlen Sie bar oder mit Karte?",
-      "chinese": "总共 40.50 欧元。您用现金还是刷卡支付？"
+      "chinese": "一共是 40.50 欧元。您付现金还是刷卡？",
+      "liaisons": [
+        {
+          "phrase": "bar oder",
+          "spoken": "ba-roder [baːɐ̯‿oːdɐ]",
+          "type": "linking",
+          "note": "bar 词尾轻化并与 oder 首元音连读，选择问句语调更连贯。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +89,15 @@
       "startTime": 32.36,
       "endTime": 35.8,
       "german": "– Ich zahle bar. Hier sind 45 Euro. Das stimmt so.",
-      "chinese": "– 我支付现金。这里是 45 欧元。这是真的。"
+      "chinese": "– 我付现金。这是 45 欧元，不用找零了。",
+      "liaisons": [
+        {
+          "phrase": "stimmt so",
+          "spoken": "stimm-tso [ʃtɪmt zoː]",
+          "type": "assimilation",
+          "note": "词尾 t 与后面清擦音 s 紧贴同化，听感近似塞擦音 ts。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +105,21 @@
       "startTime": 35.84,
       "endTime": 39.2,
       "german": "– Danke! Hier ist die Rechnung. Tschüss.",
-      "chinese": "- 谢谢！这是账单。再见。"
+      "chinese": "– 谢谢！这是收据。再见！",
+      "liaisons": [
+        {
+          "phrase": "Hier ist",
+          "spoken": "hie-rist [hiːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "hier 词尾自然滑入 ist 首元音，语速快时像单个词。"
+        },
+        {
+          "phrase": "ist die",
+          "spoken": "is die [ɪs diː]",
+          "type": "elision",
+          "note": "ist 在辅音 d 前词尾 t 常弱读脱落，直接过渡到 die。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +127,7 @@
       "startTime": 39.24,
       "endTime": 40.04,
       "german": "– Danke.",
-      "chinese": "- 谢谢。"
+      "chinese": "– 谢谢。"
     },
     {
       "id": "c10",
@@ -83,7 +135,7 @@
       "startTime": 40.08,
       "endTime": 43.64,
       "german": "– So … Wer bekommt die Hawaii ohne Schinken?",
-      "chinese": "– 那么……谁能得到没有火腿的夏威夷呢？"
+      "chinese": "– 来……谁点的是不加火腿的夏威夷披萨？"
     },
     {
       "id": "c11",
@@ -91,7 +143,7 @@
       "startTime": 43.68,
       "endTime": 44.8,
       "german": "– Ich!",
-      "chinese": "- 我！"
+      "chinese": "– 我！"
     },
     {
       "id": "c12",
@@ -99,7 +151,7 @@
       "startTime": 46.24,
       "endTime": 47.04,
       "german": "– Tonno?",
-      "chinese": "– 托诺？"
+      "chinese": "– 金枪鱼味的呢？"
     },
     {
       "id": "c13",
@@ -107,7 +159,7 @@
       "startTime": 47.08,
       "endTime": 48.04,
       "german": "– Ja!",
-      "chinese": "- 是的！"
+      "chinese": "– 我点的！"
     },
     {
       "id": "c14",
@@ -115,7 +167,7 @@
       "startTime": 48.6,
       "endTime": 49.52,
       "german": "– Salami?",
-      "chinese": "– 萨拉米香肠？"
+      "chinese": "– 萨拉米香肠披萨呢？"
     },
     {
       "id": "c15",
@@ -123,7 +175,7 @@
       "startTime": 49.56,
       "endTime": 50.72,
       "german": "– Salami, ich!",
-      "chinese": "– 萨拉米，我！"
+      "chinese": "– 萨拉米，我的！"
     },
     {
       "id": "c16",
@@ -131,7 +183,15 @@
       "startTime": 50.76,
       "endTime": 55.24,
       "german": "– Salami! Und noch eine Salami.",
-      "chinese": "– 萨拉米香肠！还有另一个萨拉米香肠。"
+      "chinese": "– 萨拉米香肠！还有一份萨拉米香肠。",
+      "liaisons": [
+        {
+          "phrase": "noch eine",
+          "spoken": "no-cheine [nɔx‿aɪ̯nə]",
+          "type": "linking",
+          "note": "noch 词尾 ch 与 eine 首元音连读，日常口语常缩成 no-ch’ne。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +199,7 @@
       "startTime": 55.28,
       "endTime": 56.76,
       "german": "– Wie viel kostet die Pizza?",
-      "chinese": "– 披萨多少钱？"
+      "chinese": "– 这份披萨多少钱？"
     },
     {
       "id": "c18",
@@ -147,7 +207,21 @@
       "startTime": 56.8,
       "endTime": 61.2,
       "german": "– Zehn Euro plus Trinkgeld. Und du bist eingeladen!",
-      "chinese": "– 十欧元加小费。我们邀请您！"
+      "chinese": "– 十欧元加上小费。不过这顿算我们请你的！",
+      "liaisons": [
+        {
+          "phrase": "Und du",
+          "spoken": "un du [ʊn duː]",
+          "type": "assimilation",
+          "note": "und 词尾 d 与 du 词首合并同化，只发一次清晰浊音 d。"
+        },
+        {
+          "phrase": "bist eingeladen",
+          "spoken": "bis-teingeladen [bɪst‿aɪ̯nɡəlaːdn̩]",
+          "type": "linking",
+          "note": "bist 词尾 t 直接连向 eingeladen 首元音，不要刻意断开。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +229,7 @@
       "startTime": 61.44,
       "endTime": 63.08,
       "german": "– Danke schön!",
-      "chinese": "- 非常感谢！"
+      "chinese": "– 非常感谢！"
     },
     {
       "id": "c20",
@@ -163,7 +237,21 @@
       "startTime": 65.92,
       "endTime": 68.32,
       "german": "– Das ist vielleicht die letzte Pizza, die ich hier essen werde.",
-      "chinese": "– 这可能是我在这里吃的最后一个披萨。"
+      "chinese": "– 这说不定是我在这里吃的最后一顿披萨了。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 与 ist 跨词连读，语流中不加停顿直接滑入。"
+        },
+        {
+          "phrase": "essen",
+          "spoken": "es-sn̩ [ˈɛsn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音，中间元音 e 几乎不发出。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +259,7 @@
       "startTime": 68.36,
       "endTime": 69.76,
       "german": "– Stimmt.",
-      "chinese": "- 真的。"
+      "chinese": "– 是啊。"
     },
     {
       "id": "c22",
@@ -179,7 +267,7 @@
       "startTime": 69.88,
       "endTime": 72.0,
       "german": "– Nawin geht weg.",
-      "chinese": "– 纳温走开。"
+      "chinese": "– 纳温要搬走了。"
     },
     {
       "id": "c23",
@@ -187,7 +275,21 @@
       "startTime": 74.32,
       "endTime": 77.12,
       "german": "– Das ist eine Bye-bye-Party?",
-      "chinese": "– 这是告别派对吗？"
+      "chinese": "– 这是告别派对吗？",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 词尾与 ist 首元音连读，句首表达更轻快自然。"
+        },
+        {
+          "phrase": "ist eine",
+          "spoken": "is-teine [ɪst‿aɪ̯nə]",
+          "type": "linking",
+          "note": "ist 词尾 t 与 eine 连读，语速快时常弱化为 is-t’ne。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +297,7 @@
       "startTime": 77.16,
       "endTime": 79.68,
       "german": "– Eine Abschiedsparty.",
-      "chinese": "– 告别聚会。"
+      "chinese": "– 是告别派对。"
     },
     {
       "id": "c25",
@@ -203,7 +305,7 @@
       "startTime": 79.76,
       "endTime": 81.96,
       "german": "– Abschiedsparty.",
-      "chinese": "– 告别聚会。"
+      "chinese": "– 告别派对。"
     },
     {
       "id": "c26",
@@ -211,7 +313,21 @@
       "startTime": 82.6,
       "endTime": 84.12,
       "german": "– Guten Appetit jetzt!",
-      "chinese": "– 现在就尽情享用吧！"
+      "chinese": "– 好啦，大家快趁热吃吧！",
+      "liaisons": [
+        {
+          "phrase": "Guten Appetit",
+          "spoken": "gu-tn̩ Appetit [ɡuːtn̩‿apeˈtiːt]",
+          "type": "assimilation",
+          "note": "guten 词尾发生鼻音同化并直接连向 Appetit，是高频祝福连音。"
+        },
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "口语中 jetzt 词尾的 t 常吞音脱落，听感接近 jetz。"
+        }
+      ]
     }
   ]
 }

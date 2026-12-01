@@ -11,7 +11,21 @@
       "startTime": 38.12,
       "endTime": 43.32,
       "german": "– Aber wir können die Tasche nicht mitnehmen. Das ist nicht unsere Tasche!",
-      "chinese": "– 但我们不能随身携带包。这不是我们的包！"
+      "chinese": "– 可我们不能把包拿走。这不是我们的包！",
+      "liaisons": [
+        {
+          "phrase": "nicht mitnehmen",
+          "spoken": "nich mit-ne-hm̩ [nɪç ˈmɪtneːmən]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在辅音 m 前常弱读脱落，整体一气呵成。"
+        },
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 首元音连读，常进一步弱读为 da-sis。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,21 @@
       "startTime": 46.08,
       "endTime": 48.0,
       "german": "– Doch. Wir haben sie gefunden.",
-      "chinese": "- 但。我们找到了她。"
+      "chinese": "– 怎么不能，这包是我们捡到的。",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "口语中 b 后的 -en 极易同化为双唇鼻音 m̩，甚至缩成 ham。"
+        },
+        {
+          "phrase": "gefunden",
+          "spoken": "ge-fun-dn̩ [ɡəˈfʊndn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 省略元音 e，与 d 同化连成成音节鼻音 n̩。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +55,15 @@
       "startTime": 48.04,
       "endTime": 50.52,
       "german": "– Aber sie gehört uns nicht.",
-      "chinese": "– 但它不属于我们。"
+      "chinese": "– 可它又不是咱们的。",
+      "liaisons": [
+        {
+          "phrase": "gehört uns",
+          "spoken": "ge-hör-tuns [ɡəˈhøːɐ̯t‿ʊns]",
+          "type": "linking",
+          "note": "gehört 尾音 t 与 uns 首元音连读，避免元音前生硬停顿。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +71,15 @@
       "startTime": 50.68,
       "endTime": 53.12,
       "german": "– Wir nehmen nur das, was wir brauchen.",
-      "chinese": "– 我们只拿我们需要的东西。"
+      "chinese": "– 我们只拿自己用得着的东西。",
+      "liaisons": [
+        {
+          "phrase": "brauchen",
+          "spoken": "brau-chn̩ [ˈbʁaʊ̯xn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化省去元音 e，在 ch 后直接发成成音节鼻音 n̩。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +87,15 @@
       "startTime": 53.16,
       "endTime": 55.4,
       "german": "– Nur, was wir brauchen!",
-      "chinese": "– 只有我们需要的！"
+      "chinese": "– 只拿我们需要的！",
+      "liaisons": [
+        {
+          "phrase": "brauchen",
+          "spoken": "brau-chn̩ [ˈbʁaʊ̯xn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读缩成成音节鼻音 n̩，句末收音短促自然。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +103,21 @@
       "startTime": 55.44,
       "endTime": 60.56,
       "german": "– Im Oktober ist es schon kalt und im November wird es immer kälter",
-      "chinese": "– 十月已经很冷了，十一月会更冷"
+      "chinese": "– 十月就已经很冷了，十一月还会越来越冷",
+      "liaisons": [
+        {
+          "phrase": "ist es",
+          "spoken": "is-tes / i-ses [ˈɪst‿əs]",
+          "type": "linking",
+          "note": "ist 与弱读代词 es 紧密连读，快语速中 t 音可轻化。"
+        },
+        {
+          "phrase": "wird es",
+          "spoken": "wir-des [vɪʁt‿əs]",
+          "type": "linking",
+          "note": "wird 尾音与弱读的 es 连读，注意把代词轻带过去即可。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +125,21 @@
       "startTime": 60.6,
       "endTime": 61.88,
       "german": "und ich will nicht frieren!",
-      "chinese": "我不想被冻住！"
+      "chinese": "我可不想挨冻！",
+      "liaisons": [
+        {
+          "phrase": "und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "连词 und 尾音与 ich 首元音自然连读，两词合为一拍。"
+        },
+        {
+          "phrase": "nicht frieren",
+          "spoken": "nich frie-rn̩ [nɪç ˈfʁiːʁn̩]",
+          "type": "elision",
+          "note": "nicht 尾音 -t 在辅音 f 前常脱落，后词词尾弱读为 n̩。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +147,15 @@
       "startTime": 61.92,
       "endTime": 66.0,
       "german": "– Im letzten Jahr war es wirklich schlimm mit der Kälte.",
-      "chinese": "– 去年天气真的很冷。"
+      "chinese": "– 去年冷得真是够呛。",
+      "liaisons": [
+        {
+          "phrase": "war es",
+          "spoken": "wa-res [vaːʁ‿əs]",
+          "type": "linking",
+          "note": "war 与非重读的 es 顺滑连读，不刻意停顿发喉塞音。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +163,15 @@
       "startTime": 66.04,
       "endTime": 69.08,
       "german": "Besonders im Dezember und Januar.",
-      "chinese": "尤其是十二月和一月。"
+      "chinese": "尤其是十二月和一月。",
+      "liaisons": [
+        {
+          "phrase": "und Januar",
+          "spoken": "un Ja-nuar [ʊn ˈjanuaːɐ̯]",
+          "type": "elision",
+          "note": "und 词尾 -d 在辅音 j 前常弱读脱落，仅留鼻音 n 过渡。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +179,21 @@
       "startTime": 69.12,
       "endTime": 73.12,
       "german": "– Im Dezember und Januar ist es immer am kältesten!",
-      "chinese": "– 十二月和一月总是最冷的！"
+      "chinese": "– 十二月和一月总是最冷的！",
+      "liaisons": [
+        {
+          "phrase": "ist es",
+          "spoken": "is-tes / i-ses [ˈɪst‿əs]",
+          "type": "linking",
+          "note": "ist 与弱读代词 es 连读为一体，快语速时 t 常轻化。"
+        },
+        {
+          "phrase": "kältesten",
+          "spoken": "käl-tes-tn̩ [ˈkɛltəstn̩]",
+          "type": "assimilation",
+          "note": "最高级词尾 -en 弱读省去 e，直接由 t 过渡到鼻音 n̩。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +201,21 @@
       "startTime": 79.92,
       "endTime": 82.68,
       "german": "– Das ist schöner als mein Hemd.",
-      "chinese": "– 这比我的衬衫好。"
+      "chinese": "– 这件比我的衬衫好看。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 首元音连读，常进一步弱读为 da-sis。"
+        },
+        {
+          "phrase": "schöner als",
+          "spoken": "schö-ne-rals [ˈʃøːnɐ‿als]",
+          "type": "linking",
+          "note": "词尾央元音 -er 与 als 平滑衔接，弱化元音间的顿挫感。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +223,15 @@
       "startTime": 82.72,
       "endTime": 84.8,
       "german": "– Dein Hemd ist ja auch schon alt.",
-      "chinese": "– 你的衬衫已经旧了。"
+      "chinese": "– 你的衬衫本来也已经旧了。",
+      "liaisons": [
+        {
+          "phrase": "ist ja",
+          "spoken": "is ja [ɪs jaː]",
+          "type": "elision",
+          "note": "ist 词尾 -t 在辅音 j 前常脱落，读成短促的 is ja。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +239,15 @@
       "startTime": 84.88,
       "endTime": 86.28,
       "german": "– Deswegen!",
-      "chinese": "- 因为这！"
+      "chinese": "– 所以嘛！",
+      "liaisons": [
+        {
+          "phrase": "Deswegen",
+          "spoken": "des-we-gn̩ / -ŋ [ˈdɛsveːɡŋ̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在软腭音 g 后常同化为软腭鼻音 ŋ̍，不发元音 e。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +255,21 @@
       "startTime": 86.32,
       "endTime": 90.08,
       "german": "Ich brauch ein neues! Für den Frühling!",
-      "chinese": "我需要一个新的！为了春天！"
+      "chinese": "我正需要件新的呢！留着春天穿！",
+      "liaisons": [
+        {
+          "phrase": "Ich brauch",
+          "spoken": "ich brauch [ɪç bʁaʊ̯x]",
+          "type": "elision",
+          "note": "口语中直接省略 brauche 词尾 -e，语气更加干脆。"
+        },
+        {
+          "phrase": "brauch ein",
+          "spoken": "brau-chein [bʁaʊ̯x‿aɪ̯n]",
+          "type": "linking",
+          "note": "brauch 尾音 ch 与冠词 ein 连读，冠词轻读即可。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +277,15 @@
       "startTime": 90.16,
       "endTime": 91.92,
       "german": "– Nimm es mit! Nimm es mit!",
-      "chinese": "– 随身携带！随身携带！"
+      "chinese": "– 拿着吧！快拿走！",
+      "liaisons": [
+        {
+          "phrase": "Nimm es",
+          "spoken": "nim-mes / nimms [nɪm‿əs]",
+          "type": "linking",
+          "note": "nimm 与代词 es 紧促连读，日常口语常直接缩读成 nimms。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +293,15 @@
       "startTime": 92.36,
       "endTime": 94.32,
       "german": "– Aber nur, was wir brauchen.",
-      "chinese": "– 但只是我们需要的。"
+      "chinese": "– 不过只拿我们需要的。",
+      "liaisons": [
+        {
+          "phrase": "brauchen",
+          "spoken": "brau-chn̩ [ˈbʁaʊ̯xn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 省略元音 e，直接同化为成音节鼻音 n̩ 收尾。"
+        }
+      ]
     }
   ]
 }

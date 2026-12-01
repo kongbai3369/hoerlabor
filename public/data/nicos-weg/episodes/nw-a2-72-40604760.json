@@ -11,7 +11,15 @@
       "startTime": 6.84,
       "endTime": 10.28,
       "german": "– Ja, komm! Leg den Ball rüber.",
-      "chinese": "– 是的，来吧！把球放在上面。"
+      "chinese": "– 对，快！把球传过去。",
+      "liaisons": [
+        {
+          "phrase": "Leg den",
+          "spoken": "leg-dn̩ [leːk dn̩]",
+          "type": "assimilation",
+          "note": "den 弱读并与前词尾音 g 相接，整体滑向鼻音 n̩。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 10.72,
       "endTime": 14.28,
       "german": "Komm! Ah! Aber der macht ’n absolut großartiges Spiel heute.",
-      "chinese": "来！呃！但他今天打出了一场绝对精彩的比赛。"
+      "chinese": "上啊！哎呀！不过他今天踢得真是太精彩了。",
+      "liaisons": [
+        {
+          "phrase": "’n absolut",
+          "spoken": "n-absolut [n̩‿apzoˈluːt]",
+          "type": "contraction",
+          "note": "ein 缩略为 ’n 后与 absolut 首元音连读，发成 nabsolut。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,15 @@
       "startTime": 14.32,
       "endTime": 16.4,
       "german": "– Der Müller ist heute aber auch total gut drauf.",
-      "chinese": "——磨坊主今天心情也很好。"
+      "chinese": "– 穆勒今天状态也特别好。",
+      "liaisons": [
+        {
+          "phrase": "aber auch",
+          "spoken": "a-berauch [ˈaːbɐ‿aʊ̯x]",
+          "type": "linking",
+          "note": "aber 尾音与 auch 首元音顺滑连接，减少中间停顿感。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +59,7 @@
       "startTime": 17.52,
       "endTime": 19.32,
       "german": "Ja, komm, schieß! – Ja!",
-      "chinese": "是的，来吧，射击！ - 是的！"
+      "chinese": "对，快，射门！ – 好球！"
     },
     {
       "id": "c5",
@@ -43,7 +67,7 @@
       "startTime": 19.36,
       "endTime": 20.68,
       "german": "– Ah …",
-      "chinese": "- 呃……"
+      "chinese": "– 哎呀……"
     },
     {
       "id": "c6",
@@ -51,7 +75,7 @@
       "startTime": 20.84,
       "endTime": 22.08,
       "german": "– Mega Chance …",
-      "chinese": "– 巨大的机会……"
+      "chinese": "– 绝佳机会……"
     },
     {
       "id": "c7",
@@ -59,7 +83,15 @@
       "startTime": 22.36,
       "endTime": 24.4,
       "german": "– Und zurück! Komm, laufen, Jungs!",
-      "chinese": "– 然后回来！来吧，奔跑吧，孩子们！"
+      "chinese": "– 快回防！跑起来啊，小伙子们！",
+      "liaisons": [
+        {
+          "phrase": "laufen",
+          "spoken": "lau-fn̩ [ˈlaʊ̯fn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在唇齿音 f 后同化为成音节鼻音 n̩，省去央元音。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +99,15 @@
       "startTime": 24.6,
       "endTime": 25.96,
       "german": "So rennen doch keine Weltmeister!",
-      "chinese": "世界冠军都没有这样跑！"
+      "chinese": "世界冠军踢球可不是这么跑的！",
+      "liaisons": [
+        {
+          "phrase": "rennen",
+          "spoken": "ren-n̩ [ˈʁɛnən -> ˈʁɛnn̩]",
+          "type": "assimilation",
+          "note": "双写 n 后的 -en 同化并入鼻音收尾，只拖长鼻音即可。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +115,21 @@
       "startTime": 26.0,
       "endTime": 28.56,
       "german": "– Jetzt nicht aufgeben!",
-      "chinese": "– 现在不要放弃！"
+      "chinese": "– 这会儿可别放弃！",
+      "liaisons": [
+        {
+          "phrase": "Jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "jetzt 词尾 -t 常在快语速中吞掉，只发成 jetz。"
+        },
+        {
+          "phrase": "nicht aufgeben",
+          "spoken": "ni-chaufgebm̩ [nɪç‿ˈaʊ̯fɡeːbm̩]",
+          "type": "linking",
+          "note": "nicht 吞掉尾音 t 成 nich，并与 aufgeben 首元音连读。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +137,21 @@
       "startTime": 30.88,
       "endTime": 34.12,
       "german": "– Selmas Vater weiß jetzt, dass sie sich mit mir trifft.",
-      "chinese": "– 塞尔玛的父亲现在知道她正在见我。"
+      "chinese": "– 塞尔玛她爸现在知道她跟我见面了。",
+      "liaisons": [
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "口语中 jetzt 常省略末位 -t，读成短促的 jetz。"
+        },
+        {
+          "phrase": "mit mir",
+          "spoken": "mit-mir [mɪt mɪɐ̯]",
+          "type": "assimilation",
+          "note": "mit 尾音 t 在鼻音 m 前弱化顺滑过渡，快速带出 mir。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +159,15 @@
       "startTime": 34.92,
       "endTime": 36.0,
       "german": "– Na und? Sie ist doch erwachsen.",
-      "chinese": "- 所以呢？她毕竟是成年人了。"
+      "chinese": "– 那又怎样？她好歹也是个成年人了。",
+      "liaisons": [
+        {
+          "phrase": "ist doch",
+          "spoken": "is-doch [ɪs dɔx]",
+          "type": "elision",
+          "note": "ist 在浊辅音 d 前常吞掉词尾 -t，连成轻松的 is doch。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +175,21 @@
       "startTime": 36.04,
       "endTime": 38.2,
       "german": "Und außerdem seid ihr nur Freunde, oder?",
-      "chinese": "而且，你们只是朋友，对吧？"
+      "chinese": "而且你们俩不就只是朋友吗？",
+      "liaisons": [
+        {
+          "phrase": "Und außerdem",
+          "spoken": "un-taußerdem [ʊnt‿ˈaʊ̯sɐdeːm]",
+          "type": "linking",
+          "note": "Und 尾音与 außerdem 首元音直接连读，几乎听不出断开。"
+        },
+        {
+          "phrase": "seid ihr",
+          "spoken": "sei-tihr [zaɪ̯t‿iːɐ̯]",
+          "type": "linking",
+          "note": "seid 尾音清化后与 ihr 连读成 sei-tihr，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +197,21 @@
       "startTime": 39.72,
       "endTime": 42.96,
       "german": "– So einfach ist das nicht. Ihre Eltern sind sehr streng.",
-      "chinese": "——事情没那么简单。她的父母非常严格。"
+      "chinese": "– 事情没那么简单。她父母管得很严。",
+      "liaisons": [
+        {
+          "phrase": "ist das",
+          "spoken": "is-das [ɪs das]",
+          "type": "elision",
+          "note": "ist 尾音 t 在 d 前常发生吞音弱化，连成 is das。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 照常省略词尾 -t，轻读收在 nich 上。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +219,15 @@
       "startTime": 43.2,
       "endTime": 45.16,
       "german": "Sie sind sauer, wenn sie sich mit mir trifft.",
-      "chinese": "当她见到我时他们会生气。"
+      "chinese": "只要她跟我见面，他们就会生气。",
+      "liaisons": [
+        {
+          "phrase": "mit mir",
+          "spoken": "mit-mir [mɪt mɪɐ̯]",
+          "type": "assimilation",
+          "note": "mit 尾音在双唇音 m 前不完全爆破，自然滑向 mir。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +235,15 @@
       "startTime": 45.2,
       "endTime": 47.12,
       "german": "Und sind sie sauer, darf Selma nicht rausgehen.",
-      "chinese": "如果他们生气了，塞尔玛就不能出去。"
+      "chinese": "他们一生气，就不准塞尔玛出门。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "nicht 在小舌音 r 前常吞掉词尾 -t，连读成 nich rausgehen。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +251,21 @@
       "startTime": 47.4,
       "endTime": 49.24,
       "german": "Und darf Selma nicht rausgehen, seh ich sie nicht.",
-      "chinese": "如果塞尔玛不被允许出去，我就不会见到她。"
+      "chinese": "塞尔玛出不来，我就见不到她了。",
+      "liaisons": [
+        {
+          "phrase": "seh ich",
+          "spoken": "se-hich [zeː‿ɪç]",
+          "type": "elision",
+          "note": "sehe 吞掉词尾 -e 后直接与 ich 连读，省去中间停顿。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句尾 nicht 弱读吞掉末位 -t，听感接近 nich。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +273,7 @@
       "startTime": 49.28,
       "endTime": 50.36,
       "german": "– Ah …",
-      "chinese": "- 呃……"
+      "chinese": "– 哦……"
     },
     {
       "id": "c18",
@@ -147,7 +281,21 @@
       "startTime": 50.48,
       "endTime": 54.12,
       "german": "– Und wenn du sie nicht siehst, dann … Ich hab schon verstanden.",
-      "chinese": "– 如果你没有看到它们，那么……我明白了。"
+      "chinese": "– 要是你见不到她，那就……我明白你的意思了。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "nicht 在辅音前习惯吞掉尾音 -t，读成短促的 nich。"
+        },
+        {
+          "phrase": "hab",
+          "spoken": "hab [haːp]",
+          "type": "elision",
+          "note": "habe 口语省去词尾 -e 缩成 hab，轻快带出后面的 schon。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +303,21 @@
       "startTime": 58.6,
       "endTime": 62.6,
       "german": "Heute hast du verloren, morgen wirst du wieder gewinnen, okay?",
-      "chinese": "今天你输了，明天你又赢了，好吗？"
+      "chinese": "今天你输了算什么，明天你还能赢回来，行吧？",
+      "liaisons": [
+        {
+          "phrase": "hast du",
+          "spoken": "has-tu / has-te [hastu / hastə]",
+          "type": "contraction",
+          "note": "hast 与 du 口语常融合为 has-tu 或弱读为 has-te。"
+        },
+        {
+          "phrase": "wirst du",
+          "spoken": "wirs-tu / wirs-te [vɪʁstu / vɪʁstə]",
+          "type": "contraction",
+          "note": "wirst 与 du 同理常缩并连读，听感接近 wirs-tu 或 wirs-te。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +325,21 @@
       "startTime": 64.96,
       "endTime": 67.6,
       "german": "– Eislaufen fällt aus. Und alles andere auch.",
-      "chinese": "– 滑冰被取消。还有其他一切。"
+      "chinese": "– 滑冰泡汤了。其他所有计划也都吹了。",
+      "liaisons": [
+        {
+          "phrase": "fällt aus",
+          "spoken": "fäll-taus [fɛlt‿aʊ̯s]",
+          "type": "linking",
+          "note": "fällt 尾音 t 与可分前缀 aus 首元音直接连读。"
+        },
+        {
+          "phrase": "Und alles",
+          "spoken": "un-talles [ʊnt‿ˈaləs]",
+          "type": "linking",
+          "note": "Und 尾音在元音前清晰并连读为 un-talles，一气呵成。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +347,7 @@
       "startTime": 67.64,
       "endTime": 68.92,
       "german": "Sorry, Nico.",
-      "chinese": "对不起，尼科。"
+      "chinese": "真抱歉，尼科。"
     },
     {
       "id": "c22",
@@ -179,7 +355,7 @@
       "startTime": 69.04,
       "endTime": 70.76,
       "german": "– Tor!",
-      "chinese": "- 目标！"
+      "chinese": "– 球进了！"
     },
     {
       "id": "c23",

@@ -11,7 +11,15 @@
       "startTime": 7.08,
       "endTime": 9.84,
       "german": "– Wie lange haben Sie Frau González nicht mehr gesehen?",
-      "chinese": "– 您有多久没见到冈萨雷斯女士了？"
+      "chinese": "– 您有多久没见到冈萨雷斯女士了？",
+      "liaisons": [
+        {
+          "phrase": "haben Sie",
+          "spoken": "ha-bm̩ Sie [ˈhaːbm̩ ziː]",
+          "type": "assimilation",
+          "note": "haben 在快语速中同化缩读为 ha-bm̩，随后紧接 Sie。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,7 @@
       "startTime": 11.04,
       "endTime": 13.88,
       "german": "– Ungefähr zwei Wochen.",
-      "chinese": "– 大约两周。"
+      "chinese": "– 大约两周了。"
     },
     {
       "id": "c3",
@@ -27,7 +35,7 @@
       "startTime": 14.76,
       "endTime": 16.12,
       "german": "– Und …",
-      "chinese": "- 和 …"
+      "chinese": "– 那……"
     },
     {
       "id": "c4",
@@ -35,7 +43,15 @@
       "startTime": 19.32,
       "endTime": 21.8,
       "german": "hat sie denn nicht gesagt, wohin sie geht?",
-      "chinese": "她没说要去哪里吗？"
+      "chinese": "她难道没说过要去哪儿吗？",
+      "liaisons": [
+        {
+          "phrase": "nicht gesagt",
+          "spoken": "nich gesagt [nɪç ɡəˈzaːkt]",
+          "type": "elision",
+          "note": "nicht 在辅音 g 前常脱落词尾 -t，听感上轻快读作 nich。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +59,15 @@
       "startTime": 21.84,
       "endTime": 23.68,
       "german": "Wissen Sie nicht, ob sie verreisen wollte?",
-      "chinese": "不知道她是否想去旅游？"
+      "chinese": "您不知道她是不是打算出趟远门吗？",
+      "liaisons": [
+        {
+          "phrase": "Wissen Sie",
+          "spoken": "wis-sn̩ Sie [ˈvɪsn̩ ziː]",
+          "type": "assimilation",
+          "note": "wissen 词尾 -en 弱化为成音节 n̩，与后面的 Sie 紧凑衔接。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +75,15 @@
       "startTime": 23.72,
       "endTime": 26.12,
       "german": "– Nein, sie hat uns nichts gesagt.",
-      "chinese": "– 不，她什么也没告诉我们。"
+      "chinese": "– 没有，她什么也没跟我们说。",
+      "liaisons": [
+        {
+          "phrase": "hat uns",
+          "spoken": "ha-tuns [hat‿ʊns]",
+          "type": "linking",
+          "note": "hat 尾音 -t 与弱读代词 uns 首元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +91,15 @@
       "startTime": 27.28,
       "endTime": 29.72,
       "german": "– Warum haben Sie die Polizei nicht früher informiert?",
-      "chinese": "– 你为什么不早点通知警方？"
+      "chinese": "– 您为什么不早点报警呢？",
+      "liaisons": [
+        {
+          "phrase": "haben Sie",
+          "spoken": "ha-bm̩ Sie [ˈhaːbm̩ ziː]",
+          "type": "assimilation",
+          "note": "haben 同化为双唇鼻音收尾 ha-bm̩，紧接尊称 Sie。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +107,15 @@
       "startTime": 29.88,
       "endTime": 32.44,
       "german": "– Na ja. Jeder kann mal zwei Wochen weg sein, oder?",
-      "chinese": "- 那好吧。每个人都可以离开两周，对吗？"
+      "chinese": "– 哎呀，谁都有可能离开个一两周嘛，对吧？",
+      "liaisons": [
+        {
+          "phrase": "kann mal",
+          "spoken": "kan-mal [kan maːl]",
+          "type": "assimilation",
+          "note": "kann 与语气词 mal 同化连缀，鼻音顺滑过渡不停顿。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +123,21 @@
       "startTime": 33.16,
       "endTime": 35.52,
       "german": "– Haben Sie ihre Handynummer? Haben Sie sie angerufen?",
-      "chinese": "– 你有她的手机号码吗？你给她打电话了吗？"
+      "chinese": "– 您有她的手机号吗？您给她打过电话吗？",
+      "liaisons": [
+        {
+          "phrase": "Haben Sie",
+          "spoken": "ha-bm̩ Sie [ˈhaːbm̩ ziː]",
+          "type": "assimilation",
+          "note": "haben 尾音同化为双唇鼻音 m̩，快速衔接代词 Sie。"
+        },
+        {
+          "phrase": "sie angerufen",
+          "spoken": "sie-an-ge-ru-fn̩ [ziː‿ˈanɡəʁuːfn̩]",
+          "type": "linking",
+          "note": "代词 sie 与动词前缀 an- 之间弱化喉塞音，元音连贯过渡。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +145,15 @@
       "startTime": 35.6,
       "endTime": 37.68,
       "german": "– Ja, aber ich erreiche sie nicht.",
-      "chinese": "– 是的，但我联系不到她。"
+      "chinese": "– 打过，但我联系不上她。",
+      "liaisons": [
+        {
+          "phrase": "ich erreiche",
+          "spoken": "i-cher-rei-che [ɪç‿ɛɐ̯ˈʁaɪ̯çə]",
+          "type": "linking",
+          "note": "ich 词尾擦音 [ç] 与 erreiche 首元音连读，不中断气流。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +161,15 @@
       "startTime": 47.04,
       "endTime": 48.72,
       "german": "Das sind meine Eltern.",
-      "chinese": "这是我的父母。"
+      "chinese": "这就是我的父母。",
+      "liaisons": [
+        {
+          "phrase": "Das sind",
+          "spoken": "das-sind [das zɪnt]",
+          "type": "assimilation",
+          "note": "das 尾音 -s 与 sind 词首 s- 同部位擦音连缀合并，顺滑过渡。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +177,15 @@
       "startTime": 50.44,
       "endTime": 52.32,
       "german": "– Was machen denn Ihre Eltern?",
-      "chinese": "– 你的父母在做什么？"
+      "chinese": "– 那您的父母是做什么工作的？",
+      "liaisons": [
+        {
+          "phrase": "denn Ihre",
+          "spoken": "den-nih-re [dɛn‿ˈiːʁə]",
+          "type": "linking",
+          "note": "denn 尾鼻音 -n 与 Ihre 首元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +193,21 @@
       "startTime": 52.8,
       "endTime": 55.04,
       "german": "– Mein Vater ist Anwalt und meine Mutter Ingenieurin.",
-      "chinese": "– 我的父亲是一名律师，我的母亲是一名工程师。"
+      "chinese": "– 我父亲是律师，我母亲是工程师。",
+      "liaisons": [
+        {
+          "phrase": "ist Anwalt",
+          "spoken": "is-tAn-walt [ɪst‿ˈanvalt]",
+          "type": "linking",
+          "note": "ist 词尾 -t 与 Anwalt 首元音连读，取消词间停顿。"
+        },
+        {
+          "phrase": "und meine",
+          "spoken": "un mei-ne [ʊn ˈmaɪ̯nə]",
+          "type": "elision",
+          "note": "und 在辅音 m 前常吞掉词尾 -d，弱读为 un。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +215,27 @@
       "startTime": 55.12,
       "endTime": 59.68,
       "german": "– Glauben Sie, dass Ihre Tante in Spanien ist und Ihre Eltern besucht?",
-      "chinese": "– 你认为你的阿姨正在西班牙探望你的父母吗？"
+      "chinese": "– 您觉得您的姑妈是不是去了西班牙，去探望您父母了？",
+      "liaisons": [
+        {
+          "phrase": "Glauben Sie",
+          "spoken": "glau-bm̩ Sie [ˈɡlaʊ̯bm̩ ziː]",
+          "type": "assimilation",
+          "note": "glauben 同化为双唇鼻音收尾 glau-bm̩，随后紧接 Sie。"
+        },
+        {
+          "phrase": "dass Ihre",
+          "spoken": "das-sIh-re [das‿ˈiːʁə]",
+          "type": "linking",
+          "note": "dass 尾音 -s 与 Ihre 首元音直接连读，不再做喉塞停顿。"
+        },
+        {
+          "phrase": "Spanien ist",
+          "spoken": "Spa-nien-ist [ˈʃpaːni̯ən‿ɪst]",
+          "type": "linking",
+          "note": "Spanien 词尾鼻音 -n 与 ist 首元音顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +243,21 @@
       "startTime": 59.72,
       "endTime": 61.76,
       "german": "Können Sie Ihre Eltern anrufen und fragen?",
-      "chinese": "可以打电话给你父母问问吗？"
+      "chinese": "您能给您父母打个电话问一下吗？",
+      "liaisons": [
+        {
+          "phrase": "Können Sie",
+          "spoken": "kön-nən Sie [ˈkœnən ziː]",
+          "type": "assimilation",
+          "note": "können 词尾 -en 弱化为鼻音 n̩，与后面的 Sie 紧凑连读。"
+        },
+        {
+          "phrase": "Eltern anrufen",
+          "spoken": "El-tern-an-ru-fn̩ [ˈɛltɐn‿ˈanʁuːfn̩]",
+          "type": "linking",
+          "note": "Eltern 尾鼻音 -n 与 anrufen 首元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +265,15 @@
       "startTime": 61.8,
       "endTime": 63.4,
       "german": "– Sie ist sicher nicht dort.",
-      "chinese": "– 她肯定不在那儿。"
+      "chinese": "– 她肯定不在那儿。",
+      "liaisons": [
+        {
+          "phrase": "Sie ist",
+          "spoken": "Sie-ist [ziː‿ɪst]",
+          "type": "linking",
+          "note": "Sie 结尾长元音直接滑向 ist 首元音，喉塞音明显弱化。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +281,15 @@
       "startTime": 63.88,
       "endTime": 65.72,
       "german": "Der Kontakt ist nicht sehr gut.",
-      "chinese": "联系不是很好。"
+      "chinese": "他们之间联系不太密切。",
+      "liaisons": [
+        {
+          "phrase": "Kontakt ist",
+          "spoken": "Kon-tak-tist [kɔnˈtakt‿ɪst]",
+          "type": "linking",
+          "note": "Kontakt 词尾 -t 与 ist 首元音连读，气流连续不停。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +297,15 @@
       "startTime": 67.88,
       "endTime": 70.36,
       "german": "– Wo in Spanien wohnen Ihre Eltern?",
-      "chinese": "– 你的父母住在西班牙哪里？"
+      "chinese": "– 您的父母住在西班牙哪里？",
+      "liaisons": [
+        {
+          "phrase": "wohnen Ihre",
+          "spoken": "woh-nən-Ih-re [ˈvoːnən‿ˈiːʁə]",
+          "type": "linking",
+          "note": "wohnen 尾鼻音 -n 与 Ihre 首元音连读，取消喉塞音。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +313,15 @@
       "startTime": 71.32,
       "endTime": 73.04,
       "german": "– Meine Eltern wohnen in Sevilla.",
-      "chinese": "– 我的父母住在塞维利亚。"
+      "chinese": "– 我父母住在塞维利亚。",
+      "liaisons": [
+        {
+          "phrase": "wohnen in",
+          "spoken": "woh-nən-in [ˈvoːnən‿ɪn]",
+          "type": "linking",
+          "note": "wohnen 尾鼻音 -n 与介词 in 首元音顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +329,15 @@
       "startTime": 73.84,
       "endTime": 77.16,
       "german": "– Hm. Na dann schauen Sie mal hier.",
-      "chinese": "– 嗯。那就看看这里吧。"
+      "chinese": "– 嗯……那您看看这里。",
+      "liaisons": [
+        {
+          "phrase": "schauen Sie",
+          "spoken": "schau-n̩ Sie [ˈʃaʊ̯ən ziː]",
+          "type": "assimilation",
+          "note": "schauen 弱读词尾并紧接 Sie，注意两者间连贯不停顿。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +345,15 @@
       "startTime": 78.52,
       "endTime": 80.52,
       "german": "– Was macht Yara in der Schweiz?",
-      "chinese": "– Yara 在瑞士做什么？"
+      "chinese": "– Yara 在瑞士做什么呢？",
+      "liaisons": [
+        {
+          "phrase": "Yara in",
+          "spoken": "Ya-ra-in [ˈjaːʁa‿ɪn]",
+          "type": "linking",
+          "note": "Yara 词尾元音与介词 in 之间弱化喉塞音，自然连读。"
+        }
+      ]
     }
   ]
 }

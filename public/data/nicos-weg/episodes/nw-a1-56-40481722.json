@@ -11,7 +11,7 @@
       "startTime": 13.88,
       "endTime": 15.48,
       "german": "– Lisa!",
-      "chinese": "——丽莎！"
+      "chinese": "– 丽莎！"
     },
     {
       "id": "c2",
@@ -19,7 +19,21 @@
       "startTime": 15.96,
       "endTime": 19.8,
       "german": "Ja, kein Problem. Ich habe noch genug Deutschübungen, die ich machen kann.",
-      "chinese": "是的，没问题。我还有足够的德语练习可以做。"
+      "chinese": "嗯，没问题。我还有够多的德语练习可以做。",
+      "liaisons": [
+        {
+          "phrase": "Ich habe",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "口语中 habe 词尾 -e 常弱读或直接脱落，节奏更轻快。"
+        },
+        {
+          "phrase": "machen",
+          "spoken": "ma-chn̩ [ˈmaxn̩]",
+          "type": "assimilation",
+          "note": "动词词尾 -en 吞掉 e，紧接 ch 发成成音节鼻音 n̩。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +41,15 @@
       "startTime": 19.88,
       "endTime": 22.4,
       "german": "Ich freue mich aber schon, wenn du wiederkommst.",
-      "chinese": "但我很期待你回来。"
+      "chinese": "不过我已经在盼着你回来了。",
+      "liaisons": [
+        {
+          "phrase": "freue mich",
+          "spoken": "freu mich [ˈfʁɔɪ̯ mɪç]",
+          "type": "elision",
+          "note": "freue 词尾 -e 在自然语速中常弱化脱落，顺滑带出 mich。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +57,21 @@
       "startTime": 23.08,
       "endTime": 25.92,
       "german": "Wie ist denn der Urlaub? Habt ihr tolles Wetter?",
-      "chinese": "假期怎么样？你的天气好吗？"
+      "chinese": "假期过得怎么样？你们那儿天气好吗？",
+      "liaisons": [
+        {
+          "phrase": "Wie ist",
+          "spoken": "wie-ist [viː‿ɪst]",
+          "type": "linking",
+          "note": "两个高元音相邻时喉塞音弱化，自然滑音过渡且 ist 可轻化。"
+        },
+        {
+          "phrase": "Habt ihr",
+          "spoken": "hab-tihr [haːpt‿iːɐ̯]",
+          "type": "linking",
+          "note": "habt 尾音 t 与 ihr 首元音连读，把代词轻带入重读拍。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +79,7 @@
       "startTime": 26.72,
       "endTime": 29.08,
       "german": "Toll! Das klingt super!",
-      "chinese": "伟大的！听起来很棒！"
+      "chinese": "太棒了！听起来好极了！"
     },
     {
       "id": "c6",
@@ -51,7 +87,7 @@
       "startTime": 30.08,
       "endTime": 32.08,
       "german": "Das Wetter bei mir?",
-      "chinese": "我那里的天气怎么样？"
+      "chinese": "我这儿的天气？"
     },
     {
       "id": "c7",
@@ -59,7 +95,21 @@
       "startTime": 32.52,
       "endTime": 35.6,
       "german": "Ich glaube, es sind so um die sieben Grad, und es ist bewölkt.",
-      "chinese": "我认为气温大约是七度，而且是多云。"
+      "chinese": "大概七度左右吧，而且是阴天。",
+      "liaisons": [
+        {
+          "phrase": "glaube, es",
+          "spoken": "glaub, es [ˈɡlaʊ̯p‿əs]",
+          "type": "elision",
+          "note": "glaube 词尾 -e 常脱落并与 es 轻快连读，中间停顿极短。"
+        },
+        {
+          "phrase": "es ist",
+          "spoken": "e-sist [ɛs‿ɪst]",
+          "type": "linking",
+          "note": "es 尾音 s 与 ist 首元音连读，常进一步弱读为 e-sis。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +117,21 @@
       "startTime": 36.16,
       "endTime": 37.88,
       "german": "Abends soll es vielleicht noch regnen",
-      "chinese": "晚上可能还会下雨"
+      "chinese": "晚上说不定还会下雨，",
+      "liaisons": [
+        {
+          "phrase": "soll es",
+          "spoken": "sol-les [zɔl‿əs]",
+          "type": "linking",
+          "note": "soll 尾辅音 l 与弱读代词 es 连读，不要断开成两拍。"
+        },
+        {
+          "phrase": "regnen",
+          "spoken": "reg-nn̩ [ˈʁeːɡnən]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化省去 e，前后鼻音同化拉长成成音节鼻音。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +139,21 @@
       "startTime": 37.92,
       "endTime": 39.96,
       "german": "und morgen wird es noch kälter.",
-      "chinese": "明天会更冷。"
+      "chinese": "而且明天还会更冷。",
+      "liaisons": [
+        {
+          "phrase": "und morgen",
+          "spoken": "un mor-gn̩ [ʊn ˈmɔʁɡŋ̩]",
+          "type": "elision",
+          "note": "und 尾音 -d 在辅音 m 前脱落，morgen 尾音同化为 ŋ̍。"
+        },
+        {
+          "phrase": "wird es",
+          "spoken": "wir-des [vɪʁt‿əs]",
+          "type": "linking",
+          "note": "wird 尾音与弱读的 es 连读，弱化词间元音前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +161,15 @@
       "startTime": 40.68,
       "endTime": 42.84,
       "german": "Der Himmel ist einfach immer grau.",
-      "chinese": "天空总是灰色的。"
+      "chinese": "天空简直总是灰蒙蒙的。",
+      "liaisons": [
+        {
+          "phrase": "ist einfach",
+          "spoken": "is-tein-fach [ɪst‿ˈaɪ̯nfax]",
+          "type": "linking",
+          "note": "ist 尾音 t 与 einfach 首元音连读，打破元音前硬起音。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +177,15 @@
       "startTime": 44.76,
       "endTime": 46.8,
       "german": "Ihr habt Sonne und 20 Grad?",
-      "chinese": "有阳光和20度吗？"
+      "chinese": "你们那儿出太阳，而且有 20 度？",
+      "liaisons": [
+        {
+          "phrase": "und 20",
+          "spoken": "un zwan-zig [ʊn ˈtsvantsɪç]",
+          "type": "elision",
+          "note": "und 词尾 -d 在辅音 z 前常弱读脱落，仅靠鼻音 n 衔接。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +193,15 @@
       "startTime": 46.84,
       "endTime": 48.96,
       "german": "Boah, das ist so gemein.",
-      "chinese": "哇，这太卑鄙了。"
+      "chinese": "天哪，这也太不公平了吧。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sis [das‿ɪs]",
+          "type": "linking",
+          "note": "das 与 ist 跨词连读，同时 ist 尾音 -t 在 so 前脱落。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +209,7 @@
       "startTime": 52.84,
       "endTime": 53.72,
       "german": "Du, Lisa?",
-      "chinese": "你，丽莎？"
+      "chinese": "对了，丽莎？"
     },
     {
       "id": "c14",
@@ -115,7 +217,15 @@
       "startTime": 53.76,
       "endTime": 56.92,
       "german": "Nico von der Party, der bei euch gewohnt hat …",
-      "chinese": "和你住在一起的派对上的妮可……"
+      "chinese": "就是派对上认识的那个尼科，在你们家住过的那位……",
+      "liaisons": [
+        {
+          "phrase": "gewohnt hat",
+          "spoken": "ge-wohn-tat [ɡəˈvoːnt‿hat]",
+          "type": "linking",
+          "note": "语流中 hat 词首 h 轻化，与 gewohnt 尾音 t 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +233,15 @@
       "startTime": 56.96,
       "endTime": 58.6,
       "german": "Der hat doch seine Tasche verloren.",
-      "chinese": "他丢了包。"
+      "chinese": "他不是把包弄丢了吗。",
+      "liaisons": [
+        {
+          "phrase": "verloren",
+          "spoken": "ver-lo-rn̩ [fɛɐ̯ˈloːʁn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化省去元音 e，直接与前音同化为成音节鼻音 n̩。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +249,7 @@
       "startTime": 59.24,
       "endTime": 62.4,
       "german": "Was hat Nico im Radio gesagt, wie die Tasche aussieht?",
-      "chinese": "尼科在广播中对这个包的样子说了什么？"
+      "chinese": "尼科在广播里是怎么描述那个包长什么样子的？"
     },
     {
       "id": "c17",
@@ -139,7 +257,21 @@
       "startTime": 62.68,
       "endTime": 65.8,
       "german": "Schwarz und ein Aufnäher mit einem Fahrrad?",
-      "chinese": "黑色和自行车补丁？"
+      "chinese": "黑色的，上面还有个自行车图案的布贴？",
+      "liaisons": [
+        {
+          "phrase": "und ein",
+          "spoken": "un-dein [ʊnt‿aɪ̯n]",
+          "type": "linking",
+          "note": "und 尾音与 ein 首元音紧密连读，冠词轻读带出名词。"
+        },
+        {
+          "phrase": "mit einem",
+          "spoken": "mi-teinem [mɪt‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "介词 mit 尾音 t 与 einem 首元音连读，弱化中间喉塞音。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +279,7 @@
       "startTime": 66.32,
       "endTime": 67.76,
       "german": "Wieso?",
-      "chinese": "怎么会？"
+      "chinese": "为什么这么问？"
     },
     {
       "id": "c19",
@@ -155,7 +287,21 @@
       "startTime": 67.92,
       "endTime": 70.32,
       "german": "Na ja, ich glaube, ich habe sie gefunden.",
-      "chinese": "嗯，我想我找到了她。"
+      "chinese": "嗯……我想我找到它了。",
+      "liaisons": [
+        {
+          "phrase": "ich habe",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "口语中 habe 词尾 -e 常弱读或脱落，整体发音更紧凑。"
+        },
+        {
+          "phrase": "gefunden",
+          "spoken": "ge-fun-dn̩ [ɡəˈfʊndn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 省去元音 e，与 d 同化缩读为成音节鼻音 n̩。"
+        }
+      ]
     }
   ]
 }

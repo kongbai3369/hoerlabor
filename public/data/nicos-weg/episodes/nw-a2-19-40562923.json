@@ -11,7 +11,15 @@
       "startTime": 15.4,
       "endTime": 16.32,
       "german": "– Geht’s dir gut, Inge?",
-      "chinese": "– 你还好吗，英格？"
+      "chinese": "– 英格，你还好吗？",
+      "liaisons": [
+        {
+          "phrase": "Geht’s",
+          "spoken": "geht’s [ɡeːt͡s]",
+          "type": "contraction",
+          "note": "geht 与 es 缩略融合为单音节，注意 /t/ 与 /s/ 合并成塞擦音。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,7 @@
       "startTime": 16.36,
       "endTime": 18.2,
       "german": "– Mir? Natürlich.",
-      "chinese": "- 我？自然。"
+      "chinese": "– 我吗？当然啦。"
     },
     {
       "id": "c3",
@@ -27,7 +35,7 @@
       "startTime": 19.0,
       "endTime": 20.08,
       "german": "Ach …",
-      "chinese": "哦..."
+      "chinese": "唉……"
     },
     {
       "id": "c4",
@@ -35,7 +43,15 @@
       "startTime": 20.92,
       "endTime": 23.28,
       "german": "WGs und Reisen …",
-      "chinese": "共享公寓和旅游…"
+      "chinese": "合租公寓啊，旅行啊……",
+      "liaisons": [
+        {
+          "phrase": "und Reisen",
+          "spoken": "un Rei-sn̩ [ʊn ˈʁaɪ̯zn̩]",
+          "type": "elision",
+          "note": "und 在辅音前常脱落词尾 -d，且 Reisen 词尾弱化为成音节鼻音。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +59,21 @@
       "startTime": 24.0,
       "endTime": 27.96,
       "german": "Ich sitze den ganzen Tag nur zu Hause oder hier.",
-      "chinese": "我整天坐在家里或这里。"
+      "chinese": "我整天就只是待在家里或者这儿。",
+      "liaisons": [
+        {
+          "phrase": "ganzen",
+          "spoken": "gan-zn̩ [ˈɡant͡sn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读为成音节鼻音 /n̩/，舌尖直接由 /t͡s/ 过渡到鼻音。"
+        },
+        {
+          "phrase": "Hause oder",
+          "spoken": "Hau-se‿o-der [ˈhaʊ̯zə‿ˈoːdɐ]",
+          "type": "linking",
+          "note": "Hause 词尾轻读元音与 oder 首元音顺滑衔接，减弱喉塞停顿。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +81,15 @@
       "startTime": 29.4,
       "endTime": 33.16,
       "german": "– Aber warum? Du bist fit, du hast Zeit.",
-      "chinese": "- 但为什么？你身体好，有时间。"
+      "chinese": "– 可为什么呀？你身体硬朗，又有时间。",
+      "liaisons": [
+        {
+          "phrase": "hast Zeit",
+          "spoken": "has Zeit [has t͡saɪ̯t]",
+          "type": "elision",
+          "note": "动词词尾 -t 与 Zeit 词首 /t͡s/ 相邻，只保留一次闭塞，不重复发 /t/。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +97,21 @@
       "startTime": 33.28,
       "endTime": 35.44,
       "german": "Warum fährst du nicht weg? Mach doch mal ’ne Reise!",
-      "chinese": "你为什么不走开？去旅行吧！"
+      "chinese": "干嘛不出去走走呢？去旅个游呗！",
+      "liaisons": [
+        {
+          "phrase": "fährst du",
+          "spoken": "fährs-tu / fährs-te [ˈfɛːɐ̯stʊ]",
+          "type": "contraction",
+          "note": "动词与弱读 du 在日常口语中紧密连读，常听起来像 fährste。"
+        },
+        {
+          "phrase": "’ne",
+          "spoken": "’ne [nə]",
+          "type": "contraction",
+          "note": "不定冠词 eine 的典型口语缩略，省去词首双元音仅保留轻读的 ne。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +119,15 @@
       "startTime": 35.72,
       "endTime": 37.88,
       "german": "– Das ist alles so kompliziert.",
-      "chinese": "– 一切都那么复杂。"
+      "chinese": "– 这事儿太麻烦了。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "指示代词 das 尾音 /s/ 与系动词 ist 首元音跨词连读，ist 尾音可轻读。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +135,15 @@
       "startTime": 37.92,
       "endTime": 40.68,
       "german": "– Ach Quatsch! Tarek? Bringst du mal den Laptop her?",
-      "chinese": "——哦废话！塔里克？你能把笔记本电脑带到这里吗？"
+      "chinese": "– 瞎说！塔里克？能把笔记本电脑拿过来一下吗？",
+      "liaisons": [
+        {
+          "phrase": "Bringst du",
+          "spoken": "brings-tu / brings-te [ˈbʁɪŋstʊ]",
+          "type": "contraction",
+          "note": "动词尾音与代词 du 口语融合成一体，du 弱读带过。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +151,7 @@
       "startTime": 40.72,
       "endTime": 42.36,
       "german": "– Was? Wieso?",
-      "chinese": "- 什么？怎么会？"
+      "chinese": "– 啊？干嘛？"
     },
     {
       "id": "c11",
@@ -91,7 +159,21 @@
       "startTime": 42.56,
       "endTime": 44.84,
       "german": "– Weil wir zusammen jetzt einen Ausflug buchen.",
-      "chinese": "– 因为我们现在一起预订旅行。"
+      "chinese": "– 因为我们现在要一起订个短途游。",
+      "liaisons": [
+        {
+          "phrase": "jetzt einen",
+          "spoken": "jetz-tei-nen [jɛt͡st‿ˈaɪ̯nən]",
+          "type": "linking",
+          "note": "jetzt 尾音 /t/ 与 einen 首元音连读，einen 常轻读弱化。"
+        },
+        {
+          "phrase": "buchen",
+          "spoken": "bu-chn̩ [ˈbuːxn̩]",
+          "type": "assimilation",
+          "note": "动词词尾 -en 弱化同化为成音节鼻音，收尾由软腭擦音滑入鼻腔。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +181,7 @@
       "startTime": 44.88,
       "endTime": 45.52,
       "german": "– Ja!",
-      "chinese": "- 是的！"
+      "chinese": "– 好呀！"
     },
     {
       "id": "c13",
@@ -107,7 +189,15 @@
       "startTime": 47.52,
       "endTime": 52.4,
       "german": "Halt! Stopp! Moment! Das hört sich gut an! Angebot für Seniorengruppen:",
-      "chinese": "停止！停止！片刻！听起来很好！老年团体优惠："
+      "chinese": "停！停下！等一下！这个听起来不错！老年团特惠：",
+      "liaisons": [
+        {
+          "phrase": "gut an",
+          "spoken": "gu-tan [ɡuːt‿an]",
+          "type": "linking",
+          "note": "gut 尾音 /t/ 与可分前缀 an 首元音连读，重音保持在 an 上。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +205,15 @@
       "startTime": 52.44,
       "endTime": 56.12,
       "german": "eine Zugfahrt durch das Rheintal nach Bingen am Rhein,",
-      "chinese": "穿过莱茵河谷前往莱茵河畔宾根的火车旅程，"
+      "chinese": "乘火车穿过莱茵河谷前往莱茵河畔宾根，",
+      "liaisons": [
+        {
+          "phrase": "Bingen am",
+          "spoken": "Bin-gn̩-am [ˈbɪŋən‿am]",
+          "type": "linking",
+          "note": "Bingen 尾音鼻音与介词 am 首元音减弱喉塞音后连读，am 轻读。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +221,21 @@
       "startTime": 56.16,
       "endTime": 58.4,
       "german": "mit Mittagessen und Stadtrundgang.",
-      "chinese": "含午餐和城市游览。"
+      "chinese": "含午餐和城市观光游览。",
+      "liaisons": [
+        {
+          "phrase": "mit Mittagessen",
+          "spoken": "mit-Mit-ta-ges-sn̩ [mɪt‿ˈmɪtaːkˌʔɛsn̩]",
+          "type": "assimilation",
+          "note": "介词 mit 轻读，复合词内与词尾 -en 均呈现鼻音化顺滑过渡。"
+        },
+        {
+          "phrase": "und Stadtrundgang",
+          "spoken": "un Stadt-rund-gang [ʊn ˈʃtatʁʊntɡaŋ]",
+          "type": "elision",
+          "note": "und 词尾 -d 在辅音前弱读脱落，直接由鼻音 /n/ 衔接复合词。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +243,15 @@
       "startTime": 58.48,
       "endTime": 60.08,
       "german": "– Wo fährt der Zug ab?",
-      "chinese": "– 火车从哪里出发？"
+      "chinese": "– 火车从哪儿发车？",
+      "liaisons": [
+        {
+          "phrase": "Zug ab",
+          "spoken": "Zu-gab [t͡suːk‿ap]",
+          "type": "linking",
+          "note": "Zug 尾音清化为 /k/ 后直接与可分前缀 ab 首元音连读。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +259,15 @@
       "startTime": 60.12,
       "endTime": 61.68,
       "german": "– Am Hauptbahnhof in Köln.",
-      "chinese": "– 在科隆火车总站。"
+      "chinese": "– 从科隆火车总站。",
+      "liaisons": [
+        {
+          "phrase": "Hauptbahnhof in",
+          "spoken": "Haupt-bahn-ho-fin [ˈhaʊ̯ptbaːnhoːf‿ɪn]",
+          "type": "linking",
+          "note": "词尾清擦音 /f/ 与介词 in 首元音跨词连读，介词轻读不重发。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +275,7 @@
       "startTime": 61.72,
       "endTime": 62.44,
       "german": "– Und wann?",
-      "chinese": "- 什么时候？"
+      "chinese": "– 那什么时候发车？"
     },
     {
       "id": "c19",
@@ -155,7 +283,15 @@
       "startTime": 62.48,
       "endTime": 65.6,
       "german": "– Die Abfahrt ist um 9:45 Uhr von Gleis 7.",
-      "chinese": "– 上午 9:45 从 7 号站台出发。"
+      "chinese": "– 上午 9 点 45 分从 7 号站台发车。",
+      "liaisons": [
+        {
+          "phrase": "ist um",
+          "spoken": "is-tum [ɪst‿ʊm]",
+          "type": "linking",
+          "note": "ist 尾音 /t/ 与介词 um 首元音跨词连读，语流连贯不断开。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +299,7 @@
       "startTime": 65.68,
       "endTime": 66.84,
       "german": "– Was kostet das?",
-      "chinese": "- 这要花多少钱？"
+      "chinese": "– 这要多少钱？"
     },
     {
       "id": "c21",
@@ -171,7 +307,21 @@
       "startTime": 66.88,
       "endTime": 70.44,
       "german": "– Hin- und Rückfahrt kosten 50 Euro und du musst nicht umsteigen.",
-      "chinese": "– 往返票价 50 欧元，无需换车。"
+      "chinese": "– 往返票价 50 欧元，而且不用换乘。",
+      "liaisons": [
+        {
+          "phrase": "und du",
+          "spoken": "un-du [ʊn‿duː]",
+          "type": "assimilation",
+          "note": "连词 und 词尾 -d 与代词 du 同化合并为一次浊齿龈塞音 /d/。"
+        },
+        {
+          "phrase": "nicht umsteigen",
+          "spoken": "nich-tum-stei-gn̩ [nɪçt‿ˈʊmʃtaɪ̯ɡn̩]",
+          "type": "linking",
+          "note": "nicht 尾音 /t/ 与 umsteigen 首元音连读，末尾 -en 鼻音化。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +329,21 @@
       "startTime": 70.76,
       "endTime": 74.76,
       "german": "Du kommst um Viertel vor zwölf in Bingen am Rhein an",
-      "chinese": "您于十二点一刻抵达莱茵河畔宾根"
+      "chinese": "你十一点四十五分到达莱茵河畔宾根，",
+      "liaisons": [
+        {
+          "phrase": "kommst um",
+          "spoken": "komms-tum [kɔmst‿ʊm]",
+          "type": "linking",
+          "note": "动词词尾 -st 与介词 um 首元音跨词连读，介词 um 弱读轻带。"
+        },
+        {
+          "phrase": "Bingen am",
+          "spoken": "Bin-gn̩-am [ˈbɪŋən‿am]",
+          "type": "linking",
+          "note": "Bingen 尾音与 am 首元音减弱喉塞音后连读，快速过渡到 Rhein。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +351,21 @@
       "startTime": 74.96,
       "endTime": 77.0,
       "german": "und um halb sieben abends fährst du wieder zurück.",
-      "chinese": "晚上六点半你又开车回来。"
+      "chinese": "晚上六点半再乘车返回。",
+      "liaisons": [
+        {
+          "phrase": "und um",
+          "spoken": "un-dum [ʊnd‿ʊm]",
+          "type": "linking",
+          "note": "und 尾音与介词 um 首元音连读，整组时间状语前段轻读一气呵成。"
+        },
+        {
+          "phrase": "fährst du",
+          "spoken": "fährs-tu / fährs-te [ˈfɛːɐ̯stʊ]",
+          "type": "contraction",
+          "note": "动词词尾与代词 du 口语融合，弱化为轻快的 -te/-tu 听感。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +373,7 @@
       "startTime": 77.04,
       "endTime": 78.88,
       "german": "– Mhm, toll!",
-      "chinese": "– 嗯，太棒了！"
+      "chinese": "– 嗯，真不错！"
     },
     {
       "id": "c25",
@@ -203,7 +381,21 @@
       "startTime": 79.24,
       "endTime": 82.48,
       "german": "Aber alles an einem Tag? Das ist mir zu anstrengend.",
-      "chinese": "但这一切都在一天之内吗？这对我来说太费劲了。"
+      "chinese": "不过全挤在一天里吗？那对我来说太累了。",
+      "liaisons": [
+        {
+          "phrase": "an einem",
+          "spoken": "a-nei-nem [an‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "介词 an 尾音 /n/ 与 einem 首双元音跨词连读，避免中间断开。"
+        },
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "指示代词 das 尾音 /s/ 与系动词 ist 首元音连读，ist 可轻读。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +403,7 @@
       "startTime": 82.52,
       "endTime": 83.32,
       "german": "– Stimmt.",
-      "chinese": "- 真的。"
+      "chinese": "– 说得也是。"
     },
     {
       "id": "c27",
@@ -219,7 +411,21 @@
       "startTime": 83.68,
       "endTime": 85.52,
       "german": "– Du kannst auch in Bingen übernachten.",
-      "chinese": "– 您也可以在宾根过夜。"
+      "chinese": "– 你也可以在宾根住一晚。",
+      "liaisons": [
+        {
+          "phrase": "kannst auch",
+          "spoken": "kanns-tauch [kanst‿aʊ̯x]",
+          "type": "linking",
+          "note": "动词尾音 /t/ 与副词 auch 首元音跨词连读，衔接自然流畅。"
+        },
+        {
+          "phrase": "Bingen übernachten",
+          "spoken": "Bin-gn̩-ü-ber-nach-tn̩ [ˈbɪŋən‿yːbɐˈnaxtn̩]",
+          "type": "linking",
+          "note": "前词鼻音结尾与动词首元音减弱喉塞音后连读，末尾成音节鼻音化。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +433,21 @@
       "startTime": 85.56,
       "endTime": 89.84,
       "german": "Wir finden bestimmt ’n Hotelzimmer für dich. Sollen wir das buchen?",
-      "chinese": "我们一定会为您找到酒店房间。我们应该预订这个吗？"
+      "chinese": "我们肯定能帮你找到酒店房间。要不咱们订下来？",
+      "liaisons": [
+        {
+          "phrase": "’n",
+          "spoken": "’n [n̩]",
+          "type": "contraction",
+          "note": "中性不定冠词 ein 的典型口语缩略，弱读为单个鼻音 /n̩/ 附着于后词前。"
+        },
+        {
+          "phrase": "buchen",
+          "spoken": "bu-chn̩ [ˈbuːxn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读为成音节鼻音，直接由前接擦音滑入鼻音收尾。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +455,7 @@
       "startTime": 91.2,
       "endTime": 92.16,
       "german": "– Ja!",
-      "chinese": "- 是的！"
+      "chinese": "– 好啊！"
     },
     {
       "id": "c30",
@@ -243,7 +463,7 @@
       "startTime": 92.56,
       "endTime": 93.04,
       "german": "– Ja!",
-      "chinese": "- 是的！"
+      "chinese": "– 好！"
     },
     {
       "id": "c31",
@@ -251,7 +471,7 @@
       "startTime": 93.12,
       "endTime": 94.04,
       "german": "– Okay!",
-      "chinese": "- 好的！"
+      "chinese": "– 好的！"
     },
     {
       "id": "c32",
@@ -259,7 +479,15 @@
       "startTime": 95.4,
       "endTime": 96.48,
       "german": "Das war’s.",
-      "chinese": "就是这样。"
+      "chinese": "搞定了。",
+      "liaisons": [
+        {
+          "phrase": "war’s",
+          "spoken": "war’s [vaːɐ̯s]",
+          "type": "contraction",
+          "note": "war 与代词 es 缩略融合成单音节，es 仅保留词尾轻擦音 /s/。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +495,21 @@
       "startTime": 96.96,
       "endTime": 100.44,
       "german": "Jetzt drucken wir die Verbindung noch aus und suchen auch noch ein Hotelzimmer raus.",
-      "chinese": "现在我们打印出连接并寻找酒店房间。"
+      "chinese": "现在我们把车次信息打印出来，再顺便找一间酒店房间。",
+      "liaisons": [
+        {
+          "phrase": "noch aus",
+          "spoken": "no-chaus [nɔx‿aʊ̯s]",
+          "type": "linking",
+          "note": "副词 noch 尾音 /x/ 与可分前缀 aus 首双元音连读，重音落在 aus。"
+        },
+        {
+          "phrase": "suchen auch",
+          "spoken": "su-chn̩-auch [ˈzuːxn̩‿aʊ̯x]",
+          "type": "linking",
+          "note": "suchen 鼻音化收尾后与 auch 首元音减弱喉塞音直接连读。"
+        }
+      ]
     },
     {
       "id": "c34",
@@ -275,7 +517,15 @@
       "startTime": 100.48,
       "endTime": 106.8,
       "german": "– Ach, toll! Jungs, ihr seid großartig! Bin schon ganz aufgeregt!",
-      "chinese": "– 哦，太棒了！伙计们，你们太棒了！我真的很兴奋！"
+      "chinese": "– 哎呀，太好了！小伙子们，你们真棒！我已经迫不及待了！",
+      "liaisons": [
+        {
+          "phrase": "ganz aufgeregt",
+          "spoken": "gan-zauf-ge-regt [ɡant͡s‿ˈaʊ̯fɡəʁeːkt]",
+          "type": "linking",
+          "note": "ganz 尾音 /t͡s/ 与 aufgeregt 首元音跨词连读，整体紧凑有力。"
+        }
+      ]
     }
   ]
 }

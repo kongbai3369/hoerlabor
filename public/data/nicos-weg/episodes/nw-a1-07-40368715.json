@@ -19,7 +19,15 @@
       "startTime": 11.84,
       "endTime": 14.16,
       "german": "– Hallo, Max, wie geht es dir?",
-      "chinese": "– 你好，麦克斯，你好吗？"
+      "chinese": "– 你好，麦克斯，你好吗？",
+      "liaisons": [
+        {
+          "phrase": "geht es",
+          "spoken": "geh-tes [ɡeːt‿əs]",
+          "type": "linking",
+          "note": "geht 词尾 t 与非重读 es 连读过渡，接近日常缩略音 geht's。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,15 @@
       "startTime": 14.2,
       "endTime": 15.2,
       "german": "– Super. Und dir?",
-      "chinese": "- 伟大的。你呢？"
+      "chinese": "– 挺好的。你呢？",
+      "liaisons": [
+        {
+          "phrase": "Und dir",
+          "spoken": "un-dir [ʊn‿diːɐ̯]",
+          "type": "assimilation",
+          "note": "und 词尾 d 与 dir 首音 d 同化并为一音，不作两次爆破停顿。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +51,7 @@
       "startTime": 15.24,
       "endTime": 16.64,
       "german": "– Auch gut, danke.",
-      "chinese": "- 也很好谢谢。"
+      "chinese": "– 也挺好的，谢谢。"
     },
     {
       "id": "c5",
@@ -43,7 +59,7 @@
       "startTime": 16.68,
       "endTime": 17.4,
       "german": "– Hi, Emma.",
-      "chinese": "–嗨，艾玛。"
+      "chinese": "– 嗨，艾玛。"
     },
     {
       "id": "c6",
@@ -59,7 +75,21 @@
       "startTime": 18.72,
       "endTime": 19.64,
       "german": "– Und du? Wer bist du?",
-      "chinese": "- 你呢？你是谁？"
+      "chinese": "– 那你呢？你是谁？",
+      "liaisons": [
+        {
+          "phrase": "Und du",
+          "spoken": "un-du [ʊn‿duː]",
+          "type": "assimilation",
+          "note": "und 词尾 d 与 du 声母同化合并，跟读时只需发一次清脆的 d 音。"
+        },
+        {
+          "phrase": "bist du",
+          "spoken": "bis-te / bis-tu [bɪstə]",
+          "type": "contraction",
+          "note": "bist 与 du 在口语中高度融合，常弱化缩读为 bis-te 或 bis-tu。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -75,7 +105,15 @@
       "startTime": 21.56,
       "endTime": 24.92,
       "german": "– Hallo, Nico. Du kommst nicht aus Deutschland, oder?",
-      "chinese": "– 你好，尼科。你不是来自德国，是吗？"
+      "chinese": "– 你好，尼科。你不是来自德国，对吧？",
+      "liaisons": [
+        {
+          "phrase": "nicht aus",
+          "spoken": "nich-taus [nɪçt‿aʊ̯s]",
+          "type": "linking",
+          "note": "nicht 词尾 t 跨词界与 aus 连读成 nich-taus，注意去掉 aus 前的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +121,15 @@
       "startTime": 25.44,
       "endTime": 26.64,
       "german": "– Entschuldigung?",
-      "chinese": "- 打扰一下？"
+      "chinese": "– 抱歉，你说什么？",
+      "liaisons": [
+        {
+          "phrase": "Entschuldigung",
+          "spoken": "En-schuldigung [ɛnˈʃʊldɪɡʊŋ]",
+          "type": "elision",
+          "note": "快速口语中前缀 Ent- 里的 t 在 sch 前常被吞音，听感接近 En-schuldigung。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +137,15 @@
       "startTime": 28.64,
       "endTime": 31.36,
       "german": "– Woher kommst du?",
-      "chinese": "- 你从哪里来的？"
+      "chinese": "– 你从哪里来？",
+      "liaisons": [
+        {
+          "phrase": "kommst du",
+          "spoken": "komm-stu / komm-ste [kɔmst‿uː]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与 du 融合成一音节，常读作 komm-stu 或 komm-ste。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +153,21 @@
       "startTime": 32.32,
       "endTime": 34.52,
       "german": "Ich bin Max und ich komme aus Deutschland.",
-      "chinese": "我是麦克斯，来自德国。"
+      "chinese": "我是麦克斯，我来自德国。",
+      "liaisons": [
+        {
+          "phrase": "und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 词尾与 ich 首元音平滑连读，连成 un-dich，弱化元音喉塞音。"
+        },
+        {
+          "phrase": "komme aus",
+          "spoken": "komm-aus [kɔm‿aʊ̯s]",
+          "type": "elision",
+          "note": "第一人称动词词尾 -e 在元音前常脱落并与 aus 连读，听感接近 komm-aus。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +175,21 @@
       "startTime": 34.6,
       "endTime": 36.88,
       "german": "– Und ich bin Emma und ich komme auch aus Deutschland.",
-      "chinese": "– 我是艾玛，我也来自德国。"
+      "chinese": "– 我是艾玛，我也来自德国。",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 词尾与 ich 首元音跨词连读为 un-dich，语流顺畅不中断。"
+        },
+        {
+          "phrase": "komme auch",
+          "spoken": "komm-auch [kɔm‿aʊ̯x]",
+          "type": "elision",
+          "note": "口语中 komme 词尾 -e 常脱落并与后续元音连读，听感接近 komm-auch。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -123,7 +205,7 @@
       "startTime": 42.56,
       "endTime": 43.56,
       "german": "– Spanien?",
-      "chinese": "- 西班牙？"
+      "chinese": "– 西班牙？"
     },
     {
       "id": "c16",
@@ -131,7 +213,7 @@
       "startTime": 43.6,
       "endTime": 46.52,
       "german": "– Spanien, ja! Ich komme aus Spanien.",
-      "chinese": "– 西班牙，是的！我来自西班牙。"
+      "chinese": "– 西班牙，对！我来自西班牙。"
     },
     {
       "id": "c17",
@@ -139,7 +221,15 @@
       "startTime": 46.72,
       "endTime": 49.16,
       "german": "– Und woher kommst du genau?",
-      "chinese": "– 你到底来自哪里？"
+      "chinese": "– 那你具体来自哪里？",
+      "liaisons": [
+        {
+          "phrase": "kommst du",
+          "spoken": "komm-stu / komm-ste [kɔmst‿uː]",
+          "type": "contraction",
+          "note": "kommst 与 du 紧密融合，口语中常连读缩略成 komm-stu 或 komm-ste。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +237,7 @@
       "startTime": 49.76,
       "endTime": 50.92,
       "german": "– Woher?",
-      "chinese": "- 从哪里？"
+      "chinese": "– 从哪儿？"
     },
     {
       "id": "c19",
@@ -155,7 +245,21 @@
       "startTime": 51.44,
       "endTime": 55.64,
       "german": "– Wo wohnst du in Spanien? Wohnst du in Barcelona oder in Madrid?",
-      "chinese": "– 你住在西班牙哪里？你住在巴塞罗那还是马德里？"
+      "chinese": "– 你住在西班牙的什么地方？住在巴塞罗那还是马德里？",
+      "liaisons": [
+        {
+          "phrase": "wohnst du",
+          "spoken": "wohn-stu / wohn-ste [voːnst‿uː]",
+          "type": "contraction",
+          "note": "wohnst 与 du 口语中合并连读，常听作 wohn-stu 或轻读成 wohn-ste。"
+        },
+        {
+          "phrase": "du in",
+          "spoken": "du-in [duː‿ɪn]",
+          "type": "linking",
+          "note": "元音结尾的 du 与元音开头的 in 直接滑音衔接，省去生硬的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -171,7 +275,15 @@
       "startTime": 57.44,
       "endTime": 58.8,
       "german": "– Du wohnst in Sevilla?",
-      "chinese": "– 你住在塞维利亚吗？"
+      "chinese": "– 你住在塞维利亚呀？",
+      "liaisons": [
+        {
+          "phrase": "wohnst in",
+          "spoken": "wohn-stin [voːnst‿ɪn]",
+          "type": "linking",
+          "note": "wohnst 词尾 t 跨词界与介词 in 连读成 wohn-stin，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -187,7 +299,21 @@
       "startTime": 60.28,
       "endTime": 63.92,
       "german": "– Nico war auch am Flughafen. Er hat ein Problem: Seine Tasche ist weg.",
-      "chinese": "– 尼科也在机场。他有一个问题：他的包不见了。"
+      "chinese": "– 尼科刚才也在机场。他遇到个麻烦：他的包丢了。",
+      "liaisons": [
+        {
+          "phrase": "war auch",
+          "spoken": "wa-rauch [vaːɐ̯‿aʊ̯x]",
+          "type": "linking",
+          "note": "war 词尾元音化 r 滑入 auch 首元音，连读成 wa-rauch，中间不停顿。"
+        },
+        {
+          "phrase": "hat ein",
+          "spoken": "ha-tein [hat‿aɪ̯n]",
+          "type": "linking",
+          "note": "hat 词尾 t 与不定冠词 ein 顺滑连读，听感接近 ha-tein。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +321,21 @@
       "startTime": 64.6,
       "endTime": 66.36,
       "german": "– Oh. Und was machst du jetzt?",
-      "chinese": "-哦。你现在在做什么？"
+      "chinese": "– 哦。那你现在打算怎么办？",
+      "liaisons": [
+        {
+          "phrase": "machst du",
+          "spoken": "mach-stu / mach-ste [maxst‿uː]",
+          "type": "contraction",
+          "note": "machst 与 du 连读缩合成一体，日常对话常弱读为 mach-ste。"
+        },
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "日常快语速中 jetzt 词尾 t 常脱落，直接收尾在 ts 音上，读成 jetz。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +343,7 @@
       "startTime": 66.4,
       "endTime": 68.16,
       "german": "– Ich suche meine Tante.",
-      "chinese": "– 我在找我的阿姨。"
+      "chinese": "– 我在找我的姨妈。"
     },
     {
       "id": "c26",
@@ -211,7 +351,21 @@
       "startTime": 68.36,
       "endTime": 71.64,
       "german": "– Nicos Tante wohnt hier in Deutschland. Aber er hat die Adresse nicht.",
-      "chinese": "– 尼科的阿姨住在德国。但他没有地址。"
+      "chinese": "– 尼科的姨妈住在德国这边，但他没有地址。",
+      "liaisons": [
+        {
+          "phrase": "hier in",
+          "spoken": "hie-rin [hiːɐ̯‿ɪn]",
+          "type": "linking",
+          "note": "hier 词尾弱化 r 与介词 in 平滑连读，去掉 in 前的喉塞音。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末及语流中的 nicht 常吞掉词尾 t，弱读为轻快的 nich。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +373,21 @@
       "startTime": 72.72,
       "endTime": 74.6,
       "german": "– Kannst du deine Tante anrufen?",
-      "chinese": "– 你可以打电话给你阿姨吗？"
+      "chinese": "– 你能给你姨妈打个电话吗？",
+      "liaisons": [
+        {
+          "phrase": "Kannst du",
+          "spoken": "kann-stu / kann-ste [kanst‿uː]",
+          "type": "contraction",
+          "note": "kannst 与 du 连读融合成典型口语缩略音 kann-ste / kann-stu。"
+        },
+        {
+          "phrase": "anrufen",
+          "spoken": "an-ru-fn̩ [ˈanʁuːfn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在 f 后弱化为成音节鼻音，元音 e 脱落不发声。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +395,21 @@
       "startTime": 75.04,
       "endTime": 79.36,
       "german": "– Meine Tasche ist weg. Mein Telefon ist weg. Und die Nummer ist weg.",
-      "chinese": "– 我的包不见了。我的手机不见了。而且号码没了。"
+      "chinese": "– 我的包丢了，手机丢了，号码也没了。",
+      "liaisons": [
+        {
+          "phrase": "ist weg",
+          "spoken": "is weg [ɪs vɛk]",
+          "type": "elision",
+          "note": "ist 在辅音 w 前常吞掉词尾 t，听感直接弱化为 is weg。"
+        },
+        {
+          "phrase": "Und die",
+          "spoken": "un-die [ʊn‿diː]",
+          "type": "assimilation",
+          "note": "und 词尾 d 与 die 声母同化合并，跟读时避免两次浊塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +417,21 @@
       "startTime": 79.4,
       "endTime": 81.76,
       "german": "– Und deine Familie? Kannst du deine Familie anrufen?",
-      "chinese": "– 你的家人呢？你能给你的家人打电话吗？"
+      "chinese": "– 那你的家人呢？你能给家里打个电话吗？",
+      "liaisons": [
+        {
+          "phrase": "Und deine",
+          "spoken": "un-deine [ʊn‿ˈdaɪ̯nə]",
+          "type": "assimilation",
+          "note": "und 词尾 d 与 deine 首音同化并读为 un-deine，过渡自然。"
+        },
+        {
+          "phrase": "Kannst du",
+          "spoken": "kann-stu / kann-ste [kanst‿uː]",
+          "type": "contraction",
+          "note": "kannst 与 du 融合缩略成 kann-ste / kann-stu，问句中尤为常见。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +439,7 @@
       "startTime": 81.8,
       "endTime": 82.84,
       "german": "– Nein.",
-      "chinese": "- 不。"
+      "chinese": "– 不行。"
     },
     {
       "id": "c31",
@@ -251,7 +447,21 @@
       "startTime": 83.08,
       "endTime": 85.92,
       "german": "– Kann dein Vater nicht helfen? Er ist doch bei der Polizei.",
-      "chinese": "– 你父亲不能帮忙吗？他和警察在一起。"
+      "chinese": "– 你爸爸不能帮忙吗？他不是在警察局工作吗？",
+      "liaisons": [
+        {
+          "phrase": "nicht helfen",
+          "spoken": "nich helfen [nɪç ˈhɛlfn̩]",
+          "type": "elision",
+          "note": "nicht 在辅音 h 前常吞掉词尾 t，简化为 nich helfen，气流更顺。"
+        },
+        {
+          "phrase": "ist doch",
+          "spoken": "is doch [ɪs dɔx]",
+          "type": "elision",
+          "note": "ist 词尾 t 在浊塞音 d 前常省略，日常常听成 is doch。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -267,7 +477,7 @@
       "startTime": 87.6,
       "endTime": 88.6,
       "german": "– Vater?",
-      "chinese": "- 父亲？"
+      "chinese": "– 爸爸？"
     },
     {
       "id": "c34",
@@ -275,7 +485,15 @@
       "startTime": 88.68,
       "endTime": 94.68,
       "german": "– Mein Vater ist Polizist. Police. Vielleicht hilft er uns. Moment!",
-      "chinese": "– 我的父亲是一名警察。政策。也许他会帮助我们。片刻！"
+      "chinese": "– 我爸爸是警察，警局的警察。也许他能帮我们。等一下！",
+      "liaisons": [
+        {
+          "phrase": "hilft er",
+          "spoken": "hilf-ter [hɪlft‿eːɐ̯]",
+          "type": "linking",
+          "note": "hilft 词尾 t 与代词 er 跨词连读为 hilf-ter，er 弱读成央元音。"
+        }
+      ]
     }
   ]
 }

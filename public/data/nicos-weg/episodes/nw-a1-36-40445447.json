@@ -19,7 +19,15 @@
       "startTime": 8.0,
       "endTime": 9.64,
       "german": "Normalerweise bin ich nicht so unpünktlich.",
-      "chinese": "一般情况下我不会那么晚。"
+      "chinese": "平时我可不会这么不守时的。",
+      "liaisons": [
+        {
+          "phrase": "bin ich",
+          "spoken": "bi-nich [bɪn‿ɪç]",
+          "type": "linking",
+          "note": "动词 `bin` 尾音 `n` 与 `ich` 连读为 `bi-nich`，后面的 `nicht` 尾音 `t` 常弱读脱落。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -35,7 +43,7 @@
       "startTime": 10.96,
       "endTime": 11.76,
       "german": "– Hallo!",
-      "chinese": "- 你好！"
+      "chinese": "– 你好！"
     },
     {
       "id": "c5",
@@ -43,7 +51,15 @@
       "startTime": 11.8,
       "endTime": 12.8,
       "german": "– Na, wie geht’s?",
-      "chinese": "- 嘿，你怎么样？"
+      "chinese": "– 嗨，最近怎么样？",
+      "liaisons": [
+        {
+          "phrase": "wie geht’s",
+          "spoken": "wie gehts [viː ɡeːt͡s]",
+          "type": "contraction",
+          "note": "`geht es` 缩略为 `geht’s`，与前面的 `wie` 轻快连读，整句语调先升后降。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +67,21 @@
       "startTime": 12.84,
       "endTime": 17.24,
       "german": "– Geht so. Der Verkehr ist eine Katastrophe. Und ich war eine halbe Stunde im Stau.",
-      "chinese": "- 一切顺利。交通是一场灾难。我还堵车半个小时。"
+      "chinese": "– 马马虎虎吧。路上的交通简直是一场灾难，我堵了整整半个小时。",
+      "liaisons": [
+        {
+          "phrase": "ist eine",
+          "spoken": "is-tei-ne [ɪst‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "`ist` 尾音 `t` 与不定冠词 `eine` 连音成 `is-teine`，弱化元音前的喉塞音。"
+        },
+        {
+          "phrase": "war eine",
+          "spoken": "wa-rei-ne [vaːɐ̯‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "`war` 尾音轻化 `r` 与 `eine` 自然连读，听感接近 `wa-reine`，节奏流畅。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +89,7 @@
       "startTime": 17.36,
       "endTime": 17.92,
       "german": "– Stau?",
-      "chinese": "– 交通堵塞？"
+      "chinese": "– 堵车？"
     },
     {
       "id": "c8",
@@ -67,7 +97,15 @@
       "startTime": 17.96,
       "endTime": 21.92,
       "german": "– Ja, Stau. Das heißt, es sind zu viele Autos auf den Straßen.",
-      "chinese": "– 是的，交通堵塞。这意味着道路上的汽车太多了。"
+      "chinese": "– 对，堵车。意思是路上的车太多了。",
+      "liaisons": [
+        {
+          "phrase": "Autos auf",
+          "spoken": "au-to-sauf [ˈaʊ̯tos‿aʊ̯f]",
+          "type": "linking",
+          "note": "`Autos` 复数词尾 `s` 与介词 `auf` 首元音连读，听感接近 `Auto-sauf`。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +113,15 @@
       "startTime": 21.96,
       "endTime": 23.44,
       "german": "Es geht alles sehr langsam ...",
-      "chinese": "一切都发生得非常缓慢……"
+      "chinese": "车开得特别慢……",
+      "liaisons": [
+        {
+          "phrase": "geht alles",
+          "spoken": "geh-tal-les [ɡeːt‿ˈaləs]",
+          "type": "linking",
+          "note": "`geht` 尾音 `t` 与 `alles` 首元音连读，弱化喉塞音，顺滑过渡为 `geh-talles`。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +129,15 @@
       "startTime": 25.04,
       "endTime": 27.6,
       "german": "Nico braucht ein Zimmer.",
-      "chinese": "尼科需要一个房间。"
+      "chinese": "尼科需要找个房间。",
+      "liaisons": [
+        {
+          "phrase": "braucht ein",
+          "spoken": "brauch-tein [bʁaʊ̯xt‿aɪ̯n]",
+          "type": "linking",
+          "note": "动词尾音 `t` 与不定冠词 `ein` 连读成 `brauch-tein`，跟读时不要断开。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +145,7 @@
       "startTime": 28.32,
       "endTime": 31.08,
       "german": "– Ach ja, eure Wohnung wird renoviert.",
-      "chinese": "– 哦，是的，你的公寓正在装修。"
+      "chinese": "– 哦对，你们的公寓正在装修。"
     },
     {
       "id": "c12",
@@ -99,7 +153,15 @@
       "startTime": 31.12,
       "endTime": 32.92,
       "german": "– Ja, unsere Heizung ist kaputt.",
-      "chinese": "– 是的，我们的暖气坏了。"
+      "chinese": "– 是啊，我们的暖气坏了。",
+      "liaisons": [
+        {
+          "phrase": "ist kaputt",
+          "spoken": "is ka-putt [ɪs kaˈpʊt]",
+          "type": "elision",
+          "note": "在辅音 `k` 前，`ist` 尾音 `t` 常弱化脱落，读作轻短的 `is` 并直接衔接 `kaputt`。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +169,15 @@
       "startTime": 32.96,
       "endTime": 37.0,
       "german": "Und Nawin, Nina, Sebastian und ich fahren übermorgen in Urlaub.",
-      "chinese": "纳温、尼娜、塞巴斯蒂安和我后天要去度假。"
+      "chinese": "而且纳温、尼娜、塞巴斯蒂安和我后天要去度假。",
+      "liaisons": [
+        {
+          "phrase": "und ich",
+          "spoken": "un-tich / un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "`und` 尾音与 `ich` 连读，快语速中不加停顿，听感像 `un-tich`。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +185,7 @@
       "startTime": 37.08,
       "endTime": 38.72,
       "german": "– Das Hostel.",
-      "chinese": "– 旅馆。"
+      "chinese": "– 青年旅舍呢？"
     },
     {
       "id": "c15",
@@ -123,7 +193,15 @@
       "startTime": 39.28,
       "endTime": 41.12,
       "german": "– Es sind keine Zimmer mehr frei.",
-      "chinese": "– 没有更多可用房间。"
+      "chinese": "– 已经没有空房间了。",
+      "liaisons": [
+        {
+          "phrase": "Es sind",
+          "spoken": "es-sind / e-sind [ɛs‿zɪnt]",
+          "type": "assimilation",
+          "note": "清擦音 `s` 与浊擦音 `z` 相遇时合并过渡，只需拉长一点摩擦音即可，听感像 `e-sind`。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +209,7 @@
       "startTime": 42.44,
       "endTime": 43.4,
       "german": "– Keine Zimmer?",
-      "chinese": "– 没有房间？"
+      "chinese": "– 一间都没有吗？"
     },
     {
       "id": "c17",
@@ -139,7 +217,7 @@
       "startTime": 43.48,
       "endTime": 46.32,
       "german": "– Nein, alle Zimmer sind reserviert. Keine Chance.",
-      "chinese": "– 不，所有房间均已预订。没有机会。"
+      "chinese": "– 没有，所有房间都被订满了，一点办法也没有。"
     },
     {
       "id": "c18",
@@ -147,7 +225,7 @@
       "startTime": 46.52,
       "endTime": 48.6,
       "german": "– Oh, nein!",
-      "chinese": "- 哦不！"
+      "chinese": "– 哦，不会吧！"
     },
     {
       "id": "c19",
@@ -155,7 +233,21 @@
       "startTime": 49.0,
       "endTime": 50.68,
       "german": "– Wie lange bleibst du denn in Deutschland?",
-      "chinese": "– 您在德国待多久？"
+      "chinese": "– 那你在德国还要待多久呀？",
+      "liaisons": [
+        {
+          "phrase": "bleibst du",
+          "spoken": "bleibs-du / bleibs-te",
+          "type": "contraction",
+          "note": "动词 `bleibst` 尾音 `t` 在 `du` 前常省去，口语连读成 `bleibs-du` 或 `bleibs-te`。"
+        },
+        {
+          "phrase": "denn in",
+          "spoken": "den-nin [dɛn‿ɪn]",
+          "type": "linking",
+          "note": "语气词 `denn` 尾音 `n` 与介词 `in` 连读成 `den-nin`，弱化元音前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +255,15 @@
       "startTime": 51.0,
       "endTime": 53.84,
       "german": "– Nicos Tasche und sein Pass sind immer noch weg.",
-      "chinese": "– 尼科的包和护照仍然失踪。"
+      "chinese": "– 尼科的包和护照到现在还没找到。",
+      "liaisons": [
+        {
+          "phrase": "sind immer",
+          "spoken": "sin-tim-mer [zɪnt‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "`sind` 尾音 `d` 清化并直接与 `immer` 首元音连读，听起来接近 `sin-timmer`。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +271,15 @@
       "startTime": 53.96,
       "endTime": 56.2,
       "german": "– Das ist wirklich ein Problem.",
-      "chinese": "——这确实是个问题。"
+      "chinese": "– 那可真是个大问题。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ˈɪst]",
+          "type": "linking",
+          "note": "`das` 与 `ist` 连读成 `da-sist`，口语中 `ist` 尾音 `t` 往往轻读。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +287,7 @@
       "startTime": 56.6,
       "endTime": 59.56,
       "german": "– Hostel, Papperlapapp!",
-      "chinese": "– 旅馆，papperlapapp！"
+      "chinese": "– 住什么青旅呀，别提那个了！"
     },
     {
       "id": "c23",
@@ -187,7 +295,7 @@
       "startTime": 59.68,
       "endTime": 61.04,
       "german": "Ich habe doch Platz.",
-      "chinese": "我还有空间。"
+      "chinese": "我家里有地方嘛。"
     },
     {
       "id": "c24",
@@ -195,7 +303,15 @@
       "startTime": 61.08,
       "endTime": 64.04,
       "german": "Der nette junge Mann kann gern ein paar Tage bei mir wohnen.",
-      "chinese": "欢迎这位好年轻人来和我一起住几天。"
+      "chinese": "这位好小伙子完全可以来我这儿住几天。",
+      "liaisons": [
+        {
+          "phrase": "gern ein",
+          "spoken": "ger-nein [ɡɛʁn‿aɪ̯n]",
+          "type": "linking",
+          "note": "`gern` 词尾 `n` 与 `ein` 首元音连读，弱化喉塞音，听感接近 `ger-nein`。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +319,7 @@
       "startTime": 64.08,
       "endTime": 64.96,
       "german": "– Inge!",
-      "chinese": "——英格！"
+      "chinese": "– 英格！"
     },
     {
       "id": "c26",
@@ -211,7 +327,21 @@
       "startTime": 65.0,
       "endTime": 67.84,
       "german": "– Komm einfach vorbei. Hier ist meine Adresse.",
-      "chinese": "– 过来吧。这是我的地址。"
+      "chinese": "– 直接过来住就是了，这是我的地址。",
+      "liaisons": [
+        {
+          "phrase": "Komm einfach",
+          "spoken": "kom-mein-fach [kɔm‿ˈaɪ̯nfax]",
+          "type": "linking",
+          "note": "`komm` 尾音 `m` 与 `einfach` 首元音连读，弱化喉塞音，连成 `kom-meinfach`。"
+        },
+        {
+          "phrase": "Hier ist",
+          "spoken": "hie-rist [hiːɐ̯‿ˈɪst]",
+          "type": "linking",
+          "note": "`Hier` 词尾弱化过渡到 `ist` 首元音，减少停顿，读感像 `hie-rist`。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -227,7 +357,7 @@
       "startTime": 69.32,
       "endTime": 72.36,
       "german": "– Inge, mein Lieber! Also, bis morgen dann!",
-      "chinese": "——英格，亲爱的！那么，明天见！"
+      "chinese": "– 叫我英格就好，亲爱的！那明天见啦！"
     },
     {
       "id": "c29",
@@ -235,7 +365,7 @@
       "startTime": 72.4,
       "endTime": 73.88,
       "german": "– Bis morgen! – Tschüss!",
-      "chinese": "- 早上见！ - 再见！"
+      "chinese": "– 明天见！ – 再见！"
     },
     {
       "id": "c30",
@@ -243,7 +373,7 @@
       "startTime": 74.8,
       "endTime": 76.92,
       "german": "– Danke, Frau Inge, mein Lieber!",
-      "chinese": "– 谢谢你，英格女士，亲爱的！"
+      "chinese": "– 谢谢您，英格女士，亲爱的！"
     }
   ]
 }

@@ -11,7 +11,21 @@
       "startTime": 7.2,
       "endTime": 10.12,
       "german": "– Das ist die Adresse und die Telefonnummer.",
-      "chinese": "– 这是地址和电话号码。"
+      "chinese": "– 这是地址和电话号码。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "s 与后面的元音 i 直接连读，喉塞音弱化，听起来像 da-sist。"
+        },
+        {
+          "phrase": "und die",
+          "spoken": "un die [ʊn diː]",
+          "type": "elision",
+          "note": "日常语速中 und 词尾的 d 常脱落，直接轻读成 un 并过渡到 die。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,15 @@
       "startTime": 10.2,
       "endTime": 12.76,
       "german": "– Ich kenne die Adresse. Ich komme morgen mit.",
-      "chinese": "– 我知道地址。明天我和你一起去。"
+      "chinese": "– 我知道这个地址。明天我跟你一起去。",
+      "liaisons": [
+        {
+          "phrase": "morgen",
+          "spoken": "mor-gn̩ [ˈmɔʁɡn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化吞掉元音 e，g 后直接鼻音成音节，收紧舌根即可。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,15 @@
       "startTime": 13.12,
       "endTime": 14.92,
       "german": "– Das ist super!",
-      "chinese": "- 那太棒了！"
+      "chinese": "– 那太棒了！",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "词尾 s 与后词首元音 i 连读，语速快时中间几乎没有停顿。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +65,15 @@
       "startTime": 15.84,
       "endTime": 16.68,
       "german": "– Wohin gehst du?",
-      "chinese": "- 你要去哪里？"
+      "chinese": "– 你要去哪儿？",
+      "liaisons": [
+        {
+          "phrase": "gehst du",
+          "spoken": "gehs-tu / gehs-te [ˈɡeːstə]",
+          "type": "contraction",
+          "note": "动词词尾 t 与 du 的 d 融合弱化，常连读成近似 gehs-te 的音。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +81,15 @@
       "startTime": 16.88,
       "endTime": 19.84,
       "german": "– Ich habe gleich ein Bewerbungsgespräch.",
-      "chinese": "– 我即将进行工作面试。"
+      "chinese": "– 我马上有一个求职面试。",
+      "liaisons": [
+        {
+          "phrase": "gleich ein",
+          "spoken": "glei-chein [ˈɡlaɪç‿aɪn]",
+          "type": "linking",
+          "note": "ch [ç] 与后面的不定冠词 ein 连读滑入，注意不要在中间刻意停顿。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +97,27 @@
       "startTime": 21.2,
       "endTime": 24.24,
       "german": "– Was ist dein Beruf? Arbeitest du nicht als Lehrerin?",
-      "chinese": "- 你做什么工作？你不是当老师吗？"
+      "chinese": "– 你是做什么工作的？你不是当老师的吗？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "was 词尾 s 与 ist 的元音 i 连读，听感类似一个连续音节 wa-sist。"
+        },
+        {
+          "phrase": "Arbeitest du",
+          "spoken": "arbeites-tu [ˈaʁbaɪtəstə]",
+          "type": "contraction",
+          "note": "词尾 -st 与 du 融合弱读，t 与 d 合并发单音，常听如 arbeites-te。"
+        },
+        {
+          "phrase": "nicht als",
+          "spoken": "nich-tals / nich als [nɪç‿als]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在快语速中常弱化脱落，并与后面的 als 顺滑衔接。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +125,15 @@
       "startTime": 24.28,
       "endTime": 26.72,
       "german": "– Doch. Ich bin Lehrerin für Deutsch und Englisch.",
-      "chinese": "- 但。我是一名德语和英语老师。"
+      "chinese": "– 是啊。我是一名德语和英语老师。",
+      "liaisons": [
+        {
+          "phrase": "und Englisch",
+          "spoken": "un-denglisch [ʊnt‿ˈɛŋlɪʃ]",
+          "type": "linking",
+          "note": "und 词尾与后面元音开头的 Englisch 连读，形成顺滑的过渡。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +141,21 @@
       "startTime": 26.76,
       "endTime": 29.12,
       "german": "Aber ich habe keine feste Arbeit an einer Schule.",
-      "chinese": "但我在学校没有固定的工作。"
+      "chinese": "不过我在学校里没有固定工作。",
+      "liaisons": [
+        {
+          "phrase": "Aber ich",
+          "spoken": "abe-rich [ˈaːbɐ‿ɪç]",
+          "type": "linking",
+          "note": "词尾弱读 r 与后面的 ich 自然滑音连读，不必刻意做喉塞音停顿。"
+        },
+        {
+          "phrase": "Arbeit an einer",
+          "spoken": "arbei-ta-neiner [ˈaʁbaɪt‿an‿ˈaɪnɐ]",
+          "type": "linking",
+          "note": "Arbeit 的 t 与 an、einer 连续跨词连音，保持匀速连贯读出。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +163,15 @@
       "startTime": 29.56,
       "endTime": 31.64,
       "german": "– Und die Sprachkurse?",
-      "chinese": "– 语言课程呢？"
+      "chinese": "– 那语言课程呢？",
+      "liaisons": [
+        {
+          "phrase": "Und die",
+          "spoken": "un die [ʊn diː]",
+          "type": "elision",
+          "note": "在辅音 d 前，und 词尾的 d 常弱化脱落，直接由 n 过渡到 die。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +179,21 @@
       "startTime": 32.12,
       "endTime": 35.56,
       "german": "– Die Sprachkurse sind nur ein Nebenjob. Jetzt brauch ich eine richtige Arbeit.",
-      "chinese": "– 语言课程只是一份兼职工作。现在我需要一份真正的工作。"
+      "chinese": "– 语言课只是兼职。现在我需要一份正式工作。",
+      "liaisons": [
+        {
+          "phrase": "brauch ich",
+          "spoken": "brau-chich [ˈbʁaʊx‿ɪç]",
+          "type": "linking",
+          "note": "口语省略词尾 -e，ch 直接与代词 ich 连读成 brau-chich。"
+        },
+        {
+          "phrase": "Jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "口语中 jetzt 词尾的 t 常吞音省略，直接收在擦音 ts 上更自然。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +201,15 @@
       "startTime": 36.48,
       "endTime": 37.24,
       "german": "– Viel Erfolg!",
-      "chinese": "- 祝你好运！"
+      "chinese": "– 祝你成功！",
+      "liaisons": [
+        {
+          "phrase": "Viel Erfolg",
+          "spoken": "vie-lerfolg [fiːl‿ɛɐˈfɔlk]",
+          "type": "linking",
+          "note": "viel 词尾辅音 l 与 Erfolg 词首元音 e 连读，避免在两词间断气。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +217,7 @@
       "startTime": 37.28,
       "endTime": 37.92,
       "german": "– Viel Glück!",
-      "chinese": "- 祝你好运！"
+      "chinese": "– 祝你好运！"
     },
     {
       "id": "c13",
@@ -107,7 +225,7 @@
       "startTime": 37.96,
       "endTime": 38.92,
       "german": "– Danke. Tschüss!",
-      "chinese": "- 谢谢。再见！"
+      "chinese": "– 谢谢。拜拜！"
     },
     {
       "id": "c14",
@@ -115,7 +233,7 @@
       "startTime": 38.96,
       "endTime": 40.4,
       "german": "– Ciao, Lisa!",
-      "chinese": "–再见，丽莎！"
+      "chinese": "– 拜拜，丽莎！"
     },
     {
       "id": "c15",
@@ -123,7 +241,15 @@
       "startTime": 40.48,
       "endTime": 41.76,
       "german": "– Arbeitest du schon?",
-      "chinese": "– 你已经在工作了吗？"
+      "chinese": "– 你已经开始工作了吗？",
+      "liaisons": [
+        {
+          "phrase": "Arbeitest du",
+          "spoken": "arbeites-tu [ˈaʁbaɪtəstə]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与 du 融合连读，d 弱化，常听起来像 arbeites-te。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +257,15 @@
       "startTime": 44.56,
       "endTime": 46.4,
       "german": "Welchen Beruf findest du gut?",
-      "chinese": "你喜欢什么工作？"
+      "chinese": "你觉得什么职业好？",
+      "liaisons": [
+        {
+          "phrase": "findest du",
+          "spoken": "findes-tu [ˈfɪndəstə]",
+          "type": "contraction",
+          "note": "词尾 t 与 du 缩略融合，只需发一次清爆破音并轻带出后面的元音。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +273,15 @@
       "startTime": 46.44,
       "endTime": 48.44,
       "german": "Möchtest du auch Lehrer werden?",
-      "chinese": "你也想成为一名老师吗？"
+      "chinese": "你也想当老师吗？",
+      "liaisons": [
+        {
+          "phrase": "Möchtest du",
+          "spoken": "möchtes-tu [ˈmœçtəstə]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与 du 口语融合，弱读成接近 möchtes-te 的连贯音节。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +289,21 @@
       "startTime": 48.68,
       "endTime": 51.0,
       "german": "– Meine Eltern sagen, Ingenieur ist gut.",
-      "chinese": "– 我的父母说成为一名工程师很好。"
+      "chinese": "– 我爸妈说，当工程师不错。",
+      "liaisons": [
+        {
+          "phrase": "sagen",
+          "spoken": "sa-gn̩ [ˈzaːɡn̩]",
+          "type": "assimilation",
+          "note": "动词词尾 -en 弱化并同化为成音节鼻音 n̩，听起来省略了中间的 e。"
+        },
+        {
+          "phrase": "Ingenieur ist",
+          "spoken": "ingenieu-rist [ɪnʒeˈni̯øːɐ‿ɪst]",
+          "type": "linking",
+          "note": "Ingenieur 词尾弱化 r 与 ist 的元音连读，衔接处平滑过渡。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +311,15 @@
       "startTime": 52.16,
       "endTime": 53.4,
       "german": "– Und du?",
-      "chinese": "- 你呢？"
+      "chinese": "– 那你呢？",
+      "liaisons": [
+        {
+          "phrase": "Und du",
+          "spoken": "un du [ʊn duː]",
+          "type": "elision",
+          "note": "und 词尾与 du 的声母 d 合并，只发一次 d 音，听感像 un du。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +327,15 @@
       "startTime": 53.76,
       "endTime": 56.84,
       "german": "Ich war lange in einer Bank. Ich bin Bankkaufmann.",
-      "chinese": "我在银行呆了很长时间。我是银行业工作者。"
+      "chinese": "我在银行干了很长时间。我是银行职员。",
+      "liaisons": [
+        {
+          "phrase": "in einer",
+          "spoken": "i-neiner [ɪn‿ˈaɪnɐ]",
+          "type": "linking",
+          "note": "介词 in 的尾音 n 与 einer 首元音连读，声带不断开直接滑向 ei。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +343,21 @@
       "startTime": 57.4,
       "endTime": 60.08,
       "german": "– Das verstehe ich nicht. Du hast doch ein Restaurant.",
-      "chinese": "- 我不明白。毕竟你有一家餐厅。"
+      "chinese": "– 我不明白。你不是开了一家餐厅吗？",
+      "liaisons": [
+        {
+          "phrase": "verstehe ich",
+          "spoken": "versteh-ich [fɛɐˈʃteː‿ɪç]",
+          "type": "elision",
+          "note": "口语中 verstehe 词尾 -e 常弱化甚至脱落，直接与 ich 连读。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 末尾的清塞音 t 在口语中常吞音不发，只留擦音 ch 收尾。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +365,7 @@
       "startTime": 60.12,
       "endTime": 62.24,
       "german": "– Stimmt. Zusammen mit Tarek.",
-      "chinese": "- 真的。与塔里克一起。"
+      "chinese": "– 没错。我和塔里克一起开的。"
     },
     {
       "id": "c23",
@@ -187,7 +373,15 @@
       "startTime": 62.76,
       "endTime": 65.2,
       "german": "Tarek ist eigentlich Elektriker von Beruf.",
-      "chinese": "塔里克实际上是一名电工。"
+      "chinese": "塔里克的本行其实是电工。",
+      "liaisons": [
+        {
+          "phrase": "ist eigentlich",
+          "spoken": "is-teigentlich [ɪst‿ˈaɪɡn̩tlɪç]",
+          "type": "linking",
+          "note": "ist 词尾的 t 与 eigentlich 的元音 ei 连读，喉塞音弱化，连贯带出。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +389,7 @@
       "startTime": 65.6,
       "endTime": 66.92,
       "german": "– Warum?",
-      "chinese": "- 为什么？"
+      "chinese": "– 为什么？"
     },
     {
       "id": "c25",
@@ -203,7 +397,21 @@
       "startTime": 67.88,
       "endTime": 72.68,
       "german": "– Na ja, wir finden die Arbeit im Restaurant interessant. Es macht Spaß.",
-      "chinese": "– 嗯，我们发现在餐厅工作很有趣。很有趣。"
+      "chinese": "– 嗯，我们觉得在餐厅工作挺有意思的，很开心。",
+      "liaisons": [
+        {
+          "phrase": "finden die",
+          "spoken": "fin-dn̩ die [ˈfɪndn̩ diː]",
+          "type": "assimilation",
+          "note": "finden 词尾 -en 弱化为成音节鼻音 n̩，并顺滑过渡到后面的 die。"
+        },
+        {
+          "phrase": "Arbeit im",
+          "spoken": "arbei-tim [ˈaʁbaɪt‿ɪm]",
+          "type": "linking",
+          "note": "Arbeit 词尾的 t 与介词 im 的元音 i 跨词连读，避免中间停顿。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +419,15 @@
       "startTime": 73.56,
       "endTime": 75.76,
       "german": "Und hier sind Tarek und ich die Chefs.",
-      "chinese": "在这里，塔里克和我是老板。"
+      "chinese": "而且在这里，塔里克和我就是老板。",
+      "liaisons": [
+        {
+          "phrase": "und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 词尾与代词 ich 连读，快语速中常弱化为 un-dich，重音在后。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +435,15 @@
       "startTime": 76.4,
       "endTime": 78.16,
       "german": "– Du arbeitest also gerne im Restaurant.",
-      "chinese": "– 所以你喜欢在餐厅工作。"
+      "chinese": "– 也就是说，你挺喜欢在餐厅工作的。",
+      "liaisons": [
+        {
+          "phrase": "gerne im",
+          "spoken": "gern-im [ˈɡɛʁnə‿ɪm]",
+          "type": "linking",
+          "note": "gerne 词尾弱化元音 -e 与 im 自然衔接，语速快时几乎弱化带过。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +451,7 @@
       "startTime": 78.28,
       "endTime": 80.56,
       "german": "– Ja. Ich mag meine Arbeit.",
-      "chinese": "- 是的。我喜欢我的工作。"
+      "chinese": "– 对。我喜欢我的工作。"
     },
     {
       "id": "c29",
@@ -235,7 +459,15 @@
       "startTime": 81.52,
       "endTime": 83.04,
       "german": "Und Tarek auch. Oder, Tarek?",
-      "chinese": "还有塔里克。或者，塔里克？"
+      "chinese": "塔里克也一样。对吧，塔里克？",
+      "liaisons": [
+        {
+          "phrase": "Tarek auch",
+          "spoken": "tare-kauch [ˈtaːʁɛk‿aʊx]",
+          "type": "linking",
+          "note": "Tarek 词尾 k 与 auch 的双元音 au 连读，喉塞音弱化，听起来很顺畅。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +475,15 @@
       "startTime": 83.76,
       "endTime": 85.48,
       "german": "– Klar mag ich meinen Job.",
-      "chinese": "– 我当然喜欢我的工作。"
+      "chinese": "– 我当然喜欢我的工作。",
+      "liaisons": [
+        {
+          "phrase": "mag ich",
+          "spoken": "ma-gich [maːk‿ɪç]",
+          "type": "linking",
+          "note": "mag 尾辅音直接与 ich 连读，避免在词间停顿，听起来十分紧凑。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +491,21 @@
       "startTime": 85.72,
       "endTime": 88.48,
       "german": "Und du findest bestimmt auch noch ’ne gute Arbeit!",
-      "chinese": "而且你一定会找到一份好工作的！"
+      "chinese": "而且你肯定也能找到一份好工作的！",
+      "liaisons": [
+        {
+          "phrase": "’ne",
+          "spoken": "’ne [nə]",
+          "type": "contraction",
+          "note": "eine 的口语缩略形式，省去词首 ei-，轻读成 nə 并迅速接后面的形容词。"
+        },
+        {
+          "phrase": "findest bestimmt",
+          "spoken": "findes bestimmt [ˈfɪndəs bəˈʃtɪmt]",
+          "type": "elision",
+          "note": "辅音 b 前 findest 词尾的 t 常弱化吞音，由 s 直接滑向 bestimmt。"
+        }
+      ]
     }
   ]
 }

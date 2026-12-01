@@ -11,7 +11,15 @@
       "startTime": 7.16,
       "endTime": 8.68,
       "german": "– Auf Wiedersehen! Schönen Tag noch.",
-      "chinese": "- 再见！祝你今天过得愉快。"
+      "chinese": "– 再见！祝您今天愉快。",
+      "liaisons": [
+        {
+          "phrase": "Schönen Tag",
+          "spoken": "schön’n Tak [ˈʃøːnən ˈtaːk]",
+          "type": "assimilation",
+          "note": "Schönen 词尾 -en 弱化压缩成延长鼻音 schön’n，重心在 Tag。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 8.72,
       "endTime": 10.28,
       "german": "– Ihnen auch! Danke.",
-      "chinese": "- 你也是！谢谢。"
+      "chinese": "– 也祝您愉快！谢谢。",
+      "liaisons": [
+        {
+          "phrase": "Ihnen auch",
+          "spoken": "Ih-nən‿auch [ˈiːnən‿aʊ̯x]",
+          "type": "linking",
+          "note": "Ihnen 词尾鼻音 n 直接连读 auch，消除元音前的喉塞停顿。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,7 @@
       "startTime": 18.0,
       "endTime": 21.52,
       "german": "– Empfänger, IBAN, Verwendungszweck war …",
-      "chinese": "– 收件人，IBAN，预期目的是……"
+      "chinese": "– 收款人、国际银行账号、转账附言是……"
     },
     {
       "id": "c4",
@@ -35,7 +51,21 @@
       "startTime": 21.84,
       "endTime": 28.72,
       "german": "335423. TAN eingeben, absenden und fertig.",
-      "chinese": "335423. 输入您的 TAN，发送即可。"
+      "chinese": "335423。输入交易验证码，点击发送，搞定！",
+      "liaisons": [
+        {
+          "phrase": "eingeben",
+          "spoken": "eingebm̩ [ˈaɪ̯nˌɡeːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 受前面双唇音 b 同化，读作闭唇成音节鼻音 bm̩。"
+        },
+        {
+          "phrase": "und fertig",
+          "spoken": "un-fertich [ʊn ˈfɛʁtɪç]",
+          "type": "elision",
+          "note": "und 在辅音前常省去 d 弱读为 un，fertig 词尾读作轻擦音。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +73,15 @@
       "startTime": 28.84,
       "endTime": 30.56,
       "german": "Und die nächste …",
-      "chinese": "而下一个..."
+      "chinese": "接着下一张……",
+      "liaisons": [
+        {
+          "phrase": "Und die",
+          "spoken": "un-die [ʊn ˈdiː]",
+          "type": "assimilation",
+          "note": "und 的 d 与 die 的 d 同化合并为一次塞音，略去重复停顿。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +89,7 @@
       "startTime": 30.64,
       "endTime": 31.8,
       "german": "– Hi, Yara.",
-      "chinese": "–嗨，雅拉。"
+      "chinese": "– 嗨，雅拉。"
     },
     {
       "id": "c7",
@@ -67,7 +105,15 @@
       "startTime": 35.96,
       "endTime": 37.52,
       "german": "– Hast du viel zu tun?",
-      "chinese": "– 你有很多事情要做吗？"
+      "chinese": "– 你很忙吗？",
+      "liaisons": [
+        {
+          "phrase": "Hast du",
+          "spoken": "has-tu / has-te [ˈhastə]",
+          "type": "contraction",
+          "note": "动词 hast 与 du 在日常口语中紧缩为 haste，省去生硬的 d。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +121,21 @@
       "startTime": 37.56,
       "endTime": 40.84,
       "german": "– Ja. Ich war lange nicht hier und muss sehr viel erledigen.",
-      "chinese": "- 是的。我已经很久没来这里了，我还有很多事情要做。"
+      "chinese": "– 是啊。我好久没来这儿了，有好多事得处理。",
+      "liaisons": [
+        {
+          "phrase": "nicht hier",
+          "spoken": "nich-hia [nɪç hiːɐ̯]",
+          "type": "elision",
+          "note": "nicht 词尾 t 常弱化脱落为 nich，hier 尾音 r 央化带过。"
+        },
+        {
+          "phrase": "und muss",
+          "spoken": "un-muss [ʊn mʊs]",
+          "type": "elision",
+          "note": "und 在辅音 m 前常吞去 d 音，弱读为 un 与后词紧凑衔接。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +143,21 @@
       "startTime": 40.92,
       "endTime": 44.88,
       "german": "Rechnungen bezahlen, E-Mails beantworten, Bestellungen aufgeben …",
-      "chinese": "支付账单、回复电子邮件、下订单......"
+      "chinese": "付账单、回邮件、下订单……",
+      "liaisons": [
+        {
+          "phrase": "beantworten",
+          "spoken": "beantwortn̩ [bəˈʔantvɔʁtn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在清塞音 t 后压缩为鼻音成音节 tn̩，轻快收尾。"
+        },
+        {
+          "phrase": "aufgeben",
+          "spoken": "aufgebm̩ [ˈaʊ̯fˌɡeːbm̩]",
+          "type": "assimilation",
+          "note": "aufgeben 词尾 -en 受 b 同化为闭唇鼻音 bm̩，口语不念出 e。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +165,7 @@
       "startTime": 45.32,
       "endTime": 46.4,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好的。"
     },
     {
       "id": "c12",
@@ -99,7 +173,15 @@
       "startTime": 50.28,
       "endTime": 52.08,
       "german": "– Die Sache mit der Miete …",
-      "chinese": "——关于房租的事情……"
+      "chinese": "– 对了，房租那事……",
+      "liaisons": [
+        {
+          "phrase": "mit der",
+          "spoken": "mit-dea [mɪt deːɐ̯]",
+          "type": "assimilation",
+          "note": "mit 与 der 齿龈音同化合并，der 词尾 r 央化为弱读的 a。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +189,15 @@
       "startTime": 52.64,
       "endTime": 54.72,
       "german": "Danke, dass ihr euch darum gekümmert habt.",
-      "chinese": "感谢您照顾此事。"
+      "chinese": "谢谢你们帮着把这事处理好了。",
+      "liaisons": [
+        {
+          "phrase": "dass ihr euch",
+          "spoken": "da-sia-reuch [das‿iːɐ̯‿ɔɪ̯ç]",
+          "type": "linking",
+          "note": "dass 尾音 s 连读 ihr，两个代词顺滑衔接成一体，ihr 轻读。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +205,21 @@
       "startTime": 54.8,
       "endTime": 57.12,
       "german": "Ich hab total vergessen, die Miete zu überweisen.",
-      "chinese": "我完全忘记付房租了。"
+      "chinese": "我完全忘了要转账付房租这事了。",
+      "liaisons": [
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hab [ɪç hap]",
+          "type": "elision",
+          "note": "口语中 habe 常省去词尾 -e 缩略为 hab，提高语流紧凑度。"
+        },
+        {
+          "phrase": "zu überweisen",
+          "spoken": "zu‿überweisn̩ [t͡su‿yːbɐˈvaɪ̯zn̩]",
+          "type": "linking",
+          "note": "zu 与 überweisen 间不加明显停顿，词尾 -en 弱化为鼻音。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +227,7 @@
       "startTime": 57.16,
       "endTime": 58.92,
       "german": "– Kein Problem.",
-      "chinese": "- 没问题。"
+      "chinese": "– 没关系，小事一桩。"
     },
     {
       "id": "c16",
@@ -131,7 +235,15 @@
       "startTime": 60.56,
       "endTime": 62.28,
       "german": "– Schau mal, Tarek!",
-      "chinese": "– 看，塔里克！"
+      "chinese": "– 塔里克，你看！",
+      "liaisons": [
+        {
+          "phrase": "Schau mal",
+          "spoken": "schau-ma [ˈʃaʊ̯ ma]",
+          "type": "elision",
+          "note": "语气词 mal 在口语中常弱读且省去词尾 l，连读成 schau-ma。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +251,21 @@
       "startTime": 62.52,
       "endTime": 64.56,
       "german": "– Nico hat jetzt ein eigenes Konto.",
-      "chinese": "– 尼科现在拥有了自己的帐户。"
+      "chinese": "– 尼科现在有自己的账户了。",
+      "liaisons": [
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛt͡s]",
+          "type": "elision",
+          "note": "jetzt 在快语速中常省去词尾 t 读成 jetz，节奏干脆。"
+        },
+        {
+          "phrase": "ein eigenes",
+          "spoken": "ei-neigenes [aɪ̯n‿ˈaɪ̯ɡənəs]",
+          "type": "linking",
+          "note": "ein 尾音 n 跨越词界连读 eigenes，去掉元音前的喉塞停顿。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +273,7 @@
       "startTime": 64.88,
       "endTime": 65.96,
       "german": "– Oh!",
-      "chinese": "-哦！"
+      "chinese": "– 哦！"
     }
   ]
 }

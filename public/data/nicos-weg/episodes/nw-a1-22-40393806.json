@@ -11,7 +11,15 @@
       "startTime": 7.0,
       "endTime": 9.08,
       "german": "– Also, was ist das?",
-      "chinese": "– 那是什么？"
+      "chinese": "– 那么，这是什么？",
+      "liaisons": [
+        {
+          "phrase": "ist das",
+          "spoken": "is-das [ɪs das]",
+          "type": "elision",
+          "note": "快语速中 ist 词尾 -t 在 das 前常弱读脱落，顺滑读作 is-das。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,21 @@
       "startTime": 9.24,
       "endTime": 10.84,
       "german": "– Das ist eine Tafel.",
-      "chinese": "– 这是一块黑板。"
+      "chinese": "– 这是一块黑板。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 首元音连读，是陈述句最高频连读组合之一。"
+        },
+        {
+          "phrase": "ist eine",
+          "spoken": "is-teine [ɪst‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "ist 词尾 t 直接与 eine 首元音连读，弱化喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,15 @@
       "startTime": 10.88,
       "endTime": 13.6,
       "german": "– Sehr gut. Kannst du das bitte buchstabieren?",
-      "chinese": "- 非常好。你能拼写一下吗？"
+      "chinese": "– 很好。你能拼写一下吗？",
+      "liaisons": [
+        {
+          "phrase": "Kannst du",
+          "spoken": "kanns-te / kanns-du [ˈkanstə]",
+          "type": "contraction",
+          "note": "口语中 kannst du 常融合成一体，du 弱化为轻读音节。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +65,7 @@
       "startTime": 14.12,
       "endTime": 17.16,
       "german": "– T-A-F-E-L.",
-      "chinese": "– 拼写：T-A-F-E-L。"
+      "chinese": "– T-A-F-E-L。"
     },
     {
       "id": "c5",
@@ -51,7 +81,7 @@
       "startTime": 19.04,
       "endTime": 20.08,
       "german": "– Der Tafel.",
-      "chinese": "– 董事会。"
+      "chinese": "– der Tafel（黑板）。"
     },
     {
       "id": "c7",
@@ -59,7 +89,21 @@
       "startTime": 20.24,
       "endTime": 22.52,
       "german": "– Entschuldigung, kannst du das noch mal wiederholen?",
-      "chinese": "– 抱歉，您能再说一遍吗？"
+      "chinese": "– 抱歉，你能再说一遍吗？",
+      "liaisons": [
+        {
+          "phrase": "kannst du",
+          "spoken": "kanns-te / kanns-du [ˈkanstə]",
+          "type": "contraction",
+          "note": "动词 kannst 与代词 du 在问句中快速融合，du 轻读似 -te。"
+        },
+        {
+          "phrase": "noch mal",
+          "spoken": "noch-mal [ˈnɔxmaːl]",
+          "type": "assimilation",
+          "note": "日常高频搭配，两词紧密连缀如同一词，中间不作停顿。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +111,7 @@
       "startTime": 22.56,
       "endTime": 23.92,
       "german": "– Das Tafel?",
-      "chinese": "– 黑板？"
+      "chinese": "– das Tafel（黑板）？"
     },
     {
       "id": "c9",
@@ -75,7 +119,7 @@
       "startTime": 24.16,
       "endTime": 25.6,
       "german": "– Die Tafel.",
-      "chinese": "- 白板。"
+      "chinese": "– 是 die Tafel（黑板）。"
     },
     {
       "id": "c10",
@@ -83,7 +127,15 @@
       "startTime": 25.96,
       "endTime": 29.44,
       "german": "Nomen und Artikel gehören immer zusammen:",
-      "chinese": "名词和冠词总是在一起："
+      "chinese": "名词和冠词总是成对出现的：",
+      "liaisons": [
+        {
+          "phrase": "und Artikel",
+          "spoken": "un-dArtikel [ʊnt‿aʁˈtiːkl̩]",
+          "type": "linking",
+          "note": "und 尾音与 Artikel 首元音直接连读，弱化喉塞音使节奏更流畅。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +143,7 @@
       "startTime": 29.48,
       "endTime": 33.96,
       "german": "der Stuhl, die Tafel, das Buch.",
-      "chinese": "椅子、黑板、书。"
+      "chinese": "椅子（der Stuhl）、黑板（die Tafel）、书（das Buch）。"
     },
     {
       "id": "c12",
@@ -99,7 +151,21 @@
       "startTime": 34.04,
       "endTime": 36.12,
       "german": "Kennt ihr noch andere Nomen mit Artikeln?",
-      "chinese": "你还知道其他带冠词的名词吗？"
+      "chinese": "你们还知道其他带冠词的名词吗？",
+      "liaisons": [
+        {
+          "phrase": "Kennt ihr",
+          "spoken": "kenn-tihr [kɛnt‿iːɐ̯]",
+          "type": "linking",
+          "note": "kennt 词尾 t 与人称代词 ihr 首元音连读，听感接近 kenn-tihr。"
+        },
+        {
+          "phrase": "mit Artikeln",
+          "spoken": "mi-tArtikeln [mɪt‿aʁˈtiːkl̩n]",
+          "type": "linking",
+          "note": "介词 mit 尾音 t 与 Artikeln 开头元音连读，不作硬性断句。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +173,7 @@
       "startTime": 36.16,
       "endTime": 37.76,
       "german": "– Die Tasche!",
-      "chinese": "– 包！"
+      "chinese": "– 包（die Tasche）！"
     },
     {
       "id": "c14",
@@ -115,7 +181,7 @@
       "startTime": 37.8,
       "endTime": 39.52,
       "german": "– Richtig. Die Tasche.",
-      "chinese": "- 正确的。袋子。"
+      "chinese": "– 答对了，包（die Tasche）。"
     },
     {
       "id": "c15",
@@ -123,7 +189,27 @@
       "startTime": 43.48,
       "endTime": 48.32,
       "german": "Das ist eine Tasche. Das ist auch eine Tasche.",
-      "chinese": "这是一个袋子。这也是一个包。"
+      "chinese": "这是一个包。这也是一个包。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 首元音连读，整体轻快地带出后面表语。"
+        },
+        {
+          "phrase": "ist eine",
+          "spoken": "is-teine [ɪst‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "ist 尾音 t 连向 eine 首元音，省去词间明显停顿。"
+        },
+        {
+          "phrase": "ist auch",
+          "spoken": "is-tauch [ɪst‿aʊ̯x]",
+          "type": "linking",
+          "note": "ist 词尾 t 与 auch 开头元音连读，听感接近 is-tauch。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +217,15 @@
       "startTime": 49.8,
       "endTime": 51.48,
       "german": "Und das ist die Tasche von Jenny.",
-      "chinese": "这是珍妮的包。"
+      "chinese": "而这个是珍妮的包。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 与 ist 自然连读，注意 ist 在句中多为非重读。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +233,7 @@
       "startTime": 51.8,
       "endTime": 54.32,
       "german": "Die Tasche, eine Tasche.",
-      "chinese": "袋子，袋子。"
+      "chinese": "这个包（die Tasche），一个包（eine Tasche）。"
     },
     {
       "id": "c18",
@@ -147,7 +241,15 @@
       "startTime": 55.84,
       "endTime": 57.84,
       "german": "So. Und jetzt alle Post-its schreiben!",
-      "chinese": "所以现在写所有的便利贴！"
+      "chinese": "好了，现在大家都来写便利贴吧！",
+      "liaisons": [
+        {
+          "phrase": "Und jetzt",
+          "spoken": "un-jetzt [ʊn jɛt͡st]",
+          "type": "elision",
+          "note": "und 在辅音 j 前常弱读脱落词尾 -d，直接读成 un 再接 jetzt。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +257,7 @@
       "startTime": 57.88,
       "endTime": 59.56,
       "german": "Das Wörterbuch hilft.",
-      "chinese": "字典有帮助。"
+      "chinese": "词典能帮上忙。"
     }
   ]
 }

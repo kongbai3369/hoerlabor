@@ -19,7 +19,21 @@
       "startTime": 9.48,
       "endTime": 11.68,
       "german": "– Ja. Jetzt freue ich mich aber auf den Urlaub.",
-      "chinese": "- 是的。但现在我很期待假期。"
+      "chinese": "– 是啊，不过我现在好期待去度假。",
+      "liaisons": [
+        {
+          "phrase": "Jetzt freue",
+          "spoken": "jetz freu-e [jɛts ˈfʁɔɪ̯ə]",
+          "type": "elision",
+          "note": "jetzt 词尾 -t 在辅音 f 前常弱读脱落，衔接更加流畅。"
+        },
+        {
+          "phrase": "freue ich",
+          "spoken": "freu-ich [ˈfʁɔɪ̯‿ɪç]",
+          "type": "linking",
+          "note": "freue 词尾 -e 弱化脱落，与代词 ich 直接连读。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +41,21 @@
       "startTime": 11.72,
       "endTime": 14.28,
       "german": "Wir haben ein ganzes Haus für uns alleine.",
-      "chinese": "我们拥有一整栋属于我们自己的房子。"
+      "chinese": "我们独享一整栋房子。",
+      "liaisons": [
+        {
+          "phrase": "haben ein",
+          "spoken": "ha-bm̩-nain [ˈhaːbm̩‿aɪ̯n]",
+          "type": "assimilation",
+          "note": "haben 同化缩读为 habm 并与弱读的 ein 顺滑连读。"
+        },
+        {
+          "phrase": "für uns",
+          "spoken": "fü-runs [fyːɐ̯‿ʊns]",
+          "type": "linking",
+          "note": "für 弱化尾音与 uns 首元音流畅连读，中间不停顿。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +63,21 @@
       "startTime": 14.32,
       "endTime": 16.6,
       "german": "– Ich will auch wegfahren.",
-      "chinese": "– 我也想离开。"
+      "chinese": "– 我也想出去玩啊。",
+      "liaisons": [
+        {
+          "phrase": "will auch",
+          "spoken": "wil-lauch [vɪl‿aʊ̯x]",
+          "type": "linking",
+          "note": "will 尾辅音 l 与 auch 首元音自然连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "wegfahren",
+          "spoken": "weg-fa-rn̩ [ˈvɛkfaːʁn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化省去 e，读成成音节鼻音 n̩ 收尾。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -51,7 +93,21 @@
       "startTime": 18.12,
       "endTime": 22.04,
       "german": "– Im Mai. Aber es war kein Urlaub. Das war nur ein Ausflug.",
-      "chinese": "- 在五月。但这不是假期。这只是一次旅行。"
+      "chinese": "– 五月的时候。不过那不算度假，只是一次短途出游。",
+      "liaisons": [
+        {
+          "phrase": "Aber es",
+          "spoken": "a-be-res [ˈaːbɐ‿ɛs]",
+          "type": "linking",
+          "note": "aber 尾元音与弱读代词 es 顺滑连读，不刻意切分停顿。"
+        },
+        {
+          "phrase": "nur ein",
+          "spoken": "nu-rein [nuːɐ̯‿aɪ̯n]",
+          "type": "linking",
+          "note": "nur 与轻读不定冠词 ein 连读，自然过渡到重读名词。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +115,21 @@
       "startTime": 22.08,
       "endTime": 24.16,
       "german": "Wir haben die Hochzeit von meinem Onkel gefeiert.",
-      "chinese": "我们庆祝了我叔叔的婚礼。"
+      "chinese": "我们庆祝了我叔叔的婚礼。",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "haben 词尾 -en 与 b 同化缩读为 habm 或更轻的 ham。"
+        },
+        {
+          "phrase": "von meinem",
+          "spoken": "fom mei-nm̩ [fɔn ˈmaɪ̯nəm]",
+          "type": "assimilation",
+          "note": "von 受后续双唇鼻音 m 影响易向双唇靠拢，meinem 轻读。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +137,7 @@
       "startTime": 24.2,
       "endTime": 24.96,
       "german": "– Cool.",
-      "chinese": "- 凉爽的。"
+      "chinese": "– 太酷了！"
     },
     {
       "id": "c9",
@@ -75,7 +145,27 @@
       "startTime": 25.0,
       "endTime": 28.84,
       "german": "– Ja! Und wir haben toll gegessen und gesungen und getanzt.",
-      "chinese": "- 是的！我们吃着美味的食物，又唱歌又跳舞。"
+      "chinese": "– 是啊！我们吃得特别好，还又唱又跳的。",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "口语助动词 haben 常同化缩读为双唇鼻音收尾的 ham。"
+        },
+        {
+          "phrase": "und gesungen",
+          "spoken": "un ge-suŋn̩ [ʊn ɡəˈzʊŋən]",
+          "type": "elision",
+          "note": "und 尾音 -d 在辅音 g 前常脱落，后词词尾同化为鼻音。"
+        },
+        {
+          "phrase": "und getanzt",
+          "spoken": "un ge-tanzt [ʊn ɡəˈtantst]",
+          "type": "elision",
+          "note": "连词 und 在辅音前常省去尾音 -d，轻快带出下一动作。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +173,21 @@
       "startTime": 29.08,
       "endTime": 30.2,
       "german": "Es gab auch einen See.",
-      "chinese": "还有一个湖。"
+      "chinese": "那里还有个湖。",
+      "liaisons": [
+        {
+          "phrase": "gab auch",
+          "spoken": "ga-bauch [ɡaːp‿aʊ̯x]",
+          "type": "linking",
+          "note": "gab 尾辅音与 auch 首元音直接连读，消除中间喉塞音。"
+        },
+        {
+          "phrase": "einen",
+          "spoken": "ei-nn̩ / ’nen [ˈaɪ̯nən]",
+          "type": "assimilation",
+          "note": "不定冠词非重读时词尾 -en 常同化缩略，口语常读成 ’nen。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +195,21 @@
       "startTime": 30.24,
       "endTime": 32.08,
       "german": "Wir sind geschwommen und wir haben gegrillt",
-      "chinese": "我们游泳、烧烤"
+      "chinese": "我们游了泳、烧了烤，",
+      "liaisons": [
+        {
+          "phrase": "sind geschwommen",
+          "spoken": "sin ge-schwomm̩ [zɪn ɡəˈʃvɔmən]",
+          "type": "elision",
+          "note": "sind 词尾 -d 在辅音 g 前常弱读脱落，保持句中流畅度。"
+        },
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 与前双唇音 b 同化，口语中常连读为 ham。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +217,15 @@
       "startTime": 32.12,
       "endTime": 34.56,
       "german": "und haben Spaziergänge gemacht.",
-      "chinese": "并去散步。"
+      "chinese": "还散了步。",
+      "liaisons": [
+        {
+          "phrase": "und haben",
+          "spoken": "un ha-bm̩ [ʊn ˈhaːbm̩]",
+          "type": "elision",
+          "note": "und 尾音 -d 弱读脱落，同时 haben 缩读为双唇鼻音收尾。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +233,7 @@
       "startTime": 34.84,
       "endTime": 36.64,
       "german": "– Das klingt schön.",
-      "chinese": "– 听起来不错。"
+      "chinese": "– 听起来真不错。"
     },
     {
       "id": "c14",
@@ -115,7 +241,15 @@
       "startTime": 37.28,
       "endTime": 38.56,
       "german": "Wo habt ihr gefeiert?",
-      "chinese": "你在哪里庆祝的？"
+      "chinese": "你们是在哪里庆祝的？",
+      "liaisons": [
+        {
+          "phrase": "habt ihr",
+          "spoken": "hab-tihr [haːpt‿iːɐ̯]",
+          "type": "linking",
+          "note": "habt 尾音 t 与人称代词 ihr 首元音连读，合并为一拍。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +257,15 @@
       "startTime": 38.6,
       "endTime": 42.4,
       "german": "– In der Nähe von Hamburg. Wir haben bei meiner Cousine übernachtet.",
-      "chinese": "– 汉堡附近。我们在我表弟家过夜。"
+      "chinese": "– 在汉堡附近。我们在我表姐家过的夜。",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "助动词 haben 在语流中常省去 e 并同化为双唇鼻音 ham。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +273,21 @@
       "startTime": 42.44,
       "endTime": 45.88,
       "german": "Das war sehr schön. Wir hatten super Wetter und viel Spaß.",
-      "chinese": "那太好了。我们度过了愉快的天气和很多乐趣。"
+      "chinese": "当时特别开心。天气好极了，我们玩得特别尽兴。",
+      "liaisons": [
+        {
+          "phrase": "hatten",
+          "spoken": "hat-tn̩ [ˈhatn̩]",
+          "type": "assimilation",
+          "note": "hatten 词尾 -en 弱化脱落元音 e，直接以成音节鼻音收尾。"
+        },
+        {
+          "phrase": "und viel",
+          "spoken": "un viel [ʊn fiːl]",
+          "type": "elision",
+          "note": "und 词尾 -d 在辅音 f 前弱读脱落，注意轻读并快速衔接。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +295,15 @@
       "startTime": 46.24,
       "endTime": 49.08,
       "german": "Aber der letzte richtige Urlaub ist sehr lange her …",
-      "chinese": "但上一次真正的假期已经是很久以前的事了……"
+      "chinese": "不过上一次真正意义上的度假，已经是好久以前的事了……",
+      "liaisons": [
+        {
+          "phrase": "ist sehr",
+          "spoken": "is sehr [ɪs zeːɐ̯]",
+          "type": "elision",
+          "note": "ist 尾音 -t 在辅音 s 前极易弱读脱落，近似只发 is。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +311,21 @@
       "startTime": 54.2,
       "endTime": 56.28,
       "german": "– Wir sehen uns, wenn ich wiederkomme, okay?",
-      "chinese": "– 当我回来时我会见到你，好吗？"
+      "chinese": "– 等我回来咱们再见，好吗？",
+      "liaisons": [
+        {
+          "phrase": "sehen uns",
+          "spoken": "sehn uns [ˈzeːn‿ʊns]",
+          "type": "linking",
+          "note": "sehen 常缩读为单音节 sehn，再与代词 uns 顺滑连读。"
+        },
+        {
+          "phrase": "wenn ich",
+          "spoken": "we-nich [vɛn‿ɪç]",
+          "type": "linking",
+          "note": "wenn 尾鼻音 n 与 ich 首元音直接连读，省去中间停顿。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +333,7 @@
       "startTime": 56.32,
       "endTime": 57.32,
       "german": "– Okay!",
-      "chinese": "- 好的！"
+      "chinese": "– 好的！"
     }
   ]
 }

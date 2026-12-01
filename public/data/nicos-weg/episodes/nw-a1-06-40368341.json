@@ -19,7 +19,7 @@
       "startTime": 8.08,
       "endTime": 9.04,
       "german": "– Stopp!",
-      "chinese": "- 停止！"
+      "chinese": "– 停下！"
     },
     {
       "id": "c3",
@@ -27,7 +27,27 @@
       "startTime": 9.32,
       "endTime": 11.72,
       "german": "– Sag mal, spinnst du? Was ist denn?",
-      "chinese": "– 告诉我，你疯了吗？它是什么？"
+      "chinese": "– 哎，你疯了吗？到底怎么回事？",
+      "liaisons": [
+        {
+          "phrase": "Sag mal",
+          "spoken": "sag-mal / sa-ma [zaːk‿maːl]",
+          "type": "assimilation",
+          "note": "g 与后续鼻音 m 同化顺接，日常快读时甚至弱化成连贯的 sa-ma。"
+        },
+        {
+          "phrase": "spinnst du",
+          "spoken": "spinn-stu / spinn-ste [ʃpɪnst‿uː]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与 du 连读融合，常听成 spinn-stu 或弱读为 spinn-ste。"
+        },
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "was 词尾 s 跨越词界与 ist 连读，减弱喉塞音，跟读时一气呵成。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -43,7 +63,7 @@
       "startTime": 12.88,
       "endTime": 14.16,
       "german": "– Oh, oh … – Die Tasche? Welche Tasche?",
-      "chinese": "– 哦，哦... – 包？哪个包？"
+      "chinese": "– 哎呀…… – 包？哪个包？"
     },
     {
       "id": "c6",
@@ -59,7 +79,7 @@
       "startTime": 15.16,
       "endTime": 17.28,
       "german": "– Die … die Tasche in there!",
-      "chinese": "– 里面的……袋子！"
+      "chinese": "– 那……那个包在里面！"
     },
     {
       "id": "c8",
@@ -67,7 +87,15 @@
       "startTime": 17.32,
       "endTime": 18.72,
       "german": "– Da ist keine Tasche.",
-      "chinese": "– 没有包。"
+      "chinese": "– 这儿没有包。",
+      "liaisons": [
+        {
+          "phrase": "ist keine",
+          "spoken": "is keine [ɪs ˈkaɪ̯nə]",
+          "type": "elision",
+          "note": "口语高频词 ist 在辅音 k 前常省略词尾 t，听感接近 is keine。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +103,15 @@
       "startTime": 20.32,
       "endTime": 24.84,
       "german": "– Hallo, ich bin Lisa Brunner. Das ist Nico. Nico sucht seine Tasche.",
-      "chinese": "– 你好，我是丽莎·布伦纳。这是尼科。尼科正在寻找他的包。"
+      "chinese": "– 您好，我是丽莎·布伦纳。这是尼科。尼科在找他的包。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 词尾 s 直接连向 ist 的元音 i，弱化喉塞音，听感为一气连贯。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +119,7 @@
       "startTime": 24.88,
       "endTime": 25.76,
       "german": "– Und?",
-      "chinese": "- 和？"
+      "chinese": "– 然后呢？"
     },
     {
       "id": "c11",
@@ -91,7 +127,15 @@
       "startTime": 26.52,
       "endTime": 28.4,
       "german": "– Ist Nicos Tasche in Ihrem Taxi?",
-      "chinese": "– 尼科的包在你的出租车里吗？"
+      "chinese": "– 尼科的包在您的出租车里吗？",
+      "liaisons": [
+        {
+          "phrase": "in Ihrem",
+          "spoken": "i-nIhrem [ɪn‿ˈiːʁəm]",
+          "type": "linking",
+          "note": "介词 in 词尾 n 与重读代词 Ihrem 的元音平滑连读，避免生硬切分。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +143,15 @@
       "startTime": 28.44,
       "endTime": 31.48,
       "german": "– Nicos Tasche? Nein. Die Tasche ist nicht im Taxi.",
-      "chinese": "– 尼科的包？不，包不在出租车里。"
+      "chinese": "– 尼科的包？没有。包不在出租车里。",
+      "liaisons": [
+        {
+          "phrase": "ist nicht",
+          "spoken": "is nich [ɪs nɪç]",
+          "type": "elision",
+          "note": "高频词 ist 与 nicht 在口语中双双吞掉词尾 t，连起来常听成 is nich。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +159,7 @@
       "startTime": 31.72,
       "endTime": 32.96,
       "german": "– Nein.",
-      "chinese": "- 不。"
+      "chinese": "– 没有。"
     },
     {
       "id": "c14",
@@ -115,7 +167,7 @@
       "startTime": 34.32,
       "endTime": 35.08,
       "german": "Wo?",
-      "chinese": "在哪里？"
+      "chinese": "在哪儿？"
     },
     {
       "id": "c15",
@@ -123,7 +175,21 @@
       "startTime": 35.32,
       "endTime": 37.48,
       "german": "– Keine Ahnung, wo deine Tasche ist. Hier ist die Tasche nicht.",
-      "chinese": "– 我不知道你的包在哪里。袋子不在这里。"
+      "chinese": "– 我也不知道你的包在哪儿。包不在这儿。",
+      "liaisons": [
+        {
+          "phrase": "Hier ist",
+          "spoken": "hie-rist [hiːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "hier 词尾元音化的 r 与 ist 连读顺滑过渡，弱化元音前的喉塞音。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "日常口语中否定词 nicht 常省去词尾清塞音 t，轻读作 nich。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +197,15 @@
       "startTime": 37.64,
       "endTime": 39.76,
       "german": "– Komm, wir suchen die Tasche!",
-      "chinese": "– 来吧，我们去找包吧！"
+      "chinese": "– 来，我们去找包！",
+      "liaisons": [
+        {
+          "phrase": "suchen",
+          "spoken": "su-chn̩ [ˈzuːxn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在擦音 ch 后弱化为成音节鼻音，元音 e 几乎不单独发声。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +213,7 @@
       "startTime": 40.32,
       "endTime": 42.56,
       "german": "Suchen. Komm, Nico!",
-      "chinese": "寻找。加油，尼科！"
+      "chinese": "去找包。走吧，尼科！"
     }
   ]
 }

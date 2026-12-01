@@ -11,7 +11,15 @@
       "startTime": 8.44,
       "endTime": 10.96,
       "german": "– Wir wissen nicht, wo Yara ist.",
-      "chinese": "– 我们不知道雅拉在哪里。"
+      "chinese": "– 我们不知道雅拉在哪里。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "口语中词尾 -t 常弱读脱落，听起来像 nich，紧接辅音时直接滑过。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,21 @@
       "startTime": 11.0,
       "endTime": 14.44,
       "german": "Sie ist nicht hier und wir wissen auch nicht, wann sie wiederkommt.",
-      "chinese": "她不在，我们不知道她什么时候回来。"
+      "chinese": "她不在这里，我们也不知道她什么时候回来。",
+      "liaisons": [
+        {
+          "phrase": "ist nicht",
+          "spoken": "is nich [ɪs nɪç]",
+          "type": "elision",
+          "note": "ist 常弱读省去尾音 t，nicht 也常吞掉 t，快速连成 is nich。"
+        },
+        {
+          "phrase": "und wir",
+          "spoken": "un wir [ʊn viːɐ̯]",
+          "type": "elision",
+          "note": "und 在辅音 w 前常弱读并省去尾音 d，轻快带过即可。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,21 @@
       "startTime": 15.36,
       "endTime": 17.64,
       "german": "– Du und Tarek, ihr habt den Schlüssel?",
-      "chinese": "– 你和塔里克，你们有钥匙吗？"
+      "chinese": "– 你和塔里克，你们有钥匙吗？",
+      "liaisons": [
+        {
+          "phrase": "und Tarek",
+          "spoken": "un Tarek [ʊn ˈtaːʁɛk]",
+          "type": "elision",
+          "note": "und 在辅音 t 前常弱读成 un，省去词尾 d，不重读。"
+        },
+        {
+          "phrase": "habt den",
+          "spoken": "hab-den [hap‿deːn]",
+          "type": "assimilation",
+          "note": "词尾 t 与定冠词首音 d 同部位融合，只保留轻停顿再发 d。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +71,7 @@
       "startTime": 17.68,
       "endTime": 18.6,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 是的。"
     },
     {
       "id": "c5",
@@ -43,7 +79,15 @@
       "startTime": 18.64,
       "endTime": 20.68,
       "german": "Yara, Tarek und ich sind Freunde.",
-      "chinese": "亚拉、塔里克和我是朋友。"
+      "chinese": "雅拉、塔里克和我是好朋友。",
+      "liaisons": [
+        {
+          "phrase": "und ich",
+          "spoken": "un-tich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 尾音与元音起首的 ich 弱化喉塞音并连读，听感接近 un-tich。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +95,27 @@
       "startTime": 20.72,
       "endTime": 23.6,
       "german": "Sie hat auch die Schlüssel fürs Restaurant. Wir helfen uns.",
-      "chinese": "她还有餐厅的钥匙。我们互相帮助。"
+      "chinese": "她也有餐厅的钥匙，我们平时互相照应。",
+      "liaisons": [
+        {
+          "phrase": "hat auch",
+          "spoken": "ha-tauch [hat‿aʊ̯x]",
+          "type": "linking",
+          "note": "词尾 t 与后词首元音 au 顺滑连读，省去强喉塞音，读成 ha-tauch。"
+        },
+        {
+          "phrase": "fürs",
+          "spoken": "fürs [fyːɐ̯s]",
+          "type": "contraction",
+          "note": "介词 für 与中性定冠词 das 缩略合并为单音节 fürs，口语高频必用。"
+        },
+        {
+          "phrase": "helfen uns",
+          "spoken": "hel-fn̩ uns [ˈhɛlfn̩‿ʊns]",
+          "type": "assimilation",
+          "note": "helfen 词尾 -en 弱化为成音节鼻音 n̩，并顺滑过渡到后面的 uns。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +123,15 @@
       "startTime": 23.64,
       "endTime": 24.56,
       "german": "– Das ist ja toll!",
-      "chinese": "- 那太棒了！"
+      "chinese": "– 那太棒了！",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "高频起手式连读，das 尾音 s 与 ist 连成 da-sist，且 t 常弱读。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +139,7 @@
       "startTime": 24.6,
       "endTime": 25.4,
       "german": "– Inge!",
-      "chinese": "——英格！"
+      "chinese": "– 英格！"
     },
     {
       "id": "c9",
@@ -75,7 +147,21 @@
       "startTime": 25.44,
       "endTime": 29.24,
       "german": "– Ich möchte noch ein paar Brötchen kaufen. Kommst du mit, Nico?",
-      "chinese": "– 我想再买几卷。你跟我一起去吗，尼科？"
+      "chinese": "– 我还想买几个小面包。尼科，你跟我一起去吗？",
+      "liaisons": [
+        {
+          "phrase": "noch ein",
+          "spoken": "no-chein [nɔx‿aɪ̯n]",
+          "type": "linking",
+          "note": "noch 尾辅音 ch 与不定冠词 ein 连读，弱化喉塞音，一气呵成。"
+        },
+        {
+          "phrase": "Kommst du",
+          "spoken": "komms-du / kommste [ˈkɔmsdə]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与 du 在快速问句中紧缩，t 音常弱化或与 d 融合。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +169,21 @@
       "startTime": 29.32,
       "endTime": 31.08,
       "german": "– Könnt ihr mir einen Gefallen tun?",
-      "chinese": "– 你能帮我一个忙吗？"
+      "chinese": "– 你们能帮我个忙吗？",
+      "liaisons": [
+        {
+          "phrase": "Könnt ihr",
+          "spoken": "könn-tihr [kœnt‿iːɐ̯]",
+          "type": "linking",
+          "note": "动词词尾 t 直接与代词 ihr 跨词连读成 könn-tihr，避免刻意停顿。"
+        },
+        {
+          "phrase": "einen",
+          "spoken": "ei-n̩ / ’nen [aɪ̯n̩]",
+          "type": "elision",
+          "note": "不定冠词 einen 在句中非重读，鼻音常缩弱为轻短的 ei-n̩ 或 ’nen。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +191,21 @@
       "startTime": 32.48,
       "endTime": 34.12,
       "german": "Wir brauchen noch ein paar Lebensmittel,",
-      "chinese": "我们还需要一些食物"
+      "chinese": "我们还需要买点食材，",
+      "liaisons": [
+        {
+          "phrase": "brauchen",
+          "spoken": "brau-chn̩ [ˈbʁaʊ̯xn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 n̩，轻轻收尾即可。"
+        },
+        {
+          "phrase": "noch ein",
+          "spoken": "no-chein [nɔx‿aɪ̯n]",
+          "type": "linking",
+          "note": "noch 尾音 ch 与 ein 直接连读，弱化元音前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +213,21 @@
       "startTime": 34.16,
       "endTime": 36.16,
       "german": "aber ich will Tarek im Restaurant nicht allein lassen.",
-      "chinese": "但我不想把塔里克一个人留在餐厅里。"
+      "chinese": "但我不想把塔里克一个人留在餐厅里。",
+      "liaisons": [
+        {
+          "phrase": "aber ich",
+          "spoken": "a-ber-ich [ˈaːbɐ‿ɪç]",
+          "type": "linking",
+          "note": "弱读词尾 -er 与 ich 顺滑连读，中间不停顿。"
+        },
+        {
+          "phrase": "nicht allein",
+          "spoken": "nich-tallein [nɪçt‿aˈlaɪ̯n]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与 allein 词首元音连读，听感接近 nich-tallein。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +235,21 @@
       "startTime": 36.2,
       "endTime": 39.0,
       "german": "– Wir können doch für euch einkaufen gehen, oder, Nico?",
-      "chinese": "– 我们可以帮你去购物，对吧，尼科？"
+      "chinese": "– 我们可以帮你们去买啊，对吧，尼科？",
+      "liaisons": [
+        {
+          "phrase": "können",
+          "spoken": "könn̩ [kœn̩]",
+          "type": "assimilation",
+          "note": "双 n 后接 -en 常缩读成延长的成音节鼻音 könn̩，干脆利落。"
+        },
+        {
+          "phrase": "für euch",
+          "spoken": "fü-reuch [fyːɐ̯‿ɔɪ̯ç]",
+          "type": "linking",
+          "note": "介词 für 尾音与元音起首的 euch 连读，带出轻微 r 滑音。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +257,15 @@
       "startTime": 39.04,
       "endTime": 40.04,
       "german": "– Vielen Dank!",
-      "chinese": "- 谢谢你！"
+      "chinese": "– 非常感谢！",
+      "liaisons": [
+        {
+          "phrase": "Vielen Dank",
+          "spoken": "vie-ln̩ Dank [ˈfiːln̩ daŋk]",
+          "type": "assimilation",
+          "note": "vielen 词尾 -en 缩弱为成音节鼻音 n̩，与后面的 Dank 自然衔接。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +273,15 @@
       "startTime": 40.08,
       "endTime": 42.28,
       "german": "Dafür bekommt ihr das nächste Essen umsonst!",
-      "chinese": "作为回报，您可以免费享用下一餐！"
+      "chinese": "作为答谢，下次请你们免费吃饭！",
+      "liaisons": [
+        {
+          "phrase": "bekommt ihr",
+          "spoken": "be-komm-tihr [bəˈkɔmt‿iːɐ̯]",
+          "type": "linking",
+          "note": "动词尾音 t 与 ihr 连读，省去喉塞音停顿，顺滑读出 komm-tihr。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +289,15 @@
       "startTime": 43.04,
       "endTime": 45.24,
       "german": "Oh, und könnt ihr mir noch …",
-      "chinese": "哦，你能告诉我吗..."
+      "chinese": "哦，你们还能顺便帮我……",
+      "liaisons": [
+        {
+          "phrase": "könnt ihr",
+          "spoken": "könn-tihr [kœnt‿iːɐ̯]",
+          "type": "linking",
+          "note": "动词词尾 t 与代词 ihr 跨词连音，语气轻快自然。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +305,21 @@
       "startTime": 46.16,
       "endTime": 49.88,
       "german": "ein Hähnchen, drei Gurken und ein Pfund Tomaten mitbringen?",
-      "chinese": "带一只鸡、三根黄瓜和一磅西红柿？"
+      "chinese": "带一只鸡、三根黄瓜和一磅西红柿吗？",
+      "liaisons": [
+        {
+          "phrase": "und ein",
+          "spoken": "un-tain [ʊnt‿aɪ̯n]",
+          "type": "linking",
+          "note": "und 尾音与 ein 连读成 un-tain，省去词首喉塞音。"
+        },
+        {
+          "phrase": "mitbringen",
+          "spoken": "mit-bri-ŋ̩ [ˈmɪtbʁɪŋ̩]",
+          "type": "assimilation",
+          "note": "动词词尾 -en 在 g 后常同化为软腭鼻音 ŋ̩，听起来轻巧连贯。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -155,7 +335,21 @@
       "startTime": 51.6,
       "endTime": 54.96,
       "german": "Das ist aber nicht viel. Schreibst du es auf, Nico?",
-      "chinese": "但这还不算多。你写下来了吗，尼科？"
+      "chinese": "这也太少了吧。尼科，你记下来了吗？",
+      "liaisons": [
+        {
+          "phrase": "Das ist aber",
+          "spoken": "da-sis-taber [das‿ɪst‿ˈaːbɐ]",
+          "type": "linking",
+          "note": "das、ist、aber 连续跨词连音，是极高频的口语连读串。"
+        },
+        {
+          "phrase": "Schreibst du es",
+          "spoken": "schreibs-du-es [ˈʃʁaɪ̯psdəs]",
+          "type": "contraction",
+          "note": "问句中 du 与前面 -st 及后面弱读的 es 紧缩连读，轻快带过。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +357,15 @@
       "startTime": 55.52,
       "endTime": 57.68,
       "german": "– Das ist für mein Abendbrot.",
-      "chinese": "– 这是我的晚餐。"
+      "chinese": "– 这是我晚饭要吃的。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sis(t) [das‿ɪs]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 连读，ist 尾音 t 在快语速中常弱化。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +373,21 @@
       "startTime": 60.48,
       "endTime": 62.8,
       "german": "– Kannst du das bitte noch einmal wiederholen?",
-      "chinese": "– 你能再说一遍吗？"
+      "chinese": "– 请你再说一遍好吗？",
+      "liaisons": [
+        {
+          "phrase": "Kannst du",
+          "spoken": "kanns-du / kannste [ˈkanstə]",
+          "type": "contraction",
+          "note": "情态动词 kannst 与 du 口语常缩融为 kanns-du 或 kannste，t 几乎不爆破。"
+        },
+        {
+          "phrase": "noch einmal",
+          "spoken": "no-chein-mal [nɔx‿ˈaɪ̯nmaːl]",
+          "type": "linking",
+          "note": "noch 与 einmal 连读成 no-chein-mal，在口语里节奏紧贴。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -187,7 +403,7 @@
       "startTime": 67.52,
       "endTime": 68.96,
       "german": "– Hähn-chen!",
-      "chinese": "- 鸡！"
+      "chinese": "– 鸡……！"
     },
     {
       "id": "c24",
@@ -203,7 +419,7 @@
       "startTime": 73.44,
       "endTime": 76.32,
       "german": "– Gur-ken!",
-      "chinese": "– 黄瓜！"
+      "chinese": "– 黄……瓜！"
     },
     {
       "id": "c26",
@@ -219,7 +435,7 @@
       "startTime": 80.56,
       "endTime": 81.68,
       "german": "– Ein Pf…?",
-      "chinese": "– 普夫……？"
+      "chinese": "– 一……普夫……？"
     },
     {
       "id": "c28",
@@ -235,7 +451,7 @@
       "startTime": 83.12,
       "endTime": 84.32,
       "german": "– Ja. – Tomaten.",
-      "chinese": "- 是的。 – 西红柿。"
+      "chinese": "– 对。 – 西红柿。"
     },
     {
       "id": "c30",
@@ -251,7 +467,15 @@
       "startTime": 85.16,
       "endTime": 90.32,
       "german": "– Pfund. Das sind 500 Gramm, also ein halbes Kilo.",
-      "chinese": "– 磅。那是 500 克，即半公斤。"
+      "chinese": "– 磅。就是 500 克，也就是半公斤。",
+      "liaisons": [
+        {
+          "phrase": "Das sind",
+          "spoken": "da-sin(t) [das‿zɪn]",
+          "type": "elision",
+          "note": "das 与 sind 连读，且 sind 词尾 d 在数字前常弱化不爆破。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +483,7 @@
       "startTime": 92.36,
       "endTime": 93.16,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 好的。"
     },
     {
       "id": "c33",
@@ -267,7 +491,15 @@
       "startTime": 93.28,
       "endTime": 94.64,
       "german": "– Vielen Dank!",
-      "chinese": "- 谢谢你！"
+      "chinese": "– 非常感谢！",
+      "liaisons": [
+        {
+          "phrase": "Vielen Dank",
+          "spoken": "vie-ln̩ Dank [ˈfiːln̩ daŋk]",
+          "type": "assimilation",
+          "note": "vielen 尾音 -en 弱化为成音节鼻音 n̩，与 Dank 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c34",
@@ -275,7 +507,15 @@
       "startTime": 95.76,
       "endTime": 97.12,
       "german": "Und bis später!",
-      "chinese": "稍后见！"
+      "chinese": "待会儿见！",
+      "liaisons": [
+        {
+          "phrase": "Und bis",
+          "spoken": "un bis [ʊn bɪs]",
+          "type": "elision",
+          "note": "und 在辅音 b 前常丢掉尾音 d，轻读为 un 并直接接 bis。"
+        }
+      ]
     },
     {
       "id": "c35",
@@ -283,7 +523,7 @@
       "startTime": 97.32,
       "endTime": 98.16,
       "german": "– Tschüss!",
-      "chinese": "- 再见！"
+      "chinese": "– 再见！"
     },
     {
       "id": "c36",
@@ -291,7 +531,21 @@
       "startTime": 98.2,
       "endTime": 100.12,
       "german": "– Dann reden wir über deine Tante, okay?",
-      "chinese": "– 那我们来谈谈你的阿姨，好吗？"
+      "chinese": "– 到时候我们再聊聊你阿姨的事，好吗？",
+      "liaisons": [
+        {
+          "phrase": "reden",
+          "spoken": "re-dn̩ [ˈʁeːdn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 n̩，听感短促自然。"
+        },
+        {
+          "phrase": "wir über",
+          "spoken": "wi-rüber [viːɐ̯‿ˈyːbɐ]",
+          "type": "linking",
+          "note": "wir 尾音与元音起首的 über 连读，带出轻微 r 音过渡。"
+        }
+      ]
     },
     {
       "id": "c37",
@@ -299,7 +553,7 @@
       "startTime": 100.16,
       "endTime": 101.24,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 好的。"
     }
   ]
 }

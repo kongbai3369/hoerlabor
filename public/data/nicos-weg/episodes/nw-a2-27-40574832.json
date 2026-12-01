@@ -11,7 +11,21 @@
       "startTime": 6.8,
       "endTime": 9.52,
       "german": "– Nico, ich weiß, dass Papa nicht immer einfach ist.",
-      "chinese": "– 尼科，我知道爸爸并不总是那么容易。"
+      "chinese": "– 尼科，我知道爸爸有时候挺难相处的。",
+      "liaisons": [
+        {
+          "phrase": "nicht immer",
+          "spoken": "nich-timmer [nɪçt‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "nicht 词尾 -t 直接连入 immer 首元音，听感连贯如 nich-timmer。"
+        },
+        {
+          "phrase": "einfach ist",
+          "spoken": "einfa-chist [ˈaɪ̯nfax‿ɪst]",
+          "type": "linking",
+          "note": "einfach 词尾擦音滑向 ist，避免在 i 前顿挫。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,21 @@
       "startTime": 9.56,
       "endTime": 12.28,
       "german": "– Nein, das weißt du nicht. Du machst immer, was du willst.",
-      "chinese": "– 不，你不知道这一点。你总是做你想做的事。"
+      "chinese": "– 不，你不知道。你一直都是想干嘛就干嘛。",
+      "liaisons": [
+        {
+          "phrase": "weißt du",
+          "spoken": "weiß-te / weiß-tu [vaɪ̯stə]",
+          "type": "contraction",
+          "note": "weißt du 在口语中高频缩合为 weiß-te 或 weiß-tu，流畅省力。"
+        },
+        {
+          "phrase": "machst immer",
+          "spoken": "machs-timmer [maxst‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "machst 词尾 -t 顺滑连读 immer，避免两词间出现明显停顿。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +55,15 @@
       "startTime": 12.32,
       "endTime": 16.04,
       "german": "Kein Problem. Pepe, unser toller Sohn, hat eine eigene Firma in Deutschland",
-      "chinese": "没问题。佩佩，我们的伟大儿子，在德国拥有自己的公司"
+      "chinese": "没关系呀，佩佩可是咱们了不起的儿子，在德国开了自己的公司，",
+      "liaisons": [
+        {
+          "phrase": "hat eine",
+          "spoken": "ha-teine [hat‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "hat 词尾塞音 t 直接连入 eine 首元音，读作 ha-teine。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +71,15 @@
       "startTime": 16.08,
       "endTime": 18.52,
       "german": "und verdient viel Geld. Du weißt es nicht.",
-      "chinese": "并赚了很多钱。你不知道。"
+      "chinese": "赚了很多钱。你根本什么都不知道。",
+      "liaisons": [
+        {
+          "phrase": "weißt es",
+          "spoken": "weiß-tes [vaɪ̯st‿əs]",
+          "type": "linking",
+          "note": "weißt 词尾 -t 连读弱化的 es，听感近似 weiß-tes。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +87,21 @@
       "startTime": 18.6,
       "endTime": 21.4,
       "german": "– Und? Möchtest du hier auch eine eigene Firma gründen?",
-      "chinese": "- 和？您也想在这里创办自己的公司吗？"
+      "chinese": "– 那你呢？你也想在这里创办自己的公司吗？",
+      "liaisons": [
+        {
+          "phrase": "Möchtest du",
+          "spoken": "Möchtes-te [ˈmœçtəstə]",
+          "type": "contraction",
+          "note": "Möchtest du 口语常弱读缩合为 möchtes-te，代词轻读带过。"
+        },
+        {
+          "phrase": "hier auch",
+          "spoken": "hie-rauch [hiːɐ̯‿aʊ̯x]",
+          "type": "linking",
+          "note": "hier 词尾与 auch 元音自然衔接，听感连贯如 hie-rauch。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +109,7 @@
       "startTime": 21.44,
       "endTime": 24.12,
       "german": "Ich kann dir helfen! Ich kann dich unterstützen.",
-      "chinese": "我可以帮你！我可以支持你。"
+      "chinese": "我可以帮你的！我可以支持你。"
     },
     {
       "id": "c7",
@@ -59,7 +117,7 @@
       "startTime": 24.72,
       "endTime": 26.0,
       "german": "– Nein danke.",
-      "chinese": "- 不，谢谢。"
+      "chinese": "– 不用了，谢谢。"
     },
     {
       "id": "c8",
@@ -67,7 +125,15 @@
       "startTime": 26.52,
       "endTime": 28.56,
       "german": "– Nico, ich habe Respekt vor deiner Entscheidung.",
-      "chinese": "– 尼科，我尊重你的决定。"
+      "chinese": "– 尼科，我尊重你的决定。",
+      "liaisons": [
+        {
+          "phrase": "deiner Entscheidung",
+          "spoken": "deine-rEntscheidung [ˈdaɪ̯nɐ‿ɛntˈʃaɪ̯dʊŋ]",
+          "type": "linking",
+          "note": "deiner 词尾弱化音顺滑滑向 Entscheidung，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +141,15 @@
       "startTime": 28.6,
       "endTime": 30.24,
       "german": "Aber ich glaube, das funktioniert so nicht.",
-      "chinese": "但我认为事情并非如此。"
+      "chinese": "但我觉得，这样下去是行不通的。",
+      "liaisons": [
+        {
+          "phrase": "Aber ich",
+          "spoken": "Abe-rich [ˈaːbɐ‿ɪç]",
+          "type": "linking",
+          "note": "Aber 弱读词尾直接连读 ich，语流流畅如 Abe-rich。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +157,7 @@
       "startTime": 30.28,
       "endTime": 31.28,
       "german": "– Warum nicht?",
-      "chinese": "- 为什么不呢？"
+      "chinese": "– 为什么不行？"
     },
     {
       "id": "c11",
@@ -91,7 +165,15 @@
       "startTime": 31.6,
       "endTime": 32.72,
       "german": "– Ich kann mir nicht vorstellen,",
-      "chinese": "– 我无法想象"
+      "chinese": "– 我实在难以想象，",
+      "liaisons": [
+        {
+          "phrase": "nicht vorstellen",
+          "spoken": "nich vorstellen [nɪç ˈfoːɐ̯ʃtɛlən]",
+          "type": "elision",
+          "note": "nicht 在辅音 v 前常脱落词尾 -t，轻读作 nich vorstellen。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +181,21 @@
       "startTime": 32.76,
       "endTime": 35.48,
       "german": "dass du es ohne Hilfe von Mama und Papa schaffen kannst.",
-      "chinese": "你可以在没有爸爸妈妈帮助的情况下做到这一点。"
+      "chinese": "没有爸妈的帮助，你一个人能撑得下来。",
+      "liaisons": [
+        {
+          "phrase": "du es",
+          "spoken": "du-es / du’s [duː‿əs]",
+          "type": "linking",
+          "note": "du 与弱读的 es 相连时常滑成连音 du-es，甚至缩略为 du’s。"
+        },
+        {
+          "phrase": "und Papa",
+          "spoken": "un Papa [ʊn ˈpapa]",
+          "type": "elision",
+          "note": "und 在双唇塞音 p 前省去尾音 -d，弱读为轻短的 un。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +203,21 @@
       "startTime": 35.52,
       "endTime": 36.92,
       "german": "Und ich mach mir auch Sorgen.",
-      "chinese": "我也很担心。"
+      "chinese": "而且我也很担心你。",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "Un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "Und 词尾 -d 清化后连入 ich，自然读作 Un-dich。"
+        },
+        {
+          "phrase": "ich mach",
+          "spoken": "ich mach [ɪç max]",
+          "type": "elision",
+          "note": "口语中 mache 常省略词尾 -e，直接读为单音节 mach。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +225,21 @@
       "startTime": 38.08,
       "endTime": 39.72,
       "german": "– Mir ist egal, was du denkst.",
-      "chinese": "– 我不在乎你怎么想。"
+      "chinese": "– 我不在乎你怎么想。",
+      "liaisons": [
+        {
+          "phrase": "Mir ist",
+          "spoken": "Mi-rist [miːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "Mir 词尾与 ist 直接连音，读作 Mi-rist，弱化喉塞音。"
+        },
+        {
+          "phrase": "ist egal",
+          "spoken": "is-tegal [ɪst‿eˈɡaːl]",
+          "type": "linking",
+          "note": "ist 词尾 -t 连入重读的 egal，形成清晰的 is-tegal。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +247,21 @@
       "startTime": 39.76,
       "endTime": 41.72,
       "german": "Und ich glaub auch nicht, dass du dir Sorgen machst.",
-      "chinese": "我认为你也不担心。"
+      "chinese": "而且我也不相信你真的会担心我。",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "Un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "Und 词尾塞音直接连读 ich，听感接近 Un-dich。"
+        },
+        {
+          "phrase": "glaub auch",
+          "spoken": "glau-bauch [ɡlaʊ̯p‿aʊ̯x]",
+          "type": "linking",
+          "note": "glaub 省去 -e 后，词尾清化音 p 直接连入 auch 读成 glau-bauch。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +269,7 @@
       "startTime": 41.76,
       "endTime": 42.8,
       "german": "– Doch, Nico.",
-      "chinese": "– 是的，尼科。"
+      "chinese": "– 我是真的担心，尼科。"
     },
     {
       "id": "c17",
@@ -139,7 +277,15 @@
       "startTime": 42.84,
       "endTime": 44.48,
       "german": "– Nein, du willst einfach nur deine Ruhe haben.",
-      "chinese": "– 不，你只是想一个人呆着。"
+      "chinese": "– 不，你只是想图个清静罢了。",
+      "liaisons": [
+        {
+          "phrase": "willst einfach",
+          "spoken": "wills-teinfach [vɪlst‿ˈaɪ̯nfax]",
+          "type": "linking",
+          "note": "willst 词尾 -t 顺滑连读 einfach 首元音，听感如 wills-teinfach。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +293,15 @@
       "startTime": 44.52,
       "endTime": 46.84,
       "german": "– Nein, ich will, dass ihr nicht mehr streitet.",
-      "chinese": "– 不，我希望你们停止争论。"
+      "chinese": "– 不是的，我希望你们别再吵架了。",
+      "liaisons": [
+        {
+          "phrase": "dass ihr",
+          "spoken": "das-sihr [das‿iːɐ̯]",
+          "type": "linking",
+          "note": "dass 词尾擦音 s 直接连向 ihr，弱化元音前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +309,21 @@
       "startTime": 49.36,
       "endTime": 51.2,
       "german": "Ich hab mir etwas überlegt.",
-      "chinese": "我一直在想一件事。"
+      "chinese": "我想好了一个主意。",
+      "liaisons": [
+        {
+          "phrase": "Ich hab",
+          "spoken": "Ich hab [ɪç hap]",
+          "type": "elision",
+          "note": "口语第一人称 habe 普遍省略词尾 -e，简化读作 Ich hab。"
+        },
+        {
+          "phrase": "etwas überlegt",
+          "spoken": "etwa-süberlegt [ˈɛtvas‿yːbɐˈleːkt]",
+          "type": "linking",
+          "note": "etwas 词尾擦音 s 顺滑连读 überlegt，语流自然不停顿。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +331,7 @@
       "startTime": 53.12,
       "endTime": 54.72,
       "german": "Ich bleibe hier.",
-      "chinese": "我会留在这里。"
+      "chinese": "我留在这里。"
     },
     {
       "id": "c21",
@@ -171,7 +339,7 @@
       "startTime": 55.88,
       "endTime": 56.76,
       "german": "– Wie lange?",
-      "chinese": "– 多长时间？"
+      "chinese": "– 留多久？"
     },
     {
       "id": "c22",
@@ -179,7 +347,15 @@
       "startTime": 56.8,
       "endTime": 62.36,
       "german": "– Paar Tage, paar Wochen. Vielleicht länger. Ich helf dir.",
-      "chinese": "– 几天，几周。也许更长。我会帮助你。"
+      "chinese": "– 几天，或者几周，也许更久。我来帮你。",
+      "liaisons": [
+        {
+          "phrase": "Ich helf",
+          "spoken": "Ich helf [ɪç hɛlf]",
+          "type": "elision",
+          "note": "日常口语中 helfe 常省略第一人称词尾 -e，读作短促的 helf。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +363,15 @@
       "startTime": 66.28,
       "endTime": 69.32,
       "german": "– Ich weiß nicht. Ich überleg’s mir.",
-      "chinese": "- 我不知道。我会考虑一下。"
+      "chinese": "– 我不知道，我再考虑一下吧。",
+      "liaisons": [
+        {
+          "phrase": "überleg’s",
+          "spoken": "überleg’s [yːbɐˈleːks]",
+          "type": "contraction",
+          "note": "überlege es 在口语中吞掉 -e 并把 es 缩略为 ’s，融成一词。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +379,15 @@
       "startTime": 72.08,
       "endTime": 73.36,
       "german": "– Nico, wo willst du hin?",
-      "chinese": "– 尼科，你想去哪里？"
+      "chinese": "– 尼科，你要去哪儿？",
+      "liaisons": [
+        {
+          "phrase": "willst du",
+          "spoken": "wills-te / wills-tu [vɪlstə]",
+          "type": "contraction",
+          "note": "willst du 口语高频融合为 wills-te/wills-tu，代词弱读带过。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +395,7 @@
       "startTime": 73.4,
       "endTime": 75.04,
       "german": "– Nach Hause.",
-      "chinese": "- 家。"
+      "chinese": "– 回家。"
     }
   ]
 }

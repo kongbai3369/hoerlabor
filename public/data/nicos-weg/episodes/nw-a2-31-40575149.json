@@ -11,7 +11,15 @@
       "startTime": 9.0,
       "endTime": 11.2,
       "german": "– Wo gehst du hin, Selma?",
-      "chinese": "– 你要去哪里，塞尔玛？"
+      "chinese": "– 你要去哪里，塞尔玛？",
+      "liaisons": [
+        {
+          "phrase": "gehst du",
+          "spoken": "gehs-tu / gehs-te [ɡeːstu]",
+          "type": "contraction",
+          "note": "动词词尾 -t 与 du 融合缩略，日常问句常读作“gehs-tu / gehs-te”。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 11.48,
       "endTime": 13.04,
       "german": "– Wohin ich gehe?",
-      "chinese": "– 我要去哪里？"
+      "chinese": "– 我要去哪里？",
+      "liaisons": [
+        {
+          "phrase": "Wohin ich",
+          "spoken": "wo-hi-nich [voˈhɪn‿ɪç]",
+          "type": "linking",
+          "note": "wohin 词尾 -n 与 ich 顺滑连读，听起来像“wo-hi-nich”。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,15 @@
       "startTime": 13.52,
       "endTime": 14.6,
       "german": "Zum Sprachkurs.",
-      "chinese": "去语言课程。"
+      "chinese": "去上语言课。",
+      "liaisons": [
+        {
+          "phrase": "Zum",
+          "spoken": "zum [tsʊm]",
+          "type": "contraction",
+          "note": "zu 与 dem 融合为常用缩略形式 zum，重音落在后面的名词上。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +59,15 @@
       "startTime": 14.64,
       "endTime": 16.4,
       "german": "– Aber da warst du gestern.",
-      "chinese": "– 但你昨天就在那儿。"
+      "chinese": "– 可你昨天才去过啊。",
+      "liaisons": [
+        {
+          "phrase": "warst du",
+          "spoken": "wars-tu / wars-te [vaːɐ̯stu]",
+          "type": "contraction",
+          "note": "warst 与 du 在口语中连成一体，读作“wars-tu / wars-te”。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +75,15 @@
       "startTime": 16.44,
       "endTime": 19.44,
       "german": "– Ja, das stimmt. Und heute hab ich wieder Unterricht.",
-      "chinese": "- 是的，没错。今天我又上课了。"
+      "chinese": "– 是啊，没错。今天我又得去上课。",
+      "liaisons": [
+        {
+          "phrase": "hab ich",
+          "spoken": "ha-bich [haːp‿ɪç]",
+          "type": "linking",
+          "note": "habe 省去词尾 -e 后，词尾清化的 b 直接连入 ich，读作“ha-bich”。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +91,15 @@
       "startTime": 21.0,
       "endTime": 24.0,
       "german": "Ehrlich, Mama, du musst dir keine Sorgen machen.",
-      "chinese": "说实话，妈妈，你不用担心。"
+      "chinese": "真的，妈妈，你不用担心。",
+      "liaisons": [
+        {
+          "phrase": "musst dir",
+          "spoken": "muss-dir [mʊsdiːɐ̯]",
+          "type": "elision",
+          "note": "musst 中的 -t 在 ss 与 d 之间脱落，听感接近“muss-dir”。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +107,7 @@
       "startTime": 24.32,
       "endTime": 26.92,
       "german": "– Okay. Dann bis später.",
-      "chinese": "- 好的。那么稍后再见。"
+      "chinese": "– 好吧。那待会儿见。"
     },
     {
       "id": "c8",
@@ -67,7 +115,21 @@
       "startTime": 27.32,
       "endTime": 29.92,
       "german": "– Ich schreibe dir eine SMS, wenn ich fertig bin!",
-      "chinese": "– 完成后我会给你发短信！"
+      "chinese": "– 我下课了就给你发短信！",
+      "liaisons": [
+        {
+          "phrase": "Ich schreibe",
+          "spoken": "ich schreib [ɪç ʃʁaɪ̯p]",
+          "type": "elision",
+          "note": "第一人称动词词尾 -e 在快语速中常省略，读成“ich schreib”。"
+        },
+        {
+          "phrase": "wenn ich",
+          "spoken": "wen-nich [vɛn‿ɪç]",
+          "type": "linking",
+          "note": "wenn 的尾音 -n 连入 ich，不作停顿，读作“wen-nich”。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -83,7 +145,7 @@
       "startTime": 34.8,
       "endTime": 36.68,
       "german": "Bin schon da.",
-      "chinese": "我已经在那里了。"
+      "chinese": "我已经到了。"
     },
     {
       "id": "c11",
@@ -91,7 +153,15 @@
       "startTime": 37.72,
       "endTime": 40.16,
       "german": "Wie lange brauchst du noch?",
-      "chinese": "你还需要多长时间？"
+      "chinese": "你还需要多长时间？",
+      "liaisons": [
+        {
+          "phrase": "brauchst du",
+          "spoken": "brauchs-tu / brauchs-te [bʁaʊ̯xstu]",
+          "type": "contraction",
+          "note": "brauchst 与 du 缩略融合，口语常读作“brauchs-tu / brauchs-te”。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +169,15 @@
       "startTime": 41.16,
       "endTime": 43.12,
       "german": "Ich warte auf dich.",
-      "chinese": "我在等你。"
+      "chinese": "我在等你。",
+      "liaisons": [
+        {
+          "phrase": "warte auf",
+          "spoken": "war-tauf [ˈvaʁt‿aʊ̯f]",
+          "type": "elision",
+          "note": "warte 词尾 -e 在元音 auf 前脱落，t 直接连入 auf 成“war-tauf”。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +185,7 @@
       "startTime": 46.08,
       "endTime": 48.12,
       "german": "Moment, wie war das?",
-      "chinese": "等等，那怎么样？"
+      "chinese": "等一下，那个词怎么说来着？"
     },
     {
       "id": "c14",
@@ -115,7 +193,7 @@
       "startTime": 49.32,
       "endTime": 53.16,
       "german": "LG … Liebe Grüße! Ja!",
-      "chinese": "LG...亲切的问候！是的！"
+      "chinese": "“LG”……就是“祝好”！对！"
     },
     {
       "id": "c15",
@@ -123,7 +201,7 @@
       "startTime": 54.2,
       "endTime": 55.4,
       "german": "Liebe Grüße.",
-      "chinese": "此致。"
+      "chinese": "祝好。"
     },
     {
       "id": "c16",
@@ -139,7 +217,15 @@
       "startTime": 68.88,
       "endTime": 72.52,
       "german": "– Danach Kaffee bei Max und Tarek?",
-      "chinese": "– 之后与马克斯和塔里克一起喝咖啡吗？"
+      "chinese": "– 之后去麦克斯和塔里克那儿喝咖啡吗？",
+      "liaisons": [
+        {
+          "phrase": "und Tarek",
+          "spoken": "un-Tarek [ʊn ˈtaːʁɛk]",
+          "type": "elision",
+          "note": "und 在 T 前弱读吞掉 -d（或与 T 同化），听感接近“un-Tarek”。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +233,21 @@
       "startTime": 73.32,
       "endTime": 74.32,
       "german": "Freu mich auf dich!",
-      "chinese": "我期待见到你！"
+      "chinese": "期待见到你！",
+      "liaisons": [
+        {
+          "phrase": "Freu",
+          "spoken": "freu [fʁɔɪ̯]",
+          "type": "elision",
+          "note": "书面为 freue，口语省略词尾 -e 直接说成单音节的 freu。"
+        },
+        {
+          "phrase": "mich auf",
+          "spoken": "mi-chauf [mɪç‿aʊ̯f]",
+          "type": "linking",
+          "note": "mich 尾音 -ch 与 auf 顺滑连读，弱化喉塞音读作“mi-chauf”。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +255,15 @@
       "startTime": 78.28,
       "endTime": 83.44,
       "german": "– Entschuldigung. Kann nicht kommen.",
-      "chinese": "- 打扰一下。不能来。"
+      "chinese": "– 抱歉，我去不了了。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "在辅音 k 前，nicht 词尾 -t 常弱读脱落，听作“nich”。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +271,7 @@
       "startTime": 88.56,
       "endTime": 89.88,
       "german": "– Was?",
-      "chinese": "- 什么？"
+      "chinese": "– 什么？"
     }
   ]
 }

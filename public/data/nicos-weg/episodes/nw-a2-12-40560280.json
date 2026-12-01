@@ -11,7 +11,7 @@
       "startTime": 12.2,
       "endTime": 13.44,
       "german": "– Oh! Oh, Verzeihung!",
-      "chinese": "-哦！哦，对不起！"
+      "chinese": "– 哎呀！哦，真不好意思！"
     },
     {
       "id": "c2",
@@ -19,7 +19,7 @@
       "startTime": 13.48,
       "endTime": 14.12,
       "german": "– Entschuldigung.",
-      "chinese": "- 打扰一下。"
+      "chinese": "– 抱歉。"
     },
     {
       "id": "c3",
@@ -27,7 +27,15 @@
       "startTime": 14.16,
       "endTime": 17.36,
       "german": "– Mensch, Mädchen! Wir kennen uns doch, oder?",
-      "chinese": "– 男人，女孩！我们认识，对吧？"
+      "chinese": "– 哎呀，姑娘！咱们认识的，对吧？",
+      "liaisons": [
+        {
+          "phrase": "kennen uns",
+          "spoken": "ken-n̩-uns [ˈkɛnn̩‿ʊns]",
+          "type": "linking",
+          "note": "kennen 词尾鼻音化后与 uns 连读，省略元音前的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -43,7 +51,7 @@
       "startTime": 18.36,
       "endTime": 19.6,
       "german": "– Ach, Inge!",
-      "chinese": "– 哦，英格！"
+      "chinese": "– 哎呀，叫我英格就行！"
     },
     {
       "id": "c6",
@@ -51,7 +59,15 @@
       "startTime": 19.64,
       "endTime": 21.12,
       "german": "Wie geht’s dir, Liebes?",
-      "chinese": "你好吗，亲爱的？"
+      "chinese": "你还好吗，孩子？",
+      "liaisons": [
+        {
+          "phrase": "geht’s dir",
+          "spoken": "geht’s-dir [ɡeːts‿diːɐ̯]",
+          "type": "contraction",
+          "note": "geht es 缩略为 geht’s，尾音 ts 与 dir 顺滑相接。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +75,21 @@
       "startTime": 21.16,
       "endTime": 23.64,
       "german": "– Nicht sehr gut. Mein Vater hatte einen Zusammenbruch.",
-      "chinese": "- 不太好。我父亲精神崩溃了。"
+      "chinese": "– 不太好。我爸爸刚才晕倒了。",
+      "liaisons": [
+        {
+          "phrase": "Nicht sehr",
+          "spoken": "nich sehr [nɪç zeːɐ̯]",
+          "type": "elision",
+          "note": "nicht 在辅音 s 前常脱落词尾 t，听感接近 nich sehr。"
+        },
+        {
+          "phrase": "hatte einen",
+          "spoken": "hat-te-einen [ˈhatə‿ˈaɪ̯nən]",
+          "type": "linking",
+          "note": "hatte 尾元音与 einen 平滑过渡，不必在词间强行断音。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +97,15 @@
       "startTime": 23.68,
       "endTime": 25.24,
       "german": "– Ach das ist ja schrecklich!",
-      "chinese": "– 哦，太糟糕了！"
+      "chinese": "– 哎呀，那太糟糕了！",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ˈɪst]",
+          "type": "linking",
+          "note": "das 词尾 s 与 ist 直接连音，重音落在 ist 或后续形容词上。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +113,15 @@
       "startTime": 25.28,
       "endTime": 27.32,
       "german": "Ich hoffe, dass es ihm bald wieder gut geht.",
-      "chinese": "我希望他很快就能康复。"
+      "chinese": "希望他能很快好起来。",
+      "liaisons": [
+        {
+          "phrase": "es ihm",
+          "spoken": "e-sihm [əs‿ˈiːm]",
+          "type": "linking",
+          "note": "es 词尾 s 与 ihm 首元音连读，两代词在从句中轻读带过。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +129,7 @@
       "startTime": 27.36,
       "endTime": 29.44,
       "german": "– Ich hoffe. Er hatte zu viel Stress.",
-      "chinese": "- 我希望。他压力太大了。"
+      "chinese": "– 希望如此吧。他压力太大了。"
     },
     {
       "id": "c11",
@@ -91,7 +137,15 @@
       "startTime": 29.48,
       "endTime": 31.16,
       "german": "Er muss sich jetzt ausruhen.",
-      "chinese": "他现在需要休息。"
+      "chinese": "他现在得好好休息一下。",
+      "liaisons": [
+        {
+          "phrase": "jetzt ausruhen",
+          "spoken": "jetz-tausruhen [jɛtst‿ˈaʊ̯sʁuːən]",
+          "type": "linking",
+          "note": "jetzt 词尾 t 顺滑连入 ausruhen，使语流更加连贯。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +153,15 @@
       "startTime": 31.32,
       "endTime": 32.72,
       "german": "Und wie geht es Ihnen?",
-      "chinese": "你好吗？"
+      "chinese": "那您最近怎么样？",
+      "liaisons": [
+        {
+          "phrase": "geht es",
+          "spoken": "geh-tes [ˈɡeːt‿əs]",
+          "type": "linking",
+          "note": "geht 尾音 t 与弱读代词 es 连读，口语听感近乎 geht’s。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +169,7 @@
       "startTime": 32.96,
       "endTime": 34.24,
       "german": "– Blendend!",
-      "chinese": "– 令人眼花缭乱！"
+      "chinese": "– 棒极了！"
     },
     {
       "id": "c14",
@@ -115,7 +177,21 @@
       "startTime": 34.44,
       "endTime": 36.76,
       "german": "Ich war gerade beim Arzt. Kleinigkeiten …",
-      "chinese": "我刚刚去看医生。小事..."
+      "chinese": "我刚看完医生。都是些小毛病……",
+      "liaisons": [
+        {
+          "phrase": "gerade",
+          "spoken": "grade [ˈɡʁaːdə]",
+          "type": "elision",
+          "note": "日常口语中 gerade 常吞掉首个非重读元音 e，读作 grade。"
+        },
+        {
+          "phrase": "beim",
+          "spoken": "beim [baɪ̯m]",
+          "type": "contraction",
+          "note": "介词 bei 与定冠词 dem 标准缩略为 beim，读作单音节。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +199,21 @@
       "startTime": 36.92,
       "endTime": 39.48,
       "german": "Ich finde, dass ich fit wie ein Turnschuh bin.",
-      "chinese": "我想我适合拉小提琴。"
+      "chinese": "我觉得自己身体倍棒，健步如飞呢。",
+      "liaisons": [
+        {
+          "phrase": "dass ich",
+          "spoken": "das-sich [ˈdas‿ɪç]",
+          "type": "linking",
+          "note": "dass 词尾 s 直接滑入 ich，构成紧凑的从句开头。"
+        },
+        {
+          "phrase": "wie ein",
+          "spoken": "wie-ein [viː‿aɪ̯n]",
+          "type": "linking",
+          "note": "wie 与 ein 两个单元音自然滑音相连，不加生硬停顿。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +221,7 @@
       "startTime": 39.52,
       "endTime": 40.8,
       "german": "Und was macht mein Sohn?",
-      "chinese": "我儿子在做什么？"
+      "chinese": "可你猜我儿子在干嘛？"
     },
     {
       "id": "c17",
@@ -139,7 +229,7 @@
       "startTime": 41.12,
       "endTime": 42.36,
       "german": "– Was macht Ihr Sohn denn?",
-      "chinese": "– 你儿子在做什么？"
+      "chinese": "– 您儿子在干嘛呢？"
     },
     {
       "id": "c18",
@@ -147,7 +237,15 @@
       "startTime": 42.4,
       "endTime": 46.36,
       "german": "– Er sucht nach Altenheimen. Er denkt, dass das gut für mich ist.",
-      "chinese": "– 他正在寻找养老院。他认为这对我有好处。"
+      "chinese": "– 他在找养老院呢。他觉得那样对我好。",
+      "liaisons": [
+        {
+          "phrase": "mich ist",
+          "spoken": "mi-chist [mɪç‿ˈɪst]",
+          "type": "linking",
+          "note": "mich 词尾擦音与句末 ist 连读，语尾衔接自然。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +253,21 @@
       "startTime": 46.4,
       "endTime": 49.2,
       "german": "Er macht das, weil er glaubt, dass ich einsam bin.",
-      "chinese": "他这样做是因为他认为我很孤独。"
+      "chinese": "他这么做，是因为他觉得我很孤单。",
+      "liaisons": [
+        {
+          "phrase": "weil er",
+          "spoken": "wei-ler [ˈvaɪ̯l‿eːɐ̯]",
+          "type": "linking",
+          "note": "weil 词尾 l 与弱读代词 er 连音，语流连贯不停顿。"
+        },
+        {
+          "phrase": "dass ich",
+          "spoken": "das-sich [ˈdas‿ɪç]",
+          "type": "linking",
+          "note": "dass 词尾 s 与 ich 连读，在快语速中常听作一个音节。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +275,15 @@
       "startTime": 49.28,
       "endTime": 52.2,
       "german": "So ein Quatsch! Ich bin doch nicht einsam!",
-      "chinese": "真是太糟糕了！我并不孤独！"
+      "chinese": "简直胡扯！我才不孤单呢！",
+      "liaisons": [
+        {
+          "phrase": "nicht einsam",
+          "spoken": "nich-teinsam [nɪçt‿ˈaɪ̯nzaːm]",
+          "type": "linking",
+          "note": "nicht 尾音 t 直接连入 einsam 首元音，保持句意连贯。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +291,15 @@
       "startTime": 52.68,
       "endTime": 53.8,
       "german": "– Er meint es bestimmt gut.",
-      "chinese": "– 他绝对是好意。"
+      "chinese": "– 他肯定也是出于好意。",
+      "liaisons": [
+        {
+          "phrase": "meint es",
+          "spoken": "mein-tes [ˈmaɪ̯nt‿əs]",
+          "type": "linking",
+          "note": "meint 词尾 t 与弱读代词 es 连读，轻快滑出即可。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +307,7 @@
       "startTime": 53.84,
       "endTime": 55.0,
       "german": "– Na …",
-      "chinese": "- 不适用……"
+      "chinese": "– 呃……"
     },
     {
       "id": "c23",
@@ -187,7 +315,7 @@
       "startTime": 55.28,
       "endTime": 57.32,
       "german": "– Frau … Inge, Entschuldigung …",
-      "chinese": "– 英格女士，抱歉……"
+      "chinese": "– 女士……英格，不好意思……"
     },
     {
       "id": "c24",
@@ -195,7 +323,15 @@
       "startTime": 57.36,
       "endTime": 59.76,
       "german": "– Natürlich! Du willst zu deinem Vater.",
-      "chinese": "- 当然！你想去你父亲那里。"
+      "chinese": "– 当然了！你要去看你爸爸嘛。",
+      "liaisons": [
+        {
+          "phrase": "deinem",
+          "spoken": "dei-nm̩ [ˈdaɪ̯nm̩]",
+          "type": "assimilation",
+          "note": "deinem 词尾 -em 在快速口语中同化为成音节双唇鼻音 m。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +339,15 @@
       "startTime": 60.0,
       "endTime": 62.36,
       "german": "Mir geht es gut! Kein Problem. Also los!",
-      "chinese": "我很好！没问题。我们走吧！"
+      "chinese": "我好着呢！没事的。快去吧！",
+      "liaisons": [
+        {
+          "phrase": "geht es",
+          "spoken": "geh-tes [ˈɡeːt‿əs]",
+          "type": "linking",
+          "note": "geht 尾音 t 与 es 连读成一气，口语中常接近 geht’s。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +355,7 @@
       "startTime": 62.8,
       "endTime": 64.08,
       "german": "– Danke!",
-      "chinese": "- 谢谢！"
+      "chinese": "– 谢谢您！"
     }
   ]
 }

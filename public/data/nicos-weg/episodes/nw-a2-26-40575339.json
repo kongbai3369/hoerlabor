@@ -11,7 +11,15 @@
       "startTime": 8.36,
       "endTime": 9.76,
       "german": "– Warum gehen wir nicht öfter angeln?",
-      "chinese": "– 我们为什么不经常去钓鱼呢？"
+      "chinese": "– 我们为什么不常去钓鱼呢？",
+      "liaisons": [
+        {
+          "phrase": "nicht öfter",
+          "spoken": "nich-töfter [nɪçt‿ˈœftɐ]",
+          "type": "linking",
+          "note": "nicht 词尾 -t 连入 öfter 首元音，构成清晰的跨词连音 nich-töfter。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,7 @@
       "startTime": 9.8,
       "endTime": 10.4,
       "german": "– Hm?",
-      "chinese": "- 唔？"
+      "chinese": "– 嗯？"
     },
     {
       "id": "c3",
@@ -27,7 +35,27 @@
       "startTime": 10.44,
       "endTime": 12.72,
       "german": "– Ich möcht mal wieder einen Fisch essen, den ich selbst gefangen hab.",
-      "chinese": "– 我想吃我自己钓到的鱼。"
+      "chinese": "– 我真想再吃一次自己亲手钓的鱼。",
+      "liaisons": [
+        {
+          "phrase": "möcht",
+          "spoken": "möcht [mœçt]",
+          "type": "elision",
+          "note": "口语中 möchte 常直接吞掉词尾 -e，读作单音节 möcht。"
+        },
+        {
+          "phrase": "den ich",
+          "spoken": "de-nich [deːn‿ɪç]",
+          "type": "linking",
+          "note": "den 词尾鼻音 n 顺滑连入 ich，弱化元音前喉塞音。"
+        },
+        {
+          "phrase": "gefangen hab",
+          "spoken": "gefang-n hab [ɡəˈfaŋn̩ hap]",
+          "type": "elision",
+          "note": "第一人称单数 habe 在口语中普遍省去词尾 -e，弱读为 hab。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +63,7 @@
       "startTime": 12.76,
       "endTime": 14.44,
       "german": "– Oh, bitte nicht!",
-      "chinese": "– 哦，请不要！"
+      "chinese": "– 哦，千万别！"
     },
     {
       "id": "c5",
@@ -43,7 +71,7 @@
       "startTime": 14.56,
       "endTime": 16.08,
       "german": "– Wieso „bitte nicht“?",
-      "chinese": "– 为什么“请不要”？"
+      "chinese": "– 干嘛说“千万别”？"
     },
     {
       "id": "c6",
@@ -51,7 +79,21 @@
       "startTime": 16.48,
       "endTime": 19.28,
       "german": "– Wir waren bestimmt zehnmal angeln und wir haben einen Fisch gefangen.",
-      "chinese": "– 我们大概去钓鱼了十次，钓到了一条鱼。"
+      "chinese": "– 我们少说也去钓了十次鱼，结果一共才钓上来一条。",
+      "liaisons": [
+        {
+          "phrase": "und wir",
+          "spoken": "un wir [ʊn viːɐ̯]",
+          "type": "elision",
+          "note": "und 在辅音 w 前极易脱落词尾 -d/-t，弱读为轻短的 un。"
+        },
+        {
+          "phrase": "haben einen",
+          "spoken": "ham einen [haːbm̩‿ˈaɪ̯nən]",
+          "type": "assimilation",
+          "note": "haben 鼻音成音节同化为 ha-bm̩/ham 后，自然滑向 einen。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +101,7 @@
       "startTime": 19.32,
       "endTime": 20.52,
       "german": "– Ja, aber der Fisch war groß.",
-      "chinese": "– 是的，但是鱼很大。"
+      "chinese": "– 是啊，但那条鱼很大呀。"
     },
     {
       "id": "c8",
@@ -67,7 +109,15 @@
       "startTime": 20.56,
       "endTime": 22.44,
       "german": "– Und er hat fürchterlich geschmeckt.",
-      "chinese": "– 而且味道很糟糕。"
+      "chinese": "– 而且难吃极了。",
+      "liaisons": [
+        {
+          "phrase": "Und er",
+          "spoken": "Un-der [ʊnt‿eːɐ̯]",
+          "type": "linking",
+          "note": "Und 词尾齿龈塞音直接连读代词 er，听感接近 un-der。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +125,15 @@
       "startTime": 22.48,
       "endTime": 24.2,
       "german": "Wir sind ganz furchtbare Angler, Max.",
-      "chinese": "我们是糟糕的钓鱼者，麦克斯。"
+      "chinese": "我们钓鱼技术糟透了，麦克斯。",
+      "liaisons": [
+        {
+          "phrase": "sind ganz",
+          "spoken": "sin ganz [zɪn ɡants]",
+          "type": "elision",
+          "note": "sind 在辅音前常弱读并省去词尾 -d，听感接近轻短的 sin。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +141,15 @@
       "startTime": 24.24,
       "endTime": 25.88,
       "german": "– Wir sind auch furchtbare Fußballer.",
-      "chinese": "– 我们也是糟糕的足球运动员。"
+      "chinese": "– 我们踢足球也烂透了。",
+      "liaisons": [
+        {
+          "phrase": "sind auch",
+          "spoken": "sin-dauch [zɪnt‿aʊ̯x]",
+          "type": "linking",
+          "note": "sind 词尾清化塞音与 auch 首元音直接连读，形成 sin-dauch。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +157,15 @@
       "startTime": 25.92,
       "endTime": 27.24,
       "german": "– Was? Das stimmt doch überhaupt gar nicht.",
-      "chinese": "- 什么？这根本不是真的。"
+      "chinese": "– 什么？那根本不是事实！",
+      "liaisons": [
+        {
+          "phrase": "gar nicht",
+          "spoken": "gar nich [ɡaːɐ̯ nɪç]",
+          "type": "elision",
+          "note": "句尾 nicht 在自然语流中常吞掉尾音 -t，读成轻短的 nich。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -107,7 +181,7 @@
       "startTime": 28.04,
       "endTime": 29.88,
       "german": "– Ihr seid sehr schlechte Fußballer.",
-      "chinese": "– 你们是非常糟糕的足球运动员。"
+      "chinese": "– 你们足球踢得很烂。"
     },
     {
       "id": "c14",
@@ -115,7 +189,15 @@
       "startTime": 29.96,
       "endTime": 31.68,
       "german": "– Ich will mich gar nicht an das letzte Spiel erinnern.",
-      "chinese": "– 我什至不想记住上一场比赛。"
+      "chinese": "– 我根本不想回想上一场比赛。",
+      "liaisons": [
+        {
+          "phrase": "nicht an",
+          "spoken": "nich-tan [nɪçt‿an]",
+          "type": "linking",
+          "note": "nicht 词尾 -t 直接作为介词 an 的起首音连读，听感为 nich-tan。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +205,15 @@
       "startTime": 32.08,
       "endTime": 34.56,
       "german": "– Was ist mit Volleyball? Ihr könntet Volleyball spielen.",
-      "chinese": "– 排球呢？你可以打排球。"
+      "chinese": "– 那排球怎么样？你们可以去打排球啊。",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "Wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "Was ist 在口语中高频连音，词尾 s 滑入 ist 读成 wa-sist。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +221,7 @@
       "startTime": 34.64,
       "endTime": 36.0,
       "german": "– Niemand mag Volleyball.",
-      "chinese": "– 没有人喜欢排球。"
+      "chinese": "– 没人喜欢打排球。"
     },
     {
       "id": "c17",
@@ -147,7 +237,7 @@
       "startTime": 37.0,
       "endTime": 38.2,
       "german": "– Ich liebe Volleyball.",
-      "chinese": "– 我喜欢排球。"
+      "chinese": "– 我超爱排球。"
     },
     {
       "id": "c19",
@@ -155,7 +245,15 @@
       "startTime": 38.28,
       "endTime": 40.2,
       "german": "– Okay. Sagen wir: Nicht alle hassen Volleyball,",
-      "chinese": "- 好的。这么说吧：并不是每个人都讨厌排球，"
+      "chinese": "– 好吧，这么说吧：不是所有人都讨厌排球，",
+      "liaisons": [
+        {
+          "phrase": "Nicht alle",
+          "spoken": "Nich-talle [nɪçt‿ˈalə]",
+          "type": "linking",
+          "note": "Nicht 词尾 -t 连向 alle 首元音，弱化喉塞音以保持语速。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +261,7 @@
       "startTime": 40.24,
       "endTime": 42.12,
       "german": "aber nur wenige mögen Volleyball.",
-      "chinese": "但很少有人喜欢排球。"
+      "chinese": "但喜欢排球的人实在不多。"
     },
     {
       "id": "c21",
@@ -171,7 +269,15 @@
       "startTime": 42.16,
       "endTime": 43.44,
       "german": "– Okay, was ist mit Reiten?",
-      "chinese": "– 好吧，骑马怎么样？"
+      "chinese": "– 好吧，那骑马呢？",
+      "liaisons": [
+        {
+          "phrase": "was ist",
+          "spoken": "wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "was 词尾 s 与 ist 顺滑连音为 wa-sist，常见于日常提问。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +285,7 @@
       "startTime": 43.48,
       "endTime": 44.88,
       "german": "Du magst doch Pferde.",
-      "chinese": "毕竟你喜欢马。"
+      "chinese": "你不是喜欢马吗。"
     },
     {
       "id": "c23",
@@ -187,7 +293,15 @@
       "startTime": 44.96,
       "endTime": 47.68,
       "german": "– Reiten? Und wie soll ich das machen ohne Pferd?",
-      "chinese": "- 骑？如果没有马我该怎么做呢？"
+      "chinese": "– 骑马？没有马我怎么骑啊？",
+      "liaisons": [
+        {
+          "phrase": "soll ich",
+          "spoken": "sol-lich [zɔl‿ɪç]",
+          "type": "linking",
+          "note": "soll 词尾 l 顺滑连读 ich，听感清晰如同一个词 sol-lich。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +309,15 @@
       "startTime": 48.28,
       "endTime": 51.4,
       "german": "– Es gibt doch bestimmt einen Reitverein in der Nähe.",
-      "chinese": "– 附近肯定有一个骑马俱乐部。"
+      "chinese": "– 附近肯定有马术俱乐部的。",
+      "liaisons": [
+        {
+          "phrase": "gibt doch",
+          "spoken": "gip doch [ɡiːp dɔx]",
+          "type": "assimilation",
+          "note": "gibt 词尾 -t 与 doch 首音 d 同部位合流，听感接近 gip-doch。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +325,21 @@
       "startTime": 52.08,
       "endTime": 54.28,
       "german": "– Ja und nein. Ich mag Pferde, aber ich kann nicht reiten.",
-      "chinese": "– 是和不是。我喜欢马，但我不会骑。"
+      "chinese": "– 也对也不对吧。我喜欢马，但我不会骑。",
+      "liaisons": [
+        {
+          "phrase": "und nein",
+          "spoken": "un nein [ʊn naɪ̯n]",
+          "type": "elision",
+          "note": "und 在鼻音 n 前常吞去尾音 -d 弱读为 un，衔接顺畅。"
+        },
+        {
+          "phrase": "nicht reiten",
+          "spoken": "nich reiten [nɪç ˈʁaɪ̯tn̩]",
+          "type": "elision",
+          "note": "nicht 在辅音 r 前常弱读省去 -t 尾音，听感接近 nich reiten。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +347,21 @@
       "startTime": 54.32,
       "endTime": 55.56,
       "german": "Und ich möchte es auch nicht lernen.",
-      "chinese": "而且我也不想学。"
+      "chinese": "而且我也不想学。",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "Un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "Und 词尾清化音 t 直接连读 ich，口语中常听作 Un-dich。"
+        },
+        {
+          "phrase": "möchte es",
+          "spoken": "möcht-es [ˈmœçtə‿əs]",
+          "type": "linking",
+          "note": "möchte 与弱读代词 es 连读时边界模糊，听感近乎 möcht-es。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +369,15 @@
       "startTime": 55.68,
       "endTime": 61.16,
       "german": "– Ich sag ja nur, wir könnten wieder mal was zusammen machen. Oh.",
-      "chinese": "– 我只是说，我们可以再次一起做一些事情。哦。"
+      "chinese": "– 我只是随口一说，咱们可以找机会再一起玩点什么。哦……",
+      "liaisons": [
+        {
+          "phrase": "Ich sag",
+          "spoken": "Ich sag [ɪç zaːk]",
+          "type": "elision",
+          "note": "口语中第一人称 sage 常省去词尾 -e，直接读为单音节 sag。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +385,15 @@
       "startTime": 63.76,
       "endTime": 65.56,
       "german": "– Du kannst gleich wieder gehen.",
-      "chinese": "– 你可以马上回去。"
+      "chinese": "– 你现在就可以走了。",
+      "liaisons": [
+        {
+          "phrase": "kannst gleich",
+          "spoken": "kanns gleich [kans ɡlaɪ̯ç]",
+          "type": "elision",
+          "note": "kannst 在辅音 g 前常脱落中间的 -t，简化读成 kanns gleich。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +401,7 @@
       "startTime": 66.32,
       "endTime": 67.68,
       "german": "– Können wir reden, Nico?",
-      "chinese": "– 我们可以谈谈吗，尼科？"
+      "chinese": "– 尼科，我们能谈谈吗？"
     },
     {
       "id": "c30",
@@ -243,7 +409,21 @@
       "startTime": 69.4,
       "endTime": 72.64,
       "german": "Bitte gib mir eine Chance! Ich möchte, dass du mir wenigstens zuhörst.",
-      "chinese": "请给我一个机会！我希望你至少听我说。"
+      "chinese": "求你给我一次机会吧！我希望你至少能听我说完。",
+      "liaisons": [
+        {
+          "phrase": "gib mir",
+          "spoken": "gip-mir [ɡiːp miːɐ̯]",
+          "type": "assimilation",
+          "note": "gib 词尾与 mir 相邻同化，双唇音顺滑过渡不作多余停顿。"
+        },
+        {
+          "phrase": "dass du",
+          "spoken": "dass-du [das duː]",
+          "type": "assimilation",
+          "note": "dass 与弱读的 du 连缀紧贴，s 与 d 顺滑衔接成轻声。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +431,15 @@
       "startTime": 74.08,
       "endTime": 76.68,
       "german": "– Ich glaube, du hast gestern schon alles gesagt.",
-      "chinese": "– 我想你昨天已经说过一切了。"
+      "chinese": "– 我觉得你昨天该说的都已经说完了。",
+      "liaisons": [
+        {
+          "phrase": "schon alles",
+          "spoken": "scho-nalles [ʃoːn‿ˈaləs]",
+          "type": "linking",
+          "note": "schon 词尾鼻音 n 连读 alles 首元音，形成连贯的 scho-nalles。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +447,15 @@
       "startTime": 78.2,
       "endTime": 80.24,
       "german": "– Er ist dein Bruder, Nico.",
-      "chinese": "– 他是你的兄弟，尼科。"
+      "chinese": "– 他是你兄弟，尼科。",
+      "liaisons": [
+        {
+          "phrase": "Er ist",
+          "spoken": "E-rist [eːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "Er 弱化词尾 r 顺滑带出 ist，弱化元音前的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +463,21 @@
       "startTime": 81.24,
       "endTime": 84.04,
       "german": "Hör dir doch wenigstens einmal an, was er dir sagen möchte.",
-      "chinese": "至少听听他想对你说什么。"
+      "chinese": "你至少听听他想跟你说什么嘛。",
+      "liaisons": [
+        {
+          "phrase": "einmal an",
+          "spoken": "einma-lan [ˈaɪ̯nmaːl‿an]",
+          "type": "linking",
+          "note": "einmal 词尾 l 直接连读可分前缀 an，听感接近 einma-lan。"
+        },
+        {
+          "phrase": "was er",
+          "spoken": "wa-ser [vas‿eːɐ̯]",
+          "type": "linking",
+          "note": "was 词尾清擦音 s 顺滑连向弱读的 er，听感接近 wa-ser。"
+        }
+      ]
     }
   ]
 }

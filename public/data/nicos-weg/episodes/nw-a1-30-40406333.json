@@ -11,7 +11,21 @@
       "startTime": 7.08,
       "endTime": 10.36,
       "german": "– Emma steht um halb sieben auf. Danach putzt sie Zähne.",
-      "chinese": "– 艾玛六点半起床。然后她刷牙。"
+      "chinese": "– 艾玛六点半起床，之后她会刷牙。",
+      "liaisons": [
+        {
+          "phrase": "steht um",
+          "spoken": "schte-tum [ʃteːt‿ʊm]",
+          "type": "linking",
+          "note": "steht 词尾 -t 与 um 首元音自然连读，弱化元音前喉塞音。"
+        },
+        {
+          "phrase": "putzt sie",
+          "spoken": "putz sie [pʊts ziː]",
+          "type": "elision",
+          "note": "动词词尾 -t 在 sie 前弱读脱落，避免塞擦音与擦音连续碰撞。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,15 @@
       "startTime": 10.4,
       "endTime": 11.76,
       "german": "Das ist wichtig, Emma, okay?",
-      "chinese": "这很重要，艾玛，好吗？"
+      "chinese": "这很重要，艾玛，好吗？",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "Da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "Das 词尾 -s 与 ist 首元音连读，日常口语中常紧贴带过。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,15 @@
       "startTime": 11.8,
       "endTime": 13.24,
       "german": "– Ich putze immer meine Zähne!",
-      "chinese": "– 我总是刷牙！"
+      "chinese": "– 我每次都刷牙的！",
+      "liaisons": [
+        {
+          "phrase": "putze immer",
+          "spoken": "putz immer [ˈpʊts‿ˈɪmɐ]",
+          "type": "elision",
+          "note": "putze 词尾弱音 -e 在 immer 前常省音脱落并直接连读。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +65,7 @@
       "startTime": 13.28,
       "endTime": 14.44,
       "german": "– Immer oder manchmal?",
-      "chinese": "– 总是还是有时？"
+      "chinese": "– 每次都刷，还是有时候刷？"
     },
     {
       "id": "c5",
@@ -43,7 +73,15 @@
       "startTime": 14.48,
       "endTime": 15.36,
       "german": "– Fast immer.",
-      "chinese": "- 几乎总是如此。"
+      "chinese": "– 差不多每次吧。",
+      "liaisons": [
+        {
+          "phrase": "Fast immer",
+          "spoken": "Fas-timmer [fast‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "Fast 词尾 -t 与 immer 首元音轻度连读，喉塞音减弱。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +89,7 @@
       "startTime": 15.56,
       "endTime": 16.64,
       "german": "– Okay …",
-      "chinese": "- 好的…"
+      "chinese": "– 好吧……"
     },
     {
       "id": "c7",
@@ -59,7 +97,15 @@
       "startTime": 17.32,
       "endTime": 23.0,
       "german": "Zum Frühstück isst Emma normalerweise Müsli mit Milch.",
-      "chinese": "艾玛早餐通常吃麦片加牛奶。"
+      "chinese": "艾玛早饭通常吃麦片配牛奶。",
+      "liaisons": [
+        {
+          "phrase": "isst Emma",
+          "spoken": "iss-tEmma [ɪst‿ˈɛma]",
+          "type": "linking",
+          "note": "isst 词尾 -t 与 Emma 首元音连读，保持语流顺滑不断句。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +113,21 @@
       "startTime": 23.04,
       "endTime": 24.88,
       "german": "Aber manchmal isst sie auch einen Apfel.",
-      "chinese": "但有时她也会吃苹果。"
+      "chinese": "不过有时她也会吃个苹果。",
+      "liaisons": [
+        {
+          "phrase": "isst sie",
+          "spoken": "is sie [ɪs ziː]",
+          "type": "elision",
+          "note": "isst 在代词 sie 前词尾 -t 弱读脱落，口语常发成 is-sie。"
+        },
+        {
+          "phrase": "einen Apfel",
+          "spoken": "ei-n’n Apfel [ˈaɪ̯nən‿ˈapfl̩]",
+          "type": "assimilation",
+          "note": "einen 词尾 -en 弱化同化，并与 Apfel 首元音顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +135,15 @@
       "startTime": 24.92,
       "endTime": 26.8,
       "german": "Und zum Mittagessen gibt es oft Gemüse.",
-      "chinese": "午餐经常有蔬菜。"
+      "chinese": "午饭经常会吃蔬菜。",
+      "liaisons": [
+        {
+          "phrase": "gibt es",
+          "spoken": "gib-tes / gip-ts [ɡiːpt‿ɛs / ɡɪpts]",
+          "type": "contraction",
+          "note": "gibt es 在快语速口语中常紧缩连读，听感接近 gibts。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +151,7 @@
       "startTime": 26.84,
       "endTime": 28.08,
       "german": "– Gemüse?",
-      "chinese": "- 蔬菜？"
+      "chinese": "– 蔬菜？"
     },
     {
       "id": "c11",
@@ -91,7 +159,7 @@
       "startTime": 28.44,
       "endTime": 29.84,
       "german": "– Ja, Gemüse ...",
-      "chinese": "– 是的，蔬菜..."
+      "chinese": "– 对，蔬菜……"
     },
     {
       "id": "c12",
@@ -107,7 +175,15 @@
       "startTime": 38.36,
       "endTime": 40.72,
       "german": "Mittagessen gibt es um zwölf.",
-      "chinese": "午餐时间是十二点。"
+      "chinese": "十二点吃午饭。",
+      "liaisons": [
+        {
+          "phrase": "gibt es",
+          "spoken": "gib-tes / gip-ts [ɡiːpt‿ɛs / ɡɪpts]",
+          "type": "contraction",
+          "note": "gibt es 在日常口语中高度紧缩，es 常弱化并紧贴前词发成 gibts。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +191,15 @@
       "startTime": 40.76,
       "endTime": 44.44,
       "german": "Von zwei bis drei Uhr macht Emma normalerweise Hausaufgaben.",
-      "chinese": "艾玛通常在两点到三点做作业。"
+      "chinese": "两点到三点艾玛通常写作业。",
+      "liaisons": [
+        {
+          "phrase": "macht Emma",
+          "spoken": "mach-tEmma [maxt‿ˈɛma]",
+          "type": "linking",
+          "note": "macht 词尾 -t 与 Emma 首元音连读，弱化停顿感。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +207,15 @@
       "startTime": 44.48,
       "endTime": 46.8,
       "german": "Und von vier bis halb fünf übt sie Flöte.",
-      "chinese": "从四点到四点半，她练习长笛。"
+      "chinese": "四点到四点半她要练长笛。",
+      "liaisons": [
+        {
+          "phrase": "übt sie",
+          "spoken": "üp sie [yːp ziː]",
+          "type": "elision",
+          "note": "übt 词尾 -t 在 sie 前弱读脱落，使辅音衔接更流畅。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +223,7 @@
       "startTime": 46.84,
       "endTime": 48.04,
       "german": "Ich kontrolliere das!",
-      "chinese": "我会检查一下！"
+      "chinese": "我可是会检查的！"
     },
     {
       "id": "c17",
@@ -139,7 +231,7 @@
       "startTime": 48.08,
       "endTime": 48.92,
       "german": "– Ja, ja …",
-      "chinese": "– 是的，是的……"
+      "chinese": "– 知道啦，知道啦……"
     },
     {
       "id": "c18",
@@ -147,7 +239,21 @@
       "startTime": 48.96,
       "endTime": 51.76,
       "german": "– Und du siehst nicht fern. Und nach dem Spielen räumst du auf.",
-      "chinese": "– 而且你不看电视。玩完后你要清理干净。"
+      "chinese": "– 还有，不许看电视。玩完以后要自己收拾好。",
+      "liaisons": [
+        {
+          "phrase": "siehst nicht",
+          "spoken": "siehs nich [ziːs nɪç]",
+          "type": "elision",
+          "note": "口语中 nicht 词尾 -t 脱落，siehst 尾音 -t 也常在鼻音前省音。"
+        },
+        {
+          "phrase": "räumst du",
+          "spoken": "räums-tu / räums-te [ˈʁɔʏ̯mstʊ / ˈʁɔʏ̯mstə]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与 du 融合缩合，du 在快语速中常弱化为 -te。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +261,15 @@
       "startTime": 51.8,
       "endTime": 53.84,
       "german": "Ich möchte hier kein Chaos haben!",
-      "chinese": "我不想这里有任何混乱！"
+      "chinese": "我可不想看到这里乱七八糟的！",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩ / ham]",
+          "type": "assimilation",
+          "note": "词尾 -en 在 b 后同化为双唇鼻音 [m̩]，快读时常听成 ham。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +277,7 @@
       "startTime": 54.12,
       "endTime": 55.48,
       "german": "– Kein Problem.",
-      "chinese": "- 没问题。"
+      "chinese": "– 没问题。"
     },
     {
       "id": "c21",
@@ -171,7 +285,7 @@
       "startTime": 55.72,
       "endTime": 56.56,
       "german": "– Ich weiß.",
-      "chinese": "- 我知道。"
+      "chinese": "– 我知道。"
     },
     {
       "id": "c22",
@@ -179,7 +293,15 @@
       "startTime": 56.6,
       "endTime": 58.52,
       "german": "– Morgen ist ein super Tag!",
-      "chinese": "– 明天是美好的一天！"
+      "chinese": "– 明天真是太棒的一天了！",
+      "liaisons": [
+        {
+          "phrase": "ist ein",
+          "spoken": "is-tein [ɪst‿aɪ̯n]",
+          "type": "linking",
+          "note": "ist 词尾 -t 与不定冠词 ein 首元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +309,7 @@
       "startTime": 60.44,
       "endTime": 61.64,
       "german": "– Danke, Nico!",
-      "chinese": "– 谢谢，尼科！"
+      "chinese": "– 谢谢你，尼科！"
     },
     {
       "id": "c24",
@@ -195,7 +317,15 @@
       "startTime": 61.68,
       "endTime": 65.16,
       "german": "Ich bin morgen gegen sechs zum Abendessen wieder zu Hause.",
-      "chinese": "明天六点左右我会回家吃晚饭。"
+      "chinese": "我明天大概六点左右回家吃晚饭。",
+      "liaisons": [
+        {
+          "phrase": "zum Abendessen",
+          "spoken": "zu-mAbendessen [tsʊm‿ˈaːbn̩tʔɛsn̩]",
+          "type": "linking",
+          "note": "缩合介词 zum 尾音 -m 与 Abendessen 首元音连读，且 -en 弱化。"
+        }
+      ]
     }
   ]
 }

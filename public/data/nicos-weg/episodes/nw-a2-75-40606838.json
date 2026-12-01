@@ -11,7 +11,7 @@
       "startTime": 8.68,
       "endTime": 10.32,
       "german": "– So!",
-      "chinese": "——就这样！"
+      "chinese": "– 搞定！"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 10.68,
       "endTime": 11.64,
       "german": "– Bist du schon fertig?",
-      "chinese": "– 你准备好了吗？"
+      "chinese": "– 你已经弄好了吗？",
+      "liaisons": [
+        {
+          "phrase": "Bist du",
+          "spoken": "bis-te / bis-tu [ˈbɪstə]",
+          "type": "contraction",
+          "note": "-t 与 du 融合并弱化元音，日常口语常连读缩略成 biste。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,7 @@
       "startTime": 11.68,
       "endTime": 12.52,
       "german": "– Jepp.",
-      "chinese": "- 是的。"
+      "chinese": "– 嗯，对。"
     },
     {
       "id": "c4",
@@ -35,7 +43,21 @@
       "startTime": 12.56,
       "endTime": 15.12,
       "german": "Ich geh morgen in die Druckerei, um mir ’n Angebot machen zu lassen.",
-      "chinese": "我明天要去打印店拿报价。"
+      "chinese": "我明天去印刷店让他们给报个价。",
+      "liaisons": [
+        {
+          "phrase": "Ich geh",
+          "spoken": "ich geh [ɪç ɡeː]",
+          "type": "elision",
+          "note": "日常口语中 gehe 常脱落词尾 -e，缩略为单音节 geh。"
+        },
+        {
+          "phrase": "’n Angebot",
+          "spoken": "n‿An-ge-bot [n̩‿ˈanɡəboːt]",
+          "type": "contraction",
+          "note": "ein 缩略为 ’n 后与元音开头的 Angebot 直接连读，无停顿。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +65,15 @@
       "startTime": 15.16,
       "endTime": 16.88,
       "german": "– Prima, dann kannst du ab morgen wieder putzen.",
-      "chinese": "– 太好了，那你明天就可以再开始打扫了。"
+      "chinese": "– 太好了，那你明天起就能重新开始打扫卫生了。",
+      "liaisons": [
+        {
+          "phrase": "kannst du",
+          "spoken": "kanns-te / kanns-tu [ˈkanstə]",
+          "type": "contraction",
+          "note": "-t 弱化并与 du 融合缩读为 kannste，口语极为常见。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +81,21 @@
       "startTime": 16.92,
       "endTime": 19.12,
       "german": "Mit Lisa kann man ja in diesem Jahr nicht rechnen.",
-      "chinese": "今年你不能指望丽莎。"
+      "chinese": "今年反正是不能指望丽莎了。",
+      "liaisons": [
+        {
+          "phrase": "kann man",
+          "spoken": "kam-man [ˈkamːan]",
+          "type": "assimilation",
+          "note": "鼻音 n 受后续双唇音 m 同化，口语常连读为 kamman。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "在辅音 rechnen 前，nicht 常弱读脱落词尾 -t。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +103,21 @@
       "startTime": 19.16,
       "endTime": 20.92,
       "german": "– Habt ihr euch immer noch nicht versöhnt?",
-      "chinese": "——你还没复合吗？"
+      "chinese": "– 你们俩还没和好吗？",
+      "liaisons": [
+        {
+          "phrase": "Habt ihr",
+          "spoken": "hab-tihr [hapt‿iːɐ̯]",
+          "type": "linking",
+          "note": "动词词尾 -t 与 ihr 首元音跨词连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "noch nicht",
+          "spoken": "noch nich [nɔx nɪç]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在辅音前常弱读脱落，念作 nich。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +125,7 @@
       "startTime": 20.96,
       "endTime": 21.84,
       "german": "– Wie denn?",
-      "chinese": "- 怎么会？"
+      "chinese": "– 这怎么和好啊？"
     },
     {
       "id": "c9",
@@ -75,7 +133,21 @@
       "startTime": 21.88,
       "endTime": 25.6,
       "german": "– Nico! Das ist ja jetzt schön. Jetzt sind alle zusammen.",
-      "chinese": "– 尼科！现在这样很好。现在大家都在一起了。"
+      "chinese": "– 尼科！太好了，现在大家人齐了。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "s 与 ist 首元音跨词连读，弱化元音前喉塞音。"
+        },
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "在辅音 schön 前，jetzt 词尾 -t 常弱读脱落成 jetz。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +155,21 @@
       "startTime": 25.64,
       "endTime": 26.92,
       "german": "Dann kann ich ’n Vorschlag machen.",
-      "chinese": "那我可以提个建议。"
+      "chinese": "那我正好可以提个建议。",
+      "liaisons": [
+        {
+          "phrase": "kann ich",
+          "spoken": "kan-nich [kan‿ɪç]",
+          "type": "linking",
+          "note": "词尾鼻音 n 与 ich 跨词连读，减弱喉塞音。"
+        },
+        {
+          "phrase": "’n",
+          "spoken": "n̩ [n̩]",
+          "type": "contraction",
+          "note": "不定冠词 einen 在日常口语中常弱读缩略为鼻音 ’n。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +177,7 @@
       "startTime": 26.96,
       "endTime": 28.8,
       "german": "– Ich muss Deutsch lernen.",
-      "chinese": "– 我必须学习德语。"
+      "chinese": "– 我得学德语去了。"
     },
     {
       "id": "c12",
@@ -99,7 +185,15 @@
       "startTime": 29.92,
       "endTime": 32.4,
       "german": "– Wunderbar, hier geht gleich einer in die Luft.",
-      "chinese": "– 太棒了，有人要爆炸了。"
+      "chinese": "– 太妙了，这儿马上就要有人发飙了。",
+      "liaisons": [
+        {
+          "phrase": "einer in",
+          "spoken": "ei-ne-rin [ˈaɪ̯nɐ‿ɪn]",
+          "type": "linking",
+          "note": "词尾弱读音节 -er 与介词 in 跨词连读，气流保持连贯。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +201,15 @@
       "startTime": 33.04,
       "endTime": 34.56,
       "german": "– Wie ist denn dein Vorschlag?",
-      "chinese": "– 你的建议是什么？"
+      "chinese": "– 那你有什么建议？",
+      "liaisons": [
+        {
+          "phrase": "ist denn",
+          "spoken": "is denn [ɪs dɛn]",
+          "type": "elision",
+          "note": "ist 在辅音 denn 前常弱读脱落 -t，听感接近 is denn。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +217,7 @@
       "startTime": 35.72,
       "endTime": 39.28,
       "german": "– Also: Offensichtlich hat niemand Zeit für Hausarbeit.",
-      "chinese": "– 所以：显然没有人有时间做家务。"
+      "chinese": "– 是这样的：显然大家都没有时间做家务。"
     },
     {
       "id": "c15",
@@ -123,7 +225,7 @@
       "startTime": 39.32,
       "endTime": 40.04,
       "german": "– Niemand?",
-      "chinese": "- 没有人？"
+      "chinese": "– 谁都没有？"
     },
     {
       "id": "c16",
@@ -131,7 +233,15 @@
       "startTime": 40.08,
       "endTime": 43.32,
       "german": "– Ja, zumindest nicht alle gleich viel.",
-      "chinese": "– 是的，至少数量不一样。"
+      "chinese": "– 对，至少不是每个人干的一样多。",
+      "liaisons": [
+        {
+          "phrase": "nicht alle",
+          "spoken": "nich-tal-le [nɪçt‿ˈalə]",
+          "type": "linking",
+          "note": "nicht 词尾 -t 与后续元音开头的 alle 跨词连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +249,15 @@
       "startTime": 43.36,
       "endTime": 47.36,
       "german": "Ich finde, wir sollten uns einen Saugroboter kaufen, um uns die Arbeit zu sparen.",
-      "chinese": "我认为我们应该买一个机器人吸尘器来节省我们的工作。"
+      "chinese": "我觉得我们该买台扫地机器人，给大家省点事。",
+      "liaisons": [
+        {
+          "phrase": "uns einen",
+          "spoken": "un-sei-nen [ʊns‿ˈaɪ̯nən]",
+          "type": "linking",
+          "note": "词尾辅音 s 与 einen 首双元音连读，口语常顺带把 einen 弱化。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +265,7 @@
       "startTime": 47.6,
       "endTime": 48.84,
       "german": "– Einen Saugroboter?",
-      "chinese": "– 真空机器人？"
+      "chinese": "– 扫地机器人？"
     },
     {
       "id": "c19",
@@ -155,7 +273,21 @@
       "startTime": 48.88,
       "endTime": 52.36,
       "german": "– Ja. Der ist zwar wahnsinnig teuer, aber wir können den Preis durch vier teilen.",
-      "chinese": "- 是的。它非常昂贵，但我们可以将价格除以四。"
+      "chinese": "– 对。虽然确实贵得离谱，但我们可以四个人平摊费用。",
+      "liaisons": [
+        {
+          "phrase": "Der ist",
+          "spoken": "de-rist [deːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "Der 词尾弱化 r 音与 ist 首元音连读，减弱喉塞音。"
+        },
+        {
+          "phrase": "können den",
+          "spoken": "könn-dn̩ [ˈkœnn̩ deːn]",
+          "type": "assimilation",
+          "note": "können 词尾 -en 弱化成鼻音，与 den 顺滑同化连读。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +295,15 @@
       "startTime": 52.4,
       "endTime": 55.48,
       "german": "Ich finde, wir sollten investieren, damit die Stimmung wieder besser wird.",
-      "chinese": "我认为我们应该进行投资，以便情绪再次改善。"
+      "chinese": "我觉得我们该花这笔钱，好让家里的气氛缓和下来。",
+      "liaisons": [
+        {
+          "phrase": "sollten investieren",
+          "spoken": "soll-tn̩‿in-ves-tie-ren [ˈzɔltn̩‿ɪnvɛsˈtiːʁən]",
+          "type": "linking",
+          "note": "词尾 -en 弱化鼻音直接与 investieren 首元音跨词连读。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +311,21 @@
       "startTime": 55.52,
       "endTime": 58.8,
       "german": "– Also ich finde, wir haben hier schon genug Roboter in der WG.",
-      "chinese": "– 嗯，我想我们共用公寓里已经有足够的机器人了。"
+      "chinese": "– 嗯，我倒觉得我们合租屋里的机器人已经够多了。",
+      "liaisons": [
+        {
+          "phrase": "haben hier",
+          "spoken": "ha-bm̩ hier [ˈhaːbm̩ hiːɐ̯]",
+          "type": "assimilation",
+          "note": "haben 词尾常同化缩读为双唇鼻音 habm/ham，后接 hier 轻滑过渡。"
+        },
+        {
+          "phrase": "in der",
+          "spoken": "in-der / in-ner [ɪn dɛɐ̯]",
+          "type": "assimilation",
+          "note": "n 与 d 同化连读，口语中常弱读如 inner。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +333,7 @@
       "startTime": 58.88,
       "endTime": 60.76,
       "german": "– Mann, Nina, es reicht!",
-      "chinese": "– 尼娜，够了！"
+      "chinese": "– 拜托，尼娜，够了啊！"
     },
     {
       "id": "c23",
@@ -187,7 +341,21 @@
       "startTime": 60.8,
       "endTime": 64.04,
       "german": "Und das mit dem Saugroboter ist eine total blöde Idee.",
-      "chinese": "机器人吸尘器的想法完全是愚蠢的。"
+      "chinese": "而且买扫地机器人完全是个馊主意。",
+      "liaisons": [
+        {
+          "phrase": "mit dem",
+          "spoken": "mi-tdem / mim [mɪt‿deːm]",
+          "type": "assimilation",
+          "note": "-t 与 d- 相邻辅音同化顺滑连读，快语速常缩为 mim。"
+        },
+        {
+          "phrase": "ist eine",
+          "spoken": "is-tei-ne [ɪst‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "ist 词尾 -t 与 eine 首双元音跨词连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +363,21 @@
       "startTime": 64.76,
       "endTime": 66.96,
       "german": "– Du hast ihn dir noch nicht mal angeschaut.",
-      "chinese": "——你还没看过呢。"
+      "chinese": "– 你连看都还没看过它呢。",
+      "liaisons": [
+        {
+          "phrase": "hast ihn",
+          "spoken": "has-tihn / has-tin [hast‿iːn]",
+          "type": "linking",
+          "note": "词尾 -t 与代词 ihn 连读，同时 ihn 的首音 h- 在口语中常弱化脱落。"
+        },
+        {
+          "phrase": "nicht mal",
+          "spoken": "nich mal [nɪç maːl]",
+          "type": "elision",
+          "note": "在辅音 mal 前，nicht 词尾 -t 常弱读脱落成 nich。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +385,7 @@
       "startTime": 69.32,
       "endTime": 72.44,
       "german": "Dann mach doch bitte einen besseren Vorschlag, junge Frau.",
-      "chinese": "那么请提出更好的建议，年轻女子。"
+      "chinese": "那你倒是提个更好的建议啊，小姑娘。"
     },
     {
       "id": "c26",
@@ -211,7 +393,21 @@
       "startTime": 72.48,
       "endTime": 76.8,
       "german": "– Mein Vorschlag ist, dass ich jetzt das Bad putze und du die Küche.",
-      "chinese": "– 我的建议是我打扫浴室，你打扫厨房。"
+      "chinese": "– 我的建议是：我现在去打扫浴室，你去打扫厨房。",
+      "liaisons": [
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "在辅音 das 前，jetzt 词尾 -t 常弱读脱落。"
+        },
+        {
+          "phrase": "und du",
+          "spoken": "un du [ʊn duː]",
+          "type": "assimilation",
+          "note": "und 脱落 -d 并与 du 的词首 d- 同化合并，读作 un du。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +415,15 @@
       "startTime": 76.84,
       "endTime": 81.44,
       "german": "– Okay. Sind wir denn offen für eine Diskussion über Wischroboter?",
-      "chinese": "- 好的。我们是否愿意讨论机器人拖地机器人？"
+      "chinese": "– 好吧。那我们能聊聊买拖地机器人的事吗？",
+      "liaisons": [
+        {
+          "phrase": "Diskussion über",
+          "spoken": "Dis-kus-sio-nüber [dɪskʊˈzi̯oːn‿yːbɐ]",
+          "type": "linking",
+          "note": "词尾鼻音 n 与 über 首元音跨词连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +431,15 @@
       "startTime": 82.96,
       "endTime": 85.32,
       "german": "– Erwartet ihr jemanden?",
-      "chinese": "– 你在等人吗？"
+      "chinese": "– 你们在等什么人吗？",
+      "liaisons": [
+        {
+          "phrase": "Erwartet ihr",
+          "spoken": "er-war-te-tihr [ɛɐ̯ˈvaʁtət‿iːɐ̯]",
+          "type": "linking",
+          "note": "动词词尾 -t 与 ihr 首元音跨词连读，弱化喉塞音。"
+        }
+      ]
     }
   ]
 }

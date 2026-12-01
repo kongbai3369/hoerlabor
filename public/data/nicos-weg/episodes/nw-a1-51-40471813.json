@@ -11,7 +11,15 @@
       "startTime": 10.24,
       "endTime": 11.72,
       "german": "– Ich hätte gerne diese Datteln.",
-      "chinese": "– 我想要这些日期。"
+      "chinese": "– 我想要这些椰枣。",
+      "liaisons": [
+        {
+          "phrase": "Datteln",
+          "spoken": "Dat-tl̩n [ˈdatl̩n]",
+          "type": "assimilation",
+          "note": "词尾 -eln 弱化为成音节辅音 l̩n，收尾轻巧干脆。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,7 @@
       "startTime": 11.76,
       "endTime": 13.12,
       "german": "– Gern!",
-      "chinese": "- 很高兴！"
+      "chinese": "– 好的！"
     },
     {
       "id": "c3",
@@ -27,7 +35,15 @@
       "startTime": 15.48,
       "endTime": 16.52,
       "german": "Das sind 300 Gramm.",
-      "chinese": "那是300克。"
+      "chinese": "这是 300 克。",
+      "liaisons": [
+        {
+          "phrase": "Das sind",
+          "spoken": "da-sin(t) [das‿zɪn]",
+          "type": "elision",
+          "note": "sind 词尾 d 在数字前常弱化不爆破，并与 das 连贯读出。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +51,21 @@
       "startTime": 16.56,
       "endTime": 17.84,
       "german": "Darf es sonst noch etwas sein?",
-      "chinese": "我还能给你找点别的吗？"
+      "chinese": "您还需要点别的吗？",
+      "liaisons": [
+        {
+          "phrase": "Darf es",
+          "spoken": "dar-fes [daʁf‿ɛs]",
+          "type": "linking",
+          "note": "darf 尾音 f 与弱读代词 es 连读成 dar-fes。"
+        },
+        {
+          "phrase": "noch etwas",
+          "spoken": "no-chet-was [nɔx‿ˈɛtvas]",
+          "type": "linking",
+          "note": "noch 尾音 ch 与 etwas 词首元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +73,15 @@
       "startTime": 17.88,
       "endTime": 20.24,
       "german": "Bananen vielleicht? Die sind im Angebot.",
-      "chinese": "也许是香蕉？他们正在提供。"
+      "chinese": "买点香蕉怎么样？现在正在特价。",
+      "liaisons": [
+        {
+          "phrase": "sind im",
+          "spoken": "sin-tim [zɪnt‿ɪm]",
+          "type": "linking",
+          "note": "sind 尾音清化为 t 并直接与介词 im 连读，听感接近 sin-tim。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +89,7 @@
       "startTime": 20.28,
       "endTime": 22.68,
       "german": "Ein Kilo Bananen kostet 1,10 Euro.",
-      "chinese": "一公斤香蕉售价 1.10 欧元。"
+      "chinese": "香蕉一公斤 1.10 欧元。"
     },
     {
       "id": "c7",
@@ -59,7 +97,7 @@
       "startTime": 22.72,
       "endTime": 25.36,
       "german": "Oder Äpfel? Ein Kilo für 1,75 Euro.",
-      "chinese": "还是苹果？一公斤 1.75 欧元。"
+      "chinese": "或者买点苹果？一公斤 1.75 欧元。"
     },
     {
       "id": "c8",
@@ -67,7 +105,7 @@
       "startTime": 25.4,
       "endTime": 26.64,
       "german": "Sehr gut, sehr günstig.",
-      "chinese": "非常好，非常便宜。"
+      "chinese": "品质很好，价格也很划算。"
     },
     {
       "id": "c9",
@@ -75,7 +113,15 @@
       "startTime": 27.32,
       "endTime": 30.16,
       "german": "– Ich hätte gern ein Pfund Tomaten und drei Gurken.",
-      "chinese": "– 我想要一磅西红柿和三个黄瓜。"
+      "chinese": "– 我想要一磅西红柿和三根黄瓜。",
+      "liaisons": [
+        {
+          "phrase": "gern ein",
+          "spoken": "ger-nein [ɡɛʁn‿aɪ̯n]",
+          "type": "linking",
+          "note": "副词 gern 尾音 n 与不定冠词 ein 顺滑连读成 ger-nein。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -91,7 +137,7 @@
       "startTime": 31.84,
       "endTime": 34.16,
       "german": "– Die Gurken kosten heute nur 90 Cent das Stück.",
-      "chinese": "– 今天的黄瓜每根只卖 90 美分。"
+      "chinese": "– 今天的黄瓜每根只要 90 欧分。"
     },
     {
       "id": "c12",
@@ -99,7 +145,15 @@
       "startTime": 34.24,
       "endTime": 36.0,
       "german": "Oder Sie nehmen fünf Stück für 4 Euro.",
-      "chinese": "或者您也可以花 4 欧元购买 5 件。"
+      "chinese": "或者您买五根一共 4 欧元。",
+      "liaisons": [
+        {
+          "phrase": "nehmen",
+          "spoken": "neh-m̩ [ˈneːm̩]",
+          "type": "assimilation",
+          "note": "口语中双唇鼻音 m 后接 -en 常直接同化缩读成延长的 m̩。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +161,7 @@
       "startTime": 36.6,
       "endTime": 37.96,
       "german": "– Ich nehme fünf Gurken!",
-      "chinese": "– 我要五个黄瓜！"
+      "chinese": "– 那我要五根黄瓜！"
     },
     {
       "id": "c14",
@@ -115,7 +169,7 @@
       "startTime": 38.92,
       "endTime": 41.56,
       "german": "– Sehr gute Wahl! Die sind ganz frisch.",
-      "chinese": "– 非常好的选择！它们非常新鲜。"
+      "chinese": "– 您真会挑！这些黄瓜特别新鲜。"
     },
     {
       "id": "c15",
@@ -131,7 +185,7 @@
       "startTime": 43.2,
       "endTime": 46.76,
       "german": "– Ein Pfund Tomaten kostet 2 Euro. Oder drei Pfund für 5 Euro.",
-      "chinese": "– 一磅西红柿售价 2 欧元。或者三英镑五欧元。"
+      "chinese": "– 西红柿一磅 2 欧元，或者三磅 5 欧元。"
     },
     {
       "id": "c17",
@@ -139,7 +193,7 @@
       "startTime": 47.08,
       "endTime": 48.68,
       "german": "– Nein, nein. Ein Pfund!",
-      "chinese": "- 不不。一磅！"
+      "chinese": "– 不了不了，只要一磅就行！"
     },
     {
       "id": "c18",
@@ -147,7 +201,21 @@
       "startTime": 49.2,
       "endTime": 52.72,
       "german": "– So! Nico, ich glaub, wir haben dann alles, oder?",
-      "chinese": "——就这样！尼科，我想我们已经拥有了一切，对吧？"
+      "chinese": "– 好了！尼科，我想我们都买齐了吧？",
+      "liaisons": [
+        {
+          "phrase": "ich glaub",
+          "spoken": "ich glaub [ɪç ɡlaʊ̯p]",
+          "type": "elision",
+          "note": "口语极常见的词尾 -e 脱落，ich glaub 比完整 glaube 更自然地道。"
+        },
+        {
+          "phrase": "haben dann",
+          "spoken": "ha-bm̩ dann / ham dann [ˈhaːbm̩ dan]",
+          "type": "assimilation",
+          "note": "haben 词尾 -en 受 b 影响同化为双唇鼻音 bm̩，快速时常缩为 ham。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +223,7 @@
       "startTime": 52.76,
       "endTime": 53.88,
       "german": "– Ich muss noch bezahlen!",
-      "chinese": "– 我还得付钱！"
+      "chinese": "– 我还得付钱呢！"
     },
     {
       "id": "c20",
@@ -163,7 +231,7 @@
       "startTime": 53.92,
       "endTime": 54.16,
       "german": "– Ah.",
-      "chinese": "- 呃。"
+      "chinese": "– 哦。"
     },
     {
       "id": "c21",
@@ -171,7 +239,15 @@
       "startTime": 54.2,
       "endTime": 55.6,
       "german": "– Wie viel kostet alles zusammen?",
-      "chinese": "– 所有东西加起来要多少钱？"
+      "chinese": "– 所有东西一共多少钱？",
+      "liaisons": [
+        {
+          "phrase": "alles zusammen",
+          "spoken": "al-les-zusam-m̩ [ˈaləs tsuˈzamm̩]",
+          "type": "assimilation",
+          "note": "前词尾音 s 与后词首音 ts 顺滑衔接，zusammen 词尾常同化为 m̩。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +255,15 @@
       "startTime": 55.64,
       "endTime": 60.44,
       "german": "– 300 Gramm Datteln, fünf Gurken und ein Pfund Tomaten, das macht ...",
-      "chinese": "– 300 克枣、五根黄瓜和一磅西红柿，这使得......"
+      "chinese": "– 300 克椰枣、五根黄瓜，还有一磅西红柿，一共是……",
+      "liaisons": [
+        {
+          "phrase": "und ein",
+          "spoken": "un-tain [ʊnt‿aɪ̯n]",
+          "type": "linking",
+          "note": "und 尾音与 ein 跨词连读成 un-tain，省去词首喉塞音。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -195,7 +279,7 @@
       "startTime": 69.4,
       "endTime": 71.6,
       "german": "20 Euro. Vielen Dank.",
-      "chinese": "20欧元。谢谢。"
+      "chinese": "收您 20 欧元，谢谢。"
     },
     {
       "id": "c25",
@@ -203,7 +287,7 @@
       "startTime": 74.2,
       "endTime": 75.68,
       "german": "Und 7,60 Euro zurück.",
-      "chinese": "并返还 7.60 欧元。"
+      "chinese": "找您 7.60 欧元。"
     },
     {
       "id": "c26",
@@ -211,7 +295,7 @@
       "startTime": 75.72,
       "endTime": 76.88,
       "german": "– Danke schön.",
-      "chinese": "- 非常感谢。"
+      "chinese": "– 非常感谢。"
     },
     {
       "id": "c27",
@@ -219,7 +303,15 @@
       "startTime": 76.92,
       "endTime": 79.52,
       "german": "– Hier, die beiden Orangen schenke ich Ihnen.",
-      "chinese": "– 给，我给你两个橙子。"
+      "chinese": "– 来，这两个橙子送给您。",
+      "liaisons": [
+        {
+          "phrase": "schenke ich Ihnen",
+          "spoken": "schen-kich-Ih-n̩ [ˈʃɛŋk‿ɪç‿ˈiːnən]",
+          "type": "linking",
+          "note": "schenke 尾音 -e 弱化后与 ich、Ihnen 连续跨词连音，一气呵成。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +319,7 @@
       "startTime": 79.64,
       "endTime": 80.36,
       "german": "– Danke!",
-      "chinese": "- 谢谢！"
+      "chinese": "– 谢谢！"
     },
     {
       "id": "c29",
@@ -235,7 +327,7 @@
       "startTime": 80.4,
       "endTime": 81.28,
       "german": "– Danke! – Gern.",
-      "chinese": "- 谢谢！ - 很高兴。"
+      "chinese": "– 谢谢！ – 不客气。"
     },
     {
       "id": "c30",
@@ -243,7 +335,7 @@
       "startTime": 81.32,
       "endTime": 81.88,
       "german": "– Tschüss.",
-      "chinese": "- 再见。"
+      "chinese": "– 再见。"
     },
     {
       "id": "c31",
@@ -251,7 +343,7 @@
       "startTime": 81.92,
       "endTime": 83.04,
       "german": "– Tschüss.",
-      "chinese": "- 再见。"
+      "chinese": "– 再见。"
     }
   ]
 }

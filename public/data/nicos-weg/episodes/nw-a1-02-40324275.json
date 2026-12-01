@@ -11,7 +11,7 @@
       "startTime": 37.76,
       "endTime": 39.04,
       "german": "– Hallo!",
-      "chinese": "- 你好！"
+      "chinese": "– 你好！"
     },
     {
       "id": "c2",
@@ -27,7 +27,15 @@
       "startTime": 47.44,
       "endTime": 49.08,
       "german": "– Ja, ich bin gut angekommen.",
-      "chinese": "– 是的，我安全到达了。"
+      "chinese": "– 嗯，我顺利到了。",
+      "liaisons": [
+        {
+          "phrase": "gut angekommen",
+          "spoken": "gu-tangekommen [ɡuːt‿ˈanɡəˌkɔmən]",
+          "type": "linking",
+          "note": "gut 尾音 t 在自然语速中弱化喉塞音，直接连向 angekommen 的重读元音。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +43,21 @@
       "startTime": 49.12,
       "endTime": 52.76,
       "german": "Du kannst mir die Unterlagen für das Meeting im Hotel hinterlegen.",
-      "chinese": "您可以把酒店会议的文件留给我。"
+      "chinese": "你可以把会议文件帮我留在酒店。",
+      "liaisons": [
+        {
+          "phrase": "kannst mir",
+          "spoken": "kanns mir [kans miːɐ̯]",
+          "type": "elision",
+          "note": "kannst 在辅音 m 前常脱落尾音 t，读作 kanns，顺滑过渡到 mir。"
+        },
+        {
+          "phrase": "im Hotel",
+          "spoken": "im Hotel [ɪm hoˈtɛl]",
+          "type": "contraction",
+          "note": "in dem 缩合为介冠词 im，日常听感紧凑，与后面的 Hotel 连贯带出。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +65,15 @@
       "startTime": 58.96,
       "endTime": 60.92,
       "german": "– Cool! Noch mal!",
-      "chinese": "- 凉爽的！再次！"
+      "chinese": "– 酷！再来一次！",
+      "liaisons": [
+        {
+          "phrase": "Noch mal",
+          "spoken": "noch-mal [nɔx maːl]",
+          "type": "assimilation",
+          "note": "noch 与 mal 在口语中连成一体，mal 常轻读，语调上扬表催促。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +81,21 @@
       "startTime": 67.44,
       "endTime": 69.72,
       "german": "– Ins Zentrum bitte. Zum Königshof.",
-      "chinese": "– 请到中心。至朝廷。"
+      "chinese": "– 请去市中心，到 Königshof。",
+      "liaisons": [
+        {
+          "phrase": "Ins Zentrum",
+          "spoken": "ins Zentrum [ɪns ˈt͡sɛntʁʊm]",
+          "type": "contraction",
+          "note": "in das 缩合为 ins，作为单一短音节轻快起音，重音落在 Zentrum。"
+        },
+        {
+          "phrase": "Zum Königshof",
+          "spoken": "zum Königshof [t͡sʊm ˈkøːnɪçsˌhoːf]",
+          "type": "contraction",
+          "note": "zu dem 缩合为 zum，读时双唇迅速闭合过渡到 Königshof。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +103,21 @@
       "startTime": 69.8,
       "endTime": 72.4,
       "german": "– Ins Zentrum. Zum Königshof.",
-      "chinese": "– 到中心。至朝廷。"
+      "chinese": "– 去市中心，到 Königshof。",
+      "liaisons": [
+        {
+          "phrase": "Ins Zentrum",
+          "spoken": "ins Zentrum [ɪns ˈt͡sɛntʁʊm]",
+          "type": "contraction",
+          "note": "in das 缩合为 ins，口语中轻读带过，把重音留给地名 Zentrum。"
+        },
+        {
+          "phrase": "Zum Königshof",
+          "spoken": "zum Königshof [t͡sʊm ˈkøːnɪçsˌhoːf]",
+          "type": "contraction",
+          "note": "zu dem 缩略为 zum，确认地址时重音仍在 Königshof 首音节。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +125,21 @@
       "startTime": 72.72,
       "endTime": 75.36,
       "german": "Ins Restaurant Königshof oder zum Hotel Königshof?",
-      "chinese": "前往 Königshof 餐厅或 Königshof 酒店？"
+      "chinese": "是去 Königshof 餐厅，还是去 Königshof 酒店？",
+      "liaisons": [
+        {
+          "phrase": "Ins Restaurant",
+          "spoken": "ins Restaurant [ɪns ʁɛstoˈʁɑ̃ː]",
+          "type": "contraction",
+          "note": "in das 缩合为 ins，词尾 s 顺滑带出外来词 Restaurant 的小舌音。"
+        },
+        {
+          "phrase": "zum Hotel",
+          "spoken": "zum Hotel [t͡sʊm hoˈtɛl]",
+          "type": "contraction",
+          "note": "zu dem 缩略为 zum，快语速中与 Hotel 紧密相连，注意重音在后。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +147,7 @@
       "startTime": 75.44,
       "endTime": 76.56,
       "german": "– Hotel Königshof.",
-      "chinese": "– 国王霍夫酒店。"
+      "chinese": "– Königshof 酒店。"
     },
     {
       "id": "c10",
@@ -91,7 +163,7 @@
       "startTime": 84.2,
       "endTime": 86.28,
       "german": "– Hey, stopp!",
-      "chinese": "– 嘿，停下来！"
+      "chinese": "– 嘿，停车！"
     }
   ]
 }

@@ -11,7 +11,21 @@
       "startTime": 24.12,
       "endTime": 29.28,
       "german": "– Okay. Wir müssen besser und schneller spielen.",
-      "chinese": "- 好的。我们必须打得更好更快。"
+      "chinese": "– 好了，我们得踢得更好、更快才行。",
+      "liaisons": [
+        {
+          "phrase": "müssen",
+          "spoken": "müs-sn̩ [ˈmʏsn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读为成音节鼻音 [n̩]，快速带过，重音落在后面的 besser 上。"
+        },
+        {
+          "phrase": "und schneller",
+          "spoken": "un-schnel-lɐ [ʊnˈʃnɛlɐ]",
+          "type": "elision",
+          "note": "und 词尾辅音在 sch 前常弱读脱落，只留轻短的 un 连向 schneller。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,15 @@
       "startTime": 29.88,
       "endTime": 32.08,
       "german": "Besonders die Technik ist bei uns allen schlechter geworden.",
-      "chinese": "对于我们所有人来说，技术尤其变得更糟。"
+      "chinese": "尤其是我们大家的技术都退步了。",
+      "liaisons": [
+        {
+          "phrase": "bei uns allen",
+          "spoken": "bei‿un-s‿al-ln̩ [baɪ̯‿ʊns‿ˈaln̩]",
+          "type": "linking",
+          "note": "uns 词尾 s 直接连读后面的元音开头词 allen，弱化中间的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,7 @@
       "startTime": 32.32,
       "endTime": 33.16,
       "german": "Außerdem …",
-      "chinese": "除此之外……"
+      "chinese": "而且……"
     },
     {
       "id": "c4",
@@ -35,7 +57,15 @@
       "startTime": 33.24,
       "endTime": 35.72,
       "german": "– … höher springen und mehr Tore schießen!",
-      "chinese": "– ……跳得更高，进球更多！"
+      "chinese": "– ……还要跳得更高，进更多的球！",
+      "liaisons": [
+        {
+          "phrase": "springen und",
+          "spoken": "sprin-gŋ̩‿und [ˈʃpʁɪŋən‿ʊnt]",
+          "type": "assimilation",
+          "note": "springen 词尾弱化为鼻音后，顺滑衔接后面的 und，语流不断开。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +73,15 @@
       "startTime": 36.52,
       "endTime": 38.32,
       "german": "– Du lachst. Wir machen gleich weiter mit Sprints.",
-      "chinese": "– 你笑了。我们稍后将继续进行冲刺。"
+      "chinese": "– 你还笑呢。我们马上继续练冲刺。",
+      "liaisons": [
+        {
+          "phrase": "machen",
+          "spoken": "ma-chn̩ [ˈmaxn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 [n̩]，省去中间的 e 音，节奏干净利落。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +89,21 @@
       "startTime": 38.36,
       "endTime": 40.72,
       "german": "– Ja, Max, wir wissen Bescheid. Du bist der Schnellste.",
-      "chinese": "– 是的，麦克斯，我们知道。你是最快的。"
+      "chinese": "– 知道啦，麦克斯，我们清楚。你是最快的。",
+      "liaisons": [
+        {
+          "phrase": "wissen",
+          "spoken": "wis-sn̩ [ˈvɪsn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读压缩为成音节鼻音 [n̩]，不要刻意把 e 音发饱满。"
+        },
+        {
+          "phrase": "bist der",
+          "spoken": "bis-dɐ / bist dɐ [bɪst dɐ]",
+          "type": "elision",
+          "note": "定冠词 der 在非重读位置常弱化为 dɐ，与前面 bist 紧连成一块。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +111,21 @@
       "startTime": 40.84,
       "endTime": 45.64,
       "german": "– Okay, Max ist vielleicht am schnellsten, aber ich kann am weitesten schießen.",
-      "chinese": "– 好吧，麦克斯可能是最快的，但我可以射得最远。"
+      "chinese": "– 行吧，麦克斯也许是最快的，但我射门能射得最远。",
+      "liaisons": [
+        {
+          "phrase": "aber ich",
+          "spoken": "a-bɐ‿ich [ˈaːbɐ‿ɪç]",
+          "type": "linking",
+          "note": "aber 词尾 -er 弱化为 [ɐ]，直接连读后面的 ich，不留停顿。"
+        },
+        {
+          "phrase": "kann am",
+          "spoken": "kan-n‿am [kan‿am]",
+          "type": "linking",
+          "note": "kann 尾音 n 与 am 词首元音连读，听起来像一个连贯的 kannam。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +133,7 @@
       "startTime": 45.76,
       "endTime": 46.64,
       "german": "– Ah!",
-      "chinese": "- 呃！"
+      "chinese": "– 啊！"
     },
     {
       "id": "c9",
@@ -75,7 +141,7 @@
       "startTime": 46.76,
       "endTime": 47.56,
       "german": "– Und Tarek …",
-      "chinese": "——还有塔里克……"
+      "chinese": "– 至于塔里克……"
     },
     {
       "id": "c10",
@@ -83,7 +149,15 @@
       "startTime": 47.6,
       "endTime": 52.92,
       "german": "… spielt am schlechtesten. Ja, ja, ich muss mich trotzdem erst mal ausruhen.",
-      "chinese": "……发挥最差。是是是，我还是先休息吧。"
+      "chinese": "……踢得最差。行了行了，我还是得先歇会儿。",
+      "liaisons": [
+        {
+          "phrase": "erst mal",
+          "spoken": "ers-mal [ˈeːɐ̯st maːl]",
+          "type": "elision",
+          "note": "erst 词尾 t 在辅音 m 前经常省音，读作 ers-mal，是日常极高频的连读。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +165,7 @@
       "startTime": 53.0,
       "endTime": 54.16,
       "german": "– Ausruhen?",
-      "chinese": "- 放松？"
+      "chinese": "– 休息？"
     },
     {
       "id": "c12",
@@ -99,7 +173,7 @@
       "startTime": 54.16,
       "endTime": 54.4,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 对啊。"
     },
     {
       "id": "c13",
@@ -107,7 +181,15 @@
       "startTime": 54.52,
       "endTime": 56.4,
       "german": "– Gute Sportler machen dreimal pro Woche Training.",
-      "chinese": "– 优秀的运动员每周训练三次。"
+      "chinese": "– 优秀的运动员每周训练三次。",
+      "liaisons": [
+        {
+          "phrase": "machen",
+          "spoken": "ma-chn̩ [ˈmaxn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 [n̩]，紧接在 ch 音后自然发出。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -123,7 +205,21 @@
       "startTime": 60.68,
       "endTime": 66.0,
       "german": "– Das Wichtigste ist die Ernährung. Iss viel Obst, trink keinen Alkohol und rauch nicht!",
-      "chinese": "– 最重要的是营养。多吃水果，不喝酒，不抽烟！"
+      "chinese": "– 最重要的是饮食。多吃水果，别喝酒，也别抽烟！",
+      "liaisons": [
+        {
+          "phrase": "keinen",
+          "spoken": "kei-nn̩ [ˈkaɪ̯nən]",
+          "type": "assimilation",
+          "note": "词尾 -en 在鼻音 n 后同化缩合，读作略微延长的鼻音，不拆开念。"
+        },
+        {
+          "phrase": "rauch nicht",
+          "spoken": "rauch nich [ʁaʊ̯x nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 词尾 -t 常弱读脱落，轻收作 nich，语气干脆。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +227,7 @@
       "startTime": 66.6,
       "endTime": 68.0,
       "german": "– Und trink viel Wasser!",
-      "chinese": "– 并喝大量的水！"
+      "chinese": "– 还要多喝水！"
     },
     {
       "id": "c17",
@@ -139,7 +235,21 @@
       "startTime": 68.52,
       "endTime": 72.0,
       "german": "– Gut, ihr Fitnessprofis. Dann zeigt mal, was ihr draufhabt!",
-      "chinese": "– 好吧，你们这些健身专家。然后展示你的实力！"
+      "chinese": "– 行了，你们这些健身达人。那就露两手看看吧！",
+      "liaisons": [
+        {
+          "phrase": "zeigt mal",
+          "spoken": "zeig-mal [t͡saɪ̯k(t) maːl]",
+          "type": "elision",
+          "note": "zeigt 词尾的 t 夹在 g 和 m 之间，快语速时常弱化省略，直连 mal。"
+        },
+        {
+          "phrase": "was ihr",
+          "spoken": "wa-s‿ihr [vas‿iːɐ̯]",
+          "type": "linking",
+          "note": "was 词尾 s 与 ihr 词首元音连读，弱化喉塞音，听感接近 wa-sihr。"
+        }
+      ]
     }
   ]
 }

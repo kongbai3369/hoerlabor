@@ -19,7 +19,7 @@
       "startTime": 11.52,
       "endTime": 12.68,
       "german": "– Hmm?",
-      "chinese": "- 唔？"
+      "chinese": "– 嗯？"
     },
     {
       "id": "c3",
@@ -27,7 +27,15 @@
       "startTime": 13.6,
       "endTime": 15.28,
       "german": "– Wir haben ein Problem.",
-      "chinese": "– 我们有一个问题。"
+      "chinese": "– 我们遇到一个问题。",
+      "liaisons": [
+        {
+          "phrase": "haben ein",
+          "spoken": "ha-bm̩‿ein [ˈhaːbm̩‿aɪ̯n]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化同化为鼻音，与后面的 ein 顺滑连读，不要刻意停顿。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +43,7 @@
       "startTime": 16.4,
       "endTime": 17.6,
       "german": "– Ein Problem?",
-      "chinese": "– 有问题吗？"
+      "chinese": "– 什么问题？"
     },
     {
       "id": "c5",
@@ -43,7 +51,7 @@
       "startTime": 17.68,
       "endTime": 19.64,
       "german": "– Ja, ein Problem.",
-      "chinese": "– 是的，一个问题。"
+      "chinese": "– 对，是有个问题。"
     },
     {
       "id": "c6",
@@ -51,7 +59,15 @@
       "startTime": 20.56,
       "endTime": 22.8,
       "german": "Du kannst nur noch zwei Tage in der WG bleiben.",
-      "chinese": "你只能在合租公寓多住两天。"
+      "chinese": "你只能在合租公寓再住两天了。",
+      "liaisons": [
+        {
+          "phrase": "kannst nur",
+          "spoken": "kanns nur [kans nuːɐ̯]",
+          "type": "elision",
+          "note": "kannst 词尾的 t 在辅音 n 前常被吞音弱化，连起来读作 kanns nur。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +75,21 @@
       "startTime": 22.84,
       "endTime": 25.32,
       "german": "Dann musst du umziehen. Verstehst du?",
-      "chinese": "然后你必须移动。你明白吗？"
+      "chinese": "之后你就得搬走了。你明白吗？",
+      "liaisons": [
+        {
+          "phrase": "musst du",
+          "spoken": "muss-tu [ˈmʊstu]",
+          "type": "contraction",
+          "note": "musst 词尾的 t 与 du 的 d 合并同化，口语常连读缩略为 muss-tu。"
+        },
+        {
+          "phrase": "Verstehst du",
+          "spoken": "ver-stehs-te [fɛɐ̯ˈʃteːstə]",
+          "type": "contraction",
+          "note": "动词第二人称词尾 -st 与弱读代词 du 缩合，听起来接近 ver-stehs-te。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +97,7 @@
       "startTime": 25.8,
       "endTime": 28.04,
       "german": "– Okay. Kein Problem.",
-      "chinese": "- 好的。没问题。"
+      "chinese": "– 好的，没问题。"
     },
     {
       "id": "c9",
@@ -75,7 +105,15 @@
       "startTime": 28.84,
       "endTime": 31.12,
       "german": "– Unsere Heizung ist kaputt.",
-      "chinese": "– 我们的暖气坏了。"
+      "chinese": "– 我们家的暖气坏了。",
+      "liaisons": [
+        {
+          "phrase": "ist kaputt",
+          "spoken": "is ka-putt [ɪs kaˈpʊt]",
+          "type": "elision",
+          "note": "ist 词尾的 t 在辅音 k 前常弱化脱落，口语快速连读为 is kaputt。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +121,21 @@
       "startTime": 31.76,
       "endTime": 35.76,
       "german": "Sebastian, Nina, Nawin und ich fahren dann in Urlaub.",
-      "chinese": "然后我和塞巴斯蒂安、尼娜、纳温将去度假。"
+      "chinese": "塞巴斯蒂安、尼娜、纳温还有我到时候都要去度假。",
+      "liaisons": [
+        {
+          "phrase": "und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 词尾辅音与元音开头的 ich 连读，喉塞音弱化，听感近似 un-dich。"
+        },
+        {
+          "phrase": "in Urlaub",
+          "spoken": "i-nUrlaub [ɪn‿ˈʊɐ̯laʊ̯p]",
+          "type": "linking",
+          "note": "介词 in 词尾 n 直接连向 Urlaub 的元音开头，注意不要重读断开。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +143,15 @@
       "startTime": 36.92,
       "endTime": 38.48,
       "german": "– Du bist nicht da?",
-      "chinese": "- 你不在吗？"
+      "chinese": "– 你也不在家吗？",
+      "liaisons": [
+        {
+          "phrase": "bist nicht",
+          "spoken": "bis nich [bɪs nɪç]",
+          "type": "elision",
+          "note": "bist 与 nicht 词尾的 t 在快速口语中常同时弱读吞音，读作 bis nich。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +159,15 @@
       "startTime": 41.72,
       "endTime": 42.96,
       "german": "Ich suche mir ein Hotel.",
-      "chinese": "我正在找一家酒店。"
+      "chinese": "那我去找家酒店吧。",
+      "liaisons": [
+        {
+          "phrase": "mir ein",
+          "spoken": "mie-rein [miːɐ̯‿aɪ̯n]",
+          "type": "linking",
+          "note": "mir 尾音弱化为央元音，直接滑向 ein 形成连读，跟读时一气呵成。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +175,15 @@
       "startTime": 43.0,
       "endTime": 44.72,
       "german": "– Nein. Das ist sehr teuer.",
-      "chinese": "- 不，这很贵。"
+      "chinese": "– 不用了，酒店太贵了。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sis [das‿ɪs]",
+          "type": "linking",
+          "note": "das 词尾 s 与 ist 跨词连读，且 ist 末尾 t 常弱化，连起来近似 da-sis。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +191,15 @@
       "startTime": 44.76,
       "endTime": 46.56,
       "german": "Eine Jugendherberge ist besser.",
-      "chinese": "青年旅舍比较好。"
+      "chinese": "住青年旅舍更划算。",
+      "liaisons": [
+        {
+          "phrase": "ist besser",
+          "spoken": "is bes-ser [ɪs ˈbɛsɐ]",
+          "type": "elision",
+          "note": "ist 词尾 t 在辅音 b 前常被吞掉，口语中轻快连读为 is besser。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -131,7 +215,15 @@
       "startTime": 48.64,
       "endTime": 52.24,
       "german": "– Ja. Eine Jugendherberge oder ein Hostel.",
-      "chinese": "- 是的。青年旅社或宿舍。"
+      "chinese": "– 对，青年旅舍或者平价青旅。",
+      "liaisons": [
+        {
+          "phrase": "oder ein",
+          "spoken": "o-de-rain [ˈoːdɐ‿aɪ̯n]",
+          "type": "linking",
+          "note": "oder 词尾弱化后直接连向 ein，弱化喉塞音使语流更自然顺畅。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +231,21 @@
       "startTime": 52.28,
       "endTime": 55.48,
       "german": "Jugendherbergen und Hostels sind nicht so teuer wie ein Hotel.",
-      "chinese": "青年旅社、招待所不像酒店那么贵。"
+      "chinese": "青年旅舍和青旅都不像酒店那么贵。",
+      "liaisons": [
+        {
+          "phrase": "nicht so",
+          "spoken": "nich so [nɪç zoː]",
+          "type": "elision",
+          "note": "nicht 在日常口语中常脱落词尾 t，直接滑向后面的 so，读作 nich so。"
+        },
+        {
+          "phrase": "wie ein",
+          "spoken": "wie-ein [viː‿aɪ̯n]",
+          "type": "linking",
+          "note": "wie 与 ein 两个元音词之间喉塞音弱化，自然过渡连读不卡顿。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +253,7 @@
       "startTime": 55.52,
       "endTime": 57.84,
       "german": "Viele junge Leute übernachten dort.",
-      "chinese": "许多年轻人在那里过夜。"
+      "chinese": "很多年轻人都会去那里过夜。"
     },
     {
       "id": "c19",
@@ -155,7 +261,21 @@
       "startTime": 61.84,
       "endTime": 63.84,
       "german": "Und ich frag meine Freunde und Bekannten.",
-      "chinese": "我问我的朋友和熟人。"
+      "chinese": "我再去问问我的朋友和熟人们。",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 词尾辅音连向 ich 的元音开头，口语中常连读成 un-dich。"
+        },
+        {
+          "phrase": "ich frag",
+          "spoken": "ich frag [ɪç fʁaːk]",
+          "type": "elision",
+          "note": "动词第一人称词尾 -e 在口语中省音脱落，不说 frage 而直接说 frag。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +283,15 @@
       "startTime": 63.88,
       "endTime": 66.04,
       "german": "Vielleicht haben sie ein Zimmer frei.",
-      "chinese": "也许他们还有空房间。"
+      "chinese": "说不定他们正好有空房间。",
+      "liaisons": [
+        {
+          "phrase": "haben sie",
+          "spoken": "ha-bm̩ sie [ˈhaːbm̩ ziː]",
+          "type": "assimilation",
+          "note": "haben 词尾 -en 同化为鼻音连向 sie，快速口语常听起来像 ham sie。"
+        }
+      ]
     },
     {
       "id": "c21",

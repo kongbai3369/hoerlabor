@@ -11,7 +11,7 @@
       "startTime": 10.8,
       "endTime": 11.88,
       "german": "– Hallo!",
-      "chinese": "- 你好！"
+      "chinese": "– 嗨！"
     },
     {
       "id": "c2",
@@ -19,7 +19,7 @@
       "startTime": 11.92,
       "endTime": 13.64,
       "german": "– Hallo!",
-      "chinese": "- 你好！"
+      "chinese": "– 嗨！"
     },
     {
       "id": "c3",
@@ -27,7 +27,7 @@
       "startTime": 13.88,
       "endTime": 14.88,
       "german": "– Hallo!",
-      "chinese": "- 你好！"
+      "chinese": "– 嗨！"
     },
     {
       "id": "c4",
@@ -35,7 +35,15 @@
       "startTime": 16.32,
       "endTime": 18.36,
       "german": "– Was ist das denn?",
-      "chinese": "- 那是什么？"
+      "chinese": "– 这是什么呀？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "Wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "Was 词尾 -s 与 ist 首元音连读，口语快速带过。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +51,7 @@
       "startTime": 18.44,
       "endTime": 19.6,
       "german": "– Abendessen.",
-      "chinese": "- 晚餐。"
+      "chinese": "– 晚饭呀。"
     },
     {
       "id": "c6",
@@ -51,7 +59,15 @@
       "startTime": 19.64,
       "endTime": 21.16,
       "german": "– Das sehe ich.",
-      "chinese": "– 我明白了。"
+      "chinese": "– 我看出来了。",
+      "liaisons": [
+        {
+          "phrase": "sehe ich",
+          "spoken": "seh ich [ˈzeː‿ɪç]",
+          "type": "elision",
+          "note": "口语中 sehe 词尾 -e 常省音并与 ich 连读，听感接近 seh ich。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +75,7 @@
       "startTime": 21.96,
       "endTime": 24.0,
       "german": "– Wie war dein Tag, Tante Lisa?",
-      "chinese": "– 丽莎阿姨，今天过得怎么样？"
+      "chinese": "– 丽莎阿姨，你今天过得怎么样？"
     },
     {
       "id": "c8",
@@ -67,7 +83,7 @@
       "startTime": 24.64,
       "endTime": 26.96,
       "german": "– Gut, und wie war euer Tag?",
-      "chinese": "– 很好，今天过得怎么样？"
+      "chinese": "– 挺好的，你们今天过得怎么样？"
     },
     {
       "id": "c9",
@@ -75,7 +91,7 @@
       "startTime": 28.88,
       "endTime": 29.76,
       "german": "– Super.",
-      "chinese": "- 伟大的。"
+      "chinese": "– 超棒的。"
     },
     {
       "id": "c10",
@@ -83,7 +99,7 @@
       "startTime": 30.92,
       "endTime": 33.08,
       "german": "– Ich koche total gerne Gemüse.",
-      "chinese": "– 我真的很喜欢烹饪蔬菜。"
+      "chinese": "– 我超喜欢煮蔬菜的。"
     },
     {
       "id": "c11",
@@ -91,7 +107,7 @@
       "startTime": 33.12,
       "endTime": 35.52,
       "german": "– Ja, ich auch.",
-      "chinese": "- 是的，我也是。"
+      "chinese": "– 是啊，我也是。"
     },
     {
       "id": "c12",
@@ -99,7 +115,15 @@
       "startTime": 42.88,
       "endTime": 45.12,
       "german": "Du spielst sehr gut Flöte.",
-      "chinese": "你长笛吹得很好。"
+      "chinese": "你长笛吹得真好。",
+      "liaisons": [
+        {
+          "phrase": "spielst sehr",
+          "spoken": "spiels sehr [ʃpiːls zeːɐ̯]",
+          "type": "elision",
+          "note": "spielst 词尾 -t 在擦音 s 前弱读脱落，使辅音过渡更顺滑。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +131,7 @@
       "startTime": 45.64,
       "endTime": 47.0,
       "german": "– Meine Ferienwoche:",
-      "chinese": "– 我的假期周："
+      "chinese": "– 我的假期一周安排："
     },
     {
       "id": "c14",
@@ -115,7 +139,15 @@
       "startTime": 47.04,
       "endTime": 49.96,
       "german": "Am Montag spiele ich mit Tante Lisa draußen Fußball.",
-      "chinese": "星期一我和丽莎阿姨在外面踢足球。"
+      "chinese": "星期一我和丽莎阿姨在外面踢足球。",
+      "liaisons": [
+        {
+          "phrase": "spiele ich",
+          "spoken": "spiel ich [ˈʃpiːl‿ɪç]",
+          "type": "elision",
+          "note": "spiele 词尾 -e 在 ich 前省音弱读，直接连读为 spie-lich。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +155,15 @@
       "startTime": 50.0,
       "endTime": 52.36,
       "german": "Am Dienstag gehe ich zum Musikkurs.",
-      "chinese": "星期二我去上音乐课。"
+      "chinese": "星期二我去上音乐课。",
+      "liaisons": [
+        {
+          "phrase": "gehe ich",
+          "spoken": "geh ich [ˈɡeː‿ɪç]",
+          "type": "elision",
+          "note": "gehe 词尾 -e 在日常口语中常脱落，并与后面的 ich 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +171,7 @@
       "startTime": 52.4,
       "endTime": 53.92,
       "german": "– Du gehst zum Musikkurs?",
-      "chinese": "– 你要去上音乐课吗？"
+      "chinese": "– 你要去上音乐课？"
     },
     {
       "id": "c17",
@@ -139,7 +179,7 @@
       "startTime": 53.96,
       "endTime": 55.32,
       "german": "– Ja, manchmal …",
-      "chinese": "– 是的，有时……"
+      "chinese": "– 对呀，有时候去……"
     },
     {
       "id": "c18",
@@ -147,7 +187,15 @@
       "startTime": 56.24,
       "endTime": 58.4,
       "german": "Am Mittwoch wasche ich mit Opa das Auto.",
-      "chinese": "星期三我和爷爷一起洗车。"
+      "chinese": "星期三我和爷爷一起洗车。",
+      "liaisons": [
+        {
+          "phrase": "wasche ich",
+          "spoken": "wasch ich [ˈvaʃ‿ɪç]",
+          "type": "elision",
+          "note": "wasche 词尾 -e 在 ich 前脱落，直接连读成 wa-schich。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +203,15 @@
       "startTime": 58.44,
       "endTime": 60.4,
       "german": "Am Donnerstag räume ich mein Zimmer auf.",
-      "chinese": "星期四我打扫房间。"
+      "chinese": "星期四我收拾自己的房间。",
+      "liaisons": [
+        {
+          "phrase": "räume ich",
+          "spoken": "räum ich [ˈʁɔʏ̯m‿ɪç]",
+          "type": "elision",
+          "note": "räume 词尾 -e 在 ich 前弱读省音，连读为 räu-mich。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +219,21 @@
       "startTime": 60.44,
       "endTime": 62.52,
       "german": "– Das glaube ich nicht!",
-      "chinese": "- 我不相信！"
+      "chinese": "– 我才不信呢！",
+      "liaisons": [
+        {
+          "phrase": "glaube ich",
+          "spoken": "glaub ich [ˈɡlaʊ̯p‿ɪç]",
+          "type": "elision",
+          "note": "口语中 glaube 词尾 -e 常脱落，并与 ich 连读为 glau-bich。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末否定词 nicht 词尾 -t 在日常口语中常弱读脱落成 nich。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +241,15 @@
       "startTime": 62.64,
       "endTime": 64.16,
       "german": "– Am Freitag sehe ich fern.",
-      "chinese": "– 我周五看电视。"
+      "chinese": "– 星期五我看电视。",
+      "liaisons": [
+        {
+          "phrase": "sehe ich",
+          "spoken": "seh ich [ˈzeː‿ɪç]",
+          "type": "elision",
+          "note": "sehe 词尾 -e 在 ich 前弱化脱落，与 ich 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +257,15 @@
       "startTime": 64.2,
       "endTime": 66.72,
       "german": "Am Samstag stehe ich spät auf.",
-      "chinese": "星期六我起得很晚。"
+      "chinese": "星期六我睡懒觉晚起。",
+      "liaisons": [
+        {
+          "phrase": "stehe ich",
+          "spoken": "steh ich [ˈʃteː‿ɪç]",
+          "type": "elision",
+          "note": "stehe 词尾 -e 在 ich 前省音脱落，口语中常读作 steh ich。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +273,7 @@
       "startTime": 66.76,
       "endTime": 67.96,
       "german": "Am Sonntag …",
-      "chinese": "在星期天 …"
+      "chinese": "星期天嘛……"
     },
     {
       "id": "c24",
@@ -195,7 +281,15 @@
       "startTime": 68.0,
       "endTime": 70.52,
       "german": "– Am Sonntag koche ich mit Nico Paella.",
-      "chinese": "– 周日我和尼科一起做海鲜饭。"
+      "chinese": "– 星期天我和尼科一起做西班牙海鲜饭。",
+      "liaisons": [
+        {
+          "phrase": "koche ich",
+          "spoken": "koch ich [ˈkɔx‿ɪç]",
+          "type": "elision",
+          "note": "koche 词尾 -e 在 ich 前省音弱读，连读听感为 ko-chich。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +297,7 @@
       "startTime": 70.56,
       "endTime": 71.8,
       "german": "– Au ja!",
-      "chinese": "- 哦是的！"
+      "chinese": "– 哇，太好啦！"
     },
     {
       "id": "c26",
@@ -211,7 +305,15 @@
       "startTime": 72.16,
       "endTime": 73.2,
       "german": "– Bist du fertig?",
-      "chinese": "- 你准备好了吗？"
+      "chinese": "– 你弄好了吗？",
+      "liaisons": [
+        {
+          "phrase": "Bist du",
+          "spoken": "Bis-tu / Bis-te [ˈbɪstʊ / ˈbɪstə]",
+          "type": "contraction",
+          "note": "bist du 在日常口语中高频缩合连读，常弱化为 bis-te。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +321,7 @@
       "startTime": 73.24,
       "endTime": 74.08,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 好了。"
     },
     {
       "id": "c28",
@@ -227,7 +329,7 @@
       "startTime": 74.12,
       "endTime": 75.44,
       "german": "– Cool!",
-      "chinese": "- 凉爽的！"
+      "chinese": "– 太酷了！"
     },
     {
       "id": "c29",
@@ -235,7 +337,27 @@
       "startTime": 76.88,
       "endTime": 80.36,
       "german": "– Ich lese gleich noch ein Buch für die Schule und dann gehe ich ins Bett.",
-      "chinese": "– 我会为学校读另一本书，然后上床睡觉。"
+      "chinese": "– 我待会儿再看会儿学校的书，然后就去睡觉。",
+      "liaisons": [
+        {
+          "phrase": "noch ein",
+          "spoken": "no-chein [nɔx‿aɪ̯n]",
+          "type": "linking",
+          "note": "noch 词尾小舌擦音 -ch 与 ein 首元音顺滑连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "und dann",
+          "spoken": "un dann [ʊn dan]",
+          "type": "assimilation",
+          "note": "und 词尾 -d 在后词词首 d- 前弱化同化，合并为一个 d 音。"
+        },
+        {
+          "phrase": "gehe ich",
+          "spoken": "geh ich [ˈɡeː‿ɪç]",
+          "type": "elision",
+          "note": "gehe 词尾 -e 脱落并与 ich 连读，避免重读间断。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +365,7 @@
       "startTime": 80.84,
       "endTime": 81.88,
       "german": "– Ah.",
-      "chinese": "- 呃。"
+      "chinese": "– 哦，这样啊。"
     }
   ]
 }

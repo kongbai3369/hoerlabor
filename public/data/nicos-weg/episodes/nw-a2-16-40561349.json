@@ -11,7 +11,7 @@
       "startTime": 8.96,
       "endTime": 13.52,
       "german": "– Und … bitte schön!",
-      "chinese": "– 而且......给你！"
+      "chinese": "– 来……请慢用！"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 13.64,
       "endTime": 15.96,
       "german": "– Auf Nicos neue Wohnung! – Zum Wohl!",
-      "chinese": "– 去尼科的新公寓！ - 为了利益！"
+      "chinese": "– 为尼科的新家干杯！ – 干杯！",
+      "liaisons": [
+        {
+          "phrase": "Zum",
+          "spoken": "zum [t͡sʊm]",
+          "type": "contraction",
+          "note": "介词 zu 与冠词 dem 融合缩略为 zum，作为固定短语轻快读出，重音在 Wohl。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,15 @@
       "startTime": 16.0,
       "endTime": 17.36,
       "german": "– Zum Wohl!/Prost!",
-      "chinese": "– 干杯！/干杯！"
+      "chinese": "– 祝大家健康！/ 干杯！",
+      "liaisons": [
+        {
+          "phrase": "Zum",
+          "spoken": "zum [t͡sʊm]",
+          "type": "contraction",
+          "note": "介词 zu 与冠词 dem 缩略融合为 zum，轻读过渡到重读的 Wohl。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +51,15 @@
       "startTime": 18.4,
       "endTime": 20.16,
       "german": "– Herzlichen Glückwunsch, Nico.",
-      "chinese": "– 恭喜你，尼科。"
+      "chinese": "– 衷心祝贺你，尼科。",
+      "liaisons": [
+        {
+          "phrase": "Herzlichen",
+          "spoken": "Herz-li-çn̩ [ˈhɛʁt͡slɪçn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 吞掉弱读 e 变为成音节鼻音 [n̩]，顺滑引出后面的 Glückwunsch。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +67,15 @@
       "startTime": 20.24,
       "endTime": 21.88,
       "german": "– Vielen Dank, Inge.",
-      "chinese": "– 非常感谢你，英格。"
+      "chinese": "– 非常感谢，英格。",
+      "liaisons": [
+        {
+          "phrase": "Vielen Dank",
+          "spoken": "vie-ln̩ Dank [ˈfiːlən daŋk]",
+          "type": "assimilation",
+          "note": "vielen 词尾 -en 弱化为成音节鼻音 [n̩]，并与后面的 Dank 紧密连缀，是地道致谢语感。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +83,15 @@
       "startTime": 24.4,
       "endTime": 26.24,
       "german": "– Wo wohnst du denn jetzt?",
-      "chinese": "– 你现在住在哪里？"
+      "chinese": "– 你现在住哪儿呀？",
+      "liaisons": [
+        {
+          "phrase": "wohnst du",
+          "spoken": "wohns-tu / wohn-ste [voːnst‿duː]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与主语 du 融合同化为 wohns-tu 或 wohn-ste，是高频人称连读缩略。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +99,15 @@
       "startTime": 26.28,
       "endTime": 29.12,
       "german": "– Ich wohne in der WG von Lisa, Nina und Sebastian.",
-      "chinese": "– 我住在丽莎、尼娜和塞巴斯蒂安的合住公寓里。"
+      "chinese": "– 我住在丽莎、尼娜和塞巴斯蒂安的合租公寓里。",
+      "liaisons": [
+        {
+          "phrase": "wohne in",
+          "spoken": "woh-ne-in [ˈvoːnə‿ɪn]",
+          "type": "linking",
+          "note": "wohne 词尾弱读 -e 与介词 in 之间弱化喉塞音，顺滑过渡不断开。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +115,15 @@
       "startTime": 29.2,
       "endTime": 32.8,
       "german": "– Eine WG. Das ist eine Wohngemeinschaft, oder?",
-      "chinese": "– 合租公寓。这是合租公寓吧？"
+      "chinese": "– 合租公寓，就是大家共同居住的那种房子，对吧？",
+      "liaisons": [
+        {
+          "phrase": "Das ist eine",
+          "spoken": "da-sis-teine [das‿ɪst‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "das 尾音 s 连读 ist，ist 尾音 t 再连读 eine，连续跨词连音读作一气呵成。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +131,27 @@
       "startTime": 33.2,
       "endTime": 36.28,
       "german": "Bei uns war das anders. Wir haben noch bei der Familie gewohnt.",
-      "chinese": "这对我们来说是不同的。我们仍然和家人住在一起。"
+      "chinese": "我们那时候可不一样，我们以前都是跟家人住在一起的。",
+      "liaisons": [
+        {
+          "phrase": "Bei uns",
+          "spoken": "bei-juns [baɪ̯‿ʊns]",
+          "type": "linking",
+          "note": "双元音 ei 顺滑过渡到元音开头的 uns，省去生硬的喉塞音停顿。"
+        },
+        {
+          "phrase": "das anders",
+          "spoken": "da-sanders [das‿ˈandɐs]",
+          "type": "linking",
+          "note": "das 词尾 -s 直接连读后面的 anders，注意重音落在 anders 第一音节。"
+        },
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "haben 词尾 -en 受双唇音 b 影响同化缩读为 ha-bm̩ 或 ham，轻快带过。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +159,7 @@
       "startTime": 36.48,
       "endTime": 37.6,
       "german": "Das war billiger.",
-      "chinese": "那个更便宜。"
+      "chinese": "那样更省钱。"
     },
     {
       "id": "c11",
@@ -91,7 +167,21 @@
       "startTime": 37.64,
       "endTime": 40.6,
       "german": "– Die meisten Leute ziehen heute nach der Schule für die Ausbildung oder das Studium",
-      "chinese": "– 如今大多数人放学后搬家去接受培训或学习"
+      "chinese": "– 如今大多数人中学毕业后，为了做职业培训或上大学，都会搬家",
+      "liaisons": [
+        {
+          "phrase": "meisten",
+          "spoken": "meis-tn̩ [ˈmaɪ̯stn̩]",
+          "type": "assimilation",
+          "note": "meisten 词尾 -en 弱化为成音节鼻音 [n̩]，语速自然紧凑。"
+        },
+        {
+          "phrase": "ziehen",
+          "spoken": "ziehn [t͡siːn]",
+          "type": "elision",
+          "note": "ziehen 中间的弱读 -e- 在快语速口语中常脱落，常听作单音节 ziehn。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +189,15 @@
       "startTime": 40.64,
       "endTime": 41.6,
       "german": "in andere Städte.",
-      "chinese": "到其他城市。"
+      "chinese": "去别的城市生活。",
+      "liaisons": [
+        {
+          "phrase": "in andere",
+          "spoken": "i-nandere [ɪn‿ˈandəʁə]",
+          "type": "linking",
+          "note": "介词 in 词尾 -n 直接连读后面的元音开头词 andere，喉塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +205,15 @@
       "startTime": 41.76,
       "endTime": 43.32,
       "german": "– Oder sogar in andere Länder.",
-      "chinese": "– 甚至到其他国家。"
+      "chinese": "– 甚至还会搬到别的国家去。",
+      "liaisons": [
+        {
+          "phrase": "in andere",
+          "spoken": "i-nandere [ɪn‿ˈandəʁə]",
+          "type": "linking",
+          "note": "介词 in 词尾 -n 顺滑连向 andere，两词间不留喉塞音断点。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +221,15 @@
       "startTime": 43.44,
       "endTime": 46.08,
       "german": "Heutzutage zieht man ja viel öfter um als früher.",
-      "chinese": "如今，人们比以前更频繁地搬家。"
+      "chinese": "现在的人确实比以前搬家频繁多了。",
+      "liaisons": [
+        {
+          "phrase": "öfter um als",
+          "spoken": "öf-te-ru-mals [ˈœftɐ‿ʊm‿als]",
+          "type": "linking",
+          "note": "öfter 词尾央元音与 um、um 词尾 m 与 als 连续连读，三个词顺滑衔接不卡顿。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +237,21 @@
       "startTime": 46.12,
       "endTime": 48.4,
       "german": "– Aber man kann auch alleine wohnen.",
-      "chinese": "– 但你也可以独自生活。"
+      "chinese": "– 不过也可以一个人单住啊。",
+      "liaisons": [
+        {
+          "phrase": "kann auch",
+          "spoken": "kan-nauch [kan‿aʊ̯x]",
+          "type": "linking",
+          "note": "kann 词尾 -n 直接连读元音开头的 auch，喉塞音弱化，听感连贯。"
+        },
+        {
+          "phrase": "wohnen",
+          "spoken": "woh-n̩ [ˈvoːnən]",
+          "type": "assimilation",
+          "note": "wohnen 词尾 -en 弱化并与前面的 n 融合为延长的鼻音 [n̩]，轻收尾即可。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +259,15 @@
       "startTime": 48.72,
       "endTime": 49.64,
       "german": "– Es ist aber teurer.",
-      "chinese": "– 但它更贵。"
+      "chinese": "– 但那样更贵。",
+      "liaisons": [
+        {
+          "phrase": "Es ist aber",
+          "spoken": "e-sis-taber [əs‿ɪst‿ˈaːbɐ]",
+          "type": "linking",
+          "note": "es、ist 与 aber 连续跨词连读，喉塞音弱化，注意把重音留给后面的 teurer。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +275,15 @@
       "startTime": 49.68,
       "endTime": 51.2,
       "german": "– Meistens zu teuer.",
-      "chinese": "– 主要是太贵了。"
+      "chinese": "– 往往贵得承受不起。",
+      "liaisons": [
+        {
+          "phrase": "Meistens",
+          "spoken": "Meis-tns [ˈmaɪ̯stn̩s]",
+          "type": "assimilation",
+          "note": "词中 -en- 弱化吞掉 e 变为成音节鼻音 [n̩]，听感接近 Meis-tns。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +291,21 @@
       "startTime": 51.48,
       "endTime": 53.92,
       "german": "– Ist das wirklich so ein großer Unterschied?",
-      "chinese": "– 差别真的那么大吗？"
+      "chinese": "– 费用差别真的有那么大吗？",
+      "liaisons": [
+        {
+          "phrase": "Ist das",
+          "spoken": "is-das [ɪs‿das]",
+          "type": "elision",
+          "note": "快语速中 Ist 词尾 -t 在 das 前常弱化脱落，听感接近 is-das。"
+        },
+        {
+          "phrase": "großer Unterschied",
+          "spoken": "gro-ße-rUnterschied [ˈɡʁoːsɐ‿ˈʊntɐʃiːt]",
+          "type": "linking",
+          "note": "großer 词尾央化的 -er 在快读中顺滑连向元音开头的 Unterschied，喉塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +313,15 @@
       "startTime": 53.96,
       "endTime": 55.12,
       "german": "– Oft schon.",
-      "chinese": "– 通常是的。"
+      "chinese": "– 很多时候确实如此。",
+      "liaisons": [
+        {
+          "phrase": "Oft schon",
+          "spoken": "of-schon [ɔf‿ʃoːn]",
+          "type": "elision",
+          "note": "oft 词尾 -t 在清擦音 sch 前常弱读脱落，听感接近 of-schon。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +329,21 @@
       "startTime": 55.32,
       "endTime": 57.4,
       "german": "Außerdem ist es viel schöner, nicht allein zu wohnen.",
-      "chinese": "另外，不独自生活要好得多。"
+      "chinese": "而且有人作伴，总比一个人独居开心多了。",
+      "liaisons": [
+        {
+          "phrase": "ist es",
+          "spoken": "is-tes [ɪst‿əs]",
+          "type": "linking",
+          "note": "ist 词尾 -t 直接连读代词 es，两词轻读一气呵成。"
+        },
+        {
+          "phrase": "nicht allein",
+          "spoken": "nich-tallein [nɪçt‿aˈlaɪ̯n]",
+          "type": "linking",
+          "note": "nicht 词尾 -t 越过喉塞音直接连读元音开头的 allein，注意此处 -t 不吞音。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +351,7 @@
       "startTime": 57.44,
       "endTime": 58.32,
       "german": "– Stimmt.",
-      "chinese": "- 真的。"
+      "chinese": "– 没错。"
     },
     {
       "id": "c22",
@@ -179,7 +359,21 @@
       "startTime": 58.4,
       "endTime": 60.76,
       "german": "Mit anderen zusammenwohnen gefällt mir auch am besten.",
-      "chinese": "我也最喜欢和别人住在一起。"
+      "chinese": "我也最喜欢和别人一起住。",
+      "liaisons": [
+        {
+          "phrase": "Mit anderen",
+          "spoken": "mi-tanderen [mɪt‿ˈandəʁən]",
+          "type": "linking",
+          "note": "介词 mit 词尾 -t 直接连读元音开头的 anderen，喉塞音弱化，连接自然。"
+        },
+        {
+          "phrase": "auch am",
+          "spoken": "au-cham [aʊ̯x‿am]",
+          "type": "linking",
+          "note": "auch 词尾摩擦音 -ch 直接连读缩合介词 am，两词紧凑带过。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +381,21 @@
       "startTime": 60.84,
       "endTime": 64.36,
       "german": "Und ich wohne lieber in einem kleinen Zimmer als bei meinen Eltern zu Hause!",
-      "chinese": "而且我宁愿住在小房间里也不愿和父母一起住在家里！"
+      "chinese": "而且我宁愿住在一间小屋子里，也不愿在家跟父母住在一起！",
+      "liaisons": [
+        {
+          "phrase": "in einem",
+          "spoken": "i-neinem [ɪn‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "介词 in 词尾 -n 直接连读冠词 einem，喉塞音弱化，听感合并为一体。"
+        },
+        {
+          "phrase": "Zimmer als",
+          "spoken": "Zim-me-rals [ˈt͡sɪmɐ‿als]",
+          "type": "linking",
+          "note": "Zimmer 词尾央化的 -er 顺滑连向比较连词 als，中间不断开。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +403,21 @@
       "startTime": 64.6,
       "endTime": 66.72,
       "german": "Bei dir hat es mir natürlich auch gefallen.",
-      "chinese": "当然我也喜欢和你在一起。"
+      "chinese": "当然啦，住在你这儿我也过得很开心。",
+      "liaisons": [
+        {
+          "phrase": "hat es",
+          "spoken": "ha-tes [hat‿əs]",
+          "type": "linking",
+          "note": "hat 词尾 -t 直接连读后面的代词 es，喉塞音弱化，读作紧凑的 ha-tes。"
+        },
+        {
+          "phrase": "gefallen",
+          "spoken": "ge-fal-ln̩ [ɡəˈfaln̩]",
+          "type": "assimilation",
+          "note": "gefallen 词尾 -en 弱化为成音节鼻音 [n̩]，顺滑轻收。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +425,7 @@
       "startTime": 67.16,
       "endTime": 68.84,
       "german": "– Hola, Nico.",
-      "chinese": "– 你好，尼科。"
+      "chinese": "– 嗨，尼科。"
     },
     {
       "id": "c26",
@@ -219,7 +441,15 @@
       "startTime": 75.04,
       "endTime": 76.32,
       "german": "– Wer ist denn Pepe?",
-      "chinese": "– 佩佩是谁？"
+      "chinese": "– 佩佩是谁呀？",
+      "liaisons": [
+        {
+          "phrase": "ist denn",
+          "spoken": "is-denn [ɪs‿dɛn]",
+          "type": "elision",
+          "note": "ist 在 denn 前常脱落尾音 -t，弱读为 is 并与后面的 denn 紧密衔接。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +457,15 @@
       "startTime": 76.48,
       "endTime": 77.84,
       "german": "– Pepe ist mein großer Bruder.",
-      "chinese": "– 佩佩是我的哥哥。"
+      "chinese": "– 佩佩是我哥哥。",
+      "liaisons": [
+        {
+          "phrase": "ist mein",
+          "spoken": "is-mein [ɪs‿maɪ̯n]",
+          "type": "elision",
+          "note": "ist 在辅音 m 前常弱读脱落尾音 -t，听感接近 is-mein，重音在 mein 或 Bruder。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +473,7 @@
       "startTime": 77.88,
       "endTime": 78.84,
       "german": "– Ach!",
-      "chinese": "- 哦！"
+      "chinese": "– 啊！"
     }
   ]
 }

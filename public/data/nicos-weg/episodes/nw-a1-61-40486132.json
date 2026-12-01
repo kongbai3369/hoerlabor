@@ -11,7 +11,21 @@
       "startTime": 7.28,
       "endTime": 11.88,
       "german": "– Du musst die Schuhe nicht ausziehen. Komm rein! Der Flur ist so kalt.",
-      "chinese": "– 你不必脱鞋。进来！走廊好冷啊"
+      "chinese": "– 你不用脱鞋。快进来吧！走廊里太冷了。",
+      "liaisons": [
+        {
+          "phrase": "nicht ausziehen",
+          "spoken": "nich-tausziehen [nɪçt‿ˈaʊ̯stsiːən]",
+          "type": "linking",
+          "note": "nicht 尾音 -t 与 ausziehen 首元音连读，取消停顿与喉塞音。"
+        },
+        {
+          "phrase": "ist so",
+          "spoken": "is-so [ɪs zoː]",
+          "type": "elision",
+          "note": "ist 词尾 -t 在同部位擦音 s 前常脱落，连读作 is-so。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,7 @@
       "startTime": 14.44,
       "endTime": 15.44,
       "german": "– Danke.",
-      "chinese": "- 谢谢。"
+      "chinese": "– 谢谢。"
     },
     {
       "id": "c3",
@@ -27,7 +41,15 @@
       "startTime": 15.48,
       "endTime": 16.84,
       "german": "– Was kann ich für dich tun?",
-      "chinese": "- 我能为你做什么？"
+      "chinese": "– 我能帮你做点什么吗？",
+      "liaisons": [
+        {
+          "phrase": "kann ich",
+          "spoken": "kan-nich [kan‿ɪç]",
+          "type": "linking",
+          "note": "kann 尾鼻音 -n 与 ich 首元音直接连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -43,7 +65,7 @@
       "startTime": 18.16,
       "endTime": 19.96,
       "german": "– Ja, sicher. Nico?",
-      "chinese": "- 是的，当然。尼科？"
+      "chinese": "– 在，当然在。尼科？"
     },
     {
       "id": "c6",
@@ -51,7 +73,7 @@
       "startTime": 22.08,
       "endTime": 23.64,
       "german": "Er wird sicher gleich kommen.",
-      "chinese": "他肯定很快就会来。"
+      "chinese": "他应该马上就过来了。"
     },
     {
       "id": "c7",
@@ -59,7 +81,21 @@
       "startTime": 23.76,
       "endTime": 25.88,
       "german": "– Vielen Dank, aber ich suche nur mein Portemonnaie.",
-      "chinese": "– 非常感谢，但我只是在找我的钱包。"
+      "chinese": "– 非常感谢，不过我只是来找我的钱包的。",
+      "liaisons": [
+        {
+          "phrase": "Vielen Dank",
+          "spoken": "vie-ln̩ Dank [ˈfiːln̩ daŋk]",
+          "type": "assimilation",
+          "note": "vielen 词尾 -en 弱化为成音节鼻音 n̩，紧接 Dank 顺滑读出。"
+        },
+        {
+          "phrase": "aber ich",
+          "spoken": "a-be-rich [ˈaːbɐ‿ɪç]",
+          "type": "linking",
+          "note": "aber 词尾 -er 央化为 [ɐ]，随后直接滑向 ich 首元音。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +103,21 @@
       "startTime": 25.96,
       "endTime": 28.72,
       "german": "Ich glaube, Nico hat es noch. Ich habe es in die schwarze Tasche gesteckt.",
-      "chinese": "我认为尼科仍然拥有它。我把它放在黑色袋子里。"
+      "chinese": "我觉得应该还在尼科那儿。我把它放进那个黑色的包里了。",
+      "liaisons": [
+        {
+          "phrase": "hat es",
+          "spoken": "ha-tes [hat‿əs]",
+          "type": "linking",
+          "note": "hat 尾音 -t 与弱读代词 es 连读，不再单独重读 es。"
+        },
+        {
+          "phrase": "es in",
+          "spoken": "e-sin [əs‿ɪn]",
+          "type": "linking",
+          "note": "代词 es 尾音 -s 与介词 in 首元音顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +125,15 @@
       "startTime": 28.76,
       "endTime": 30.28,
       "german": "– Wir werden es sicher finden.",
-      "chinese": "——我们一定会找到的。"
+      "chinese": "– 我们一定会找到的。",
+      "liaisons": [
+        {
+          "phrase": "werden es",
+          "spoken": "wer-dn̩-es [ˈveːɐ̯dn̩‿əs]",
+          "type": "linking",
+          "note": "werden 弱读成鼻音 n̩ 收尾后，直接与代词 es 连读。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +141,21 @@
       "startTime": 30.4,
       "endTime": 32.64,
       "german": "Aber erzähl mal: Woher kommst du?",
-      "chinese": "但请告诉我：你来自哪里？"
+      "chinese": "不过说说看：你是从哪儿来的？",
+      "liaisons": [
+        {
+          "phrase": "erzähl mal",
+          "spoken": "er-zähl-mal [ɛɐ̯ˈtsɛːl maːl]",
+          "type": "assimilation",
+          "note": "连续两个 l 音顺滑延音过渡，中间不作明显停顿。"
+        },
+        {
+          "phrase": "kommst du",
+          "spoken": "komm-ste / komms-tu [ˈkɔmstə]",
+          "type": "contraction",
+          "note": "倒装中 kommst 与 du 常紧密融合，口语轻读作 kommste/komms-tu。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +163,15 @@
       "startTime": 32.96,
       "endTime": 34.64,
       "german": "Du kommst nicht aus Deutschland, oder?",
-      "chinese": "你不是来自德国，是吗？"
+      "chinese": "你不是从德国来的吧？",
+      "liaisons": [
+        {
+          "phrase": "nicht aus",
+          "spoken": "nich-taus [nɪçt‿aʊ̯s]",
+          "type": "linking",
+          "note": "nicht 尾音 -t 与 aus 首元音连读，注意不要在 aus 前顿挫。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +179,27 @@
       "startTime": 34.72,
       "endTime": 38.04,
       "german": "– Nein, ich komme aus Syrien und lebe seit fast einem Jahr in Deutschland.",
-      "chinese": "– 不，我来自叙利亚，在德国生活了将近一年。"
+      "chinese": "– 不是，我来自叙利亚，在德国生活快一年了。",
+      "liaisons": [
+        {
+          "phrase": "komme aus",
+          "spoken": "kom-me-aus [ˈkɔmə‿aʊ̯s]",
+          "type": "linking",
+          "note": "komme 词尾 -e 与 aus 之间弱化喉塞音，顺滑连读成一体。"
+        },
+        {
+          "phrase": "fast einem",
+          "spoken": "fas-tei-nem [fast‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "fast 词尾 -t 与 einem 首元音连读，带出后面重音。"
+        },
+        {
+          "phrase": "Jahr in",
+          "spoken": "Jah-rin [jaːɐ̯‿ɪn]",
+          "type": "linking",
+          "note": "Jahr 词尾央化元音 [ɐ] 顺滑过渡到介词 in 首元音。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +207,21 @@
       "startTime": 38.24,
       "endTime": 39.64,
       "german": "Bist du alleine in Deutschland?",
-      "chinese": "你一个人在德国吗？"
+      "chinese": "你一个人在德国吗？",
+      "liaisons": [
+        {
+          "phrase": "Bist du",
+          "spoken": "bis-te / bis-tu [ˈbɪstə]",
+          "type": "contraction",
+          "note": "高频疑问倒装，bist 与 du 融合弱读为 biste。"
+        },
+        {
+          "phrase": "alleine in",
+          "spoken": "al-lei-ne-in [aˈlaɪ̯nə‿ɪn]",
+          "type": "linking",
+          "note": "alleine 词尾轻元音 -e 与介词 in 连续过渡，不加喉塞音。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +229,15 @@
       "startTime": 39.72,
       "endTime": 41.64,
       "german": "– Nein, ich bin mit meinen Eltern hier.",
-      "chinese": "– 不，我和父母在一起。"
+      "chinese": "– 不是，我和我父母一起在这儿。",
+      "liaisons": [
+        {
+          "phrase": "meinen Eltern",
+          "spoken": "mei-nən-El-tern [ˈmaɪ̯nən‿ˈɛltɐn]",
+          "type": "linking",
+          "note": "meinen 尾鼻音 -n 与 Eltern 首元音连读，节奏更连贯。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +245,15 @@
       "startTime": 42.24,
       "endTime": 43.6,
       "german": "– Und hast du Geschwister?",
-      "chinese": "– 你有兄弟姐妹吗？"
+      "chinese": "– 那你有兄弟姐妹吗？",
+      "liaisons": [
+        {
+          "phrase": "hast du",
+          "spoken": "has-te / has-tu [ˈhastə]",
+          "type": "contraction",
+          "note": "hast 与 du 在口语中高频融合缩略，常弱读为 haste。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +261,15 @@
       "startTime": 43.68,
       "endTime": 46.8,
       "german": "– Ja, ich habe zwei ältere Brüder. Die leben in Hamburg.",
-      "chinese": "– 是的，我有两个哥哥。他们住在汉堡。"
+      "chinese": "– 有的，我有两个哥哥，他们住在汉堡。",
+      "liaisons": [
+        {
+          "phrase": "leben in",
+          "spoken": "le-bm̩-in [ˈleːbm̩‿ɪn]",
+          "type": "linking",
+          "note": "leben 尾音节同化为双唇鼻音 m̩ 后，顺滑连读介词 in。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +277,7 @@
       "startTime": 47.08,
       "endTime": 48.64,
       "german": "– Und deine Großeltern?",
-      "chinese": "– 你的祖父母呢？"
+      "chinese": "– 那你的祖父母呢？"
     },
     {
       "id": "c18",
@@ -147,7 +285,15 @@
       "startTime": 48.76,
       "endTime": 51.16,
       "german": "– Meine Großeltern leben noch in Syrien.",
-      "chinese": "– 我的祖父母仍然住在叙利亚。"
+      "chinese": "– 我的祖父母还住在叙利亚。",
+      "liaisons": [
+        {
+          "phrase": "noch in",
+          "spoken": "no-chin [nɔx‿ɪn]",
+          "type": "linking",
+          "note": "noch 词尾擦音 [x] 直接滑向介词 in 首元音，不额外停顿。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +301,7 @@
       "startTime": 52.48,
       "endTime": 54.64,
       "german": "– Das braune Portemonnaie gehört dir, oder?",
-      "chinese": "– 棕色钱包是你的，对吧？"
+      "chinese": "– 这个棕色钱包是你的，对吧？"
     },
     {
       "id": "c20",
@@ -163,7 +309,7 @@
       "startTime": 56.36,
       "endTime": 58.8,
       "german": "– Ja. Danke!",
-      "chinese": "- 是的。谢谢！"
+      "chinese": "– 对，谢谢！"
     }
   ]
 }

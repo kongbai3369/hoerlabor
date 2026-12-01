@@ -11,7 +11,7 @@
       "startTime": 8.2,
       "endTime": 9.28,
       "german": "– Hallo, Papa!",
-      "chinese": "- 嗨爸爸！"
+      "chinese": "– 嗨，爸爸！"
     },
     {
       "id": "c2",
@@ -19,7 +19,7 @@
       "startTime": 9.32,
       "endTime": 11.92,
       "german": "– Ah! Hallo, Lisa!",
-      "chinese": "- 呃！你好，丽莎！"
+      "chinese": "– 啊！你好，丽莎！"
     },
     {
       "id": "c3",
@@ -27,7 +27,15 @@
       "startTime": 15.52,
       "endTime": 18.2,
       "german": "Guten Tag, Jürgen Brunner mein Name. Sie sind Nico?",
-      "chinese": "你好，尤尔根·布伦纳，我的名字。你是尼科吗？"
+      "chinese": "您好，我叫尤尔根·布伦纳。您是尼科吧？",
+      "liaisons": [
+        {
+          "phrase": "Guten Tag",
+          "spoken": "gu-tn̩ Tag [ˈɡuːtn̩ taːk]",
+          "type": "assimilation",
+          "note": "Guten 词尾 -en 同化为鼻音成音节，与后面的 Tag 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +43,7 @@
       "startTime": 18.24,
       "endTime": 20.12,
       "german": "– Ja. Ich heiße Nicolás González.",
-      "chinese": "- 是的。我的名字是尼古拉斯·冈萨雷斯。"
+      "chinese": "– 是的。我叫尼古拉斯·冈萨雷斯。"
     },
     {
       "id": "c5",
@@ -43,7 +51,15 @@
       "startTime": 20.16,
       "endTime": 22.52,
       "german": "– Herr González, freut mich sehr. Setzen Sie sich doch bitte.",
-      "chinese": "– 冈萨雷斯先生，我很高兴。请坐。"
+      "chinese": "– 冈萨雷斯先生，很高兴认识您。请坐吧。",
+      "liaisons": [
+        {
+          "phrase": "Setzen",
+          "spoken": "setz-n̩ [ˈzɛt͡sn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 n，紧跟塞擦音后快速收音。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +67,27 @@
       "startTime": 22.56,
       "endTime": 23.8,
       "german": "Wie kann ich Ihnen helfen?",
-      "chinese": "我怎么帮你？"
+      "chinese": "请问有什么可以帮您的？",
+      "liaisons": [
+        {
+          "phrase": "kann ich",
+          "spoken": "kan-nich [kan‿ɪç]",
+          "type": "linking",
+          "note": "kann 词尾 n 与 ich 词首元音跨词连读，合听如高频连音 kan-nich。"
+        },
+        {
+          "phrase": "ich Ihnen",
+          "spoken": "ich-ihnen [ɪç‿ˈiːnən]",
+          "type": "linking",
+          "note": "ich 词尾擦音与 Ihnen 元音顺滑相连，减少喉塞音停顿。"
+        },
+        {
+          "phrase": "helfen",
+          "spoken": "hel-fn̩ [ˈhɛlfn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在 f 后弱化为鼻音成音节，尾音更轻短。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +95,15 @@
       "startTime": 26.32,
       "endTime": 28.32,
       "german": "Wie ist Ihr Geburtsdatum?",
-      "chinese": "您的出生日期是哪一天？"
+      "chinese": "您的出生日期是什么时候？",
+      "liaisons": [
+        {
+          "phrase": "ist Ihr",
+          "spoken": "is-tihr [ɪst‿iːɐ̯]",
+          "type": "linking",
+          "note": "ist 词尾 t 与 Ihr 词首元音连读，削弱停顿后听感如 is-tihr。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +111,15 @@
       "startTime": 28.4,
       "endTime": 31.0,
       "german": "Ich meine: Wann haben Sie Geburtstag?",
-      "chinese": "我的意思是：你的生日是什么时候？"
+      "chinese": "我的意思是：您的生日是哪天？",
+      "liaisons": [
+        {
+          "phrase": "haben Sie",
+          "spoken": "ha-bm̩ Sie / ham Sie [ˈhaːbm̩ ziː]",
+          "type": "assimilation",
+          "note": "口语中 haben 词尾 -en 在 b 后同化为双唇鼻音 m，随后紧密带出 Sie。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -83,7 +135,7 @@
       "startTime": 34.24,
       "endTime": 35.76,
       "german": "– Geburtstag.",
-      "chinese": "- 生日。"
+      "chinese": "– 生日。"
     },
     {
       "id": "c11",
@@ -107,7 +159,15 @@
       "startTime": 41.32,
       "endTime": 42.8,
       "german": "– Wir nehmen meine Adresse.",
-      "chinese": "– 我们会记下我的地址。"
+      "chinese": "– 先用我的地址吧。",
+      "liaisons": [
+        {
+          "phrase": "nehmen",
+          "spoken": "neː-mn̩ [ˈneːmn̩]",
+          "type": "assimilation",
+          "note": "词尾非重读音节 -en 常极度弱化，仅保留鼻音尾音。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +175,15 @@
       "startTime": 42.84,
       "endTime": 50.4,
       "german": "Ich wohne in der Wagnergasse 136.",
-      "chinese": "我住在瓦格纳街 136 号。"
+      "chinese": "我住在瓦格纳巷 136 号。",
+      "liaisons": [
+        {
+          "phrase": "wohne in",
+          "spoken": "woh-ne-in [ˈvoːnə‿ɪn]",
+          "type": "linking",
+          "note": "wohne 词尾元音直接滑向 in，消除词间喉塞音顿挫。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +191,7 @@
       "startTime": 51.92,
       "endTime": 53.8,
       "german": "– Ihre Passnummer!",
-      "chinese": "– 你的护照号码！"
+      "chinese": "– 您的护照号码！"
     },
     {
       "id": "c16",
@@ -139,7 +207,15 @@
       "startTime": 55.52,
       "endTime": 57.0,
       "german": "– Mein Pass ist weg.",
-      "chinese": "– 我的护照不见了。"
+      "chinese": "– 我的护照丢了。",
+      "liaisons": [
+        {
+          "phrase": "ist weg",
+          "spoken": "is weg [ɪs vɛk]",
+          "type": "elision",
+          "note": "ist 词尾 t 在辅音 w 前常弱读脱落，听作轻快的 is weg。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +223,21 @@
       "startTime": 57.04,
       "endTime": 59.52,
       "german": "– Oh, das ist nicht gut.",
-      "chinese": "– 哦，那不好。"
+      "chinese": "– 哦，那可不太妙。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 词尾 s 与 ist 词首元音连读，听感如紧凑的 da-sist。"
+        },
+        {
+          "phrase": "nicht gut",
+          "spoken": "nich gut [nɪç ɡuːt]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在辅音 g 前常吞音弱读，轻快滑向 gut。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +245,15 @@
       "startTime": 68.6,
       "endTime": 70.2,
       "german": "– Das ist Yara.",
-      "chinese": "– 这是雅拉。"
+      "chinese": "– 这是雅拉。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 与 ist 跨词连读，在口语中合读为连续的 da-sist。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +261,15 @@
       "startTime": 70.6,
       "endTime": 72.04,
       "german": "– Und wer ist Yara?",
-      "chinese": "– 雅拉是谁？"
+      "chinese": "– 那雅拉是谁？",
+      "liaisons": [
+        {
+          "phrase": "ist Yara",
+          "spoken": "is-tjara [ɪst‿ˈjaːʁa]",
+          "type": "linking",
+          "note": "ist 词尾 t 与半元音 Y 顺滑过渡连读，减少词间停顿。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +277,7 @@
       "startTime": 72.24,
       "endTime": 73.24,
       "german": "– My aunt.",
-      "chinese": "– 我的阿姨。"
+      "chinese": "– 我阿姨。"
     },
     {
       "id": "c22",
@@ -179,7 +285,7 @@
       "startTime": 73.28,
       "endTime": 74.16,
       "german": "– Seine Tante!",
-      "chinese": "——他的阿姨！"
+      "chinese": "– 他的阿姨！"
     },
     {
       "id": "c23",
@@ -187,7 +293,15 @@
       "startTime": 74.4,
       "endTime": 75.88,
       "german": "– Yara ist Ihre Tante.",
-      "chinese": "– 亚拉是你的阿姨。"
+      "chinese": "– 雅拉是您的阿姨。",
+      "liaisons": [
+        {
+          "phrase": "ist Ihre",
+          "spoken": "is-tihre [ɪst‿ˈiːʁə]",
+          "type": "linking",
+          "note": "ist 词尾 t 与 Ihre 词首元音跨词连音，消除喉塞音顿挫。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -203,7 +317,21 @@
       "startTime": 77.76,
       "endTime": 80.12,
       "german": "– Wo wohnt Yara? Haben Sie eine Adresse?",
-      "chinese": "– 雅拉住在哪里？你有地址吗？"
+      "chinese": "– 雅拉住在哪里？您有她的地址吗？",
+      "liaisons": [
+        {
+          "phrase": "Haben Sie",
+          "spoken": "ha-bm̩ Sie / ham Sie [ˈhaːbm̩ ziː]",
+          "type": "assimilation",
+          "note": "Haben 词尾 -en 在 b 后同化为鼻音 m，与 Sie 紧凑连读。"
+        },
+        {
+          "phrase": "eine Adresse",
+          "spoken": "ei-ne-adresse [aɪ̯nə‿aˈdʁɛsə]",
+          "type": "linking",
+          "note": "eine 词尾元音自然滑入 Adresse，不作明显喉塞音切分。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +339,15 @@
       "startTime": 81.72,
       "endTime": 84.2,
       "german": "Ist Yara informiert, dass Sie hier sind?",
-      "chinese": "Yara 知道你在这里了吗？"
+      "chinese": "雅拉知道您来这里了吗？",
+      "liaisons": [
+        {
+          "phrase": "dass Sie",
+          "spoken": "da-ssie [das‿ziː]",
+          "type": "assimilation",
+          "note": "dass 词尾清 s 与 Sie 词首浊 s 合并同化，中间不留空隙。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +355,7 @@
       "startTime": 84.76,
       "endTime": 87.6,
       "german": "– Does Yara know you are here? Is she waiting for you?",
-      "chinese": "– Yara 知道你在这里吗？她在等你吗？"
+      "chinese": "– 雅拉知道你在这里吗？她在等你吗？"
     },
     {
       "id": "c28",
@@ -227,7 +363,21 @@
       "startTime": 96.6,
       "endTime": 99.8,
       "german": "– Seine Tante weiß nicht, warum er hier ist?",
-      "chinese": "——他姑姑不知道他为什么在这里？"
+      "chinese": "– 他的阿姨不知道他为什么来这儿吗？",
+      "liaisons": [
+        {
+          "phrase": "weiß nicht",
+          "spoken": "weiß nich [vaɪ̯s nɪç]",
+          "type": "elision",
+          "note": "口语中 nicht 词尾 t 常省略弱读为 nich，跟读时尾音放轻。"
+        },
+        {
+          "phrase": "hier ist",
+          "spoken": "hie-rist [hiːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "hier 词尾滑音自然过渡到 ist，两词连贯无顿挫。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +385,7 @@
       "startTime": 99.92,
       "endTime": 101.24,
       "german": "– Nein.",
-      "chinese": "- 不。"
+      "chinese": "– 不知道。"
     },
     {
       "id": "c30",
@@ -243,7 +393,21 @@
       "startTime": 101.64,
       "endTime": 103.0,
       "german": "– Warum ist er denn hier in Deutschland?",
-      "chinese": "– 他为什么在德国？"
+      "chinese": "– 那他为什么来德国呢？",
+      "liaisons": [
+        {
+          "phrase": "ist er",
+          "spoken": "is-ter / is-ta [ɪst‿eːɐ̯]",
+          "type": "linking",
+          "note": "ist 词尾 t 与弱读代词 er 紧密连读，听感接近轻快的 is-ta。"
+        },
+        {
+          "phrase": "hier in",
+          "spoken": "hie-rin [hiːɐ̯‿ɪn]",
+          "type": "linking",
+          "note": "hier 词尾顺滑连向 in，词间几乎没有停顿。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +415,27 @@
       "startTime": 103.04,
       "endTime": 105.64,
       "german": "– Ich weiß es nicht. Aber ich werd’s rausfinden.",
-      "chinese": "- 我不知道。但我会找出答案。"
+      "chinese": "– 我也不知道。不过我会弄清楚的。",
+      "liaisons": [
+        {
+          "phrase": "weiß es",
+          "spoken": "wei-ßes [vaɪ̯s‿ɛs]",
+          "type": "linking",
+          "note": "weiß 词尾 s 与代词 es 元音跨词连读，听感如 wei-ßes。"
+        },
+        {
+          "phrase": "werd’s",
+          "spoken": "werd’s [veːɐ̯t͡s]",
+          "type": "contraction",
+          "note": "werde es 高度缩略融合为一音节 werd’s，词尾清塞擦音明显。"
+        },
+        {
+          "phrase": "rausfinden",
+          "spoken": "raus-fin-dn̩ [ˈʁaʊ̯sfɪndn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在 d 后同化为鼻音成音节，全词由 heraus 缩略而来。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +443,7 @@
       "startTime": 106.2,
       "endTime": 107.56,
       "german": "– Ich helfe Nico.",
-      "chinese": "– 我会帮助尼科。"
+      "chinese": "– 我会帮尼科的。"
     },
     {
       "id": "c33",
@@ -275,7 +459,7 @@
       "startTime": 110.32,
       "endTime": 111.72,
       "german": "– Gerne.",
-      "chinese": "- 很高兴。"
+      "chinese": "– 不客气。"
     },
     {
       "id": "c35",
@@ -283,7 +467,15 @@
       "startTime": 112.24,
       "endTime": 115.56,
       "german": "Wir telefonieren! Hab viel Spaß heute Abend bei der Party.",
-      "chinese": "我们正在打电话！今晚的聚会玩得开心。"
+      "chinese": "我们再电话联系！祝你今晚在派对上玩得开心。",
+      "liaisons": [
+        {
+          "phrase": "heute Abend",
+          "spoken": "heu-te-abend [ˈhɔɪ̯tə‿ˈaːbn̩t]",
+          "type": "linking",
+          "note": "heute 词尾 -e 与 Abend 词首元音自然滑音连读，避免生硬断开。"
+        }
+      ]
     },
     {
       "id": "c36",
@@ -291,7 +483,7 @@
       "startTime": 116.08,
       "endTime": 116.84,
       "german": "– Komm!",
-      "chinese": "- 来！"
+      "chinese": "– 走吧！"
     },
     {
       "id": "c37",
@@ -299,7 +491,7 @@
       "startTime": 116.88,
       "endTime": 118.28,
       "german": "– Party?",
-      "chinese": "- 派对？"
+      "chinese": "– 派对？"
     }
   ]
 }

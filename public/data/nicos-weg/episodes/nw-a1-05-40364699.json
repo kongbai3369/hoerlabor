@@ -27,7 +27,15 @@
       "startTime": 17.76,
       "endTime": 23.08,
       "german": "– Hallo. Also: Hallo, wie heißt du?",
-      "chinese": "- 你好。那么：你好，你叫什么名字？"
+      "chinese": "– 你好。那么：你好，你叫什么名字？",
+      "liaisons": [
+        {
+          "phrase": "heißt du",
+          "spoken": "heiß-tu / heiß-te [haɪ̯st‿uː]",
+          "type": "contraction",
+          "note": "词尾 t 与 du 连读融合，常弱化读作 heiß-tu 或 heiß-te，切勿生硬停顿。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +43,21 @@
       "startTime": 23.36,
       "endTime": 28.68,
       "german": "Hallo, ich heiße Nico. Und wie heißt du?",
-      "chinese": "你好，我叫尼科。你叫什么名字？"
+      "chinese": "你好，我叫尼科。你叫什么名字？",
+      "liaisons": [
+        {
+          "phrase": "Und wie",
+          "spoken": "un wie [ʊn viː]",
+          "type": "elision",
+          "note": "und 在辅音 w 前常吞掉词尾 d 弱读成 un，顺滑过渡到 wie。"
+        },
+        {
+          "phrase": "heißt du",
+          "spoken": "heiß-tu / heiß-te [haɪ̯st‿uː]",
+          "type": "contraction",
+          "note": "词尾 t 与 du 融合成一音节，常读作 heiß-tu 或轻读为 heiß-te。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -51,7 +73,7 @@
       "startTime": 31.28,
       "endTime": 33.0,
       "german": "– Nein, du heißt Nico.",
-      "chinese": "– 不，你的名字是尼科。"
+      "chinese": "– 不，你叫尼科。"
     },
     {
       "id": "c7",
@@ -59,7 +81,21 @@
       "startTime": 33.36,
       "endTime": 36.6,
       "german": "– Das ist Emma. Emma spinnt gerade.",
-      "chinese": "– 这是艾玛。艾玛现在疯了。"
+      "chinese": "– 这是艾玛。艾玛这会儿正犯傻呢。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 词尾 s 越过词界直接与 ist 连读，省去元音前的喉塞音。"
+        },
+        {
+          "phrase": "gerade",
+          "spoken": "gra-de [ˈɡʁaːdə]",
+          "type": "elision",
+          "note": "日常口语中非重读第一音节的 e 常脱落，整词常快速缩读成两音节 gra-de。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +103,7 @@
       "startTime": 38.0,
       "endTime": 40.24,
       "german": "– Ich … heiße …",
-      "chinese": "- 我的名字是 …"
+      "chinese": "– 我……叫……"
     },
     {
       "id": "c9",
@@ -75,7 +111,7 @@
       "startTime": 42.32,
       "endTime": 43.32,
       "german": "Ey!",
-      "chinese": "嘿！"
+      "chinese": "喂！"
     },
     {
       "id": "c10",
@@ -83,7 +119,7 @@
       "startTime": 43.36,
       "endTime": 44.4,
       "german": "– Emma!",
-      "chinese": "——艾玛！"
+      "chinese": "– 艾玛！"
     },
     {
       "id": "c11",
@@ -91,7 +127,15 @@
       "startTime": 44.56,
       "endTime": 48.04,
       "german": "– Aber jetzt ist das „N“ weg! Das war Nico!",
-      "chinese": "– 但现在“N”不见了！那是尼科！"
+      "chinese": "– 可现在“N”不见了！是尼科干的！",
+      "liaisons": [
+        {
+          "phrase": "jetzt ist",
+          "spoken": "jetz-ist [jɛts‿ɪst]",
+          "type": "linking",
+          "note": "jetzt 词尾 t 在快语速中常脱落，直接以 s 音与后面的 ist 连读。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +143,7 @@
       "startTime": 48.72,
       "endTime": 49.72,
       "german": "– Ich?",
-      "chinese": "- 我？"
+      "chinese": "– 我？"
     },
     {
       "id": "c13",
@@ -107,7 +151,21 @@
       "startTime": 51.6,
       "endTime": 54.24,
       "german": "– Moment bitte. Ich muss noch kurz tanken.",
-      "chinese": "- 请稍等一下。我必须短暂补充能量。"
+      "chinese": "– 请稍等一下。我得先加个油。",
+      "liaisons": [
+        {
+          "phrase": "Moment bitte",
+          "spoken": "Momen-bitte [moˈmɛn‿bɪtə]",
+          "type": "elision",
+          "note": "Moment 词尾 t 在双唇音 b 前常被吞掉或仅作持阻，不爆破送气。"
+        },
+        {
+          "phrase": "tanken",
+          "spoken": "tan-kŋ̩ [ˈtaŋkŋ̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在 k 后同化为软腭成音节鼻音，元音 e 完全弱化不发。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +173,7 @@
       "startTime": 64.4,
       "endTime": 67.52,
       "german": "– Taxi! Stopp!",
-      "chinese": "- 出租车！停止！"
+      "chinese": "– 出租车！停下！"
     }
   ]
 }

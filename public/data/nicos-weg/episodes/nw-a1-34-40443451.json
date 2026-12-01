@@ -11,7 +11,7 @@
       "startTime": 8.12,
       "endTime": 9.28,
       "german": "– Max? – Ja?",
-      "chinese": "- 最大限度？ - 是的？"
+      "chinese": "– 马克斯？ – 什么事？"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 9.32,
       "endTime": 11.52,
       "german": "– Kannst du morgen vielleicht etwas früher kommen?",
-      "chinese": "– 明天你能早点来吗？"
+      "chinese": "– 明天你能稍微早点儿来吗？",
+      "liaisons": [
+        {
+          "phrase": "Kannst du",
+          "spoken": "kanns-du / kanns-te [kanst‿duː]",
+          "type": "contraction",
+          "note": "助动词尾音 `t` 与 `du` 相邻时常省去 `t`，连读成 `kanns-du` 或轻读作 `kanns-te`。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,27 @@
       "startTime": 11.56,
       "endTime": 15.36,
       "german": "Morgen ist doch der Zweiundzwanzigste und ich hab um halb eins einen Termin.",
-      "chinese": "明天是二十二点，我约好了十二点半。"
+      "chinese": "明天不是二十二号嘛，我十二点半有个预约。",
+      "liaisons": [
+        {
+          "phrase": "ich hab",
+          "spoken": "ich hap [ɪç haːp]",
+          "type": "elision",
+          "note": "动词 `habe` 在日常口语中普遍省去词尾 `-e`，直接读作单音节的 `hab`，使节奏更紧凑。"
+        },
+        {
+          "phrase": "hab um",
+          "spoken": "ha-bum [haːp‿ʊm]",
+          "type": "linking",
+          "note": "脱落词尾 `-e` 后，`hab` 尾辅音直接与后面的 `um` 连读，带出轻微浊化感，像 `ha-bum`。"
+        },
+        {
+          "phrase": "halb eins",
+          "spoken": "hal-beins [halp‿ˈaɪ̯ns]",
+          "type": "linking",
+          "note": "`halb` 与元音开头的 `eins` 顺滑连音，弱化喉塞音，听感接近 `hal-beins`。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +63,7 @@
       "startTime": 15.76,
       "endTime": 17.76,
       "german": "– Ja, kein Problem.",
-      "chinese": "- 是的，没问题。"
+      "chinese": "– 嗯，没问题。"
     },
     {
       "id": "c5",
@@ -43,7 +71,7 @@
       "startTime": 18.48,
       "endTime": 19.64,
       "german": "Übermorgen auch?",
-      "chinese": "后天也是吗？"
+      "chinese": "后天也要吗？"
     },
     {
       "id": "c6",
@@ -51,7 +79,7 @@
       "startTime": 19.8,
       "endTime": 20.8,
       "german": "– Übermorgen?",
-      "chinese": "- 后天？"
+      "chinese": "– 后天？"
     },
     {
       "id": "c7",
@@ -59,7 +87,7 @@
       "startTime": 20.84,
       "endTime": 23.52,
       "german": "Also am Dreiundzwanzigsten?",
-      "chinese": "那么二十三号呢？"
+      "chinese": "你是说二十三号吗？"
     },
     {
       "id": "c8",
@@ -67,7 +95,7 @@
       "startTime": 25.28,
       "endTime": 27.24,
       "german": "– Kleiner Tipp: Morgen ist der Zweiundzwanzigste,",
-      "chinese": "– 小提示：明天是二十二号，"
+      "chinese": "– 友情提示一下：明天是二十二号，"
     },
     {
       "id": "c9",
@@ -75,7 +103,15 @@
       "startTime": 27.28,
       "endTime": 30.12,
       "german": "dann ist übermorgen der … Dreiundzwanzigste.",
-      "chinese": "那么后天就是二十三。"
+      "chinese": "那后天就是……二十三号。",
+      "liaisons": [
+        {
+          "phrase": "ist übermorgen",
+          "spoken": "is-tü-ber-mor-gen [ɪst‿ˈyːbɐmɔʁɡn̩]",
+          "type": "linking",
+          "note": "`ist` 尾音 `t` 与 `übermorgen` 首元音 `ü` 连读，弱化喉塞音，过渡更连贯。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +119,7 @@
       "startTime": 30.16,
       "endTime": 31.4,
       "german": "– Sehr witzig.",
-      "chinese": "- 很搞笑。"
+      "chinese": "– 真幽默。"
     },
     {
       "id": "c11",
@@ -91,7 +127,15 @@
       "startTime": 31.44,
       "endTime": 36.04,
       "german": "Nein, übermorgen habe ich mittags keine Termine. Nur morgen.",
-      "chinese": "不，后天午餐时间我没有任何约会。只有明天。"
+      "chinese": "不用，后天中午我没什么安排，只有明天有事。",
+      "liaisons": [
+        {
+          "phrase": "habe ich",
+          "spoken": "ha-bich [ˈhaːp‿ɪç]",
+          "type": "linking",
+          "note": "口语中 `habe` 词尾 `-e` 脱落并与 `ich` 连读，整体念作轻快的 `ha-bich`。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +143,15 @@
       "startTime": 36.08,
       "endTime": 38.76,
       "german": "– Okay. Aber denkst du dran:",
-      "chinese": "- 好的。但请记住："
+      "chinese": "– 好。不过你可别忘了：",
+      "liaisons": [
+        {
+          "phrase": "denkst du",
+          "spoken": "denks-du / denks-te [dɛŋkst‿duː]",
+          "type": "contraction",
+          "note": "动词词尾 `st` 与 `du` 相连时 `t` 常脱落，连读成 `denks-du`，语气自然轻松。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +159,21 @@
       "startTime": 38.8,
       "endTime": 41.68,
       "german": "Vom ersten bis zum siebten November hab ich noch mal Frühdienst.",
-      "chinese": "从十一月一号到七号我又早早值班了。"
+      "chinese": "十一月一号到七号我又得上早班了。",
+      "liaisons": [
+        {
+          "phrase": "hab ich",
+          "spoken": "ha-bich [haːp‿ɪç]",
+          "type": "linking",
+          "note": "`hab` 省去词尾 `-e` 后直接与 `ich` 连读，听感接近 `ha-bich`，跟读时不要断开。"
+        },
+        {
+          "phrase": "noch mal",
+          "spoken": "noch-mal [nɔxmaːl]",
+          "type": "assimilation",
+          "note": "`noch` 与 `mal` 连用成固定口语短语，重音多落在 `mal` 上，`noch` 轻短带过。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +181,7 @@
       "startTime": 41.72,
       "endTime": 43.92,
       "german": "– Vom ersten bis zum siebten November.",
-      "chinese": "– 11 月 1 日至 11 月 7 日。"
+      "chinese": "– 十一月一号到七号。"
     },
     {
       "id": "c15",
@@ -123,7 +189,15 @@
       "startTime": 44.36,
       "endTime": 46.2,
       "german": "Ja! Das habe ich auch so in meinem Kalender stehen.",
-      "chinese": "是的！我的日历上也有这个。"
+      "chinese": "对！我的日程本上也是这么记的。",
+      "liaisons": [
+        {
+          "phrase": "habe ich",
+          "spoken": "ha-bich [ˈhaːp‿ɪç]",
+          "type": "linking",
+          "note": "`habe` 与 `ich` 常发生词尾 `-e` 弱读脱落并连音，快语速下接近 `ha-bich`。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +205,7 @@
       "startTime": 46.24,
       "endTime": 47.8,
       "german": "– Gut, okay!",
-      "chinese": "– 好吧，好吧！"
+      "chinese": "– 好，没问题！"
     },
     {
       "id": "c17",
@@ -139,7 +213,15 @@
       "startTime": 51.68,
       "endTime": 53.92,
       "german": "– „Das Marek“, hier ist Tarek!",
-      "chinese": "– “这是马雷克”，这是塔雷克！"
+      "chinese": "– 您好，“Das Marek”餐厅，我是塔雷克！",
+      "liaisons": [
+        {
+          "phrase": "hier ist",
+          "spoken": "hie-rist [hiːɐ̯‿ˈɪst]",
+          "type": "linking",
+          "note": "`hier` 尾音央化过渡到 `ist` 首元音，减少喉塞停顿，连读成 `hie-rist`。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +229,7 @@
       "startTime": 53.96,
       "endTime": 55.16,
       "german": "Hallo.",
-      "chinese": "你好。"
+      "chinese": "您好。"
     },
     {
       "id": "c19",
@@ -155,7 +237,15 @@
       "startTime": 55.68,
       "endTime": 58.48,
       "german": "Ja, auch am Wochenende öffnen wir morgens um neun",
-      "chinese": "是的，周末我们也早上九点营业"
+      "chinese": "是的，我们周末也是早上九点开门",
+      "liaisons": [
+        {
+          "phrase": "morgens um",
+          "spoken": "mor-gn̩-sum [ˈmɔʁɡn̩s‿ʊm]",
+          "type": "linking",
+          "note": "`morgens` 词尾清擦音 `s` 直接连读到 `um`，形成 `mor-gn̩-sum` 的顺滑节奏。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +253,15 @@
       "startTime": 58.52,
       "endTime": 60.48,
       "german": "und schließen abends um elf Uhr.",
-      "chinese": "并于晚上十一点关门。"
+      "chinese": "，晚上十一点关门。",
+      "liaisons": [
+        {
+          "phrase": "abends um",
+          "spoken": "a-bn̩t-sum [ˈaːbn̩t͡s‿ʊm]",
+          "type": "linking",
+          "note": "`abends` 词尾 `-ds` 与 `um` 连读，同时 `-en-` 发生鼻音同化，读作 `a-bn̩t-sum`。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -179,7 +277,7 @@
       "startTime": 62.0,
       "endTime": 62.88,
       "german": "Heute Abend?",
-      "chinese": "今晚？"
+      "chinese": "今天晚上吗？"
     },
     {
       "id": "c23",
@@ -187,7 +285,15 @@
       "startTime": 62.92,
       "endTime": 64.72,
       "german": "Sie möchten einen Tisch reservieren?",
-      "chinese": "您想预订餐桌吗？"
+      "chinese": "您想预订一张餐桌吗？",
+      "liaisons": [
+        {
+          "phrase": "möchten einen",
+          "spoken": "möch-tn̩ ei-nen",
+          "type": "assimilation",
+          "note": "`möchten` 词尾 `-en` 鼻音同化为成音节 `tn̩`，随后 `n` 与 `einen` 轻快连读。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +301,7 @@
       "startTime": 68.08,
       "endTime": 70.88,
       "german": "Um Viertel vor sieben …",
-      "chinese": "七点差一刻..."
+      "chinese": "六点四十五分……"
     },
     {
       "id": "c25",
@@ -203,7 +309,27 @@
       "startTime": 70.92,
       "endTime": 74.36,
       "german": "Tut mir leid. Wir haben leider erst um Viertel vor acht einen Tisch frei.",
-      "chinese": "对不起。不幸的是，我们要到八点一刻才有空位。"
+      "chinese": "真抱歉，我们得等到七点四十五分才有空桌。",
+      "liaisons": [
+        {
+          "phrase": "Tut mir",
+          "spoken": "tut-mia / tu-mia",
+          "type": "assimilation",
+          "note": "`tut` 尾音 `t` 在双唇音 `m` 前弱化，与 `mir` 紧密连读，听感接近 `tu-mia`。"
+        },
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 `-en` 在 `b` 后同化为双唇鼻音 `ha-bm̩`，快读时常缩为 `ham`。"
+        },
+        {
+          "phrase": "vor acht",
+          "spoken": "vo-racht [foːɐ̯‿ˈaxt]",
+          "type": "linking",
+          "note": "介词 `vor` 末尾弱化 `r` 与 `acht` 直接连音，减少喉塞停顿，连成 `vo-racht`。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +337,7 @@
       "startTime": 74.88,
       "endTime": 77.04,
       "german": "Am Fenster, natürlich.",
-      "chinese": "当然是在窗口。"
+      "chinese": "靠窗的位置，没问题。"
     },
     {
       "id": "c27",
@@ -219,7 +345,7 @@
       "startTime": 77.24,
       "endTime": 78.08,
       "german": "Alles klar.",
-      "chinese": "明白了。"
+      "chinese": "好的，明白了。"
     },
     {
       "id": "c28",
@@ -227,7 +353,15 @@
       "startTime": 78.12,
       "endTime": 81.24,
       "german": "Okay. Wir freuen uns auf Sie! Danke! Auf Wiederhören!",
-      "chinese": "好的。我们期待见到您！谢谢！再见！"
+      "chinese": "好的，期待您的光临！谢谢！再见！",
+      "liaisons": [
+        {
+          "phrase": "freuen uns",
+          "spoken": "freu-en-uns [ˈfʁɔɪ̯ən‿ʊns]",
+          "type": "linking",
+          "note": "`freuen` 尾音 `n` 与后面的 `uns` 首元音连读，弱化喉塞音，整体听起来很连贯。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +369,7 @@
       "startTime": 82.52,
       "endTime": 84.36,
       "german": "Danke, Nico, für deine Hilfe!",
-      "chinese": "谢谢尼科，你的帮助！"
+      "chinese": "尼科，谢谢你的帮忙！"
     },
     {
       "id": "c30",
@@ -243,7 +377,15 @@
       "startTime": 84.4,
       "endTime": 86.6,
       "german": "– Das mache ich gern.",
-      "chinese": "– 我喜欢这样做。"
+      "chinese": "– 不客气，乐意效劳。",
+      "liaisons": [
+        {
+          "phrase": "mache ich",
+          "spoken": "ma-chich [ˈmax‿ɪç]",
+          "type": "linking",
+          "note": "动词词尾 `-e` 在口语中常脱落，使 `mach` 的擦音 `[x]` 直接与 `ich` 连读成 `ma-chich`。"
+        }
+      ]
     }
   ]
 }

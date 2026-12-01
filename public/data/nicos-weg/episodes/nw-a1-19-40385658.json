@@ -11,7 +11,7 @@
       "startTime": 7.08,
       "endTime": 8.72,
       "german": "– Tada!",
-      "chinese": "– 多田！"
+      "chinese": "– 锵锵！"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 9.76,
       "endTime": 10.88,
       "german": "– Wow, was ist das denn?",
-      "chinese": "– 哇，那是什么？"
+      "chinese": "– 哇，这都是些什么呀？",
+      "liaisons": [
+        {
+          "phrase": "was ist",
+          "spoken": "wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "was 尾音 /s/ 直接连读 ist，在 denn 衬托下语速较快。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,15 @@
       "startTime": 10.92,
       "endTime": 12.72,
       "german": "– Spezialitäten aus verschiedenen Ländern.",
-      "chinese": "– 来自不同国家的特产。"
+      "chinese": "– 来自不同国家的特色美食。",
+      "liaisons": [
+        {
+          "phrase": "Spezialitäten aus",
+          "spoken": "Spe-zia-li-tä-tn‿aus [ʃpet͡si̯aliˈtɛːtn̩‿aʊ̯s]",
+          "type": "linking",
+          "note": "词尾 -en 弱读为鼻音 /n/ 后直接连读后面的元音 aus。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +51,7 @@
       "startTime": 12.76,
       "endTime": 14.4,
       "german": "Ihr müsst die Fähnchen zuordnen.",
-      "chinese": "您必须分配标志。"
+      "chinese": "你们得把这些小国旗对应放好。"
     },
     {
       "id": "c5",
@@ -43,7 +59,15 @@
       "startTime": 14.44,
       "endTime": 15.92,
       "german": "– Das ist ja einfach!",
-      "chinese": "– 这很容易！"
+      "chinese": "– 这也太简单了吧！",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "Das 尾音 /s/ 与 ist 连读成“da-sist”，句中 ja 轻读。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +75,21 @@
       "startTime": 16.0,
       "endTime": 20.32,
       "german": "Also, Köttbullar … isst man in Schweden! So.",
-      "chinese": "所以，Köttbullar……就是你在瑞典吃的东西！所以。"
+      "chinese": "那么，这种肉丸……是在瑞典吃的！好啦。",
+      "liaisons": [
+        {
+          "phrase": "isst man",
+          "spoken": "iss-man [ɪs man]",
+          "type": "assimilation",
+          "note": "isst 尾音 /t/ 在鼻音 /m/ 前常发生弱化或省略，听感接近“iss-man”。"
+        },
+        {
+          "phrase": "man in",
+          "spoken": "ma-nin [man‿ɪn]",
+          "type": "linking",
+          "note": "man 尾音 /n/ 顺滑连读 in，语流不中断。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +97,21 @@
       "startTime": 20.96,
       "endTime": 22.2,
       "german": "– Warst du schon mal in Schweden?",
-      "chinese": "– 你去过瑞典吗？"
+      "chinese": "– 你以前去过瑞典吗？",
+      "liaisons": [
+        {
+          "phrase": "Warst du",
+          "spoken": "wars-tu [vaːɐ̯stu]",
+          "type": "assimilation",
+          "note": "Warst 尾音 /t/ 与 du 词首 /d/ 同化融合，听感接近清音“wars-tu”。"
+        },
+        {
+          "phrase": "mal in",
+          "spoken": "ma-lin [maːl‿ɪn]",
+          "type": "linking",
+          "note": "mal 尾音 /l/ 与 in 连读，顺滑过渡不停顿。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +119,15 @@
       "startTime": 22.24,
       "endTime": 24.2,
       "german": "– Nee, aber ich fahr nächstes Jahr nach Norwegen!",
-      "chinese": "– 不，但我明年要去挪威！"
+      "chinese": "– 没去过，不过我明年要去挪威！",
+      "liaisons": [
+        {
+          "phrase": "ich fahr",
+          "spoken": "ich faa [ɪç faːɐ̯]",
+          "type": "elision",
+          "note": "第一人称动词词尾 -e 在口语中省略，r 音在句中亦元音化。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +135,15 @@
       "startTime": 24.24,
       "endTime": 25.56,
       "german": "– Nimmst du mich mit?",
-      "chinese": "– 你带我一起去吗？"
+      "chinese": "– 你带我一起去吗？",
+      "liaisons": [
+        {
+          "phrase": "Nimmst du",
+          "spoken": "nimms-tu [ˈnɪmstu]",
+          "type": "assimilation",
+          "note": "Nimmst 尾音 /t/ 与 du 词首 /d/ 同化，口语连读为“nimms-tu”。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +151,7 @@
       "startTime": 25.6,
       "endTime": 26.28,
       "german": "– Klar!",
-      "chinese": "- 当然！"
+      "chinese": "– 当然啦！"
     },
     {
       "id": "c11",
@@ -91,7 +159,7 @@
       "startTime": 26.32,
       "endTime": 29.08,
       "german": "– Nawin? Du gehst nach Frankreich.",
-      "chinese": "——纳文？你要去法国。"
+      "chinese": "– 纳温？你来选法国吧。"
     },
     {
       "id": "c12",
@@ -99,7 +167,15 @@
       "startTime": 30.0,
       "endTime": 34.04,
       "german": "– In Frankreich isst man gern Käse.",
-      "chinese": "– 在法国，人们喜欢吃奶酪。"
+      "chinese": "– 在法国，人们很喜欢吃奶酪。",
+      "liaisons": [
+        {
+          "phrase": "isst man",
+          "spoken": "iss-man [ɪs man]",
+          "type": "assimilation",
+          "note": "isst 词尾 /t/ 在 man 的鼻音 /m/ 前常被吞音同化，读作“iss-man”。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +183,15 @@
       "startTime": 34.16,
       "endTime": 36.2,
       "german": "– Ja, gar nicht so schlecht!",
-      "chinese": "– 是的，一点也不差！"
+      "chinese": "– 嗯，真挺不错的！",
+      "liaisons": [
+        {
+          "phrase": "gar nicht",
+          "spoken": "gaa nich [ɡaːɐ̯ nɪç]",
+          "type": "elision",
+          "note": "gar 中 r 音元音化，且 nicht 尾音 /t/ 在口语中常弱读脱落。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -123,7 +207,7 @@
       "startTime": 37.48,
       "endTime": 39.0,
       "german": "– Hier, gib her.",
-      "chinese": "– 给，给这里。"
+      "chinese": "– 来，给我吧。"
     },
     {
       "id": "c16",
@@ -131,7 +215,7 @@
       "startTime": 40.52,
       "endTime": 41.68,
       "german": "So.",
-      "chinese": "所以。"
+      "chinese": "好了。"
     },
     {
       "id": "c17",
@@ -139,7 +223,21 @@
       "startTime": 43.52,
       "endTime": 49.8,
       "german": "Also, Sushi isst man in Japan",
-      "chinese": "所以，你在日本吃寿司"
+      "chinese": "嗯，寿司是在日本吃的，",
+      "liaisons": [
+        {
+          "phrase": "isst man",
+          "spoken": "iss-man [ɪs man]",
+          "type": "assimilation",
+          "note": "isst 尾音 /t/ 在 /m/ 前弱化省去，顺滑连读成“iss-man”。"
+        },
+        {
+          "phrase": "man in",
+          "spoken": "ma-nin [man‿ɪn]",
+          "type": "linking",
+          "note": "man 尾音 /n/ 直接过渡到元音 in，不作喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +245,21 @@
       "startTime": 51.64,
       "endTime": 55.88,
       "german": "und in Italien isst man Pizza!",
-      "chinese": "在意大利，他们吃披萨！"
+      "chinese": "而在意大利人们吃披萨！",
+      "liaisons": [
+        {
+          "phrase": "und in",
+          "spoken": "un-din [ʊnt‿ɪn]",
+          "type": "linking",
+          "note": "und 与元音词 in 连读，形成顺滑的“un-din”听感。"
+        },
+        {
+          "phrase": "Italien isst",
+          "spoken": "I-ta-lien‿isst [iˈtaːli̯ən‿ɪst]",
+          "type": "linking",
+          "note": "Italien 词尾 /n/ 直接连向 isst 的元音，语流不断开。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +267,7 @@
       "startTime": 55.92,
       "endTime": 57.4,
       "german": "– Super!",
-      "chinese": "- 伟大的！"
+      "chinese": "– 太棒了！"
     },
     {
       "id": "c20",
@@ -163,7 +275,21 @@
       "startTime": 57.88,
       "endTime": 62.4,
       "german": "Und Nico, was isst man in Spanien?",
-      "chinese": "尼科，你在西班牙吃什么？"
+      "chinese": "尼科，那在西班牙人们吃什么？",
+      "liaisons": [
+        {
+          "phrase": "isst man",
+          "spoken": "iss-man [ɪs man]",
+          "type": "assimilation",
+          "note": "isst 词尾 /t/ 在 man 前常弱化脱落，听感类似“iss-man”。"
+        },
+        {
+          "phrase": "man in",
+          "spoken": "ma-nin [man‿ɪn]",
+          "type": "linking",
+          "note": "man 尾音 /n/ 与 in 连读，轻松滑入下一词。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +297,15 @@
       "startTime": 62.84,
       "endTime": 68.12,
       "german": "– In Spanien isst man Gazpacho!",
-      "chinese": "– 在西班牙，他们吃西班牙凉菜汤！"
+      "chinese": "– 在西班牙人们吃西班牙凉菜汤！",
+      "liaisons": [
+        {
+          "phrase": "isst man",
+          "spoken": "iss-man [ɪs man]",
+          "type": "assimilation",
+          "note": "isst 尾音 /t/ 在 /m/ 前弱化省去，直接连成“iss-man”。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +313,7 @@
       "startTime": 69.2,
       "endTime": 70.2,
       "german": "– Perfekt.",
-      "chinese": "- 完美的。"
+      "chinese": "– 完美。"
     },
     {
       "id": "c23",
@@ -187,7 +321,15 @@
       "startTime": 75.32,
       "endTime": 76.92,
       "german": "– Und du wohnst in Frankreich?",
-      "chinese": "– 你住在法国吗？"
+      "chinese": "– 那你住在法国吗？",
+      "liaisons": [
+        {
+          "phrase": "wohnst in",
+          "spoken": "wohns-tin [voːnst‿ɪn]",
+          "type": "linking",
+          "note": "wohnst 尾音 /t/ 与 in 连读成“wohns-tin”，注意尾音群不要丢。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +337,15 @@
       "startTime": 76.96,
       "endTime": 79.72,
       "german": "– Bald, ja. Ich habe da einen Job.",
-      "chinese": "– 很快，是的。我在那里有工作。"
+      "chinese": "– 快了，是的。我在那边找了份工作。",
+      "liaisons": [
+        {
+          "phrase": "einen Job",
+          "spoken": "ei-nn̩ Job [ˈaɪ̯nən dʒɔp]",
+          "type": "assimilation",
+          "note": "快语速下 einen 常缩合弱读成“ein”或鼻音“ei-nn̩”，一带而过。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +353,7 @@
       "startTime": 79.8,
       "endTime": 81.12,
       "german": "– Cool …",
-      "chinese": "- 凉爽的…"
+      "chinese": "– 真酷……"
     },
     {
       "id": "c26",
@@ -211,7 +361,7 @@
       "startTime": 81.96,
       "endTime": 83.52,
       "german": "– Na ja.",
-      "chinese": "- 那好吧。"
+      "chinese": "– 怎么说呢。"
     },
     {
       "id": "c27",
@@ -227,7 +377,7 @@
       "startTime": 90.0,
       "endTime": 91.56,
       "german": "– Ich auch.",
-      "chinese": "- 我也是。"
+      "chinese": "– 我也是。"
     }
   ]
 }

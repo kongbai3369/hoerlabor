@@ -11,7 +11,15 @@
       "startTime": 20.32,
       "endTime": 21.92,
       "german": "– Spielt ihr gut?",
-      "chinese": "– 你打得好吗？"
+      "chinese": "– 你们踢得好吗？",
+      "liaisons": [
+        {
+          "phrase": "Spielt ihr",
+          "spoken": "spiel-t‿ihr [ˈʃpiːlt‿iːɐ̯]",
+          "type": "linking",
+          "note": "动词词尾 t 与第二人称复数 ihr 词首元音连读，弱化喉塞音，听起来像 spiel-tihr。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,21 @@
       "startTime": 22.0,
       "endTime": 24.44,
       "german": "– Na ja, wir können leider nicht so oft trainieren.",
-      "chinese": "– 嗯，不幸的是我们不能经常训练。"
+      "chinese": "– 唔，可惜我们没法经常训练。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在口语中常弱读脱落，读成 nich，让后面语流更顺滑。"
+        },
+        {
+          "phrase": "können",
+          "spoken": "kön-n̩ [ˈkœnən]",
+          "type": "assimilation",
+          "note": "词尾 -en 在鼻音 n 后缩合并读成延长的成音节鼻音 [n̩]，不要刻意分开两音节。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,21 @@
       "startTime": 24.52,
       "endTime": 25.92,
       "german": "– Wie oft trainiert ihr?",
-      "chinese": "– 你多久训练一次？"
+      "chinese": "– 你们多久训练一次？",
+      "liaisons": [
+        {
+          "phrase": "Wie oft",
+          "spoken": "wie‿oft [viː‿ɔft]",
+          "type": "linking",
+          "note": "两个元音之间喉塞音弱化，自然滑音衔接，避免生硬停顿。"
+        },
+        {
+          "phrase": "trainiert ihr",
+          "spoken": "trai-nier-t‿ihr [tʁɛˈniːɐ̯t‿iːɐ̯]",
+          "type": "linking",
+          "note": "trainiert 词尾 t 与 ihr 词首元音连读，连成 trai-nier-tihr。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +71,15 @@
       "startTime": 26.08,
       "endTime": 28.04,
       "german": "– So zweimal im Monat?",
-      "chinese": "– 比如每月两次？"
+      "chinese": "– 大概一个月两次吧？",
+      "liaisons": [
+        {
+          "phrase": "im",
+          "spoken": "im [ɪm]",
+          "type": "contraction",
+          "note": "介词 in 与定冠词 dem 缩略为 im，在句中弱读带过，重音放在 Monat 上。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +87,21 @@
       "startTime": 28.16,
       "endTime": 31.2,
       "german": "Montag bis Freitag müssen alle arbeiten und haben Termine.",
-      "chinese": "周一到周五每个人都必须工作并有约会。"
+      "chinese": "周一到周五大家都得上班，还有很多事要忙。",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "口语中 haben 词尾 -en 与 b 同化为双唇鼻音 [m̩]，常听起来像单音节 ham。"
+        },
+        {
+          "phrase": "müssen",
+          "spoken": "müs-sn̩ [ˈmʏsn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在 s 后脱落元音 e，直接发成音节鼻音 [n̩]，收音轻快。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +109,27 @@
       "startTime": 31.4,
       "endTime": 34.12,
       "german": "Max und ich haben einen vollen Terminkalender und die anderen auch.",
-      "chinese": "麦克斯和我的日程很忙，其他人也是如此。"
+      "chinese": "麦克斯和我的日程都排得满满的，其他人也一样。",
+      "liaisons": [
+        {
+          "phrase": "und ich",
+          "spoken": "un-t‿ich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 词尾与元音开头的 ich 连读，弱化停顿，听感接近 un-tich。"
+        },
+        {
+          "phrase": "haben einen",
+          "spoken": "ha-bm̩‿ei-nən [ˈhaːbm̩‿aɪ̯nən]",
+          "type": "assimilation",
+          "note": "haben 弱读同化为 ham/habm 后顺滑连接后面的 einen，几乎不停顿。"
+        },
+        {
+          "phrase": "und die",
+          "spoken": "un-die [ʊn‿diː]",
+          "type": "assimilation",
+          "note": "und 词尾 d/t 在 die 的 d 前脱落合并，直接连读成 un-die。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +137,15 @@
       "startTime": 34.6,
       "endTime": 37.52,
       "german": "Wir können meistens nur samstags oder sonntags trainieren.",
-      "chinese": "我们通常只能在周六或周日训练。"
+      "chinese": "我们通常只能在周六或周日训练。",
+      "liaisons": [
+        {
+          "phrase": "können",
+          "spoken": "kön-n̩ [ˈkœnən]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音，两音节连成轻快的 könn'n，跟读时不要重读尾音。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +153,15 @@
       "startTime": 37.6,
       "endTime": 39.36,
       "german": "Oder mal abends unter der Woche.",
-      "chinese": "或者一周中晚上一次。"
+      "chinese": "或者工作日晚上抽空练一下。",
+      "liaisons": [
+        {
+          "phrase": "unter der",
+          "spoken": "un-tɐ dɐ [ˈʊntɐ dɐ]",
+          "type": "elision",
+          "note": "连续两个非重读词尾 -er 均弱化为轻短央元音 [ɐ]，语速较快，顺滑连过。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +169,15 @@
       "startTime": 40.92,
       "endTime": 43.44,
       "german": "– Aber wir sind nicht so schlecht, wie du denkst.",
-      "chinese": "– 但我们并没有你想象的那么糟糕。"
+      "chinese": "– 不过我们可没有你想的那么差。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "口语中 nicht 常脱落词尾 -t，轻读为 nich，语调自然下沉。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +185,21 @@
       "startTime": 44.36,
       "endTime": 45.88,
       "german": "– Wie lange spielt ihr schon zusammen?",
-      "chinese": "– 你们在一起玩多久了？"
+      "chinese": "– 你们一起踢球多久了？",
+      "liaisons": [
+        {
+          "phrase": "spielt ihr",
+          "spoken": "spiel-t‿ihr [ˈʃpiːlt‿iːɐ̯]",
+          "type": "linking",
+          "note": "词尾 t 与后面的 ihr 词首元音直接连读，避免中间断音。"
+        },
+        {
+          "phrase": "zusammen",
+          "spoken": "zu-sam-m̩ [t͡suˈzamm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在 m 后同化吸收，末尾双唇鼻音略微延长，读作 zu-sam-m̩。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +207,15 @@
       "startTime": 46.0,
       "endTime": 48.44,
       "german": "– Seit fünf Jahren. Ungefähr.",
-      "chinese": "– 五年了。大约。"
+      "chinese": "– 五年了，差不多吧。",
+      "liaisons": [
+        {
+          "phrase": "Jahren",
+          "spoken": "Jah-rn̩ [ˈjaːʁn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读省略 e，r 与 n 直接衔接成音节鼻音，听起来更紧凑。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +223,15 @@
       "startTime": 48.48,
       "endTime": 50.04,
       "german": "– Hey. Helft mal mit!",
-      "chinese": "-嘿。帮助我们！"
+      "chinese": "– 嘿，快来搭把手！",
+      "liaisons": [
+        {
+          "phrase": "Helft mal",
+          "spoken": "helf-mal [hɛlf(t) maːl]",
+          "type": "elision",
+          "note": "动词词尾 t 夹在 f 与 m 之间，快语速中常弱化或省音，直接过渡到 mal。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +239,15 @@
       "startTime": 50.64,
       "endTime": 53.4,
       "german": "Erst trainieren wir, dann wird gespielt.",
-      "chinese": "首先我们训练，然后我们比赛。"
+      "chinese": "我们先训练，然后再踢比赛。",
+      "liaisons": [
+        {
+          "phrase": "trainieren wir",
+          "spoken": "trai-nier-n̩ wir [tʁɛˈniːʁn̩ viːɐ̯]",
+          "type": "assimilation",
+          "note": "trainieren 词尾 -en 弱化压缩为成音节鼻音，紧接着带出轻读的 wir。"
+        }
+      ]
     }
   ]
 }

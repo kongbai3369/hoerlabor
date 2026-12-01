@@ -11,7 +11,27 @@
       "startTime": 7.84,
       "endTime": 15.8,
       "german": "– Also … ich sehe was, was du nicht siehst, und das ist … groß und rot.",
-      "chinese": "– 所以...我看到了一些你看不到的东西，那就是...又大又红。"
+      "chinese": "– 嗯……我看见一样你没看见的东西，它……又大又红。",
+      "liaisons": [
+        {
+          "phrase": "nicht siehst",
+          "spoken": "nich siehst [nɪç ziːst]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在日常语速中常弱读脱落，听起来接近 nich siehst。"
+        },
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 首元音直接连读，是高频连音搭配。"
+        },
+        {
+          "phrase": "groß und",
+          "spoken": "gro-ßund [ɡʁoːs‿ʊnt]",
+          "type": "linking",
+          "note": "groß 尾音与 und 首元音顺滑连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +39,15 @@
       "startTime": 19.88,
       "endTime": 21.44,
       "german": "– Das Auto.",
-      "chinese": "- 汽车。"
+      "chinese": "– 汽车。",
+      "liaisons": [
+        {
+          "phrase": "Das Auto",
+          "spoken": "da-sAuto [das‿ˈaʊ̯to]",
+          "type": "linking",
+          "note": "冠词 das 尾音 s 与 Auto 首元音连读，听感接近 da-sAuto。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +55,27 @@
       "startTime": 22.08,
       "endTime": 26.32,
       "german": "– Das Auto ist rot, aber es ist nicht groß, es ist klein.",
-      "chinese": "– 这辆车是红色的，但它不大，很小。"
+      "chinese": "– 那辆车是红色的，但它不大，它很小。",
+      "liaisons": [
+        {
+          "phrase": "Das Auto",
+          "spoken": "da-sAuto [das‿ˈaʊ̯to]",
+          "type": "linking",
+          "note": "das 尾音 s 与 Auto 开头元音顺滑连读，不作刻意停顿。"
+        },
+        {
+          "phrase": "es ist",
+          "spoken": "e-sist [ɛs‿ɪst]",
+          "type": "linking",
+          "note": "es 尾音 s 与 ist 首元音连读，常听作紧凑的 e-sist。"
+        },
+        {
+          "phrase": "nicht groß",
+          "spoken": "nich groß [nɪç ɡʁoːs]",
+          "type": "elision",
+          "note": "nicht 在辅音前常吞掉词尾 -t，轻读作 nich 再接 groß。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +83,7 @@
       "startTime": 30.36,
       "endTime": 31.48,
       "german": "– Das Haus.",
-      "chinese": "- 房子。"
+      "chinese": "– 房子。"
     },
     {
       "id": "c5",
@@ -43,7 +91,15 @@
       "startTime": 31.52,
       "endTime": 33.92,
       "german": "– Ja, richtig! Du bist dran.",
-      "chinese": "- 是的，对！轮到你了。"
+      "chinese": "– 对，答对了！轮到你了。",
+      "liaisons": [
+        {
+          "phrase": "bist dran",
+          "spoken": "bis dran [bɪs dʁan]",
+          "type": "elision",
+          "note": "bist 词尾 -t 在辅音 d 前常弱化，快速滑向后面的 dran。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +107,21 @@
       "startTime": 34.48,
       "endTime": 41.56,
       "german": "– Ich sehe was, was du nicht siehst, und das ist ... groß und klein.",
-      "chinese": "– 我看到了一些你看不到的东西，那就是……大大小小的。"
+      "chinese": "– 我看见一样你没看见的东西，它……又大又小。",
+      "liaisons": [
+        {
+          "phrase": "nicht siehst",
+          "spoken": "nich siehst [nɪç ziːst]",
+          "type": "elision",
+          "note": "nicht 在口语中常弱读脱落词尾 -t，轻滑过渡到 siehst。"
+        },
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 首元音连读，整组发音轻快连贯。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +129,7 @@
       "startTime": 42.6,
       "endTime": 44.72,
       "german": "– Ich glaube nicht …",
-      "chinese": "- 我不相信……"
+      "chinese": "– 应该不是吧……"
     },
     {
       "id": "c8",
@@ -67,7 +137,21 @@
       "startTime": 45.12,
       "endTime": 52.96,
       "german": "– Ah! Ich sehe was, was du nicht siehst, und das ist ... groß und gelb.",
-      "chinese": "- 呃！我看到了一些你看不到的东西，它……又大又黄。"
+      "chinese": "– 啊！我看见一样你没看见的东西，它……又大又黄。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 与 ist 跨词连读成 da-sist，弱化 ist 前的喉塞音。"
+        },
+        {
+          "phrase": "groß und",
+          "spoken": "gro-ßund [ɡʁoːs‿ʊnt]",
+          "type": "linking",
+          "note": "groß 尾音 ß 与 und 首元音连读，过渡自然顺滑。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +159,7 @@
       "startTime": 54.36,
       "endTime": 55.36,
       "german": "– Das Haus.",
-      "chinese": "- 房子。"
+      "chinese": "– 房子。"
     },
     {
       "id": "c10",
@@ -83,7 +167,7 @@
       "startTime": 55.4,
       "endTime": 56.48,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 对。"
     },
     {
       "id": "c11",
@@ -91,7 +175,15 @@
       "startTime": 61.92,
       "endTime": 65.92,
       "german": "– Das hier ist die August-Straußberg-Gasse 23.",
-      "chinese": "– 这里是 August-Straußberg-Gasse 23。"
+      "chinese": "– 这里就是奥古斯特·施特劳斯伯格巷 23 号。",
+      "liaisons": [
+        {
+          "phrase": "hier ist",
+          "spoken": "hie-rist [hiːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "hier 尾音轻滑连向 ist 首元音，听感接近 hie-rist。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +191,15 @@
       "startTime": 66.48,
       "endTime": 68.4,
       "german": "Aber wo ist der Fahrradladen?",
-      "chinese": "但是自行车店在哪里？"
+      "chinese": "可是自行车店在哪儿呢？",
+      "liaisons": [
+        {
+          "phrase": "ist der",
+          "spoken": "is der [ɪs dɛɐ̯]",
+          "type": "elision",
+          "note": "ist 在冠词 der 前常弱读脱落词尾 -t，轻读为 is der。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +207,15 @@
       "startTime": 70.08,
       "endTime": 71.52,
       "german": "– Hier ist kein Fahrradladen.",
-      "chinese": "– 这里没有自行车店。"
+      "chinese": "– 这里没有自行车店。",
+      "liaisons": [
+        {
+          "phrase": "Hier ist",
+          "spoken": "hie-rist [hiːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "hier 尾音与 ist 首元音连读，省去词间停顿，重音留在后面。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +223,15 @@
       "startTime": 71.56,
       "endTime": 73.68,
       "german": "– Ja, aber wir sind richtig.",
-      "chinese": "– 是的，但我们是对的。"
+      "chinese": "– 对，可我们没找错地方啊。",
+      "liaisons": [
+        {
+          "phrase": "sind richtig",
+          "spoken": "sin richtig [zɪn ˈʁɪçtɪç]",
+          "type": "elision",
+          "note": "sind 在辅音前常弱读脱落词尾 -d，读成轻快的 sin richtig。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +239,21 @@
       "startTime": 74.36,
       "endTime": 80.04,
       "german": "– Ich sehe was, was du nicht siehst, … und das ist nicht da.",
-      "chinese": "– 我看到了一些你看不到的东西……但它并不在那里。"
+      "chinese": "– 我看见一样你没看见的东西……可它并不在这儿。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 顺滑连读，语流不断。"
+        },
+        {
+          "phrase": "ist nicht",
+          "spoken": "is nich [ɪs nɪç]",
+          "type": "elision",
+          "note": "连续功能词中 ist 和 nicht 词尾 -t 均常弱读脱落，接近 is nich。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +261,21 @@
       "startTime": 82.92,
       "endTime": 85.8,
       "german": "– Die Adresse ist falsch. Es gibt hier wirklich keinen Fahrradladen.",
-      "chinese": "– 地址不正确。这里真的没有自行车店。"
+      "chinese": "– 地址错了。这里真的没有自行车店。",
+      "liaisons": [
+        {
+          "phrase": "Die Adresse",
+          "spoken": "die-Adresse [diː‿aˈdʁɛsə]",
+          "type": "linking",
+          "note": "冠词 die 与 Adresse 首元音间弱化喉塞音，顺滑连读。"
+        },
+        {
+          "phrase": "Es gibt",
+          "spoken": "es gip [ɛs ɡɪp]",
+          "type": "elision",
+          "note": "口语中 gibt 词尾 -t 常轻化弱读，整体语速紧凑。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +283,15 @@
       "startTime": 85.84,
       "endTime": 89.16,
       "german": "Es tut mir leid, Nico … Komm!",
-      "chinese": "对不起，尼科...来吧！"
+      "chinese": "真抱歉，尼科……走吧！",
+      "liaisons": [
+        {
+          "phrase": "tut mir",
+          "spoken": "tut-mir [ˈtuːt miːɐ̯]",
+          "type": "assimilation",
+          "note": "tut 与双唇音 mir 紧密衔接，词尾 t 不爆破停顿，直接滑入下一词。"
+        }
+      ]
     }
   ]
 }

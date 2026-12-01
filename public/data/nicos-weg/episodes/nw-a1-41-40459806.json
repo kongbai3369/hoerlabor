@@ -11,7 +11,15 @@
       "startTime": 8.68,
       "endTime": 11.04,
       "german": "– Vielen Dank für die Sachen. Ich gebe sie dir bald zurück, ja?",
-      "chinese": "– 谢谢你的事情。我很快就会还给你，好吗？"
+      "chinese": "– 非常感谢你的这些衣物。我很快就会还给你，好吗？",
+      "liaisons": [
+        {
+          "phrase": "Vielen Dank",
+          "spoken": "vie-ln̩ Dank [ˈfiːln̩ daŋk]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 [n̩]，语速快时与后词顺滑衔接。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -27,7 +35,21 @@
       "startTime": 11.92,
       "endTime": 13.96,
       "german": "Die zwei T-Shirts und die Hose kannst du behalten.",
-      "chinese": "你可以保留两件T恤和裤子。"
+      "chinese": "这两件T恤和这条裤子你可以留着。",
+      "liaisons": [
+        {
+          "phrase": "kannst du",
+          "spoken": "kanns-te / kanns-tu [ˈkanstə]",
+          "type": "contraction",
+          "note": "第二人称动词尾 -st 与 du 缩略融合，口语常读作 kannste。"
+        },
+        {
+          "phrase": "und die",
+          "spoken": "un die [ʊn diː]",
+          "type": "elision",
+          "note": "und 在辅音 d 前常弱读脱落词尾 -d，直接与 die 连读。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +57,21 @@
       "startTime": 14.0,
       "endTime": 17.0,
       "german": "Die Tasche und die Jacke brauche ich unbedingt zurück.",
-      "chinese": "我绝对需要拿回包和夹克。"
+      "chinese": "这个包和这件夹克我一定要拿回来。",
+      "liaisons": [
+        {
+          "phrase": "und die",
+          "spoken": "un die [ʊn diː]",
+          "type": "elision",
+          "note": "und 在 die 前常弱读省去词尾 -d，听感直接连成 un-die。"
+        },
+        {
+          "phrase": "brauche ich",
+          "spoken": "brauch-ich [ˈbʁaʊx‿ɪç]",
+          "type": "elision",
+          "note": "口语中第一人称动词尾 -e 常脱落，并与 ich 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +79,15 @@
       "startTime": 17.04,
       "endTime": 18.96,
       "german": "– Auf jeden Fall. Danke! – Ja!",
-      "chinese": "- 无论如何。谢谢！ - 是的！"
+      "chinese": "– 一定会的。谢谢！ – 好的！",
+      "liaisons": [
+        {
+          "phrase": "Auf jeden Fall",
+          "spoken": "au-fje-dn̩ Fall [aʊf ˈjeːdn̩ fal]",
+          "type": "assimilation",
+          "note": "auf 尾音顺滑过渡，jeden 词尾弱化为鼻音 [n̩]，整组一气呵成。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +95,21 @@
       "startTime": 19.24,
       "endTime": 23.0,
       "german": "Oh, schon zehn Uhr. Ich muss unbedingt noch etwas für unseren Urlaub einkaufen.",
-      "chinese": "哦，已经十点了。我肯定要为我们的假期买点东西。"
+      "chinese": "哦，已经十点了。我一定得再去为我们的度假买点东西。",
+      "liaisons": [
+        {
+          "phrase": "zehn Uhr",
+          "spoken": "zeh-nUhr [t͡seːn‿ˈuːɐ̯]",
+          "type": "linking",
+          "note": "快语速下喉塞音弱化，zehn 尾音 n 直接滑入 Uhr 的元音。"
+        },
+        {
+          "phrase": "noch etwas",
+          "spoken": "no-chet-was [nɔx‿ˈɛtvas]",
+          "type": "linking",
+          "note": "前词尾音 ch 与后词首元音 e 跨词连读，减弱元音前停顿。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +117,15 @@
       "startTime": 23.08,
       "endTime": 26.92,
       "german": "Lisa, was brauchen wir? Sonnencreme, Saft …",
-      "chinese": "丽莎，我们需要什么？防晒霜、果汁……"
+      "chinese": "丽莎，我们需要什么？防晒霜、果汁……",
+      "liaisons": [
+        {
+          "phrase": "brauchen wir",
+          "spoken": "brau-chn̩ wir [ˈbʁaʊxn̩ viːɐ̯]",
+          "type": "assimilation",
+          "note": "brauchen 词尾 -en 弱化为成音节鼻音 [n̩]，与 wir 紧凑连读。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +133,15 @@
       "startTime": 26.96,
       "endTime": 28.56,
       "german": "– Wo kaufst du ein?",
-      "chinese": "– 你在哪里购物？"
+      "chinese": "– 你去哪儿买东西？",
+      "liaisons": [
+        {
+          "phrase": "kaufst du",
+          "spoken": "kaufs-te / kaufs-tu [ˈkaʊfstə]",
+          "type": "contraction",
+          "note": "动词尾 -st 与 du 在快语速中缩略合并，听感接近 kaufste。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +149,21 @@
       "startTime": 28.76,
       "endTime": 31.2,
       "german": "– Ich kaufe im Supermarkt um die Ecke ein.",
-      "chinese": "– 我在拐角处的超市购物。"
+      "chinese": "– 我去拐角处的超市买。",
+      "liaisons": [
+        {
+          "phrase": "kaufe im",
+          "spoken": "kau-fe-im [ˈkaʊfə‿ɪm]",
+          "type": "linking",
+          "note": "kaufe 尾音与 im 在语流中顺滑衔接，弱化元音前的喉塞音。"
+        },
+        {
+          "phrase": "Supermarkt um",
+          "spoken": "Su-per-mark-tum [ˈzuːpɐmaʁkt‿ʊm]",
+          "type": "linking",
+          "note": "前词尾辅音 t 与后词首元音 u 跨词连读，听感接近 Supermark-tum。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +171,7 @@
       "startTime": 31.24,
       "endTime": 33.08,
       "german": "– Ja, dann bring doch bitte noch Wasser mit.",
-      "chinese": "– 是的，那么请带上水。"
+      "chinese": "– 好，那麻烦你再顺便带点水吧。"
     },
     {
       "id": "c11",
@@ -91,7 +179,7 @@
       "startTime": 33.12,
       "endTime": 34.4,
       "german": "– Okay!",
-      "chinese": "- 好的！"
+      "chinese": "– 好的！"
     },
     {
       "id": "c12",
@@ -99,7 +187,7 @@
       "startTime": 49.24,
       "endTime": 50.32,
       "german": "– Emma?",
-      "chinese": "——艾玛？"
+      "chinese": "– 艾玛？"
     },
     {
       "id": "c13",
@@ -107,7 +195,7 @@
       "startTime": 50.36,
       "endTime": 51.68,
       "german": "– Ja?",
-      "chinese": "- 是的？"
+      "chinese": "– 嗯？"
     },
     {
       "id": "c14",
@@ -115,7 +203,15 @@
       "startTime": 52.6,
       "endTime": 54.32,
       "german": "– Ich habe ein Geschenk für dich!",
-      "chinese": "– 我有一份礼物给你！"
+      "chinese": "– 我给你准备了一份礼物！",
+      "liaisons": [
+        {
+          "phrase": "habe ein",
+          "spoken": "ha-bein [haːp‿aɪn]",
+          "type": "elision",
+          "note": "口语中 habe 词尾 -e 常弱读脱落，并与后续 ein 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +219,7 @@
       "startTime": 54.36,
       "endTime": 54.76,
       "german": "– Echt?",
-      "chinese": "- 真的吗？"
+      "chinese": "– 真的吗？"
     },
     {
       "id": "c16",
@@ -131,7 +227,7 @@
       "startTime": 54.8,
       "endTime": 56.0,
       "german": "– Mhm! – Cool!",
-      "chinese": "– 嗯！ - 凉爽的！"
+      "chinese": "– 嗯哼！ – 太酷了！"
     },
     {
       "id": "c17",
@@ -139,7 +235,7 @@
       "startTime": 60.28,
       "endTime": 61.24,
       "german": "– Dein Bild!",
-      "chinese": "– 你的照片！"
+      "chinese": "– 你的画！"
     },
     {
       "id": "c18",
@@ -147,7 +243,7 @@
       "startTime": 61.32,
       "endTime": 63.24,
       "german": "– Ja, für dich!",
-      "chinese": "– 是的，为了你！"
+      "chinese": "– 对，送给你的！"
     },
     {
       "id": "c19",
@@ -155,7 +251,15 @@
       "startTime": 63.8,
       "endTime": 66.32,
       "german": "– Ich habe auch ein Geschenk für dich.",
-      "chinese": "– 我也有一份礼物给你。"
+      "chinese": "– 我也给你准备了一份礼物。",
+      "liaisons": [
+        {
+          "phrase": "habe auch",
+          "spoken": "ha-bauch [haːp‿aʊx]",
+          "type": "elision",
+          "note": "habe 词尾 -e 在日常口语中常脱落，直接与 auch 连成一音节感。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +267,15 @@
       "startTime": 68.56,
       "endTime": 71.92,
       "german": "Hier, ein Notizbuch. Für alle neuen Wörter auf Deutsch.",
-      "chinese": "在这里，一个笔记本。对于所有德语新单词。"
+      "chinese": "给你，一个笔记本，用来记所有新的德语单词。",
+      "liaisons": [
+        {
+          "phrase": "Wörter auf",
+          "spoken": "Wör-te-rauf [ˈvœʁtɐ‿aʊf]",
+          "type": "linking",
+          "note": "词尾弱化元音 -er [ɐ] 与后续元音 auf 自然滑音连读。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +283,7 @@
       "startTime": 74.36,
       "endTime": 76.72,
       "german": "Und Seifenblasen!",
-      "chinese": "还有肥皂泡！"
+      "chinese": "还有泡泡水！"
     },
     {
       "id": "c22",
@@ -187,7 +299,15 @@
       "startTime": 78.48,
       "endTime": 80.36,
       "german": "– Wo wohnst du jetzt?",
-      "chinese": "- 你现在住在哪里？"
+      "chinese": "– 你现在住在哪里？",
+      "liaisons": [
+        {
+          "phrase": "wohnst du",
+          "spoken": "wohns-te / wohns-tu [ˈvoːnstə]",
+          "type": "contraction",
+          "note": "动词尾 -st 与 du 常在口语中缩略融合，听感接近 wohnste。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +315,7 @@
       "startTime": 80.4,
       "endTime": 82.28,
       "german": "– Ich wohne bei Frau Kohlhaas.",
-      "chinese": "– 我和科尔哈斯夫人住在一起。"
+      "chinese": "– 我住在科尔哈斯太太家。"
     },
     {
       "id": "c25",
@@ -203,7 +323,21 @@
       "startTime": 82.32,
       "endTime": 84.52,
       "german": "Sie ist sehr nett und wohnt in der Kälberstraße.",
-      "chinese": "她非常友善，住在 Kälberstrasse。"
+      "chinese": "她人很好，住在 Kälberstraße。",
+      "liaisons": [
+        {
+          "phrase": "Sie ist",
+          "spoken": "sie-ist [ziː‿ɪst]",
+          "type": "linking",
+          "note": "元音间喉塞音弱化，sie 与 ist 连贯滑读，ist 尾音亦常轻化。"
+        },
+        {
+          "phrase": "wohnt in",
+          "spoken": "wohn-tin [ˈvoːnt‿ɪn]",
+          "type": "linking",
+          "note": "wohnt 尾音 t 与 in 首元音跨词连读，听感顺滑不卡顿。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +345,15 @@
       "startTime": 84.56,
       "endTime": 86.84,
       "german": "– Kälberstraße? Wo ist das?",
-      "chinese": "– 小牛街？哪里是？"
+      "chinese": "– Kälberstraße？那在哪里？",
+      "liaisons": [
+        {
+          "phrase": "ist das",
+          "spoken": "is das [ɪs das]",
+          "type": "elision",
+          "note": "快语速口语中 ist 词尾 -t 常弱读脱落，直接连成 is-das。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +361,7 @@
       "startTime": 93.52,
       "endTime": 95.04,
       "german": "– Hier, da!",
-      "chinese": "– 这里，那里！"
+      "chinese": "– 这儿，就在这儿！"
     },
     {
       "id": "c28",
@@ -227,7 +369,15 @@
       "startTime": 96.48,
       "endTime": 98.68,
       "german": "– Da ist der Friedensplatz.",
-      "chinese": "– 有和平广场。"
+      "chinese": "– 那边是和平广场（Friedensplatz）。",
+      "liaisons": [
+        {
+          "phrase": "Da ist",
+          "spoken": "da-is [daː‿ɪs(t)]",
+          "type": "linking",
+          "note": "da 与 ist 在口语中连贯滑读，且 ist 词尾 -t 常略微弱化。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +385,21 @@
       "startTime": 98.72,
       "endTime": 100.48,
       "german": "Da arbeiten Max und Tarek.",
-      "chinese": "马克斯和塔里克在那里工作。"
+      "chinese": "马克斯和塔里克在那里工作。",
+      "liaisons": [
+        {
+          "phrase": "arbeiten Max",
+          "spoken": "ar-bei-tn̩ Max [ˈaʁbaɪ̯tn̩ maks]",
+          "type": "assimilation",
+          "note": "arbeiten 词尾 -en 弱化为成音节鼻音 [n̩]，与 Max 紧凑衔接。"
+        },
+        {
+          "phrase": "und Tarek",
+          "spoken": "un Tarek [ʊn ˈtaːʁɛk]",
+          "type": "elision",
+          "note": "und 词尾 -d 在辅音 T 前常弱读脱落，直接读作 un Tarek。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +407,15 @@
       "startTime": 100.52,
       "endTime": 103.2,
       "german": "Ich arbeite neben dem Theater.",
-      "chinese": "我在剧院外工作。"
+      "chinese": "我在剧院旁边工作。",
+      "liaisons": [
+        {
+          "phrase": "Ich arbeite",
+          "spoken": "i-char-bei-te [ɪç‿ˈaʁbaɪ̯tə]",
+          "type": "linking",
+          "note": "ich 尾音 ch 与 arbeite 首元音弱化喉塞音后跨词连读。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +423,21 @@
       "startTime": 103.24,
       "endTime": 107.4,
       "german": "Und die Kälberstraße ist in der Nähe vom Restaurant und der Sprachschule.",
-      "chinese": "Kälberstrasse 靠近餐厅和语言学校。"
+      "chinese": "而 Kälberstraße 就在餐厅和语言学校附近。",
+      "liaisons": [
+        {
+          "phrase": "Und die",
+          "spoken": "un die [ʊn diː]",
+          "type": "elision",
+          "note": "und 词尾 -d 在 die 前常弱读脱落，听感直接连成 un die。"
+        },
+        {
+          "phrase": "ist in",
+          "spoken": "is-tin [ɪst‿ɪn]",
+          "type": "linking",
+          "note": "ist 尾音与 in 跨词连读，减弱元音前的喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +445,21 @@
       "startTime": 107.48,
       "endTime": 110.56,
       "german": "– Und hier ist die Polizeistation. Hier arbeitet Opa.",
-      "chinese": "– 这里是警察局。爷爷在这里工作。"
+      "chinese": "– 这里是警察局，爷爷就在这里工作。",
+      "liaisons": [
+        {
+          "phrase": "hier ist",
+          "spoken": "hie-rist [hiːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "hier 尾音与 ist 首元音跨词连读，喉塞音弱化。"
+        },
+        {
+          "phrase": "Hier arbeitet",
+          "spoken": "hie-rar-bei-tet [hiːɐ̯‿ˈaʁbaɪ̯tət]",
+          "type": "linking",
+          "note": "hier 尾音与 arbeitet 首元音顺滑连读，语流不断开。"
+        }
+      ]
     },
     {
       "id": "c33",

@@ -11,7 +11,15 @@
       "startTime": 7.48,
       "endTime": 8.8,
       "german": "– Guten Morgen, Inge.",
-      "chinese": "– 早上好，英格。"
+      "chinese": "– 早上好，英格。",
+      "liaisons": [
+        {
+          "phrase": "Guten Morgen",
+          "spoken": "gu-tn̩ Mor-gn̩ [ˈɡuːtn̩ ˈmɔʁɡn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化同化为鼻音成音节 [tn̩] 与 [ɡn̩]，连读更顺滑。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 9.2,
       "endTime": 11.24,
       "german": "– Guten Morgen, Nico!",
-      "chinese": "– 早上好，尼科！"
+      "chinese": "– 早上好，尼科！",
+      "liaisons": [
+        {
+          "phrase": "Guten Morgen",
+          "spoken": "gu-tn̩ Mor-gn̩ [ˈɡuːtn̩ ˈmɔʁɡn̩]",
+          "type": "assimilation",
+          "note": "非重读词尾 -en 弱化同化为鼻音成音节，日常问候语速极快。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,21 @@
       "startTime": 12.32,
       "endTime": 14.2,
       "german": "Wie siehst du denn aus?",
-      "chinese": "那么，你看起来像什么？"
+      "chinese": "你怎么穿成这样啊？",
+      "liaisons": [
+        {
+          "phrase": "siehst du",
+          "spoken": "siehs-du [ˈziːsdu]",
+          "type": "assimilation",
+          "note": "t 与后面的 d 相邻发生同化脱落，听感接近 siehs-du。"
+        },
+        {
+          "phrase": "denn aus",
+          "spoken": "den-naus [dɛn‿aʊ̯s]",
+          "type": "linking",
+          "note": "denn 词尾 n 与后面元音 aus 弱化喉塞音直接连读。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +65,7 @@
       "startTime": 15.16,
       "endTime": 16.16,
       "german": "– Wie bitte?",
-      "chinese": "- 对不起，什么？"
+      "chinese": "– 啊？怎么了？"
     },
     {
       "id": "c5",
@@ -43,7 +73,15 @@
       "startTime": 16.52,
       "endTime": 19.76,
       "german": "– Ich meine … Hast du den Pullover gekauft?",
-      "chinese": "– 我的意思是……你买了这件毛衣吗？"
+      "chinese": "– 我是说……这件毛衣是你买的吗？",
+      "liaisons": [
+        {
+          "phrase": "Hast du",
+          "spoken": "has-tu / has-te [ˈhastʊ / ˈhastə]",
+          "type": "contraction",
+          "note": "hast 与 du 在口语中高频融合，t 与 d 合并，常听作 haste。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +89,15 @@
       "startTime": 19.8,
       "endTime": 20.84,
       "german": "Ist der neu?",
-      "chinese": "是新的吗？"
+      "chinese": "是新买的吗？",
+      "liaisons": [
+        {
+          "phrase": "Ist der",
+          "spoken": "is der [ɪs dɛɐ̯]",
+          "type": "elision",
+          "note": "ist 词尾的 t 在辅音 d 前弱读脱落，只发 is 后顺接 der。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +105,15 @@
       "startTime": 20.88,
       "endTime": 23.04,
       "german": "– Nein, das ist kein neuer Pullover.",
-      "chinese": "– 不，这不是一件新毛衣。"
+      "chinese": "– 不是，这不是新毛衣。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 词尾 s 与 ist 词首元音弱化喉塞音连读，ist 尾音 t 常轻读。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +121,15 @@
       "startTime": 23.12,
       "endTime": 25.84,
       "german": "Der Pullover ist von Sebastian. Meine Sachen sind …",
-      "chinese": "这件毛衣来自塞巴斯蒂安。我的东西是..."
+      "chinese": "这件毛衣是塞巴斯蒂安的。我的衣物……",
+      "liaisons": [
+        {
+          "phrase": "ist von",
+          "spoken": "is von [ɪs fɔn]",
+          "type": "elision",
+          "note": "ist 词尾 t 在辅音 f 前常弱读脱落，语流顺滑连向 von。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +137,7 @@
       "startTime": 25.88,
       "endTime": 28.24,
       "german": "– ... in deiner Tasche, ja, ja.",
-      "chinese": "– ...在你的口袋里，是的，是的。"
+      "chinese": "– ……在你的包里，是啊，是啊。"
     },
     {
       "id": "c10",
@@ -83,7 +145,15 @@
       "startTime": 28.84,
       "endTime": 31.36,
       "german": "Aber der Pullover ist viel zu groß.",
-      "chinese": "但这件毛衣太大了。"
+      "chinese": "不过这件毛衣也太大了。",
+      "liaisons": [
+        {
+          "phrase": "ist viel",
+          "spoken": "is viel [ɪs fiːl]",
+          "type": "elision",
+          "note": "ist 词尾 t 在辅音 f 前弱读脱落，顺滑连向后面的 viel。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +161,21 @@
       "startTime": 31.4,
       "endTime": 34.52,
       "german": "Und die Farbe! Ist das jetzt in?",
-      "chinese": "还有颜色！那是现在吗？"
+      "chinese": "还有这颜色！现在流行这个吗？",
+      "liaisons": [
+        {
+          "phrase": "Und die",
+          "spoken": "un die [ʊn diː]",
+          "type": "assimilation",
+          "note": "und 词尾 d 与 die 声母 d 同化合并，只保留一次轻快爆破。"
+        },
+        {
+          "phrase": "jetzt in",
+          "spoken": "jetz-in [ˈjɛts‿ɪn]",
+          "type": "elision",
+          "note": "jetzt 词尾 t 常脱落，以 ts 直接连读后面的元音 in。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +183,21 @@
       "startTime": 34.84,
       "endTime": 36.12,
       "german": "– Das weiß ich nicht.",
-      "chinese": "- 我不知道。"
+      "chinese": "– 这我可不知道。",
+      "liaisons": [
+        {
+          "phrase": "weiß ich",
+          "spoken": "wei-ßich [ˈvaɪ̯s‿ɪç]",
+          "type": "linking",
+          "note": "weiß 词尾 s 与 ich 弱化喉塞音连读，听感像一个整体。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在口语收尾时常弱读甚至脱落，读作 nich。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +205,15 @@
       "startTime": 36.36,
       "endTime": 39.4,
       "german": "– Ich finde den Pullover nicht so schön.",
-      "chinese": "– 我觉得这件毛衣不太好看。"
+      "chinese": "– 我觉得这件毛衣不太好看。",
+      "liaisons": [
+        {
+          "phrase": "nicht so",
+          "spoken": "nich so [nɪç zoː]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在辅音 s 前常脱落，直接过渡到后面的 so。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +221,15 @@
       "startTime": 41.92,
       "endTime": 44.12,
       "german": "Du brauchst neue Sachen zum Anziehen.",
-      "chinese": "你需要新的衣服来穿。"
+      "chinese": "你需要几件新衣服穿。",
+      "liaisons": [
+        {
+          "phrase": "zum",
+          "spoken": "zum [tsʊm]",
+          "type": "contraction",
+          "note": "介词 zu 与定冠词 dem 的标准口语缩合，非重读时短促带过。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +237,27 @@
       "startTime": 44.16,
       "endTime": 50.16,
       "german": "Du brauchst ein schickes Hemd und einen warmen Pullover und eine schöne Hose.",
-      "chinese": "你需要一件漂亮的衬衫、一件温暖的毛衣和漂亮的裤子。"
+      "chinese": "你得有件体面的衬衫、一件暖和的毛衣，还有一条好看的裤子。",
+      "liaisons": [
+        {
+          "phrase": "und einen",
+          "spoken": "u-neinen [ʊn‿ˈaɪ̯nən]",
+          "type": "linking",
+          "note": "und 尾音 d 脱落，n 与后面 einen 的词首元音直接连读。"
+        },
+        {
+          "phrase": "warmen",
+          "spoken": "war-mn̩ [ˈvaʁmn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化同化为双唇鼻音成音节 [mn̩]，念起来紧凑。"
+        },
+        {
+          "phrase": "und eine",
+          "spoken": "u-neine [ʊn‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "und 尾音 d 脱落，n 与 eine 词首元音弱化喉塞音连读。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +265,15 @@
       "startTime": 52.0,
       "endTime": 54.96,
       "german": "Ach Nico, kannst du gleich Brötchen kaufen?",
-      "chinese": "哦，尼科，你现在可以买一些面包卷吗？"
+      "chinese": "对了尼科，你待会儿能顺便去买些小面包吗？",
+      "liaisons": [
+        {
+          "phrase": "kannst du",
+          "spoken": "kanns-tu / kanns-te [ˈkanstʊ / ˈkanstə]",
+          "type": "contraction",
+          "note": "kannst 与 du 口语高频融合缩略，t 与 d 合并常听作 kannste。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +281,7 @@
       "startTime": 55.96,
       "endTime": 57.32,
       "german": "– Ja, gerne!",
-      "chinese": "- 是的，很高兴！"
+      "chinese": "– 好啊，我很乐意！"
     },
     {
       "id": "c18",
@@ -147,7 +289,15 @@
       "startTime": 57.36,
       "endTime": 61.12,
       "german": "– Das ist lieb von dir! Kauf bitte dunkle Brötchen.",
-      "chinese": "- 你真是太好了！请购买深色卷。"
+      "chinese": "– 你真好！请买深色小面包。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 词尾 s 与 ist 弱化喉塞音连读，ist 尾音 t 常轻读。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +305,15 @@
       "startTime": 61.16,
       "endTime": 62.56,
       "german": "Die schmecken am besten.",
-      "chinese": "他们的味道最好。"
+      "chinese": "那种最好吃。",
+      "liaisons": [
+        {
+          "phrase": "am besten",
+          "spoken": "am bes-tn̩ [am ˈbɛstn̩]",
+          "type": "contraction",
+          "note": "am 为 an + dem 缩合，besten 词尾 -en 同化为成音节 [tn̩]。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -179,7 +337,15 @@
       "startTime": 86.0,
       "endTime": 90.88,
       "german": "– Selma! Ist das …?",
-      "chinese": "– 塞尔玛！那是……？"
+      "chinese": "– 塞尔玛！那是……？",
+      "liaisons": [
+        {
+          "phrase": "Ist das",
+          "spoken": "is das [ɪs das]",
+          "type": "elision",
+          "note": "ist 词尾 t 在 d 前常弱读脱落，直接顺滑连向后面的 das。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +353,7 @@
       "startTime": 90.92,
       "endTime": 92.56,
       "german": "– ... deine Tasche?",
-      "chinese": "– ...你的包？"
+      "chinese": "– ……你的包吗？"
     }
   ]
 }

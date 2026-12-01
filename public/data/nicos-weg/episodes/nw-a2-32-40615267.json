@@ -11,7 +11,7 @@
       "startTime": 8.52,
       "endTime": 11.16,
       "german": "– Mailbox: speichern.",
-      "chinese": "– 邮箱：保存。"
+      "chinese": "– 语音信箱：保存。"
     },
     {
       "id": "c2",
@@ -19,7 +19,7 @@
       "startTime": 13.96,
       "endTime": 17.56,
       "german": "So, der Nächste ...",
-      "chinese": "那么，下一篇..."
+      "chinese": "好了，下一个……"
     },
     {
       "id": "c3",
@@ -27,7 +27,7 @@
       "startTime": 24.84,
       "endTime": 25.68,
       "german": "– Ja?",
-      "chinese": "- 是的？"
+      "chinese": "– 喂？"
     },
     {
       "id": "c4",
@@ -35,7 +35,15 @@
       "startTime": 25.88,
       "endTime": 27.44,
       "german": "– Guten Tag, González hier …",
-      "chinese": "– 你好，冈萨雷斯在这里……"
+      "chinese": "– 您好，我是冈萨雷斯……",
+      "liaisons": [
+        {
+          "phrase": "Guten Tag",
+          "spoken": "gu-tn̩ Tak [ˈɡuːtn̩ taːk]",
+          "type": "assimilation",
+          "note": "guten 尾音 -en 弱化为成音节 -n̩，与 Tag 连贯读作“gu-tn̩ Tak”。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +51,21 @@
       "startTime": 27.48,
       "endTime": 31.56,
       "german": "– Na endlich! Wissen Sie, wie oft ich heute schon angerufen habe?",
-      "chinese": "- 终于好了！你知道我今天打了多少电话吗？"
+      "chinese": "– 总算接通了！您知道我今天已经打过多少次电话了吗？",
+      "liaisons": [
+        {
+          "phrase": "Wissen Sie",
+          "spoken": "wis-sn̩-Sie [ˈvɪsn̩ ziː]",
+          "type": "assimilation",
+          "note": "wissen 词尾弱化为成音节 -n̩，紧接 Sie 顺滑过渡。"
+        },
+        {
+          "phrase": "oft ich",
+          "spoken": "of-tich [ɔft‿ɪç]",
+          "type": "linking",
+          "note": "oft 尾音 -t 直接连入 ich，不带明显喉塞音，读作“of-tich”。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +73,7 @@
       "startTime": 31.6,
       "endTime": 33.6,
       "german": "– Entschuldigung, ich war beschäftigt.",
-      "chinese": "– 抱歉，我很忙。"
+      "chinese": "– 抱歉，我刚才一直在忙。"
     },
     {
       "id": "c7",
@@ -59,7 +81,15 @@
       "startTime": 33.68,
       "endTime": 36.36,
       "german": "– Das hoffe ich. Ich möchte mich beschweren.",
-      "chinese": "- 我希望如此。我想投诉。"
+      "chinese": "– 但愿如此。我要投诉。",
+      "liaisons": [
+        {
+          "phrase": "hoffe ich",
+          "spoken": "hoff-ich [hɔf‿ɪç]",
+          "type": "elision",
+          "note": "动词词尾 -e 在 ich 前常脱落，与 ff 连读为“hoff-ich”。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +97,15 @@
       "startTime": 36.52,
       "endTime": 38.72,
       "german": "– Ja, das haben Sie in der Mail schon geschrieben.",
-      "chinese": "– 是的，您已经在电子邮件中写到了。"
+      "chinese": "– 是的，您在邮件里已经写过了。",
+      "liaisons": [
+        {
+          "phrase": "haben Sie",
+          "spoken": "ha-bm̩-Sie [ˈhaːbm̩ ziː]",
+          "type": "assimilation",
+          "note": "haben 弱化为双唇鼻音“ha-bm̩ / ham”，再与 Sie 顺滑衔接。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +113,7 @@
       "startTime": 38.76,
       "endTime": 40.64,
       "german": "– Ich bin extrem unzufrieden.",
-      "chinese": "——我非常不满意。"
+      "chinese": "– 我极其不满意。"
     },
     {
       "id": "c10",
@@ -83,7 +121,15 @@
       "startTime": 40.68,
       "endTime": 43.6,
       "german": "Die App funktioniert nicht. Die Website ist viel zu unübersichtlich.",
-      "chinese": "该应用程序无法运行。该网站太混乱了。"
+      "chinese": "应用根本没法用，网站也太杂乱无章了。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句尾 nicht 常吞掉 -t，口语听感接近“nich”。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +137,15 @@
       "startTime": 43.64,
       "endTime": 45.28,
       "german": "Wie soll man sich denn da noch orientieren?",
-      "chinese": "你应该如何在那里定位自己？"
+      "chinese": "这让人怎么找得着北啊？",
+      "liaisons": [
+        {
+          "phrase": "noch orientieren",
+          "spoken": "no-chorientieren [nɔx‿oʁiɛnˈtiːʁən]",
+          "type": "linking",
+          "note": "noch 尾音 -ch 直接连入 orientieren，弱化元音前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +153,15 @@
       "startTime": 45.32,
       "endTime": 47.08,
       "german": "– Ich verstehe Ihr Problem.",
-      "chinese": "– 我理解你的问题。"
+      "chinese": "– 我理解您的困扰。",
+      "liaisons": [
+        {
+          "phrase": "verstehe Ihr",
+          "spoken": "ver-steh-Ihr [fɛɐ̯ˈʃteː‿iːɐ̯]",
+          "type": "elision",
+          "note": "verstehe 词尾 -e 在元音 Ihr 前常省去或融并，顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +169,15 @@
       "startTime": 47.28,
       "endTime": 49.64,
       "german": "Wir können die Website nach Ihren Wünschen ändern.",
-      "chinese": "我们可以根据您的意愿更改网站。"
+      "chinese": "我们可以按照您的要求修改网站。",
+      "liaisons": [
+        {
+          "phrase": "nach Ihren",
+          "spoken": "na-chIhren [naːx‿ˈiːʁən]",
+          "type": "linking",
+          "note": "nach 尾音 -ch 与 Ihren 首元音连读，听感接近“na-chIhren”。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +185,21 @@
       "startTime": 49.84,
       "endTime": 53.8,
       "german": "– Sie ändern gar nichts mehr. Unsere Zusammenarbeit ist beendet.",
-      "chinese": "– 你不再改变任何事情了。我们的合作结束了。"
+      "chinese": "– 您什么都不用改了。我们的合作到此为止。",
+      "liaisons": [
+        {
+          "phrase": "nichts",
+          "spoken": "nichs [nɪçs]",
+          "type": "elision",
+          "note": "ç 与 s 之间的 t 常在口语中脱落，读作“nichs”。"
+        },
+        {
+          "phrase": "ist beendet",
+          "spoken": "is-beendet [ɪs bəˈʔɛndət]",
+          "type": "elision",
+          "note": "在辅音 b 前，ist 词尾 -t 常弱读脱落，连成“is-beendet”。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +207,7 @@
       "startTime": 54.12,
       "endTime": 55.32,
       "german": "– Aber Herr Troyzig …",
-      "chinese": "– 但是特洛伊齐格先生……"
+      "chinese": "– 可是特洛伊齐格先生……"
     },
     {
       "id": "c16",
@@ -131,7 +215,21 @@
       "startTime": 55.36,
       "endTime": 58.48,
       "german": "– Die Tablets, die Sie uns empfohlen haben: auch Mist!",
-      "chinese": "– 您向我们推荐的平板电脑：也是垃圾！"
+      "chinese": "– 您给我们推荐的那些平板电脑，也全都是垃圾！",
+      "liaisons": [
+        {
+          "phrase": "uns empfohlen",
+          "spoken": "un-sempfohlen [ʊns‿ɛmˈpfoːlən]",
+          "type": "linking",
+          "note": "uns 尾音 -s 直接连入 empfohlen 的首元音，读作“un-sempfohlen”。"
+        },
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 受到 b 影响同化为双唇鼻音 -m̩，口语常读如“ha-bm̩ / ham”。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +237,15 @@
       "startTime": 58.52,
       "endTime": 61.16,
       "german": "Die sind viel zu langsam. Ich möchte sie umtauschen.",
-      "chinese": "他们太慢了。我想交换它们。"
+      "chinese": "它们运行得太慢了。我要退换。",
+      "liaisons": [
+        {
+          "phrase": "sind",
+          "spoken": "sin [zɪn]",
+          "type": "elision",
+          "note": "在辅音 v 前，sind 词尾 -d 常弱读脱落，听作“sin”。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +253,15 @@
       "startTime": 61.2,
       "endTime": 62.2,
       "german": "Die Rechnung hab ich noch.",
-      "chinese": "我还有账单。"
+      "chinese": "发票我还留着呢。",
+      "liaisons": [
+        {
+          "phrase": "hab ich",
+          "spoken": "ha-bich [haːp‿ɪç]",
+          "type": "linking",
+          "note": "hab 尾音直接连入 ich，快语速下读作“ha-bich”。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +269,21 @@
       "startTime": 62.24,
       "endTime": 63.92,
       "german": "– Das ist Ihr gutes Recht …",
-      "chinese": "– 这是你的权利……"
+      "chinese": "– 这确实是您的正当权利……",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 的 -s 顺滑连入 ist，读作“da-sist”。"
+        },
+        {
+          "phrase": "ist Ihr",
+          "spoken": "is-tIhr [ɪst‿iːɐ̯]",
+          "type": "linking",
+          "note": "ist 尾音 -t 连入 Ihr，弱化喉塞音读作“is-tIhr”。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +291,15 @@
       "startTime": 64.0,
       "endTime": 67.08,
       "german": "– Was soll das heißen? Ich bekomme mein Geld doch zurück, oder?",
-      "chinese": "- 这是什么意思？我会拿回我的钱，对吗？"
+      "chinese": "– 您这是什么意思？我总能拿回我的钱吧，对不对？",
+      "liaisons": [
+        {
+          "phrase": "Geld doch",
+          "spoken": "gel-doch [ɡɛldɔx]",
+          "type": "assimilation",
+          "note": "词尾清化的 -d 与后面的 d 同化合并，连读成“gel-doch”。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +307,15 @@
       "startTime": 67.12,
       "endTime": 69.12,
       "german": "Ich habe doch eine Rückgabegarantie.",
-      "chinese": "我有退货保证。"
+      "chinese": "我不是有退货保障吗。",
+      "liaisons": [
+        {
+          "phrase": "Ich habe",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "口语中常省略 habe 词尾 -e，弱读成“ich hab”。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +323,21 @@
       "startTime": 69.32,
       "endTime": 71.8,
       "german": "– Das ist leider nicht möglich, Herr Troyzig.",
-      "chinese": "– 不幸的是，这是不可能的，特洛伊齐格先生。"
+      "chinese": "– 很遗憾，这办不到，特洛伊齐格先生。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "高频连音，das 尾音 -s 连入 ist，读作“da-sist”。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "在辅音 m 前，nicht 词尾 -t 常弱读脱落，听作“nich”。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +345,15 @@
       "startTime": 72.48,
       "endTime": 75.52,
       "german": "– Nicht möglich? Das werden wir ja sehen!",
-      "chinese": "- 不可能吗？我们拭目以待吧！"
+      "chinese": "– 办不到？那咱们走着瞧！",
+      "liaisons": [
+        {
+          "phrase": "werden wir",
+          "spoken": "wer-dn̩-wir / wern-wir [ˈveːɐ̯dn̩ viːɐ̯]",
+          "type": "assimilation",
+          "note": "werden 词尾弱化为成音节 -n̩，甚至缩为“wern-wir”，与 wir 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +361,7 @@
       "startTime": 86.12,
       "endTime": 87.52,
       "german": "– Der Nächste …",
-      "chinese": "- 下一个……"
+      "chinese": "– 下一个……"
     }
   ]
 }

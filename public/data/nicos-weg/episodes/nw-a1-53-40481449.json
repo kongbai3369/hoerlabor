@@ -11,7 +11,21 @@
       "startTime": 17.04,
       "endTime": 20.72,
       "german": "– Auf jeden Fall. Ich freue mich auch, dass ich wieder da bin.",
-      "chinese": "- 无论如何。我也很高兴能回来。"
+      "chinese": "– 那当然。我也很高兴又回来了。",
+      "liaisons": [
+        {
+          "phrase": "Auf jeden Fall",
+          "spoken": "au-fje-dn̩ Fall [aʊ̯f ˈjeːdn̩ fal]",
+          "type": "assimilation",
+          "note": "auf 与 jeden 顺滑连缀，词尾 -en 弱化同化为成音节鼻音 n̩。"
+        },
+        {
+          "phrase": "dass ich",
+          "spoken": "da-sich [das‿ɪç]",
+          "type": "linking",
+          "note": "dass 尾音 s 与 ich 首元音连读，弱化元音前的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,21 @@
       "startTime": 21.04,
       "endTime": 23.56,
       "german": "Ich schlafe heute Nacht im Hotel, morgen habe ich noch einen Termin,",
-      "chinese": "今晚我在酒店睡觉，明天我还有一个约会，"
+      "chinese": "今晚我在酒店住一晚，明天我还有个日程要办，",
+      "liaisons": [
+        {
+          "phrase": "habe ich",
+          "spoken": "ha-bich [ˈhaːb‿ɪç]",
+          "type": "linking",
+          "note": "habe 词尾 -e 在快语速中弱化脱落，直接与 ich 连读。"
+        },
+        {
+          "phrase": "noch einen",
+          "spoken": "no-cheinen [ˈnɔx‿aɪ̯nən]",
+          "type": "linking",
+          "note": "noch 尾辅音 ch 与 einen 首元音顺滑连读，冠词轻读。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +55,21 @@
       "startTime": 23.6,
       "endTime": 25.24,
       "german": "dann komme ich nach Hause.",
-      "chinese": "然后我就回家了。"
+      "chinese": "然后我就回家。",
+      "liaisons": [
+        {
+          "phrase": "komme ich",
+          "spoken": "kom-mich [ˈkɔm‿ɪç]",
+          "type": "linking",
+          "note": "komme 词尾 -e 常弱化脱落，辅音 m 直接连向 ich。"
+        },
+        {
+          "phrase": "nach Hause",
+          "spoken": "na-chause [naːx‿ˈhaʊ̯zə]",
+          "type": "linking",
+          "note": "Hause 词首 h 在连贯语流中轻化，与前词 ch 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +77,15 @@
       "startTime": 25.56,
       "endTime": 26.96,
       "german": "Mit dem Zug, genau.",
-      "chinese": "确切地说，坐火车。"
+      "chinese": "没错，坐火车。",
+      "liaisons": [
+        {
+          "phrase": "Mit dem",
+          "spoken": "mi-dem [mɪt‿deːm]",
+          "type": "assimilation",
+          "note": "相邻齿龈塞音 t 与 d 融合同化，听感近似单个辅音连读。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +93,15 @@
       "startTime": 27.52,
       "endTime": 30.48,
       "german": "Ja, es waren nur zwei Wochen. Kaum zu glauben …",
-      "chinese": "是的，只有两周。很难相信……"
+      "chinese": "是啊，才两周。真不敢相信……",
+      "liaisons": [
+        {
+          "phrase": "glauben",
+          "spoken": "glau-bm̩ [ˈɡlaʊ̯bm̩]",
+          "type": "assimilation",
+          "note": "双唇音 b 后的词尾 -en 常省略 e，同化为成音节鼻音 m̩。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +109,7 @@
       "startTime": 31.76,
       "endTime": 34.2,
       "german": "Ja, der Urlaub war großartig.",
-      "chinese": "是的，假期过得真好。"
+      "chinese": "是啊，假期特别棒。"
     },
     {
       "id": "c7",
@@ -59,7 +117,15 @@
       "startTime": 34.6,
       "endTime": 37.12,
       "german": "Ja, natürlich war ich schwimmen.",
-      "chinese": "是的，我当然去游泳了。"
+      "chinese": "嗯，我当然去游泳了。",
+      "liaisons": [
+        {
+          "phrase": "war ich",
+          "spoken": "wa-rich [vaːʁ‿ɪç]",
+          "type": "linking",
+          "note": "war 尾音与 ich 首元音直接连读，避免元音前明显停顿。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +133,7 @@
       "startTime": 37.32,
       "endTime": 39.08,
       "german": "Das Meer war fantastisch.",
-      "chinese": "大海太棒了。"
+      "chinese": "大海美极了。"
     },
     {
       "id": "c9",
@@ -75,7 +141,15 @@
       "startTime": 39.32,
       "endTime": 42.32,
       "german": "Ja. Ja, ich vermisse den Strand jetzt schon.",
-      "chinese": "是的。是的，我已经开始想念海滩了。"
+      "chinese": "嗯。是啊，我现在就已经开始想念海滩了。",
+      "liaisons": [
+        {
+          "phrase": "jetzt schon",
+          "spoken": "jetz schon [jɛts‿ʃoːn]",
+          "type": "elision",
+          "note": "jetzt 词尾 -t 在辅音 sch 前常脱落，语流更快更自然。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +157,21 @@
       "startTime": 44.32,
       "endTime": 48.48,
       "german": "Oh, ich habe viele Fotos gemacht: von den Bergen, vom Strand …",
-      "chinese": "哦，我拍了很多照片：山上的、海滩上的……"
+      "chinese": "哦，我拍了好多照片：山景的、海滩的……",
+      "liaisons": [
+        {
+          "phrase": "ich habe",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "口语中第一人称 habe 的词尾 -e 常轻读甚至完全脱落。"
+        },
+        {
+          "phrase": "vom",
+          "spoken": "vom [fɔm]",
+          "type": "contraction",
+          "note": "介词 von 与定冠词 dem 的高频缩合，短促轻读即可。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +179,21 @@
       "startTime": 48.72,
       "endTime": 51.8,
       "german": "Was? … Ja, natürlich hab ich auch Fotos vom Hotel gemacht.",
-      "chinese": "什么？ ……是的，当然我也拍了酒店的照片。"
+      "chinese": "什么？……嗯，我当然也拍了酒店的照片。",
+      "liaisons": [
+        {
+          "phrase": "hab ich",
+          "spoken": "ha-bich [haːb‿ɪç]",
+          "type": "linking",
+          "note": "hab 省略词尾 -e 后与 ich 紧凑连读，听感合为一词。"
+        },
+        {
+          "phrase": "ich auch",
+          "spoken": "i-chauch [ɪç‿aʊ̯x]",
+          "type": "linking",
+          "note": "ich 尾辅音 ch 与 auch 首元音连读，弱化中间喉塞音。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +201,21 @@
       "startTime": 51.84,
       "endTime": 53.32,
       "german": "Wieso willst du das wissen?",
-      "chinese": "你为什么想知道这个？"
+      "chinese": "你干嘛要问这个？",
+      "liaisons": [
+        {
+          "phrase": "willst du",
+          "spoken": "wills-te [ˈvɪlstə]",
+          "type": "contraction",
+          "note": "动词尾音 -st 与人称代词 du 融合弱化，常听成 -ste。"
+        },
+        {
+          "phrase": "wissen",
+          "spoken": "wis-sn̩ [ˈvɪsn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化吞掉元音 e，直接由 s 带出成音节鼻音 n̩。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +223,15 @@
       "startTime": 53.36,
       "endTime": 55.64,
       "german": "Hotels sind alle gleich.",
-      "chinese": "酒店都是一样的。"
+      "chinese": "酒店都一个样。",
+      "liaisons": [
+        {
+          "phrase": "sind alle",
+          "spoken": "sin-dalle [zɪnt‿ˈalə]",
+          "type": "linking",
+          "note": "sind 尾音与 alle 首元音连读，齿龈音自然过渡无停顿。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +239,21 @@
       "startTime": 55.72,
       "endTime": 58.96,
       "german": "Ach, keine Sorge! Ich hab mich großartig entspannt.",
-      "chinese": "噢，别担心！我放松了很多。"
+      "chinese": "哎呀，别担心！我放松得特别好。",
+      "liaisons": [
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "口语中直接省去 habe 的词尾 -e，注意保持紧凑节奏。"
+        },
+        {
+          "phrase": "hab mich",
+          "spoken": "hap-mich [hap mɪç]",
+          "type": "assimilation",
+          "note": "b 与后续双唇鼻音 m 相邻同化，双唇闭合一次顺滑过渡。"
+        }
+      ]
     }
   ]
 }

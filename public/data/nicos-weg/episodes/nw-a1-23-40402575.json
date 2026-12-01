@@ -11,7 +11,7 @@
       "startTime": 6.84,
       "endTime": 7.68,
       "german": "– Auf Wiedersehen!",
-      "chinese": "- 再见！"
+      "chinese": "– 再见！"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 7.72,
       "endTime": 9.08,
       "german": "– Auf Wiedersehen! Mach’s gut!",
-      "chinese": "- 再见！小心！"
+      "chinese": "– 再见！保重！",
+      "liaisons": [
+        {
+          "phrase": "Mach’s",
+          "spoken": "mach-s [maxs]",
+          "type": "contraction",
+          "note": "mach es 的缩略融合形式，地道口语告别语，读成干脆的单音节。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,7 @@
       "startTime": 9.12,
       "endTime": 10.32,
       "german": "– Ciao! – Tschüss!",
-      "chinese": "——再见！ - 再见！"
+      "chinese": "– 拜拜！ – 再见！"
     },
     {
       "id": "c4",
@@ -35,7 +43,7 @@
       "startTime": 10.36,
       "endTime": 11.96,
       "german": "– Bis bald! Tschüss!",
-      "chinese": "- 再见！再见！"
+      "chinese": "– 回头见！拜拜！"
     },
     {
       "id": "c5",
@@ -43,7 +51,7 @@
       "startTime": 12.0,
       "endTime": 13.28,
       "german": "– Wiedersehen!",
-      "chinese": "- 再见！"
+      "chinese": "– 再见！"
     },
     {
       "id": "c6",
@@ -51,7 +59,7 @@
       "startTime": 18.32,
       "endTime": 20.36,
       "german": "– Oh, entschuldige!",
-      "chinese": "– 哦，对不起！"
+      "chinese": "– 啊，不好意思！"
     },
     {
       "id": "c7",
@@ -59,7 +67,7 @@
       "startTime": 21.88,
       "endTime": 23.08,
       "german": "Hallo, hier Lisa Brunner.",
-      "chinese": "大家好，我是丽莎·布伦纳。"
+      "chinese": "你好，我是丽莎·布伦纳。"
     },
     {
       "id": "c8",
@@ -67,7 +75,15 @@
       "startTime": 24.88,
       "endTime": 29.52,
       "german": "Ah ja, die Anzeige im Internet. Ja, wir suchen immer noch.",
-      "chinese": "啊，是的，互联网上的广告。是的，我们仍在寻找。"
+      "chinese": "啊对，网上的招租启事。是的，我们还在找租客。",
+      "liaisons": [
+        {
+          "phrase": "im Internet",
+          "spoken": "i-mInternet [ɪm‿ˈɪntɐnɛt]",
+          "type": "linking",
+          "note": "介词缩略 im 的尾音 m 与 Internet 首元音顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +91,15 @@
       "startTime": 31.48,
       "endTime": 34.92,
       "german": "Ja, die Wohnung hat eine Terrasse.",
-      "chinese": "是的，公寓设有露台。"
+      "chinese": "是的，这套房子带露台。",
+      "liaisons": [
+        {
+          "phrase": "hat eine",
+          "spoken": "ha-teine [hat‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "hat 尾音 t 与 eine 首元音连读，弱化喉塞音使整句更流畅。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +107,15 @@
       "startTime": 37.8,
       "endTime": 40.32,
       "german": "Nein, im Haus ist kein Aufzug.",
-      "chinese": "不，房子里没有电梯。"
+      "chinese": "没有，楼里没有电梯。",
+      "liaisons": [
+        {
+          "phrase": "kein Aufzug",
+          "spoken": "kei-nAufzug [kaɪ̯n‿ˈaʊ̯ft͡suːk]",
+          "type": "linking",
+          "note": "kein 词尾 n 与 Aufzug 开头元音连读，听感接近 kei-nAufzug。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +123,21 @@
       "startTime": 43.8,
       "endTime": 47.68,
       "german": "Nein, eine Garage haben wir nicht, aber komm doch erst mal vorbei.",
-      "chinese": "不，我们没有车库，但请先来。"
+      "chinese": "没有，我们没有车库，不过你先过来看看吧。",
+      "liaisons": [
+        {
+          "phrase": "haben wir",
+          "spoken": "ham wir [haːm viːɐ̯]",
+          "type": "assimilation",
+          "note": "haben 在口语中常发生双唇鼻音同化，缩读成单音节 ham 再接 wir。"
+        },
+        {
+          "phrase": "erst mal",
+          "spoken": "ers-mal [ˈeːɐ̯s maːl]",
+          "type": "elision",
+          "note": "erst 辅音丛末尾的 -t 在 mal 前常弱读脱落，听起来像 ers-mal。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +145,15 @@
       "startTime": 49.72,
       "endTime": 51.76,
       "german": "Einen Moment bitte.",
-      "chinese": "请稍等一下。"
+      "chinese": "请稍等一下。",
+      "liaisons": [
+        {
+          "phrase": "Einen Moment",
+          "spoken": "ei-n Moment [aɪ̯n moˈmɛnt]",
+          "type": "elision",
+          "note": "einen 词尾非重读音节 -en 常弱化合并为鼻音，轻快过渡到 Moment。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +161,7 @@
       "startTime": 51.88,
       "endTime": 53.88,
       "german": "Ein Stift …",
-      "chinese": "一支笔..."
+      "chinese": "笔呢……"
     },
     {
       "id": "c14",
@@ -115,7 +169,15 @@
       "startTime": 56.72,
       "endTime": 59.08,
       "german": "Wo ist mein Stift? Hast du einen Stift?",
-      "chinese": "我的笔在哪里？你有笔吗？"
+      "chinese": "我的笔在哪儿？你有笔吗？",
+      "liaisons": [
+        {
+          "phrase": "Hast du",
+          "spoken": "has-te / has-du [ˈhastə]",
+          "type": "contraction",
+          "note": "hast du 在日常疑问句中常融合连读，du 弱化为轻读音节。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +185,15 @@
       "startTime": 59.12,
       "endTime": 60.84,
       "german": "– Nein, ich hab keinen Stift.",
-      "chinese": "– 不，我没有笔。"
+      "chinese": "– 没有，我没有笔。",
+      "liaisons": [
+        {
+          "phrase": "ich hab",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "口语中 ich habe 常省略词尾 -e，读作短促紧凑的 ich hab。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +201,15 @@
       "startTime": 62.96,
       "endTime": 66.88,
       "german": "– Ah. Einen Zettel, ich brauche einen Zettel.",
-      "chinese": "- 呃。一张纸，我需要一张纸。"
+      "chinese": "– 啊，便签纸，我需要一张便签纸。",
+      "liaisons": [
+        {
+          "phrase": "brauche einen",
+          "spoken": "brau-cheinen [ˈbʁaʊ̯xə‿ˈaɪ̯nən]",
+          "type": "linking",
+          "note": "brauche 词尾轻音与 einen 顺滑衔接，快语速下常近似 brauch-einen。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +217,7 @@
       "startTime": 66.92,
       "endTime": 69.44,
       "german": "– Hier, ein Zettel.",
-      "chinese": "– 这里，一张纸。"
+      "chinese": "– 给，一张便签纸。"
     },
     {
       "id": "c18",
@@ -147,7 +225,7 @@
       "startTime": 69.48,
       "endTime": 74.24,
       "german": "– Danke! Okay, also: halb vier.",
-      "chinese": "- 谢谢！好的，那么：三点半。"
+      "chinese": "– 谢谢！好，那就这样：三点半。"
     },
     {
       "id": "c19",
@@ -155,7 +233,15 @@
       "startTime": 74.28,
       "endTime": 77.08,
       "german": "Und dein Name ist Marvin Graupner?",
-      "chinese": "你的名字是马文·格劳普纳？"
+      "chinese": "你的名字是马文·格劳普纳，对吧？",
+      "liaisons": [
+        {
+          "phrase": "Name ist",
+          "spoken": "Na-me-ist [ˈnaːmə‿ɪst]",
+          "type": "linking",
+          "note": "Name 词尾元音直接过渡到 ist，弱化喉塞音令语音更顺畅。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +249,7 @@
       "startTime": 77.44,
       "endTime": 81.48,
       "german": "Okay. Alles klar. Bis dann. Tschüss!",
-      "chinese": "好的。明白了。到时候见。再见！"
+      "chinese": "好的，明白了。待会儿见，拜拜！"
     },
     {
       "id": "c21",
@@ -171,7 +257,15 @@
       "startTime": 82.52,
       "endTime": 85.52,
       "german": "Das war ein Bewerber für Nawins Zimmer.",
-      "chinese": "这是纳温房间的申请者。"
+      "chinese": "刚才那位是想租纳温房间的人。",
+      "liaisons": [
+        {
+          "phrase": "war ein",
+          "spoken": "wa-rein [vaːɐ̯‿aɪ̯n]",
+          "type": "linking",
+          "note": "war 尾音与 ein 首元音自然连读，省去词间生硬停顿。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +273,7 @@
       "startTime": 85.72,
       "endTime": 86.84,
       "german": "– Bewerber?",
-      "chinese": "– 申请人？"
+      "chinese": "– 申请租房的人？"
     },
     {
       "id": "c23",
@@ -187,7 +281,7 @@
       "startTime": 87.08,
       "endTime": 89.36,
       "german": "– Ja, Nawin geht doch nach Frankreich.",
-      "chinese": "– 是的，纳温要去法国。"
+      "chinese": "– 是啊，纳温不是要去法国了嘛。"
     },
     {
       "id": "c24",
@@ -195,7 +289,15 @@
       "startTime": 89.4,
       "endTime": 94.16,
       "german": "Wir suchen also einen Mieter für Nawins Zimmer. Er kommt heute noch.",
-      "chinese": "所以我们正在为纳温的房间寻找租客。他今天来了。"
+      "chinese": "所以我们正在给纳温的房间找新租客。他今天就会过来。",
+      "liaisons": [
+        {
+          "phrase": "suchen also",
+          "spoken": "su-chen also [ˈzuːxn̩‿ˈalzo]",
+          "type": "linking",
+          "note": "suchen 词尾鼻音 n 与 also 开头元音连读，衔接自然。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +305,21 @@
       "startTime": 95.28,
       "endTime": 98.4,
       "german": "Aber jetzt gehen wir erst mal zu deiner Tante!",
-      "chinese": "但现在我们去你姨妈家吧！"
+      "chinese": "不过现在我们先去你姨妈那儿吧！",
+      "liaisons": [
+        {
+          "phrase": "gehen wir",
+          "spoken": "gehn wir [ˈɡeːn viːɐ̯]",
+          "type": "assimilation",
+          "note": "gehen 在口语中常省去中间弱元音读成 gehn，再顺滑带出 wir。"
+        },
+        {
+          "phrase": "erst mal",
+          "spoken": "ers-mal [ˈeːɐ̯s maːl]",
+          "type": "elision",
+          "note": "erst 词尾 -t 在 mal 前常脱落，日常说话几乎读成 ers-mal。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +327,7 @@
       "startTime": 101.92,
       "endTime": 103.12,
       "german": "– Die Tür.",
-      "chinese": "- 门。"
+      "chinese": "– 门。"
     },
     {
       "id": "c27",
@@ -219,7 +335,7 @@
       "startTime": 103.2,
       "endTime": 105.28,
       "german": "– Die Tür. Richtig!",
-      "chinese": "- 门。正确的！"
+      "chinese": "– 门。答对了！"
     }
   ]
 }

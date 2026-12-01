@@ -11,7 +11,7 @@
       "startTime": 10.16,
       "endTime": 11.88,
       "german": "– Ibrahim?",
-      "chinese": "——易卜拉欣？"
+      "chinese": "– 易卜拉欣？"
     },
     {
       "id": "c2",
@@ -27,7 +27,21 @@
       "startTime": 25.92,
       "endTime": 28.64,
       "german": "– Meine anderen Großeltern wohnen in einem Pflegeheim.",
-      "chinese": "– 我的其他祖父母住在疗养院。"
+      "chinese": "– 我的另一边祖父母住在护理院里。",
+      "liaisons": [
+        {
+          "phrase": "wohnen",
+          "spoken": "woh-n̩ [ˈvoːnn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化同化并入前鼻音，收尾轻柔连贯。"
+        },
+        {
+          "phrase": "in einem",
+          "spoken": "i-neinem [ɪn‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "介词 in 的尾音 n 直接连入 einem，弱化元音前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +49,21 @@
       "startTime": 28.68,
       "endTime": 31.44,
       "german": "Sie brauchen viel Hilfe, weil sie schon sehr alt sind.",
-      "chinese": "他们需要很多帮助，因为他们已经很老了。"
+      "chinese": "他们年纪已经很大了，需要很多照料。",
+      "liaisons": [
+        {
+          "phrase": "brauchen",
+          "spoken": "brau-chn̩ [ˈbʁaʊ̯xn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 省略中间元音，形成 ch 后紧接成音节鼻音 n。"
+        },
+        {
+          "phrase": "sind",
+          "spoken": "sin [zɪn]",
+          "type": "elision",
+          "note": "句末 sind 的词尾 d 在自然语速中常弱化或脱落。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +71,21 @@
       "startTime": 31.68,
       "endTime": 33.8,
       "german": "Mein Opa kann nicht mehr alleine essen.",
-      "chinese": "我的祖父不能再独自吃饭了。"
+      "chinese": "我爷爷已经不能自己吃饭了。",
+      "liaisons": [
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mehr [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "nicht 在辅音 m 前常脱落词尾 t，两个词紧连着读。"
+        },
+        {
+          "phrase": "alleine essen",
+          "spoken": "al-lei-ne-essen [aˈlaɪ̯nə‿ˈɛsn̩]",
+          "type": "linking",
+          "note": "alleine 词尾元音与 essen 平滑衔接，弱化双词间停顿。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +93,21 @@
       "startTime": 33.88,
       "endTime": 36.52,
       "german": "Meine Oma hat Probleme, weil ihre Augen schlecht sind.",
-      "chinese": "我奶奶有问题，因为她的视力不好。"
+      "chinese": "我奶奶因为眼睛不好使，生活也很不便。",
+      "liaisons": [
+        {
+          "phrase": "weil ihre",
+          "spoken": "wei-lihre [ˈvaɪ̯l‿iːʁə]",
+          "type": "linking",
+          "note": "weil 词尾 l 与 ihre 首元音连读，保持从句语流紧凑。"
+        },
+        {
+          "phrase": "Augen",
+          "spoken": "Au-gn̩ [ˈaʊ̯ɡn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化脱落元音，形成 g 后接成音节鼻音 n。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +115,15 @@
       "startTime": 36.56,
       "endTime": 38.28,
       "german": "Sie sieht nicht mehr gut.",
-      "chinese": "她已经看不清了。"
+      "chinese": "她已经看不清了。",
+      "liaisons": [
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mehr [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "nicht 在辅音前常省去词尾 t，听起来像 nich mehr。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +131,7 @@
       "startTime": 39.12,
       "endTime": 41.6,
       "german": "– Selma? Dein Handy.",
-      "chinese": "– 塞尔玛？你的手机。"
+      "chinese": "– 塞尔玛？你手机响了。"
     },
     {
       "id": "c9",
@@ -75,7 +139,7 @@
       "startTime": 49.52,
       "endTime": 50.76,
       "german": "– Oh nein!",
-      "chinese": "- 哦不！"
+      "chinese": "– 哎呀，糟了！"
     },
     {
       "id": "c10",
@@ -83,7 +147,15 @@
       "startTime": 51.84,
       "endTime": 52.48,
       "german": "– Was ist?",
-      "chinese": "- 什么是？"
+      "chinese": "– 怎么了？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist [vas‿ˈɪst]",
+          "type": "linking",
+          "note": "was 词尾 s 与 ist 连读成一音，疑问短句读得紧凑干脆。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +163,15 @@
       "startTime": 52.52,
       "endTime": 54.6,
       "german": "– Meine Mutter hat fünfmal angerufen.",
-      "chinese": "– 我妈妈打了五次电话。"
+      "chinese": "– 我妈妈打了五通电话过来。",
+      "liaisons": [
+        {
+          "phrase": "fünfmal angerufen",
+          "spoken": "fünf-ma-langerufen [fʏnfmaːl‿ˈanɡəʁuːfn̩]",
+          "type": "linking",
+          "note": "fünfmal 词尾 l 轻连至 angerufen 词首，减少生硬断音。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +179,7 @@
       "startTime": 56.04,
       "endTime": 57.48,
       "german": "– Nur fünfmal?",
-      "chinese": "——只有五次？"
+      "chinese": "– 才五通吗？"
     },
     {
       "id": "c13",
@@ -107,7 +187,7 @@
       "startTime": 58.56,
       "endTime": 60.24,
       "german": "– Ich muss los!",
-      "chinese": "- 我得走了！"
+      "chinese": "– 我得赶紧走了！"
     },
     {
       "id": "c14",
@@ -115,7 +195,15 @@
       "startTime": 61.16,
       "endTime": 63.0,
       "german": "– Was ist passiert?",
-      "chinese": "- 发生了什么？"
+      "chinese": "– 出什么事了？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist [vas‿ˈɪst]",
+          "type": "linking",
+          "note": "was 词尾 s 与 ist 顺滑连读，省去元音前的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +211,21 @@
       "startTime": 63.76,
       "endTime": 66.0,
       "german": "– Mein Vater ist beim Arzt, weil er einen ...",
-      "chinese": "– 我父亲去看医生，因为他有......"
+      "chinese": "– 我爸爸在看医生，因为他……",
+      "liaisons": [
+        {
+          "phrase": "beim",
+          "spoken": "beim [baɪ̯m]",
+          "type": "contraction",
+          "note": "介词 bei 与定冠词 dem 标准缩略为 beim，一音带过。"
+        },
+        {
+          "phrase": "weil er",
+          "spoken": "wei-ler [ˈvaɪ̯l‿eːɐ̯]",
+          "type": "linking",
+          "note": "weil 词尾 l 与弱读代词 er 连音，语流快而不断。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +233,7 @@
       "startTime": 66.04,
       "endTime": 68.04,
       "german": "Er hat ... Kreislauf?",
-      "chinese": "他有……循环？"
+      "chinese": "他得了……血液循环？"
     },
     {
       "id": "c17",
@@ -139,7 +241,15 @@
       "startTime": 68.08,
       "endTime": 69.6,
       "german": "– Einen Kreislaufzusammenbruch?",
-      "chinese": "– 循环衰竭？"
+      "chinese": "– 循环衰竭吗？",
+      "liaisons": [
+        {
+          "phrase": "Einen",
+          "spoken": "ei-n̩ [ˈaɪ̯nn̩]",
+          "type": "assimilation",
+          "note": "口语中 einen 常弱化中间元音，缩读成带长鼻音的 ein’n。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +257,7 @@
       "startTime": 69.64,
       "endTime": 71.56,
       "german": "– Ja, keine Ahnung, ich muss los!",
-      "chinese": "– 是的，我不知道，我必须走了！"
+      "chinese": "– 对，我也不清楚，我得走了！"
     },
     {
       "id": "c19",
@@ -155,7 +265,15 @@
       "startTime": 71.64,
       "endTime": 72.68,
       "german": "– Soll ich dich hinfahren?",
-      "chinese": "– 我应该开车送你去那里吗？"
+      "chinese": "– 要我开车送你去吗？",
+      "liaisons": [
+        {
+          "phrase": "Soll ich",
+          "spoken": "sol-lich [ˈzɔl‿ɪç]",
+          "type": "linking",
+          "note": "soll 词尾 l 与 ich 连读，疑问句开头节奏轻快。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +281,15 @@
       "startTime": 72.72,
       "endTime": 74.44,
       "german": "Ich kann dich mit dem Auto schnell hinbringen.",
-      "chinese": "我可以开车很快送你去那里。"
+      "chinese": "我可以开车很快送你过去。",
+      "liaisons": [
+        {
+          "phrase": "mit dem",
+          "spoken": "mit-m̩ [mɪtm̩]",
+          "type": "assimilation",
+          "note": "快语速中 mit 与 dem 常同化缩读为 mit’m，后缀鼻音化。"
+        }
+      ]
     }
   ]
 }

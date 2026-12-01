@@ -11,7 +11,15 @@
       "startTime": 6.76,
       "endTime": 9.96,
       "german": "– Also, Sie wollen sich auf eine Stelle bewerben.",
-      "chinese": "– 所以，你想申请一份工作。"
+      "chinese": "– 好的，您想申请一份工作，对吧。",
+      "liaisons": [
+        {
+          "phrase": "auf eine",
+          "spoken": "au-fei-ne [aʊ̯f‿aɪ̯nə]",
+          "type": "linking",
+          "note": "auf 词尾 f 与 eine 词首双元音跨词连读，语流不断开。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 10.4,
       "endTime": 12.0,
       "german": "– Das ist richtig.",
-      "chinese": "- 这是正确的。"
+      "chinese": "– 是的，没错。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "Das 词尾 s 与 ist 跨词连读成 da-sist，节奏轻快。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,7 @@
       "startTime": 12.04,
       "endTime": 13.0,
       "german": "– Wo?",
-      "chinese": "- 在哪里？"
+      "chinese": "– 在哪里？"
     },
     {
       "id": "c4",
@@ -35,7 +51,15 @@
       "startTime": 13.36,
       "endTime": 15.4,
       "german": "– In einem Fast-Food-Restaurant.",
-      "chinese": "– 在一家快餐店。"
+      "chinese": "– 在一家快餐店。",
+      "liaisons": [
+        {
+          "phrase": "In einem",
+          "spoken": "i-nei-nem [ɪn‿aɪ̯nəm]",
+          "type": "linking",
+          "note": "In 词尾 n 与 einem 词首双元音连读成 i-nei-nem。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +67,7 @@
       "startTime": 15.44,
       "endTime": 16.48,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好的。"
     },
     {
       "id": "c6",
@@ -51,7 +75,15 @@
       "startTime": 16.64,
       "endTime": 18.16,
       "german": "– Papa ist eigentlich Arzt,",
-      "chinese": "– 爸爸实际上是一名医生，"
+      "chinese": "– 我爸爸其实是一名医生，",
+      "liaisons": [
+        {
+          "phrase": "ist eigentlich",
+          "spoken": "is-tei-gent-lich [ɪst‿ˈaɪ̯ɡn̩tlɪç]",
+          "type": "linking",
+          "note": "ist 词尾 t 与 eigentlich 词首双元音跨词连读，衔接紧密。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +91,15 @@
       "startTime": 18.2,
       "endTime": 20.0,
       "german": "aber er muss noch eine Sprachprüfung bestehen,",
-      "chinese": "但他还需要通过语言测试，"
+      "chinese": "但他还得先通过一项语言考试，",
+      "liaisons": [
+        {
+          "phrase": "noch eine",
+          "spoken": "no-chei-ne [nɔx‿aɪ̯nə]",
+          "type": "linking",
+          "note": "noch 词尾软腭擦音 [x] 直接滑入 eine 词首元音，连成 no-cheine。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +107,15 @@
       "startTime": 20.04,
       "endTime": 21.84,
       "german": "damit er in Deutschland arbeiten darf.",
-      "chinese": "这样他就可以在德国工作。"
+      "chinese": "这样他才能获准在德国工作。",
+      "liaisons": [
+        {
+          "phrase": "damit er",
+          "spoken": "da-mi-ter [daˈmɪt‿eːɐ̯]",
+          "type": "linking",
+          "note": "damit 词尾 t 与弱读代词 er 跨词连读成 da-mi-ter。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -83,7 +131,7 @@
       "startTime": 23.08,
       "endTime": 24.16,
       "german": "– Was denn?",
-      "chinese": "- 什么？"
+      "chinese": "– 怎么了嘛？"
     },
     {
       "id": "c11",
@@ -91,7 +139,15 @@
       "startTime": 24.32,
       "endTime": 25.88,
       "german": "– Das geht niemanden etwas an.",
-      "chinese": "– 这不关任何人的事。"
+      "chinese": "– 这事不关别人的事。",
+      "liaisons": [
+        {
+          "phrase": "niemanden etwas",
+          "spoken": "nie-man-dn̩_et-was [ˈniːmandn̩‿ˈɛtvas]",
+          "type": "linking",
+          "note": "niemanden 词尾 -en 弱化成鼻音 [n̩] 后顺滑连向 etwas。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +155,15 @@
       "startTime": 26.28,
       "endTime": 27.68,
       "german": "– Lisa will dir helfen, Papa.",
-      "chinese": "– 丽莎想帮助你，爸爸。"
+      "chinese": "– 爸爸，丽莎是想帮你的。",
+      "liaisons": [
+        {
+          "phrase": "helfen",
+          "spoken": "hel-fm̩ [ˈhɛlfm̩]",
+          "type": "assimilation",
+          "note": "helfen 词尾 -en 在唇齿音 f 后弱化同化，收尾轻促。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +171,15 @@
       "startTime": 29.16,
       "endTime": 32.36,
       "german": "– Also, Sie müssen zuerst dort anrufen",
-      "chinese": "– 嗯，你得先打电话过去"
+      "chinese": "– 那好，您得先打电话过去，",
+      "liaisons": [
+        {
+          "phrase": "müssen",
+          "spoken": "müs-sn̩ [ˈmʏsn̩]",
+          "type": "assimilation",
+          "note": "müssen 词尾 -en 弱化为成音节鼻音 [n̩]，读作 müs-sn̩。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +187,21 @@
       "startTime": 32.4,
       "endTime": 35.76,
       "german": "und danach gibt es noch ein persönliches Gespräch. Richtig?",
-      "chinese": "然后是私人谈话。正确的？"
+      "chinese": "之后还有一次面对面的面试，对吧？",
+      "liaisons": [
+        {
+          "phrase": "gibt es",
+          "spoken": "gib-tes [ɡiːpt‿əs]",
+          "type": "linking",
+          "note": "gibt 词尾 t 与弱读代词 es 跨词连读，快读时也常缩略为 gibt’s。"
+        },
+        {
+          "phrase": "noch ein",
+          "spoken": "no-chein [nɔx‿aɪ̯n]",
+          "type": "linking",
+          "note": "noch 词尾 [x] 与 ein 连读成 no-chein，减弱元音前停顿。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +209,7 @@
       "startTime": 35.8,
       "endTime": 37.16,
       "german": "– Ja, richtig.",
-      "chinese": "- 是的，没错。"
+      "chinese": "– 对，没错。"
     },
     {
       "id": "c16",
@@ -131,7 +217,15 @@
       "startTime": 37.28,
       "endTime": 41.64,
       "german": "– Gut, dann zuerst der Anruf. Was würden Sie sagen?",
-      "chinese": "– 好的，那么先打电话。你会说什么？"
+      "chinese": "– 好的，那先练习打电话。您会怎么说？",
+      "liaisons": [
+        {
+          "phrase": "würden Sie",
+          "spoken": "wür-dn̩ Sie [ˈvʏʁdn̩ ziː]",
+          "type": "assimilation",
+          "note": "würden 词尾 -en 弱化成鼻音 [n̩]，顺滑连向后面的 Sie。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +233,15 @@
       "startTime": 43.56,
       "endTime": 48.2,
       "german": "– Guten Tag, hier spricht Ibrahim Al-Pascha.",
-      "chinese": "– 大家好，我是易卜拉欣·阿尔帕夏。"
+      "chinese": "– 您好，我是易卜拉欣·阿尔帕夏。",
+      "liaisons": [
+        {
+          "phrase": "Guten Tag",
+          "spoken": "gu-tn̩ Tag [ˈɡuːtn̩ taːk]",
+          "type": "assimilation",
+          "note": "Guten 词尾 -en 弱化成鼻音 [n̩]，与 Tag 的 t 同部位无缝衔接。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -155,7 +257,21 @@
       "startTime": 50.0,
       "endTime": 56.48,
       "german": "– Ich rufe an, weil ich mich bei Ihnen bewerben möchte.",
-      "chinese": "– 我打电话是因为我想向您申请。"
+      "chinese": "– 我打电话来，是想向您应聘。",
+      "liaisons": [
+        {
+          "phrase": "rufe an",
+          "spoken": "ru-fe_an [ˈʁuːfə‿an]",
+          "type": "linking",
+          "note": "rufe 词尾元音直接滑入 an，减弱元音前喉塞音停顿。"
+        },
+        {
+          "phrase": "weil ich",
+          "spoken": "wei-lich [vaɪ̯l‿ɪç]",
+          "type": "linking",
+          "note": "weil 词尾 l 与 ich 词首元音跨词连读成 wei-lich。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +279,7 @@
       "startTime": 56.52,
       "endTime": 58.64,
       "german": "– Auf welche Arbeitsstelle?",
-      "chinese": "– 哪个工作？"
+      "chinese": "– 您想应聘哪个职位？"
     },
     {
       "id": "c21",
@@ -171,7 +287,7 @@
       "startTime": 58.72,
       "endTime": 60.28,
       "german": "– Restaurant-Mitarbeiter.",
-      "chinese": "– 餐厅员工。"
+      "chinese": "– 餐厅店员。"
     },
     {
       "id": "c22",
@@ -179,7 +295,15 @@
       "startTime": 60.44,
       "endTime": 65.16,
       "german": "– Okay. Fragen Sie nach einem Termin für ein Bewerbungsgespräch.",
-      "chinese": "- 好的。要求预约面试。"
+      "chinese": "– 好的。接下来请询问预约面试的时间。",
+      "liaisons": [
+        {
+          "phrase": "nach einem",
+          "spoken": "na-chei-nem [naːx‿aɪ̯nəm]",
+          "type": "linking",
+          "note": "nach 词尾 [x] 与 einem 连读成 na-chei-nem，过渡顺畅。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +311,21 @@
       "startTime": 66.12,
       "endTime": 72.64,
       "german": "– Ich möchte wissen, ob ich einen Termin für ein Gespräch haben kann.",
-      "chinese": "– 我想知道是否可以预约面试。"
+      "chinese": "– 我想问一下，我能否预约一个面试时间。",
+      "liaisons": [
+        {
+          "phrase": "ob ich",
+          "spoken": "o-bich [ɔb‿ɪç]",
+          "type": "linking",
+          "note": "ob 词尾清化的 b 在 ich 前恢复轻微浊感并与之连读成 o-bich。"
+        },
+        {
+          "phrase": "haben kann",
+          "spoken": "ha-bm̩ kann [ˈhaːbm̩ kan]",
+          "type": "assimilation",
+          "note": "haben 词尾 -en 同化为双唇鼻音 [m̩]，自然衔接 kann。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +333,15 @@
       "startTime": 72.72,
       "endTime": 75.2,
       "german": "– Lieber: Können Sie mir sagen,",
-      "chinese": "– 亲爱的：你能告诉我吗"
+      "chinese": "– 最好这样说：您能告诉我，",
+      "liaisons": [
+        {
+          "phrase": "Können Sie",
+          "spoken": "kön-nn̩ Sie [ˈkœnn̩ ziː]",
+          "type": "assimilation",
+          "note": "Können 词尾 -en 弱化成鼻音 [n̩]，顺滑带出后面的 Sie。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +349,7 @@
       "startTime": 75.24,
       "endTime": 78.72,
       "german": "wie ich einen Termin für ein Bewerbungsgespräch bekomme?",
-      "chinese": "我如何预约面试？"
+      "chinese": "怎么预约面试时间吗？"
     },
     {
       "id": "c26",
@@ -211,7 +357,7 @@
       "startTime": 78.76,
       "endTime": 80.52,
       "german": "Das klingt höflicher.",
-      "chinese": "听起来更有礼貌。"
+      "chinese": "这样听起来更有礼貌。"
     },
     {
       "id": "c27",
@@ -219,7 +365,15 @@
       "startTime": 80.88,
       "endTime": 85.08,
       "german": "– Okay. Soll ich … noch meine Quali…",
-      "chinese": "- 好的。我是不是应该……还能获得我的资格……"
+      "chinese": "– 好的。那我还用……说明我的资……",
+      "liaisons": [
+        {
+          "phrase": "Soll ich",
+          "spoken": "sol-lich [zɔl‿ɪç]",
+          "type": "linking",
+          "note": "Soll 词尾 l 与 ich 词首元音跨词连读成 sol-lich。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +381,7 @@
       "startTime": 85.6,
       "endTime": 87.6,
       "german": "– ... Qualifikationen sagen?",
-      "chinese": "——……说资质？"
+      "chinese": "– ……个人资质吗？"
     },
     {
       "id": "c29",
@@ -235,7 +389,7 @@
       "startTime": 87.64,
       "endTime": 89.48,
       "german": "Nur wenn man Sie danach fragt.",
-      "chinese": "仅当您被问及时。"
+      "chinese": "只有对方问您的时候再说。"
     },
     {
       "id": "c30",
@@ -243,7 +397,21 @@
       "startTime": 89.52,
       "endTime": 93.12,
       "german": "Ansonsten ist das ein Thema für das Bewerbungsgespräch.",
-      "chinese": "否则，这就是工作面试的一个话题。"
+      "chinese": "不然的话，那是正式面试时才聊的内容。",
+      "liaisons": [
+        {
+          "phrase": "ist das",
+          "spoken": "is das [ɪs das]",
+          "type": "elision",
+          "note": "ist 词尾 t 在同部位的 das 前合并脱落，只发一次清晰塞音。"
+        },
+        {
+          "phrase": "das ein",
+          "spoken": "da-sein [das‿aɪ̯n]",
+          "type": "linking",
+          "note": "das 词尾 s 与 ein 词首双元音跨词连读成 da-sein。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +419,15 @@
       "startTime": 93.16,
       "endTime": 95.48,
       "german": "– Dafür müssen wir uns auch noch vorbereiten.",
-      "chinese": "——我们还得为此做好准备。"
+      "chinese": "– 面试这块我们也还得准备一下呢。",
+      "liaisons": [
+        {
+          "phrase": "müssen wir",
+          "spoken": "müs-sn̩ wir [ˈmʏsn̩ viːɐ̯]",
+          "type": "assimilation",
+          "note": "müssen 词尾 -en 弱化为成音节鼻音 [n̩]，连向 wir。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +435,15 @@
       "startTime": 95.76,
       "endTime": 100.04,
       "german": "Kennst du zufällig jemanden, der weiß, wie Bewerbungsgespräche ablaufen?",
-      "chinese": "您碰巧认识知道工作面试如何进行的人吗？"
+      "chinese": "你碰巧认识知道求职面试是怎么进行的人吗？",
+      "liaisons": [
+        {
+          "phrase": "Kennst du",
+          "spoken": "kenns-tu / kenn-ste [kɛnstə]",
+          "type": "contraction",
+          "note": "Kennst 词尾 -st 与 du 融合同化，口语常读作 kennste。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +451,15 @@
       "startTime": 101.64,
       "endTime": 103.68,
       "german": "– Vielleicht kenne ich sogar einen Geschäftsführer,",
-      "chinese": "– 也许我什至认识一位总经理，"
+      "chinese": "– 说不定我还真认识一位公司总经理呢，",
+      "liaisons": [
+        {
+          "phrase": "kenne ich",
+          "spoken": "kenn-ich [kɛn‿ɪç]",
+          "type": "elision",
+          "note": "kenne 词尾非重读 -e 在元音 ich 前常脱落并与之连读成 kennich。"
+        }
+      ]
     },
     {
       "id": "c34",
@@ -275,7 +467,7 @@
       "startTime": 103.72,
       "endTime": 106.76,
       "german": "der häufig Bewerbungsgespräche führt.",
-      "chinese": "他经常进行工作面试。"
+      "chinese": "他经常主持求职面试。"
     }
   ]
 }

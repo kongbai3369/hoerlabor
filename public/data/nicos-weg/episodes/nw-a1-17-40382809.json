@@ -11,7 +11,15 @@
       "startTime": 7.2,
       "endTime": 8.96,
       "german": "– Hey! Schön, dass ihr da seid!",
-      "chinese": "-嘿！很高兴你在这里！"
+      "chinese": "– 嘿！很高兴你们来了！",
+      "liaisons": [
+        {
+          "phrase": "dass ihr",
+          "spoken": "das-sihr [das‿iːɐ̯]",
+          "type": "linking",
+          "note": "dass 尾音 /s/ 与 ihr 弱化喉塞音连读，听起来像“das-sihr”，跟读时勿刻意停顿。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 9.0,
       "endTime": 12.8,
       "german": "– Hallo, Nawin, schön, dich zu sehen! Vielen Dank für die Einladung!",
-      "chinese": "– 你好，纳温，很高兴见到你！谢谢您的邀请！"
+      "chinese": "– 你好，纳温，很高兴见到你！非常感谢你的邀请！",
+      "liaisons": [
+        {
+          "phrase": "Vielen Dank",
+          "spoken": "vie-ln̩ Dank [ˈfiːln̩ daŋk]",
+          "type": "assimilation",
+          "note": "词尾 -en 常吞掉元音弱读为成音节鼻音 /n̩/，快速顺滑过渡到 Dank。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,7 @@
       "startTime": 13.12,
       "endTime": 14.96,
       "german": "– Cool, danke schön!",
-      "chinese": "– 酷，非常感谢你！"
+      "chinese": "– 酷，非常感谢！"
     },
     {
       "id": "c4",
@@ -51,7 +67,15 @@
       "startTime": 26.12,
       "endTime": 27.16,
       "german": "– Was ist das?",
-      "chinese": "- 那是什么？"
+      "chinese": "– 那是什么？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "Was 尾音 /s/ 与 ist 连读，且口语中 ist 尾音 /t/ 常弱化甚至脱落。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +83,15 @@
       "startTime": 27.64,
       "endTime": 32.48,
       "german": "– Das? Das ist eine Sehenswürdigkeit in Köln: der Kölner Dom.",
-      "chinese": "- 这？这就是科隆的一处景点：科隆大教堂。"
+      "chinese": "– 这个吗？这是科隆的一处著名景点：科隆大教堂。",
+      "liaisons": [
+        {
+          "phrase": "Das ist eine",
+          "spoken": "da-sis-teine [das‿ɪst‿aɪ̯nə]",
+          "type": "linking",
+          "note": "口语快读时 Das ist 与 eine 连成一串，注意 /t/ 与双元音的平滑过渡。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +99,21 @@
       "startTime": 33.32,
       "endTime": 36.32,
       "german": "Warst du schon mal in Köln? Kennst du die Stadt?",
-      "chinese": "你去过科隆吗？你了解这座城市吗？"
+      "chinese": "你以前去过科隆吗？你了解这座城市吗？",
+      "liaisons": [
+        {
+          "phrase": "Warst du",
+          "spoken": "wars-du / wars-tu [vaːɐ̯stu]",
+          "type": "assimilation",
+          "note": "Warst 尾音 /t/ 与 du 词首 /d/ 同化融合，听感接近清音“wars-tu”。"
+        },
+        {
+          "phrase": "mal in",
+          "spoken": "ma-lin [maːl‿ɪn]",
+          "type": "linking",
+          "note": "mal 尾音 /l/ 直接与后面的元音开头词 in 连读，中间不作喉塞停顿。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +121,7 @@
       "startTime": 36.72,
       "endTime": 38.04,
       "german": "– Nein.",
-      "chinese": "- 不。"
+      "chinese": "– 没去过。"
     },
     {
       "id": "c10",
@@ -83,7 +129,27 @@
       "startTime": 38.52,
       "endTime": 45.6,
       "german": "– Warst du noch nie in Deutschland? Oder in Österreich oder in der Schweiz?",
-      "chinese": "– 你没去过德国吗？或者在奥地利或瑞士？"
+      "chinese": "– 你以前从没来过德国吗？也没去过奥地利或瑞士？",
+      "liaisons": [
+        {
+          "phrase": "Warst du",
+          "spoken": "wars-du / wars-tu [vaːɐ̯stu]",
+          "type": "assimilation",
+          "note": "Warst 尾音 /t/ 与 du 的 /d/ 相遇同化，口语里常合并成一个清化辅音。"
+        },
+        {
+          "phrase": "nie in",
+          "spoken": "nie-in [niː‿ɪn]",
+          "type": "linking",
+          "note": "前词长元音 /iː/ 后接元音 in，快语速下喉塞音弱化，带出自然滑音过渡。"
+        },
+        {
+          "phrase": "oder in",
+          "spoken": "o-de-rin [ˈoːdɐ‿ɪn]",
+          "type": "linking",
+          "note": "词尾 -er 弱化为央元音 /ɐ/，与后词 in 顺滑连读，不另起喉塞。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +157,21 @@
       "startTime": 47.6,
       "endTime": 53.0,
       "german": "– Jetzt habe ich Geschenke aus Köln, Hamburg, Düsseldorf, Heidelberg und Berlin.",
-      "chinese": "– 现在我收到了来自科隆、汉堡、杜塞尔多夫、海德堡和柏林的礼物。"
+      "chinese": "– 现在我收到了来自科隆、汉堡、杜塞尔多夫、海德堡和柏林的礼物。",
+      "liaisons": [
+        {
+          "phrase": "habe ich",
+          "spoken": "ha-bich [ˈhaːb‿ɪç]",
+          "type": "elision",
+          "note": "口语中 habe 词尾 -e 常脱落，剩余辅音 /b/ 直接与 ich 连读成“ha-bich”。"
+        },
+        {
+          "phrase": "und Berlin",
+          "spoken": "un-Berlin [ʊn bɛɐ̯ˈliːn]",
+          "type": "elision",
+          "note": "und 在辅音 Berlin 前，词尾 /d/ 常弱读脱落，只保留“un”的鼻音。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +179,15 @@
       "startTime": 53.04,
       "endTime": 55.0,
       "german": "– Und welche Städte kennst du schon?",
-      "chinese": "– 您已经知道哪些城市？"
+      "chinese": "– 那你都已经了解哪些城市了？",
+      "liaisons": [
+        {
+          "phrase": "kennst du",
+          "spoken": "kenns-tu [ˈkɛnstu]",
+          "type": "assimilation",
+          "note": "kennst 词尾 /t/ 与 du 词首 /d/ 发生同化融合，听感近似“kenns-tu”。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +195,27 @@
       "startTime": 55.16,
       "endTime": 60.24,
       "german": "– Ich war schon mal in Hamburg und in Köln. In Heidelberg war ich noch nie.",
-      "chinese": "– 我已经去过汉堡和科隆了。我从来没有去过海德堡。"
+      "chinese": "– 我以前去过汉堡和科隆。海德堡我还从没去过。",
+      "liaisons": [
+        {
+          "phrase": "mal in",
+          "spoken": "ma-lin [maːl‿ɪn]",
+          "type": "linking",
+          "note": "mal 尾音 /l/ 与 in 连读，形成顺滑的“ma-lin”，不要把两词拆开顿读。"
+        },
+        {
+          "phrase": "und in",
+          "spoken": "un-din [ʊnt‿ɪn]",
+          "type": "linking",
+          "note": "und 在元音词 in 前与后词连读，听感接近“un-din”，语流连贯不断。"
+        },
+        {
+          "phrase": "war ich",
+          "spoken": "wa-rich [vaːʁ‿ɪç]",
+          "type": "linking",
+          "note": "war 的弱化尾音顺滑过渡到 ich，听感连贯如“wa-rich”。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +223,15 @@
       "startTime": 60.28,
       "endTime": 62.68,
       "german": "Nächste Woche fahre ich nach München!",
-      "chinese": "下周我要去慕尼黑！"
+      "chinese": "下周我就要去慕尼黑了！",
+      "liaisons": [
+        {
+          "phrase": "fahre ich",
+          "spoken": "fah-rich [ˈfaːʁ‿ɪç]",
+          "type": "elision",
+          "note": "fahre 词尾弱读 -e 常在口语中脱落，直接与 ich 连成“fah-rich”。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +239,15 @@
       "startTime": 67.04,
       "endTime": 68.48,
       "german": "– Was ist das?",
-      "chinese": "- 那是什么？"
+      "chinese": "– 那是什么？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "Was 尾音 /s/ 直接滑入 ist，快语速下 ist 尾音 /t/ 也常弱化。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +255,15 @@
       "startTime": 68.76,
       "endTime": 72.96,
       "german": "– Das ist das Brandenburger Tor. Eine Sehenswürdigkeit in Berlin.",
-      "chinese": "– 这是勃兰登堡门。柏林的一处风景。"
+      "chinese": "– 这是勃兰登堡门，柏林的一处著名景点。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "Das 尾音 /s/ 与 ist 连读，s 和 i 之间无明显喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +271,15 @@
       "startTime": 74.32,
       "endTime": 75.76,
       "german": "– Kennst du Berlin?",
-      "chinese": "– 你知道柏林吗？"
+      "chinese": "– 你了解柏林吗？",
+      "liaisons": [
+        {
+          "phrase": "Kennst du",
+          "spoken": "kenns-tu [ˈkɛnstu]",
+          "type": "assimilation",
+          "note": "Kennst 词尾 /t/ 与 du 词首 /d/ 同化，口语连读听起来像“kenns-tu”。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +287,15 @@
       "startTime": 75.84,
       "endTime": 79.72,
       "german": "– Nein. Aber Nina war schon mal in Berlin. Und Sebastian.",
-      "chinese": "- 没有。但是尼娜已经去过柏林了。还有塞巴斯蒂安。"
+      "chinese": "– 不了解。不过尼娜以前去过柏林，塞巴斯蒂安也去过。",
+      "liaisons": [
+        {
+          "phrase": "war schon",
+          "spoken": "waa-schon [vaːɐ̯ ʃoːn]",
+          "type": "assimilation",
+          "note": "war 尾音 r 在辅音前元音化为 /ɐ̯/，顺滑接入 schon，不刻意卷舌停顿。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +303,15 @@
       "startTime": 79.76,
       "endTime": 81.08,
       "german": "Ihr wart schon mal in Berlin, oder?",
-      "chinese": "你以前来过柏林，对吧？"
+      "chinese": "你们以前去过柏林，对吧？",
+      "liaisons": [
+        {
+          "phrase": "wart schon",
+          "spoken": "waat-schon [vaːɐ̯t ʃoːn]",
+          "type": "assimilation",
+          "note": "wart 中 r 音弱化，尾音 /t/ 与 schon 的 /ʃ/ 衔接成类似“tsch”的过渡。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +319,21 @@
       "startTime": 81.12,
       "endTime": 86.08,
       "german": "Wir beide waren schon mal in Berlin, ja. Wir waren sogar am Brandenburger Tor.",
-      "chinese": "是的，我们以前都去过柏林。我们甚至到了勃兰登堡门。"
+      "chinese": "是的，我们俩以前都去过柏林。我们甚至还去过勃兰登堡门。",
+      "liaisons": [
+        {
+          "phrase": "waren",
+          "spoken": "wa-rn̩ / waan [ˈvaːʁən / vaːn]",
+          "type": "assimilation",
+          "note": "口语中词尾 -en 常大幅弱读并鼻音化，听起来接近单音节“waan”。"
+        },
+        {
+          "phrase": "mal in",
+          "spoken": "ma-lin [maːl‿ɪn]",
+          "type": "linking",
+          "note": "mal 尾音 /l/ 直接连向 in，避免在 in 前刻意断开。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -179,7 +349,7 @@
       "startTime": 97.36,
       "endTime": 98.52,
       "german": "– Hm …",
-      "chinese": "- 唔…"
+      "chinese": "– 嗯……"
     },
     {
       "id": "c23",
@@ -187,7 +357,7 @@
       "startTime": 100.2,
       "endTime": 102.16,
       "german": "– Alles gut?",
-      "chinese": "- 一切都好吗？"
+      "chinese": "– 没事吧？"
     },
     {
       "id": "c24",
@@ -195,7 +365,7 @@
       "startTime": 104.96,
       "endTime": 107.0,
       "german": "Kein Kommentar?",
-      "chinese": "没有意见？"
+      "chinese": "不评价两句吗？"
     },
     {
       "id": "c25",
@@ -203,7 +373,15 @@
       "startTime": 109.88,
       "endTime": 112.76,
       "german": "Komm! Wir spielen ein Spiel.",
-      "chinese": "来！我们正在玩游戏。"
+      "chinese": "来！我们来玩个游戏吧。",
+      "liaisons": [
+        {
+          "phrase": "spielen ein",
+          "spoken": "spie-ln‿ein [ˈʃpiːlən‿aɪ̯n]",
+          "type": "linking",
+          "note": "spielen 弱读成音节 /n̩/ 后直接连读 ein，听感连成“spie-ln-ein”。"
+        }
+      ]
     }
   ]
 }

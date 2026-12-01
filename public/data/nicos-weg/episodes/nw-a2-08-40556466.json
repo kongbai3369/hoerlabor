@@ -11,7 +11,7 @@
       "startTime": 10.2,
       "endTime": 11.64,
       "german": "– Hey, Nico!",
-      "chinese": "– 嘿，尼科！"
+      "chinese": "– 嗨，尼科！"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 12.24,
       "endTime": 13.96,
       "german": "– Selma! Was machst du denn hier?",
-      "chinese": "– 塞尔玛！你在这里做什么？"
+      "chinese": "– 塞尔玛！你怎么在这儿？",
+      "liaisons": [
+        {
+          "phrase": "machst du",
+          "spoken": "machs-tu / machs-te [ˈmaxstə]",
+          "type": "contraction",
+          "note": "machst 词尾 t 与 du 融合，口语常弱读成轻快的 machste。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,7 @@
       "startTime": 14.48,
       "endTime": 15.44,
       "german": "– Ein Bankkonto?",
-      "chinese": "– 银行账户？"
+      "chinese": "– 办了银行账户？"
     },
     {
       "id": "c4",
@@ -35,7 +43,15 @@
       "startTime": 15.52,
       "endTime": 16.76,
       "german": "Heißt das, du bleibst hier?",
-      "chinese": "这是否意味着你要留在这里？"
+      "chinese": "这么说，你要留在这里啦？",
+      "liaisons": [
+        {
+          "phrase": "bleibst hier",
+          "spoken": "bleibs-hia [blaɪ̯ps hiːɐ̯]",
+          "type": "elision",
+          "note": "bleibst 快语速中常省略 t 音，同时 hier 尾音 r 央化带过。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +59,7 @@
       "startTime": 16.8,
       "endTime": 17.8,
       "german": "In Deutschland?",
-      "chinese": "在德国？"
+      "chinese": "在德国吗？"
     },
     {
       "id": "c6",
@@ -51,7 +67,7 @@
       "startTime": 17.84,
       "endTime": 18.52,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 是的。"
     },
     {
       "id": "c7",
@@ -59,7 +75,15 @@
       "startTime": 19.56,
       "endTime": 22.28,
       "german": "– Cool. Und was willst du machen? Studieren?",
-      "chinese": "- 凉爽的。你想做什么？学习？"
+      "chinese": "– 太酷了！那你打算干嘛呢？读大学吗？",
+      "liaisons": [
+        {
+          "phrase": "willst du",
+          "spoken": "wills-tu / wills-te [ˈvɪlstə]",
+          "type": "contraction",
+          "note": "willst 与 du 融合连读，du 弱化为 te，听感类似 willste。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +91,21 @@
       "startTime": 22.36,
       "endTime": 26.56,
       "german": "– Nein, ich ... ich hab schon in Spanien zwei Semester Jura studiert.",
-      "chinese": "– 不，我...我已经在西班牙学习了两个学期的法律。"
+      "chinese": "– 不，我……我在西班牙已经读过两个学期的法律了。",
+      "liaisons": [
+        {
+          "phrase": "ich hab",
+          "spoken": "ich hab [ɪç hap]",
+          "type": "elision",
+          "note": "口语中省去 habe 词尾的 -e，缩略成短促的 hab。"
+        },
+        {
+          "phrase": "schon in",
+          "spoken": "scho-nin [ʃoːn‿ɪn]",
+          "type": "linking",
+          "note": "schon 尾音 n 与介词 in 直接连读，不加喉塞停顿。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +113,15 @@
       "startTime": 27.28,
       "endTime": 28.44,
       "german": "Ich möchte nicht mehr studieren.",
-      "chinese": "我不想再学习了。"
+      "chinese": "我不想再继续读大学了。",
+      "liaisons": [
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mea [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "nicht 词尾 t 脱落为 nich，mehr 尾音央化轻读为 mea。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +129,21 @@
       "startTime": 28.52,
       "endTime": 32.24,
       "german": "Ich möchte mit den Händen arbeiten, einen Beruf lernen.",
-      "chinese": "我想用我的双手工作并学习一门专业。"
+      "chinese": "我想用双手工作，学一门手艺。",
+      "liaisons": [
+        {
+          "phrase": "mit den",
+          "spoken": "mit-dn̩ [mɪt dn̩]",
+          "type": "assimilation",
+          "note": "mit 与 den 齿龈音同化合并，den 弱读压缩为鼻音成音节。"
+        },
+        {
+          "phrase": "einen Beruf",
+          "spoken": "ein’n Beruf [aɪ̯nən bəˈʁuːf]",
+          "type": "assimilation",
+          "note": "不定冠词 einen 在口语中常合并压缩为延长的鼻音 ein’n。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +151,15 @@
       "startTime": 32.48,
       "endTime": 34.44,
       "german": "– Du möchtest eine Ausbildung machen?",
-      "chinese": "– 你想当学徒吗？"
+      "chinese": "– 你想参加职业培训吗？",
+      "liaisons": [
+        {
+          "phrase": "eine Ausbildung",
+          "spoken": "ein‿Ausbildung [aɪ̯n‿ˈaʊ̯sbɪldʊŋ]",
+          "type": "linking",
+          "note": "eine 尾音 -e 在元音前常弱化，直接以 n 音顺滑连读 Ausbildung。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +167,7 @@
       "startTime": 34.68,
       "endTime": 36.48,
       "german": "– Ja, ich denke schon.",
-      "chinese": "– 是的，我想是的。"
+      "chinese": "– 嗯，我想是这样。"
     },
     {
       "id": "c13",
@@ -107,7 +175,21 @@
       "startTime": 36.52,
       "endTime": 38.16,
       "german": "– Dann musst du jetzt aber schnell Deutsch lernen.",
-      "chinese": "– 那么你必须快速学习德语。"
+      "chinese": "– 那你现在可得赶紧学好德语了。",
+      "liaisons": [
+        {
+          "phrase": "musst du",
+          "spoken": "mus-stu / mus-ste [ˈmʊstə]",
+          "type": "contraction",
+          "note": "musst 与 du 缩略合读，日常语速下常弱化为 musste。"
+        },
+        {
+          "phrase": "jetzt aber",
+          "spoken": "jetz-taba / jetz-aba [jɛt͡s‿ˈaːbɐ]",
+          "type": "elision",
+          "note": "jetzt 词尾 t 常弱化并直接连读 aber，aber 尾音央化。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +197,27 @@
       "startTime": 38.24,
       "endTime": 40.28,
       "german": "Ich geh gleich zum Sprachkurs. Kommst du mit?",
-      "chinese": "我马上去上语言课。你跟我一起去吗？"
+      "chinese": "我待会儿就要去上语言课了，你一起去吗？",
+      "liaisons": [
+        {
+          "phrase": "Ich geh",
+          "spoken": "ich geh [ɪç ɡeː]",
+          "type": "elision",
+          "note": "口语中省略 gehe 词尾 -e，缩略为 geh，节奏更紧凑。"
+        },
+        {
+          "phrase": "zum",
+          "spoken": "zum [t͡sʊm]",
+          "type": "contraction",
+          "note": "zu dem 的固定缩略形式，在句中轻短带过，重音在后词。"
+        },
+        {
+          "phrase": "Kommst du",
+          "spoken": "komms-tu / komms-te [ˈkɔmstə]",
+          "type": "contraction",
+          "note": "动词 kommst 与 du 融合弱化，听感接近 kommste。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +225,7 @@
       "startTime": 40.48,
       "endTime": 41.68,
       "german": "– Ja, gerne.",
-      "chinese": "- 是的，很高兴。"
+      "chinese": "– 好啊，我很乐意。"
     },
     {
       "id": "c16",
@@ -131,7 +233,27 @@
       "startTime": 41.72,
       "endTime": 44.36,
       "german": "– Zuerst muss ich am Bankautomaten noch Geld abheben.",
-      "chinese": "– 首先我必须从 ATM 机上取钱。"
+      "chinese": "– 我得先去自动取款机取点钱。",
+      "liaisons": [
+        {
+          "phrase": "muss ich",
+          "spoken": "mu-sich [mʊs‿ɪç]",
+          "type": "linking",
+          "note": "muss 尾音 s 直接连读 ich，消除喉塞音，听感如 mu-sich。"
+        },
+        {
+          "phrase": "am",
+          "spoken": "am [am]",
+          "type": "contraction",
+          "note": "an dem 的固定缩略形式，与后面 Bankautomaten 紧密衔接。"
+        },
+        {
+          "phrase": "abheben",
+          "spoken": "aphebm̩ [ˈapˌheːbm̩]",
+          "type": "assimilation",
+          "note": "abheben 词尾 -en 受 b 同化为闭唇鼻音 bm̩，前面 b 清化为 p。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +261,7 @@
       "startTime": 44.44,
       "endTime": 45.56,
       "german": "– Bankautomat ...",
-      "chinese": "– 自动提款机..."
+      "chinese": "– 自动取款机……"
     },
     {
       "id": "c18",
@@ -147,7 +269,7 @@
       "startTime": 47.16,
       "endTime": 48.8,
       "german": "Du sprichst schon sehr gut.",
-      "chinese": "你已经讲得很好了。"
+      "chinese": "你现在说得已经很好了。"
     },
     {
       "id": "c19",
@@ -155,7 +277,21 @@
       "startTime": 48.96,
       "endTime": 51.6,
       "german": "– Ich bin ja schon ein Jahr hier. Wartest du kurz?",
-      "chinese": "– 我来这里已经一年了。你能等一下吗？"
+      "chinese": "– 毕竟我都来这儿一年了嘛。你稍微等我一下？",
+      "liaisons": [
+        {
+          "phrase": "ein Jahr",
+          "spoken": "ei-njah [aɪ̯n ˈjaːɐ̯]",
+          "type": "linking",
+          "note": "ein 的鼻音顺滑过渡到 Jahr，Jahr 尾音 r 央化带过。"
+        },
+        {
+          "phrase": "Wartest du",
+          "spoken": "wartes-tu / wartes-te [ˈvaʁtəstə]",
+          "type": "contraction",
+          "note": "wartest 词尾 t 与 du 融合弱化，避免两个闭塞音生硬断开。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +299,7 @@
       "startTime": 51.68,
       "endTime": 52.92,
       "german": "– Klar.",
-      "chinese": "- 当然。"
+      "chinese": "– 没问题。"
     },
     {
       "id": "c21",
@@ -171,7 +307,7 @@
       "startTime": 60.76,
       "endTime": 62.52,
       "german": "– Es tut mir leid.",
-      "chinese": "- 对不起。"
+      "chinese": "– 真不好意思。"
     },
     {
       "id": "c22",
@@ -179,7 +315,15 @@
       "startTime": 63.84,
       "endTime": 65.4,
       "german": "– Was ist denn passiert?",
-      "chinese": "- 然后发生了什么？"
+      "chinese": "– 出什么事了？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist / wa-sis [vas‿ɪs]",
+          "type": "linking",
+          "note": "was 尾音 s 与 ist 连读，快语速中 ist 词尾 t 常脱落成 wa-sis。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +331,15 @@
       "startTime": 65.48,
       "endTime": 67.8,
       "german": "– Ich habe zuerst die Karte in den Automaten gesteckt.",
-      "chinese": "– 我先把卡放进机器里。"
+      "chinese": "– 我先是把卡插进了自动取款机里。",
+      "liaisons": [
+        {
+          "phrase": "in den Automaten",
+          "spoken": "in dn̩‿Automa-tn̩ [ɪn dn̩‿aʊ̯toˈmaːtn̩]",
+          "type": "linking",
+          "note": "den 尾音 n 连读 Automaten，后者词尾 -en 压缩为鼻音 tn̩。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +347,21 @@
       "startTime": 67.84,
       "endTime": 69.64,
       "german": "Dann habe ich auf „Geld abheben“ gedrückt.",
-      "chinese": "然后我按了“取款”。"
+      "chinese": "然后我按了“取款”键。",
+      "liaisons": [
+        {
+          "phrase": "habe ich",
+          "spoken": "ha-bich [ˈhaːb‿ɪç]",
+          "type": "elision",
+          "note": "口语中 habe 词尾 -e 在元音 ich 前常脱落，直接连读成 ha-bich。"
+        },
+        {
+          "phrase": "abheben",
+          "spoken": "aphebm̩ [ˈapˌheːbm̩]",
+          "type": "assimilation",
+          "note": "动词词尾 -en 受 b 同化，读作双唇闭合鼻音 bm̩。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +369,15 @@
       "startTime": 69.68,
       "endTime": 71.36,
       "german": "Danach kam eine Fehlermeldung.",
-      "chinese": "然后出现错误消息。"
+      "chinese": "随后就弹出了一条错误提示。",
+      "liaisons": [
+        {
+          "phrase": "kam eine",
+          "spoken": "ka-meine [kaːm‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "kam 尾音 m 跨越词界直接连读 eine，省去 eine 前的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +385,15 @@
       "startTime": 71.4,
       "endTime": 73.12,
       "german": "Ich konnte meine PIN noch gar nicht eingeben",
-      "chinese": "我还无法输入 PIN 码"
+      "chinese": "我连密码都还没来得及输",
+      "liaisons": [
+        {
+          "phrase": "nicht eingeben",
+          "spoken": "nich-teingebm̩ [nɪçt‿ˈaɪ̯nˌɡeːbm̩]",
+          "type": "linking",
+          "note": "nicht 尾音 t 直接连读 eingeben，后者词尾 -en 同化为 bm̩。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +401,21 @@
       "startTime": 73.2,
       "endTime": 74.84,
       "german": "und die Karte kam nicht mehr heraus.",
-      "chinese": "然后卡就不再出来了。"
+      "chinese": "卡就退不出来了。",
+      "liaisons": [
+        {
+          "phrase": "und die",
+          "spoken": "un-die [ʊn ˈdiː]",
+          "type": "assimilation",
+          "note": "und 尾音 d 与 die 首音 d 同化合并，省略重复爆破停顿。"
+        },
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mea [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "nicht 词尾 t 脱落为 nich，mehr 尾音央化轻读为 mea。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +423,15 @@
       "startTime": 74.88,
       "endTime": 76.8,
       "german": "Einer der Bankangestellten musste mir helfen.",
-      "chinese": "一名银行员工不得不帮助我。"
+      "chinese": "最后只能请一位银行职员过来帮我。",
+      "liaisons": [
+        {
+          "phrase": "Bankangestellten",
+          "spoken": "Bankangestelltn̩ [ˈbaŋkʔanɡəˌʃtɛltn̩]",
+          "type": "assimilation",
+          "note": "复合词重音在首音节，词尾 -en 弱化为成音节鼻音 tn̩。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +439,15 @@
       "startTime": 78.4,
       "endTime": 79.52,
       "german": "– Aber es hat geklappt?",
-      "chinese": "– 但它有效吗？"
+      "chinese": "– 不过最后顺利解决了吗？",
+      "liaisons": [
+        {
+          "phrase": "Aber es",
+          "spoken": "abe-res [ˈaːbɐ‿ɛs]",
+          "type": "linking",
+          "note": "aber 尾音央化后与 es 平滑连读，代词 es 弱读轻快带过。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +455,15 @@
       "startTime": 81.4,
       "endTime": 83.12,
       "german": "– Wir können gehen!",
-      "chinese": "– 我们可以走了！"
+      "chinese": "– 嗯，我们可以走了！",
+      "liaisons": [
+        {
+          "phrase": "können",
+          "spoken": "könn’n [kœnn̩]",
+          "type": "assimilation",
+          "note": "口语中 können 常压缩双音节为延长的鼻音 könn’n，紧凑过渡。"
+        }
+      ]
     }
   ]
 }

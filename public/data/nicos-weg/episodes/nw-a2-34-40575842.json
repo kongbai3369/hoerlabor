@@ -11,7 +11,15 @@
       "startTime": 6.84,
       "endTime": 8.56,
       "german": "– Meine Eltern kommen aus Frankreich.",
-      "chinese": "– 我的父母来自法国。"
+      "chinese": "– 我的父母来自法国。",
+      "liaisons": [
+        {
+          "phrase": "kommen aus",
+          "spoken": "kom-menaus [ˈkɔmən‿aʊ̯s]",
+          "type": "linking",
+          "note": "kommen 词尾鼻音 n 与 aus 词首元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 8.6,
       "endTime": 10.4,
       "german": "Deshalb hab ich einen französischen Namen.",
-      "chinese": "这就是为什么我有一个法国名字。"
+      "chinese": "所以我才取了个法国名字。",
+      "liaisons": [
+        {
+          "phrase": "hab ich",
+          "spoken": "ha-bich [haːp‿ɪç]",
+          "type": "elision",
+          "note": "口语中 habe 省略词尾 -e 为 hab，随后 b 与 ich 连读。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,21 @@
       "startTime": 10.44,
       "endTime": 13.88,
       "german": "– Das hab ich mir schon gedacht. Sie sprechen akzentfrei Deutsch.",
-      "chinese": "——我已经这么想了。你说德语没有口音。"
+      "chinese": "– 我就猜到是这样。您说德语完全没有口音。",
+      "liaisons": [
+        {
+          "phrase": "hab ich",
+          "spoken": "ha-bich [haːp‿ɪç]",
+          "type": "elision",
+          "note": "habe 省去词尾 -e，与 ich 连读为 ha-bich，节奏紧凑。"
+        },
+        {
+          "phrase": "sprechen akzentfrei",
+          "spoken": "spre-chn̩-akzentfrei [ˈʃpʁɛçn̩‿akˈt͡sɛntfʁaɪ̯]",
+          "type": "linking",
+          "note": "sprechen 词尾 -en 弱化为成音节 n̩，与后面元音 a 顺滑衔接。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +65,21 @@
       "startTime": 14.32,
       "endTime": 18.96,
       "german": "Meine Eltern kommen aus Klein-Hellersdorf. Deshalb heiße ich Inge.",
-      "chinese": "我的父母来自克莱因-海勒斯多夫。这就是为什么我叫英格。"
+      "chinese": "我父母来自克莱因-海勒斯多夫，所以我叫英格。",
+      "liaisons": [
+        {
+          "phrase": "kommen aus",
+          "spoken": "kom-menaus [ˈkɔmən‿aʊ̯s]",
+          "type": "linking",
+          "note": "词尾 n 与 aus 词首元音连读，减弱喉塞音。"
+        },
+        {
+          "phrase": "heiße ich",
+          "spoken": "hei-ßich [ˈhaɪ̯s‿ɪç]",
+          "type": "linking",
+          "note": "口语中 heiße 词尾弱音 e 常被 ich 吸收连读为 hei-ßich。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +87,15 @@
       "startTime": 21.36,
       "endTime": 22.88,
       "german": "– Sie haben Humor, Inge.",
-      "chinese": "– 你很有幽默感，英格。"
+      "chinese": "– 您真幽默，英格。",
+      "liaisons": [
+        {
+          "phrase": "Sie haben",
+          "spoken": "Sie ham [ziː haːm]",
+          "type": "assimilation",
+          "note": "口语快读时 haben 常缩并同化为 ham，听感更自然。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +103,15 @@
       "startTime": 22.92,
       "endTime": 24.36,
       "german": "– Das sagen nicht viele.",
-      "chinese": "– 没有多少人这么说。"
+      "chinese": "– 可没多少人这么说过。",
+      "liaisons": [
+        {
+          "phrase": "nicht viele",
+          "spoken": "nich viele [nɪç ˈfiːlə]",
+          "type": "elision",
+          "note": "nicht 在辅音 f 前常吞掉词尾 t，轻快过渡到 viele。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +119,21 @@
       "startTime": 25.88,
       "endTime": 28.4,
       "german": "– Nun, dann sehen viele nicht richtig hin.",
-      "chinese": "– 嗯，那么很多人看起来都不正常。"
+      "chinese": "– 嗯，那是很多人没有仔细看出来。",
+      "liaisons": [
+        {
+          "phrase": "sehen",
+          "spoken": "sehn [zeːn]",
+          "type": "elision",
+          "note": "h 不发音且词尾 -en 弱化，常合读为单音节 sehn。"
+        },
+        {
+          "phrase": "nicht richtig",
+          "spoken": "nich richtig [nɪç ˈʁɪçtɪç]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在辅音 r 前常弱读脱落为 nich。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +141,21 @@
       "startTime": 29.88,
       "endTime": 31.76,
       "german": "Haben Sie schon aus der Speisekarte gewählt?",
-      "chinese": "您已经从菜单中选择了吗？"
+      "chinese": "您已经看菜单选好菜了吗？",
+      "liaisons": [
+        {
+          "phrase": "Haben Sie",
+          "spoken": "Ham Sie / Ha-bm̩ Sie",
+          "type": "assimilation",
+          "note": "句首 Haben 常缩并同化为 ham，直接与 Sie 连读。"
+        },
+        {
+          "phrase": "aus der",
+          "spoken": "aus-de [aʊ̯s dɐ]",
+          "type": "assimilation",
+          "note": "定冠词 der 在介词后轻读弱化，只留轻短的 [dɐ]。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +163,21 @@
       "startTime": 31.8,
       "endTime": 33.88,
       "german": "– Ja, wie denn? Ich komm ja nicht zum Lesen.",
-      "chinese": "– 是的，怎么样？我没办法读书"
+      "chinese": "– 这怎么选嘛？我根本还没顾上看呢。",
+      "liaisons": [
+        {
+          "phrase": "komm",
+          "spoken": "komm [kɔm]",
+          "type": "elision",
+          "note": "第一人称单数动词词尾 -e 省略，这是典型德语口语吞音。"
+        },
+        {
+          "phrase": "nicht zum",
+          "spoken": "nich zum [nɪç t͡sʊm]",
+          "type": "contraction",
+          "note": "nicht 弱读为 nich，与缩略介冠词 zum（zu dem）紧凑相连。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +185,21 @@
       "startTime": 33.92,
       "endTime": 35.64,
       "german": "– Deutsche essen doch sowieso immer das Gleiche.",
-      "chinese": "– 无论如何，德国人总是吃同样的东西。"
+      "chinese": "– 反正德国人向来都爱吃老几样。",
+      "liaisons": [
+        {
+          "phrase": "essen doch",
+          "spoken": "es-sn̩ doch [ˈɛsn̩ dɔx]",
+          "type": "assimilation",
+          "note": "essen 词尾 -en 压缩为成音节 n̩，与语气词 doch 顺滑衔接。"
+        },
+        {
+          "phrase": "sowieso immer",
+          "spoken": "sowieso-immer [zoviˈzoː‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "两个元音相连时喉塞音弱化，o 与 i 之间流畅过渡。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +207,15 @@
       "startTime": 35.68,
       "endTime": 37.36,
       "german": "– Ach, so ein Quatsch.",
-      "chinese": "——噢，胡说八道。"
+      "chinese": "– 哎呀，真是胡说。",
+      "liaisons": [
+        {
+          "phrase": "so ein",
+          "spoken": "so-ein [zoː‿aɪ̯n]",
+          "type": "linking",
+          "note": "口语中 so 与非重读的 ein 常连读，中间不刻意加喉塞音。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +223,7 @@
       "startTime": 37.4,
       "endTime": 38.76,
       "german": "– Natürlich.",
-      "chinese": "- 当然。"
+      "chinese": "– 当然是真的。"
     },
     {
       "id": "c13",
@@ -107,7 +231,15 @@
       "startTime": 39.64,
       "endTime": 41.48,
       "german": "Ich beweise es Ihnen.",
-      "chinese": "我会向你证明这一点。"
+      "chinese": "我这就证明给您看。",
+      "liaisons": [
+        {
+          "phrase": "beweise es Ihnen",
+          "spoken": "bewei-ses-Ihnen [bəˈvaɪ̯zəs‿ˈiːnən]",
+          "type": "linking",
+          "note": "beweise 词尾 e 与 es 融合，再由 s 滑向 Ihnen，连读感极强。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +247,7 @@
       "startTime": 42.48,
       "endTime": 44.08,
       "german": "Der Mann da drüben …",
-      "chinese": "那边那个人..."
+      "chinese": "那边那位男士……"
     },
     {
       "id": "c15",
@@ -123,7 +255,15 @@
       "startTime": 45.2,
       "endTime": 49.28,
       "german": "Der Mann hatte gestern das Wiener Schnitzel mit Kroketten und Gemüse.",
-      "chinese": "昨天，那个男人吃了维也纳炸肉排、炸丸子和蔬菜。"
+      "chinese": "那位男士昨天点的是维也纳炸肉排配炸土豆球和蔬菜。",
+      "liaisons": [
+        {
+          "phrase": "Kroketten und",
+          "spoken": "Kroket-tn̩-un [kʁoˈkɛtn̩‿ʊn]",
+          "type": "linking",
+          "note": "Kroketten 词尾鼻音 n 与 und 连读，und 尾音 d 常弱化脱落。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +271,15 @@
       "startTime": 49.4,
       "endTime": 51.48,
       "german": "Das bestellt er heute sicher wieder.",
-      "chinese": "他今天肯定会再次订购。"
+      "chinese": "今天他肯定还会再点一样的。",
+      "liaisons": [
+        {
+          "phrase": "bestellt er",
+          "spoken": "bestell-ter [bəˈʃtɛlt‿ɐ]",
+          "type": "linking",
+          "note": "动词词尾 t 与轻读代词 er 连读，er 常弱化为 [ɐ]。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +287,7 @@
       "startTime": 51.84,
       "endTime": 53.92,
       "german": "Vielleicht diesmal mit Pommes frites.",
-      "chinese": "也许这次搭配炸薯条。"
+      "chinese": "说不定这次换配炸薯条。"
     },
     {
       "id": "c18",
@@ -147,7 +295,15 @@
       "startTime": 54.88,
       "endTime": 58.2,
       "german": "Und die Frau mag Tomatensuppe.",
-      "chinese": "妻子喜欢番茄汤。"
+      "chinese": "至于那位女士，她喜欢喝番茄汤。",
+      "liaisons": [
+        {
+          "phrase": "Und die",
+          "spoken": "Un die [ʊn diː]",
+          "type": "elision",
+          "note": "在辅音 d 前，und 词尾的 d 常与后词 d 合并或脱落，只读作 un。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +311,15 @@
       "startTime": 58.72,
       "endTime": 62.0,
       "german": "Dazu nimmt sie einen gemischten Salat mit Hähnchenfleisch.",
-      "chinese": "她还有鸡肉混合沙拉。"
+      "chinese": "另外她还会点一份鸡肉拌沙拉。",
+      "liaisons": [
+        {
+          "phrase": "einen gemischten",
+          "spoken": "ein-n̩ gemisch-tn̩ [ˈaɪ̯nən ɡəˈmɪʃtn̩]",
+          "type": "assimilation",
+          "note": "einen 与 gemischten 词尾均弱化为成音节 n̩，读得轻短省力。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +327,21 @@
       "startTime": 63.88,
       "endTime": 67.48,
       "german": "– Ich wette, die Frau bestellt etwas anderes.",
-      "chinese": "– 我打赌那个女人还点了别的东西。"
+      "chinese": "– 我打赌，那位女士会点别的菜。",
+      "liaisons": [
+        {
+          "phrase": "bestellt etwas",
+          "spoken": "bestell-tetwas [bəˈʃtɛlt‿ˈɛtvas]",
+          "type": "linking",
+          "note": "词尾 t 与 etwas 词首元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "etwas anderes",
+          "spoken": "etwa-sanderes [ˈɛtvas‿ˈandəʁəs]",
+          "type": "linking",
+          "note": "etwas 词尾 s 与 anderes 词首元音顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +349,15 @@
       "startTime": 67.64,
       "endTime": 68.8,
       "german": "– Sie wollen wetten?",
-      "chinese": "– 你想打赌吗？"
+      "chinese": "– 您想打赌吗？",
+      "liaisons": [
+        {
+          "phrase": "wollen wetten",
+          "spoken": "woll-n̩ wett-n̩ [ˈvɔln̩ ˈvɛtn̩]",
+          "type": "assimilation",
+          "note": "两个动词词尾 -en 均弱读为成音节鼻音 n̩，连贯自然。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +365,15 @@
       "startTime": 70.04,
       "endTime": 71.36,
       "german": "– Ich will wetten.",
-      "chinese": "– 我想打赌。"
+      "chinese": "– 我就是要跟您赌一把。",
+      "liaisons": [
+        {
+          "phrase": "wetten",
+          "spoken": "wett-n̩ [ˈvɛtn̩]",
+          "type": "elision",
+          "note": "词尾 -en 弱化吞去 e，直接由 t 过渡到成音节鼻音 n̩。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +381,21 @@
       "startTime": 72.28,
       "endTime": 76.44,
       "german": "– Wenn Sie verlieren, müssen Sie sich noch einmal mit mir treffen.",
-      "chinese": "——如果你输了，你就必须再和我见面。"
+      "chinese": "– 如果您输了，您就得再和我见一次面。",
+      "liaisons": [
+        {
+          "phrase": "noch einmal",
+          "spoken": "no-cheinmal [nɔx‿ˈaɪ̯nmaːl]",
+          "type": "linking",
+          "note": "noch 词尾摩擦音 ch 与 einmal 词首连读，常带过如 no-cheinmal。"
+        },
+        {
+          "phrase": "mit mir",
+          "spoken": "mit-mia [mɪt miːɐ̯]",
+          "type": "assimilation",
+          "note": "词尾 t 与双唇音 m 紧密衔接，mir 轻读时元音化为 [miːɐ̯]。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +403,7 @@
       "startTime": 78.04,
       "endTime": 79.6,
       "german": "– Einverstanden.",
-      "chinese": "- 同意。"
+      "chinese": "– 一言为定。"
     },
     {
       "id": "c25",
@@ -203,7 +411,15 @@
       "startTime": 82.52,
       "endTime": 84.72,
       "german": "– So, hallo! Was darf ich Ihnen bringen?",
-      "chinese": "– 所以，你好！我能给你带来什么？"
+      "chinese": "– 您好！请问您想点些什么？",
+      "liaisons": [
+        {
+          "phrase": "darf ich Ihnen",
+          "spoken": "dar-fi-chIhnen [daʁf‿ɪç‿ˈiːnən]",
+          "type": "linking",
+          "note": "darf 的 f 与 ich、Ihnen 连续跨词连读，减弱两个喉塞音。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +427,15 @@
       "startTime": 85.0,
       "endTime": 90.24,
       "german": "– Ich nehme die Schweineleber mit Sauerkraut und Kartoffelpüree.",
-      "chinese": "– 我吃了猪肝配酸菜和土豆泥。"
+      "chinese": "– 我要一份猪肝配酸菜和土豆泥。",
+      "liaisons": [
+        {
+          "phrase": "Sauerkraut und",
+          "spoken": "Sauerkrau-tun [ˈzaʊ̯ɐkʁaʊ̯t‿ʊn]",
+          "type": "linking",
+          "note": "词尾 t 与 und 连读，und 末尾 d 在辅音 k 前弱化脱落。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +443,7 @@
       "startTime": 90.28,
       "endTime": 91.84,
       "german": "Bitte eine kleine Portion.",
-      "chinese": "请给我一小份。"
+      "chinese": "请给我来一小份。"
     },
     {
       "id": "c28",
@@ -227,7 +451,7 @@
       "startTime": 91.88,
       "endTime": 92.72,
       "german": "– Ja, sehr gern.",
-      "chinese": "- 是的，非常喜欢。"
+      "chinese": "– 好的，没问题。"
     },
     {
       "id": "c29",
@@ -235,7 +459,15 @@
       "startTime": 92.76,
       "endTime": 94.88,
       "german": "– Und ich nehme die Wurstplatte.",
-      "chinese": "– 我要香肠拼盘。"
+      "chinese": "– 我要一份香肠拼盘。",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "Un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 词尾 d/t 与 ich 词首元音连读，避免中间生硬断开。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +475,27 @@
       "startTime": 96.72,
       "endTime": 100.64,
       "german": "Und ich habe noch Appetit auf den kleinen Ziegenkäse als Vorspeise.",
-      "chinese": "我仍然对小山羊奶酪作为开胃菜有胃口。"
+      "chinese": "另外我还想点一份小山羊奶酪作前菜。",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "Un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 尾音与 ich 连读，同时后面的 habe 语速快时轻短带过。"
+        },
+        {
+          "phrase": "Appetit auf",
+          "spoken": "Appeti-tauf [apeˈtiːt‿aʊ̯f]",
+          "type": "linking",
+          "note": "Appetit 尾音 t 与介词 auf 词首元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "Ziegenkäse als",
+          "spoken": "Ziegenkä-sals [ˈt͡siːɡn̩kɛːzə‿als]",
+          "type": "linking",
+          "note": "Ziegenkäse 词尾轻读 e 在 als 前弱化衔接，过渡平滑。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +503,7 @@
       "startTime": 100.68,
       "endTime": 101.44,
       "german": "– Natürlich.",
-      "chinese": "- 当然。"
+      "chinese": "– 当然可以。"
     },
     {
       "id": "c32",
@@ -259,7 +511,15 @@
       "startTime": 101.48,
       "endTime": 103.76,
       "german": "– Ach, noch ein Glas Wasser bitte.",
-      "chinese": "– 哦，请再来一杯水。"
+      "chinese": "– 哦对了，请再来一杯水。",
+      "liaisons": [
+        {
+          "phrase": "noch ein",
+          "spoken": "no-chein [nɔx‿aɪ̯n]",
+          "type": "linking",
+          "note": "noch 词尾 ch 与不定冠词 ein 词首连读，听感顺畅紧凑。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +527,7 @@
       "startTime": 103.96,
       "endTime": 104.68,
       "german": "– Kommt sofort.",
-      "chinese": "- 马上来。"
+      "chinese": "– 马上就来。"
     },
     {
       "id": "c34",
@@ -275,7 +535,7 @@
       "startTime": 104.72,
       "endTime": 106.04,
       "german": "– Danke.",
-      "chinese": "- 谢谢。"
+      "chinese": "– 谢谢。"
     },
     {
       "id": "c35",
@@ -283,7 +543,15 @@
       "startTime": 114.32,
       "endTime": 120.2,
       "german": "– So, einmal die Roulade mit Salzkartoffeln und Rotkraut.",
-      "chinese": "– 那么，肉卷配煮土豆和红甘蓝。"
+      "chinese": "– 您的菜好了，肉卷配水煮土豆和紫甘蓝。",
+      "liaisons": [
+        {
+          "phrase": "Salzkartoffeln und",
+          "spoken": "Salzkartoffel-nun [ˈzalt͡skaʁtɔfl̩n‿ʊn]",
+          "type": "linking",
+          "note": "词尾 n 与 und 连读，und 末尾 d 在辅音 r 前弱读脱落。"
+        }
+      ]
     }
   ]
 }

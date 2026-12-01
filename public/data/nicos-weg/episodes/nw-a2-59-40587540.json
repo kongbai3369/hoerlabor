@@ -11,7 +11,21 @@
       "startTime": 7.04,
       "endTime": 9.72,
       "german": "– Lisa, halt dich doch einfach mal da raus! Das geht dich überhaupt nichts an!",
-      "chinese": "– 丽莎，别插手！那不关你的事！"
+      "chinese": "– 丽莎，你就别掺和这事了行不行！这跟你一点关系都没有！",
+      "liaisons": [
+        {
+          "phrase": "halt dich",
+          "spoken": "hal-tich [halt‿dɪç]",
+          "type": "assimilation",
+          "note": "halt 尾音 t 与 dich 顺滑连缀，命令式语气紧凑干脆。"
+        },
+        {
+          "phrase": "nichts an",
+          "spoken": "nich-tsan [nɪçts‿an]",
+          "type": "linking",
+          "note": "nichts 尾音与 an 连读且口语 t 常弱化，跳过喉塞音。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,15 @@
       "startTime": 9.76,
       "endTime": 12.08,
       "german": "– Ich halte mich bestimmt nicht raus, wenn du so verantwortungslos bist.",
-      "chinese": "——如果你这么不负责任，我绝对不会袖手旁观。"
+      "chinese": "– 你这么不负责任，我绝对不可能袖手旁观！",
+      "liaisons": [
+        {
+          "phrase": "nicht raus",
+          "spoken": "nich-raus [nɪçt‿ʁaʊ̯s]",
+          "type": "elision",
+          "note": "口语中 nicht 词尾 -t 常弱读脱落，直接读成 nich raus。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,15 @@
       "startTime": 12.12,
       "endTime": 15.56,
       "german": "– Ach! Aber wenn es darum geht, mich zu Untersuchungen zu begleiten,",
-      "chinese": "- 哦！但说到陪我考试，"
+      "chinese": "– 呵！可一到要陪我去医院做检查的时候，",
+      "liaisons": [
+        {
+          "phrase": "wenn es",
+          "spoken": "wen-nes [vɛn‿ɛs]",
+          "type": "linking",
+          "note": "wenn 尾音 n 与 es 首元音自然连读，避免词间断层。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +65,21 @@
       "startTime": 15.6,
       "endTime": 18.04,
       "german": "dann hältst du dich gerne raus. Du hast gesagt, du hilfst mir.",
-      "chinese": "那么你就喜欢置身事外。你说过你会帮助我的。"
+      "chinese": "你就偏要置身事外。你明明说过会帮我的。",
+      "liaisons": [
+        {
+          "phrase": "hältst du",
+          "spoken": "hält-stu / hälts-te [ˈhɛltst‿duː]",
+          "type": "contraction",
+          "note": "hältst 与 du 在快语速下融合成 hält-stu，听感如一词。"
+        },
+        {
+          "phrase": "hast gesagt",
+          "spoken": "has-gesagt [has‿ɡəˈzaːkt]",
+          "type": "elision",
+          "note": "助动词 hast 词尾 -t 在辅音 g 前常弱读脱落，语流轻快。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +87,15 @@
       "startTime": 18.08,
       "endTime": 20.64,
       "german": "– Nina, ich habe eine Arbeit. Ich habe keine Zeit.",
-      "chinese": "– 尼娜，我有工作。我没有时间。"
+      "chinese": "– 尼娜，我有工作要忙，我没时间。",
+      "liaisons": [
+        {
+          "phrase": "habe eine",
+          "spoken": "hab-eine [ˈhaːbə‿aɪ̯nə]",
+          "type": "linking",
+          "note": "habe 尾音 e 在口语中常弱化并直接连读 eine。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +103,21 @@
       "startTime": 20.68,
       "endTime": 23.0,
       "german": "– Stell dir vor, es gibt andere Menschen, die haben auch Berufe.",
-      "chinese": "– 想象一下还有其他人也有工作。"
+      "chinese": "– 你想想，别人不也一样有工作嘛。",
+      "liaisons": [
+        {
+          "phrase": "gibt andere",
+          "spoken": "gib-tandere [ɡiːpt‿ˈandəʁə]",
+          "type": "linking",
+          "note": "gibt 尾音 t 与 andere 首元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "haben auch",
+          "spoken": "ha-bm̩-auch [ˈhaːbm̩‿aʊ̯x]",
+          "type": "assimilation",
+          "note": "haben 词尾缩读为双唇鼻音 bm̩，顺滑衔接后面的元音。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +125,21 @@
       "startTime": 23.04,
       "endTime": 26.48,
       "german": "Die gehen arbeiten und haben trotzdem Zeit. Und manche haben sogar Kinder.",
-      "chinese": "他们去上班，还有时间。有的甚至还有孩子。"
+      "chinese": "人家一样要上班，照样能抽出时间，有的甚至还带着孩子呢。",
+      "liaisons": [
+        {
+          "phrase": "gehen arbeiten",
+          "spoken": "gehn-arbeiten [ˈɡeːən‿ˈaʁbaɪ̯tn̩]",
+          "type": "elision",
+          "note": "gehen 口语缩读成单音节 gehn，并与 arbeiten 连读。"
+        },
+        {
+          "phrase": "Und manche",
+          "spoken": "un-manche [ʊn‿ˈmançə]",
+          "type": "elision",
+          "note": "Und 在辅音 m 前常脱落词尾 d/t，弱读成短促的 un。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +147,21 @@
       "startTime": 26.56,
       "endTime": 28.8,
       "german": "– Ja, und manche Menschen passen beim Sex besser auf,",
-      "chinese": "– 是的，有些人在性行为时会更加小心，"
+      "chinese": "– 是啊，可有些人在发生性关系时更懂得注意保护，",
+      "liaisons": [
+        {
+          "phrase": "und manche",
+          "spoken": "un-manche [ʊn‿ˈmançə]",
+          "type": "elision",
+          "note": "und 在辅音前常弱读脱落词尾 d，听感轻短如 un。"
+        },
+        {
+          "phrase": "beim",
+          "spoken": "beim [baɪ̯m]",
+          "type": "contraction",
+          "note": "介词 bei 与定冠词 dem 缩略融合成单音节 beim。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +169,21 @@
       "startTime": 28.84,
       "endTime": 31.36,
       "german": "damit sie ihre Zeit eben nicht beim Frauenarzt verbringen müssen.",
-      "chinese": "这样您就不必花时间去看妇科医生。"
+      "chinese": "好让自己不用把时间浪费在看妇科医生上。",
+      "liaisons": [
+        {
+          "phrase": "nicht beim",
+          "spoken": "nich-beim [nɪç‿baɪ̯m]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在辅音 b 前常脱落，读成 nich beim。"
+        },
+        {
+          "phrase": "müssen",
+          "spoken": "müs-sn̩ [ˈmʏsn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化脱落，变为成音节鼻音 sn̩ 轻快收尾。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +191,7 @@
       "startTime": 33.0,
       "endTime": 35.44,
       "german": "Entschuldigung, das war scheiße!",
-      "chinese": "抱歉，太糟糕了！"
+      "chinese": "对不起，我刚才说话太过分了！"
     },
     {
       "id": "c11",
@@ -99,7 +207,7 @@
       "startTime": 42.92,
       "endTime": 45.04,
       "german": "bist ... bist schwanger?",
-      "chinese": "你……你怀孕了吗？"
+      "chinese": "你……你怀孕了？"
     },
     {
       "id": "c13",
@@ -107,7 +215,7 @@
       "startTime": 45.88,
       "endTime": 46.52,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 是的。"
     },
     {
       "id": "c14",
@@ -115,7 +223,15 @@
       "startTime": 49.4,
       "endTime": 51.84,
       "german": "– Ja, dann herzlichen Glückwunsch!",
-      "chinese": "– 是的，那么恭喜你！"
+      "chinese": "– 啊，那恭喜你啊！",
+      "liaisons": [
+        {
+          "phrase": "herzlichen",
+          "spoken": "herz-li-çn̩ [ˈhɛʁtslɪçn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化脱落，与 ç 同化为成音节鼻音，无需重读 e。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +239,15 @@
       "startTime": 52.64,
       "endTime": 54.16,
       "german": "– Ich kann jetzt kein Kind kriegen.",
-      "chinese": "– 我现在不能要孩子。"
+      "chinese": "– 我现在不能生这个孩子。",
+      "liaisons": [
+        {
+          "phrase": "jetzt kein",
+          "spoken": "jetz-kein [jɛts‿kaɪ̯n]",
+          "type": "elision",
+          "note": "jetzt 词尾 -t 在辅音 k 前常脱落，简化为 jetz。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -139,7 +263,15 @@
       "startTime": 56.08,
       "endTime": 59.08,
       "german": "– Weißt du, was? Dario hat mich verlassen!",
-      "chinese": "- 你知道吗？达里奥离开了我！"
+      "chinese": "– 你知道吗？达里奥把我甩了！",
+      "liaisons": [
+        {
+          "phrase": "Weißt du",
+          "spoken": "weiß-tu / weiß-te [ˈvaɪ̯st‿duː]",
+          "type": "contraction",
+          "note": "高频口语缩略，weißt 与 du 融合成 weiß-tu 或 weiß-te。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +279,7 @@
       "startTime": 59.12,
       "endTime": 59.44,
       "german": "– Was?",
-      "chinese": "- 什么？"
+      "chinese": "– 什么？"
     },
     {
       "id": "c19",
@@ -155,7 +287,15 @@
       "startTime": 59.48,
       "endTime": 63.88,
       "german": "– Ja! Uh! Wahnsinn, wie du dich für mein Leben interessierst.",
-      "chinese": "- 是的！啊!你对我的生活如此感兴趣，真是太疯狂了。"
+      "chinese": "– 对啊！呵！你可真够关心我的生活的。",
+      "liaisons": [
+        {
+          "phrase": "Leben interessierst",
+          "spoken": "Le-bm̩-interessierst [ˈleːbm̩‿ɪntəʁɛˈsiːɐ̯st]",
+          "type": "assimilation",
+          "note": "Leben 词尾同化为双唇鼻音 bm̩，轻快接入后续元音。"
+        }
+      ]
     },
     {
       "id": "c20",

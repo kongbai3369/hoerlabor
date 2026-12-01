@@ -11,7 +11,15 @@
       "startTime": 8.88,
       "endTime": 11.72,
       "german": "– Nico kommt aus Spanien nach Deutschland.",
-      "chinese": "– 尼科从西班牙来到德国。"
+      "chinese": "– 尼科从西班牙来到德国。",
+      "liaisons": [
+        {
+          "phrase": "kommt aus",
+          "spoken": "komm-taus [kɔmt‿aʊ̯s]",
+          "type": "linking",
+          "note": "词尾 -t 与后词首元音 aus 连读，听感接近 komm-taus。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 11.76,
       "endTime": 14.48,
       "german": "Er verliert am Flughafen seine Tasche.",
-      "chinese": "他在机场丢了包。"
+      "chinese": "他在机场弄丢了包。",
+      "liaisons": [
+        {
+          "phrase": "verliert am",
+          "spoken": "verlier-tam [fɛɐ̯ˈliːɐ̯t‿am]",
+          "type": "linking",
+          "note": "词尾 -t 与介词 am 连读，听感滑向 verlier-tam。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,15 @@
       "startTime": 14.64,
       "endTime": 19.0,
       "german": "In der Tasche waren sein Pass und die Adresse seiner Tante Yara.",
-      "chinese": "包里有他的护照和他阿姨亚拉的地址。"
+      "chinese": "包里有他的护照和他姨妈亚拉的地址。",
+      "liaisons": [
+        {
+          "phrase": "Pass und",
+          "spoken": "pas-sunt [pas‿ʊnt]",
+          "type": "linking",
+          "note": "词尾辅音 s 与 und 连读，注意喉塞音弱化后的顺滑过渡。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +59,15 @@
       "startTime": 19.84,
       "endTime": 21.32,
       "german": "– Alles okay?",
-      "chinese": "- 一切还好吧？"
+      "chinese": "– 一切都好吧？",
+      "liaisons": [
+        {
+          "phrase": "Alles okay",
+          "spoken": "alle-sokay [ˈaləs‿oˈkeː]",
+          "type": "linking",
+          "note": "词尾 -s 与 okay 跨词连读，听感接近 alle-sokay。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +75,15 @@
       "startTime": 21.44,
       "endTime": 24.92,
       "german": "– Die kleine Emma und ihre Tante Lisa wollen ihm helfen.",
-      "chinese": "– 小艾玛和她的姨妈丽莎想帮助他。"
+      "chinese": "– 小艾玛和她的姨妈丽莎想帮他。",
+      "liaisons": [
+        {
+          "phrase": "wollen ihm",
+          "spoken": "woll-nihm [ˈvɔln̩‿iːm]",
+          "type": "linking",
+          "note": "wollen 弱化为成音节 n，再与 ihm 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +91,15 @@
       "startTime": 24.96,
       "endTime": 27.08,
       "german": "– Du willst zu deiner Tante? Zu Yara?",
-      "chinese": "– 你想去你姨妈那里吗？去雅拉？"
+      "chinese": "– 你想去你姨妈那里？去亚拉那儿吗？",
+      "liaisons": [
+        {
+          "phrase": "willst zu",
+          "spoken": "wills-zu [vɪlst‿tsuː]",
+          "type": "assimilation",
+          "note": "词尾 -t 与塞擦音 z- 相遇同化，只保留一次除阻不重复停顿。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +107,7 @@
       "startTime": 27.12,
       "endTime": 28.68,
       "german": "Komm, wir helfen dir!",
-      "chinese": "来吧，我们会帮助你！"
+      "chinese": "来，我们来帮你！"
     },
     {
       "id": "c8",
@@ -67,7 +115,7 @@
       "startTime": 28.76,
       "endTime": 30.04,
       "german": "– Yippie!",
-      "chinese": "– 耶皮！"
+      "chinese": "– 太棒了！"
     },
     {
       "id": "c9",
@@ -75,7 +123,15 @@
       "startTime": 30.16,
       "endTime": 33.96,
       "german": "– Nico kann für ein paar Tage in Lisas Wohngemeinschaft bleiben.",
-      "chinese": "– 尼科可以在丽莎的合租公寓住几天。"
+      "chinese": "– 尼科可以在丽莎的合租公寓暂住几天。",
+      "liaisons": [
+        {
+          "phrase": "für ein",
+          "spoken": "fü-rein [fyːɐ̯‿aɪ̯n]",
+          "type": "linking",
+          "note": "介词 für 词尾 r 音弱化为央元音并与 ein 自然连读。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +139,15 @@
       "startTime": 34.4,
       "endTime": 38.44,
       "german": "In der WG lernt er Lisas Mitbewohner Sebastian und Nina kennen.",
-      "chinese": "在合租公寓里，他遇到了丽莎的室友塞巴斯蒂安和尼娜。"
+      "chinese": "在合租公寓里，他认识了丽莎的室友塞巴斯蒂安和尼娜。",
+      "liaisons": [
+        {
+          "phrase": "lernt er",
+          "spoken": "lern-ter [lɛʁnt‿eːɐ̯]",
+          "type": "linking",
+          "note": "动词词尾 -t 与代词 er 连读，听感接近 lern-ter。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +155,15 @@
       "startTime": 38.56,
       "endTime": 39.68,
       "german": "– Wer ist denn das?",
-      "chinese": "- 那是谁？"
+      "chinese": "– 这位是谁呀？",
+      "liaisons": [
+        {
+          "phrase": "ist denn",
+          "spoken": "is denn [ɪs dɛn]",
+          "type": "elision",
+          "note": "口语中 ist 词尾 -t 在 d 前常弱读脱落，读作 is denn。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +171,15 @@
       "startTime": 39.68,
       "endTime": 40.88,
       "german": "– Das ist Nico.",
-      "chinese": "– 这是尼科。"
+      "chinese": "– 这是尼科。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "高频固定搭配跨词连读，语速快时也常弱读为 da-sis。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +187,15 @@
       "startTime": 41.4,
       "endTime": 46.12,
       "german": "– Sie wollen Nico helfen, seine Tante Yara und ihren Fahrradladen zu finden.",
-      "chinese": "– 他们想帮助尼科找到他的阿姨雅拉和她的自行车店。"
+      "chinese": "– 他们想帮尼科找到他的姨妈亚拉和她的自行车店。",
+      "liaisons": [
+        {
+          "phrase": "und ihren",
+          "spoken": "un-tihren [ʊnt‿ˈiːʁən]",
+          "type": "linking",
+          "note": "und 词尾与元音开头的 ihren 连读，注意轻重音过渡。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +203,15 @@
       "startTime": 46.16,
       "endTime": 47.6,
       "german": "– Also, Freunde, ich habe 'ne Idee! Wir …",
-      "chinese": "– 好吧，朋友们，我有一个主意！我们 …"
+      "chinese": "– 好了，朋友们，我有个主意！我们……",
+      "liaisons": [
+        {
+          "phrase": "'ne",
+          "spoken": "ne [nə]",
+          "type": "contraction",
+          "note": "不定冠词 eine 的高频口语缩略形式，轻读带过即可。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +219,15 @@
       "startTime": 47.96,
       "endTime": 51.04,
       "german": "wir posten das Foto von Yara bei Book und fragen: ...",
-      "chinese": "我们将 Yara 的照片贴在 Book 上并询问：..."
+      "chinese": "我们把亚拉的照片发到 Book 上问一问：……",
+      "liaisons": [
+        {
+          "phrase": "Book und",
+          "spoken": "Boo-kund [bʊk‿ʊnt]",
+          "type": "linking",
+          "note": "词尾清塞音 k 与 und 连读，注意不要在两词间刻意停顿。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -139,7 +243,15 @@
       "startTime": 54.12,
       "endTime": 57.64,
       "german": "– Auf einer WG-Party lernt Nico Selma kennen.",
-      "chinese": "– 尼科在一次合租公寓聚会上遇见了塞尔玛。"
+      "chinese": "– 在一次合租公寓派对上，尼科认识了塞尔玛。",
+      "liaisons": [
+        {
+          "phrase": "Auf einer",
+          "spoken": "au-feiner [aʊ̯f‿ˈaɪ̯nɐ]",
+          "type": "linking",
+          "note": "介词 auf 尾音 f 与 einer 跨词连读，听感如 au-feiner。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +259,15 @@
       "startTime": 57.88,
       "endTime": 61.52,
       "german": "Sie ist mit ihrer Familie aus Syrien nach Deutschland geflüchtet.",
-      "chinese": "她与家人逃离叙利亚前往德国。"
+      "chinese": "她和家人从叙利亚逃难来到德国。",
+      "liaisons": [
+        {
+          "phrase": "mit ihrer",
+          "spoken": "mi-tihrer [mɪt‿ˈiːʁɐ]",
+          "type": "linking",
+          "note": "介词 mit 词尾 -t 与 ihrer 连读，听感接近 mi-tihrer。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -163,7 +283,15 @@
       "startTime": 63.68,
       "endTime": 65.64,
       "german": "Ich komme aus Spanien, aus Sevilla.",
-      "chinese": "我来自西班牙，来自塞维利亚。"
+      "chinese": "我来自西班牙，来自塞维利亚。",
+      "liaisons": [
+        {
+          "phrase": "komme aus",
+          "spoken": "komm-aus [ˈkɔm‿aʊ̯s]",
+          "type": "linking",
+          "note": "口语中 komme 词尾 -e 常弱化并与 aus 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +299,15 @@
       "startTime": 65.68,
       "endTime": 67.56,
       "german": "– Ich bin Selma. Ich komme aus Syrien.",
-      "chinese": "– 我是塞尔玛。我来自叙利亚。"
+      "chinese": "– 我是塞尔玛，我来自叙利亚。",
+      "liaisons": [
+        {
+          "phrase": "komme aus",
+          "spoken": "komm-aus [ˈkɔm‿aʊ̯s]",
+          "type": "linking",
+          "note": "口语中 komme 词尾 -e 常弱化并与 aus 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +315,15 @@
       "startTime": 68.56,
       "endTime": 71.92,
       "german": "– Für Selmas Familie gibt es gute Nachrichten.",
-      "chinese": "– 塞尔玛的家人有个好消息。"
+      "chinese": "– 塞尔玛一家传来了好消息。",
+      "liaisons": [
+        {
+          "phrase": "gibt es",
+          "spoken": "gib-tes [ɡiːpt‿ɛs]",
+          "type": "linking",
+          "note": "词尾 -t 与 es 连读为 gib-tes，口语也常缩略作 gibt’s。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +331,15 @@
       "startTime": 71.96,
       "endTime": 75.16,
       "german": "– Die Aufenthaltserlaubnis! Wir dürfen in Deutschland bleiben!",
-      "chinese": "– 居留证！我们可以留在德国！"
+      "chinese": "– 居留许可下来了！我们可以留在德国了！",
+      "liaisons": [
+        {
+          "phrase": "dürfen in",
+          "spoken": "dür-fn̩-in [ˈdʏʁfn̩‿ɪn]",
+          "type": "linking",
+          "note": "dürfen 词尾弱化为成音节 n，随后与介词 in 连读。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +347,15 @@
       "startTime": 76.04,
       "endTime": 80.28,
       "german": "– Ein paar Tage später findet Selma Nicos Tasche.",
-      "chinese": "– 几天后，塞尔玛找到了尼科的包。"
+      "chinese": "– 几天后，塞尔玛找到了尼科的包。",
+      "liaisons": [
+        {
+          "phrase": "Ein paar",
+          "spoken": "eim paar [aɪ̯m paːɐ̯]",
+          "type": "assimilation",
+          "note": "词尾 n 受双唇音 p 影响同化为 m，听感接近 eim paar。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +363,15 @@
       "startTime": 80.4,
       "endTime": 84.24,
       "german": "– Du, Lisa? Nico von der Party, der bei euch gewohnt hat, …",
-      "chinese": "– 你，丽莎？和你住在一起的派对上的妮可……"
+      "chinese": "– 喂，丽莎？就是派对上那个在你们那儿住过的尼科……",
+      "liaisons": [
+        {
+          "phrase": "bei euch",
+          "spoken": "bei-euch [baɪ̯‿ɔɪ̯ç]",
+          "type": "linking",
+          "note": "双元音结尾与后词首双元音连缀过渡，减少中间喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +379,15 @@
       "startTime": 84.48,
       "endTime": 86.12,
       "german": "... der hat doch seine Tasche verloren?",
-      "chinese": "……他丢了包？"
+      "chinese": "……他不是把包弄丢了吗？",
+      "liaisons": [
+        {
+          "phrase": "hat doch",
+          "spoken": "had-doch [hat‿dɔx]",
+          "type": "assimilation",
+          "note": "词尾 -t 与词首 d- 同化合并持阻，避免发成两次独立塞音。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +395,7 @@
       "startTime": 86.72,
       "endTime": 88.84,
       "german": "– Die beiden treffen sich.",
-      "chinese": "– 两人相遇。"
+      "chinese": "– 两人见了面。"
     },
     {
       "id": "c28",
@@ -227,7 +403,15 @@
       "startTime": 89.88,
       "endTime": 91.56,
       "german": "– Ist das …? – Deine Tasche?",
-      "chinese": "– 那是……？ – 你的包？"
+      "chinese": "– 这是……？ – 你的包吗？",
+      "liaisons": [
+        {
+          "phrase": "Ist das",
+          "spoken": "is das [ɪs das]",
+          "type": "elision",
+          "note": "快语速中 ist 词尾 -t 在 d 前常弱读脱落，听感作 is das。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +419,7 @@
       "startTime": 91.6,
       "endTime": 94.2,
       "german": "– Nico bekommt seine Tasche zurück.",
-      "chinese": "– 尼科拿回了他的包。"
+      "chinese": "– 尼科拿回了自己的包。"
     },
     {
       "id": "c30",
@@ -243,7 +427,7 @@
       "startTime": 94.24,
       "endTime": 95.48,
       "german": "– Ja, das gefällt mir.",
-      "chinese": "– 是的，我喜欢这样。"
+      "chinese": "– 是啊，我很喜欢这样。"
     },
     {
       "id": "c31",
@@ -251,7 +435,15 @@
       "startTime": 96.24,
       "endTime": 99.52,
       "german": "– Selma und Nico verbringen viel Zeit miteinander",
-      "chinese": "– 塞尔玛和尼科花了很多时间在一起"
+      "chinese": "– 塞尔玛和尼科经常待在一起",
+      "liaisons": [
+        {
+          "phrase": "und Nico",
+          "spoken": "un Nico [ʊn ˈniːko]",
+          "type": "elision",
+          "note": "连词 und 词尾 -d/-t 在辅音前常弱读脱落，仅留鼻音 un。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +451,15 @@
       "startTime": 99.56,
       "endTime": 101.16,
       "german": "und werden Freunde.",
-      "chinese": "并成为朋友。"
+      "chinese": "并成了朋友。",
+      "liaisons": [
+        {
+          "phrase": "und werden",
+          "spoken": "un werden [ʊn ˈveːɐ̯dn̩]",
+          "type": "elision",
+          "note": "连词 und 在辅音 w 前常省去尾音 -d，轻读为 un。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +467,15 @@
       "startTime": 101.6,
       "endTime": 105.44,
       "german": "Auch mit Max und Tarek versteht Nico sich gut.",
-      "chinese": "尼科与马克斯和塔里克也相处得很好。"
+      "chinese": "尼科和马克斯、塔里克也相处得很好。",
+      "liaisons": [
+        {
+          "phrase": "und Tarek",
+          "spoken": "un-Tarek [ʊnt ˈtaːʁɛk]",
+          "type": "assimilation",
+          "note": "und 尾音与 T- 同化合并持阻，连缀过渡不额外爆破。"
+        }
+      ]
     },
     {
       "id": "c34",
@@ -275,7 +483,7 @@
       "startTime": 105.8,
       "endTime": 108.12,
       "german": "Er erzählt Max von seinen Sorgen.",
-      "chinese": "他告诉麦克斯他的担忧。"
+      "chinese": "他向马克斯倾诉了自己的烦恼。"
     },
     {
       "id": "c35",
@@ -283,7 +491,15 @@
       "startTime": 108.16,
       "endTime": 110.0,
       "german": "– Mein Vater sagt immer, ich muss studieren.",
-      "chinese": "– 我父亲总是说我必须学习。"
+      "chinese": "– 我爸爸总说我必须上大学。",
+      "liaisons": [
+        {
+          "phrase": "sagt immer",
+          "spoken": "sag-timmer [zaːkt‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "动词词尾 -t 与 immer 跨词连读，听感接近 sag-timmer。"
+        }
+      ]
     },
     {
       "id": "c36",
@@ -299,7 +515,21 @@
       "startTime": 111.84,
       "endTime": 114.24,
       "german": "– Doch dann gibt es ein Problem.",
-      "chinese": "– 但接下来有一个问题。"
+      "chinese": "– 然而这时出了个问题。",
+      "liaisons": [
+        {
+          "phrase": "gibt es",
+          "spoken": "gib-tes [ɡiːpt‿ɛs]",
+          "type": "linking",
+          "note": "固定表达高频连读，喉塞音弱化后直接过渡到 es。"
+        },
+        {
+          "phrase": "es ein",
+          "spoken": "e-sain [ɛs‿aɪ̯n]",
+          "type": "linking",
+          "note": "es 词尾 -s 与不定冠词 ein 顺滑连读，听感如 e-sain。"
+        }
+      ]
     },
     {
       "id": "c38",
@@ -307,7 +537,15 @@
       "startTime": 115.0,
       "endTime": 117.2,
       "german": "– Du kannst nur noch zwei Tage in der WG bleiben,",
-      "chinese": "– 你只能在合租公寓多住两天，"
+      "chinese": "– 你在合租公寓只能再住两天，",
+      "liaisons": [
+        {
+          "phrase": "in der",
+          "spoken": "in-nɐ [ɪn dɐ]",
+          "type": "assimilation",
+          "note": "高频介冠搭配快语速常弱化同化，d 音轻化近乎 in-nɐ。"
+        }
+      ]
     },
     {
       "id": "c39",
@@ -315,7 +553,21 @@
       "startTime": 117.24,
       "endTime": 119.4,
       "german": "dann musst du umziehen. Verstehst du?",
-      "chinese": "那么你必须移动。你明白吗？"
+      "chinese": "之后你就得搬走了。明白吗？",
+      "liaisons": [
+        {
+          "phrase": "musst du",
+          "spoken": "muss-te [ˈmʊstə]",
+          "type": "contraction",
+          "note": "第二人称动词与 du 在口语中常同化缩略为 muss-te。"
+        },
+        {
+          "phrase": "Verstehst du",
+          "spoken": "ver-steh-ste [fɛɐ̯ˈʃteːstə]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与 du 口语缩略融合，听感近 ver-steh-ste。"
+        }
+      ]
     },
     {
       "id": "c40",
@@ -323,7 +575,15 @@
       "startTime": 119.44,
       "endTime": 123.84,
       "german": "– Nico muss die WG verlassen und eine neue Unterkunft suchen.",
-      "chinese": "– 尼科必须离开合租公寓并寻找新的住所。"
+      "chinese": "– 尼科不得不离开合租公寓，另找住处。",
+      "liaisons": [
+        {
+          "phrase": "und eine",
+          "spoken": "un-teine [ʊnt‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "und 尾音与元音开头的 eine 跨词连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c41",
@@ -331,7 +591,15 @@
       "startTime": 124.2,
       "endTime": 128.0,
       "german": "Im Restaurant von Max und Tarek lernt er Inge kennen.",
-      "chinese": "他在麦克斯和塔里克的餐厅遇见了英格。"
+      "chinese": "在马克斯和塔里克的餐厅里，他认识了英格。",
+      "liaisons": [
+        {
+          "phrase": "lernt er",
+          "spoken": "lern-ter [lɛʁnt‿eːɐ̯]",
+          "type": "linking",
+          "note": "动词词尾 -t 与代词 er 连读，听感接近 lern-ter。"
+        }
+      ]
     },
     {
       "id": "c42",
@@ -339,7 +607,21 @@
       "startTime": 128.12,
       "endTime": 131.24,
       "german": "Nico kann für einige Zeit bei ihr wohnen.",
-      "chinese": "尼科可以和她一起生活一段时间。"
+      "chinese": "尼科可以在她那里暂住一段时间。",
+      "liaisons": [
+        {
+          "phrase": "für einige",
+          "spoken": "fü-reinige [fyːɐ̯‿ˈaɪ̯nɪɡə]",
+          "type": "linking",
+          "note": "词尾 r 弱化后直接过渡到 einige，形成自然元音连缀。"
+        },
+        {
+          "phrase": "bei ihr",
+          "spoken": "bei-ihr [baɪ̯‿iːɐ̯]",
+          "type": "linking",
+          "note": "两个元音相接时省略硬喉塞音，用滑音平滑过渡到 ihr。"
+        }
+      ]
     },
     {
       "id": "c43",
@@ -347,7 +629,7 @@
       "startTime": 131.36,
       "endTime": 132.72,
       "german": "– Ich habe doch Platz.",
-      "chinese": "– 我有空间。"
+      "chinese": "– 我这儿地方宽敞着呢。"
     },
     {
       "id": "c44",
@@ -355,7 +637,15 @@
       "startTime": 132.76,
       "endTime": 135.36,
       "german": "Der nette junge Mann kann gerne ein paar Tage bei mir wohnen.",
-      "chinese": "欢迎这位好年轻人来和我一起住几天。"
+      "chinese": "这位人挺好的小伙子随时欢迎来我这儿住几天。",
+      "liaisons": [
+        {
+          "phrase": "ein paar",
+          "spoken": "eim paar [aɪ̯m paːɐ̯]",
+          "type": "assimilation",
+          "note": "鼻音 n 在双唇清塞音 p 前顺向同化为 m，读作 eim paar。"
+        }
+      ]
     },
     {
       "id": "c45",
@@ -363,7 +653,15 @@
       "startTime": 135.88,
       "endTime": 139.56,
       "german": "– Nico und Lisa finden schließlich Yaras Fahrradladen.",
-      "chinese": "– 尼科和丽莎终于找到了雅拉的自行车店。"
+      "chinese": "– 尼科和丽莎终于找到了亚拉的自行车店。",
+      "liaisons": [
+        {
+          "phrase": "und Lisa",
+          "spoken": "un Lisa [ʊn ˈliːza]",
+          "type": "elision",
+          "note": "连词 und 在辅音 l 前常弱读吞音，尾音 -d 几乎不发音。"
+        }
+      ]
     },
     {
       "id": "c46",
@@ -371,7 +669,15 @@
       "startTime": 139.72,
       "endTime": 140.8,
       "german": "– Das ist der Fahrradladen!",
-      "chinese": "– 这是自行车店！"
+      "chinese": "– 这就是那家自行车店！",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "高频句首连读，das 尾音 s 与 ist 顺滑相接。"
+        }
+      ]
     },
     {
       "id": "c47",
@@ -379,7 +685,21 @@
       "startTime": 141.12,
       "endTime": 144.12,
       "german": "– Doch er ist geschlossen und Yara ist nicht da.",
-      "chinese": "– 但它已经关门了，雅拉也不在那里。"
+      "chinese": "– 但店门关着，亚拉也不在。",
+      "liaisons": [
+        {
+          "phrase": "er ist",
+          "spoken": "e-rist [eːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "代词 er 与 ist 跨词连读，r 音带出后词元音 i。"
+        },
+        {
+          "phrase": "nicht da",
+          "spoken": "nich da [nɪç daː]",
+          "type": "elision",
+          "note": "口语中 nicht 词尾 -t 在辅音前极易弱读脱落为 nich。"
+        }
+      ]
     },
     {
       "id": "c48",
@@ -387,7 +707,15 @@
       "startTime": 145.72,
       "endTime": 150.16,
       "german": "Nico findet heraus, dass Max und Tarek Yara kennen.",
-      "chinese": "尼科发现麦克斯和塔里克认识雅拉。"
+      "chinese": "尼科发现，原来马克斯和塔里克认识亚拉。",
+      "liaisons": [
+        {
+          "phrase": "findet heraus",
+          "spoken": "finde-theraus [ˈfɪndət‿ɛˈʁaʊ̯s]",
+          "type": "linking",
+          "note": "词尾 -t 与弱化的 h- 相遇连读，听感接近 finde-theraus。"
+        }
+      ]
     },
     {
       "id": "c49",
@@ -395,7 +723,7 @@
       "startTime": 151.96,
       "endTime": 152.88,
       "german": "– Du kennst Yara?",
-      "chinese": "– 你认识雅拉吗？"
+      "chinese": "– 你认识亚拉？"
     },
     {
       "id": "c50",
@@ -403,7 +731,15 @@
       "startTime": 152.96,
       "endTime": 154.52,
       "german": "– Das ist meine Tante!",
-      "chinese": "——这是我阿姨！"
+      "chinese": "– 她是我姨妈！",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "高频主系结构跨词连读，注意弱化 ist 前的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c51",
@@ -411,7 +747,15 @@
       "startTime": 155.16,
       "endTime": 157.84,
       "german": "– Aber auch sie wissen nicht, wo Yara ist.",
-      "chinese": "– 但他们也不知道雅拉在哪里。"
+      "chinese": "– 但他们也不知道亚拉在哪儿。",
+      "liaisons": [
+        {
+          "phrase": "wissen nicht",
+          "spoken": "wiss-n̩ nich [ˈvɪsn̩ nɪç]",
+          "type": "elision",
+          "note": "wissen 鼻音成音节化，且 nicht 词尾 -t 常弱读脱落。"
+        }
+      ]
     },
     {
       "id": "c52",
@@ -419,7 +763,7 @@
       "startTime": 157.88,
       "endTime": 159.08,
       "german": "– Sie kommt wieder!",
-      "chinese": "– 她回来了！"
+      "chinese": "– 她会回来的！"
     },
     {
       "id": "c53",
@@ -427,7 +771,7 @@
       "startTime": 159.12,
       "endTime": 160.56,
       "german": "– Doch dann ...",
-      "chinese": "– 但是然后..."
+      "chinese": "– 可就在这时……"
     },
     {
       "id": "c54",
@@ -443,7 +787,15 @@
       "startTime": 177.28,
       "endTime": 179.68,
       "german": "– Was machst du denn hier?",
-      "chinese": "– 你在这里做什么？"
+      "chinese": "– 你怎么会在这儿？",
+      "liaisons": [
+        {
+          "phrase": "machst du",
+          "spoken": "machs-te [ˈmaxstə]",
+          "type": "contraction",
+          "note": "口语中 -st 与 du 缩略融合，听感常接近 machs-te。"
+        }
+      ]
     },
     {
       "id": "c56",
@@ -451,7 +803,7 @@
       "startTime": 181.84,
       "endTime": 183.4,
       "german": "Tarek … – Hi!",
-      "chinese": "塔里克……——嗨！"
+      "chinese": "塔里克…… – 嗨！"
     },
     {
       "id": "c57",
@@ -459,7 +811,15 @@
       "startTime": 184.92,
       "endTime": 186.2,
       "german": "– Ihr kennt euch?",
-      "chinese": "– 你们认识吗？"
+      "chinese": "– 你们认识？",
+      "liaisons": [
+        {
+          "phrase": "kennt euch",
+          "spoken": "kenn-teuch [kɛnt‿ɔɪ̯ç]",
+          "type": "linking",
+          "note": "动词词尾 -t 与代词 euch 连读，听感接近 kenn-teuch。"
+        }
+      ]
     },
     {
       "id": "c58",
@@ -467,7 +827,15 @@
       "startTime": 186.24,
       "endTime": 188.08,
       "german": "– Ja, ich helfe manchmal im Restaurant.",
-      "chinese": "– 是的，我有时在餐厅帮忙。"
+      "chinese": "– 是啊，我有时会在餐厅帮帮忙。",
+      "liaisons": [
+        {
+          "phrase": "manchmal im",
+          "spoken": "manchma-lim [ˈmançmaːl‿ɪm]",
+          "type": "linking",
+          "note": "词尾边音 l 与介词 im 顺滑连读，减少中间停顿。"
+        }
+      ]
     },
     {
       "id": "c59",
@@ -475,7 +843,15 @@
       "startTime": 188.48,
       "endTime": 189.88,
       "german": "– Und du sprichst Deutsch!",
-      "chinese": "– 而且你会说德语！"
+      "chinese": "– 而且你还会说德语！",
+      "liaisons": [
+        {
+          "phrase": "Und du",
+          "spoken": "un-du [ʊnt‿duː]",
+          "type": "assimilation",
+          "note": "und 尾音与 du 的 d 同化合并持阻，只发一次清晰爆破。"
+        }
+      ]
     },
     {
       "id": "c60",
@@ -483,7 +859,15 @@
       "startTime": 190.32,
       "endTime": 192.44,
       "german": "– Ein bisschen. Ich mache einen Audiokurs.",
-      "chinese": "- 一点点。我正在上音频课程。"
+      "chinese": "– 会一点点。我在学一个音频课程。",
+      "liaisons": [
+        {
+          "phrase": "mache einen",
+          "spoken": "ma-cheinen [ˈmaxə‿aɪ̯nən]",
+          "type": "linking",
+          "note": "词尾弱读 -e 与 einen 顺滑连缀，口语常省去中间停顿。"
+        }
+      ]
     },
     {
       "id": "c61",
@@ -491,7 +875,21 @@
       "startTime": 192.6,
       "endTime": 195.12,
       "german": "– Wie lange bist du denn schon in Deutschland?",
-      "chinese": "– 您来德国多久了？"
+      "chinese": "– 你来德国多久了？",
+      "liaisons": [
+        {
+          "phrase": "bist du",
+          "spoken": "bis-te [ˈbɪstə]",
+          "type": "contraction",
+          "note": "口语高频缩略，bist 与 du 融合读作 bis-te 或 bis-tu。"
+        },
+        {
+          "phrase": "schon in",
+          "spoken": "scho-nin [ʃoːn‿ɪn]",
+          "type": "linking",
+          "note": "词尾鼻音 n 与介词 in 跨词连读，听感接近 scho-nin。"
+        }
+      ]
     },
     {
       "id": "c62",
@@ -499,7 +897,21 @@
       "startTime": 195.28,
       "endTime": 200.72,
       "german": "– Ich bin vor ein paar Wochen nach Deutschland gekommen.",
-      "chinese": "– 几周前我来到了德国。"
+      "chinese": "– 我几周前刚来德国。",
+      "liaisons": [
+        {
+          "phrase": "vor ein",
+          "spoken": "vo-rein [foːɐ̯‿aɪ̯n]",
+          "type": "linking",
+          "note": "介词 vor 词尾 r 弱化后与 ein 自然连读。"
+        },
+        {
+          "phrase": "ein paar",
+          "spoken": "eim paar [aɪ̯m paːɐ̯]",
+          "type": "assimilation",
+          "note": "n 在双唇音 p 前同化为 m，实际听感接近 eim paar。"
+        }
+      ]
     },
     {
       "id": "c63",
@@ -507,7 +919,15 @@
       "startTime": 201.88,
       "endTime": 204.28,
       "german": "– Aber warum? Ich meine, was machst du hier?",
-      "chinese": "- 但为什么？我的意思是，你在这里做什么？"
+      "chinese": "– 可为什么呢？我是说，你来这儿干嘛呀？",
+      "liaisons": [
+        {
+          "phrase": "machst du",
+          "spoken": "machs-te [ˈmaxstə]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与 du 融合缩略，轻快读作 machs-te。"
+        }
+      ]
     },
     {
       "id": "c64",
@@ -515,7 +935,7 @@
       "startTime": 204.32,
       "endTime": 206.0,
       "german": "– Nico hat dich gesucht.",
-      "chinese": "– 尼科在找你。"
+      "chinese": "– 尼科一直在找你。"
     },
     {
       "id": "c65",
@@ -523,7 +943,15 @@
       "startTime": 206.16,
       "endTime": 208.12,
       "german": "– Aber du warst in der Schweiz.",
-      "chinese": "– 但你当时在瑞士。"
+      "chinese": "– 但你之前在瑞士。",
+      "liaisons": [
+        {
+          "phrase": "warst in",
+          "spoken": "wars-tin [vaːɐ̯st‿ɪn]",
+          "type": "linking",
+          "note": "动词词尾 -t 与介词 in 连读，听感接近 wars-tin。"
+        }
+      ]
     },
     {
       "id": "c66",
@@ -531,7 +959,15 @@
       "startTime": 208.16,
       "endTime": 209.32,
       "german": "– Woher weißt du das?",
-      "chinese": "– 你怎么知道的？"
+      "chinese": "– 你怎么知道的？",
+      "liaisons": [
+        {
+          "phrase": "weißt du",
+          "spoken": "weiß-te [ˈvaɪ̯stə]",
+          "type": "contraction",
+          "note": "口语中 weißt 与 du 融合缩略，常弱读为 weiß-te。"
+        }
+      ]
     },
     {
       "id": "c67",
@@ -539,7 +975,21 @@
       "startTime": 209.44,
       "endTime": 211.52,
       "german": "– Das ist eine lange Geschichte.",
-      "chinese": "– 这是一个很长的故事。"
+      "chinese": "– 这事说来话长。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 连读，语速快时直接滑向 ist。"
+        },
+        {
+          "phrase": "ist eine",
+          "spoken": "is-teine [ɪst‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "词尾 -t 与 eine 跨词连读，听感接近 is-teine。"
+        }
+      ]
     },
     {
       "id": "c68",
@@ -547,7 +997,21 @@
       "startTime": 212.24,
       "endTime": 217.04,
       "german": "– Okay. Und ich möchte die ganze Geschichte von Anfang an hören.",
-      "chinese": "- 好的。我想从头听听整个故事。"
+      "chinese": "– 好吧。我想从头到尾听听整件事的经过。",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 尾音与 ich 跨词连读，喉塞音弱化后听感近 un-dich。"
+        },
+        {
+          "phrase": "von Anfang an",
+          "spoken": "vo-nanfang-an [fɔn‿ˈanfaŋ‿an]",
+          "type": "linking",
+          "note": "固定短语三词连读，前词尾辅音分别自然带出后词首元音。"
+        }
+      ]
     },
     {
       "id": "c69",
@@ -555,7 +1019,21 @@
       "startTime": 217.16,
       "endTime": 222.24,
       "german": "– Pass auf: Wir gehen alle ins Restaurant, ich koche etwas",
-      "chinese": "– 注意：我们都去餐厅了，我在做饭"
+      "chinese": "– 这样吧：咱们都去餐厅，我做点吃的",
+      "liaisons": [
+        {
+          "phrase": "Pass auf",
+          "spoken": "pas-sauf [pas‿aʊ̯f]",
+          "type": "linking",
+          "note": "动词词尾 ss 与 auf 跨词连读，听感接近 pas-sauf。"
+        },
+        {
+          "phrase": "ins",
+          "spoken": "ins [ɪns]",
+          "type": "contraction",
+          "note": "介词 in 与定冠词 das 的标准口语缩略融合形式。"
+        }
+      ]
     },
     {
       "id": "c70",
@@ -563,7 +1041,15 @@
       "startTime": 222.28,
       "endTime": 225.16,
       "german": "und nach dem Essen erzählen wir dir alles.",
-      "chinese": "晚餐后我们会告诉你一切。"
+      "chinese": "吃完饭我们把一切都告诉你。",
+      "liaisons": [
+        {
+          "phrase": "Essen erzählen",
+          "spoken": "es-sn̩-erzählen [ˈɛsn̩‿ɛɐ̯ˈtsɛːlən]",
+          "type": "linking",
+          "note": "Essen 成音节 n 后弱化喉塞音，平滑过渡到 erzählen。"
+        }
+      ]
     },
     {
       "id": "c71",
@@ -571,7 +1057,7 @@
       "startTime": 226.6,
       "endTime": 228.4,
       "german": "– Ja. Okay.",
-      "chinese": "- 是的。好的。"
+      "chinese": "– 好。行吧。"
     },
     {
       "id": "c72",
@@ -579,7 +1065,7 @@
       "startTime": 228.52,
       "endTime": 228.88,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好。"
     }
   ]
 }

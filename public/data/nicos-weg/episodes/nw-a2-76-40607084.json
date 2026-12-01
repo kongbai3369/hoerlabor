@@ -11,7 +11,7 @@
       "startTime": 6.88,
       "endTime": 8.84,
       "german": "– Das System wurde sehr genau durchgeplant.",
-      "chinese": "– 该系统计划得非常精确。"
+      "chinese": "– 这套系统已经规划得非常周密了。"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 8.88,
       "endTime": 10.92,
       "german": "Die Bestellungen müssen schnell und effizient laufen.",
-      "chinese": "订单必须快速有效地处理。"
+      "chinese": "订单处理必须快速且高效。",
+      "liaisons": [
+        {
+          "phrase": "und effizient",
+          "spoken": "un-tef-fi-zient [ʊnt‿ɛfiˈtsi̯ɛnt]",
+          "type": "linking",
+          "note": "und 词尾辅音与 effizient 首元音跨词连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,15 @@
       "startTime": 10.96,
       "endTime": 14.2,
       "german": "Dafür brauchen wir eine stabile App und zusätzliche Arbeitskräfte.",
-      "chinese": "为此，我们需要一个稳定的应用程序和额外的工作人员。"
+      "chinese": "为此我们需要一款稳定的应用程序，以及更多的人手。",
+      "liaisons": [
+        {
+          "phrase": "App und",
+          "spoken": "Äp-punt [ɛp‿ʊnt]",
+          "type": "linking",
+          "note": "App 词尾清爆破音 p 与 und 首元音跨词连读，保持气流顺畅。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +51,15 @@
       "startTime": 14.28,
       "endTime": 16.0,
       "german": "– Eventuell müssen wir die Küche auch vergrößern.",
-      "chinese": "– 我们可能还需要扩大厨房。"
+      "chinese": "– 必要的话，我们可能还得把厨房扩建一下。",
+      "liaisons": [
+        {
+          "phrase": "Küche auch",
+          "spoken": "Kü-chauch [ˈkʏçə‿aʊ̯x]",
+          "type": "linking",
+          "note": "Küche 词尾弱读 -e 与 auch 首双元音无缝衔接连读。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +67,15 @@
       "startTime": 16.04,
       "endTime": 18.96,
       "german": "– Richtig. Der Lieferservice muss von Anfang an perfekt funktionieren.",
-      "chinese": "- 正确的。送货服务必须从一开始就完美运行。"
+      "chinese": "– 没错。配送服务从一开始就必须完美运转。",
+      "liaisons": [
+        {
+          "phrase": "von Anfang",
+          "spoken": "fo-nAn-fang [fɔn‿ˈanfaŋ]",
+          "type": "linking",
+          "note": "介词 von 的鼻音 n 与 Anfang 首元音跨词连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +83,7 @@
       "startTime": 19.0,
       "endTime": 20.52,
       "german": "Sonst bestellt niemand zweimal.",
-      "chinese": "否则没有人会点两次。"
+      "chinese": "不然没人会点第二次。"
     },
     {
       "id": "c7",
@@ -59,7 +91,7 @@
       "startTime": 20.56,
       "endTime": 21.88,
       "german": "– Ich stimme zu.",
-      "chinese": "- 我同意。"
+      "chinese": "– 我同意。"
     },
     {
       "id": "c8",
@@ -67,7 +99,15 @@
       "startTime": 22.36,
       "endTime": 26.56,
       "german": "– Das … ist gut. Haben Sie sonst noch Fragen?",
-      "chinese": "- 那挺好的。您还有其他问题吗？"
+      "chinese": "– 这……挺好的。您还有其他问题吗？",
+      "liaisons": [
+        {
+          "phrase": "Haben Sie",
+          "spoken": "ha-bm̩ Sie / ham Sie [ˈhaːbm̩ ziː]",
+          "type": "assimilation",
+          "note": "haben 词尾 -en 同化为双唇鼻音 m，常缩读成 habm/ham 后连向 Sie。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +115,21 @@
       "startTime": 28.04,
       "endTime": 30.08,
       "german": "– Erst einmal nicht.",
-      "chinese": "——一开始不是。"
+      "chinese": "– 暂时没有。",
+      "liaisons": [
+        {
+          "phrase": "Erst einmal",
+          "spoken": "ers-tein-mal [eːɐ̯st‿ˈaɪ̯nmaːl]",
+          "type": "linking",
+          "note": "erst 词尾 -t 与 einmal 首双元音连读，同时 einmal 口语常轻读。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 常弱读脱落词尾 -t，念作 nich。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +137,15 @@
       "startTime": 31.08,
       "endTime": 33.0,
       "german": "– Und was sagen Sie?",
-      "chinese": "——你说什么？"
+      "chinese": "– 那您怎么看？",
+      "liaisons": [
+        {
+          "phrase": "sagen Sie",
+          "spoken": "sa-gŋ Sie [ˈzaːɡŋ̍ ziː]",
+          "type": "assimilation",
+          "note": "sagen 词尾 -en 弱化并与 g 同化为舌根鼻音，顺滑过渡到 Sie。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +153,7 @@
       "startTime": 33.76,
       "endTime": 35.4,
       "german": "– Ich denke darüber nach.",
-      "chinese": "- 我正在考虑。"
+      "chinese": "– 我会考虑一下的。"
     },
     {
       "id": "c12",
@@ -99,7 +161,21 @@
       "startTime": 35.84,
       "endTime": 38.44,
       "german": "Ich melde mich in den nächsten Tagen wieder bei Ihnen.",
-      "chinese": "我会在接下来的几天内回复您。"
+      "chinese": "我过几天再联系您。",
+      "liaisons": [
+        {
+          "phrase": "in den",
+          "spoken": "in-dn̩ [ɪn deːn]",
+          "type": "assimilation",
+          "note": "鼻音 n 与 den 顺滑同化连读，冠词 den 弱读轻快。"
+        },
+        {
+          "phrase": "bei Ihnen",
+          "spoken": "bei‿Ih-nen [baɪ̯‿ˈiːnən]",
+          "type": "linking",
+          "note": "双元音 bei 与 Ihnen 顺滑过渡，减弱词间喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +183,15 @@
       "startTime": 40.84,
       "endTime": 43.32,
       "german": "– Was? Das war’s?",
-      "chinese": "- 什么？就是这样吗？"
+      "chinese": "– 什么？这就完了？",
+      "liaisons": [
+        {
+          "phrase": "war’s",
+          "spoken": "war’s [vaːɐ̯s]",
+          "type": "contraction",
+          "note": "war 与 es 缩略融合为 war’s，口语中极为高频。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +199,15 @@
       "startTime": 43.36,
       "endTime": 46.28,
       "german": "– Ja. Jetzt müssen wir warten.",
-      "chinese": "- 是的。现在我们必须等待。"
+      "chinese": "– 是啊，现在只能等消息了。",
+      "liaisons": [
+        {
+          "phrase": "Jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "快语速中 jetzt 词尾 -t 常弱读脱落，念成 jetz。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +215,21 @@
       "startTime": 46.96,
       "endTime": 48.6,
       "german": "– Ich trau dem Ganzen nicht.",
-      "chinese": "– 我不相信整件事。"
+      "chinese": "– 我总觉得这事不太靠谱。",
+      "liaisons": [
+        {
+          "phrase": "Ich trau",
+          "spoken": "ich trau [ɪç tʁaʊ̯]",
+          "type": "elision",
+          "note": "口语中第一人称动词 traue 常脱落词尾 -e，直接缩略为 trau。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 词尾 -t 常弱读脱落，听感轻短。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +237,7 @@
       "startTime": 48.64,
       "endTime": 49.28,
       "german": "– Tarek …",
-      "chinese": "——塔里克……"
+      "chinese": "– 塔里克……"
     },
     {
       "id": "c17",
@@ -139,7 +245,15 @@
       "startTime": 49.32,
       "endTime": 52.48,
       "german": "– Ja, ja, wir warten. Wer möchte etwas trinken?",
-      "chinese": "– 是的，是的，我们正在等待。谁想要喝点什么？"
+      "chinese": "– 行行行，我们等着。谁想喝点什么？",
+      "liaisons": [
+        {
+          "phrase": "möchte etwas",
+          "spoken": "möch-tet-was [ˈmœçtə‿ˈɛtvas]",
+          "type": "linking",
+          "note": "möchte 词尾弱读 -e 与 etwas 首元音跨词连读，减少停顿。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +261,7 @@
       "startTime": 52.64,
       "endTime": 53.76,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 我要。"
     },
     {
       "id": "c19",
@@ -155,7 +269,7 @@
       "startTime": 66.28,
       "endTime": 68.44,
       "german": "– Selma! Entschuldigung, ich …",
-      "chinese": "– 塞尔玛！对不起，我..."
+      "chinese": "– 塞尔玛！抱歉，我……"
     },
     {
       "id": "c20",
@@ -163,7 +277,7 @@
       "startTime": 68.48,
       "endTime": 71.28,
       "german": "– Nico … Nico …",
-      "chinese": "-尼可...尼可..."
+      "chinese": "– 尼科……尼科……"
     },
     {
       "id": "c21",
@@ -171,7 +285,15 @@
       "startTime": 73.08,
       "endTime": 73.84,
       "german": "– Was machst du hier?",
-      "chinese": "– 你在这里做什么？"
+      "chinese": "– 你怎么在这儿？",
+      "liaisons": [
+        {
+          "phrase": "machst du",
+          "spoken": "machs-te / machs-tu [ˈmaxstə]",
+          "type": "contraction",
+          "note": "-t 弱化并与 du 融合缩读，口语中常念成 machste。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +301,21 @@
       "startTime": 73.88,
       "endTime": 77.4,
       "german": "Wissen deine Eltern, dass du hier bist? Selma …",
-      "chinese": "你父母知道你在这里吗？塞尔玛..."
+      "chinese": "你父母知道你来这儿了吗？塞尔玛……",
+      "liaisons": [
+        {
+          "phrase": "Wissen",
+          "spoken": "wis-sn̩ [ˈvɪsn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化，形成成音节鼻音，发音紧凑连贯。"
+        },
+        {
+          "phrase": "bist",
+          "spoken": "bis [bɪs]",
+          "type": "elision",
+          "note": "句末停顿前 bist 的词尾 -t 常弱读或轻微脱落。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +323,15 @@
       "startTime": 77.72,
       "endTime": 79.96,
       "german": "– Ich muss es dir persönlich sagen.",
-      "chinese": "– 我必须亲自告诉你。"
+      "chinese": "– 我必须亲自跟你说。",
+      "liaisons": [
+        {
+          "phrase": "muss es",
+          "spoken": "mus-ses [mʊs‿əs]",
+          "type": "linking",
+          "note": "muss 词尾 s 与弱读代词 es 跨词连读，整体读作 musses。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +339,15 @@
       "startTime": 82.04,
       "endTime": 85.12,
       "german": "– Was … was musst du mir persönlich sagen?",
-      "chinese": "– 什么……你有什么要亲自告诉我的吗？"
+      "chinese": "– 什么……你要亲自跟我说什么？",
+      "liaisons": [
+        {
+          "phrase": "musst du",
+          "spoken": "muss-te / muss-tu [ˈmʊstə]",
+          "type": "contraction",
+          "note": "词尾 -t 与 du 融合并弱化，口语常缩读作 musste。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +355,21 @@
       "startTime": 90.4,
       "endTime": 92.44,
       "german": "– Wir können uns nicht mehr sehen, Nico.",
-      "chinese": "– 我们再也见不到对方了，尼科。"
+      "chinese": "– 我们不能再见面了，尼科。",
+      "liaisons": [
+        {
+          "phrase": "können uns",
+          "spoken": "kön-nn̩‿uns [ˈkœnən‿ʊns]",
+          "type": "linking",
+          "note": "词尾鼻音 n 与代词 uns 首元音跨词连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mehr [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "在辅音 mehr 前，nicht 词尾 -t 常弱读脱落成 nich。"
+        }
+      ]
     },
     {
       "id": "c26",

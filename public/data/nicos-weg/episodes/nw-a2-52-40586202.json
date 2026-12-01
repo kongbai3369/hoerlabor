@@ -11,7 +11,7 @@
       "startTime": 7.08,
       "endTime": 10.52,
       "german": "– Also, Herr Al-Pascha. Ich habe noch fünfzig andere Bewerber.",
-      "chinese": "– 那么，阿尔帕夏先生。我还有五十个其他申请者。"
+      "chinese": "– 那么，阿尔帕夏先生，我手头还有另外五十位应聘者。"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 10.56,
       "endTime": 14.4,
       "german": "Warum sollte ich Sie einstellen? Was sind Ihre Stärken?",
-      "chinese": "我为什么要雇用你？你的优势是什么？"
+      "chinese": "我为什么要录用您呢？您的优势是什么？",
+      "liaisons": [
+        {
+          "phrase": "sollte ich",
+          "spoken": "soll-te_ich [ˈzɔltə‿ɪç]",
+          "type": "linking",
+          "note": "sollte 词尾弱化 e 顺滑连向 ich，减弱元音间停顿。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,15 @@
       "startTime": 15.32,
       "endTime": 20.84,
       "german": "– Ich bin zuverlässig. Ich würde gern in Ihrem Unternehmen arbeiten.",
-      "chinese": "– 我很可靠。我想在贵公司工作。"
+      "chinese": "– 我很可靠。我很希望能在贵公司工作。",
+      "liaisons": [
+        {
+          "phrase": "in Ihrem",
+          "spoken": "i-nIh-rem [ɪn‿ˈiːʁəm]",
+          "type": "linking",
+          "note": "in 词尾 n 与 Ihrem 词首长元音跨词连读成 i-nIh-rem。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +51,15 @@
       "startTime": 20.88,
       "endTime": 22.04,
       "german": "– Sind Sie teamfähig?",
-      "chinese": "– 你是团队合作者吗？"
+      "chinese": "– 您具备团队合作能力吗？",
+      "liaisons": [
+        {
+          "phrase": "Sind Sie",
+          "spoken": "sin Sie [zɪn ziː]",
+          "type": "elision",
+          "note": "Sind 词尾 -d 在 Sie 前常弱读脱落，听感连成 sin Sie。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +67,21 @@
       "startTime": 23.16,
       "endTime": 26.84,
       "german": "– ’tschuldigung, könnten Sie das bitte wiederholen?",
-      "chinese": "– 抱歉，您能再说一遍吗？"
+      "chinese": "– 不好意思，您能再说一遍吗？",
+      "liaisons": [
+        {
+          "phrase": "’tschuldigung",
+          "spoken": "tschul-di-gung [ˈtʃʊldɪɡʊŋ]",
+          "type": "elision",
+          "note": "Entschuldigung 词首非重读音节 En- 脱落缩略为 ’tschuldigung。"
+        },
+        {
+          "phrase": "könnten Sie",
+          "spoken": "könn-tn̩ Sie [ˈkœntn̩ ziː]",
+          "type": "assimilation",
+          "note": "könnten 词尾 -en 弱化为成音节鼻音 [n̩]，顺滑过渡到 Sie。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +89,15 @@
       "startTime": 26.88,
       "endTime": 29.12,
       "german": "– Können Sie gut im Team arbeiten?",
-      "chinese": "– 你能在团队中很好地工作吗？"
+      "chinese": "– 您在团队里能很好地配合工作吗？",
+      "liaisons": [
+        {
+          "phrase": "Können Sie",
+          "spoken": "kön-nn̩ Sie [ˈkœnn̩ ziː]",
+          "type": "assimilation",
+          "note": "Können 词尾 -en 弱化成鼻音 [n̩]，紧接 Sie 流畅读出。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +105,15 @@
       "startTime": 29.2,
       "endTime": 33.56,
       "german": "– Ja, ich habe in Syrien immer im Team gearbeitet.",
-      "chinese": "– 是的，我一直在叙利亚的一个团队中工作。"
+      "chinese": "– 是的，我在叙利亚时一直都是团队协作工作的。",
+      "liaisons": [
+        {
+          "phrase": "habe in",
+          "spoken": "ha-be_in [ˈhaːbə‿ɪn]",
+          "type": "linking",
+          "note": "habe 词尾非重读 e 与 in 平滑过渡，弱化元音前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +121,15 @@
       "startTime": 33.6,
       "endTime": 35.76,
       "german": "– Was haben Sie dort gemacht?",
-      "chinese": "– 你在那里做什么？"
+      "chinese": "– 您之前在那里是做什么的？",
+      "liaisons": [
+        {
+          "phrase": "haben Sie",
+          "spoken": "ha-bm̩ Sie [ˈhaːbm̩ ziː]",
+          "type": "assimilation",
+          "note": "haben 词尾 -en 同化为双唇鼻音 [m̩]，在 Sie 前读作 ha-bm̩。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +137,7 @@
       "startTime": 36.16,
       "endTime": 37.48,
       "german": "– Ich bin Arzt.",
-      "chinese": "- 我是医生。"
+      "chinese": "– 我是一名医生。"
     },
     {
       "id": "c10",
@@ -83,7 +145,15 @@
       "startTime": 37.52,
       "endTime": 40.6,
       "german": "– Arzt? Dann haben Sie auch eine Spezialisierung, oder?",
-      "chinese": "- 医生？那你也有专业吧？"
+      "chinese": "– 医生？那您也有自己的专科方向吧？",
+      "liaisons": [
+        {
+          "phrase": "haben Sie",
+          "spoken": "ha-bm̩ Sie [ˈhaːbm̩ ziː]",
+          "type": "assimilation",
+          "note": "haben 词尾 -en 在口语中同化为成音节 [m̩]，流畅连向 Sie。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -99,7 +169,7 @@
       "startTime": 41.76,
       "endTime": 42.88,
       "german": "– Aha.",
-      "chinese": "– 啊。"
+      "chinese": "– 哦，这样啊。"
     },
     {
       "id": "c13",
@@ -107,7 +177,15 @@
       "startTime": 43.36,
       "endTime": 45.36,
       "german": "Haben Sie Erfahrung im Schichtdienst?",
-      "chinese": "你有轮班工作的经验吗？"
+      "chinese": "您有轮班工作的经验吗？",
+      "liaisons": [
+        {
+          "phrase": "Haben Sie",
+          "spoken": "ha-bm̩ Sie [ˈhaːbm̩ ziː]",
+          "type": "assimilation",
+          "note": "Haben 词尾 -en 同化为闭口鼻音 [m̩]，自然衔接 Sie。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +193,7 @@
       "startTime": 45.4,
       "endTime": 46.8,
       "german": "– Natürlich.",
-      "chinese": "- 当然。"
+      "chinese": "– 当然有。"
     },
     {
       "id": "c15",
@@ -123,7 +201,15 @@
       "startTime": 46.84,
       "endTime": 52.48,
       "german": "Aber ich würde gern nachmittags und abends arbeiten,",
-      "chinese": "但我想在下午和晚上工作，"
+      "chinese": "不过我希望能安排在下午和晚上工作，",
+      "liaisons": [
+        {
+          "phrase": "und abends",
+          "spoken": "un-da-bends [ʊnt‿ˈaːbn̩ts]",
+          "type": "linking",
+          "note": "und 词尾 -d/-t 与 abends 词首长元音跨词连读成 un-da-bends。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +217,21 @@
       "startTime": 52.56,
       "endTime": 56.32,
       "german": "weil ich vormittags noch einen Sprachkurs besuche.",
-      "chinese": "因为我早上要上语言课程。"
+      "chinese": "因为我上午还要去上语言班。",
+      "liaisons": [
+        {
+          "phrase": "weil ich",
+          "spoken": "wei-lich [vaɪ̯l‿ɪç]",
+          "type": "linking",
+          "note": "weil 词尾 l 与 ich 词首元音跨词连读成 wei-lich。"
+        },
+        {
+          "phrase": "einen",
+          "spoken": "ei-nn̩ [aɪ̯nn̩]",
+          "type": "elision",
+          "note": "einen 词尾 -en 弱缩成短促鼻音，在 Sprachkurs 前轻快带过。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +239,15 @@
       "startTime": 56.36,
       "endTime": 57.44,
       "german": "– Das ist kein Problem.",
-      "chinese": "- 那没问题。"
+      "chinese": "– 这没问题。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "Das 词尾 s 与 ist 跨词连读成 da-sist，ist 尾音 t 在 kein 前可弱化。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +255,15 @@
       "startTime": 57.48,
       "endTime": 59.28,
       "german": "Wollen Sie Teilzeit oder Vollzeit arbeiten?",
-      "chinese": "您想兼职还是全职工作？"
+      "chinese": "您想做兼职还是全职？",
+      "liaisons": [
+        {
+          "phrase": "Wollen Sie",
+          "spoken": "wol-ln̩ Sie [ˈvɔln̩ ziː]",
+          "type": "assimilation",
+          "note": "Wollen 词尾 -en 弱化为成音节鼻音 [n̩]，顺滑连向 Sie。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +271,7 @@
       "startTime": 60.0,
       "endTime": 62.36,
       "german": "– Ich möchte Vollzeit arbeiten.",
-      "chinese": "– 我想全职工作。"
+      "chinese": "– 我想做全职。"
     },
     {
       "id": "c20",
@@ -163,7 +279,7 @@
       "startTime": 62.48,
       "endTime": 63.76,
       "german": "– Hm …",
-      "chinese": "- 唔…"
+      "chinese": "– 嗯……"
     },
     {
       "id": "c21",
@@ -171,7 +287,15 @@
       "startTime": 70.28,
       "endTime": 73.2,
       "german": "Ich sehe Sie Montag um vierzehn Uhr am Arbeitsplatz.",
-      "chinese": "周一下午 2 点上班见。"
+      "chinese": "那周一下午两点，我在工作岗位上见您。",
+      "liaisons": [
+        {
+          "phrase": "vierzehn Uhr",
+          "spoken": "vier-zeh-nUhr [ˈfɪʁtseːn‿uːɐ̯]",
+          "type": "linking",
+          "note": "vierzehn 词尾 n 与 Uhr 词首长元音跨词连读成 vier-zeh-nUhr。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +303,15 @@
       "startTime": 73.24,
       "endTime": 74.64,
       "german": "Dann klären wir alles Weitere.",
-      "chinese": "然后我们会澄清其他一切。"
+      "chinese": "到时候我们再把其他细节沟通清楚。",
+      "liaisons": [
+        {
+          "phrase": "klären wir",
+          "spoken": "klä-rn̩ wir [ˈklɛːʁn̩ viːɐ̯]",
+          "type": "assimilation",
+          "note": "klären 词尾 -en 弱化成鼻音，连贯过渡到后面的 wir。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +319,7 @@
       "startTime": 76.24,
       "endTime": 77.2,
       "german": "– Bedeutet das …?",
-      "chinese": "– 这是否意味着……？"
+      "chinese": "– 这意思是……？"
     },
     {
       "id": "c24",
@@ -195,7 +327,21 @@
       "startTime": 77.24,
       "endTime": 80.96,
       "german": "– Sie haben den Job. Erst einmal befristet auf drei Monate.",
-      "chinese": "– 你有这份工作。最初限制为三个月。"
+      "chinese": "– 您被录用了。合同先签三个月。",
+      "liaisons": [
+        {
+          "phrase": "Sie haben",
+          "spoken": "Sie ha-bm̩ [ziː ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "haben 词尾 -en 同化为双唇鼻音 [m̩]，紧凑带出 den Job。"
+        },
+        {
+          "phrase": "Erst einmal",
+          "spoken": "er-stein-mal [ˈeːɐ̯st‿aɪ̯nmaːl]",
+          "type": "linking",
+          "note": "Erst 词尾 t 与 einmal 词首双元音跨词连读，减弱停顿。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +349,7 @@
       "startTime": 81.04,
       "endTime": 83.28,
       "german": "Willkommen im Team, Herr Al-Pascha.",
-      "chinese": "欢迎加入我们的团队，阿尔帕夏先生。"
+      "chinese": "欢迎加入团队，阿尔帕夏先生。"
     },
     {
       "id": "c26",
@@ -211,7 +357,7 @@
       "startTime": 85.04,
       "endTime": 85.92,
       "german": "– Danke!",
-      "chinese": "- 谢谢！"
+      "chinese": "– 谢谢！"
     },
     {
       "id": "c27",
@@ -219,7 +365,7 @@
       "startTime": 85.96,
       "endTime": 88.6,
       "german": "– Gut gemacht! Das wird schon.",
-      "chinese": "– 干得好！会没事的。"
+      "chinese": "– 表现真棒！一切都会顺利的。"
     }
   ]
 }

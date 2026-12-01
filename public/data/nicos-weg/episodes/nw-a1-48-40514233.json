@@ -11,7 +11,7 @@
       "startTime": 10.92,
       "endTime": 14.52,
       "german": "– So! Zwei Schnitzel à la Tarek.",
-      "chinese": "——就这样！两个塔雷克炸肉排。"
+      "chinese": "– 好嘞！两份塔雷克风味炸肉排。"
     },
     {
       "id": "c2",
@@ -19,7 +19,7 @@
       "startTime": 14.56,
       "endTime": 16.36,
       "german": "– Danke schön, Max. Sehr nett.",
-      "chinese": "– 谢谢你，麦克斯。很不错。"
+      "chinese": "– 谢谢你，马克斯，真周到。"
     },
     {
       "id": "c3",
@@ -27,7 +27,15 @@
       "startTime": 16.4,
       "endTime": 18.0,
       "german": "– Lasst es euch schmecken.",
-      "chinese": "- 好好享受。"
+      "chinese": "– 你们慢用。",
+      "liaisons": [
+        {
+          "phrase": "Lasst es",
+          "spoken": "lass-tes [last‿ɛs]",
+          "type": "linking",
+          "note": "lasst 词尾 -t 与 es 首元音连读，弱化喉塞音成 lass-tes。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +43,15 @@
       "startTime": 18.24,
       "endTime": 19.6,
       "german": "– Guten Appetit, Nico.",
-      "chinese": "– 祝你胃口好，尼科。"
+      "chinese": "– 祝你好胃口，尼科。",
+      "liaisons": [
+        {
+          "phrase": "Guten Appetit",
+          "spoken": "gu-tn̩ Appetit [ˈɡuːtn̩ apəˈtiːt]",
+          "type": "assimilation",
+          "note": "guten 词尾 -en 同化弱读为成音节鼻音 -tn̩，轻快连向 Appetit。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +59,15 @@
       "startTime": 19.64,
       "endTime": 21.28,
       "german": "– Guten Appetit, Inge.",
-      "chinese": "– 胃口好，英格。"
+      "chinese": "– 祝你好胃口，英格。",
+      "liaisons": [
+        {
+          "phrase": "Guten Appetit",
+          "spoken": "gu-tn̩ Appetit [ˈɡuːtn̩ apəˈtiːt]",
+          "type": "assimilation",
+          "note": "guten 词尾 -en 同化弱读为成音节鼻音 -tn̩，轻快连向 Appetit。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +75,15 @@
       "startTime": 21.32,
       "endTime": 23.04,
       "german": "– Ich hab gehört, du spielst Fußball?",
-      "chinese": "– 我听说你踢足球？"
+      "chinese": "– 我听说你踢足球？",
+      "liaisons": [
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hap [ɪç hap]",
+          "type": "elision",
+          "note": "口语中常把 habe 省去词尾 -e 缩读成 hab，衔接更紧凑。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +91,7 @@
       "startTime": 23.56,
       "endTime": 24.44,
       "german": "– Ja, stimmt.",
-      "chinese": "- 是的，没错。"
+      "chinese": "– 是的，没错。"
     },
     {
       "id": "c8",
@@ -67,7 +99,21 @@
       "startTime": 25.72,
       "endTime": 28.68,
       "german": "– Bald spielst du mit uns zusammen Fußball. Nächste Woche!",
-      "chinese": "– 很快你就会和我们一起踢足球了。下周！"
+      "chinese": "– 很快你就能和我们一起踢球了。就在下周！",
+      "liaisons": [
+        {
+          "phrase": "spielst du",
+          "spoken": "spiel-stu [ʃpiːlst‿duː]",
+          "type": "assimilation",
+          "note": "spielst 词尾 -st 与 du 连缀合并，听感接近 spiel-stu。"
+        },
+        {
+          "phrase": "mit uns",
+          "spoken": "mi-tuns [mɪt‿ʊns]",
+          "type": "linking",
+          "note": "mit 词尾 -t 与 uns 首元音连读，减少喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +121,21 @@
       "startTime": 28.92,
       "endTime": 31.96,
       "german": "– Was machst du denn noch in deiner Freizeit? Joggst du gerne?",
-      "chinese": "– 空闲时间你还做什么？你喜欢慢跑吗？"
+      "chinese": "– 你平时空闲时间还做些什么？喜欢慢跑吗？",
+      "liaisons": [
+        {
+          "phrase": "machst du",
+          "spoken": "mach-stu / mach-ste [maxst‿duː]",
+          "type": "assimilation",
+          "note": "machst 词尾 -st 与 du 顺滑连缀，口语常弱读接近 mach-ste。"
+        },
+        {
+          "phrase": "Joggst du",
+          "spoken": "jogg-stu [dʒɔkst‿duː]",
+          "type": "assimilation",
+          "note": "joggst 词尾 -st 与 du 齿音连缀，d- 轻化为 jogg-stu。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +143,15 @@
       "startTime": 32.0,
       "endTime": 33.8,
       "german": "– Nein, ich jogge nicht gern.",
-      "chinese": "– 不，我不喜欢慢跑。"
+      "chinese": "– 不，我不喜欢慢跑。",
+      "liaisons": [
+        {
+          "phrase": "nicht gern",
+          "spoken": "nich gern [nɪç ɡɛʁn]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在辅音前常弱读脱落，听起来像 nich gern。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +159,15 @@
       "startTime": 33.84,
       "endTime": 38.2,
       "german": "Aber ich schwimme manchmal. Ich höre viel Musik und fahre viel Fahrrad.",
-      "chinese": "但我有时会游泳。我听很多音乐，也经常骑自行车。"
+      "chinese": "不过我有时会游游泳，平时听很多音乐，也经常骑自行车。",
+      "liaisons": [
+        {
+          "phrase": "und fahre",
+          "spoken": "un fah-re [ʊn ˈfaːʁə]",
+          "type": "elision",
+          "note": "und 词尾 -d 在辅音 f- 前常弱读脱落，顺滑过渡为 un fahre。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +175,15 @@
       "startTime": 38.24,
       "endTime": 41.84,
       "german": "Aber am liebsten mache ich …",
-      "chinese": "但我最喜欢做的事是..."
+      "chinese": "不过我最喜欢做的事是……",
+      "liaisons": [
+        {
+          "phrase": "mache ich",
+          "spoken": "ma-chich [ˈmax‿ɪç]",
+          "type": "linking",
+          "note": "mache 词尾弱化并与 ich 首元音连读，听感接近 ma-chich。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +191,7 @@
       "startTime": 42.76,
       "endTime": 44.0,
       "german": "das da ...",
-      "chinese": "那儿……"
+      "chinese": "这个……"
     },
     {
       "id": "c14",
@@ -115,7 +199,7 @@
       "startTime": 45.04,
       "endTime": 47.16,
       "german": "– Angeln? Du angelst gern?",
-      "chinese": "- 钓鱼？你喜欢钓鱼吗？"
+      "chinese": "– 钓鱼？你喜欢钓鱼吗？"
     },
     {
       "id": "c15",
@@ -123,7 +207,7 @@
       "startTime": 47.2,
       "endTime": 49.64,
       "german": "– Angeln, ja. Ich gehe gern angeln.",
-      "chinese": "– 钓鱼，是的。我喜欢去钓鱼。"
+      "chinese": "– 对，钓鱼。我很喜欢去钓鱼。"
     },
     {
       "id": "c16",
@@ -131,7 +215,15 @@
       "startTime": 49.68,
       "endTime": 52.4,
       "german": "– Na, das ist ja was! Ihr beiden angelt doch auch!",
-      "chinese": "– 嗯，就是这样！你们两个也有鱼啊！"
+      "chinese": "– 哎呀，这可真巧！你们俩平时不也钓鱼嘛！",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 词尾 -s 与 ist 首元音连读，减弱喉塞音成 da-sist。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +231,15 @@
       "startTime": 52.44,
       "endTime": 53.8,
       "german": "– Wenn wir Zeit haben.",
-      "chinese": "– 如果我们有时间的话。"
+      "chinese": "– 有空的时候会去。",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "haben 词尾 -en 受 b 影响同化为成音节鼻音 -bm̩，常简读成 ham。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +247,21 @@
       "startTime": 53.84,
       "endTime": 57.4,
       "german": "Wir gehen auch gern ins Theater und ins Kino, aber am liebsten angeln wir.",
-      "chinese": "我们也喜欢去剧院和电影院，但我们最喜欢的是钓鱼。"
+      "chinese": "我们也喜欢去剧院和电影院，不过最喜欢的还是钓鱼。",
+      "liaisons": [
+        {
+          "phrase": "ins Theater",
+          "spoken": "ins Thea-ter [ɪns teˈaːtɐ]",
+          "type": "contraction",
+          "note": "in das 缩略为 ins，日常口语中紧凑轻读并带出后续名词。"
+        },
+        {
+          "phrase": "und ins",
+          "spoken": "un-tins [ʊnt‿ɪns]",
+          "type": "linking",
+          "note": "und 尾音与 ins 首元音连读，弱化喉塞音直接过渡。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +269,27 @@
       "startTime": 57.88,
       "endTime": 60.24,
       "german": "Komm mal her, ich zeig dir mal ’n paar Fotos.",
-      "chinese": "过来，我给你看几张照片。"
+      "chinese": "过来瞧瞧，我给你看几张照片。",
+      "liaisons": [
+        {
+          "phrase": "Komm mal",
+          "spoken": "kom-mal [kɔm maːl]",
+          "type": "assimilation",
+          "note": "komm 尾音与 mal 首音双唇鼻音 m 合并，只发一个长 m 音。"
+        },
+        {
+          "phrase": "ich zeig",
+          "spoken": "ich zeig [ɪç t͡saɪ̯k]",
+          "type": "elision",
+          "note": "zeige 在口语中省去词尾 -e，直接读作单音节 zeig。"
+        },
+        {
+          "phrase": "’n paar",
+          "spoken": "m paar / n paar [n̩ paːɐ̯]",
+          "type": "contraction",
+          "note": "ein 弱化缩略为 ’n，在双唇音 p 前常同化听作轻鼻音 m。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +297,7 @@
       "startTime": 62.24,
       "endTime": 65.08,
       "german": "Ich suche die Fotos von letztem Jahr.",
-      "chinese": "我正在寻找去年的照片。"
+      "chinese": "我找找去年拍的照片。"
     },
     {
       "id": "c21",
@@ -171,7 +305,7 @@
       "startTime": 65.88,
       "endTime": 66.96,
       "german": "Das war …",
-      "chinese": "那是……"
+      "chinese": "那次可真是……"
     },
     {
       "id": "c22",
@@ -179,7 +313,7 @@
       "startTime": 68.24,
       "endTime": 69.72,
       "german": "verrückt.",
-      "chinese": "疯狂的。"
+      "chinese": "太疯狂了。"
     },
     {
       "id": "c23",
@@ -187,7 +321,21 @@
       "startTime": 69.76,
       "endTime": 74.04,
       "german": "Erst hab ich gar nichts gefangen, wollte schon aufgeben,",
-      "chinese": "起初我什么也没抓住，我想放弃"
+      "chinese": "刚开始我一条鱼也没钓到，都打算放弃了，",
+      "liaisons": [
+        {
+          "phrase": "hab ich",
+          "spoken": "ha-bich [hap‿ɪç]",
+          "type": "linking",
+          "note": "habe 省尾音 -e 为 hab，再与 ich 首元音跨词连读成 ha-bich。"
+        },
+        {
+          "phrase": "gar nichts",
+          "spoken": "gar nichs [ɡaːɐ̯ nɪçs]",
+          "type": "elision",
+          "note": "nichts 中的塞音 t 在辅音丛中常脱落，口语顺滑读为 nichs。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +343,15 @@
       "startTime": 74.16,
       "endTime": 75.48,
       "german": "und dann",
-      "chinese": "进而"
+      "chinese": "结果就在这时",
+      "liaisons": [
+        {
+          "phrase": "und dann",
+          "spoken": "un dann [ʊn dan]",
+          "type": "elision",
+          "note": "und 词尾 -d 与 dann 合并脱落，连读为 un dann。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +359,21 @@
       "startTime": 76.4,
       "endTime": 79.76,
       "german": "zieht es und heraus kam ein riesiger Hecht.",
-      "chinese": "它拉了出来，一条巨大的梭子鱼出来了。"
+      "chinese": "鱼线猛地一沉，拉上来一条好大的狗鱼！",
+      "liaisons": [
+        {
+          "phrase": "zieht es",
+          "spoken": "zieh-tes [t͡siːt‿ɛs]",
+          "type": "linking",
+          "note": "zieht 词尾 -t 与 es 首元音连读，弱化停顿感成 zieh-tes。"
+        },
+        {
+          "phrase": "und heraus",
+          "spoken": "un he-raus [ʊn hɛˈʁaʊ̯s]",
+          "type": "elision",
+          "note": "und 词尾 -d 在辅音 h- 前弱读脱落，轻快滑向 heraus。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +381,15 @@
       "startTime": 79.96,
       "endTime": 81.88,
       "german": "Irgendwo müssen die Fotos sein …",
-      "chinese": "照片一定在某个地方......"
+      "chinese": "照片肯定就在这儿的某个地方……",
+      "liaisons": [
+        {
+          "phrase": "müssen",
+          "spoken": "müs-sn̩ [ˈmʏsn̩]",
+          "type": "assimilation",
+          "note": "müssen 词尾 -en 弱化同化为成音节鼻音 -sn̩，省去元音 e。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +397,15 @@
       "startTime": 81.92,
       "endTime": 83.44,
       "german": "– Das ist Yara!",
-      "chinese": "– 这是雅拉！"
+      "chinese": "– 这是雅拉！",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 -s 与 ist 首元音连读，听感接近 da-sist。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +413,7 @@
       "startTime": 85.92,
       "endTime": 87.04,
       "german": "– Du kennst Yara?",
-      "chinese": "– 你认识雅拉吗？"
+      "chinese": "– 你认识雅拉？"
     },
     {
       "id": "c29",
@@ -235,7 +421,15 @@
       "startTime": 87.08,
       "endTime": 89.0,
       "german": "– Das ist meine Tante!",
-      "chinese": "——这是我阿姨！"
+      "chinese": "– 她是我阿姨！",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 词尾 -s 与 ist 首元音连读，弱化喉塞音成 da-sist。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +437,7 @@
       "startTime": 89.64,
       "endTime": 91.36,
       "german": "– Yara ist deine Tante?",
-      "chinese": "– 亚拉是你的阿姨吗？"
+      "chinese": "– 雅拉是你阿姨？"
     },
     {
       "id": "c31",
@@ -251,7 +445,7 @@
       "startTime": 91.4,
       "endTime": 93.72,
       "german": "– Ja, meine Tante.",
-      "chinese": "– 是的，我的阿姨。"
+      "chinese": "– 对，是我阿姨。"
     }
   ]
 }

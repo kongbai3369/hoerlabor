@@ -11,7 +11,7 @@
       "startTime": 9.12,
       "endTime": 11.64,
       "german": "– Deine Firma erstellt doch Internetseiten.",
-      "chinese": "– 您的公司创建网站。"
+      "chinese": "– 你们公司不是专门做网站的吗。"
     },
     {
       "id": "c2",
@@ -19,7 +19,7 @@
       "startTime": 11.72,
       "endTime": 16.4,
       "german": "– Wir designen digitale Lösungen: Marketingkonzepte, Blogs …",
-      "chinese": "– 我们设计数字解决方案：营销概念、博客……"
+      "chinese": "– 我们设计的是数字化解决方案：营销方案、博客……"
     },
     {
       "id": "c3",
@@ -27,7 +27,15 @@
       "startTime": 16.72,
       "endTime": 19.2,
       "german": "– Ja, okay. Ich möchte wissen, ob du mir hilfst.",
-      "chinese": "– 是的，好的。我想知道你是否可以帮助我。"
+      "chinese": "– 行，好吧。我就想知道你能不能帮我。",
+      "liaisons": [
+        {
+          "phrase": "ob du",
+          "spoken": "op-du [ɔpduː]",
+          "type": "assimilation",
+          "note": "ob 清化为 p 后顺滑并入 du，口语中紧凑连成“op-du”。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +43,7 @@
       "startTime": 19.48,
       "endTime": 21.0,
       "german": "Ich brauche mehr Kunden.",
-      "chinese": "我需要更多的客户。"
+      "chinese": "我需要更多顾客。"
     },
     {
       "id": "c5",
@@ -43,7 +51,15 @@
       "startTime": 21.04,
       "endTime": 23.2,
       "german": "Funktioniert das mit einer neuen Website?",
-      "chinese": "这适用于新网站吗？"
+      "chinese": "弄个新网站管用吗？",
+      "liaisons": [
+        {
+          "phrase": "mit einer",
+          "spoken": "mi-teiner [mɪt‿ˈaɪ̯nɐ]",
+          "type": "linking",
+          "note": "介词 mit 的尾音 -t 直接连入 einer 的首元音，读作“mi-teiner”。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +67,15 @@
       "startTime": 23.56,
       "endTime": 26.6,
       "german": "– Yara, eine Website allein reicht nicht.",
-      "chinese": "– Yara，仅靠一个网站是不够的。"
+      "chinese": "– 雅拉，光有一个网站是不够的。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句尾 nicht 在日常对话中常吞掉 -t，听感接近“nich”。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +83,21 @@
       "startTime": 26.64,
       "endTime": 29.64,
       "german": "Du musst in den sozialen Netzwerken aktiv sein.",
-      "chinese": "您必须活跃于社交网络。"
+      "chinese": "你必须在社交媒体上活跃起来。",
+      "liaisons": [
+        {
+          "phrase": "musst in",
+          "spoken": "mus-tin [mʊst‿ɪn]",
+          "type": "linking",
+          "note": "musst 的尾音 -t 与后面的 in 连读，弱化喉塞音成“mus-tin”。"
+        },
+        {
+          "phrase": "in den",
+          "spoken": "in-n̩ [ɪnː]",
+          "type": "assimilation",
+          "note": "非重读冠词 den 的元音弱化并同化到前面的 in 上，读作延长的“in-n̩”。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +105,7 @@
       "startTime": 29.8,
       "endTime": 32.6,
       "german": "Die Leute müssen deine Seiten liken.",
-      "chinese": "人们需要喜欢您的页面。"
+      "chinese": "大家得给你的主页点赞才行。"
     },
     {
       "id": "c9",
@@ -75,7 +113,15 @@
       "startTime": 32.64,
       "endTime": 34.6,
       "german": "Sie müssen die Möglichkeit haben, zu posten:",
-      "chinese": "您必须有能力发帖："
+      "chinese": "他们还得能随时发帖分享：",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "b 后的 -en 同化为双唇鼻音成音节 -m̩，日常快读甚至接近“ham”。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +129,15 @@
       "startTime": 34.64,
       "endTime": 38.88,
       "german": "mit dem Smartphone, Tablet, Laptop – immer und überall.",
-      "chinese": "随时随地使用您的智能手机、平板电脑、笔记本电脑。"
+      "chinese": "用智能手机、平板电脑、笔记本电脑——随时随地都能发。",
+      "liaisons": [
+        {
+          "phrase": "und überall",
+          "spoken": "un-düberall [ʊnt‿ˈyːbɐʔal]",
+          "type": "linking",
+          "note": "und 的尾音与 überall 的首元音相连，听作“un-düberall”。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +145,21 @@
       "startTime": 39.6,
       "endTime": 41.56,
       "german": "– Ich habe nur einen kleinen Fahrradladen.",
-      "chinese": "– 我只有一家小自行车店。"
+      "chinese": "– 我只是开了一家小自行车店而已。",
+      "liaisons": [
+        {
+          "phrase": "Ich habe",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "口语中第一人称 habe 常省略词尾 -e，快读为“ich hab”。"
+        },
+        {
+          "phrase": "einen kleinen",
+          "spoken": "’nen klei-nn̩ [nən ˈklaɪ̯nən]",
+          "type": "elision",
+          "note": "非重读的 einen 常缩略弱读为 ’nen，并与 kleinen 紧凑相连。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +167,15 @@
       "startTime": 41.6,
       "endTime": 44.36,
       "german": "Ich denke, eine überarbeitete Website reicht erst mal.",
-      "chinese": "我认为目前修改后的网站就足够了。"
+      "chinese": "我觉得把网站翻新一下暂时就够用了。",
+      "liaisons": [
+        {
+          "phrase": "erst mal",
+          "spoken": "ers-mal [eːɐ̯smaːl]",
+          "type": "elision",
+          "note": "erst 的尾音 -t 夹在 s 和 m 之间常脱落，听感接近“ers-mal”。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +183,15 @@
       "startTime": 44.64,
       "endTime": 46.72,
       "german": "Ich meine, ich benutze nie soziale Netzwerke.",
-      "chinese": "我的意思是，我从不使用社交网络。"
+      "chinese": "再说了，我平时根本不用社交媒体。",
+      "liaisons": [
+        {
+          "phrase": "Ich meine",
+          "spoken": "ich mein [ɪç maɪ̯n]",
+          "type": "elision",
+          "note": "口语习惯省略第一人称动词词尾 -e，常读作“ich mein”。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +199,15 @@
       "startTime": 46.76,
       "endTime": 49.0,
       "german": "– Na, dann solltest du vielleicht mal damit anfangen.",
-      "chinese": "– 好吧，那么也许你应该从这个开始。"
+      "chinese": "– 那你或许真该试着开始用起来了。",
+      "liaisons": [
+        {
+          "phrase": "solltest du",
+          "spoken": "soll-tes-tu [ˈzɔltəstu]",
+          "type": "contraction",
+          "note": "动词词尾 -t 与 du 缩略融合，口语听作“soll-tes-tu”。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +215,21 @@
       "startTime": 51.44,
       "endTime": 53.08,
       "german": "– Aber du kennst dich doch super damit aus.",
-      "chinese": "– 但你对此了解很多。"
+      "chinese": "– 可你对这方面特别在行啊。",
+      "liaisons": [
+        {
+          "phrase": "kennst dich",
+          "spoken": "kenns-dich [kɛnsdɪç]",
+          "type": "elision",
+          "note": "kennst 中的 -t 在 s 和 d 之间常脱落，连读成“kenns-dich”。"
+        },
+        {
+          "phrase": "damit aus",
+          "spoken": "da-mi-taus [daˈmɪt‿aʊ̯s]",
+          "type": "linking",
+          "note": "damit 词尾 -t 顺滑连入 aus 的首元音，听感接近“da-mi-taus”。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +237,21 @@
       "startTime": 53.12,
       "endTime": 56.08,
       "german": "Kannst du mir nicht einfach eine Website erstellen?",
-      "chinese": "你就不能帮我建立一个网站吗？"
+      "chinese": "你就不能直接帮我建一个网站吗？",
+      "liaisons": [
+        {
+          "phrase": "Kannst du",
+          "spoken": "kanns-tu / kanns-te [kanstu]",
+          "type": "contraction",
+          "note": "kannst 与 du 高频融合，口语常读作“kanns-tu / kanns-te”。"
+        },
+        {
+          "phrase": "nicht einfach",
+          "spoken": "nich ein-fach [nɪç ˈaɪ̯nfax]",
+          "type": "elision",
+          "note": "nicht 常省去 -t 读成“nich”，再与后面的 einfach 自然过渡。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -147,7 +267,7 @@
       "startTime": 58.32,
       "endTime": 59.04,
       "german": "– Was?",
-      "chinese": "- 什么？"
+      "chinese": "– 什么？"
     },
     {
       "id": "c19",
@@ -155,7 +275,21 @@
       "startTime": 59.4,
       "endTime": 62.52,
       "german": "– Ich habe dich gefragt, ob du eine Webseite für mich machen kannst.",
-      "chinese": "– 我问你是否可以为我做一个网站。"
+      "chinese": "– 我刚才问你，能不能帮我做一个网站。",
+      "liaisons": [
+        {
+          "phrase": "Ich habe",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "口语中 habe 常省去 -e 弱读为“ich hab”。"
+        },
+        {
+          "phrase": "ob du",
+          "spoken": "op-du [ɔpduː]",
+          "type": "assimilation",
+          "note": "ob 与 du 快速连缀，听起来像“op-du”。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +297,15 @@
       "startTime": 62.8,
       "endTime": 64.56,
       "german": "– Ich hab Mitarbeiter für so was.",
-      "chinese": "– 我有员工做这类事情。"
+      "chinese": "– 这种活儿我有员工去做。",
+      "liaisons": [
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hab [ɪç hap]",
+          "type": "elision",
+          "note": "口语直接省去 habe 词尾 -e，读作短促清晰的“ich hab”。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +313,15 @@
       "startTime": 64.6,
       "endTime": 66.36,
       "german": "– Ja, können die das dann machen?",
-      "chinese": "– 是的，那么他们能做到吗？"
+      "chinese": "– 那好啊，能让他们来帮我做吗？",
+      "liaisons": [
+        {
+          "phrase": "das dann",
+          "spoken": "das-dann [das dan]",
+          "type": "assimilation",
+          "note": "前词尾 -s 与后词首 d 紧密衔接，不作停顿，读如“das-dann”。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +329,15 @@
       "startTime": 68.6,
       "endTime": 72.36,
       "german": "– Yara, wir kriegen Aufträge von riesigen Firmen.",
-      "chinese": "– Yara，我们收到大公司的订单。"
+      "chinese": "– 雅拉，我们接的都是大公司的订单。",
+      "liaisons": [
+        {
+          "phrase": "kriegen Aufträge",
+          "spoken": "krie-gn̩-Aufträge [ˈkʁiːɡn̩‿ˈaʊ̯ftʁɛːɡə]",
+          "type": "linking",
+          "note": "kriegen 词尾弱化为成音节 -n̩，并顺滑连入 Aufträge。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +345,21 @@
       "startTime": 72.8,
       "endTime": 76.32,
       "german": "Und dein Laden hier ist einfach zu klein. Das lohnt sich nicht.",
-      "chinese": "而且你们这里的店太小了。这是不值得的。"
+      "chinese": "而你这家店实在太小了，接这单不划算。",
+      "liaisons": [
+        {
+          "phrase": "ist einfach",
+          "spoken": "is-teinfach [ɪst‿ˈaɪ̯nfax]",
+          "type": "linking",
+          "note": "ist 词尾 -t 连入 einfach，弱化喉塞音读作“is-teinfach”。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句尾 nicht 常脱落 -t，听感接近“nich”。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +367,21 @@
       "startTime": 76.6,
       "endTime": 80.96,
       "german": "– Aber es ist mein Fahrradladen. Und ich bin deine Tante.",
-      "chinese": "– 但这是我的自行车店。我是你的阿姨。"
+      "chinese": "– 可那是我的自行车店啊。而且我是你的阿姨。",
+      "liaisons": [
+        {
+          "phrase": "es ist",
+          "spoken": "e-sist [ɛs‿ɪst]",
+          "type": "linking",
+          "note": "es 词尾 -s 直接连入 ist，高频连读成“e-sist”。"
+        },
+        {
+          "phrase": "Und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 的尾音直接连入 ich，不带喉塞音，听感接近“un-dich”。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +389,21 @@
       "startTime": 84.56,
       "endTime": 89.28,
       "german": "Vielleicht hat Nico recht. Du interessierst dich überhaupt nicht für deine Familie.",
-      "chinese": "也许尼科是对的。你根本不关心你的家人。"
+      "chinese": "或许尼科说得对，你根本就不关心自己的家人。",
+      "liaisons": [
+        {
+          "phrase": "interessierst dich",
+          "spoken": "interessiers-dich [ɪntəʁeˈsiːɐ̯sdɪç]",
+          "type": "elision",
+          "note": "在 -st d- 辅音群中 t 常脱落，连读成“interessiers-dich”。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "在辅音 f 前，nicht 词尾 -t 常省略，轻读为“nich”。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +411,7 @@
       "startTime": 92.72,
       "endTime": 94.48,
       "german": "– Tut mir leid.",
-      "chinese": "- 对不起。"
+      "chinese": "– 抱歉。"
     }
   ]
 }

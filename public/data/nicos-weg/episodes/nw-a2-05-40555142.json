@@ -11,7 +11,15 @@
       "startTime": 12.32,
       "endTime": 14.84,
       "german": "– Und? Wie war das Gespräch mit deinen Eltern?",
-      "chinese": "- 和？和父母的谈话怎么样？"
+      "chinese": "– 怎么样？和你父母聊得如何？",
+      "liaisons": [
+        {
+          "phrase": "mit deinen",
+          "spoken": "mit dein’n [mɪt‿ˈdaɪ̯nən]",
+          "type": "assimilation",
+          "note": "mit 的尾音 t 与 deinen 的 d 同化合并，词尾 -en 弱化为成音节鼻音。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 14.88,
       "endTime": 17.36,
       "german": "– Sie freuen sich, weil es mir gut geht,",
-      "chinese": "– 他们很高兴因为我做得很好，"
+      "chinese": "– 他们很高兴，因为我过得很好，",
+      "liaisons": [
+        {
+          "phrase": "weil es",
+          "spoken": "wei-les [vaɪ̯l‿ɛs]",
+          "type": "linking",
+          "note": "weil 尾音 l 直接连读后词元音 es，弱化喉塞音，中间不停顿。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,15 @@
       "startTime": 17.44,
       "endTime": 20.04,
       "german": "wünschen mir viel Glück, und sie lieben mich sehr.",
-      "chinese": "祝我好运，他们非常爱我。"
+      "chinese": "祝我好运，而且他们非常爱我。",
+      "liaisons": [
+        {
+          "phrase": "und sie",
+          "spoken": "un-sie [ʊn‿ziː]",
+          "type": "elision",
+          "note": "und 词尾 d 在辅音 s 前常脱落弱读为 un，与 sie 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +59,7 @@
       "startTime": 20.2,
       "endTime": 21.04,
       "german": "– Wirklich?",
-      "chinese": "- 真的吗？"
+      "chinese": "– 真的吗？"
     },
     {
       "id": "c5",
@@ -43,7 +67,7 @@
       "startTime": 21.08,
       "endTime": 23.32,
       "german": "– Nein. Sie sind …",
-      "chinese": "- 不，他们是……"
+      "chinese": "– 不是。他们……"
     },
     {
       "id": "c6",
@@ -51,7 +75,7 @@
       "startTime": 23.84,
       "endTime": 25.2,
       "german": "– ... stinksauer ...?",
-      "chinese": "- ... 生气 ...？"
+      "chinese": "– ……气炸了……？"
     },
     {
       "id": "c7",
@@ -59,7 +83,7 @@
       "startTime": 25.6,
       "endTime": 27.0,
       "german": "... wütend ...? – Ja.",
-      "chinese": "... 生气的 ...？ - 是的。"
+      "chinese": "……很生气……？ – 是的。"
     },
     {
       "id": "c8",
@@ -67,7 +91,21 @@
       "startTime": 27.16,
       "endTime": 29.76,
       "german": "Sie sind wütend, weil ich nicht mehr studieren will.",
-      "chinese": "他们很生气，因为我不想再学习了。"
+      "chinese": "他们很生气，因为我不想再读大学了。",
+      "liaisons": [
+        {
+          "phrase": "weil ich",
+          "spoken": "wei-lich [vaɪ̯l‿ɪç]",
+          "type": "linking",
+          "note": "weil 尾音 l 跨越词界与 ich 连读，略去元音前的喉塞停顿。"
+        },
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mea [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "nicht 在快语速中常省去词尾 t 读成 nich，mehr 尾音央化为 a。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +113,21 @@
       "startTime": 29.88,
       "endTime": 32.48,
       "german": "Sie sind wütend, weil ich nicht zurückkommen will …",
-      "chinese": "他们很生气，因为我不想回来......"
+      "chinese": "他们很生气，因为我不想回去了……",
+      "liaisons": [
+        {
+          "phrase": "weil ich",
+          "spoken": "wei-lich [vaɪ̯l‿ɪç]",
+          "type": "linking",
+          "note": "weil 尾音 l 与 ich 元音顺滑连读，消除元音前的喉塞音。"
+        },
+        {
+          "phrase": "nicht zurückkommen",
+          "spoken": "nich zurück-komm’n [nɪç t͡suˈʁʏkˌkɔmn̩]",
+          "type": "elision",
+          "note": "nicht 词尾 t 常吞音弱读为 nich，后词词尾 -en 压缩为鼻音。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +135,7 @@
       "startTime": 34.2,
       "endTime": 35.12,
       "german": "– Und?",
-      "chinese": "- 和？"
+      "chinese": "– 那后来呢？"
     },
     {
       "id": "c11",
@@ -91,7 +143,7 @@
       "startTime": 35.24,
       "endTime": 36.56,
       "german": "– Ich bleibe hier.",
-      "chinese": "– 我会留在这里。"
+      "chinese": "– 我要留在这里。"
     },
     {
       "id": "c12",
@@ -99,7 +151,21 @@
       "startTime": 38.92,
       "endTime": 41.28,
       "german": "– Okay. Gehen wir nach Hause!",
-      "chinese": "- 好的。我们回家吧！"
+      "chinese": "– 好的。我们回家吧！",
+      "liaisons": [
+        {
+          "phrase": "Gehen wir",
+          "spoken": "geh’n wia [ɡeːn vɪɐ̯]",
+          "type": "assimilation",
+          "note": "Gehen 词尾 -en 缩略成单音节 geh’n，wir 轻读带过。"
+        },
+        {
+          "phrase": "nach Hause",
+          "spoken": "na-chause [naːx‿ˈhaʊ̯zə]",
+          "type": "linking",
+          "note": "快语速中 Hause 首音 h 常弱化，nach 尾音与后词顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +173,7 @@
       "startTime": 41.88,
       "endTime": 43.72,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好的。"
     },
     {
       "id": "c14",
@@ -115,7 +181,27 @@
       "startTime": 52.8,
       "endTime": 56.28,
       "german": "– Ich muss zur Bank gehen, weil ich ein Konto eröffnen will.",
-      "chinese": "– 我必须去银行，因为我想开户。"
+      "chinese": "– 我得去趟银行，因为我想开个账户。",
+      "liaisons": [
+        {
+          "phrase": "zur",
+          "spoken": "zua [t͡suːɐ̯]",
+          "type": "contraction",
+          "note": "zu der 的标准缩略形式，口语中尾音 r 常元音化读作轻短的 zua。"
+        },
+        {
+          "phrase": "weil ich",
+          "spoken": "wei-lich [vaɪ̯l‿ɪç]",
+          "type": "linking",
+          "note": "weil 尾音 l 与 ich 无缝连读，省去 ich 前的喉塞音。"
+        },
+        {
+          "phrase": "Konto eröffnen",
+          "spoken": "Kon-to‿eröffn’n [ˈkɔnto‿ɛɐ̯ˈʔœfnən]",
+          "type": "linking",
+          "note": "前词尾元音 o 与 eröffnen 顺滑过渡，词尾 -en 弱化为鼻音。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +209,15 @@
       "startTime": 56.88,
       "endTime": 59.52,
       "german": "– Sehr gut. Du musst dich jetzt um vieles kümmern.",
-      "chinese": "- 非常好。你现在有很多事情要担心。"
+      "chinese": "– 很好。你现在有很多事情要打理。",
+      "liaisons": [
+        {
+          "phrase": "jetzt um",
+          "spoken": "jetz-tum / jetz-um [jɛt͡s‿ʊm]",
+          "type": "elision",
+          "note": "jetzt 在快语速中常省去词尾 t，并顺势连读后面的介词 um。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +225,15 @@
       "startTime": 60.12,
       "endTime": 61.44,
       "german": "– Ich kann heute nicht zur Bank gehen,",
-      "chinese": "– 我今天不能去银行，"
+      "chinese": "– 我今天去不了银行，",
+      "liaisons": [
+        {
+          "phrase": "nicht zur",
+          "spoken": "nich zua [nɪç t͡suːɐ̯]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在辅音 z 前常吞音弱读为 nich，zur 轻读带过。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +241,21 @@
       "startTime": 61.52,
       "endTime": 64.92,
       "german": "weil ich zu Lisa zum Sprachkurs gehen muss.",
-      "chinese": "因为我要去参加丽莎的语言课程。"
+      "chinese": "因为我得去丽莎的语言班上课。",
+      "liaisons": [
+        {
+          "phrase": "weil ich",
+          "spoken": "wei-lich [vaɪ̯l‿ɪç]",
+          "type": "linking",
+          "note": "weil 尾音 l 直接连读 ich，日常语速下不加喉塞停顿。"
+        },
+        {
+          "phrase": "zum",
+          "spoken": "zum [t͡sʊm]",
+          "type": "contraction",
+          "note": "zu dem 的固定缩略，在句中非重读位置轻短带过即可。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +263,15 @@
       "startTime": 65.08,
       "endTime": 66.48,
       "german": "– Um wie viel Uhr musst du zu Lisa?",
-      "chinese": "– 你什么时候要去丽莎家？"
+      "chinese": "– 你几点去丽莎那儿？",
+      "liaisons": [
+        {
+          "phrase": "musst du",
+          "spoken": "mus-tu / mus-te [ˈmʊstə]",
+          "type": "contraction",
+          "note": "musst 与 du 在口语中融合缩略，两个塞音合并且元音弱化。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +279,15 @@
       "startTime": 66.84,
       "endTime": 68.12,
       "german": "– Ich gehe um elf zu Lisa.",
-      "chinese": "– 我十一点要去丽莎家。"
+      "chinese": "– 我十一点去丽莎那儿。",
+      "liaisons": [
+        {
+          "phrase": "um elf",
+          "spoken": "u-melf [ʊm‿ˈɛlf]",
+          "type": "linking",
+          "note": "介词 um 尾音 m 跨越词界连读重读的 elf，消除喉塞停顿。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +295,21 @@
       "startTime": 68.28,
       "endTime": 71.24,
       "german": "– Dann kannst du danach zur Bank gehen. Das schaffst du.",
-      "chinese": "– 然后你就可以去银行了。你可以这样做。"
+      "chinese": "– 那你可以之后再去银行，肯定来得及的。",
+      "liaisons": [
+        {
+          "phrase": "kannst du",
+          "spoken": "kanns-tu / kanns-te [ˈkanstə]",
+          "type": "contraction",
+          "note": "kannst 尾音 t 与 du 的 d 融合，口语常弱化为 kannste。"
+        },
+        {
+          "phrase": "schaffst du",
+          "spoken": "schaffs-tu / schaffs-te [ˈʃafstə]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与代词 du 同化合并，du 常弱化为轻短的 te。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -179,7 +325,7 @@
       "startTime": 76.16,
       "endTime": 77.0,
       "german": "– Hier:",
-      "chinese": "- 这里："
+      "chinese": "– 给，"
     },
     {
       "id": "c23",
@@ -187,7 +333,7 @@
       "startTime": 78.08,
       "endTime": 80.2,
       "german": "dein Willkommensgeschenk.",
-      "chinese": "您的欢迎礼物。"
+      "chinese": "送给你的欢迎礼物。"
     },
     {
       "id": "c24",
@@ -195,7 +341,15 @@
       "startTime": 80.92,
       "endTime": 82.68,
       "german": "Damit geht’s schneller!",
-      "chinese": "这使得速度更快！"
+      "chinese": "用这个就快多啦！",
+      "liaisons": [
+        {
+          "phrase": "geht’s",
+          "spoken": "geht’s [ɡeːt͡s]",
+          "type": "contraction",
+          "note": "geht 与代词 es 缩略合为一音，注意词尾 ts 发成清塞擦音。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +357,7 @@
       "startTime": 83.36,
       "endTime": 84.96,
       "german": "– Wow!",
-      "chinese": "-哇！"
+      "chinese": "– 哇！"
     },
     {
       "id": "c26",

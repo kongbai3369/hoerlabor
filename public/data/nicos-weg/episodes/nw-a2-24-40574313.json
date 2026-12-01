@@ -11,7 +11,15 @@
       "startTime": 8.32,
       "endTime": 10.24,
       "german": "– So ein Idiot!",
-      "chinese": "——真是个白痴！"
+      "chinese": "– 真是个白痴！",
+      "liaisons": [
+        {
+          "phrase": "So ein",
+          "spoken": "so-ein [zoː‿aɪ̯n]",
+          "type": "linking",
+          "note": "so 尾长元音直接滑向 ein，感叹语气连贯。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 10.56,
       "endTime": 13.28,
       "german": "– Oh! Sie meinen hoffentlich nicht mich.",
-      "chinese": "-哦！希望你不是指我。"
+      "chinese": "– 哎呀！希望您指的不是我吧。",
+      "liaisons": [
+        {
+          "phrase": "nicht mich",
+          "spoken": "nich mich [nɪç mɪç]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在双唇音 m 前常吞音脱落，听感接近 nich mich。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,15 @@
       "startTime": 13.84,
       "endTime": 15.6,
       "german": "– Oh, nein, tut mir leid.",
-      "chinese": "– 哦，不，对不起。"
+      "chinese": "– 哦，不是的，真不好意思。",
+      "liaisons": [
+        {
+          "phrase": "tut mir",
+          "spoken": "tut-mia [tuːt miːɐ̯]",
+          "type": "assimilation",
+          "note": "tut 尾音不完全爆破并紧接 mir，使道歉短语节奏更顺滑。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +59,15 @@
       "startTime": 16.12,
       "endTime": 17.72,
       "german": "Haben Sie schon mit Herrn Murz gesprochen?",
-      "chinese": "您已经和穆尔茨先生谈过了吗？"
+      "chinese": "您已经和穆尔茨先生谈过了吗？",
+      "liaisons": [
+        {
+          "phrase": "Haben Sie",
+          "spoken": "ha-bm̩ Sie [haːbm̩ ziː]",
+          "type": "assimilation",
+          "note": "haben 词尾 -en 弱化同化为成音节鼻音 m，快速带出敬称 Sie。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +75,15 @@
       "startTime": 17.76,
       "endTime": 19.64,
       "german": "Ich ärgere mich immer wieder über diese … – Ja, ja, schon gut.",
-      "chinese": "我总是对此感到恼火... - 是的，是的，没关系。"
+      "chinese": "我每次一遇到这些事就来气…… – 好了，好了，没关系。",
+      "liaisons": [
+        {
+          "phrase": "mich immer",
+          "spoken": "mi-chimmer [mɪç‿ɪmɐ]",
+          "type": "linking",
+          "note": "mich 尾擦音直接连读 immer，语气流畅紧凑。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +91,21 @@
       "startTime": 19.68,
       "endTime": 21.44,
       "german": "Frau González, haben Sie jetzt einen Moment Zeit?",
-      "chinese": "冈萨雷斯女士，现在有空吗？"
+      "chinese": "冈萨雷斯女士，您现在方便抽空聊几句吗？",
+      "liaisons": [
+        {
+          "phrase": "haben Sie",
+          "spoken": "ha-bm̩ Sie [haːbm̩ ziː]",
+          "type": "assimilation",
+          "note": "haben 缩减为成音节 m，口语中与 Sie 衔接紧凑。"
+        },
+        {
+          "phrase": "jetzt einen",
+          "spoken": "jetz-teinen [jɛtst‿aɪ̯nən]",
+          "type": "linking",
+          "note": "jetzt 尾音直接连读不定冠词 einen，减少喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +113,15 @@
       "startTime": 21.48,
       "endTime": 23.08,
       "german": "Ich wollte doch etwas mit Ihnen besprechen.",
-      "chinese": "我想和你讨论一些事情。"
+      "chinese": "我之前不是说想和您商量件事嘛。",
+      "liaisons": [
+        {
+          "phrase": "mit Ihnen",
+          "spoken": "mi-tIhnen [mɪt‿iːnən]",
+          "type": "linking",
+          "note": "mit 尾音 t 与敬称 Ihnen 首元音连读，非常自然。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +129,7 @@
       "startTime": 24.48,
       "endTime": 24.96,
       "german": "– Ja!",
-      "chinese": "- 是的！"
+      "chinese": "– 好吧！"
     },
     {
       "id": "c9",
@@ -75,7 +137,21 @@
       "startTime": 25.8,
       "endTime": 31.84,
       "german": "Es gibt im nächsten Jahr eine Mieterhöhung. Die Miete wird ab Januar teurer.",
-      "chinese": "明年租金将会上涨。从一月份开始，房租会贵一些。"
+      "chinese": "明年房租要涨了。从一月份起租金会上调。",
+      "liaisons": [
+        {
+          "phrase": "gibt im",
+          "spoken": "gib-tim [ɡɪpt‿ɪm]",
+          "type": "linking",
+          "note": "gibt 尾音直接与介词 im 连读，减弱停顿。"
+        },
+        {
+          "phrase": "wird ab",
+          "spoken": "wir-tab [vɪʁt‿ap]",
+          "type": "linking",
+          "note": "wird 尾音清化为 t 并直接连入 ab，听感如 wirtab。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +159,15 @@
       "startTime": 33.32,
       "endTime": 34.56,
       "german": "– Das meinen Sie nicht ernst.",
-      "chinese": "– 你不是认真的。"
+      "chinese": "– 您不是认真的吧。",
+      "liaisons": [
+        {
+          "phrase": "nicht ernst",
+          "spoken": "nich-ternst [nɪçt‿ɛʁnst]",
+          "type": "linking",
+          "note": "nicht 保留尾音 t 并直接连读重读词 ernst，加强质疑语气。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +175,21 @@
       "startTime": 34.6,
       "endTime": 37.04,
       "german": "– Glauben Sie etwa, dass Sie für immer den gleichen Preis zahlen können?",
-      "chinese": "– 你认为你可以永远支付同样的价格吗？"
+      "chinese": "– 难道您以为，您能永远都按同样的价格租下去吗？",
+      "liaisons": [
+        {
+          "phrase": "Glauben Sie",
+          "spoken": "glau-bm̩ Sie [ɡlaʊ̯bm̩ ziː]",
+          "type": "assimilation",
+          "note": "glauben 词尾 -en 同化为双唇鼻音 m，快速接入 Sie。"
+        },
+        {
+          "phrase": "für immer",
+          "spoken": "fü-rimmer [fyːɐ̯‿ɪmɐ]",
+          "type": "linking",
+          "note": "für 尾化央元音顺滑连入 immer，减少词间断句。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +197,15 @@
       "startTime": 37.08,
       "endTime": 39.48,
       "german": "Der Markt verändert sich, die Preise auch.",
-      "chinese": "市场在变化，价格也在变化。"
+      "chinese": "市场行情在变，价格自然也会变。",
+      "liaisons": [
+        {
+          "phrase": "Preise auch",
+          "spoken": "Prei-se-auch [pʁaɪ̯zə‿aʊ̯x]",
+          "type": "linking",
+          "note": "Preise 尾央元音平滑过渡到 auch，减弱喉塞音。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +213,7 @@
       "startTime": 39.92,
       "endTime": 41.24,
       "german": "– Ich zahle genug.",
-      "chinese": "– 我付的钱够多了。"
+      "chinese": "– 我交的房租已经够多了。"
     },
     {
       "id": "c14",
@@ -115,7 +221,15 @@
       "startTime": 41.56,
       "endTime": 43.84,
       "german": "Und Sie haben schon vor zwei Jahren meine Miete erhöht.",
-      "chinese": "两年前你就提高了我的房租。"
+      "chinese": "而且您两年前就已经涨过一次我的房租了。",
+      "liaisons": [
+        {
+          "phrase": "Miete erhöht",
+          "spoken": "Mie-te-erhöht [miːtə‿ɛɐ̯høːt]",
+          "type": "linking",
+          "note": "前词尾央元音与 erhöht 轻读前缀相连，加快语速。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +237,15 @@
       "startTime": 43.88,
       "endTime": 45.28,
       "german": "– Ich kann verstehen, dass Sie sich nicht",
-      "chinese": "– 我可以理解你不是"
+      "chinese": "– 我能理解，您对涨租这件事",
+      "liaisons": [
+        {
+          "phrase": "dass Sie",
+          "spoken": "das-Sie [das ziː]",
+          "type": "assimilation",
+          "note": "dass 尾音 s 与 Sie 首音 z 同部位擦音紧连，过渡顺滑。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +253,7 @@
       "startTime": 45.32,
       "endTime": 48.04,
       "german": "über die Mieterhöhung freuen, Frau González, aber …",
-      "chinese": "冈萨雷斯女士，对租金上涨感到高兴，但是……"
+      "chinese": "并不高兴，冈萨雷斯女士，但是……"
     },
     {
       "id": "c17",
@@ -139,7 +261,21 @@
       "startTime": 48.56,
       "endTime": 50.4,
       "german": "ich diskutiere nicht mit Ihnen.",
-      "chinese": "我不和你争论。"
+      "chinese": "我不想跟您争论这个。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "词尾 -t 在后词双唇鼻音 m 前常弱化脱落，口语读作 nich。"
+        },
+        {
+          "phrase": "mit Ihnen",
+          "spoken": "mi-tIhnen [mɪt‿iːnən]",
+          "type": "linking",
+          "note": "mit 尾音 t 与敬称 Ihnen 首元音连读，衔接自然流畅。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +283,15 @@
       "startTime": 51.12,
       "endTime": 53.2,
       "german": "– Wissen Sie eigentlich, dass viele kleine Ladenbesitzer",
-      "chinese": "– 你真的知道很多小店主"
+      "chinese": "– 您到底知不知道，有很多小店主",
+      "liaisons": [
+        {
+          "phrase": "Wissen Sie",
+          "spoken": "wis-sn̩ Sie [vɪsn̩ ziː]",
+          "type": "assimilation",
+          "note": "wissen 词尾弱化为成音节 n，直接滑向后面的 Sie。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +299,15 @@
       "startTime": 53.24,
       "endTime": 56.92,
       "german": "ihre Geschäfte schließen müssen, weil die Mieten immer teurer werden?",
-      "chinese": "因为租金越来越贵而不得不关闭商店？"
+      "chinese": "因为房租越来越贵，不得不关门停业了吗？",
+      "liaisons": [
+        {
+          "phrase": "Mieten immer",
+          "spoken": "Mie-tn̩-immer [miːtn̩‿ɪmɐ]",
+          "type": "linking",
+          "note": "Mieten 成音节鼻音 n 与 immer 首元音连读，语速连贯。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +315,21 @@
       "startTime": 57.0,
       "endTime": 60.44,
       "german": "– Das ist tragisch. Aber es interessiert mich nicht.",
-      "chinese": "——那是悲剧。但我不在乎。"
+      "chinese": "– 那确实很遗憾。但我并不在乎。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 与 ist 高频连读，合并成流畅的 dasist。"
+        },
+        {
+          "phrase": "es interessiert",
+          "spoken": "e-sinteres-siert [ɛs‿ɪntəʁɛsiːɐ̯t]",
+          "type": "linking",
+          "note": "es 尾音 s 直接连入 interessiert 首元音，省去喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +337,7 @@
       "startTime": 60.48,
       "endTime": 62.6,
       "german": "– Ja, das wundert mich nicht.",
-      "chinese": "– 是的，这并不令我感到惊讶。"
+      "chinese": "– 是啊，我一点儿也不意外。"
     },
     {
       "id": "c22",
@@ -179,7 +345,15 @@
       "startTime": 62.64,
       "endTime": 64.92,
       "german": "Menschen wie Sie interessieren sich nur für sich selbst.",
-      "chinese": "像你这样的人只关心自己。"
+      "chinese": "像您这样的人，眼里就只有自己。",
+      "liaisons": [
+        {
+          "phrase": "Sie interessieren",
+          "spoken": "Sie-interes-siern [ziː‿ɪntəʁɛsiːɐ̯n]",
+          "type": "linking",
+          "note": "Sie 长元音直接连读 interessieren，省去硬性喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +361,15 @@
       "startTime": 65.56,
       "endTime": 67.48,
       "german": "Ich werde auf keinen Fall mehr Miete bezahlen!",
-      "chinese": "我再也不敢付房租了！"
+      "chinese": "我绝不会再多交一分房租！",
+      "liaisons": [
+        {
+          "phrase": "auf keinen Fall",
+          "spoken": "au-fkei-nn̩ Fall [aʊ̯f kaɪ̯nn̩ fal]",
+          "type": "assimilation",
+          "note": "固定短语整体连读，keinen 缩减为延长鼻音顺滑过渡。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +377,15 @@
       "startTime": 67.76,
       "endTime": 69.68,
       "german": "– Das klären wir noch.",
-      "chinese": "– 我们会解决这个问题。"
+      "chinese": "– 这事我们回头再解决。",
+      "liaisons": [
+        {
+          "phrase": "klären wir",
+          "spoken": "klä-rn̩-wia [klɛːʁn̩ viːɐ̯]",
+          "type": "assimilation",
+          "note": "klären 尾鼻音直接滑向弱读代词 wir，节奏紧凑。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +393,15 @@
       "startTime": 69.72,
       "endTime": 72.16,
       "german": "Schönen Tag, Frau González!",
-      "chinese": "祝您有美好的一天，冈萨雷斯女士！"
+      "chinese": "祝您今天愉快，冈萨雷斯女士！",
+      "liaisons": [
+        {
+          "phrase": "Schönen Tag",
+          "spoken": "schö-nn̩ Tag [ʃøːnn̩ taːk]",
+          "type": "assimilation",
+          "note": "schönen 词尾 -en 弱化为双鼻音连读，常听作 schönn Tag。"
+        }
+      ]
     }
   ]
 }

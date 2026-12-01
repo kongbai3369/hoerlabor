@@ -11,7 +11,21 @@
       "startTime": 13.24,
       "endTime": 17.0,
       "german": "– Das ist so schön. Was für eine tolle Idee.",
-      "chinese": "– 太漂亮了。多好的主意啊。"
+      "chinese": "– 这真是太美了。多棒的主意啊！",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "Da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "Das 尾音 s 与 ist 首元音跨词连读，听感常融成 da-sist。"
+        },
+        {
+          "phrase": "eine",
+          "spoken": "'ne [nə]",
+          "type": "elision",
+          "note": "口语快读时 eine 常弱读略去首音节，听感接近轻读的 'ne。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,7 @@
       "startTime": 17.04,
       "endTime": 19.92,
       "german": "– Unglaublich, wie die Stadt sich verändert hat.",
-      "chinese": "– 这座城市的变化令人难以置信。"
+      "chinese": "– 真不敢相信，这座城市变化这么大。"
     },
     {
       "id": "c3",
@@ -27,7 +41,15 @@
       "startTime": 20.2,
       "endTime": 22.72,
       "german": "Ich war vor 40 Jahren das letzte Mal hier.",
-      "chinese": "我上次来这里已经是 40 年前了。"
+      "chinese": "我上一次来这儿已经是40年前的事了。",
+      "liaisons": [
+        {
+          "phrase": "Jahren",
+          "spoken": "Jah-rn̩ [ˈjaːʁən]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化与前面 r 同化衔接，发成轻短鼻音收尾。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +57,15 @@
       "startTime": 22.76,
       "endTime": 25.52,
       "german": "Das Zentrum war damals viel kleiner als heute.",
-      "chinese": "当时的中心比现在小得多。"
+      "chinese": "那时候市中心比现在小得多。",
+      "liaisons": [
+        {
+          "phrase": "kleiner als",
+          "spoken": "klei-ne-rals [ˈklaɪ̯nɐ‿als]",
+          "type": "linking",
+          "note": "kleiner 弱化尾音 -er 与 als 首元音顺滑连读，不断开。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +73,15 @@
       "startTime": 26.52,
       "endTime": 29.88,
       "german": "– Oh Gott. Gab es da das neue Rathaus schon?",
-      "chinese": "- 天哪。新市政厅已经存在了吗？"
+      "chinese": "– 天哪，那时候新市政厅已经建好了吗？",
+      "liaisons": [
+        {
+          "phrase": "Gab es",
+          "spoken": "Ga-bes [ɡaːp‿ɛs]",
+          "type": "linking",
+          "note": "gab 尾音清化为 p 并连读 es，喉塞音弱化，听感如 ga-bes。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +89,21 @@
       "startTime": 30.6,
       "endTime": 35.64,
       "german": "– Ganz sicher nicht. Viele Gebäude waren auch noch nicht renoviert.",
-      "chinese": "– 绝对不是。许多建筑物尚未翻新。"
+      "chinese": "– 肯定还没有呢。当时很多建筑也还没翻新。",
+      "liaisons": [
+        {
+          "phrase": "waren auch",
+          "spoken": "wa-rn̩-auch [ˈvaːʁən‿aʊ̯x]",
+          "type": "linking",
+          "note": "waren 鼻音尾音直接连向 auch 首元音，衔接顺畅。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "nicht 在快语速中尾音 t 常弱读脱落，听感接近 nich。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -67,7 +119,7 @@
       "startTime": 37.92,
       "endTime": 39.36,
       "german": "– Die Stadt ist viel schöner heute.",
-      "chinese": "– 今天的城市更加美丽了。"
+      "chinese": "– 现在的城市比以前漂亮多了。"
     },
     {
       "id": "c9",
@@ -75,7 +127,27 @@
       "startTime": 39.72,
       "endTime": 43.24,
       "german": "– An den hässlichen Orten fahren die Kutschen auch nicht vorbei.",
-      "chinese": "– 马车也不会驶过丑陋的地方。"
+      "chinese": "– 难看的地方，马车本来也不会经过嘛。",
+      "liaisons": [
+        {
+          "phrase": "An den",
+          "spoken": "An-n̩ [an‿deːn]",
+          "type": "assimilation",
+          "note": "An 与定冠词 den 相邻鼻音顺滑同化，den 常轻读略带。"
+        },
+        {
+          "phrase": "fahren",
+          "spoken": "fah-rn̩ [ˈfaːʁən]",
+          "type": "assimilation",
+          "note": "词尾 -en 的 e 脱落，直接同化为鼻音成音节收尾。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "辅音前 nicht 尾音 t 常弱读脱落，听感为 nich。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +155,7 @@
       "startTime": 43.8,
       "endTime": 44.84,
       "german": "– Das stimmt.",
-      "chinese": "- 没错。"
+      "chinese": "– 这倒是真的。"
     },
     {
       "id": "c11",
@@ -91,7 +163,15 @@
       "startTime": 48.04,
       "endTime": 50.08,
       "german": "Aber es hat sich wirklich viel verändert.",
-      "chinese": "但很多事情确实发生了变化。"
+      "chinese": "不过这里确实变化很大。",
+      "liaisons": [
+        {
+          "phrase": "Aber es",
+          "spoken": "A-be-res [ˈaːbɐ‿ɛs]",
+          "type": "linking",
+          "note": "Aber 弱化尾音 -er 与 es 首元音跨词连读，听感更紧凑。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +179,27 @@
       "startTime": 50.12,
       "endTime": 54.96,
       "german": "Die Einkaufsstraße zum Beispiel: Die gab’s schon, als ich das letzte Mal hier war.",
-      "chinese": "例如，购物街：我上次来的时候就在那里。"
+      "chinese": "就拿这条商业街来说吧：我上次来的时候就有了。",
+      "liaisons": [
+        {
+          "phrase": "zum",
+          "spoken": "zum [tsʊm]",
+          "type": "contraction",
+          "note": "介词 zu 与定冠词 dem 融合缩略为 zum。"
+        },
+        {
+          "phrase": "gab’s",
+          "spoken": "gabs [ɡaːps]",
+          "type": "contraction",
+          "note": "gab es 缩略为单音节 gab’s，清化尾音直接带出 s。"
+        },
+        {
+          "phrase": "als ich",
+          "spoken": "al-sich [als‿ɪç]",
+          "type": "linking",
+          "note": "als 尾音 s 与 ich 首元音连读，弱化喉塞音，连成一气。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +207,21 @@
       "startTime": 55.0,
       "endTime": 59.44,
       "german": "Aber … es sieht alles komplett anders aus.",
-      "chinese": "但是……一切看起来都完全不同了。"
+      "chinese": "但是……一切看起来都完全不一样了。",
+      "liaisons": [
+        {
+          "phrase": "sieht alles",
+          "spoken": "sie-talles [ziːt‿ˈaləs]",
+          "type": "linking",
+          "note": "sieht 尾音 t 与 alles 首元音跨词连读，省去中间停顿。"
+        },
+        {
+          "phrase": "anders aus",
+          "spoken": "an-der-saus [ˈandɐs‿aʊ̯s]",
+          "type": "linking",
+          "note": "anders 尾音 s 与 aus 首元音平滑连读，听感接近 ander-saus。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +229,15 @@
       "startTime": 59.84,
       "endTime": 62.08,
       "german": "Die war früher viel kleiner als heute.",
-      "chinese": "它曾经比现在小得多。"
+      "chinese": "以前这条街比现在小得多。",
+      "liaisons": [
+        {
+          "phrase": "kleiner als",
+          "spoken": "klei-ne-rals [ˈklaɪ̯nɐ‿als]",
+          "type": "linking",
+          "note": "kleiner 弱化尾音 -er 与 als 首元音自然连读，节奏流畅。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +245,21 @@
       "startTime": 62.32,
       "endTime": 67.28,
       "german": "– Früher sahen die Geschäfte nicht alle gleich aus. Das hat mir besser gefallen.",
-      "chinese": "– 过去，商店看起来并不都一样。我更喜欢那个。"
+      "chinese": "– 以前的商店并不都是千篇一律的。我更喜欢那样。",
+      "liaisons": [
+        {
+          "phrase": "nicht alle",
+          "spoken": "nich-talle [nɪçt‿ˈalə]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与 alle 首元音跨词连读，注意不要额外停顿。"
+        },
+        {
+          "phrase": "gefallen",
+          "spoken": "ge-falln̩ [ɡəˈfaln̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化同化为边音加鼻音的成音节 ln̩。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +267,7 @@
       "startTime": 67.32,
       "endTime": 69.24,
       "german": "– Ich weiß, was du meinst.",
-      "chinese": "– 我知道你的意思。"
+      "chinese": "– 我明白你的意思。"
     },
     {
       "id": "c17",
@@ -139,7 +275,21 @@
       "startTime": 73.12,
       "endTime": 78.48,
       "german": "Es ist so schön! Aber ich muss langsam mal nach Hause.",
-      "chinese": "真是太美了！但我必须慢慢回家。"
+      "chinese": "这儿真美啊！不过我差不多也该回家了。",
+      "liaisons": [
+        {
+          "phrase": "Es ist",
+          "spoken": "E-sist [ɛs‿ˈɪst]",
+          "type": "linking",
+          "note": "es 尾音 s 与 ist 连读成 e-sist，句首常常轻快带过。"
+        },
+        {
+          "phrase": "nach Hause",
+          "spoken": "na-chause [naːx‿ˈhaʊ̯zə]",
+          "type": "linking",
+          "note": "nach 与 Hause 顺滑连缀，快语速下 h 常轻化带过。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +297,15 @@
       "startTime": 78.52,
       "endTime": 80.76,
       "german": "– Natürlich. Ich bringe dich dann.",
-      "chinese": "- 当然。那我就带你去吧"
+      "chinese": "– 当然，那我送你回去吧。",
+      "liaisons": [
+        {
+          "phrase": "bringe",
+          "spoken": "bring [bʁɪŋ]",
+          "type": "elision",
+          "note": "口语中第一人称动词词尾 -e 常弱读或省略，听感接近 bring。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +313,7 @@
       "startTime": 80.8,
       "endTime": 82.08,
       "german": "– Ach was!",
-      "chinese": "- 哦什么！"
+      "chinese": "– 哎呀，不用啦！"
     },
     {
       "id": "c20",
@@ -163,7 +321,7 @@
       "startTime": 83.08,
       "endTime": 84.68,
       "german": "– Wie du meinst.",
-      "chinese": "- 你的意思是。"
+      "chinese": "– 好吧，听你的。"
     },
     {
       "id": "c21",
@@ -171,7 +329,15 @@
       "startTime": 85.96,
       "endTime": 87.64,
       "german": "Sehen wir uns wieder?",
-      "chinese": "我们还会再见吗？"
+      "chinese": "我们还会再见面吗？",
+      "liaisons": [
+        {
+          "phrase": "Sehen",
+          "spoken": "Sehn [zeːn]",
+          "type": "elision",
+          "note": "日常口语中 sehen 常弱读缩成单音节 sehn，跟读时勿拖长。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +345,15 @@
       "startTime": 87.88,
       "endTime": 89.72,
       "german": "– Na, du wohnst doch in Frankreich.",
-      "chinese": "– 嗯，你住在法国。"
+      "chinese": "– 嗨，你不是住在法国嘛。",
+      "liaisons": [
+        {
+          "phrase": "doch in",
+          "spoken": "do-chin [dɔx‿ɪn]",
+          "type": "linking",
+          "note": "doch 尾音擦音直接连读 in 首元音，喉塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +361,21 @@
       "startTime": 91.92,
       "endTime": 95.72,
       "german": "– Ich will aber in Deutschland ein Restaurant eröffnen.",
-      "chinese": "– 但我想在德国开一家餐馆。"
+      "chinese": "– 可我想在德国开一家餐厅呀。",
+      "liaisons": [
+        {
+          "phrase": "will aber",
+          "spoken": "wil-laber [vɪl‿ˈaːbɐ]",
+          "type": "linking",
+          "note": "will 尾音 l 与 aber 首元音连读，听感接近 wil-laber。"
+        },
+        {
+          "phrase": "Deutschland ein",
+          "spoken": "Deutsch-lan-dein [ˈdɔʏ̯tʃlant‿aɪ̯n]",
+          "type": "linking",
+          "note": "Deutschland 尾音清化为 t 后连向 ein，连读成一体。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +383,21 @@
       "startTime": 95.84,
       "endTime": 97.84,
       "german": "Und warum denn nicht hier?",
-      "chinese": "为什么不在这里呢？"
+      "chinese": "那为什么不开在这里呢？",
+      "liaisons": [
+        {
+          "phrase": "Und warum",
+          "spoken": "Un-warum [ʊn‿vaˈʁʊm]",
+          "type": "elision",
+          "note": "und 在辅音前尾音 d 脱落，弱读为 un 后顺滑连向 warum。"
+        },
+        {
+          "phrase": "nicht hier",
+          "spoken": "nich-hier [nɪç‿hiːɐ̯]",
+          "type": "elision",
+          "note": "nicht 尾音 t 在 h 前常省略，听感轻快接近 nich-hier。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +405,15 @@
       "startTime": 99.0,
       "endTime": 101.36,
       "german": "Ich schau mich die nächsten Wochen mal um.",
-      "chinese": "我将在接下来的几周内四处看看。"
+      "chinese": "接下来几周我先四处看看。",
+      "liaisons": [
+        {
+          "phrase": "mal um",
+          "spoken": "ma-lum [maːl‿ʊm]",
+          "type": "linking",
+          "note": "mal 尾音 l 与 um 首元音跨词连读，听感连成 ma-lum。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +421,15 @@
       "startTime": 101.8,
       "endTime": 103.12,
       "german": "– In Ordnung.",
-      "chinese": "- 为了。"
+      "chinese": "– 好的，没问题。",
+      "liaisons": [
+        {
+          "phrase": "In Ordnung",
+          "spoken": "I-nOrdnung [ɪn‿ˈɔʁdnʊŋ]",
+          "type": "linking",
+          "note": "In 尾音 n 直接连读 Ordnung 首元音，弱化元音前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +437,7 @@
       "startTime": 105.0,
       "endTime": 107.2,
       "german": "– Oh, entschuldige!",
-      "chinese": "– 哦，对不起！"
+      "chinese": "– 哎呀，不好意思！"
     }
   ]
 }

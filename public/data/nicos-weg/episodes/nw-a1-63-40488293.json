@@ -11,7 +11,15 @@
       "startTime": 6.92,
       "endTime": 9.28,
       "german": "– Sie hat nur gesagt, sie muss für ein paar Tage weg",
-      "chinese": "– 她只是说她必须离开几天"
+      "chinese": "– 她当时只说她得离开几天，",
+      "liaisons": [
+        {
+          "phrase": "ein paar",
+          "spoken": "eim paar [aɪ̯m paːɐ̯]",
+          "type": "assimilation",
+          "note": "ein 尾音 -n 受双唇音 p 逆向同化，口语常带出 m 音滑向 paar。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 9.32,
       "endTime": 10.6,
       "german": "und wir sollen ihre Blumen gießen.",
-      "chinese": "我们应该给他们的花浇水。"
+      "chinese": "让我们帮忙给她的花浇浇水。",
+      "liaisons": [
+        {
+          "phrase": "sollen ihre",
+          "spoken": "sol-lən-ih-re [ˈzɔlən‿ˈiːʁə]",
+          "type": "linking",
+          "note": "sollen 尾鼻音 -n 与 ihre 首元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,15 @@
       "startTime": 10.96,
       "endTime": 12.76,
       "german": "– Und dann? Das war’s?",
-      "chinese": "- 进而？就是这样吗？"
+      "chinese": "– 然后呢？就这些？",
+      "liaisons": [
+        {
+          "phrase": "war’s",
+          "spoken": "war’s [vaːɐ̯s]",
+          "type": "contraction",
+          "note": "war es 口语缩略为 war’s，作为固定短语整体一口气读出。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +59,15 @@
       "startTime": 12.92,
       "endTime": 14.56,
       "german": "– Dann hat sie aufgelegt.",
-      "chinese": "– 然后她挂断了电话。"
+      "chinese": "– 然后她就把电话挂了。",
+      "liaisons": [
+        {
+          "phrase": "sie aufgelegt",
+          "spoken": "sie-auf-ge-legt [ziː‿ˈaʊ̯fɡəleːkt]",
+          "type": "linking",
+          "note": "代词 sie 尾元音与 aufgelegt 之间弱化喉塞音，连贯过渡。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +75,15 @@
       "startTime": 14.72,
       "endTime": 17.16,
       "german": "Wie gesagt, mehr wissen wir auch nicht.",
-      "chinese": "正如我所说，我们不知道更多了。"
+      "chinese": "就像我刚才说的，我们知道的也就这么多了。",
+      "liaisons": [
+        {
+          "phrase": "wir auch",
+          "spoken": "wie-rauch [viːɐ̯‿aʊ̯x]",
+          "type": "linking",
+          "note": "wir 词尾央化元音 [ɐ] 与 auch 首元音顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +91,7 @@
       "startTime": 30.2,
       "endTime": 31.56,
       "german": "– Sarah!",
-      "chinese": "——莎拉！"
+      "chinese": "– 莎拉！"
     },
     {
       "id": "c7",
@@ -59,7 +99,7 @@
       "startTime": 32.92,
       "endTime": 36.36,
       "german": "Oh nein … Ich komme sofort!",
-      "chinese": "哦不……我马上就来！"
+      "chinese": "哦不……我马上就过去！"
     },
     {
       "id": "c8",
@@ -67,7 +107,15 @@
       "startTime": 37.68,
       "endTime": 39.32,
       "german": "Wo bist du?",
-      "chinese": "你在哪里？"
+      "chinese": "你在哪儿？",
+      "liaisons": [
+        {
+          "phrase": "bist du",
+          "spoken": "bis-te / bis-tu [ˈbɪstə]",
+          "type": "contraction",
+          "note": "bist 与 du 在快语速中融合弱读，听感接近 biste。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +123,15 @@
       "startTime": 39.84,
       "endTime": 41.44,
       "german": "Bei deinen Eltern?",
-      "chinese": "和你父母一起吗？"
+      "chinese": "在你父母那儿吗？",
+      "liaisons": [
+        {
+          "phrase": "deinen Eltern",
+          "spoken": "dei-nən-El-tern [ˈdaɪ̯nən‿ˈɛltɐn]",
+          "type": "linking",
+          "note": "deinen 尾鼻音 -n 与 Eltern 首元音连读，取消词间顿挫。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +139,21 @@
       "startTime": 44.48,
       "endTime": 46.44,
       "german": "Ich hab deine neue Adresse.",
-      "chinese": "我有你的新地址。"
+      "chinese": "我有你的新地址了。",
+      "liaisons": [
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "第一人称动词 habe 省略词尾 -e，是极高频的口语省音形式。"
+        },
+        {
+          "phrase": "neue Adresse",
+          "spoken": "neu-e-A-dres-se [ˈnɔʏ̯ə‿aˈdʁɛsə]",
+          "type": "linking",
+          "note": "neue 词尾轻元音与 Adresse 首元音顺滑衔接，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +161,7 @@
       "startTime": 46.52,
       "endTime": 49.2,
       "german": "Aber deine Eltern, wo leben deine Eltern?",
-      "chinese": "但是你的父母，你的父母住在哪里？"
+      "chinese": "可是你父母呢，你父母住在哪里？"
     },
     {
       "id": "c12",
@@ -99,7 +169,15 @@
       "startTime": 55.84,
       "endTime": 57.76,
       "german": "Wo ist dein Bruder?",
-      "chinese": "你哥哥在哪儿？"
+      "chinese": "你哥哥在哪儿？",
+      "liaisons": [
+        {
+          "phrase": "ist dein",
+          "spoken": "is dein [ɪs daɪ̯n]",
+          "type": "elision",
+          "note": "ist 在辅音 d 前常省去尾音 -t，轻读为 is。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +185,15 @@
       "startTime": 59.04,
       "endTime": 61.32,
       "german": "In Paris. Er hat ’n neuen Job.",
-      "chinese": "在巴黎。他找到了一份新工作。"
+      "chinese": "在巴黎。他找了份新工作。",
+      "liaisons": [
+        {
+          "phrase": "hat ’n",
+          "spoken": "hat-n̩ [hatn̩]",
+          "type": "contraction",
+          "note": "einen 缩略为 ’n，并紧附前词 hat 形成鼻音成音节收尾。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +201,15 @@
       "startTime": 61.36,
       "endTime": 62.6,
       "german": "Kann nicht kommen.",
-      "chinese": "不能来。"
+      "chinese": "他来不了。",
+      "liaisons": [
+        {
+          "phrase": "Kann nicht",
+          "spoken": "kan nich [kan nɪç]",
+          "type": "elision",
+          "note": "nicht 在辅音 k 前常吞掉尾音 -t，快读为 nich kommen。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +217,7 @@
       "startTime": 63.68,
       "endTime": 65.12,
       "german": "Okay.",
-      "chinese": "好的。"
+      "chinese": "好吧。"
     },
     {
       "id": "c16",
@@ -131,7 +225,21 @@
       "startTime": 65.56,
       "endTime": 68.68,
       "german": "Ich buche jetzt einen Flug und komme heute noch nach Zürich.",
-      "chinese": "我现在正在预订航班，今天飞往苏黎世。"
+      "chinese": "我现在就订机票，今天就飞去苏黎世。",
+      "liaisons": [
+        {
+          "phrase": "jetzt einen",
+          "spoken": "jetz-tei-nən [jɛtst‿ˈaɪ̯nən]",
+          "type": "linking",
+          "note": "jetzt 词尾与 einen 首元音连读，取消冠词前的喉塞停顿。"
+        },
+        {
+          "phrase": "und komme",
+          "spoken": "un kom-me [ʊn ˈkɔmə]",
+          "type": "elision",
+          "note": "und 在辅音 k 前常省去尾音 -d，弱读为 un。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +247,21 @@
       "startTime": 70.4,
       "endTime": 72.76,
       "german": "Mit etwas Glück bin ich heute noch da.",
-      "chinese": "如果运气好的话，今天我还会在那里。"
+      "chinese": "运气好的话，我今天就能到那儿。",
+      "liaisons": [
+        {
+          "phrase": "Mit etwas",
+          "spoken": "mi-tet-was [mɪt‿ˈɛtvas]",
+          "type": "linking",
+          "note": "介词 mit 尾音 -t 与 etwas 首元音连读，节奏更自然。"
+        },
+        {
+          "phrase": "bin ich",
+          "spoken": "bi-nich [bɪn‿ɪç]",
+          "type": "linking",
+          "note": "bin 尾鼻音 -n 与 ich 首元音连读，常合并读作 bi-nich。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +269,21 @@
       "startTime": 73.8,
       "endTime": 75.24,
       "german": "Ich ruf wieder an.",
-      "chinese": "我会再打电话。"
+      "chinese": "我回头再给你打电话。",
+      "liaisons": [
+        {
+          "phrase": "Ich ruf",
+          "spoken": "ich ruf [ɪç ʁuːf]",
+          "type": "elision",
+          "note": "第一人称动词 rufe 口语中常省去词尾 -e，短促读作 ruf。"
+        },
+        {
+          "phrase": "wieder an",
+          "spoken": "wie-de-ran [ˈviːdɐ‿an]",
+          "type": "linking",
+          "note": "wieder 词尾央化音 [ɐ] 顺滑连读可分前缀 an。"
+        }
+      ]
     }
   ]
 }

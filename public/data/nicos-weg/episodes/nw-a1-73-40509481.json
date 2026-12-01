@@ -11,7 +11,15 @@
       "startTime": 7.0,
       "endTime": 9.76,
       "german": "– Wir wohnen in Damaskus in einem großen Haus.",
-      "chinese": "– 我们住在大马士革的一栋大房子里。"
+      "chinese": "– 我们住在大马士革的一栋大房子里。",
+      "liaisons": [
+        {
+          "phrase": "in einem",
+          "spoken": "i-neinem [ɪn‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "介词 in 词尾鼻音 n 与不定冠词 einem 首元音连读，喉塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 9.84,
       "endTime": 13.04,
       "german": "Meine Großmutter und mein Großvater wohnen auch bei uns.",
-      "chinese": "我的祖母和祖父也和我们住在一起。"
+      "chinese": "我的祖母和祖父也和我们住在一起。",
+      "liaisons": [
+        {
+          "phrase": "und mein",
+          "spoken": "un mein [ʊn maɪ̯n]",
+          "type": "elision",
+          "note": "连词 und 在辅音 m 前词尾 d 常弱读脱落，顺滑过渡到 mein。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,15 @@
       "startTime": 13.52,
       "endTime": 16.52,
       "german": "Wir haben auch einen kleinen Vogel, einen Papagei.",
-      "chinese": "我们还有一只小鸟，一只鹦鹉。"
+      "chinese": "我们还养了一只小鸟，是一只鹦鹉。",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "动词 haben 快读时词尾 -en 同化为双唇鼻音 m，甚至缩读为 ham。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +59,7 @@
       "startTime": 16.64,
       "endTime": 18.24,
       "german": "Er heißt Leli.",
-      "chinese": "他的名字叫莱利。"
+      "chinese": "它叫莱利。"
     },
     {
       "id": "c5",
@@ -51,7 +75,15 @@
       "startTime": 20.88,
       "endTime": 23.96,
       "german": "Es ist fast wie im Dorf. Bei uns kennt jeder jeden.",
-      "chinese": "这几乎就像在村庄里一样。这里每个人都认识每个人。"
+      "chinese": "那里几乎就像在村里一样，在我们那儿大家都彼此认识。",
+      "liaisons": [
+        {
+          "phrase": "Es ist",
+          "spoken": "e-sist [ɛs‿ˈɪst]",
+          "type": "linking",
+          "note": "代词 Es 词尾 s 与后续 ist 首元音连读，常弱读为连续音节 e-sis。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +91,15 @@
       "startTime": 24.72,
       "endTime": 26.72,
       "german": "Aber am Ende sind viele weggegangen.",
-      "chinese": "但最终很多人离开了。"
+      "chinese": "但到最后很多人都离开了。",
+      "liaisons": [
+        {
+          "phrase": "am Ende",
+          "spoken": "a-mEnde [am‿ˈɛndə]",
+          "type": "linking",
+          "note": "介词 am 词尾 m 与 Ende 首元音连读，弱化喉塞音使词组衔接更紧凑。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -75,7 +115,15 @@
       "startTime": 30.88,
       "endTime": 33.88,
       "german": "– Sind deine Großeltern noch in Syrien?",
-      "chinese": "– 你的祖父母还在叙利亚吗？"
+      "chinese": "– 你的祖父母还在叙利亚吗？",
+      "liaisons": [
+        {
+          "phrase": "noch in",
+          "spoken": "no-chin [nɔx‿ɪn]",
+          "type": "linking",
+          "note": "副词 noch 词尾清擦音 ch 与介词 in 首元音顺滑连读，不作明显停顿。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +131,7 @@
       "startTime": 35.44,
       "endTime": 36.76,
       "german": "– Leli auch.",
-      "chinese": "– 莱利也是。"
+      "chinese": "– 莱利也在。"
     },
     {
       "id": "c11",
@@ -91,7 +139,21 @@
       "startTime": 36.92,
       "endTime": 39.52,
       "german": "Meine Großmutter schreibt, dass er jeden Tag am Fenster sitzt",
-      "chinese": "我祖母写道，他每天都坐在窗前"
+      "chinese": "我祖母写信说，它每天都坐在窗边",
+      "liaisons": [
+        {
+          "phrase": "dass er",
+          "spoken": "das-ser [das‿eːɐ̯]",
+          "type": "linking",
+          "note": "连词 dass 词尾 s 与人称代词 er 连读，且代词 er 在句中常弱读。"
+        },
+        {
+          "phrase": "jeden Tag",
+          "spoken": "je-dn̩ Tag [ˈjeːdn̩ taːk]",
+          "type": "assimilation",
+          "note": "词尾 -en 中非重读元音脱落，鼻音 n 成音节并与 d 顺滑同化。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +161,15 @@
       "startTime": 39.56,
       "endTime": 41.0,
       "german": "und auf uns wartet.",
-      "chinese": "正在等待我们。"
+      "chinese": "等着我们。",
+      "liaisons": [
+        {
+          "phrase": "und auf",
+          "spoken": "un-dauf [ʊnt‿aʊ̯f]",
+          "type": "linking",
+          "note": "连词 und 词尾 d 与后续介词 auf 首元音直接连读，无需刻意断开。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +177,7 @@
       "startTime": 43.84,
       "endTime": 44.72,
       "german": "– Aya?!",
-      "chinese": "– 绫？！"
+      "chinese": "– 阿雅？！"
     },
     {
       "id": "c14",
@@ -115,7 +185,7 @@
       "startTime": 45.76,
       "endTime": 47.08,
       "german": "Aya?!",
-      "chinese": "绫？！"
+      "chinese": "阿雅？！"
     },
     {
       "id": "c15",
@@ -123,7 +193,15 @@
       "startTime": 49.0,
       "endTime": 51.76,
       "german": "– Ich finde, du sprichst schon sehr gut Deutsch, Selma!",
-      "chinese": "– 我认为你德语说得很好，塞尔玛！"
+      "chinese": "– 塞尔玛，我觉得你德语已经说得很好了！",
+      "liaisons": [
+        {
+          "phrase": "sprichst schon",
+          "spoken": "sprichs-schon [ʃpʁɪçs‿ʃoːn]",
+          "type": "assimilation",
+          "note": "动词词尾 t 在后续 sh 音前常弱化脱落，两个擦音顺滑连缀。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -139,7 +217,7 @@
       "startTime": 56.32,
       "endTime": 57.84,
       "german": "– Mama?",
-      "chinese": "- 妈妈？"
+      "chinese": "– 妈妈？"
     },
     {
       "id": "c18",
@@ -147,7 +225,15 @@
       "startTime": 63.28,
       "endTime": 67.32,
       "german": "Die Aufenthaltserlaubnis! Wir dürfen in Deutschland bleiben!",
-      "chinese": "居住证！我们可以留在德国！"
+      "chinese": "居留许可批下来了！我们可以留在德国了！",
+      "liaisons": [
+        {
+          "phrase": "bleiben",
+          "spoken": "blei-bm̩ [ˈblaɪ̯bm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读，鼻音 n 受前面双唇音 b 影响同化为双唇鼻音 m。"
+        }
+      ]
     }
   ]
 }

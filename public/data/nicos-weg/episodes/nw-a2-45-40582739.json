@@ -11,7 +11,21 @@
       "startTime": 9.8,
       "endTime": 13.12,
       "german": "– In meiner Jugend wärst du damit nicht durchgekommen.",
-      "chinese": "——当我年轻的时候，你不可能逃脱惩罚。"
+      "chinese": "– 要是在我年轻那会儿，你这样做可混不过去。",
+      "liaisons": [
+        {
+          "phrase": "wärst du",
+          "spoken": "wärs-tu / wärste [vɛːɐ̯st‿duː]",
+          "type": "contraction",
+          "note": "st 与 du 融合连读，日常口语常弱读成 wärste，注意听辨人称。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "词尾 t 在辅音前常弱读脱落，听感接近 nich，跟读时不必重爆破。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,7 @@
       "startTime": 13.24,
       "endTime": 15.56,
       "german": "– Was? Womit nicht?",
-      "chinese": "- 什么？不与什么？"
+      "chinese": "– 什么？指哪件事？"
     },
     {
       "id": "c3",
@@ -27,7 +41,7 @@
       "startTime": 15.72,
       "endTime": 18.0,
       "german": "– Na, mit dieser Handygeschichte.",
-      "chinese": "– 好吧，就这个手机故事。"
+      "chinese": "– 喏，就是手机那件事。"
     },
     {
       "id": "c4",
@@ -35,7 +49,15 @@
       "startTime": 18.16,
       "endTime": 21.32,
       "german": "– Ich bin froh, dass du mich angerufen hast.",
-      "chinese": "– 我很高兴你打电话给我。"
+      "chinese": "– 真高兴你给我打了电话。",
+      "liaisons": [
+        {
+          "phrase": "mich angerufen",
+          "spoken": "mi-changerufen [mɪç‿ˈanɡəʁuːfn̩]",
+          "type": "linking",
+          "note": "mich 尾音与 an 首元音平滑连读，喉塞音弱化，听感连成一词。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +65,21 @@
       "startTime": 22.0,
       "endTime": 25.52,
       "german": "Ja, und dass ich mein Handy jetzt zurückbekommen habe.",
-      "chinese": "是的，我现在已经拿回手机了。"
+      "chinese": "是啊，而且现在我也把手机拿回来了。",
+      "liaisons": [
+        {
+          "phrase": "und dass",
+          "spoken": "un-dass [ʊn‿das]",
+          "type": "elision",
+          "note": "und 在辅音前词尾 d 脱落，弱读成 un 并顺滑过渡到 dass。"
+        },
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "快语速中词尾 t 常省略不爆破，听感直接收尾为 jetz。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +87,7 @@
       "startTime": 25.8,
       "endTime": 27.72,
       "german": "– Aber vor 50 Jahren?",
-      "chinese": "– 但 50 年前？"
+      "chinese": "– 不过50年前呢？"
     },
     {
       "id": "c7",
@@ -59,7 +95,21 @@
       "startTime": 28.28,
       "endTime": 31.68,
       "german": "Damals waren wir noch jung und hatten keine Handys.",
-      "chinese": "那时我们还年轻，还没有手机。"
+      "chinese": "那时我们还年轻，都还没有手机呢。",
+      "liaisons": [
+        {
+          "phrase": "und hatten",
+          "spoken": "un-hatten [ʊn‿ˈhatn̩]",
+          "type": "elision",
+          "note": "und 在辅音前尾音 d 脱落，弱读作 un 后直接滑向 hatten。"
+        },
+        {
+          "phrase": "waren",
+          "spoken": "wa-rn̩ [ˈvaːʁən]",
+          "type": "assimilation",
+          "note": "词尾 -en 的非重读 e 脱落，与 r 顺滑连缀成轻短鼻音。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +117,21 @@
       "startTime": 31.92,
       "endTime": 38.6,
       "german": "– Ja. Früher war das nicht so einfach. Aber es gab auch schon Telefone.",
-      "chinese": "- 是的。以前没那么容易。但已经有电话了。"
+      "chinese": "– 是啊。以前没那么方便。不过那时候也已经有电话了。",
+      "liaisons": [
+        {
+          "phrase": "nicht so",
+          "spoken": "nich-so [nɪç‿zoː]",
+          "type": "elision",
+          "note": "nicht 尾音 t 在 s 前脱落，直接与 so 连缀成 nich-so。"
+        },
+        {
+          "phrase": "gab auch",
+          "spoken": "ga-bauch [ɡaːp‿aʊ̯x]",
+          "type": "linking",
+          "note": "gab 尾音清化为 p 并与 auch 首元音连读，弱化元音前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +139,21 @@
       "startTime": 39.0,
       "endTime": 44.64,
       "german": "Unsere Nachbarn hatten eins. Das konnten wir auch manchmal benutzen.",
-      "chinese": "我们的邻居有一个。有时我们也可以使用它。"
+      "chinese": "我们邻居家就有一部。我们有时也能去借用一下。",
+      "liaisons": [
+        {
+          "phrase": "konnten",
+          "spoken": "konn-tn̩ [ˈkɔntn̩]",
+          "type": "assimilation",
+          "note": "t 后元音 e 脱落，同化为成音节鼻音 tn̩，跟读时气流由鼻腔收尾。"
+        },
+        {
+          "phrase": "wir auch",
+          "spoken": "wie-rauch [viːɐ̯‿aʊ̯x]",
+          "type": "linking",
+          "note": "wir 弱化尾音 r 轻带并与 auch 首元音连读，避免中间停顿。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +161,21 @@
       "startTime": 46.2,
       "endTime": 52.92,
       "german": "Aber mein Vater durfte von dem Apparat nicht zu Hause in Frankreich anrufen.",
-      "chinese": "但我父亲不被允许用电话给法国的家里打电话。"
+      "chinese": "但我父亲当时不准用那部电话给法国的家里打电话。",
+      "liaisons": [
+        {
+          "phrase": "dem Apparat",
+          "spoken": "de-mApparat [deːm‿apaˈʁaːt]",
+          "type": "linking",
+          "note": "dem 尾音 m 直接连读 Apparat 首元音，喉塞音明显弱化。"
+        },
+        {
+          "phrase": "nicht zu",
+          "spoken": "nich-zu [nɪç‿tsuː]",
+          "type": "elision",
+          "note": "nicht 尾音 t 在辅音前常弱读脱落，口语听感接近 nich zu。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +183,7 @@
       "startTime": 52.96,
       "endTime": 54.8,
       "german": "Das war viel zu teuer.",
-      "chinese": "那太贵了。"
+      "chinese": "那样话费太贵了。"
     },
     {
       "id": "c12",
@@ -99,7 +191,21 @@
       "startTime": 55.04,
       "endTime": 58.8,
       "german": "Er musste immer Briefe an seine Familie und Freunde schreiben.",
-      "chinese": "他总是要给家人和朋友写信。"
+      "chinese": "他只好总是给家人和朋友写信。",
+      "liaisons": [
+        {
+          "phrase": "Briefe an",
+          "spoken": "Brie-fe-an [ˈbʁiːfə‿an]",
+          "type": "linking",
+          "note": "Briefe 尾音与 an 之间喉塞音弱化，元音顺滑过渡不硬切。"
+        },
+        {
+          "phrase": "und Freunde",
+          "spoken": "un-Freunde [ʊn‿ˈfʁɔʏ̯ndə]",
+          "type": "elision",
+          "note": "und 在辅音前尾音 d 脱落，弱读为 un 后连向 Freunde。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +213,15 @@
       "startTime": 58.92,
       "endTime": 62.92,
       "german": "– Das stimmt. Telefonieren war früher viel teurer als heute.",
-      "chinese": "- 没错。过去打电话的费用比现在贵得多。"
+      "chinese": "– 没错。以前打电话比现在贵多了。",
+      "liaisons": [
+        {
+          "phrase": "teurer als",
+          "spoken": "teu-re-rals [ˈtɔʏ̯ʁɐ‿als]",
+          "type": "linking",
+          "note": "teurer 弱化尾音与 als 首元音自然连读，舌位顺滑衔接。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +229,21 @@
       "startTime": 63.48,
       "endTime": 65.68,
       "german": "– Vieles war anders, als wir jung waren.",
-      "chinese": "– 当我们年轻的时候，很多事情都不同了。"
+      "chinese": "– 我们年轻那会儿，很多事跟现在都不一样。",
+      "liaisons": [
+        {
+          "phrase": "war anders",
+          "spoken": "wa-randers [vaːɐ̯‿ˈandɐs]",
+          "type": "linking",
+          "note": "war 尾音轻带 r 音后直接连向 anders，弱化喉塞音。"
+        },
+        {
+          "phrase": "waren",
+          "spoken": "wa-rn̩ [ˈvaːʁən]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化同化，口语中常轻读成短促鼻音收尾。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +251,21 @@
       "startTime": 65.72,
       "endTime": 70.92,
       "german": "– Ja, wir hatten auch kein Internet. Es gab noch nicht so viele Autos.",
-      "chinese": "– 是的，我们也没有互联网。那时还没有那么多车。"
+      "chinese": "– 是啊，我们那时也没有互联网，汽车也没有这么多。",
+      "liaisons": [
+        {
+          "phrase": "hatten auch",
+          "spoken": "hat-tn̩-auch [ˈhatn̩‿aʊ̯x]",
+          "type": "linking",
+          "note": "hatten 鼻音尾音直接滑向 auch 首元音，省去元音前喉塞顿挫。"
+        },
+        {
+          "phrase": "nicht so",
+          "spoken": "nich-so [nɪç‿zoː]",
+          "type": "elision",
+          "note": "nicht 尾音 t 在 s 前脱落，听感直接连成 nich-so。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +273,15 @@
       "startTime": 70.96,
       "endTime": 73.76,
       "german": "Und die Leute hatten noch mehr Zeit.",
-      "chinese": "人们有更多的时间。"
+      "chinese": "而且那时候人们的时间也更充裕。",
+      "liaisons": [
+        {
+          "phrase": "Und die",
+          "spoken": "Un-die [ʊn‿diː]",
+          "type": "elision",
+          "note": "und 尾音 d 在 d 前脱落同化，连读成短促的 un-die。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +289,21 @@
       "startTime": 74.8,
       "endTime": 79.28,
       "german": "Manchmal finde ich es fast schade, dass heute alles so schnell ist.",
-      "chinese": "有时我几乎觉得现在一切都这么快真是太可惜了。"
+      "chinese": "有时候我甚至觉得，现在一切节奏都这么快，真有点可惜。",
+      "liaisons": [
+        {
+          "phrase": "finde ich",
+          "spoken": "fin-dich [ˈfɪnd‿ɪç]",
+          "type": "elision",
+          "note": "finde 词尾 -e 常弱读脱落，并与 ich 连读成 find-ich。"
+        },
+        {
+          "phrase": "ist",
+          "spoken": "is [ɪs]",
+          "type": "elision",
+          "note": "句末 ist 在自然口语中尾音 t 常弱读脱落，读感接近 is。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +311,21 @@
       "startTime": 79.56,
       "endTime": 85.16,
       "german": "Du bist immer erreichbar und kommst immer ganz schnell überallhin.",
-      "chinese": "您总是有空，并且总是可以很快到达任何地方。"
+      "chinese": "你随时都能联系得上，不管去哪儿也都飞快。",
+      "liaisons": [
+        {
+          "phrase": "bist immer",
+          "spoken": "bis-timmer [bɪst‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "bist 尾音 t 与 immer 首元音跨词连读，跟读时不要断开。"
+        },
+        {
+          "phrase": "kommst immer",
+          "spoken": "komms-timmer [kɔmst‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "kommst 尾音 t 与 immer 首元音直接连读，语流更紧凑。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +333,21 @@
       "startTime": 85.84,
       "endTime": 89.48,
       "german": "– Als ich ein Kind war, sind wir noch mit dem Zug in den Urlaub gefahren.",
-      "chinese": "– 当我还是个孩子的时候，我们乘火车去度假。"
+      "chinese": "– 我小时候，我们还是坐火车去度假的。",
+      "liaisons": [
+        {
+          "phrase": "Als ich",
+          "spoken": "Al-sich [als‿ɪç]",
+          "type": "linking",
+          "note": "Als 尾音 s 直接与 ich 连读，弱化喉塞音，听感如一词。"
+        },
+        {
+          "phrase": "in den",
+          "spoken": "in-dn̩ [ɪn‿deːn]",
+          "type": "assimilation",
+          "note": "两个相邻鼻音顺滑同化衔接，den 冠词常弱读轻带。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +355,15 @@
       "startTime": 89.68,
       "endTime": 93.8,
       "german": "Damals sind wir noch nicht geflogen. Das waren Zeiten.",
-      "chinese": "那时我们没有坐飞机。那些是时代。"
+      "chinese": "那时候我们还不坐飞机呢。那真是段难忘的好时光。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "nicht 在辅音前尾音 t 常弱读脱落，听感接近 nich。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +371,15 @@
       "startTime": 94.2,
       "endTime": 97.12,
       "german": "Man konnte sich manchmal jahrelang nicht sehen.",
-      "chinese": "有时你们多年都见不到对方。"
+      "chinese": "那时候人们有时一连好几年都见不上一面。",
+      "liaisons": [
+        {
+          "phrase": "nicht sehen",
+          "spoken": "nich-sehen [nɪç‿ˈzeːən]",
+          "type": "elision",
+          "note": "nicht 尾音 t 在 s 前脱落，与 sehen 顺滑衔接成 nich-sehen。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +387,15 @@
       "startTime": 97.76,
       "endTime": 102.08,
       "german": "Aber dann … war ein Wiedersehen etwas ganz Besonderes.",
-      "chinese": "但后来……重聚是一件非常特别的事情。"
+      "chinese": "但到了重逢的时候……那就会是一件特别珍贵的事。",
+      "liaisons": [
+        {
+          "phrase": "war ein",
+          "spoken": "wa-rein [vaːɐ̯‿aɪ̯n]",
+          "type": "linking",
+          "note": "war 轻带 r 音后直接连向 ein，避免生硬的喉塞停顿。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +403,15 @@
       "startTime": 102.12,
       "endTime": 107.56,
       "german": "– Ja. Manchmal wünsche ich mir die alten Zeiten zurück.",
-      "chinese": "- 是的。有时我真希望回到过去的日子。"
+      "chinese": "– 是啊。有时我真希望能回到过去的时光。",
+      "liaisons": [
+        {
+          "phrase": "wünsche ich",
+          "spoken": "wün-schich [ˈvʏnʃ‿ɪç]",
+          "type": "elision",
+          "note": "wünsche 词尾 -e 在快语速中弱读脱落，与 ich 连成 wünsch-ich。"
+        }
+      ]
     },
     {
       "id": "c24",

@@ -11,7 +11,15 @@
       "startTime": 6.76,
       "endTime": 8.88,
       "german": "– Sie ist also nicht nach Spanien geflogen.",
-      "chinese": "– 所以她没有飞往西班牙。"
+      "chinese": "– 这么说她并没有飞去西班牙。",
+      "liaisons": [
+        {
+          "phrase": "Sie ist",
+          "spoken": "Sie-ist [ziː‿ɪst]",
+          "type": "linking",
+          "note": "Sie 与 ist 之间喉塞音弱化，元音顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,21 @@
       "startTime": 10.48,
       "endTime": 12.76,
       "german": "– Wohnt jemand aus deiner Familie in Zürich?",
-      "chinese": "– 您家里有人住在苏黎世吗？"
+      "chinese": "– 你家里有人住在苏黎世吗？",
+      "liaisons": [
+        {
+          "phrase": "jemand aus",
+          "spoken": "je-man-daus [ˈjeːmant‿aʊ̯s]",
+          "type": "linking",
+          "note": "jemand 词尾辅音与 aus 首元音连读，不作停顿。"
+        },
+        {
+          "phrase": "Familie in",
+          "spoken": "Fa-mi-lie-in [faˈmiːli̯ə‿ɪn]",
+          "type": "linking",
+          "note": "Familie 词尾元音与介词 in 弱化喉塞音顺滑衔接。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,7 @@
       "startTime": 12.84,
       "endTime": 14.04,
       "german": "– Nein.",
-      "chinese": "- 不。"
+      "chinese": "– 没有。"
     },
     {
       "id": "c4",
@@ -35,7 +57,15 @@
       "startTime": 14.52,
       "endTime": 16.92,
       "german": "Meine Familie wohnt in Sevilla.",
-      "chinese": "我的家人住在塞维利亚。"
+      "chinese": "我家人都住在塞维利亚。",
+      "liaisons": [
+        {
+          "phrase": "wohnt in",
+          "spoken": "wohn-tin [voːnt‿ɪn]",
+          "type": "linking",
+          "note": "wohnt 尾音 -t 与介词 in 首元音连读，消除词界顿挫。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +73,7 @@
       "startTime": 18.2,
       "endTime": 19.52,
       "german": "Nur mein Bruder …",
-      "chinese": "只是我的兄弟..."
+      "chinese": "只有我哥哥……"
     },
     {
       "id": "c6",
@@ -59,7 +89,7 @@
       "startTime": 21.8,
       "endTime": 23.24,
       "german": "– In Deutschland.",
-      "chinese": "- 在德国。"
+      "chinese": "– 在德国。"
     },
     {
       "id": "c8",
@@ -67,7 +97,7 @@
       "startTime": 23.4,
       "endTime": 24.8,
       "german": "In …",
-      "chinese": "在…"
+      "chinese": "在……"
     },
     {
       "id": "c9",
@@ -83,7 +113,21 @@
       "startTime": 27.0,
       "endTime": 29.84,
       "german": "– Ah, witzig! Mein Bruder wohnt auch in München.",
-      "chinese": "– 啊，有趣！我哥哥也住在慕尼黑。"
+      "chinese": "– 啊，真巧！我哥哥也住在慕尼黑。",
+      "liaisons": [
+        {
+          "phrase": "wohnt auch",
+          "spoken": "wohn-tauch [voːnt‿aʊ̯x]",
+          "type": "linking",
+          "note": "wohnt 词尾 -t 与 auch 首元音连读，weakening 喉塞音。"
+        },
+        {
+          "phrase": "auch in",
+          "spoken": "au-chin [aʊ̯x‿ɪn]",
+          "type": "linking",
+          "note": "auch 尾擦音 [x] 直接过渡到介词 in 首元音。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +135,21 @@
       "startTime": 30.44,
       "endTime": 32.28,
       "german": "– Sie haben einen Bruder in Deutschland?",
-      "chinese": "– 你在德国有兄弟吗？"
+      "chinese": "– 您有个哥哥在德国？",
+      "liaisons": [
+        {
+          "phrase": "Sie haben",
+          "spoken": "Sie ha-bm̩ [ziː ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "haben 在口语中常同化为双唇鼻音收尾 ha-bm̩，轻快带过。"
+        },
+        {
+          "phrase": "Bruder in",
+          "spoken": "Bru-de-rin [ˈbʁuːdɐ‿ɪn]",
+          "type": "linking",
+          "note": "Bruder 词尾央化音 [ɐ] 与介词 in 首元音连读。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +157,15 @@
       "startTime": 32.36,
       "endTime": 33.68,
       "german": "Sollen wir ihn anrufen?",
-      "chinese": "我们应该打电话给他吗？"
+      "chinese": "要我们给他打个电话吗？",
+      "liaisons": [
+        {
+          "phrase": "ihn anrufen",
+          "spoken": "ih-nan-ru-fn̩ [iːn‿ˈanʁuːfn̩]",
+          "type": "linking",
+          "note": "ihn 尾鼻音 -n 与 anrufen 首元音连读，减弱喉塞音。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +173,7 @@
       "startTime": 33.72,
       "endTime": 34.52,
       "german": "– Nein.",
-      "chinese": "- 不。"
+      "chinese": "– 不用。"
     },
     {
       "id": "c14",
@@ -115,7 +181,15 @@
       "startTime": 35.0,
       "endTime": 36.28,
       "german": "– Aber er kann dir sicher helfen!",
-      "chinese": "– 但他绝对可以帮助你！"
+      "chinese": "– 可是他肯定能帮上你的忙啊！",
+      "liaisons": [
+        {
+          "phrase": "Aber er",
+          "spoken": "a-be-rer [ˈaːbɐ‿eːɐ̯]",
+          "type": "linking",
+          "note": "aber 词尾 [ɐ] 与代词 er 顺滑连读，不另起喉塞音。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +197,7 @@
       "startTime": 36.32,
       "endTime": 38.24,
       "german": "– Ich brauche keine Hilfe von meinem Bruder!",
-      "chinese": "– 我不需要我哥哥的帮助！"
+      "chinese": "– 我不需要我哥哥帮忙！"
     },
     {
       "id": "c16",
@@ -131,7 +205,7 @@
       "startTime": 38.28,
       "endTime": 39.16,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好吧。"
     },
     {
       "id": "c17",
@@ -139,7 +213,15 @@
       "startTime": 39.76,
       "endTime": 41.36,
       "german": "– Also, hier ist nichts.",
-      "chinese": "– 嗯，这里什么都没有。"
+      "chinese": "– 嗯，这儿什么也没有。",
+      "liaisons": [
+        {
+          "phrase": "hier ist",
+          "spoken": "hie-rist [hiːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "hier 词尾央化元音 [ɐ] 与 ist 首元音自然连读。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +229,7 @@
       "startTime": 42.72,
       "endTime": 44.68,
       "german": "– Sollen wir weitersuchen?",
-      "chinese": "– 我们应该继续寻找吗？"
+      "chinese": "– 我们还要继续找吗？"
     },
     {
       "id": "c19",
@@ -155,7 +237,15 @@
       "startTime": 45.12,
       "endTime": 48.12,
       "german": "– Nein, ich glaube, wir finden nichts.",
-      "chinese": "– 不，我认为我们不会找到任何东西。"
+      "chinese": "– 不用了，我觉得也找不到什么了。",
+      "liaisons": [
+        {
+          "phrase": "finden nichts",
+          "spoken": "fin-dn̩-nichts [ˈfɪndn̩ nɪçts]",
+          "type": "assimilation",
+          "note": "finden 词尾吞音成鼻音 n̩ 后，与 nichts 词首鼻音连缀顺滑。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +253,21 @@
       "startTime": 48.44,
       "endTime": 51.28,
       "german": "Sind Sie sicher, dass Sie keine Verwandten in Zürich haben?",
-      "chinese": "你确定你在苏黎世没有亲戚吗？"
+      "chinese": "您确定您在苏黎世没有亲戚吗？",
+      "liaisons": [
+        {
+          "phrase": "Sind Sie",
+          "spoken": "sin Sie [zɪn ziː]",
+          "type": "elision",
+          "note": "sind 在快语速中常省去词尾 -d，轻读为 sin 并紧接 Sie。"
+        },
+        {
+          "phrase": "Verwandten in",
+          "spoken": "Ver-wand-tn̩-in [fɛɐ̯ˈvantn̩‿ɪn]",
+          "type": "linking",
+          "note": "Verwandten 尾鼻音成音节后，直接与介词 in 连读。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +275,7 @@
       "startTime": 51.92,
       "endTime": 53.24,
       "german": "– Ganz sicher.",
-      "chinese": "- 当然。"
+      "chinese": "– 非常确定。"
     },
     {
       "id": "c22",
@@ -179,7 +283,7 @@
       "startTime": 54.16,
       "endTime": 55.96,
       "german": "– Dann müssen wir warten.",
-      "chinese": "——那我们就得等了。"
+      "chinese": "– 那我们就只能等了。"
     },
     {
       "id": "c23",
@@ -187,7 +291,7 @@
       "startTime": 59.88,
       "endTime": 61.68,
       "german": "– Sie kommt wieder!",
-      "chinese": "– 她回来了！"
+      "chinese": "– 她会回来的！"
     }
   ]
 }

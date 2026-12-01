@@ -11,7 +11,7 @@
       "startTime": 8.96,
       "endTime": 10.2,
       "german": "– Mein Vater.",
-      "chinese": "- 我的父亲。"
+      "chinese": "– 是我爸。"
     },
     {
       "id": "c2",
@@ -19,7 +19,21 @@
       "startTime": 10.24,
       "endTime": 13.4,
       "german": "Er hat irgendwie herausgefunden, dass ich nicht beim Sprachkurs bin.",
-      "chinese": "他不知何故发现我没有参加语言课程。"
+      "chinese": "他不知怎么发现我根本没去上语言课。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "口语中 nicht 词尾 -t 常弱读脱落，读成短促的 nich。"
+        },
+        {
+          "phrase": "beim",
+          "spoken": "beim [baɪ̯m]",
+          "type": "contraction",
+          "note": "bei 与定冠词 dem 固定缩合为 beim，一次发成单音节。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +41,15 @@
       "startTime": 13.56,
       "endTime": 15.04,
       "german": "Er ist total sauer!",
-      "chinese": "他彻底生气了！"
+      "chinese": "他气坏了！",
+      "liaisons": [
+        {
+          "phrase": "Er ist",
+          "spoken": "e-rist [eːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "Er 弱化后的央元音与 ist 首元音直接相连，快语速合为一气。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +57,7 @@
       "startTime": 15.52,
       "endTime": 16.96,
       "german": "– Was? Aber ... wie?",
-      "chinese": "- 什么？但如何呢？"
+      "chinese": "– 什么？可……怎么会？"
     },
     {
       "id": "c5",
@@ -43,7 +65,7 @@
       "startTime": 17.0,
       "endTime": 18.56,
       "german": "– Keine Ahnung, Nico. Ich muss gehen.",
-      "chinese": "– 我不知道，尼科。我得走了。"
+      "chinese": "– 我也不知道，尼科。我得走了。"
     },
     {
       "id": "c6",
@@ -51,7 +73,15 @@
       "startTime": 18.64,
       "endTime": 20.76,
       "german": "– Ich denke nicht, dass er irgendetwas ahnt.",
-      "chinese": "– 我认为他没有怀疑任何事情。"
+      "chinese": "– 我觉得他应该没察觉到什么吧。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "nicht 在句子中重音较弱时，词尾 -t 经常吞掉读成 nich。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +89,7 @@
       "startTime": 20.8,
       "endTime": 23.68,
       "german": "– Ich glaube schon. Es tut mir leid!",
-      "chinese": "- 我想是的。对不起！"
+      "chinese": "– 我看他肯定知道了。对不起！"
     },
     {
       "id": "c8",
@@ -67,7 +97,7 @@
       "startTime": 26.24,
       "endTime": 27.76,
       "german": "– Hey, Nico.",
-      "chinese": "– 嘿，尼科。"
+      "chinese": "– 嗨，尼科。"
     },
     {
       "id": "c9",
@@ -75,7 +105,7 @@
       "startTime": 28.24,
       "endTime": 30.6,
       "german": "Wo will Selma denn hin?",
-      "chinese": "塞尔玛想去哪里？"
+      "chinese": "塞尔玛这是要去哪儿？"
     },
     {
       "id": "c10",
@@ -83,7 +113,15 @@
       "startTime": 31.56,
       "endTime": 34.92,
       "german": "Ich soll dich von ... Herrn Al-Pascha grüßen, ihrem Vater.",
-      "chinese": "我是你父亲阿尔帕夏先生向你致意的。"
+      "chinese": "我得代……阿尔帕夏先生，也就是她爸爸，向你问声好。",
+      "liaisons": [
+        {
+          "phrase": "grüßen",
+          "spoken": "grü-ßn̩ [ˈɡʁyːsn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在 s 音后同化为成音节鼻音 n̩，省去元音 e。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +129,27 @@
       "startTime": 34.96,
       "endTime": 36.56,
       "german": "Ich hab grad mit ihm telefoniert.",
-      "chinese": "我刚刚和他通了电话。"
+      "chinese": "我刚跟他通完电话。",
+      "liaisons": [
+        {
+          "phrase": "hab",
+          "spoken": "hab [haːp]",
+          "type": "elision",
+          "note": "habe 吞掉词尾 -e 缩成 hab，是德语口语最常见省略。"
+        },
+        {
+          "phrase": "grad",
+          "spoken": "grad [ɡʁaːt]",
+          "type": "elision",
+          "note": "gerade 吞掉中间非重读音节 e，弱读为单音节 grad。"
+        },
+        {
+          "phrase": "mit ihm",
+          "spoken": "mi-tihm [mɪt‿iːm]",
+          "type": "linking",
+          "note": "mit 尾音 t 与 ihm 首元音连读，跳过喉塞音流畅过渡。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +157,7 @@
       "startTime": 37.44,
       "endTime": 38.36,
       "german": "– Du hast was?",
-      "chinese": "– 你有什么？"
+      "chinese": "– 你干了什么？"
     },
     {
       "id": "c13",
@@ -107,7 +165,15 @@
       "startTime": 38.4,
       "endTime": 40.88,
       "german": "– Ich hab mit Selmas Vater telefoniert.",
-      "chinese": "– 我通过电话与塞尔玛的父亲交谈。"
+      "chinese": "– 我跟塞尔玛她爸通电话了。",
+      "liaisons": [
+        {
+          "phrase": "hab",
+          "spoken": "hab [haːp]",
+          "type": "elision",
+          "note": "habe 在第一人称单数中口语常省去词尾 -e，短促读作 hab。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +181,15 @@
       "startTime": 40.92,
       "endTime": 42.88,
       "german": "– Und ihm gesagt, dass wir hier sind.",
-      "chinese": "– 并告诉他我们在这里。"
+      "chinese": "– 还跟他说我们就在这儿。",
+      "liaisons": [
+        {
+          "phrase": "Und ihm",
+          "spoken": "un-tihm [ʊnt‿iːm]",
+          "type": "linking",
+          "note": "Und 尾音在代词 ihm 前清化连读，听感近似 un-tihm。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +197,7 @@
       "startTime": 42.92,
       "endTime": 43.92,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 对啊。"
     },
     {
       "id": "c16",
@@ -131,7 +205,15 @@
       "startTime": 44.52,
       "endTime": 46.8,
       "german": "– Du weißt nicht, was du gemacht hast! Du bist so ein Idiot!",
-      "chinese": "– 你不知道你做了什么！你真是个白痴！"
+      "chinese": "– 你根本不知道你干了什么！你真是个蠢货！",
+      "liaisons": [
+        {
+          "phrase": "weißt nicht",
+          "spoken": "weiß nich [vaɪ̯s nɪç]",
+          "type": "elision",
+          "note": "weißt 与 nicht 的词尾 t 在快语速激昂语气中双双弱化，连成 weiß nich。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +221,15 @@
       "startTime": 46.84,
       "endTime": 48.12,
       "german": "– Spinnst du?",
-      "chinese": "- 你疯了？"
+      "chinese": "– 你发什么神经？",
+      "liaisons": [
+        {
+          "phrase": "Spinnst du",
+          "spoken": "spinn-stu [ʃpɪnstu]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与倒装的 du 连读缩并，听感如 spinn-stu。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +237,15 @@
       "startTime": 48.24,
       "endTime": 49.52,
       "german": "– Es war alles in Ordnung.",
-      "chinese": "– 一切都很好。"
+      "chinese": "– 本来一切都好好的。",
+      "liaisons": [
+        {
+          "phrase": "in Ordnung",
+          "spoken": "i-nOrdnung [ɪn‿ˈɔʁtnʊŋ]",
+          "type": "linking",
+          "note": "in 尾音 n 与 Ordnung 首元音跨词连读，不用刻意断开。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +253,21 @@
       "startTime": 49.6,
       "endTime": 52.72,
       "german": "Dann kommst du, Selma kriegt Riesenärger und du bist schuld!",
-      "chinese": "那你来吧，塞尔玛遇到了很多麻烦，都是你的错！"
+      "chinese": "你一来，塞尔玛就惹了大麻烦，全都是你害的！",
+      "liaisons": [
+        {
+          "phrase": "kommst du",
+          "spoken": "komm-stu [kɔmstu]",
+          "type": "linking",
+          "note": "动词尾音 -st 与人称 du 紧密连缀，带点气音滑向 du。"
+        },
+        {
+          "phrase": "und du",
+          "spoken": "un-du [ʊn duː]",
+          "type": "elision",
+          "note": "und 词尾 d 在后词首相同辅音 d 前吞音合并，只发一次 d。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +275,27 @@
       "startTime": 52.8,
       "endTime": 55.16,
       "german": "– Ich find nicht, dass ich an irgendwas Schuld hab.",
-      "chinese": "– 我不认为我应该为任何事情负责。"
+      "chinese": "– 我可不觉得这事儿能怪我。",
+      "liaisons": [
+        {
+          "phrase": "find",
+          "spoken": "find [fɪnt]",
+          "type": "elision",
+          "note": "finde 口语省去词尾 -e 读作 find，紧接后面的辅音。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "nicht 口语常弱读吞掉词尾 -t，直接收在 ç 音上。"
+        },
+        {
+          "phrase": "hab",
+          "spoken": "hab [haːp]",
+          "type": "elision",
+          "note": "句尾 habe 同样遵循口语习惯，省略词尾 -e 读作 hab。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +303,15 @@
       "startTime": 55.2,
       "endTime": 56.84,
       "german": "Was ist denn eigentlich dein Problem?",
-      "chinese": "你的问题到底是什么？"
+      "chinese": "你到底有什么毛病？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "Was 尾音 s 与 ist 首元音连读，整句疑问语气干脆连贯。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +319,15 @@
       "startTime": 56.88,
       "endTime": 59.68,
       "german": "– Selmas Eltern denken, dass sie beim Deutschunterricht ist.",
-      "chinese": "– 塞尔玛的父母认为她正在上德语课。"
+      "chinese": "– 塞尔玛的父母以为她正在上德语课。",
+      "liaisons": [
+        {
+          "phrase": "beim",
+          "spoken": "beim [baɪ̯m]",
+          "type": "contraction",
+          "note": "bei 与 dem 固定缩合为 beim，听感就是一个重读短词。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +335,21 @@
       "startTime": 59.72,
       "endTime": 61.48,
       "german": "Sie darf sich nicht mit mir treffen.",
-      "chinese": "她不被允许与我见面。"
+      "chinese": "她不准跟我见面。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "nicht 在辅音 m 前吞掉尾音 -t，读成轻短的 nich。"
+        },
+        {
+          "phrase": "mit mir",
+          "spoken": "mit-mir [mɪt mɪɐ̯]",
+          "type": "assimilation",
+          "note": "mit 尾音 t 在双唇音 m 前弱化缓冲，顺滑带出 mir。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +357,15 @@
       "startTime": 61.52,
       "endTime": 63.48,
       "german": "– Seid ihr beiden … zusammen?",
-      "chinese": "– 你们两个……在一起吗？"
+      "chinese": "– 你们俩……是一对儿？",
+      "liaisons": [
+        {
+          "phrase": "Seid ihr",
+          "spoken": "sei-tihr [zaɪ̯t‿iːɐ̯]",
+          "type": "linking",
+          "note": "seid 尾音清化为 t 并与 ihr 首元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +373,7 @@
       "startTime": 63.52,
       "endTime": 64.76,
       "german": "– Nein, wir sind nur Freunde,",
-      "chinese": "– 不，我们只是朋友，"
+      "chinese": "– 不是，我们只是朋友，"
     },
     {
       "id": "c26",
@@ -211,7 +381,21 @@
       "startTime": 64.8,
       "endTime": 66.56,
       "german": "aber das ist jetzt vielleicht alles vorbei.",
-      "chinese": "但也许现在一切都结束了。"
+      "chinese": "但现在这一切可能全完了。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 首元音跨词连读，听感接近 da-sist。"
+        },
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "口语中 jetzt 常省略词尾 -t，收尾为清脆的 jetz。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +403,21 @@
       "startTime": 66.6,
       "endTime": 71.72,
       "german": "– Nico, das ist mir echt ... Es tut mir leid. Ich wusste das nicht.",
-      "chinese": "– 尼科，我是真的……对不起。我不知道。"
+      "chinese": "– 尼科，我真的……我很抱歉，我不知道是这样。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 与 ist 在快速道歉中连成 da-sist，ist 极轻读。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 常弱读省去词尾 -t，听起来像 nich。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +425,7 @@
       "startTime": 73.72,
       "endTime": 76.48,
       "german": "– Halt dich einfach aus meinem Leben raus!",
-      "chinese": "– 远离我的生活！"
+      "chinese": "– 少来掺和我的生活！"
     }
   ]
 }

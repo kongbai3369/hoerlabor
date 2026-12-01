@@ -11,7 +11,7 @@
       "startTime": 12.68,
       "endTime": 14.16,
       "german": "– Hi, Mädels.",
-      "chinese": "– 嗨，女孩们。"
+      "chinese": "– 嗨，姑娘们。"
     },
     {
       "id": "c2",
@@ -19,7 +19,7 @@
       "startTime": 14.28,
       "endTime": 16.2,
       "german": "– Du bist Wolfgang, oder?",
-      "chinese": "– 你是沃尔夫冈，对吧？"
+      "chinese": "– 你就是沃尔夫冈，对吧？"
     },
     {
       "id": "c3",
@@ -27,7 +27,7 @@
       "startTime": 16.24,
       "endTime": 17.92,
       "german": "– Ja, aber alle sagen nur Wolf.",
-      "chinese": "– 是的，但每个人都说狼。"
+      "chinese": "– 对，不过大家都直接叫我沃尔夫。"
     },
     {
       "id": "c4",
@@ -35,7 +35,7 @@
       "startTime": 17.96,
       "endTime": 19.36,
       "german": "– Hi, Wolf.",
-      "chinese": "– 嗨，狼。"
+      "chinese": "– 嗨，沃尔夫。"
     },
     {
       "id": "c5",
@@ -43,7 +43,15 @@
       "startTime": 20.48,
       "endTime": 22.76,
       "german": "– Nice. Das ist das Wohnzimmer, hm?",
-      "chinese": "-好的。这是客厅吧？"
+      "chinese": "– 不错啊，这就是客厅吧？",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sis [das‿ɪs]",
+          "type": "linking",
+          "note": "das 词尾 s 与 ist 跨词连读，且 ist 末尾 t 常弱化，读如 da-sis。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +59,7 @@
       "startTime": 23.0,
       "endTime": 24.68,
       "german": "– Ja, genau.",
-      "chinese": "- 是的，完全正确。"
+      "chinese": "– 对，没错。"
     },
     {
       "id": "c7",
@@ -59,7 +67,21 @@
       "startTime": 25.68,
       "endTime": 27.84,
       "german": "– Der Tisch, der ist nicht schön.",
-      "chinese": "– 桌子不好看。"
+      "chinese": "– 这张桌子真不好看。",
+      "liaisons": [
+        {
+          "phrase": "der ist",
+          "spoken": "de-rist [deːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "der 词尾弱化后与 ist 跨词连读，喉塞音弱化，读感如 de-rist。"
+        },
+        {
+          "phrase": "nicht schön",
+          "spoken": "nich schön [nɪç ʃøːn]",
+          "type": "elision",
+          "note": "nicht 词尾的 t 在辅音 sch 前常脱落吞音，直接滑向 schön。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +89,21 @@
       "startTime": 27.88,
       "endTime": 30.72,
       "german": "Die Stühle sind alt und der Schrank ist viel zu groß.",
-      "chinese": "椅子很旧，衣柜太大。"
+      "chinese": "椅子太旧了，柜子也太大了。",
+      "liaisons": [
+        {
+          "phrase": "sind alt",
+          "spoken": "sin-talt [zɪnt‿alt]",
+          "type": "linking",
+          "note": "sind 词尾清化的 t 与 alt 的元音开头直接连读，形成 sin-talt。"
+        },
+        {
+          "phrase": "ist viel",
+          "spoken": "is viel [ɪs fiːl]",
+          "type": "elision",
+          "note": "ist 词尾 t 在辅音 f 前常弱化脱落，口语中轻快读作 is viel。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +111,15 @@
       "startTime": 34.04,
       "endTime": 37.8,
       "german": "Das Sofa, das stellen wir da an die Wand.",
-      "chinese": "我们把沙发靠墙放。"
+      "chinese": "这张沙发嘛，咱们把它靠那面墙放。",
+      "liaisons": [
+        {
+          "phrase": "da an",
+          "spoken": "da-an [daː‿an]",
+          "type": "linking",
+          "note": "da 与 an 两个元音相邻，快速口语中喉塞音弱化，自然连读过渡。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +127,15 @@
       "startTime": 38.08,
       "endTime": 40.92,
       "german": "Und in die Ecke kommt mein Schlagzeug, die Drums.",
-      "chinese": "角落里放着我的鼓，鼓。"
+      "chinese": "那个角落就拿来放我的架子鼓。",
+      "liaisons": [
+        {
+          "phrase": "Und in",
+          "spoken": "un-din [ʊnt‿ɪn]",
+          "type": "linking",
+          "note": "und 词尾辅音连向介词 in 的元音开头，弱化喉塞音读作 un-din。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +143,21 @@
       "startTime": 40.96,
       "endTime": 43.56,
       "german": "Das ist doch super. Dann können wir zusammen jammen.",
-      "chinese": "那太棒了。然后我们就可以挤在一起了。"
+      "chinese": "那多棒啊，这样咱们就能一起即兴合奏了。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sis [das‿ɪs]",
+          "type": "linking",
+          "note": "das 与 ist 连读且 ist 尾音 t 弱化，读起来近似 da-sis。"
+        },
+        {
+          "phrase": "können wir",
+          "spoken": "kön-n̩ wa [ˈkœnən viːɐ̯]",
+          "type": "assimilation",
+          "note": "können 词尾 -en 弱化为成音节鼻音，与弱读的 wir 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +165,15 @@
       "startTime": 44.64,
       "endTime": 45.68,
       "german": "Und da in die Ecke …",
-      "chinese": "还有那个角落里..."
+      "chinese": "然后那个角落里……",
+      "liaisons": [
+        {
+          "phrase": "da in",
+          "spoken": "da-in [daː‿ɪn]",
+          "type": "linking",
+          "note": "da 末尾元音直接滑向介词 in，快读时省略中间喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +181,15 @@
       "startTime": 45.72,
       "endTime": 50.04,
       "german": "Teppiche, wir brauchen viele Teppiche, Lampen und Kissen - zum Chillen.",
-      "chinese": "地毯，我们需要大量的地毯、灯和枕头——用来降温。"
+      "chinese": "地毯，我们需要很多地毯、灯具和靠垫——用来放松休息。",
+      "liaisons": [
+        {
+          "phrase": "brauchen viele",
+          "spoken": "brau-chn̩ vie-le [ˈbʁaʊ̯xn̩ ˈfiːlə]",
+          "type": "assimilation",
+          "note": "brauchen 词尾 -en 弱化为成音节鼻音 n̩，轻快衔接后面的 viele。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +197,15 @@
       "startTime": 55.36,
       "endTime": 56.76,
       "german": "– Wir melden uns bei dir, ja?",
-      "chinese": "– 我们会联系你，好吗？"
+      "chinese": "– 我们之后会联系你的，好吗？",
+      "liaisons": [
+        {
+          "phrase": "melden uns",
+          "spoken": "mel-dn̩ uns [ˈmɛldn̩‿ʊns]",
+          "type": "linking",
+          "note": "melden 词尾鼻音化后直接连向元音开头的 uns，连贯自然。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +213,7 @@
       "startTime": 56.84,
       "endTime": 58.08,
       "german": "– Ja ...",
-      "chinese": "- 是的..."
+      "chinese": "– 好……"
     },
     {
       "id": "c16",
@@ -131,7 +221,7 @@
       "startTime": 63.92,
       "endTime": 65.2,
       "german": "– Wow.",
-      "chinese": "-哇。"
+      "chinese": "– 哇塞。"
     }
   ]
 }

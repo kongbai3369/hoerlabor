@@ -11,7 +11,15 @@
       "startTime": 9.16,
       "endTime": 11.28,
       "german": "– Du willst dir das Zimmer anschauen?",
-      "chinese": "– 你想看看房间吗？"
+      "chinese": "– 你是来看房间的吗？",
+      "liaisons": [
+        {
+          "phrase": "willst dir",
+          "spoken": "wills dir [vɪls diːɐ̯]",
+          "type": "elision",
+          "note": "willst 词尾的 t 在辅音 d 前常被吞掉，跟读时可直接滑向 dir。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 11.32,
       "endTime": 13.56,
       "german": "– Ja. Ich suche eine neue WG.",
-      "chinese": "- 是的。我正在寻找新的合租公寓。"
+      "chinese": "– 是的，我在找新的合租公寓。",
+      "liaisons": [
+        {
+          "phrase": "suche eine",
+          "spoken": "su-che‿ei-ne [ˈzuːxə‿aɪ̯nə]",
+          "type": "linking",
+          "note": "动词词尾 -e 与不定冠词 eine 之间弱化喉塞音，顺滑连读过渡。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,15 @@
       "startTime": 13.6,
       "endTime": 15.48,
       "german": "– Wir haben telefoniert. Ich bin Lisa Brunner.",
-      "chinese": "– 我们通过电话交谈。我是丽莎·布伦纳。"
+      "chinese": "– 我们之前通过电话，我是丽莎·布伦纳。",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "haben 词尾 -en 在口语中常同化为双唇鼻音 -bm̩，无需把 e 音发满。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +59,7 @@
       "startTime": 15.52,
       "endTime": 17.04,
       "german": "– Cool.",
-      "chinese": "- 凉爽的。"
+      "chinese": "– 太酷了。"
     },
     {
       "id": "c5",
@@ -43,7 +67,15 @@
       "startTime": 22.0,
       "endTime": 24.8,
       "german": "– So, das ist die Wohnung.",
-      "chinese": "– 所以，这就是公寓。"
+      "chinese": "– 好了，这就是我们的公寓。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sis [das‿ɪs]",
+          "type": "linking",
+          "note": "das 词尾 s 与 ist 跨词连读，同时 ist 尾音 t 常弱化脱落，听感如 da-sis。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -59,7 +91,15 @@
       "startTime": 28.76,
       "endTime": 30.08,
       "german": "– Das ist …",
-      "chinese": "- 那是 …"
+      "chinese": "– 这位是……",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与元音开头的 ist 自然连读，喉塞音弱化，连成 da-sist。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +107,7 @@
       "startTime": 30.12,
       "endTime": 31.04,
       "german": "– Marvin, hi.",
-      "chinese": "– 马文，嗨。"
+      "chinese": "– 马文，你好。"
     },
     {
       "id": "c9",
@@ -83,7 +123,7 @@
       "startTime": 34.2,
       "endTime": 37.0,
       "german": "– Ah, hi! Ich bin Nawin. Freut mich.",
-      "chinese": "– 啊，嗨！我是纳温。我很高兴。"
+      "chinese": "– 啊，嗨！我是纳温，很高兴认识你。"
     },
     {
       "id": "c11",
@@ -91,7 +131,7 @@
       "startTime": 37.04,
       "endTime": 37.64,
       "german": "– Hi.",
-      "chinese": "-你好。"
+      "chinese": "– 嗨。"
     },
     {
       "id": "c12",
@@ -99,7 +139,7 @@
       "startTime": 38.32,
       "endTime": 39.64,
       "german": "– Schon okay …",
-      "chinese": "- 没关系…"
+      "chinese": "– 没关系……"
     },
     {
       "id": "c13",
@@ -107,7 +147,15 @@
       "startTime": 40.56,
       "endTime": 41.68,
       "german": "– Wo ist Emma?",
-      "chinese": "– 艾玛在哪里？"
+      "chinese": "– 艾玛在哪儿？",
+      "liaisons": [
+        {
+          "phrase": "Wo ist",
+          "spoken": "wo-ist [voː‿ɪst]",
+          "type": "linking",
+          "note": "wo 与 ist 之间元音相连，口语快读时喉塞音弱化，自然滑过不生硬停顿。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +163,7 @@
       "startTime": 41.72,
       "endTime": 43.04,
       "german": "– Draußen mit Nina.",
-      "chinese": "– 和尼娜一起在外面。"
+      "chinese": "– 和尼娜在外面呢。"
     },
     {
       "id": "c15",
@@ -123,7 +171,7 @@
       "startTime": 43.08,
       "endTime": 43.6,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好的。"
     },
     {
       "id": "c16",
@@ -131,7 +179,15 @@
       "startTime": 43.64,
       "endTime": 45.4,
       "german": "– Okay, dann fangen wir an!",
-      "chinese": "– 好吧，那么我们开始吧！"
+      "chinese": "– 好的，那我们开始吧！",
+      "liaisons": [
+        {
+          "phrase": "wir an",
+          "spoken": "wie-ran [viːɐ̯‿an]",
+          "type": "linking",
+          "note": "wir 尾音弱化滑向可分动词前缀 an，日常口语中连成一片，读作 wie-ran。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +195,15 @@
       "startTime": 46.16,
       "endTime": 48.12,
       "german": "– Das ist das Wohnzimmer.",
-      "chinese": "– 这是客厅。"
+      "chinese": "– 这里是客厅。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sis [das‿ɪs]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 连读，且 ist 末尾 t 在辅音前常弱化，读起来像 da-sis。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +211,21 @@
       "startTime": 48.6,
       "endTime": 51.44,
       "german": "– Die Fenster sind groß und das Zimmer ist hell.",
-      "chinese": "– 窗户很大，房间很明亮。"
+      "chinese": "– 窗户很大，房间很亮堂。",
+      "liaisons": [
+        {
+          "phrase": "sind groß",
+          "spoken": "sin groß [zɪn ɡʁoːs]",
+          "type": "elision",
+          "note": "sind 词尾清化的 t 在辅音 g 前常被吞掉，快速读作 sin groß。"
+        },
+        {
+          "phrase": "ist hell",
+          "spoken": "is hell [ɪs hɛl]",
+          "type": "elision",
+          "note": "ist 末尾的 t 在 h 音前常弱读脱落，口语中轻快连读为 is hell。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +233,7 @@
       "startTime": 51.48,
       "endTime": 52.44,
       "german": "– Cool.",
-      "chinese": "- 凉爽的。"
+      "chinese": "– 太酷了。"
     },
     {
       "id": "c20",
@@ -163,7 +241,7 @@
       "startTime": 52.6,
       "endTime": 54.08,
       "german": "Wie viele Zimmer hat die Wohnung?",
-      "chinese": "公寓有多少个房间？"
+      "chinese": "这套公寓一共有几个房间？"
     },
     {
       "id": "c21",
@@ -171,7 +249,15 @@
       "startTime": 54.12,
       "endTime": 57.08,
       "german": "– Es gibt fünf Zimmer, eine Küche und ein Bad.",
-      "chinese": "– 有五个房间，一个厨房和一个浴室。"
+      "chinese": "– 有五个房间、一个厨房和一间浴室。",
+      "liaisons": [
+        {
+          "phrase": "und ein",
+          "spoken": "un-dein [ʊnt‿aɪ̯n]",
+          "type": "linking",
+          "note": "und 词尾辅音与元音开头的 ein 连读，喉塞音弱化，听感近似 un-dein。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +265,15 @@
       "startTime": 58.48,
       "endTime": 60.52,
       "german": "Ja, dann komm mal mit.",
-      "chinese": "是的，那就跟我来吧。"
+      "chinese": "好，那你跟我来吧。",
+      "liaisons": [
+        {
+          "phrase": "komm mal",
+          "spoken": "kom-mal [ˈkɔm‿maːl]",
+          "type": "assimilation",
+          "note": "komm 词尾与 mal 词首的 m 同化合并，只发一个长 m 音，语气更随和。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +281,7 @@
       "startTime": 63.24,
       "endTime": 64.48,
       "german": "– Los, los, los, los, komm!",
-      "chinese": "– 来吧，来吧，来吧，来吧！"
+      "chinese": "– 走吧，走吧，走吧，快来！"
     },
     {
       "id": "c24",
@@ -195,7 +289,15 @@
       "startTime": 64.76,
       "endTime": 67.0,
       "german": "– Das Zimmer ist bald frei.",
-      "chinese": "– 房间很快就会可用。"
+      "chinese": "– 这个房间很快就要空出来了。",
+      "liaisons": [
+        {
+          "phrase": "ist bald",
+          "spoken": "is bald [ɪs balt]",
+          "type": "elision",
+          "note": "ist 词尾 t 在辅音 b 前常被吞音弱化，日常语速下听感为 is bald。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +305,7 @@
       "startTime": 67.48,
       "endTime": 68.88,
       "german": "– Ganz schön groß.",
-      "chinese": "– 相当大。"
+      "chinese": "– 挺宽敞的嘛。"
     },
     {
       "id": "c26",
@@ -211,7 +313,7 @@
       "startTime": 69.68,
       "endTime": 72.04,
       "german": "Wie viele Quadratmeter hat das Zimmer denn?",
-      "chinese": "房间有多少平方米？"
+      "chinese": "这个房间有多少平方米呢？"
     },
     {
       "id": "c27",
@@ -219,7 +321,7 @@
       "startTime": 72.08,
       "endTime": 75.48,
       "german": "– Ich glaube, es hat zehn Quadratmeter, oder?",
-      "chinese": "– 我想有十平方米吧？"
+      "chinese": "– 我记得好像有十平方米吧，是吗？"
     },
     {
       "id": "c28",
@@ -227,7 +329,15 @@
       "startTime": 75.52,
       "endTime": 78.24,
       "german": "– Das Zimmer hat elf Quadratmeter.",
-      "chinese": "– 房间有十一平方米。"
+      "chinese": "– 这间房有十一平方米。",
+      "liaisons": [
+        {
+          "phrase": "hat elf",
+          "spoken": "ha-telf [hat‿ɛlf]",
+          "type": "linking",
+          "note": "hat 词尾的 t 直接连向 elf 的元音开头，弱化喉塞音，读作 ha-telf。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +345,7 @@
       "startTime": 78.28,
       "endTime": 79.36,
       "german": "– Ah.",
-      "chinese": "- 呃。"
+      "chinese": "– 啊，这样。"
     },
     {
       "id": "c30",
@@ -243,7 +353,15 @@
       "startTime": 82.4,
       "endTime": 84.8,
       "german": "– Ja, und es ist sehr ruhig. Keine Autos.",
-      "chinese": "– 是的，而且非常安静。没有汽车。"
+      "chinese": "– 对，而且这儿特别安静，没有车流。",
+      "liaisons": [
+        {
+          "phrase": "und es ist",
+          "spoken": "un-de-sis [ʊnt‿ɛs‿ɪs]",
+          "type": "linking",
+          "note": "und、es、ist 三个词在口语中连成一串，喉塞音弱化且末尾 t 脱落，读如 un-de-sis。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +369,15 @@
       "startTime": 85.72,
       "endTime": 89.04,
       "german": "– So, das ist die Küche.",
-      "chinese": "– 嗯，这是厨房。"
+      "chinese": "– 好了，这就是厨房。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sis [das‿ɪs]",
+          "type": "linking",
+          "note": "das 词尾 s 与 ist 跨词连读，同时 ist 末尾 t 弱化，读作 da-sis。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +385,15 @@
       "startTime": 89.8,
       "endTime": 93.48,
       "german": "Die Küche ist sehr gemütlich. Hier sitzen wir oft.",
-      "chinese": "厨房非常温馨。我们经常坐在这里。"
+      "chinese": "厨房特别温馨，我们经常坐在这儿。",
+      "liaisons": [
+        {
+          "phrase": "sitzen wir",
+          "spoken": "si-tzn̩ wir [ˈzɪtsn̩ viːɐ̯]",
+          "type": "assimilation",
+          "note": "sitzen 词尾 -en 弱化为成音节鼻音 n̩，与后面的 wir 顺滑衔接。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +401,7 @@
       "startTime": 94.04,
       "endTime": 95.8,
       "german": "– Wie teuer ist das Zimmer?",
-      "chinese": "– 房间要多少钱？"
+      "chinese": "– 这间房多少钱？"
     },
     {
       "id": "c34",
@@ -275,7 +409,15 @@
       "startTime": 96.72,
       "endTime": 100.24,
       "german": "– Die Miete kostet mit Nebenkosten 400 Euro im Monat.",
-      "chinese": "– 租金，包括额外费用，每月 400 欧元。"
+      "chinese": "– 房租加上水电杂费一共每月 400 欧元。",
+      "liaisons": [
+        {
+          "phrase": "Euro im",
+          "spoken": "Eu-ro‿im [ˈɔɪ̯ʁo‿ɪm]",
+          "type": "linking",
+          "note": "Euro 末尾元音直接滑向 im，口语快读时不要中间生硬断开。"
+        }
+      ]
     },
     {
       "id": "c35",
@@ -283,7 +425,7 @@
       "startTime": 100.36,
       "endTime": 100.88,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好的。"
     },
     {
       "id": "c36",
@@ -291,7 +433,7 @@
       "startTime": 102.8,
       "endTime": 104.44,
       "german": "Ich nehme das Zimmer!",
-      "chinese": "我要房间了！"
+      "chinese": "这房间我租下了！"
     },
     {
       "id": "c37",
@@ -299,7 +441,7 @@
       "startTime": 104.52,
       "endTime": 105.72,
       "german": "– Super!",
-      "chinese": "- 伟大的！"
+      "chinese": "– 太好了！"
     },
     {
       "id": "c38",
@@ -307,7 +449,15 @@
       "startTime": 107.12,
       "endTime": 108.48,
       "german": "Es kommen noch andere Interessenten.",
-      "chinese": "还有其他感兴趣的各方前来。"
+      "chinese": "不过之后还有其他看房的人要来。",
+      "liaisons": [
+        {
+          "phrase": "kommen noch",
+          "spoken": "kom-mn̩ noch [ˈkɔmn̩ nɔx]",
+          "type": "assimilation",
+          "note": "kommen 词尾 -en 同化为鼻音，与后面的 noch 顺滑连读，不发饱满的 e 音。"
+        }
+      ]
     },
     {
       "id": "c39",
@@ -315,7 +465,15 @@
       "startTime": 108.52,
       "endTime": 109.68,
       "german": "Aber wir rufen dich an.",
-      "chinese": "但我们会打电话给你。"
+      "chinese": "但到时我们会给你打电话的。",
+      "liaisons": [
+        {
+          "phrase": "dich an",
+          "spoken": "di-chan [dɪç‿an]",
+          "type": "linking",
+          "note": "dich 词尾辅音 ch 直接连向可分动词前缀 an，读作 di-chan。"
+        }
+      ]
     },
     {
       "id": "c40",
@@ -323,7 +481,7 @@
       "startTime": 109.72,
       "endTime": 113.8,
       "german": "– Ja, cool. Na dann! Tschüss!",
-      "chinese": "– 是的，酷。那么好吧！再见！"
+      "chinese": "– 好呀，太棒了！那就这样，拜拜！"
     }
   ]
 }

@@ -11,7 +11,7 @@
       "startTime": 8.8,
       "endTime": 10.24,
       "german": "– Hallo, junger Mann.",
-      "chinese": "– 你好，年轻人。"
+      "chinese": "– 你好啊，小伙子。"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 10.28,
       "endTime": 12.04,
       "german": "Wo kommst du denn jetzt her?",
-      "chinese": "你现在来自哪里？"
+      "chinese": "你这会儿刚从哪儿回来呀？",
+      "liaisons": [
+        {
+          "phrase": "kommst du",
+          "spoken": "komms-tu / komms-te [ˈkɔmstʊ / ˈkɔmstə]",
+          "type": "contraction",
+          "note": "kommst 与 du 口语融合成 kommste，t 与 d 合并。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,21 @@
       "startTime": 12.08,
       "endTime": 14.56,
       "german": "– Ich war draußen. Ich hab meine Tasche gefunden.",
-      "chinese": "– 我在外面。我找到了我的包。"
+      "chinese": "– 我出去了。我找到我的包了。",
+      "liaisons": [
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "habe 词尾 -e 在口语中省去，直接以 hab 衔接后面。"
+        },
+        {
+          "phrase": "gefunden",
+          "spoken": "ge-fun-dn̩ [ɡəˈfʊndn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化同化为鼻音成音节 [dn̩]，收音利落。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +57,21 @@
       "startTime": 14.64,
       "endTime": 17.28,
       "german": "– Hat die Polizei deine Tasche gefunden?",
-      "chinese": "– 警察找到你的包了吗？"
+      "chinese": "– 是警察帮你找到包的吗？",
+      "liaisons": [
+        {
+          "phrase": "Hat die",
+          "spoken": "ha-die [ha diː]",
+          "type": "assimilation",
+          "note": "hat 词尾 t 与 die 声母 d 合并同化，只做一次爆破。"
+        },
+        {
+          "phrase": "gefunden",
+          "spoken": "ge-fun-dn̩ [ɡəˈfʊndn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化同化为成音节鼻音 [dn̩]。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +79,7 @@
       "startTime": 17.32,
       "endTime": 19.0,
       "german": "– Nein, Selma.",
-      "chinese": "– 不，塞尔玛。"
+      "chinese": "– 不是，是塞尔玛。"
     },
     {
       "id": "c6",
@@ -51,7 +87,15 @@
       "startTime": 20.56,
       "endTime": 22.52,
       "german": "– Oho, wer ist denn Selma?",
-      "chinese": "– 噢，塞尔玛是谁？"
+      "chinese": "– 哦豁，塞尔玛是谁呀？",
+      "liaisons": [
+        {
+          "phrase": "ist denn",
+          "spoken": "is denn [ɪs dɛn]",
+          "type": "elision",
+          "note": "ist 词尾 t 在 d 前弱读脱落，顺滑连向后面的 denn。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +103,7 @@
       "startTime": 22.84,
       "endTime": 24.24,
       "german": "– Niemand …",
-      "chinese": "- 没有人 …"
+      "chinese": "– 没什么人……"
     },
     {
       "id": "c8",
@@ -67,7 +111,21 @@
       "startTime": 24.6,
       "endTime": 27.72,
       "german": "– Komm mal mit. Ich hab eine tolle Überraschung für dich.",
-      "chinese": "– 跟我来。我有一个很大的惊喜要给你。"
+      "chinese": "– 跟我来。我给你准备了一个大惊喜。",
+      "liaisons": [
+        {
+          "phrase": "Komm mal",
+          "spoken": "kom-mal [ˈkɔm maːl]",
+          "type": "assimilation",
+          "note": "komm 与 mal 的双唇鼻音 m 合并延长，连贯不中断。"
+        },
+        {
+          "phrase": "hab eine",
+          "spoken": "ha-beine [haːp‿aɪ̯nə]",
+          "type": "linking",
+          "note": "hab 省去词尾 -e 后与 eine 弱化喉塞音直接连读。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +133,15 @@
       "startTime": 28.12,
       "endTime": 29.96,
       "german": "– Eine Überraschung? Was?",
-      "chinese": "– 惊喜？什么？"
+      "chinese": "– 惊喜？什么惊喜？",
+      "liaisons": [
+        {
+          "phrase": "Eine Überraschung",
+          "spoken": "ei-ne‿Überraschung [ˈaɪ̯nə‿yːbɐˈʁaʃʊŋ]",
+          "type": "linking",
+          "note": "eine 尾音与 Überraschung 词首元音弱化喉塞音顺滑过渡。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +149,15 @@
       "startTime": 31.24,
       "endTime": 33.04,
       "german": "– Das sind Sachen von Günther.",
-      "chinese": "– 这些是 Günther 的东西。"
+      "chinese": "– 这些是冈瑟的衣服。",
+      "liaisons": [
+        {
+          "phrase": "sind Sachen",
+          "spoken": "sin Sa-chn̩ [zɪn ˈzaxn̩]",
+          "type": "elision",
+          "note": "sind 词尾 d 在 s 前弱读脱落，且 Sachen 尾音同化为 [xn̩]。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +165,15 @@
       "startTime": 33.44,
       "endTime": 36.24,
       "german": "Günther war mein Mann. Er lebt nicht mehr.",
-      "chinese": "冈瑟是我的丈夫。他已经不在人世了。"
+      "chinese": "冈瑟是我丈夫，他已经不在人世了。",
+      "liaisons": [
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mehr [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在辅音 m 前弱读脱落，直接连读 mehr。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +181,21 @@
       "startTime": 36.64,
       "endTime": 39.24,
       "german": "Er hat immer sehr elegante Kleidung getragen.",
-      "chinese": "他总是穿着非常优雅的衣服。"
+      "chinese": "他以前穿衣打扮一向很考究。",
+      "liaisons": [
+        {
+          "phrase": "hat immer",
+          "spoken": "ha-timmer [hat‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "hat 词尾 t 与 immer 词首元音弱化喉塞音连读。"
+        },
+        {
+          "phrase": "getragen",
+          "spoken": "ge-tra-gn̩ [ɡəˈtʁaːɡn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化同化为成音节鼻音 [ɡn̩]，读音自然紧凑。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +203,15 @@
       "startTime": 39.36,
       "endTime": 41.28,
       "german": "Alles ist so gut wie neu.",
-      "chinese": "一切都像新的一样。"
+      "chinese": "每件都跟新的一样。",
+      "liaisons": [
+        {
+          "phrase": "Alles ist",
+          "spoken": "al-le-sist [ˈaləs‿ɪst]",
+          "type": "linking",
+          "note": "alles 尾音 s 与 ist 弱化喉塞音连读，ist 尾音轻读。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +219,15 @@
       "startTime": 41.36,
       "endTime": 44.4,
       "german": "Schau mal, dieses schicke Hemd!",
-      "chinese": "看看这件别致的衬衫！"
+      "chinese": "快看看，这件衬衫多精神！",
+      "liaisons": [
+        {
+          "phrase": "Schau mal",
+          "spoken": "schau ma [ˈʃaʊ̯ ma]",
+          "type": "elision",
+          "note": "mal 在口语中常弱读省去尾音 l，轻快带过。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +235,21 @@
       "startTime": 44.6,
       "endTime": 47.92,
       "german": "Und die braune Hose steht dir sicher sehr gut.",
-      "chinese": "棕色裤子可能很适合你。"
+      "chinese": "还有这条棕色裤子，你穿着肯定特别好看。",
+      "liaisons": [
+        {
+          "phrase": "Und die",
+          "spoken": "un die [ʊn diː]",
+          "type": "assimilation",
+          "note": "und 词尾 d 与 die 声母 d 同化合并，只发一次 d 音。"
+        },
+        {
+          "phrase": "steht dir",
+          "spoken": "steh-dir [ʃteː dɪɐ̯]",
+          "type": "assimilation",
+          "note": "steht 尾音 t 与 dir 声母 d 合并同化，顺滑不卡顿。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +257,15 @@
       "startTime": 49.64,
       "endTime": 50.84,
       "german": "– Sieht bequem aus.",
-      "chinese": "– 看起来很舒服。"
+      "chinese": "– 看着挺舒服的。",
+      "liaisons": [
+        {
+          "phrase": "bequem aus",
+          "spoken": "be-que-maus [bəˈkveːm‿aʊ̯s]",
+          "type": "linking",
+          "note": "bequem 词尾 m 与 aus 弱化喉塞音直接连读。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +273,15 @@
       "startTime": 50.88,
       "endTime": 52.92,
       "german": "– Na los, probier die Sachen an!",
-      "chinese": "– 来吧，试试这些东西！"
+      "chinese": "– 来，快穿上试试！",
+      "liaisons": [
+        {
+          "phrase": "Sachen an",
+          "spoken": "Sa-chn̩-an [ˈzaxn̩‿an]",
+          "type": "linking",
+          "note": "Sachen 尾音同化为成音节 [xn̩] 后直接连读 an。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +289,15 @@
       "startTime": 56.72,
       "endTime": 59.28,
       "german": "Ich finde, du bist ein hübscher junger Mann!",
-      "chinese": "我认为你是一个英俊的年轻人！"
+      "chinese": "我觉得你真是个帅小伙！",
+      "liaisons": [
+        {
+          "phrase": "bist ein",
+          "spoken": "bis-tain [bɪst‿aɪ̯n]",
+          "type": "linking",
+          "note": "bist 尾音 t 与 ein 弱化喉塞音连读，听感如同一词。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +305,15 @@
       "startTime": 59.36,
       "endTime": 61.68,
       "german": "Das steht dir ganz toll.",
-      "chinese": "你穿起来很棒。"
+      "chinese": "这身真衬你。",
+      "liaisons": [
+        {
+          "phrase": "steht dir",
+          "spoken": "steh-dir [ʃteː dɪɐ̯]",
+          "type": "assimilation",
+          "note": "steht 词尾 t 与 dir 声母 d 合并同化，流畅带过。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +321,7 @@
       "startTime": 62.0,
       "endTime": 63.68,
       "german": "Sehr elegant.",
-      "chinese": "非常优雅。"
+      "chinese": "特别儒雅气派。"
     },
     {
       "id": "c21",
@@ -171,7 +329,21 @@
       "startTime": 64.0,
       "endTime": 69.64,
       "german": "Ein gestreiftes Hemd und eine warme Hose und ganz schicke Schuhe!",
-      "chinese": "条纹衬衫和保暖裤以及非常时尚的鞋子！"
+      "chinese": "一件条纹衬衫、一条暖和的裤子，再加上一双这么精致的皮鞋！",
+      "liaisons": [
+        {
+          "phrase": "und eine",
+          "spoken": "u-neine [ʊn‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "und 尾音 d 脱落，n 与 eine 元音弱化喉塞音直接连读。"
+        },
+        {
+          "phrase": "und ganz",
+          "spoken": "un ganz [ʊn ɡants]",
+          "type": "elision",
+          "note": "und 词尾 d 在辅音 g 前常弱读脱落，只发 un。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +351,15 @@
       "startTime": 71.32,
       "endTime": 73.16,
       "german": "– Na ja, ich weiß nicht.",
-      "chinese": "– 嗯，我不知道。"
+      "chinese": "– 呃，这个嘛，我说不好……",
+      "liaisons": [
+        {
+          "phrase": "weiß nicht",
+          "spoken": "weiß nich [vaɪ̯s nɪç]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在句末常弱读省去，口语只念作 nich。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +367,15 @@
       "startTime": 74.2,
       "endTime": 75.64,
       "german": "– Wer ist das denn?",
-      "chinese": "– 那是谁？"
+      "chinese": "– 这会是谁呢？",
+      "liaisons": [
+        {
+          "phrase": "ist das",
+          "spoken": "is das [ɪs das]",
+          "type": "elision",
+          "note": "ist 词尾 t 在 d 前弱读脱落，顺滑接后面的 das。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +383,7 @@
       "startTime": 79.92,
       "endTime": 80.96,
       "german": "Hallo?",
-      "chinese": "你好？"
+      "chinese": "请问哪位？"
     },
     {
       "id": "c25",
@@ -203,7 +391,15 @@
       "startTime": 81.04,
       "endTime": 83.64,
       "german": "– Hallo, ich bin die Selma. Ist Nico da?",
-      "chinese": "– 你好，我是塞尔玛。尼科在吗？"
+      "chinese": "– 您好，我是塞尔玛。尼科在吗？",
+      "liaisons": [
+        {
+          "phrase": "Ist Nico",
+          "spoken": "is Nico [ɪs ˈniːko]",
+          "type": "elision",
+          "note": "ist 词尾 t 在辅音 n 前弱读脱落，直接连向 Nico。"
+        }
+      ]
     }
   ]
 }

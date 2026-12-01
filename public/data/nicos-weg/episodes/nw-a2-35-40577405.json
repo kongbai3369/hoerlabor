@@ -11,7 +11,15 @@
       "startTime": 8.4,
       "endTime": 9.68,
       "german": "– Hat es Ihnen geschmeckt?",
-      "chinese": "- 您用餐愉快吗？"
+      "chinese": "– 您觉得味道怎么样？",
+      "liaisons": [
+        {
+          "phrase": "Hat es Ihnen",
+          "spoken": "Ha-te-sIhnen [hat‿əs‿ˈiːnən]",
+          "type": "linking",
+          "note": "hat 的 t 与 es、es 的 s 与 Ihnen 连续跨词连读，语流连贯。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 9.72,
       "endTime": 11.76,
       "german": "– Danke, sehr gut. Und Ihnen?",
-      "chinese": "- 非常感谢。你呢？"
+      "chinese": "– 谢谢，非常不错。您呢？",
+      "liaisons": [
+        {
+          "phrase": "Und Ihnen",
+          "spoken": "Un-dIhnen [ʊnt‿ˈiːnən]",
+          "type": "linking",
+          "note": "und 词尾清化辅音与 Ihnen 词首长音 i 连读，避免停顿。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,7 @@
       "startTime": 11.92,
       "endTime": 13.2,
       "german": "– Na ja, es geht.",
-      "chinese": "- 嗯，没关系。"
+      "chinese": "– 嗯，马马虎虎吧。"
     },
     {
       "id": "c4",
@@ -35,7 +51,15 @@
       "startTime": 13.24,
       "endTime": 15.44,
       "german": "– Ach, Sie sind ein Nörgler.",
-      "chinese": "– 哦，你是个爱抱怨的人。"
+      "chinese": "– 哎呀，您可真挑剔。",
+      "liaisons": [
+        {
+          "phrase": "sind ein",
+          "spoken": "sin-dein [zɪnt‿aɪ̯n]",
+          "type": "linking",
+          "note": "sind 词尾与非重读的 ein 连读，弱化元音前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +67,15 @@
       "startTime": 15.48,
       "endTime": 20.6,
       "german": "– Das stimmt nicht! Der Ziegenkäse war köstlich. Wunderbar intensiv.",
-      "chinese": "- 这不是真的！山羊奶酪很好吃。非常激烈。"
+      "chinese": "– 才不是呢！那道山羊奶酪美味极了，风味特别浓郁。",
+      "liaisons": [
+        {
+          "phrase": "stimmt nicht",
+          "spoken": "stimmt nich [ʃtɪmt nɪç]",
+          "type": "elision",
+          "note": "nicht 在句末语调收束时词尾 t 常轻读或省略。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +83,21 @@
       "startTime": 20.68,
       "endTime": 22.56,
       "german": "Aber die scharfe Wurst hat mir nicht geschmeckt.",
-      "chinese": "但我不喜欢辣香肠。"
+      "chinese": "不过那道辣香肠我觉得不好吃。",
+      "liaisons": [
+        {
+          "phrase": "hat mir",
+          "spoken": "hat-mia [hat miːɐ̯]",
+          "type": "assimilation",
+          "note": "hat 尾音 t 与双唇鼻音 m 紧凑过渡，mir 弱读为 [miːɐ̯]。"
+        },
+        {
+          "phrase": "nicht geschmeckt",
+          "spoken": "nich geschmeckt [nɪç ɡəˈʃmɛkt]",
+          "type": "elision",
+          "note": "在辅音 g 前，nicht 词尾的 t 常脱落，读作 nich。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +105,15 @@
       "startTime": 22.6,
       "endTime": 25.56,
       "german": "Ziemlich langweilig. Da fehlen die richtigen Gewürze.",
-      "chinese": "很无聊。缺少合适的香料。"
+      "chinese": "味道太寡淡了，少了合适的香料。",
+      "liaisons": [
+        {
+          "phrase": "fehlen",
+          "spoken": "fehln [feːln]",
+          "type": "elision",
+          "note": "词中 h 不发音且词尾 -en 弱化，常压缩合读为 fehln。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +121,21 @@
       "startTime": 25.72,
       "endTime": 28.76,
       "german": "Und insgesamt hat mir eine raffinierte Soße gefehlt,",
-      "chinese": "总的来说，我缺少一种精致的酱汁，"
+      "chinese": "而且整体上还欠缺一款精致的酱汁，",
+      "liaisons": [
+        {
+          "phrase": "Und insgesamt",
+          "spoken": "Un-dinsgesamt [ʊnt‿ˈɪnsɡəzamt]",
+          "type": "linking",
+          "note": "und 尾音与 insgesamt 词首元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "hat mir",
+          "spoken": "hat-mia [hat miːɐ̯]",
+          "type": "assimilation",
+          "note": "hat 尾音 t 与 mir 词首 m 顺滑衔接，mir 轻读带过。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +143,15 @@
       "startTime": 28.8,
       "endTime": 30.92,
       "german": "die man bei so einem Gericht einfach braucht.",
-      "chinese": "做这样的菜只需要它。"
+      "chinese": "做这种菜偏偏正需要那样的酱汁。",
+      "liaisons": [
+        {
+          "phrase": "so einem",
+          "spoken": "so-einem [zoː‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "so 与非重读 einem 顺滑连读，不加生硬停顿。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +159,15 @@
       "startTime": 31.2,
       "endTime": 34.56,
       "german": "– Na ja, Sie sind selbst Koch. Da ist man kritischer.",
-      "chinese": "– 嗯，你自己就是一名厨师。你比较挑剔。"
+      "chinese": "– 嗯，您自己就是厨师，难免会更挑剔一些。",
+      "liaisons": [
+        {
+          "phrase": "ist man",
+          "spoken": "is man [ɪs man]",
+          "type": "elision",
+          "note": "在双唇音 m 前，ist 词尾的 t 常在口语中弱读脱落，读作 is man。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +175,21 @@
       "startTime": 34.6,
       "endTime": 39.48,
       "german": "– Um ehrlich zu sein, ich bin Konditor. Ich hatte eine eigene Konditorei.",
-      "chinese": "– 说实话，我是一名糕点师。我有自己的糕点店。"
+      "chinese": "– 说实话，我其实是一名西点师，以前还开过一家自己的甜品店。",
+      "liaisons": [
+        {
+          "phrase": "Um ehrlich",
+          "spoken": "U-mehrlich [ʊm‿ˈeːɐ̯lɪç]",
+          "type": "linking",
+          "note": "介词 um 的尾音 m 与 ehrlich 词首长元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "hatte eine",
+          "spoken": "hat-teine [ˈhat‿aɪ̯nə]",
+          "type": "linking",
+          "note": "hatte 词尾弱音 e 在 eine 前常被吸收，顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +197,21 @@
       "startTime": 39.92,
       "endTime": 44.52,
       "german": "– Ach, dann sind Sie der, den man morgens in der Bäckerei sieht.",
-      "chinese": "– 哦，那么你就是我们早上在面包店看到的那个人。"
+      "chinese": "– 哦，那您就是大清早人们在面包店里看到的那位师傅啦。",
+      "liaisons": [
+        {
+          "phrase": "morgens in",
+          "spoken": "morgen-sin [ˈmɔʁɡn̩s‿ɪn]",
+          "type": "linking",
+          "note": "morgens 词尾 s 与介词 in 词首元音连读，语流不断。"
+        },
+        {
+          "phrase": "in der",
+          "spoken": "in-de [ɪn dɐ]",
+          "type": "assimilation",
+          "note": "非重读冠词 der 常弱化为轻短的 [dɐ]，一带而过。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +219,21 @@
       "startTime": 44.56,
       "endTime": 49.64,
       "german": "Der Mann, der Brot und Brötchen backt und die Hochzeitstorten dekoriert?",
-      "chinese": "那个烤面包、卷面包和装饰婚礼蛋糕的人？"
+      "chinese": "就是烤面包、烤小圆面包，还会装饰婚礼蛋糕的那种师傅？",
+      "liaisons": [
+        {
+          "phrase": "Brot und",
+          "spoken": "Bro-tun [bʁoːt‿ʊn]",
+          "type": "linking",
+          "note": "Brot 尾音 t 与 und 词首连读，und 末尾 d 在 b 前脱落。"
+        },
+        {
+          "phrase": "und die",
+          "spoken": "un die [ʊn diː]",
+          "type": "elision",
+          "note": "und 尾音 d 与 die 词首 d 合并，常只读作 un die。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +241,21 @@
       "startTime": 49.76,
       "endTime": 53.4,
       "german": "– Ja! Aber das mache ich schon lange nicht mehr.",
-      "chinese": "- 是的！但我已经很久没有这样做了。"
+      "chinese": "– 对！不过我已经很久不做这行了。",
+      "liaisons": [
+        {
+          "phrase": "mache ich",
+          "spoken": "ma-chich [ˈmax‿ɪç]",
+          "type": "elision",
+          "note": "口语中 mache 词尾 -e 常省略，直接由 ch 与 ich 连读。"
+        },
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mehr [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "nicht 在辅音 m 前常吞去词尾 t，读作 nich mehr。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +263,15 @@
       "startTime": 54.0,
       "endTime": 58.76,
       "german": "Aber früher, da habe ich die besten Tartes und Torten der Stadt gemacht.",
-      "chinese": "但在过去，我做了城里最好的馅饼和蛋糕。"
+      "chinese": "但以前，我做过全城最棒的法式水果塔和奶油蛋糕。",
+      "liaisons": [
+        {
+          "phrase": "habe ich",
+          "spoken": "ha-bich [haːp‿ɪç]",
+          "type": "elision",
+          "note": "habe 省去词尾 -e，b 与 ich 连读为 ha-bich。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +279,27 @@
       "startTime": 59.04,
       "endTime": 64.2,
       "german": "Egal ob salzig oder süß: Der Teig, den ich gemacht habe, war immer perfekt.",
-      "chinese": "无论是咸的还是甜的：我做的面团总是完美的。"
+      "chinese": "无论是咸口的还是甜口的，我揉出来的面团向来都是无可挑剔。",
+      "liaisons": [
+        {
+          "phrase": "Egal ob",
+          "spoken": "Ega-lob [eˈɡaːl‿ɔp]",
+          "type": "linking",
+          "note": "egal 词尾 l 与 ob 词首元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "den ich",
+          "spoken": "de-nich [deːn‿ɪç]",
+          "type": "linking",
+          "note": "关系代词 den 词尾 n 与 ich 连读，避免生硬停顿。"
+        },
+        {
+          "phrase": "war immer",
+          "spoken": "wa-rimmer [vaːɐ̯‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "war 与 immer 连读时自然过渡，弱化词首喉塞音。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +307,7 @@
       "startTime": 64.52,
       "endTime": 66.24,
       "german": "– Das klingt spannend.",
-      "chinese": "– 听起来很令人兴奋。"
+      "chinese": "– 听起来真有意思。"
     },
     {
       "id": "c18",
@@ -147,7 +315,21 @@
       "startTime": 67.12,
       "endTime": 69.88,
       "german": "– Aber Sie backen doch sicher auch gern?",
-      "chinese": "– 但你肯定也喜欢烘焙吗？"
+      "chinese": "– 不过您肯定也喜欢烘焙吧？",
+      "liaisons": [
+        {
+          "phrase": "backen",
+          "spoken": "back-n̩ [ˈbakn̩]",
+          "type": "elision",
+          "note": "词尾 -en 弱读省去 e，直接由 k 滑向成音节鼻音 n̩。"
+        },
+        {
+          "phrase": "sicher auch",
+          "spoken": "si-che-rauch [ˈzɪçɐ‿aʊ̯x]",
+          "type": "linking",
+          "note": "sicher 尾音与 auch 词首元音顺滑连读，减弱喉塞音。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +337,7 @@
       "startTime": 71.16,
       "endTime": 73.2,
       "german": "– Ja. Natürlich.",
-      "chinese": "- 是的。自然。"
+      "chinese": "– 是的，当然喜欢。"
     },
     {
       "id": "c20",
@@ -163,7 +345,15 @@
       "startTime": 74.28,
       "endTime": 76.64,
       "german": "– Welchen Kuchen können Sie am besten backen?",
-      "chinese": "– 你最擅长烤什么蛋糕？"
+      "chinese": "– 您最拿手的是烤哪种蛋糕呢？",
+      "liaisons": [
+        {
+          "phrase": "können Sie",
+          "spoken": "kön-n̩ Sie [ˈkœnn̩ ziː]",
+          "type": "assimilation",
+          "note": "können 词尾 -en 弱化为成音节 n̩，与后面的 Sie 紧凑衔接。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -179,7 +369,21 @@
       "startTime": 79.2,
       "endTime": 83.76,
       "german": "– Toll! Marmorkuchen ist der Kuchen, den ich schon als Kind gern gegessen habe!",
-      "chinese": "- 伟大的！大理石蛋糕是我小时候最喜欢吃的蛋糕！"
+      "chinese": "– 太棒了！大理石蛋糕可是我打小时候起就最爱吃的蛋糕！",
+      "liaisons": [
+        {
+          "phrase": "den ich",
+          "spoken": "de-nich [deːn‿ɪç]",
+          "type": "linking",
+          "note": "den 词尾鼻音 n 与 ich 词首元音连读，节奏流畅。"
+        },
+        {
+          "phrase": "schon als",
+          "spoken": "scho-nals [ʃoːn‿als]",
+          "type": "linking",
+          "note": "schon 尾音 n 与 als 词首元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +391,15 @@
       "startTime": 83.84,
       "endTime": 84.92,
       "german": "– Ich auch!",
-      "chinese": "- 我也是！"
+      "chinese": "– 我也是！",
+      "liaisons": [
+        {
+          "phrase": "Ich auch",
+          "spoken": "I-chauch [ɪç‿aʊ̯x]",
+          "type": "linking",
+          "note": "ich 尾音 ç 与 auch 词首元音连读，两词常一气呵成。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +407,21 @@
       "startTime": 85.12,
       "endTime": 86.44,
       "german": "– Haben Sie Lust auf ein Dessert?",
-      "chinese": "– 你想吃甜点吗？"
+      "chinese": "– 您想来点甜点吗？",
+      "liaisons": [
+        {
+          "phrase": "Haben Sie",
+          "spoken": "Ham Sie / Ha-bm̩ Sie",
+          "type": "assimilation",
+          "note": "口语问句中 Haben 常同化为 ham 或 ha-bm̩，轻快带出 Sie。"
+        },
+        {
+          "phrase": "Lust auf ein",
+          "spoken": "Lus-tau-fein [lʊst‿aʊ̯f‿aɪ̯n]",
+          "type": "linking",
+          "note": "Lust 尾音 t、auf 尾音 f 连续与后词首元音连读，语流顺畅。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +429,15 @@
       "startTime": 86.48,
       "endTime": 88.0,
       "german": "– Suchen Sie etwas aus!",
-      "chinese": "– 选择一些东西！"
+      "chinese": "– 您来选几样吧！",
+      "liaisons": [
+        {
+          "phrase": "etwas aus",
+          "spoken": "etwa-saus [ˈɛtvas‿aʊ̯s]",
+          "type": "linking",
+          "note": "etwas 词尾 s 与可分前缀 aus 词首元音连读，减弱喉塞音。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +445,15 @@
       "startTime": 88.04,
       "endTime": 91.2,
       "german": "– Bringen Sie uns bitte noch zwei Stückchen Zitronenkuchen.",
-      "chinese": "– 请再给我们带来两块柠檬蛋糕。"
+      "chinese": "– 请再给我们上两块柠檬蛋糕。",
+      "liaisons": [
+        {
+          "phrase": "Sie uns",
+          "spoken": "Sie-uns [ziː‿ʊns]",
+          "type": "linking",
+          "note": "代词 Sie 与 uns 连续元音间弱化喉塞音，顺滑过渡。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +461,21 @@
       "startTime": 91.44,
       "endTime": 95.4,
       "german": "Und zwei Gläser von dem Champagner, den Sie mir gestern empfohlen haben.",
-      "chinese": "还有两杯你昨天推荐给我的香槟。"
+      "chinese": "再来两杯您昨天向我推荐的那款香槟。",
+      "liaisons": [
+        {
+          "phrase": "von dem",
+          "spoken": "von-dm̩ / vom",
+          "type": "assimilation",
+          "note": "快语速中 von dem 常弱读并同化为轻短的 vom 或 von-dm̩。"
+        },
+        {
+          "phrase": "haben",
+          "spoken": "ham / ha-bm̩ [haːm]",
+          "type": "elision",
+          "note": "句末 haben 在日常口语中常同化吞音为 ham 或 ha-bm̩。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +483,7 @@
       "startTime": 95.44,
       "endTime": 96.4,
       "german": "– Jacques!",
-      "chinese": "——雅克！"
+      "chinese": "– 雅克！"
     },
     {
       "id": "c29",
@@ -235,7 +491,15 @@
       "startTime": 96.44,
       "endTime": 98.28,
       "german": "– Ja, warum denn nicht?",
-      "chinese": "– 是的，为什么不呢？"
+      "chinese": "– 嗯，为什么不呢？",
+      "liaisons": [
+        {
+          "phrase": "denn nicht",
+          "spoken": "denn nich [dɛn nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 词尾 t 常轻读或脱落，语气更轻松。"
+        }
+      ]
     }
   ]
 }

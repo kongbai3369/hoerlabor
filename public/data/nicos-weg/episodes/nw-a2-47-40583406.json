@@ -11,7 +11,7 @@
       "startTime": 7.64,
       "endTime": 9.44,
       "german": "– Schneller!",
-      "chinese": "- 快点！"
+      "chinese": "– 再快点！"
     },
     {
       "id": "c2",
@@ -19,7 +19,7 @@
       "startTime": 11.16,
       "endTime": 11.88,
       "german": "– Warte!",
-      "chinese": "- 等待！"
+      "chinese": "– 等等！"
     },
     {
       "id": "c3",
@@ -27,7 +27,7 @@
       "startTime": 11.92,
       "endTime": 14.0,
       "german": "– Oh nein. Nico!",
-      "chinese": "- 哦不。尼科！"
+      "chinese": "– 哎呀不好。Nico！"
     },
     {
       "id": "c4",
@@ -35,7 +35,15 @@
       "startTime": 14.36,
       "endTime": 15.0,
       "german": "– Du kannst es.",
-      "chinese": "– 你能做到。"
+      "chinese": "– 你能行的。",
+      "liaisons": [
+        {
+          "phrase": "kannst es",
+          "spoken": "kanns-tes [kanst‿ɛs]",
+          "type": "linking",
+          "note": "kannst 尾音 t 与 es 首元音跨词连读，直接滑成 kanns-tes。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +51,21 @@
       "startTime": 15.04,
       "endTime": 17.68,
       "german": "– Nein, kann ich nicht.",
-      "chinese": "– 不，我不能。"
+      "chinese": "– 不，我不行！",
+      "liaisons": [
+        {
+          "phrase": "kann ich",
+          "spoken": "kan-nich [kan‿ɪç]",
+          "type": "linking",
+          "note": "kann 尾音 n 与 ich 首元音连读，喉塞音弱化，连成 kan-nich。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 尾音 t 常弱读脱落，口语收尾常读成 nich。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +73,7 @@
       "startTime": 21.2,
       "endTime": 23.2,
       "german": "Oh Gott!",
-      "chinese": "天啊！"
+      "chinese": "天哪！"
     },
     {
       "id": "c7",
@@ -59,7 +81,7 @@
       "startTime": 28.64,
       "endTime": 29.96,
       "german": "– Danke.",
-      "chinese": "- 谢谢。"
+      "chinese": "– 谢谢。"
     },
     {
       "id": "c8",
@@ -67,7 +89,7 @@
       "startTime": 30.0,
       "endTime": 31.72,
       "german": "– Das war gut. Du bist …",
-      "chinese": "– 那很好。你是 …"
+      "chinese": "– 骑得真不错。你简直……"
     },
     {
       "id": "c9",
@@ -75,7 +97,7 @@
       "startTime": 31.76,
       "endTime": 32.96,
       "german": "– ... ein Naturtalent!",
-      "chinese": "——……天赋异禀！"
+      "chinese": "– ……是个天生奇才！"
     },
     {
       "id": "c10",
@@ -83,7 +105,7 @@
       "startTime": 33.0,
       "endTime": 33.92,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 是啊。"
     },
     {
       "id": "c11",
@@ -91,7 +113,27 @@
       "startTime": 34.24,
       "endTime": 36.28,
       "german": "Letzte Woche konntest du noch gar nicht Fahrrad fahren.",
-      "chinese": "上周你甚至不能骑自行车。"
+      "chinese": "上周你都还完全不会骑自行车呢。",
+      "liaisons": [
+        {
+          "phrase": "konntest du",
+          "spoken": "konn-tes-tu [ˈkɔntəst‿duː]",
+          "type": "contraction",
+          "note": "konntest 的 st 与 du 融合连读，口语常弱化为 konntes-tu。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "nicht 尾音 t 在辅音前常弱读脱落，听感接近 nich。"
+        },
+        {
+          "phrase": "fahren",
+          "spoken": "fah-rn̩ [ˈfaːʁən]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化与前面 r 顺滑连缀成鼻音，勿重读尾音节。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +141,15 @@
       "startTime": 36.32,
       "endTime": 38.28,
       "german": "Und das war richtig gut. Toll!",
-      "chinese": "那真的很好。伟大的！"
+      "chinese": "刚才骑得可真棒，太厉害了！",
+      "liaisons": [
+        {
+          "phrase": "Und das",
+          "spoken": "Un-das [ʊn‿das]",
+          "type": "elision",
+          "note": "und 尾音 d 与 das 的 d 合并同化，弱读成 un-das。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +157,7 @@
       "startTime": 38.32,
       "endTime": 39.28,
       "german": "– Danke …",
-      "chinese": "- 谢谢 …"
+      "chinese": "– 谢谢……"
     },
     {
       "id": "c14",
@@ -115,7 +165,7 @@
       "startTime": 39.32,
       "endTime": 40.48,
       "german": "Das macht Spaß!",
-      "chinese": "那很有趣！"
+      "chinese": "这太好玩了！"
     },
     {
       "id": "c15",
@@ -123,7 +173,7 @@
       "startTime": 42.08,
       "endTime": 44.0,
       "german": "– Selma, warum …",
-      "chinese": "– 塞尔玛，为什么……"
+      "chinese": "– Selma，为什么……"
     },
     {
       "id": "c16",
@@ -131,7 +181,15 @@
       "startTime": 44.72,
       "endTime": 46.88,
       "german": "warum wollen deine Eltern nicht, dass wir uns sehen?",
-      "chinese": "为什么你的父母不想让我们见面？"
+      "chinese": "为什么你父母不想让我们见面？",
+      "liaisons": [
+        {
+          "phrase": "sehen",
+          "spoken": "sehn [zeːn]",
+          "type": "elision",
+          "note": "sehen 在自然口语中常弱读缩成单音节 sehn，不必分两拍。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +197,7 @@
       "startTime": 47.12,
       "endTime": 48.12,
       "german": "– Was?",
-      "chinese": "- 什么？"
+      "chinese": "– 什么？"
     },
     {
       "id": "c18",
@@ -147,7 +205,7 @@
       "startTime": 48.28,
       "endTime": 49.84,
       "german": "Nein, das …",
-      "chinese": "不，那个……"
+      "chinese": "不，不是……"
     },
     {
       "id": "c19",
@@ -155,7 +213,15 @@
       "startTime": 50.36,
       "endTime": 52.72,
       "german": "Sie wollen nicht, dass ich mich alleine mit Männern treffe.",
-      "chinese": "他们不希望我单独见男人。"
+      "chinese": "他们不想让我单独跟男人见面。",
+      "liaisons": [
+        {
+          "phrase": "dass ich",
+          "spoken": "da-ssich [das‿ɪç]",
+          "type": "linking",
+          "note": "dass 尾音 s 直接连向 ich 首元音，连读成 da-ssich。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +229,21 @@
       "startTime": 53.56,
       "endTime": 56.08,
       "german": "– Du bist erwachsen. Du kannst machen, was du willst!",
-      "chinese": "– 你是成年人了。你可以做任何你想做的事！"
+      "chinese": "– 你都是成年人了，想做什么就能做什么！",
+      "liaisons": [
+        {
+          "phrase": "bist erwachsen",
+          "spoken": "bis-terwachsen [bɪst‿ɛɐ̯ˈvaksn̩]",
+          "type": "linking",
+          "note": "bist 尾音 t 与 erwachsen 首元音直接连读，省去中间顿挫。"
+        },
+        {
+          "phrase": "machen",
+          "spoken": "mach-n̩ [ˈmaxn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 的 e 脱落，直接同化为鼻音成音节，听感短促。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +251,21 @@
       "startTime": 56.12,
       "endTime": 58.56,
       "german": "– Bei uns kann ich als Frau nicht einfach so jemanden treffen.",
-      "chinese": "– 作为一个女人，我不能在这里遇到这样的人。"
+      "chinese": "– 在我们那儿，我作为一个女生可不能就这么随便跟人见面。",
+      "liaisons": [
+        {
+          "phrase": "kann ich",
+          "spoken": "kan-nich [kan‿ɪç]",
+          "type": "linking",
+          "note": "kann 尾音 n 与 ich 首元音顺滑连读，听感接近 kan-nich。"
+        },
+        {
+          "phrase": "nicht einfach",
+          "spoken": "nich-teinfach [nɪçt‿ˈaɪ̯nfax]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与 einfach 首元音跨词连读，喉塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +273,15 @@
       "startTime": 58.6,
       "endTime": 59.76,
       "german": "Das geht nicht.",
-      "chinese": "那是行不通的。"
+      "chinese": "那样是不行的。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 尾音 t 在口语中常弱读脱落，听感接近 nich。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +289,15 @@
       "startTime": 60.2,
       "endTime": 63.32,
       "german": "– Als meine Eltern jung waren, durften sie sich auch nicht sehen, aber heute ...",
-      "chinese": "– 当我父母年轻的时候，他们也不被允许见面，但是今天......"
+      "chinese": "– 我父母年轻的时候，他们也不被允许私下见面，但如今……",
+      "liaisons": [
+        {
+          "phrase": "nicht sehen",
+          "spoken": "nich-sehn [nɪç‿zeːn]",
+          "type": "elision",
+          "note": "nicht 尾音 t 在 s 前脱落，与缩读的 sehn 连成 nich-sehn。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +305,21 @@
       "startTime": 63.36,
       "endTime": 65.68,
       "german": "– Bei uns ist das heute auch noch so. Meine Eltern …",
-      "chinese": "——今天的我们也一样。我的父母..."
+      "chinese": "– 在我们那儿今天也还是这样。我父母……",
+      "liaisons": [
+        {
+          "phrase": "ist das",
+          "spoken": "is-das [ɪs‿das]",
+          "type": "elision",
+          "note": "ist 尾音 t 在 das 前常弱读脱落，直接连成 is-das。"
+        },
+        {
+          "phrase": "heute auch",
+          "spoken": "heu-te-auch [ˈhɔʏ̯tə‿aʊ̯x]",
+          "type": "linking",
+          "note": "heute 尾音与 auch 首元音之间喉塞音弱化，滑音自然过渡。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +327,21 @@
       "startTime": 65.72,
       "endTime": 68.12,
       "german": "– Ich komme mit meinen Eltern auch nicht zurecht.",
-      "chinese": "– 我和父母也相处不好。"
+      "chinese": "– 我跟我父母也处不来。",
+      "liaisons": [
+        {
+          "phrase": "komme",
+          "spoken": "komm [kɔm]",
+          "type": "elision",
+          "note": "日常口语中 ich komme 常省去词尾 -e，读感接近 komm。"
+        },
+        {
+          "phrase": "Eltern auch",
+          "spoken": "El-ter-nauch [ˈɛltɐn‿aʊ̯x]",
+          "type": "linking",
+          "note": "Eltern 尾音 n 直接连读 auch 首元音，省去元音前喉塞顿挫。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +349,7 @@
       "startTime": 68.2,
       "endTime": 69.52,
       "german": "– Wieso auch?",
-      "chinese": "- 为什么？"
+      "chinese": "– 为什么说“也”呢？"
     },
     {
       "id": "c27",
@@ -219,7 +357,7 @@
       "startTime": 69.56,
       "endTime": 70.92,
       "german": "Ich liebe meine Eltern.",
-      "chinese": "我爱我的父母。"
+      "chinese": "我很爱我的父母。"
     },
     {
       "id": "c28",
@@ -227,7 +365,7 @@
       "startTime": 72.52,
       "endTime": 73.56,
       "german": "– Aber …?",
-      "chinese": "- 但 …？"
+      "chinese": "– 但是……？"
     },
     {
       "id": "c29",
@@ -235,7 +373,15 @@
       "startTime": 74.64,
       "endTime": 78.08,
       "german": "– In Syrien hat der Mann bis heute in einigen traditionellen Familien",
-      "chinese": "– 在叙利亚，直到今天，男人仍然存在于一些传统家庭中"
+      "chinese": "– 在叙利亚的一些传统家庭里，直到今天男人还是",
+      "liaisons": [
+        {
+          "phrase": "heute in",
+          "spoken": "heu-te-in [ˈhɔʏ̯tə‿ɪn]",
+          "type": "linking",
+          "note": "heute 与 in 元音之间不加明显喉塞音，顺滑过渡连读。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +389,15 @@
       "startTime": 78.12,
       "endTime": 79.56,
       "german": "andere Pflichten als die Frau.",
-      "chinese": "除妻子以外的其他职责。"
+      "chinese": "承担着跟女人不同的职责。",
+      "liaisons": [
+        {
+          "phrase": "Pflichten als",
+          "spoken": "Pflich-tn̩-als [ˈpflɪçtn̩‿als]",
+          "type": "linking",
+          "note": "Pflichten 成音节鼻音尾音直接滑向 als 首元音，连成一气。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +405,21 @@
       "startTime": 79.8,
       "endTime": 81.88,
       "german": "Die Frau hat zum Beispiel Aufgaben im Haushalt,",
-      "chinese": "例如，女人有家务劳动，"
+      "chinese": "比如，女人负责操持家务，",
+      "liaisons": [
+        {
+          "phrase": "zum",
+          "spoken": "zum [tsʊm]",
+          "type": "contraction",
+          "note": "介词 zu 与定冠词 dem 融合缩略为高频词 zum。"
+        },
+        {
+          "phrase": "Aufgaben im",
+          "spoken": "Auf-ga-bm̩-im [ˈaʊ̯fɡaːbm̩‿ɪm]",
+          "type": "assimilation",
+          "note": "-ben 同化为双唇鼻音 bm̩，并直接滑向 im 首元音。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +427,15 @@
       "startTime": 81.92,
       "endTime": 83.4,
       "german": "der Mann geht arbeiten.",
-      "chinese": "那人去上班了。"
+      "chinese": "男人则出去工作。",
+      "liaisons": [
+        {
+          "phrase": "arbeiten",
+          "spoken": "ar-bei-tn̩ [ˈaʁbaɪ̯tn̩]",
+          "type": "assimilation",
+          "note": "t 后词尾 -en 的 e 脱落，同化为成音节鼻音 tn̩ 收尾。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +443,15 @@
       "startTime": 83.64,
       "endTime": 87.2,
       "german": "Meine Familie erwartet von mir, dass ich unsere Tradition respektiere.",
-      "chinese": "我的家人希望我尊重我们的传统。"
+      "chinese": "我的家人希望我尊重我们的传统。",
+      "liaisons": [
+        {
+          "phrase": "dass ich",
+          "spoken": "da-ssich [das‿ɪç]",
+          "type": "linking",
+          "note": "dass 尾音 s 与 ich 首元音连读，听感融成 da-ssich。"
+        }
+      ]
     },
     {
       "id": "c34",
@@ -275,7 +459,7 @@
       "startTime": 87.52,
       "endTime": 88.96,
       "german": "– Na ja.",
-      "chinese": "- 那好吧。"
+      "chinese": "– 好吧。"
     },
     {
       "id": "c35",
@@ -283,7 +467,15 @@
       "startTime": 91.48,
       "endTime": 93.52,
       "german": "Hast du dieses Mal die Wahrheit gesagt?",
-      "chinese": "这次你说实话了吗？"
+      "chinese": "那你这次说实话了吗？",
+      "liaisons": [
+        {
+          "phrase": "Hast du",
+          "spoken": "has-tu / has-te [hast‿duː / hastə]",
+          "type": "contraction",
+          "note": "hast du 在日常口语中常融合缩略为 haste，极高频需重点听辨。"
+        }
+      ]
     },
     {
       "id": "c36",
@@ -291,7 +483,15 @@
       "startTime": 93.68,
       "endTime": 95.72,
       "german": "Wissen deine Eltern, wo du bist?",
-      "chinese": "你的父母知道你在哪里吗？"
+      "chinese": "你父母知道你在哪儿吗？",
+      "liaisons": [
+        {
+          "phrase": "Wissen",
+          "spoken": "Wis-sn̩ [ˈvɪsn̩]",
+          "type": "assimilation",
+          "note": "s 后 -en 弱化脱落 e，同化为鼻音成音节 sn̩。"
+        }
+      ]
     },
     {
       "id": "c37",
@@ -299,7 +499,15 @@
       "startTime": 98.32,
       "endTime": 100.04,
       "german": "– Los, noch mal!",
-      "chinese": "– 来吧，再来一次！"
+      "chinese": "– 走吧，再来一次！",
+      "liaisons": [
+        {
+          "phrase": "noch mal",
+          "spoken": "noch-mal [nɔx‿maːl]",
+          "type": "assimilation",
+          "note": "noch 与 mal 在口语中常连缀成一气，节奏紧密。"
+        }
+      ]
     }
   ]
 }

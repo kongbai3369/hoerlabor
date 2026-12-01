@@ -11,7 +11,21 @@
       "startTime": 11.04,
       "endTime": 15.0,
       "german": "– Yanis! Iss nicht so viele Süßigkeiten! Iss lieber mehr Obst!",
-      "chinese": "——雅尼斯！别吃那么多甜食！最好多吃水果！"
+      "chinese": "– 雅尼斯！别吃那么多甜食！还是多吃点水果吧！",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "口语中 nicht 词尾 -t 常脱落，轻读作 nich，顺滑衔接后面的 so。"
+        },
+        {
+          "phrase": "Süßigkeiten",
+          "spoken": "Sü-ßig-kei-tn̩ [ˈzyːsɪçkaɪ̯tn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在 t 后弱化为成音节鼻音 [n̩]，干脆收尾。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,15 @@
       "startTime": 15.8,
       "endTime": 17.16,
       "german": "– Es ist kein Obst da!",
-      "chinese": "– 没有水果！"
+      "chinese": "– 这儿根本没有水果啊！",
+      "liaisons": [
+        {
+          "phrase": "Es ist",
+          "spoken": "e-s‿ist [ɛs‿ɪst]",
+          "type": "linking",
+          "note": "es 词尾 s 与 ist 词首元音连读，消除喉塞音停顿，听感像 e-sist。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,15 @@
       "startTime": 18.6,
       "endTime": 20.32,
       "german": "– Wer sollte Obst kaufen?",
-      "chinese": "– 谁应该买水果？"
+      "chinese": "– 本来该谁去买水果的？",
+      "liaisons": [
+        {
+          "phrase": "kaufen",
+          "spoken": "kau-fn̩ [ˈkaʊ̯fn̩]",
+          "type": "assimilation",
+          "note": "kaufen 词尾 -en 在唇齿音 f 后弱读脱落元音 e，直接带出鼻音收尾。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +65,7 @@
       "startTime": 21.0,
       "endTime": 22.08,
       "german": "– Yanis!",
-      "chinese": "——雅尼斯！"
+      "chinese": "– 雅尼斯！"
     },
     {
       "id": "c5",
@@ -43,7 +73,7 @@
       "startTime": 22.52,
       "endTime": 24.08,
       "german": "– Oh, stimmt.",
-      "chinese": "– 哦，是的。"
+      "chinese": "– 哦，对哦。"
     },
     {
       "id": "c6",
@@ -51,7 +81,21 @@
       "startTime": 24.24,
       "endTime": 28.2,
       "german": "Ich wollte Äpfel, Bananen und Birnen kaufen, aber ich habe es vergessen.",
-      "chinese": "我想买苹果、香蕉和梨，但我忘了。"
+      "chinese": "我本来想买苹果、香蕉和梨的，但我给忘了。",
+      "liaisons": [
+        {
+          "phrase": "aber ich",
+          "spoken": "a-bɐ‿ich [ˈaːbɐ‿ɪç]",
+          "type": "linking",
+          "note": "aber 词尾 -er 弱化为 [ɐ]，直接连读后面的 ich，不断开。"
+        },
+        {
+          "phrase": "habe es",
+          "spoken": "ha-b‿es [haːb‿ɛs]",
+          "type": "elision",
+          "note": "habe 词尾 -e 在非重读的 es 前弱化，常连读压缩成轻快的 hab-es。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +103,21 @@
       "startTime": 29.08,
       "endTime": 32.96,
       "german": "Aber Fleisch und Gemüse vom Grill sind doch auch gesund.",
-      "chinese": "但烤肉和蔬菜也很健康。"
+      "chinese": "不过烤肉和烤蔬菜也很健康呀。",
+      "liaisons": [
+        {
+          "phrase": "vom",
+          "spoken": "vom [fɔm]",
+          "type": "contraction",
+          "note": "介词 von 与定冠词 dem 缩略为 vom，轻读带过。"
+        },
+        {
+          "phrase": "doch auch",
+          "spoken": "do-ch‿auch [dɔx‿aʊ̯x]",
+          "type": "linking",
+          "note": "doch 词尾擦音与 auch 词首双元音连读，减少喉塞音断开感。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +125,15 @@
       "startTime": 33.08,
       "endTime": 35.24,
       "german": "Und dazu so ein leckerer Kartoffelsalat ...",
-      "chinese": "还有这么美味的土豆沙拉……"
+      "chinese": "再配上这么美味的土豆沙拉……",
+      "liaisons": [
+        {
+          "phrase": "so ein",
+          "spoken": "so‿ein [zoː‿aɪ̯n]",
+          "type": "linking",
+          "note": "两个相邻元音连读滑音，快语速中常弱化喉塞音，听感接近 so‿ein。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +141,21 @@
       "startTime": 35.52,
       "endTime": 37.56,
       "german": "– Hm, ja. Kartoffelsalat macht auch gar nicht dick.",
-      "chinese": "– 嗯，是的。土豆沙拉根本不会让你发胖。"
+      "chinese": "– 嗯，是啊。土豆沙拉可一点儿都不会让人长胖呢。",
+      "liaisons": [
+        {
+          "phrase": "macht auch",
+          "spoken": "mach-t‿auch [maxt‿aʊ̯x]",
+          "type": "linking",
+          "note": "macht 词尾 t 与 auch 词首元音连读，消除停顿，读如 mach-tauch。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在句中常弱读脱落，轻读为 nich，重音留给后面的 dick。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +163,15 @@
       "startTime": 38.48,
       "endTime": 40.28,
       "german": "– Wir sind doch im Urlaub.",
-      "chinese": "– 我们正在度假。"
+      "chinese": "– 我们这不正在度假嘛。",
+      "liaisons": [
+        {
+          "phrase": "im",
+          "spoken": "im [ɪm]",
+          "type": "contraction",
+          "note": "介词 in 与定冠词 dem 缩略融合为 im，在句中轻读带过。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +179,21 @@
       "startTime": 41.32,
       "endTime": 44.32,
       "german": "– Wir sind nicht im Urlaub. Wir spielen Fußball!",
-      "chinese": "– 我们不是在度假。我们正在踢足球！"
+      "chinese": "– 我们才不是在度假，我们是在踢足球！",
+      "liaisons": [
+        {
+          "phrase": "nicht im",
+          "spoken": "nich-t‿im [nɪçt‿ɪm]",
+          "type": "linking",
+          "note": "nicht 词尾 t 与缩略词 im 连读，听感像 nich-tim。"
+        },
+        {
+          "phrase": "spielen",
+          "spoken": "spie-ln̩ [ˈʃpiːln̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 [n̩]，省去中间的 e，节奏紧凑。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +201,15 @@
       "startTime": 46.32,
       "endTime": 48.88,
       "german": "– Ab morgen essen wir gesund!",
-      "chinese": "– 从明天开始我们要吃得健康！"
+      "chinese": "– 从明天起我们吃得健康点！",
+      "liaisons": [
+        {
+          "phrase": "essen wir",
+          "spoken": "es-sn̩ wir [ˈɛsn̩ viːɐ̯]",
+          "type": "assimilation",
+          "note": "essen 词尾 -en 弱化为成音节鼻音 [n̩]，顺滑衔接后面的 wir。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +217,7 @@
       "startTime": 50.92,
       "endTime": 53.28,
       "german": "– Au! Ah!",
-      "chinese": "– 噢！呃！"
+      "chinese": "– 哎呦！啊！"
     }
   ]
 }

@@ -11,7 +11,15 @@
       "startTime": 11.76,
       "endTime": 13.28,
       "german": "– Hast du schon im Schrank geschaut?",
-      "chinese": "– 你已经看过衣柜了吗？"
+      "chinese": "– 你在柜子里找过了吗？",
+      "liaisons": [
+        {
+          "phrase": "Hast du",
+          "spoken": "has-te / has-tu [ˈhastə]",
+          "type": "contraction",
+          "note": "口语中 hast 与 du 常融合缩略，听感接近 haste。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,7 @@
       "startTime": 13.32,
       "endTime": 14.44,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 找过了。"
     },
     {
       "id": "c3",
@@ -27,7 +35,15 @@
       "startTime": 14.64,
       "endTime": 19.0,
       "german": "– Vielleicht unter der Tastatur oder hinter dem Drucker?",
-      "chinese": "– 也许在键盘下面或打印机后面？"
+      "chinese": "– 会不会在键盘底下或者打印机后面？",
+      "liaisons": [
+        {
+          "phrase": "Tastatur oder",
+          "spoken": "Tas-ta-tu-ro-der [tastaˈtuːɐ̯‿ˈoːdɐ]",
+          "type": "linking",
+          "note": "前词尾音 -r 与 oder 首元音跨词连读，减弱喉塞音。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +51,7 @@
       "startTime": 24.04,
       "endTime": 25.4,
       "german": "– Nichts!",
-      "chinese": "- 没有什么！"
+      "chinese": "– 什么都没有！"
     },
     {
       "id": "c5",
@@ -43,7 +59,21 @@
       "startTime": 26.24,
       "endTime": 29.72,
       "german": "– Hier im Regal sehe ich auch nichts.",
-      "chinese": "– 我在架子上也没有看到任何东西。"
+      "chinese": "– 架子上这边我也什么都没看到。",
+      "liaisons": [
+        {
+          "phrase": "Hier im",
+          "spoken": "hie-rim [hiːɐ̯‿ɪm]",
+          "type": "linking",
+          "note": "hier 尾音与 im 跨词连读，听感顺滑不断开。"
+        },
+        {
+          "phrase": "sehe ich",
+          "spoken": "seh-ich [ˈzeː‿ɪç]",
+          "type": "elision",
+          "note": "口语中 sehe 词尾 -e 常弱读脱落，直接连成 seh-ich。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +81,21 @@
       "startTime": 29.84,
       "endTime": 31.76,
       "german": "– Dann ist es wohl nicht da.",
-      "chinese": "– 那么它可能不存在。"
+      "chinese": "– 那它大概不在这里吧。",
+      "liaisons": [
+        {
+          "phrase": "ist es",
+          "spoken": "is-tes [ˈɪst‿əs]",
+          "type": "linking",
+          "note": "ist 尾音 t 与弱读代词 es 顺滑连读。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "口语中 nicht 词尾 -t 常弱读脱落，听感接近 nich。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +103,7 @@
       "startTime": 31.8,
       "endTime": 34.04,
       "german": "– Doch, es muss da sein, ganz sicher.",
-      "chinese": "– 是的，它肯定在那里。"
+      "chinese": "– 不，肯定就在这儿，绝对错不了。"
     },
     {
       "id": "c8",
@@ -67,7 +111,15 @@
       "startTime": 34.12,
       "endTime": 36.0,
       "german": "Einen Moment bitte!",
-      "chinese": "请稍等一下！"
+      "chinese": "请等一下！",
+      "liaisons": [
+        {
+          "phrase": "Einen Moment",
+          "spoken": "ein’n Mo-ment [aɪ̯n̩ moˈmɛnt]",
+          "type": "elision",
+          "note": "einen 词尾 -en 常弱化压缩为单鼻音节奏，紧接 Moment。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +127,15 @@
       "startTime": 50.6,
       "endTime": 52.4,
       "german": "Ich habe es gefunden!",
-      "chinese": "我找到了！"
+      "chinese": "我找到了！",
+      "liaisons": [
+        {
+          "phrase": "habe es",
+          "spoken": "hab’s / ha-bes [ˈhaːb‿əs]",
+          "type": "contraction",
+          "note": "快语速中 habe 省去词尾 -e 并与弱读 es 缩略连读。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +143,15 @@
       "startTime": 54.2,
       "endTime": 56.24,
       "german": "– Das ist der Fahrradladen!",
-      "chinese": "– 这是自行车店！"
+      "chinese": "– 这就是那家自行车店！",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 跨词连读，起句节奏紧凑。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +159,7 @@
       "startTime": 59.44,
       "endTime": 62.32,
       "german": "– Ja, stimmt. Aber vorübergehend geschlossen …",
-      "chinese": "- 是的，没错。但暂时关闭..."
+      "chinese": "– 对，没错。不过现在暂停营业……"
     },
     {
       "id": "c12",
@@ -99,7 +167,7 @@
       "startTime": 62.36,
       "endTime": 63.6,
       "german": "– Geschlossen?",
-      "chinese": "- 关门了？"
+      "chinese": "– 关门了？"
     },
     {
       "id": "c13",
@@ -107,7 +175,15 @@
       "startTime": 63.92,
       "endTime": 66.48,
       "german": "– Ja, zu. Geschlossen. Yara ist nicht da.",
-      "chinese": "– 是的，也是。关闭。雅拉不在。"
+      "chinese": "– 对，关着门，歇业了。雅拉不在这里。",
+      "liaisons": [
+        {
+          "phrase": "ist nicht",
+          "spoken": "is nich [ɪs nɪç]",
+          "type": "elision",
+          "note": "快语速中 ist 和 nicht 词尾 -t 常双双弱读脱落。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +191,21 @@
       "startTime": 68.04,
       "endTime": 69.76,
       "german": "– Aber das kann nicht sein. Wo ist Yara?",
-      "chinese": "——但事实并非如此。雅拉在哪里？"
+      "chinese": "– 可这怎么可能呢？雅拉去哪儿了？",
+      "liaisons": [
+        {
+          "phrase": "kann nicht",
+          "spoken": "kann nich [kan nɪç]",
+          "type": "elision",
+          "note": "句中 nicht 词尾 -t 在口语中常弱读脱落，与 kann 紧凑衔接。"
+        },
+        {
+          "phrase": "Wo ist",
+          "spoken": "wo-ist [voː‿ɪst]",
+          "type": "linking",
+          "note": "元音间喉塞音弱化，wo 与 ist 连贯滑读。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +213,7 @@
       "startTime": 71.88,
       "endTime": 73.24,
       "german": "– Endlich!",
-      "chinese": "- 最后！"
+      "chinese": "– 终于好了！"
     },
     {
       "id": "c16",
@@ -131,7 +221,15 @@
       "startTime": 73.28,
       "endTime": 74.96,
       "german": "– Und die Quittung bitte.",
-      "chinese": "– 请提供收据。"
+      "chinese": "– 这是您的收据，请拿好。",
+      "liaisons": [
+        {
+          "phrase": "Und die",
+          "spoken": "un die [ʊn diː]",
+          "type": "elision",
+          "note": "und 词尾 -d 在辅音 d 前常弱读脱落，直接连读。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +237,15 @@
       "startTime": 77.08,
       "endTime": 78.96,
       "german": "– Schönen Tag noch.",
-      "chinese": "- 祝你今天过得愉快。"
+      "chinese": "– 祝您今天愉快。",
+      "liaisons": [
+        {
+          "phrase": "Schönen Tag",
+          "spoken": "schö-nn̩ Tag [ˈʃøːn̩ taːk]",
+          "type": "assimilation",
+          "note": "schönen 词尾 -en 常弱化压缩为鼻音延长，顺接 Tag。"
+        }
+      ]
     }
   ]
 }

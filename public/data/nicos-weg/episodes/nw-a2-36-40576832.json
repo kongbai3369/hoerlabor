@@ -11,7 +11,7 @@
       "startTime": 6.76,
       "endTime": 8.28,
       "german": "– Auf Sie, Inge!",
-      "chinese": "– 敬你，英格！"
+      "chinese": "– 敬您，英格！"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 8.52,
       "endTime": 11.64,
       "german": "– Auf gute Gesellschaft und gutes Essen!",
-      "chinese": "– 为好伙伴和美味佳肴干杯！"
+      "chinese": "– 为愉快的相伴和美味佳肴干杯！",
+      "liaisons": [
+        {
+          "phrase": "und gutes",
+          "spoken": "un gutes [ʊn ˈɡuːtəs]",
+          "type": "elision",
+          "note": "在辅音 g 前，und 尾音 d 常弱读脱落，读作 un gutes。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,21 @@
       "startTime": 12.96,
       "endTime": 16.6,
       "german": "– Gute Gesellschaft ist eine Sache, die ich sehr schätze.",
-      "chinese": "– 好的陪伴是我非常看重的一件事。"
+      "chinese": "– 令人愉快的陪伴是我非常珍视的东西。",
+      "liaisons": [
+        {
+          "phrase": "ist eine",
+          "spoken": "is-teine [ɪst‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "ist 词尾 t 与 eine 词首元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "die ich",
+          "spoken": "die-ich [diː‿ɪç]",
+          "type": "linking",
+          "note": "长元音 iː 与短元音 ɪ 顺滑连接，不加生硬停顿。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +57,15 @@
       "startTime": 17.08,
       "endTime": 18.44,
       "german": "Und gutes Essen auch.",
-      "chinese": "还有美味的食物。"
+      "chinese": "美味佳肴也是。",
+      "liaisons": [
+        {
+          "phrase": "Essen auch",
+          "spoken": "Es-se-nauch [ˈɛsn̩‿aʊ̯x]",
+          "type": "linking",
+          "note": "Essen 词尾鼻音 n 与 auch 词首元音连读，节奏连贯。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +73,21 @@
       "startTime": 18.6,
       "endTime": 20.92,
       "german": "Und jetzt hab ich beides.",
-      "chinese": "现在我两者都有了。"
+      "chinese": "而现在，这两样我都拥有了。",
+      "liaisons": [
+        {
+          "phrase": "Und jetzt",
+          "spoken": "Un jetz [ʊn jɛt͡s]",
+          "type": "elision",
+          "note": "连词 und 尾音 d 与 jetzt 尾音 t 在快语速中常同步弱化脱落。"
+        },
+        {
+          "phrase": "hab ich",
+          "spoken": "ha-bich [haːp‿ɪç]",
+          "type": "elision",
+          "note": "habe 省去词尾 -e 为 hab，并与 ich 顺滑连读为 ha-bich。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +95,15 @@
       "startTime": 24.36,
       "endTime": 28.24,
       "german": "– Konditor ist der Beruf, den Sie gelernt haben.",
-      "chinese": "– 糕点师是你学到的职业。"
+      "chinese": "– 西点师是您当年学过的手艺。",
+      "liaisons": [
+        {
+          "phrase": "gelernt haben",
+          "spoken": "gelern-t-ham [ɡəˈlɛʁnt‿haːm]",
+          "type": "assimilation",
+          "note": "动词 haben 常同化为 ham 或 ha-bm̩，与 gelernt 紧凑连读。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +111,15 @@
       "startTime": 28.28,
       "endTime": 30.88,
       "german": "Warum sind Sie jetzt Restaurantbesitzer?",
-      "chinese": "为什么你现在是餐馆老板？"
+      "chinese": "那您现在怎么当起餐厅老板了呢？",
+      "liaisons": [
+        {
+          "phrase": "sind Sie",
+          "spoken": "sin-Sie [zɪn ziː]",
+          "type": "assimilation",
+          "note": "提问语速较快时 sind 词尾 t 常弱化脱落，直接滑向 Sie。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +127,21 @@
       "startTime": 31.0,
       "endTime": 34.52,
       "german": "– Nun, meine Eltern hatten ein kleines Bistro in Hamburg.",
-      "chinese": "– 嗯，我父母在汉堡有一家小酒馆。"
+      "chinese": "– 嗯，我父母以前在汉堡开了一家小餐馆。",
+      "liaisons": [
+        {
+          "phrase": "hatten ein",
+          "spoken": "hat-tn̩-ein [ˈhatn̩‿aɪ̯n]",
+          "type": "linking",
+          "note": "hatten 弱化为成音节 n̩ 后，直接与不定冠词 ein 连读。"
+        },
+        {
+          "phrase": "Bistro in",
+          "spoken": "Bistro-in [bɪsˈtʁoː‿ɪn]",
+          "type": "linking",
+          "note": "Bistro 尾元音与介词 in 词首元音顺滑连接，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +149,15 @@
       "startTime": 35.12,
       "endTime": 37.92,
       "german": "Mein Vater war ein Mann, der Essen liebte.",
-      "chinese": "我的父亲是一个热爱美食的人。"
+      "chinese": "我父亲是个极其热爱美食的人。",
+      "liaisons": [
+        {
+          "phrase": "war ein",
+          "spoken": "wa-rein [vaːɐ̯‿aɪ̯n]",
+          "type": "linking",
+          "note": "war 词尾与非重读的 ein 连读，避免元音前生硬起音。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +165,21 @@
       "startTime": 37.96,
       "endTime": 41.28,
       "german": "Später durfte ich dann selber kochen und backen",
-      "chinese": "后来我被允许自己做饭和烘焙"
+      "chinese": "后来我也得以自己动手做菜和烘焙，",
+      "liaisons": [
+        {
+          "phrase": "durfte ich",
+          "spoken": "durf-tich [ˈdʊʁft‿ɪç]",
+          "type": "elision",
+          "note": "durfte 词尾弱音 e 在 ich 前常省略，直接以 t 与 ich 连读。"
+        },
+        {
+          "phrase": "und backen",
+          "spoken": "un back-n̩ [ʊn ˈbakn̩]",
+          "type": "elision",
+          "note": "und 在辅音 b 前吞去 d，backen 词尾 -en 弱化为成音节 n̩。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +187,21 @@
       "startTime": 41.56,
       "endTime": 44.56,
       "german": "und habe schließlich eine Ausbildung zum Konditor gemacht.",
-      "chinese": "并最终成为一名糕点师。"
+      "chinese": "最终还接受了西点师的职业培训。",
+      "liaisons": [
+        {
+          "phrase": "und habe",
+          "spoken": "un hab [ʊn haːp]",
+          "type": "elision",
+          "note": "und 尾音 d 弱读脱落，同时 habe 在句中轻快带过。"
+        },
+        {
+          "phrase": "zum",
+          "spoken": "zum [t͡sʊm]",
+          "type": "contraction",
+          "note": "zu 与 dem 的标准缩略形式，比完整拼读更自然紧凑。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +209,15 @@
       "startTime": 44.72,
       "endTime": 49.32,
       "german": "– Aber immer die gleichen Kuchen zu backen, das war dann nicht mehr genug?",
-      "chinese": "– 但是一遍又一遍地烘烤相同的蛋糕还不够吗？"
+      "chinese": "– 可总是一成不变地烤同样的蛋糕，后来就满足不了您了吧？",
+      "liaisons": [
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mehr [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "nicht 在辅音 m 前常脱落词尾 t，轻快过渡到 mehr。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +225,7 @@
       "startTime": 49.36,
       "endTime": 50.28,
       "german": "– Genau.",
-      "chinese": "- 确切地。"
+      "chinese": "– 没错。"
     },
     {
       "id": "c14",
@@ -115,7 +233,21 @@
       "startTime": 50.32,
       "endTime": 54.88,
       "german": "Ich habe neben meinem Beruf als Konditor auch noch als Restaurantkritiker gearbeitet",
-      "chinese": "除了担任糕点师之外，我还担任过餐厅评论家"
+      "chinese": "在当西点师之余，我还兼职做过美食评论家，",
+      "liaisons": [
+        {
+          "phrase": "Beruf als",
+          "spoken": "Beru-fals [bəˈʁuːf‿als]",
+          "type": "linking",
+          "note": "Beruf 词尾 f 与 als 词首元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "noch als",
+          "spoken": "no-chals [nɔx‿als]",
+          "type": "linking",
+          "note": "noch 词尾 ch 与 als 词首元音连读，语流连贯不卡顿。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +255,15 @@
       "startTime": 55.0,
       "endTime": 58.28,
       "german": "und bin durch das ganze Land gereist. Sogar nach Frankreich.",
-      "chinese": "并走遍了全国各地。甚至去法国。"
+      "chinese": "走遍了全国各地，甚至还去过法国。",
+      "liaisons": [
+        {
+          "phrase": "und bin",
+          "spoken": "un bin [ʊn bɪn]",
+          "type": "elision",
+          "note": "在双唇音 b 前，und 词尾的 d 常弱读脱落，读作 un bin。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +271,15 @@
       "startTime": 59.08,
       "endTime": 60.32,
       "german": "Wissen Sie,",
-      "chinese": "你知道吗，"
+      "chinese": "您知道吗，",
+      "liaisons": [
+        {
+          "phrase": "Wissen Sie",
+          "spoken": "Wis-sn̩ Sie [ˈvɪsn̩ ziː]",
+          "type": "assimilation",
+          "note": "wissen 词尾 -en 弱读为成音节 n̩，与 Sie 紧接连读。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +287,21 @@
       "startTime": 60.8,
       "endTime": 63.92,
       "german": "Frankreich ist ein Land, das ich liebe.",
-      "chinese": "法国是我热爱的国家。"
+      "chinese": "法国是一个我深爱的国度。",
+      "liaisons": [
+        {
+          "phrase": "ist ein",
+          "spoken": "is-tein [ɪst‿aɪ̯n]",
+          "type": "linking",
+          "note": "ist 词尾 t 与 ein 词首元音连读，减弱喉塞音。"
+        },
+        {
+          "phrase": "das ich",
+          "spoken": "da-sich [das‿ɪç]",
+          "type": "linking",
+          "note": "关系代词 das 词尾 s 与 ich 词首元音连读。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +309,15 @@
       "startTime": 64.08,
       "endTime": 66.16,
       "german": "– Sie lieben ’ne Menge …",
-      "chinese": "– 他们非常爱……"
+      "chinese": "– 您喜爱的事物可真不少啊……",
+      "liaisons": [
+        {
+          "phrase": "’ne",
+          "spoken": "’ne [nə]",
+          "type": "contraction",
+          "note": "口语中把 eine 缩略为 ’ne，轻短依附在动词 lieben 之后。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +325,21 @@
       "startTime": 66.92,
       "endTime": 70.88,
       "german": "– Ich denke, irgendwann wollte ich dann nicht mehr kritisieren.",
-      "chinese": "– 我想在某些时候我不想再批评了。"
+      "chinese": "– 我想，到了某个时候，我就不想再只做挑刺评论的人了。",
+      "liaisons": [
+        {
+          "phrase": "wollte ich",
+          "spoken": "woll-tich [ˈvɔlt‿ɪç]",
+          "type": "elision",
+          "note": "wollte 词尾弱音 e 在 ich 前常省略，直接以 t 与 ich 连读。"
+        },
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mehr [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "nicht 在辅音 m 前常吞去词尾 t，读作 nich mehr。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +347,15 @@
       "startTime": 70.92,
       "endTime": 72.32,
       "german": "Ich wollte es besser machen.",
-      "chinese": "我想做得更好。"
+      "chinese": "我想自己把餐厅做得更好。",
+      "liaisons": [
+        {
+          "phrase": "wollte es",
+          "spoken": "woll-tes [ˈvɔlt‿əs]",
+          "type": "elision",
+          "note": "wollte 词尾 e 与弱读代词 es 融合连读，省去中间停顿。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +363,15 @@
       "startTime": 72.68,
       "endTime": 76.0,
       "german": "Also habe ich mein erstes Restaurant eröffnet.",
-      "chinese": "所以我开了我的第一家餐厅。"
+      "chinese": "于是我就开了自己的第一家餐厅。",
+      "liaisons": [
+        {
+          "phrase": "habe ich",
+          "spoken": "ha-bich [haːp‿ɪç]",
+          "type": "elision",
+          "note": "口语中 habe 省去词尾 -e 为 hab，并与 ich 连读为 ha-bich。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +379,7 @@
       "startTime": 76.04,
       "endTime": 77.72,
       "german": "– Das klingt wirklich spannend.",
-      "chinese": "– 这听起来真的很令人兴奋。"
+      "chinese": "– 这听起来确实很有意思。"
     },
     {
       "id": "c23",
@@ -187,7 +387,15 @@
       "startTime": 77.76,
       "endTime": 80.4,
       "german": "– Na ja, es klingt romantischer, als es ist.",
-      "chinese": "– 嗯，听起来比实际更浪漫。"
+      "chinese": "– 嗯，听起来比实际情况浪漫多了。",
+      "liaisons": [
+        {
+          "phrase": "als es ist",
+          "spoken": "al-se-sist [als‿əs‿ɪst]",
+          "type": "linking",
+          "note": "als、es 与 ist 连续跨词连读，句末 t 轻读带过。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +403,7 @@
       "startTime": 81.52,
       "endTime": 83.04,
       "german": "Zahlen, bitte!",
-      "chinese": "请付款！"
+      "chinese": "请结账！"
     },
     {
       "id": "c25",
@@ -203,7 +411,15 @@
       "startTime": 83.52,
       "endTime": 86.32,
       "german": "Selbstverständlich lade ich Sie ein!",
-      "chinese": "我当然邀请你了！"
+      "chinese": "这顿当然由我来请您！",
+      "liaisons": [
+        {
+          "phrase": "lade ich",
+          "spoken": "la-dich [laːt‿ɪç]",
+          "type": "elision",
+          "note": "lade 词尾弱音 e 在 ich 前常省略，与 d 直接连读为 la-dich。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +427,7 @@
       "startTime": 86.36,
       "endTime": 86.84,
       "german": "– Aber …",
-      "chinese": "- 但 …"
+      "chinese": "– 可是……"
     },
     {
       "id": "c27",
@@ -219,7 +435,15 @@
       "startTime": 86.88,
       "endTime": 89.6,
       "german": "– Keine Widerrede! Ich lade Sie natürlich ein.",
-      "chinese": "——没有异议！我当然邀请你。"
+      "chinese": "– 别跟我客气！当然是由我来请您。",
+      "liaisons": [
+        {
+          "phrase": "lade Sie",
+          "spoken": "lad Sie [laːt ziː]",
+          "type": "elision",
+          "note": "快语速中 lade 词尾非重读 e 常轻化甚至省略，语气更干脆。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +451,21 @@
       "startTime": 90.04,
       "endTime": 93.04,
       "german": "Sie sind eine Frau, die man einladen muss.",
-      "chinese": "你是一个需要被邀请的女人。"
+      "chinese": "您是一位值得让人请客款待的女士。",
+      "liaisons": [
+        {
+          "phrase": "sind eine",
+          "spoken": "sin-deine [zɪnt‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "sind 词尾辅音与 eine 词首元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "man einladen",
+          "spoken": "ma-neinladen [man‿ˈaɪ̯nlaːdn̩]",
+          "type": "linking",
+          "note": "man 词尾鼻音 n 与 einladen 词首元音顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +473,15 @@
       "startTime": 98.28,
       "endTime": 99.52,
       "german": "– Alles in Ordnung?",
-      "chinese": "- 一切都好吗？"
+      "chinese": "– 您没事吧？",
+      "liaisons": [
+        {
+          "phrase": "Alles in Ordnung",
+          "spoken": "Al-le-si-nOrdnung [ˈaləs‿ɪn‿ˈɔʁdnʊŋ]",
+          "type": "linking",
+          "note": "alles 的 s 与 in 连读，in 的 n 再与 Ordnung 词首连读。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +489,7 @@
       "startTime": 100.44,
       "endTime": 102.08,
       "german": "– Mein Portemonnaie ...",
-      "chinese": "– 我的钱包..."
+      "chinese": "– 我的钱包……"
     },
     {
       "id": "c31",
@@ -251,7 +497,15 @@
       "startTime": 104.08,
       "endTime": 106.08,
       "german": "Ich habe es im Hotel vergessen.",
-      "chinese": "我把它忘在酒店了。"
+      "chinese": "我把它忘在酒店里了。",
+      "liaisons": [
+        {
+          "phrase": "habe es",
+          "spoken": "ha-bes / habs",
+          "type": "elision",
+          "note": "口语中 habe 与 es 常合读压缩为 ha-bes 甚至 habs。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +513,15 @@
       "startTime": 106.28,
       "endTime": 108.28,
       "german": "– Kein Problem, ich übernehme das.",
-      "chinese": "– 没问题，我会处理的。"
+      "chinese": "– 没关系，这顿我来付吧。",
+      "liaisons": [
+        {
+          "phrase": "ich übernehme",
+          "spoken": "i-chübernehme [ɪç‿yːbɐˈneːmə]",
+          "type": "linking",
+          "note": "ich 尾音 ç 与 übernehme 词首圆唇元音 ü 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +529,15 @@
       "startTime": 108.44,
       "endTime": 112.12,
       "german": "– Also, das ist mir … das ist mir sehr peinlich!",
-      "chinese": "– 嗯，我……我很尴尬！"
+      "chinese": "– 哎呀，这真是……这真是太让我不好意思了！",
+      "liaisons": [
+        {
+          "phrase": "das ist mir",
+          "spoken": "da-sis-mia [das‿ɪs miːɐ̯]",
+          "type": "elision",
+          "note": "das 与 ist 连读且 ist 尾音 t 在 m 前脱落，整体非常紧凑。"
+        }
+      ]
     },
     {
       "id": "c34",
@@ -275,7 +545,15 @@
       "startTime": 112.44,
       "endTime": 114.44,
       "german": "Ich gebe Ihnen das Geld natürlich zurück.",
-      "chinese": "当然，我会把钱还给你。"
+      "chinese": "这笔钱我当然会还给您的。",
+      "liaisons": [
+        {
+          "phrase": "gebe Ihnen",
+          "spoken": "geb Ihnen [ɡeːp‿ˈiːnən]",
+          "type": "elision",
+          "note": "gebe 词尾 e 在 Ihnen 前常省去或弱化，直接连读。"
+        }
+      ]
     },
     {
       "id": "c35",
@@ -283,7 +561,7 @@
       "startTime": 114.48,
       "endTime": 115.2,
       "german": "– Stimmt so.",
-      "chinese": "- 留着零钱吧。"
+      "chinese": "– 不用找了。"
     },
     {
       "id": "c36",
@@ -291,7 +569,7 @@
       "startTime": 115.24,
       "endTime": 115.72,
       "german": "– Danke.",
-      "chinese": "- 谢谢。"
+      "chinese": "– 谢谢。"
     },
     {
       "id": "c37",
@@ -299,7 +577,15 @@
       "startTime": 116.84,
       "endTime": 119.0,
       "german": "– Wann denn? Sie haben die Wette verloren.",
-      "chinese": "- 那什么时候？你赌输了。"
+      "chinese": "– 什么时候还呢？您可打赌输了。",
+      "liaisons": [
+        {
+          "phrase": "Sie haben",
+          "spoken": "Sie ham [ziː haːm]",
+          "type": "assimilation",
+          "note": "口语中 haben 常缩并同化为单音节 ham，语流更轻松。"
+        }
+      ]
     },
     {
       "id": "c38",
@@ -307,7 +593,7 @@
       "startTime": 119.04,
       "endTime": 122.16,
       "german": "– Schon vergessen? Auf Wiedersehen, Jacques!",
-      "chinese": "– 已经忘记了？再见，雅克！"
+      "chinese": "– 这么快就忘了吗？再见，雅克！"
     },
     {
       "id": "c39",
@@ -315,7 +601,7 @@
       "startTime": 129.68,
       "endTime": 130.28,
       "german": "– So!",
-      "chinese": "——就这样！"
+      "chinese": "– 好啦！"
     },
     {
       "id": "c40",
@@ -323,7 +609,7 @@
       "startTime": 130.32,
       "endTime": 131.28,
       "german": "– Danke.",
-      "chinese": "- 谢谢。"
+      "chinese": "– 谢谢。"
     },
     {
       "id": "c41",
@@ -331,7 +617,7 @@
       "startTime": 132.12,
       "endTime": 133.32,
       "german": "– Jetzt.",
-      "chinese": "- 现在。"
+      "chinese": "– 就现在。"
     },
     {
       "id": "c42",
@@ -339,7 +625,21 @@
       "startTime": 134.92,
       "endTime": 137.72,
       "german": "– Ich rufe Sie auf diesem Handy an, Inge.",
-      "chinese": "– 我用这个手机给你打电话，英格。"
+      "chinese": "– 我就打您这个手机号，英格。",
+      "liaisons": [
+        {
+          "phrase": "rufe Sie",
+          "spoken": "ruf Sie [ʁuːf ziː]",
+          "type": "elision",
+          "note": "口语中 rufe 词尾 -e 常弱读省略，直接由 f 过渡到 Sie。"
+        },
+        {
+          "phrase": "Handy an",
+          "spoken": "Han-dy-an [ˈhɛndi‿an]",
+          "type": "linking",
+          "note": "Handy 尾元音 i 与可分前缀 an 连读，减弱喉塞音。"
+        }
+      ]
     }
   ]
 }

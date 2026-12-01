@@ -11,7 +11,21 @@
       "startTime": 9.48,
       "endTime": 11.52,
       "german": "– Das war der beste Abend seit langer Zeit.",
-      "chinese": "——那是很长一段时间以来最美好的一个夜晚。"
+      "chinese": "– 这真是好久以来最棒的一个夜晚了。",
+      "liaisons": [
+        {
+          "phrase": "beste Abend",
+          "spoken": "bes-te-Abend [ˈbɛstə‿ˈaːbn̩t]",
+          "type": "linking",
+          "note": "beste 尾音 e 与 Abend 首元音衔接，减少词间停顿。"
+        },
+        {
+          "phrase": "Abend",
+          "spoken": "a-bm̩t [ˈaːbm̩t]",
+          "type": "assimilation",
+          "note": "Abend 口语中 -en 常弱化并与 b 同化为双唇鼻音。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,15 @@
       "startTime": 11.6,
       "endTime": 13.04,
       "german": "– Das finde ich auch.",
-      "chinese": "- 我同意。"
+      "chinese": "– 我也觉得。",
+      "liaisons": [
+        {
+          "phrase": "finde ich",
+          "spoken": "fin-dich [fɪnt‿ɪç]",
+          "type": "elision",
+          "note": "日常口语中 finde 词尾 -e 常脱落，与 ich 连读作 fin-dich。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,21 @@
       "startTime": 14.4,
       "endTime": 17.12,
       "german": "Erinnerst du dich noch an die tollen Partys damals?",
-      "chinese": "你还记得当年那些盛大的聚会吗？"
+      "chinese": "你还记得当年那些超棒的派对吗？",
+      "liaisons": [
+        {
+          "phrase": "Erinnerst du",
+          "spoken": "Er-in-ner-stu [ɛɐ̯ˈɪnɐst‿duː]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与 du 融合成连贯的 stu/ste 音。"
+        },
+        {
+          "phrase": "noch an",
+          "spoken": "no-chan [nɔx‿an]",
+          "type": "linking",
+          "note": "noch 尾音 x 与介词 an 首元音连读，跳过喉塞音。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +71,7 @@
       "startTime": 17.16,
       "endTime": 18.08,
       "german": "– Oh ja.",
-      "chinese": "- 哦是的。"
+      "chinese": "– 哦，当然记得。"
     },
     {
       "id": "c5",
@@ -43,7 +79,15 @@
       "startTime": 18.12,
       "endTime": 20.24,
       "german": "Unsere Nachbarn haben einiges mitgemacht.",
-      "chinese": "我们的邻居经历了很多。"
+      "chinese": "我们邻居当年可没少遭罪。",
+      "liaisons": [
+        {
+          "phrase": "haben einiges",
+          "spoken": "ha-bm̩-einiges [ˈhaːbm̩‿ˈaɪ̯nɪɡəs]",
+          "type": "assimilation",
+          "note": "haben 同化为成音节鼻音，再顺滑连读后面的 einiges。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +95,15 @@
       "startTime": 20.28,
       "endTime": 23.48,
       "german": "Zum Glück haben sie sich selten über die laute Musik aufgeregt.",
-      "chinese": "幸运的是，他们很少因为吵闹的音乐而感到不安。"
+      "chinese": "好在他们很少因为音乐太吵而生气。",
+      "liaisons": [
+        {
+          "phrase": "selten über",
+          "spoken": "sel-tn̩-über [ˈzɛltn̩‿ˈyːbɐ]",
+          "type": "linking",
+          "note": "selten 词尾弱化为成音节鼻音后，直接滑向元音 über。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +111,21 @@
       "startTime": 23.8,
       "endTime": 27.0,
       "german": "– Die Partys im Pudelclub, das waren die tollsten.",
-      "chinese": "– 贵宾犬俱乐部的聚会是最棒的。"
+      "chinese": "– 贵宾犬俱乐部的派对才是最棒的。",
+      "liaisons": [
+        {
+          "phrase": "im",
+          "spoken": "im [ɪm]",
+          "type": "contraction",
+          "note": "介词 in 与定冠词 dem 缩略融合，在句中轻读带过。"
+        },
+        {
+          "phrase": "tollsten",
+          "spoken": "tolls-tn̩ [ˈtɔlstn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 tn̩，不必刻意发出 e 音。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +133,21 @@
       "startTime": 28.2,
       "endTime": 31.08,
       "german": "Wir sind nie vor Sonnenaufgang nach Hause gegangen.",
-      "chinese": "我们从未在日出之前回家。"
+      "chinese": "我们每次不到天亮绝不回家。",
+      "liaisons": [
+        {
+          "phrase": "sind nie",
+          "spoken": "sin-nie [zɪn‿niː]",
+          "type": "elision",
+          "note": "sind 词尾 d 在 n 前常弱读脱落，与 nie 鼻音连成一片。"
+        },
+        {
+          "phrase": "nach Hause",
+          "spoken": "na-chause [naːx‿ˈhaʊ̯zə]",
+          "type": "assimilation",
+          "note": "快语速中 Hause 词首 h 常弱化，与 nach 尾音顺滑连缀。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +155,27 @@
       "startTime": 31.16,
       "endTime": 34.24,
       "german": "– Und man ist nach einer guten Feier auch nie alleine nach Hause gegangen.",
-      "chinese": "– 在一场盛大的庆祝活动之后，你永远不会独自回家。"
+      "chinese": "– 而且一场尽兴的派对结束后，也从来不会一个人孤零零地回家。",
+      "liaisons": [
+        {
+          "phrase": "ist nach",
+          "spoken": "is-nach [ɪs‿naːx]",
+          "type": "elision",
+          "note": "ist 词尾 -t 在辅音 n 前常脱落弱读，使句子更紧凑。"
+        },
+        {
+          "phrase": "nach einer",
+          "spoken": "na-cheiner [naːx‿ˈaɪ̯nɐ]",
+          "type": "linking",
+          "note": "nach 尾音与 einer 首元音直接拼读，弱化喉塞音。"
+        },
+        {
+          "phrase": "guten",
+          "spoken": "gu-tn̩ [ˈɡuːtn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 tn̩，收尾轻快干脆。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +183,15 @@
       "startTime": 34.28,
       "endTime": 36.84,
       "german": "– Du vielleicht nicht. Ich war immer brav.",
-      "chinese": "– 也许不是你。我一直都很好。"
+      "chinese": "– 也许你是那样，我可一直很乖的。",
+      "liaisons": [
+        {
+          "phrase": "war immer",
+          "spoken": "wa-rimmer [vaːɐ̯‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "war 词尾弱化 r 与 immer 首元音连读，避免生硬停顿。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +199,15 @@
       "startTime": 38.12,
       "endTime": 40.08,
       "german": "– Ich vermisse die alten Zeiten.",
-      "chinese": "– 我怀念以前的时光。"
+      "chinese": "– 我好怀念以前的日子啊。",
+      "liaisons": [
+        {
+          "phrase": "alten",
+          "spoken": "al-tn̩ [ˈaltn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化脱落，变为成音节鼻音 tn̩。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +215,21 @@
       "startTime": 40.4,
       "endTime": 44.32,
       "german": "– Ja, manches davon vermisse ich und manches auch nicht.",
-      "chinese": "– 是的，有些我想念，有些则不。"
+      "chinese": "– 是啊，有些事我挺怀念的，有些嘛就不太怀念了。",
+      "liaisons": [
+        {
+          "phrase": "vermisse ich",
+          "spoken": "ver-mis-sich [fɛɐ̯ˈmɪs‿ɪç]",
+          "type": "elision",
+          "note": "口语中 vermisse 词尾 -e 常弱化脱落，并与 ich 连读。"
+        },
+        {
+          "phrase": "manches auch",
+          "spoken": "man-che-sauch [ˈmançəs‿aʊ̯x]",
+          "type": "linking",
+          "note": "manches 尾音 s 与 auch 首元音连读，听感如连成一体。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +237,15 @@
       "startTime": 44.36,
       "endTime": 45.36,
       "german": "– Was meinst du?",
-      "chinese": "- 你怎么认为？"
+      "chinese": "– 你什么意思呀？",
+      "liaisons": [
+        {
+          "phrase": "meinst du",
+          "spoken": "mein-stu / meins-te [ˈmaɪ̯nst‿duː]",
+          "type": "contraction",
+          "note": "高频疑问连读，meinst 与 du 融合成 mein-stu 或 meins-te。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +253,7 @@
       "startTime": 45.4,
       "endTime": 46.92,
       "german": "– Na ja, ich bin doch glücklich.",
-      "chinese": "– 嗯，毕竟我很高兴。"
+      "chinese": "– 哎呀，我现在过得挺幸福的呀。"
     },
     {
       "id": "c15",
@@ -123,7 +261,21 @@
       "startTime": 46.96,
       "endTime": 49.6,
       "german": "Wieso sollte ich also irgendetwas anderes vermissen?",
-      "chinese": "那么我为什么要错过其他东西呢？"
+      "chinese": "那我干嘛还要去怀念别的东西呢？",
+      "liaisons": [
+        {
+          "phrase": "sollte ich",
+          "spoken": "soll-tich [ˈzɔltə‿ɪç]",
+          "type": "linking",
+          "note": "sollte 词尾轻读并与 ich 首元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "etwas anderes",
+          "spoken": "et-wa-sandres [ˈɛtvas‿ˈandəʁəs]",
+          "type": "linking",
+          "note": "etwas 尾音 s 与 anderes 首元音连读，长句节奏更顺。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +283,15 @@
       "startTime": 50.2,
       "endTime": 53.32,
       "german": "– Du kannst nur glücklich sein, wenn du etwas vermissen kannst.",
-      "chinese": "– 只有当你能错过一些东西时，你才会感到快乐。"
+      "chinese": "– 只有心有所念，你才会懂得什么是幸福。",
+      "liaisons": [
+        {
+          "phrase": "du etwas",
+          "spoken": "du-etwas [duː‿ˈɛtvas]",
+          "type": "linking",
+          "note": "元音相邻弱化喉塞音，从 du 顺滑过渡到 etwas。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +299,15 @@
       "startTime": 53.68,
       "endTime": 57.12,
       "german": "– Ja, du warst schon immer die Klügere von uns beiden.",
-      "chinese": "– 是的，你一直是我们两个人中最聪明的一个。"
+      "chinese": "– 是是是，我们俩里面你向来更聪明。",
+      "liaisons": [
+        {
+          "phrase": "von uns",
+          "spoken": "fo-nuns [fɔn‿ʊns]",
+          "type": "linking",
+          "note": "介词 von 尾音 n 与代词 uns 首元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +315,7 @@
       "startTime": 57.16,
       "endTime": 58.52,
       "german": "– Blödsinn.",
-      "chinese": "——废话。"
+      "chinese": "– 胡说。"
     },
     {
       "id": "c19",
@@ -155,7 +323,15 @@
       "startTime": 74.28,
       "endTime": 76.32,
       "german": "Ich mag deinen Laden.",
-      "chinese": "我喜欢你的店。"
+      "chinese": "我挺喜欢你的小店的。",
+      "liaisons": [
+        {
+          "phrase": "deinen",
+          "spoken": "dei-nən / dein [ˈdaɪ̯nən]",
+          "type": "elision",
+          "note": "快语速下 deinen 词尾常弱化合并，读感接近单音节 dein。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +339,15 @@
       "startTime": 76.88,
       "endTime": 78.08,
       "german": "– Ich auch.",
-      "chinese": "- 我也是。"
+      "chinese": "– 我也是。",
+      "liaisons": [
+        {
+          "phrase": "Ich auch",
+          "spoken": "i-chauch [ɪç‿aʊ̯x]",
+          "type": "linking",
+          "note": "ich 尾音与 auch 首元音直接连读，是日常高频短句连音。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +355,15 @@
       "startTime": 78.68,
       "endTime": 80.04,
       "german": "– Mach’s gut.",
-      "chinese": "- 小心。"
+      "chinese": "– 保重啊。",
+      "liaisons": [
+        {
+          "phrase": "Mach’s",
+          "spoken": "machs [maxs]",
+          "type": "contraction",
+          "note": "mach es 缩略融合为单音节 mach’s，道别时轻快干脆。"
+        }
+      ]
     }
   ]
 }

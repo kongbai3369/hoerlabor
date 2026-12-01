@@ -11,7 +11,21 @@
       "startTime": 6.68,
       "endTime": 11.0,
       "german": "– Es gibt doch nichts Schöneres als Radfahren. Pure Freiheit!",
-      "chinese": "– 没有什么比骑自行车更美丽的了。纯粹的自由！"
+      "chinese": "– 没有什么比骑自行车更惬意了。纯粹的自由！",
+      "liaisons": [
+        {
+          "phrase": "Schöneres als",
+          "spoken": "Schöne-re-sals [ˈʃøːnəʁəs‿als]",
+          "type": "linking",
+          "note": "词尾 -s 直接连读到元音开头的 als，喉塞音弱化，听起来像“re-sals”。"
+        },
+        {
+          "phrase": "nichts",
+          "spoken": "nichs [nɪçs]",
+          "type": "elision",
+          "note": "快语速中 ç 与 s 之间的 t 常脱落，听感接近“nichs”。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -27,7 +41,7 @@
       "startTime": 12.32,
       "endTime": 13.92,
       "german": "– Pure Körperkraft!",
-      "chinese": "——纯粹的体力！"
+      "chinese": "– 纯粹的体力！"
     },
     {
       "id": "c4",
@@ -35,7 +49,7 @@
       "startTime": 13.96,
       "endTime": 14.68,
       "german": "– Pure Körperkraft!",
-      "chinese": "——纯粹的体力！"
+      "chinese": "– 纯粹的体力！"
     },
     {
       "id": "c5",
@@ -43,7 +57,7 @@
       "startTime": 14.72,
       "endTime": 16.16,
       "german": "– Ah! – Ah … Ha?",
-      "chinese": "- 呃！ – 啊……哈？"
+      "chinese": "– 啊！ – 啊……哈？"
     },
     {
       "id": "c6",
@@ -51,7 +65,21 @@
       "startTime": 16.68,
       "endTime": 21.16,
       "german": "– Es gibt doch nichts Schöneres als Radfahren. Pure ... Freiheit!",
-      "chinese": "– 没有什么比骑自行车更美丽的了。纯粹的……自由！"
+      "chinese": "– 没有什么比骑自行车更惬意了。纯粹的……自由！",
+      "liaisons": [
+        {
+          "phrase": "Schöneres als",
+          "spoken": "Schöne-re-sals [ˈʃøːnəʁəs‿als]",
+          "type": "linking",
+          "note": "词尾 -s 与 als 的首元音连读，跟读时不要在两词之间停顿。"
+        },
+        {
+          "phrase": "nichts",
+          "spoken": "nichs [nɪçs]",
+          "type": "elision",
+          "note": "口语常省去中间的 t 音，读成轻快的“nichs”。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -67,7 +95,21 @@
       "startTime": 23.76,
       "endTime": 28.16,
       "german": "– Es gibt doch nichts Schöneres als Radfahren. Pure Freiheit!",
-      "chinese": "– 没有什么比骑自行车更美丽的了。纯粹的自由！"
+      "chinese": "– 没有什么比骑自行车更惬意了。纯粹的自由！",
+      "liaisons": [
+        {
+          "phrase": "Schöneres als",
+          "spoken": "Schöne-re-sals [ˈʃøːnəʁəs‿als]",
+          "type": "linking",
+          "note": "词尾 -s 顺滑连入 als，弱化元音前喉塞音。"
+        },
+        {
+          "phrase": "nichts",
+          "spoken": "nichs [nɪçs]",
+          "type": "elision",
+          "note": "快语速中 t 在擦音之间脱落，读作“nichs”。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -83,7 +125,7 @@
       "startTime": 29.48,
       "endTime": 30.68,
       "german": "– Pure Körperkraft!",
-      "chinese": "——纯粹的体力！"
+      "chinese": "– 纯粹的体力！"
     },
     {
       "id": "c11",
@@ -91,7 +133,7 @@
       "startTime": 30.92,
       "endTime": 32.84,
       "german": "– Pure Körperkraft! – Ah!",
-      "chinese": "——纯粹的体力！ - 呃！"
+      "chinese": "– 纯粹的体力！ – 啊！"
     },
     {
       "id": "c12",
@@ -99,7 +141,15 @@
       "startTime": 33.16,
       "endTime": 35.2,
       "german": "– Oh nein, ist dir was passiert?",
-      "chinese": "——哦，不对，你是不是出了什么事情了？"
+      "chinese": "– 哦不，你没出什么事吧？",
+      "liaisons": [
+        {
+          "phrase": "ist dir",
+          "spoken": "is-dir [ɪs‿diːɐ̯]",
+          "type": "elision",
+          "note": "ist 在辅音 d 前常吞掉词尾 -t，连读成“is-dir”。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +157,15 @@
       "startTime": 35.24,
       "endTime": 38.48,
       "german": "– Nee, mir nicht. Aber mein Fahrrad …",
-      "chinese": "– 不，不是我。但我的自行车..."
+      "chinese": "– 没，我没事。但我的自行车……",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "日常口语及句尾处 nicht 常弱读吞掉 -t，听起来像“nich”。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +173,7 @@
       "startTime": 38.92,
       "endTime": 40.2,
       "german": "– Oh nein!",
-      "chinese": "- 哦不！"
+      "chinese": "– 哦不！"
     },
     {
       "id": "c15",
@@ -123,7 +181,15 @@
       "startTime": 42.64,
       "endTime": 45.24,
       "german": "– Muss ich hier etwa ein Fahrrad reparieren?",
-      "chinese": "– 我需要在这里修理自行车吗？"
+      "chinese": "– 难道我得在这里修自行车吗？",
+      "liaisons": [
+        {
+          "phrase": "Muss ich",
+          "spoken": "mus-sich [mʊs‿ɪç]",
+          "type": "linking",
+          "note": "词尾 ss 与代词 ich 直接连音，读起来像一个词“mus-sich”。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +197,7 @@
       "startTime": 46.32,
       "endTime": 48.12,
       "german": "– Wahnsinn! Yara ist …",
-      "chinese": "- 疯狂！雅拉是..."
+      "chinese": "– 太牛了！雅拉简直是……"
     },
     {
       "id": "c17",
@@ -139,7 +205,7 @@
       "startTime": 48.24,
       "endTime": 51.0,
       "german": "– … die Fahrradspezialistin!",
-      "chinese": "– …自行车专家！"
+      "chinese": "– ……自行车专家！"
     },
     {
       "id": "c18",
@@ -147,7 +213,15 @@
       "startTime": 51.24,
       "endTime": 53.44,
       "german": "– Weil ich Fahrräder liebe.",
-      "chinese": "– 因为我喜欢自行车。"
+      "chinese": "– 因为我喜欢自行车。",
+      "liaisons": [
+        {
+          "phrase": "Weil ich",
+          "spoken": "wei-lich [vaɪ̯l‿ɪç]",
+          "type": "linking",
+          "note": "词尾 -l 与 ich 顺滑连读，不带喉塞音，听感接近“wei-lich”。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +229,15 @@
       "startTime": 55.96,
       "endTime": 57.92,
       "german": "Ja, das gefällt dir, was?",
-      "chinese": "是的，你喜欢这样，不是吗？"
+      "chinese": "是吧，你挺喜欢这样，对不对？",
+      "liaisons": [
+        {
+          "phrase": "gefällt dir",
+          "spoken": "ge-fäll-dir [ɡəˈfɛldiːɐ̯]",
+          "type": "assimilation",
+          "note": "词尾 -t 与后面的 d 同化融合为一个齿龈塞音，连读成“gefäll-dir”。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +245,7 @@
       "startTime": 57.96,
       "endTime": 59.12,
       "german": "– Ja!",
-      "chinese": "- 是的！"
+      "chinese": "– 是的！"
     },
     {
       "id": "c21",
@@ -171,7 +253,7 @@
       "startTime": 59.4,
       "endTime": 63.36,
       "german": "Repariere alte Fahrräder, kaputte Bremsen, defektes Licht, platte Reifen,",
-      "chinese": "修理旧自行车、坏掉的刹车、坏掉的车灯、漏气的轮胎，"
+      "chinese": "修理旧自行车、失灵的刹车、坏掉的车灯、漏气的轮胎，"
     },
     {
       "id": "c22",
@@ -179,7 +261,7 @@
       "startTime": 63.4,
       "endTime": 64.68,
       "german": "gebrochene Herzen.",
-      "chinese": "破碎的心。"
+      "chinese": "还有破碎的心。"
     },
     {
       "id": "c23",
@@ -187,7 +269,21 @@
       "startTime": 65.32,
       "endTime": 68.0,
       "german": "– Hör auf, Max! Das ist ein furchtbarer Text.",
-      "chinese": "– 停下来，麦克斯！这是一篇可怕的文字。"
+      "chinese": "– 别念了，麦克斯！这文案太糟糕了。",
+      "liaisons": [
+        {
+          "phrase": "Hör auf",
+          "spoken": "hö-rauf [høːɐ̯‿aʊ̯f]",
+          "type": "linking",
+          "note": "元音化的词尾 -r 顺滑滑入 auf，不要在两词间生硬断开。"
+        },
+        {
+          "phrase": "Das ist ein",
+          "spoken": "da-sis-tein [das‿ɪst‿aɪ̯n]",
+          "type": "linking",
+          "note": "高频三词连读，das 的 -s 连入 ist，ist 的 -t 再连入 ein。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +291,21 @@
       "startTime": 68.36,
       "endTime": 70.4,
       "german": "– Ich weiß nicht, was du hast. Du sagst doch, du brauchst Werbung.",
-      "chinese": "– 我不知道你有什么。你说你需要广告。"
+      "chinese": "– 我真不知道你在挑什么。你不是说需要做广告吗。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "口语中 nicht 常省略词尾 -t，轻读为“nich”。"
+        },
+        {
+          "phrase": "sagst doch",
+          "spoken": "sags-doch [zaːksdɔx]",
+          "type": "elision",
+          "note": "处于 -gs 和 d- 之间的 -t 在快语速中常脱落，顺滑过渡为“sags-doch”。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +313,7 @@
       "startTime": 70.6,
       "endTime": 73.84,
       "german": "– Ja. Ich brauche gute, fantasievolle Werbung.",
-      "chinese": "- 是的。我需要好的、富有想象力的广告。"
+      "chinese": "– 对。我需要好的、有创意的广告。"
     },
     {
       "id": "c26",
@@ -211,7 +321,15 @@
       "startTime": 74.52,
       "endTime": 77.36,
       "german": "Herr Friese erhöht meine Miete. Also brauche ich mehr Kunden.",
-      "chinese": "弗里斯先生提高了我的房租。所以我需要更多的客户。"
+      "chinese": "弗里斯先生要涨我的房租了。所以我需要更多顾客。",
+      "liaisons": [
+        {
+          "phrase": "brauche ich",
+          "spoken": "brauch-ich [ˈbʁaʊ̯x‿ɪç]",
+          "type": "elision",
+          "note": "口语中第一人称词尾 -e 常脱落，直接将 ch 与 ich 连读为“brauch-ich”。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +337,21 @@
       "startTime": 77.4,
       "endTime": 79.0,
       "german": "Sonst muss ich den Laden schließen.",
-      "chinese": "不然我就得关店了。"
+      "chinese": "不然我就得关店了。",
+      "liaisons": [
+        {
+          "phrase": "Sonst",
+          "spoken": "sons [zɔns]",
+          "type": "elision",
+          "note": "在辅音 m 前，sonst 词尾的 -t 常弱读脱落，听作“sons”。"
+        },
+        {
+          "phrase": "muss ich",
+          "spoken": "mus-sich [mʊs‿ɪç]",
+          "type": "linking",
+          "note": "词尾 ss 直接连入 ich 的首元音，连读成“mus-sich”。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +359,15 @@
       "startTime": 79.68,
       "endTime": 81.72,
       "german": "– Du kannst vielleicht 'ne Werbeagentur beauftragen.",
-      "chinese": "– 也许你可以聘请一家广告公司。"
+      "chinese": "– 也许你可以委托一家广告公司来办。",
+      "liaisons": [
+        {
+          "phrase": "'ne",
+          "spoken": "'ne [nə]",
+          "type": "contraction",
+          "note": "不定冠词 eine 在日常口语中常缩略为非重读的 'ne，轻巧带过即可。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +375,21 @@
       "startTime": 82.28,
       "endTime": 84.44,
       "german": "– Weißt du, was das kostet? Das ist viel zu teuer.",
-      "chinese": "– 你知道这要花多少钱吗？那太贵了。"
+      "chinese": "– 你知道这要花多少钱吗？那太贵了。",
+      "liaisons": [
+        {
+          "phrase": "Weißt du",
+          "spoken": "weiß-tu / weiß-te [vaɪ̯stu]",
+          "type": "contraction",
+          "note": "动词词尾 -t 与主语 du 融合弱读，听感接近“weiß-tu / weiß-te”。"
+        },
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sis(t) [das‿ɪs]",
+          "type": "linking",
+          "note": "高频短语连读，-s 与 ist 无缝衔接，且 ist 词尾 -t 常弱化。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +397,7 @@
       "startTime": 84.76,
       "endTime": 86.36,
       "german": "Ich mache das lieber selbst.",
-      "chinese": "我宁愿自己做。"
+      "chinese": "我还是自己来做吧。"
     },
     {
       "id": "c31",
@@ -251,7 +405,7 @@
       "startTime": 86.64,
       "endTime": 90.44,
       "german": "Ich brauche ... zehn Prozent mehr Kunden.",
-      "chinese": "我需要……增加百分之十的客户。"
+      "chinese": "我需要……多出百分之十的顾客。"
     },
     {
       "id": "c32",
@@ -259,7 +413,21 @@
       "startTime": 91.24,
       "endTime": 92.92,
       "german": "– Das sind dann aber sehr viele, oder?",
-      "chinese": "– 但是他们有很多，对吧？"
+      "chinese": "– 那人数可就不少了，对吧？",
+      "liaisons": [
+        {
+          "phrase": "sind dann",
+          "spoken": "sin-dann [zɪndan]",
+          "type": "assimilation",
+          "note": "词尾 -d 与后面的 d 合并为一个清晰的 d 音，连读成“sin-dann”。"
+        },
+        {
+          "phrase": "dann aber",
+          "spoken": "dan-naber [dan‿ˈaːbɐ]",
+          "type": "linking",
+          "note": "词尾 -n 顺滑连入 aber 的首元音，避免明显喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +435,15 @@
       "startTime": 93.0,
       "endTime": 95.2,
       "german": "– Genau. Und wo erreicht man viele Menschen?",
-      "chinese": "- 确切地。哪里可以接触到很多人？"
+      "chinese": "– 没错。那去哪里才能触达这么多人呢？",
+      "liaisons": [
+        {
+          "phrase": "Und wo",
+          "spoken": "un-wo [ʊnvoː]",
+          "type": "elision",
+          "note": "连词 und 在辅音 w 前常弱读脱落词尾 -d，听感接近“un-wo”。"
+        }
+      ]
     },
     {
       "id": "c34",
@@ -275,7 +451,15 @@
       "startTime": 95.56,
       "endTime": 96.72,
       "german": "– Im Internet!",
-      "chinese": "- 在互联网上！"
+      "chinese": "– 在互联网上！",
+      "liaisons": [
+        {
+          "phrase": "Im Internet",
+          "spoken": "i-mInternet [ɪm‿ˈɪntɐnɛt]",
+          "type": "linking",
+          "note": "介词缩略 im 的尾音 -m 与 Internet 连音，读作“i-mInternet”。"
+        }
+      ]
     },
     {
       "id": "c35",
@@ -283,7 +467,7 @@
       "startTime": 97.56,
       "endTime": 98.56,
       "german": "– Ja!",
-      "chinese": "- 是的！"
+      "chinese": "– 是的！"
     }
   ]
 }

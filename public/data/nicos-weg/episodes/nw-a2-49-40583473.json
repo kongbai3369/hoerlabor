@@ -11,7 +11,15 @@
       "startTime": 11.0,
       "endTime": 11.96,
       "german": "– Hat’s geschmeckt?",
-      "chinese": "– 味道好吗？"
+      "chinese": "– 味道怎么样？",
+      "liaisons": [
+        {
+          "phrase": "Hat’s",
+          "spoken": "hats [hats]",
+          "type": "contraction",
+          "note": "hat es 缩略成 Hat’s，t 与 s 连成清塞擦音 [ts]，收尾短促利落。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 12.0,
       "endTime": 13.28,
       "german": "– Sehr gut, vielen Dank!",
-      "chinese": "– 很好，非常感谢！"
+      "chinese": "– 味道很好，非常感谢！",
+      "liaisons": [
+        {
+          "phrase": "vielen Dank",
+          "spoken": "vie-ln̩ Dank [ˈfiːln̩ daŋk]",
+          "type": "assimilation",
+          "note": "vielen 词尾 -en 弱化为成音节鼻音 [n̩]，顺滑过渡到 Dank。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,21 @@
       "startTime": 13.64,
       "endTime": 15.52,
       "german": "– Passt schon, geht aufs Haus.",
-      "chinese": "– 没关系，就在房子里。"
+      "chinese": "– 不用客气，这顿算店里请客。",
+      "liaisons": [
+        {
+          "phrase": "Passt schon",
+          "spoken": "pas-schon [pas ʃoːn]",
+          "type": "elision",
+          "note": "Passt 词尾的 t 在 schon 前常弱化脱落，直接滑成平滑的 [sʃ] 过渡。"
+        },
+        {
+          "phrase": "aufs",
+          "spoken": "aufs [aʊ̯fs]",
+          "type": "contraction",
+          "note": "auf das 缩略为 aufs，介词与中性定冠词融合成单音节。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +65,15 @@
       "startTime": 15.8,
       "endTime": 17.6,
       "german": "– Aber ich bin der böse Bruder. Schon vergessen?",
-      "chinese": "– 但我是坏兄弟。已经忘记了吗？"
+      "chinese": "– 可我是那个坏哥哥。忘了吗？",
+      "liaisons": [
+        {
+          "phrase": "Aber ich",
+          "spoken": "a-be-rich [ˈaːbɐ‿ɪç]",
+          "type": "linking",
+          "note": "Aber 词尾央元音 [ɐ] 在 fast 语速下带出轻 r 滑向 ich，减弱停顿。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +81,15 @@
       "startTime": 17.64,
       "endTime": 19.08,
       "german": "– Aber nicht mein böser Bruder.",
-      "chinese": "– 但不是我的坏兄弟。"
+      "chinese": "– 但你又不是我的坏哥哥。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "nicht 在日常口语中词尾的 -t 常弱读脱落，听起来接近 nich。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +97,7 @@
       "startTime": 19.12,
       "endTime": 19.88,
       "german": "– Danke.",
-      "chinese": "- 谢谢。"
+      "chinese": "– 谢谢。"
     },
     {
       "id": "c7",
@@ -59,7 +105,15 @@
       "startTime": 21.04,
       "endTime": 22.8,
       "german": "– Konntest du denn mit Nico reden?",
-      "chinese": "– 你能和尼科谈谈吗？"
+      "chinese": "– 那你后来能和尼科聊上吗？",
+      "liaisons": [
+        {
+          "phrase": "Konntest du",
+          "spoken": "konn-tes-du [ˈkɔntəst‿duː]",
+          "type": "assimilation",
+          "note": "Konntest 词尾 -st 与 du 词首 d 顺滑同化，常连读成 konn-tes-du。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +121,21 @@
       "startTime": 23.16,
       "endTime": 25.72,
       "german": "– Mehr oder weniger. Wir haben ja seit Jahren kaum Kontakt.",
-      "chinese": "- 或多或少。我们已经很多年没有太多联系了。"
+      "chinese": "– 算是吧。我们毕竟好几年几乎都没怎么联系了。",
+      "liaisons": [
+        {
+          "phrase": "Mehr oder",
+          "spoken": "meh-ro-der [ˈmeːɐ̯‿ˈoːdɐ]",
+          "type": "linking",
+          "note": "Mehr 词尾 r 在元音前恢复轻微颤音并与 oder 连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "haben 口语中词尾 -en 常同化为双唇鼻音 [m̩]，快读甚至近乎 ham。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +143,15 @@
       "startTime": 27.52,
       "endTime": 28.64,
       "german": "– Wieso eigentlich nicht?",
-      "chinese": "– 为什么不呢？"
+      "chinese": "– 到底是为什么呢？",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句尾 nicht 的 -t 在口语中常轻读甚至脱落，听感近乎 nich。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +159,21 @@
       "startTime": 29.4,
       "endTime": 30.96,
       "german": "– Das ist ’ne lange Geschichte.",
-      "chinese": "– 这是一个很长的故事。"
+      "chinese": "– 这事说来话长。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "Das 词尾 s 与 ist 词首元音跨词连读，ist 尾音 t 在 ’ne 前也常弱化。"
+        },
+        {
+          "phrase": "’ne",
+          "spoken": "ne [nə]",
+          "type": "contraction",
+          "note": "eine 在口语中截去词首 ei- 缩略为 ’ne，紧接前词轻读带过。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +181,7 @@
       "startTime": 31.44,
       "endTime": 32.4,
       "german": "– Hm.",
-      "chinese": "- 唔。"
+      "chinese": "– 嗯。"
     },
     {
       "id": "c12",
@@ -99,7 +189,15 @@
       "startTime": 43.76,
       "endTime": 45.2,
       "german": "Ich hab Zeit.",
-      "chinese": "我有时间。"
+      "chinese": "我有空。",
+      "liaisons": [
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hap [ɪç haːp]",
+          "type": "elision",
+          "note": "第一人称动词 habe 词尾 -e 在口语中常脱落为 hab，节奏更紧凑。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +205,21 @@
       "startTime": 48.4,
       "endTime": 53.44,
       "german": "– Ich bin der Älteste und war irgendwie schon immer der Lieblingssohn meiner Eltern.",
-      "chinese": "– 我是最大的儿子，不知何故一直是我父母最喜欢的儿子。"
+      "chinese": "– 我是家里老大，不知怎么的，一直以来都是爸妈最偏爱的儿子。",
+      "liaisons": [
+        {
+          "phrase": "und war",
+          "spoken": "un war [ʊn vaːɐ̯]",
+          "type": "elision",
+          "note": "und 词尾 -d 在辅音 w 前常弱读脱落，只留鼻音 n 连向 war。"
+        },
+        {
+          "phrase": "irgendwie",
+          "spoken": "ir-gn̩-wie [ˈɪʁɡn̩viː]",
+          "type": "elision",
+          "note": "irgendwie 中间的 d 在快速口语里常吞音，-en 弱化为成音节鼻音。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +227,15 @@
       "startTime": 53.68,
       "endTime": 56.16,
       "german": "Nach der Schule hab ich im Gegensatz zu Nico studiert",
-      "chinese": "放学后，我和尼科不同，学习了"
+      "chinese": "中学毕业后，我和尼科不一样，我去读了大学，",
+      "liaisons": [
+        {
+          "phrase": "hab ich",
+          "spoken": "ha-bich [haːb‿ɪç]",
+          "type": "linking",
+          "note": "hab 省略词尾 -e 后，b 在元音 ich 前恢复浊音并与之连读成 ha-bich。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +243,21 @@
       "startTime": 56.2,
       "endTime": 59.24,
       "german": "und das Studium dann mit ’ner sehr guten Note abgeschlossen.",
-      "chinese": "然后以非常好的成绩完成了学业。"
+      "chinese": "后来还以非常优异的成绩完成了大学学业。",
+      "liaisons": [
+        {
+          "phrase": "’ner",
+          "spoken": "ner [nɐ]",
+          "type": "contraction",
+          "note": "einer 缩略为 ’ner，在介词 mit 后轻读带过，压缩非重读音节。"
+        },
+        {
+          "phrase": "guten Note",
+          "spoken": "gu-tn̩ No-te [ˈɡuːtn̩ ˈnoːtə]",
+          "type": "assimilation",
+          "note": "guten 词尾 -en 弱化为成音节 [n̩]，与 Note 词首鼻音 [n] 无缝衔接。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +265,15 @@
       "startTime": 59.68,
       "endTime": 62.52,
       "german": "Dann bin ich nach Deutschland gegangen, um hier eine Firma zu gründen.",
-      "chinese": "然后我去了德国，在这里创办了一家公司。"
+      "chinese": "后来我来到德国，在这里创办了一家公司。",
+      "liaisons": [
+        {
+          "phrase": "bin ich",
+          "spoken": "bi-nich [bɪn‿ɪç]",
+          "type": "linking",
+          "note": "bin 词尾 n 与 ich 词首元音跨词连读成 bi-nich，消解元音前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +281,7 @@
       "startTime": 62.76,
       "endTime": 63.92,
       "german": "– Wow.",
-      "chinese": "-哇。"
+      "chinese": "– 哇。"
     },
     {
       "id": "c18",
@@ -147,7 +289,15 @@
       "startTime": 65.16,
       "endTime": 66.92,
       "german": "– Unsere Eltern waren sehr stolz,",
-      "chinese": "– 我们的父母非常自豪，"
+      "chinese": "– 我们父母当时非常自豪，",
+      "liaisons": [
+        {
+          "phrase": "Unsere Eltern",
+          "spoken": "un-sre_El-tern [ˈʊnzrə‿ˈɛltɐn]",
+          "type": "elision",
+          "note": "Unsere 中间非重读 e 常吞音缩成两音节 unsre，再顺滑连向 Eltern。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +305,21 @@
       "startTime": 66.96,
       "endTime": 71.88,
       "german": "denn sie wollten einen Arzt, Anwalt oder Geschäftsführer in der Familie haben.",
-      "chinese": "因为他们希望家里有一位医生、律师或企业经理。"
+      "chinese": "因为他们希望家里能出一位医生、律师或者公司总经理。",
+      "liaisons": [
+        {
+          "phrase": "einen Arzt",
+          "spoken": "ei-nn̩ Arzt [aɪ̯nn̩‿aʁtst]",
+          "type": "elision",
+          "note": "einen 口语中词尾 -en 常弱缩成短促鼻音 [n̩]，顺滑带出 Arzt。"
+        },
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "句尾 haben 发生双唇鼻音同化，读作闭口收尾的 ha-bm̩。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +327,15 @@
       "startTime": 73.92,
       "endTime": 75.0,
       "german": "Mein Vater hat immer gesagt:",
-      "chinese": "我父亲总是说："
+      "chinese": "我爸爸以前常说：",
+      "liaisons": [
+        {
+          "phrase": "hat immer",
+          "spoken": "ha-tim-mer [hat‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "hat 词尾 t 与 immer 词首元音跨词连读成 ha-tim-mer，语流不断开。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +343,7 @@
       "startTime": 75.04,
       "endTime": 79.8,
       "german": "„Ihr müsst Medizin, Maschinenbau oder Jura studieren. Das hat Zukunft.“",
-      "chinese": "“你必须学习医学、机械工程或法律。那是有前途的。”"
+      "chinese": "“你们得去学医、学机械制造或者学法律，那些专业才有前途。”"
     },
     {
       "id": "c22",
@@ -179,7 +351,15 @@
       "startTime": 80.88,
       "endTime": 82.56,
       "german": "– Und Nico wollte das nicht.",
-      "chinese": "– 尼科不想这样。"
+      "chinese": "– 可尼科不想这样。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句尾 nicht 词尾的 -t 在口语中常弱读脱落，收尾听感为 nich。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +367,15 @@
       "startTime": 82.6,
       "endTime": 84.12,
       "german": "– Nico ist kein Akademiker.",
-      "chinese": "– 尼科不是学者。"
+      "chinese": "– 尼科不是念大学走学术路线的人。",
+      "liaisons": [
+        {
+          "phrase": "ist",
+          "spoken": "is [ɪs]",
+          "type": "elision",
+          "note": "ist 在辅音 k 前词尾 -t 极易脱落，口语常读作短促的 is。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +383,15 @@
       "startTime": 84.2,
       "endTime": 87.16,
       "german": "Nico will anpacken – beruflich und privat.",
-      "chinese": "尼科希望以专业和私下的方式参与进来。"
+      "chinese": "尼科喜欢亲自动手实干——无论在工作上还是生活中都一样。",
+      "liaisons": [
+        {
+          "phrase": "und privat",
+          "spoken": "un pri-vat [ʊn pʁiˈvaːt]",
+          "type": "elision",
+          "note": "und 词尾 -d 在辅音 p 前常弱读脱落，简化为轻读的 un。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +399,15 @@
       "startTime": 87.2,
       "endTime": 88.8,
       "german": "Er wollte immer ’n Handwerk lernen.",
-      "chinese": "他一直想学一门手艺。"
+      "chinese": "他一直想学一门手艺。",
+      "liaisons": [
+        {
+          "phrase": "’n",
+          "spoken": "n [n̩]",
+          "type": "contraction",
+          "note": "ein 在口语中常只保留鼻音缩略为 ’n，紧贴前词轻读。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +415,21 @@
       "startTime": 89.96,
       "endTime": 95.28,
       "german": "– Ich verstehe. Aber das ist doch nicht der Grund, weshalb er nicht mit dir redet.",
-      "chinese": "- 我明白。但这并不是他不跟你说话的原因。"
+      "chinese": "– 我明白了。但这应该不是他不跟你说话的原因吧。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 词尾 s 与 ist 跨词连读成 da-sist，ist 尾音 t 在 doch 前弱化。"
+        },
+        {
+          "phrase": "doch nicht",
+          "spoken": "doch nich [dɔx nɪç]",
+          "type": "elision",
+          "note": "nicht 在连贯语流中词尾 -t 常省略，与 doch 紧接轻快带过。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +437,15 @@
       "startTime": 95.36,
       "endTime": 98.6,
       "german": "– Nein. Der Grund ist, dass ich ihn nie unterstützt hab.",
-      "chinese": "- 不，原因是我从来不支持他。"
+      "chinese": "– 不是。真正的原因是，我从来没有支持过他。",
+      "liaisons": [
+        {
+          "phrase": "unterstützt hab",
+          "spoken": "un-ter-stützt hap [ʊntɐˈʃtʏtst haːp]",
+          "type": "elision",
+          "note": "第一人称 hab 省略了词尾 -e，在句尾与 unterstützt 紧凑收尾。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +453,21 @@
       "startTime": 100.04,
       "endTime": 101.84,
       "german": "– Und jetzt willst du es wiedergutmachen?",
-      "chinese": "– 现在你想补偿我吗？"
+      "chinese": "– 所以现在你想弥补这一切吗？",
+      "liaisons": [
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "jetzt 末尾复辅音 -tst 在口语中常简化脱落为 jetz，更易连向后词。"
+        },
+        {
+          "phrase": "willst du",
+          "spoken": "will-ste / wills-du [vɪlstə]",
+          "type": "contraction",
+          "note": "willst 与 du 在快语速中常融合同化，读作连贯的 willste。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +475,15 @@
       "startTime": 102.64,
       "endTime": 104.44,
       "german": "– Keine Ahnung …",
-      "chinese": "- 不知道……"
+      "chinese": "– 我也不知道……",
+      "liaisons": [
+        {
+          "phrase": "Keine Ahnung",
+          "spoken": "kei-ne_Ah-nung [kaɪ̯nə‿ˈaːnʊŋ]",
+          "type": "linking",
+          "note": "Keine 词尾弱化元音 -e 与 Ahnung 词首长元音平滑过渡，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +491,15 @@
       "startTime": 107.28,
       "endTime": 109.2,
       "german": "– Vertrauen entsteht nicht von heute auf morgen.",
-      "chinese": "– 信任不是一朝一夕就能产生的。"
+      "chinese": "– 信任可不是一朝一夕就能建立起来的。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "nicht 在辅音 v 前词尾 -t 常弱读脱落，读作 nich。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +507,7 @@
       "startTime": 109.24,
       "endTime": 113.04,
       "german": "– Ich weiß. Ich kann warten.",
-      "chinese": "- 我知道。我可以等。"
+      "chinese": "– 我知道。我可以等。"
     },
     {
       "id": "c32",
@@ -259,7 +515,15 @@
       "startTime": 117.92,
       "endTime": 120.4,
       "german": "– Deine Firma, was macht die denn so?",
-      "chinese": "– 你的公司是做什么的？"
+      "chinese": "– 对了，你的公司平时主要做什么业务？",
+      "liaisons": [
+        {
+          "phrase": "macht die",
+          "spoken": "mach-die [max diː]",
+          "type": "elision",
+          "note": "macht 词尾 t 在同部位浊音 die 前常合并脱落，听感连成 mach-die。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +531,21 @@
       "startTime": 120.8,
       "endTime": 123.8,
       "german": "– Wir entwickeln Apps und im Prinzip alles, was digital ist.",
-      "chinese": "– 我们开发应用程序以及基本上所有数字化的东西。"
+      "chinese": "– 我们开发应用软件，原则上所有数字化相关的业务都做。",
+      "liaisons": [
+        {
+          "phrase": "und im",
+          "spoken": "un-dim [ʊnt‿ɪm]",
+          "type": "linking",
+          "note": "und 词尾 -d/-t 与 im 词首元音跨词连读，合并成连贯的 un-dim。"
+        },
+        {
+          "phrase": "ist",
+          "spoken": "is [ɪs]",
+          "type": "elision",
+          "note": "句尾 ist 词尾 -t 在口语中常弱读脱落，收尾听感为 is。"
+        }
+      ]
     },
     {
       "id": "c34",
@@ -275,7 +553,7 @@
       "startTime": 123.84,
       "endTime": 124.68,
       "german": "– Echt?",
-      "chinese": "- 真的吗？"
+      "chinese": "– 真的吗？"
     },
     {
       "id": "c35",
@@ -283,7 +561,7 @@
       "startTime": 124.72,
       "endTime": 127.4,
       "german": "– Ja. Wieso?",
-      "chinese": "- 是的。怎么会？"
+      "chinese": "– 是啊，怎么突然这么问？"
     },
     {
       "id": "c36",
@@ -291,7 +569,15 @@
       "startTime": 128.6,
       "endTime": 130.92,
       "german": "– Ich hab da schon lange eine Idee …",
-      "chinese": "– 我有一个想法很久了......"
+      "chinese": "– 我其实一直有个想法……",
+      "liaisons": [
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hap [ɪç haːp]",
+          "type": "elision",
+          "note": "口语中 habe 省略词尾 -e 变成 hab，使句子开头更轻快紧凑。"
+        }
+      ]
     }
   ]
 }

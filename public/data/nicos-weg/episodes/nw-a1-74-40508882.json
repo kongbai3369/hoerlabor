@@ -11,7 +11,15 @@
       "startTime": 10.32,
       "endTime": 13.2,
       "german": "– Wir wünschen guten Appetit!",
-      "chinese": "– 祝您胃口好！"
+      "chinese": "– 祝你好胃口！",
+      "liaisons": [
+        {
+          "phrase": "guten Appetit",
+          "spoken": "gu-tn̩‿Appetit [ˈɡuːtn̩‿apeˈtiːt]",
+          "type": "linking",
+          "note": "guten 词尾 -en 弱读成成音节鼻音 n，并与 Appetit 首元音顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 13.24,
       "endTime": 14.8,
       "german": "– Augen auf!",
-      "chinese": "- 睁开眼睛！"
+      "chinese": "– 睁开眼睛！",
+      "liaisons": [
+        {
+          "phrase": "Augen auf",
+          "spoken": "au-gn̩‿auf [ˈaʊ̯ɡn̩‿aʊ̯f]",
+          "type": "linking",
+          "note": "Augen 词尾鼻音与 auf 首元音连读，喉塞音弱化使呼喊更自然连贯。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -35,7 +51,15 @@
       "startTime": 18.72,
       "endTime": 20.08,
       "german": "– Wir hoffen, es schmeckt dir.",
-      "chinese": "– 我们希望您喜欢它。"
+      "chinese": "– 希望这合你的胃口。",
+      "liaisons": [
+        {
+          "phrase": "schmeckt dir",
+          "spoken": "schmeck-dir [ʃmɛk‿diːɐ̯]",
+          "type": "assimilation",
+          "note": "schmeckt 词尾 t 在相同发音部位的 d 前合并，避免重复爆破。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +67,21 @@
       "startTime": 20.12,
       "endTime": 22.48,
       "german": "Du hast ja sicher keine Lust mehr auf deutsches Essen, oder?",
-      "chinese": "您可能厌倦了德国菜，对吧？"
+      "chinese": "你肯定已经吃腻德国菜了吧，是不是？",
+      "liaisons": [
+        {
+          "phrase": "mehr auf",
+          "spoken": "meh-rauf [meːɐ̯‿aʊ̯f]",
+          "type": "linking",
+          "note": "mehr 词尾弱化 r 音向 auf 首元音平滑过渡，口语中几乎没有停顿。"
+        },
+        {
+          "phrase": "deutsches Essen",
+          "spoken": "deut-sche-sEssen [ˈdɔɪ̯tʃəs‿ˈɛsn̩]",
+          "type": "linking",
+          "note": "形容词词尾 -s 与 Essen 首元音连读，注意不要在词间加硬性喉塞音。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +89,15 @@
       "startTime": 22.92,
       "endTime": 26.72,
       "german": "– Ich finde deutsches Essen sehr lecker. Ich mag Wurst und Rouladen und Gulasch.",
-      "chinese": "– 我觉得德国菜很好吃。我喜欢香肠、肉卷和炖牛肉。"
+      "chinese": "– 我觉得德国菜很好吃啊。我喜欢香肠、肉卷还有炖牛肉。",
+      "liaisons": [
+        {
+          "phrase": "Wurst und",
+          "spoken": "Wur-stund [vʊʁst‿ʊnt]",
+          "type": "linking",
+          "note": "名词 Wurst 词尾 t 与连词 und 首元音连读，常带出轻微浊化过渡。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +105,15 @@
       "startTime": 26.72,
       "endTime": 29.24,
       "german": "Aber am liebsten mag ich Paella!",
-      "chinese": "但我最喜欢海鲜饭！"
+      "chinese": "不过我最喜欢的还是海鲜饭！",
+      "liaisons": [
+        {
+          "phrase": "mag ich",
+          "spoken": "ma-gich [maːɡ‿ɪç]",
+          "type": "linking",
+          "note": "动词 mag 词尾辅音与代词 ich 首元音连读，快语速中常听成 ma-gich。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +121,15 @@
       "startTime": 29.32,
       "endTime": 31.76,
       "german": "– Du musst zuerst probieren!",
-      "chinese": "– 你必须先尝试一下！"
+      "chinese": "– 你得先尝尝看！",
+      "liaisons": [
+        {
+          "phrase": "musst zuerst",
+          "spoken": "muss-zuerst [mʊs‿t͡suˈeːɐ̯st]",
+          "type": "assimilation",
+          "note": "musst 词尾 t 与后续 ts 破擦音前部同化合并，只做一次清爆破。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +137,7 @@
       "startTime": 36.32,
       "endTime": 37.76,
       "german": "– Schmeckt wie in Spanien!",
-      "chinese": "– 尝起来像西班牙！"
+      "chinese": "– 尝起来跟在西班牙吃到的一模一样！"
     },
     {
       "id": "c10",
@@ -91,7 +153,15 @@
       "startTime": 38.52,
       "endTime": 40.72,
       "german": "– Das ist ein großes Kompliment!",
-      "chinese": "– 这是一个很大的赞美！"
+      "chinese": "– 这可是很高的评价呢！",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "指示代词 Das 词尾 s 与 ist 连读，快读时 ist 词尾 t 也常弱化。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +169,15 @@
       "startTime": 45.16,
       "endTime": 47.72,
       "german": "– Spanisches Essen vermiss ich manchmal.",
-      "chinese": "– 我有时会想念西班牙食物。"
+      "chinese": "– 我有时候会想念西班牙菜。",
+      "liaisons": [
+        {
+          "phrase": "vermiss ich",
+          "spoken": "ver-miss ich [fɛɐ̯ˈmɪs‿ɪç]",
+          "type": "elision",
+          "note": "第一人称单数动词 vermisse 省略词尾 -e，并与 ich 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +185,15 @@
       "startTime": 48.28,
       "endTime": 49.48,
       "german": "– Das versteh ich …",
-      "chinese": "– 我明白……"
+      "chinese": "– 这我能理解……",
+      "liaisons": [
+        {
+          "phrase": "versteh ich",
+          "spoken": "ver-steh ich [fɛɐ̯ˈʃteː‿ɪç]",
+          "type": "elision",
+          "note": "口语中动词 verstehe 脱落词尾 -e，并与后面的 ich 连成紧凑语块。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +201,15 @@
       "startTime": 52.08,
       "endTime": 53.8,
       "german": "– Hast du ein bisschen Heimweh?",
-      "chinese": "– 你有点想家吗？"
+      "chinese": "– 你有点想家了吗？",
+      "liaisons": [
+        {
+          "phrase": "Hast du",
+          "spoken": "has-tu / has-te [ˈhastʊ / ˈhastə]",
+          "type": "contraction",
+          "note": "口语高频融合，t 与 d 合并且非重读的 du 弱化为 tu 或 te。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +217,7 @@
       "startTime": 54.84,
       "endTime": 55.6,
       "german": "– Heimweh?",
-      "chinese": "–想家吗？"
+      "chinese": "– 想家？"
     },
     {
       "id": "c16",
@@ -131,7 +225,21 @@
       "startTime": 55.64,
       "endTime": 60.28,
       "german": "– Ja, Heimweh. Das ist, wenn man traurig ist und nach Hause möchte.",
-      "chinese": "– 是的，想家。那是你悲伤并想回家的时候。"
+      "chinese": "– 对，就是“想家”。就是心里难过、很想回家乡的那种感觉。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "高频主谓连读，Das 词尾 s 直接带出 ist 首元音，喉塞音弱化。"
+        },
+        {
+          "phrase": "ist und",
+          "spoken": "is-tund [ɪst‿ʊnt]",
+          "type": "linking",
+          "note": "ist 词尾 t 与连词 und 首元音连读，und 词尾 d 在辅音前常弱化。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +247,15 @@
       "startTime": 60.92,
       "endTime": 62.96,
       "german": "– Ach so! Nein, ich hab kein Heimweh.",
-      "chinese": "- 哦，对了！不，我并不想家。"
+      "chinese": "– 原来是这个意思啊！没有，我不怎么想家。",
+      "liaisons": [
+        {
+          "phrase": "ich hab",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "口语中动词 habe 常吞掉词尾 -e 读作 hab，听感更干脆自然。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +263,15 @@
       "startTime": 63.08,
       "endTime": 64.24,
       "german": "Mir gefällt es hier.",
-      "chinese": "我喜欢这里。"
+      "chinese": "我很喜欢这里。",
+      "liaisons": [
+        {
+          "phrase": "gefällt es",
+          "spoken": "ge-fäll-tes [ɡəˈfɛlt‿ɛs]",
+          "type": "linking",
+          "note": "动词 gefällt 词尾 t 与弱读代词 es 连读，快速带过不重读。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +279,15 @@
       "startTime": 64.56,
       "endTime": 66.52,
       "german": "Aber meine Freunde vermiss ich ein bisschen.",
-      "chinese": "但我有点想念我的朋友们。"
+      "chinese": "不过我确实有点想念我的朋友们。",
+      "liaisons": [
+        {
+          "phrase": "vermiss ich",
+          "spoken": "ver-miss ich [fɛɐ̯ˈmɪs‿ɪç]",
+          "type": "elision",
+          "note": "动词 vermisse 口语省略词尾 -e，并与后面代词 ich 直接连读。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +295,15 @@
       "startTime": 66.6,
       "endTime": 68.88,
       "german": "Und das Wetter in Spanien ist besser.",
-      "chinese": "而且西班牙的天气比较好。"
+      "chinese": "而且西班牙的天气更好。",
+      "liaisons": [
+        {
+          "phrase": "Wetter in",
+          "spoken": "Wet-te-rin [ˈvɛtɐ‿ɪn]",
+          "type": "linking",
+          "note": "Wetter 词尾弱化元音向介词 in 平滑连读，注意词尾不要加多余停顿。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +311,21 @@
       "startTime": 68.96,
       "endTime": 71.32,
       "german": "Es regnet nicht so oft und es ist wärmer.",
-      "chinese": "雨不那么频繁了，而且也暖和了。"
+      "chinese": "那里不怎么常下雨，天气也更暖和。",
+      "liaisons": [
+        {
+          "phrase": "nicht so",
+          "spoken": "nich so [nɪç zoː]",
+          "type": "elision",
+          "note": "否定词 nicht 在辅音前词尾 t 常弱读脱落，听感接近 nich so。"
+        },
+        {
+          "phrase": "es ist",
+          "spoken": "e-sist [ɛs‿ɪst]",
+          "type": "linking",
+          "note": "代词 es 词尾 s 与后续 ist 首元音连读，常整体弱读快速带过。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +333,15 @@
       "startTime": 73.72,
       "endTime": 77.32,
       "german": "– Ich gehe gleich in Yaras Laden und gieße da die Blumen.",
-      "chinese": "– 我会直接去雅拉的商店，给那里的花浇水。"
+      "chinese": "– 我等会儿要去雅拉的店里给花浇水。",
+      "liaisons": [
+        {
+          "phrase": "und gieße",
+          "spoken": "un gie-ße [ʊn ˈɡiːsə]",
+          "type": "elision",
+          "note": "连词 und 在辅音 g 前词尾 d 弱读脱落，直接过渡到动词 gieße。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +349,15 @@
       "startTime": 77.44,
       "endTime": 78.76,
       "german": "Willst du mitkommen?",
-      "chinese": "你想一起去吗？"
+      "chinese": "你要一起去吗？",
+      "liaisons": [
+        {
+          "phrase": "Willst du",
+          "spoken": "wills-tu / wills-te [ˈvɪlstʊ / ˈvɪlstə]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与倒装主语 du 同化融合，日常语速常弱读为 wills-te。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +365,7 @@
       "startTime": 79.2,
       "endTime": 80.52,
       "german": "– Ja, gerne.",
-      "chinese": "- 是的，很高兴。"
+      "chinese": "– 好呀，我很乐意。"
     },
     {
       "id": "c25",
@@ -203,7 +373,15 @@
       "startTime": 80.6,
       "endTime": 83.0,
       "german": "– Okay. Aber iss erst auf!",
-      "chinese": "- 好的。不过先吃饱吧！"
+      "chinese": "– 好。不过先把饭吃完再走！",
+      "liaisons": [
+        {
+          "phrase": "iss erst",
+          "spoken": "is-serst [ɪs‿eːɐ̯st]",
+          "type": "linking",
+          "note": "命令式 iss 词尾 s 与副词 erst 首元音连读，节奏紧凑有力。"
+        }
+      ]
     }
   ]
 }

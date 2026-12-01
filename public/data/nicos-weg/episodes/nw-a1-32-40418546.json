@@ -11,7 +11,15 @@
       "startTime": 13.32,
       "endTime": 16.12,
       "german": "– Was machen wir am Wochenende, Tante Lisa?",
-      "chinese": "– 丽莎阿姨，我们周末做什么？"
+      "chinese": "– 丽莎阿姨，我们周末干嘛呀？",
+      "liaisons": [
+        {
+          "phrase": "wir am",
+          "spoken": "wie-ram [viːɐ̯‿am]",
+          "type": "linking",
+          "note": "wir 末尾弱化卷舌音与 am 首元音轻度连读，保持语流连贯。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 16.16,
       "endTime": 17.8,
       "german": "Wir schlafen doch erst lang aus,",
-      "chinese": "我们先睡个懒觉吧"
+      "chinese": "我们先睡个大懒觉，",
+      "liaisons": [
+        {
+          "phrase": "lang aus",
+          "spoken": "lan-gaus [laŋ‿aʊ̯s]",
+          "type": "linking",
+          "note": "lang 词尾鼻音 [ŋ] 与 aus 首元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,27 @@
       "startTime": 17.84,
       "endTime": 20.8,
       "german": "dann mache ich das Frühstück und dann gehen wir ins Kino?",
-      "chinese": "那我做早餐然后我们去电影院？"
+      "chinese": "然后我来做早饭，接着我们去看电影，好不好？",
+      "liaisons": [
+        {
+          "phrase": "mache ich",
+          "spoken": "mach ich [ˈmax‿ɪç]",
+          "type": "elision",
+          "note": "mache 词尾 -e 在 ich 前弱读省音，连读听感如 ma-chich。"
+        },
+        {
+          "phrase": "und dann",
+          "spoken": "un dann [ʊn dan]",
+          "type": "assimilation",
+          "note": "und 词尾 -d 在 dann 的 d- 前弱化同化，合并发出单一 d 音。"
+        },
+        {
+          "phrase": "ins Kino",
+          "spoken": "in-sKino [ɪns ˈkiːno]",
+          "type": "contraction",
+          "note": "ins 是介词 in 与定冠词 das 的标准口语缩合形式。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +71,7 @@
       "startTime": 20.84,
       "endTime": 21.8,
       "german": "– Vielleicht.",
-      "chinese": "- 也许。"
+      "chinese": "– 也许吧。"
     },
     {
       "id": "c5",
@@ -43,7 +79,15 @@
       "startTime": 23.68,
       "endTime": 26.04,
       "german": "– Und dann mache ich noch meine Hausaufgaben.",
-      "chinese": "– 然后我做作业。"
+      "chinese": "– 然后我再把作业写完。",
+      "liaisons": [
+        {
+          "phrase": "mache ich",
+          "spoken": "mach ich [ˈmax‿ɪç]",
+          "type": "elision",
+          "note": "mache 词尾 -e 在 ich 前弱化脱落，直接与 ich 连读。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +95,7 @@
       "startTime": 30.2,
       "endTime": 32.0,
       "german": "– Ähem.",
-      "chinese": "——咳咳。"
+      "chinese": "– 咳咳。"
     },
     {
       "id": "c7",
@@ -59,7 +103,7 @@
       "startTime": 33.64,
       "endTime": 38.04,
       "german": "Aufwachen, aufwachen, aufwachen!",
-      "chinese": "醒醒，醒醒，醒醒！"
+      "chinese": "醒醒，醒醒，起床啦！"
     },
     {
       "id": "c8",
@@ -67,7 +111,7 @@
       "startTime": 39.76,
       "endTime": 42.32,
       "german": "– „Emma frühstückt Müsli!“",
-      "chinese": "– “艾玛早餐吃麦片！”"
+      "chinese": "– “艾玛早饭吃麦片！”"
     },
     {
       "id": "c9",
@@ -75,7 +119,7 @@
       "startTime": 42.36,
       "endTime": 44.6,
       "german": "– Pf. Müsli!",
-      "chinese": "– Pf。麦片！"
+      "chinese": "– 切，又是麦片！"
     },
     {
       "id": "c10",
@@ -83,7 +127,15 @@
       "startTime": 46.56,
       "endTime": 50.24,
       "german": "– Emma, machst du jetzt bitte die Hausaufgaben?",
-      "chinese": "– 艾玛，你现在可以做作业吗？"
+      "chinese": "– 艾玛，你现在先去写作业好吗？",
+      "liaisons": [
+        {
+          "phrase": "machst du",
+          "spoken": "machs-tu / machs-te [ˈmaxstʊ / ˈmaxstə]",
+          "type": "contraction",
+          "note": "machst du 在日常口语中常缩合连读，du 弱化为 -tu 或 -te。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +143,7 @@
       "startTime": 50.28,
       "endTime": 52.76,
       "german": "– Keine Lust. Es sind Ferien!",
-      "chinese": "- 没有欲望。放假了！"
+      "chinese": "– 不想写。现在放假呢！"
     },
     {
       "id": "c12",
@@ -99,7 +151,7 @@
       "startTime": 54.76,
       "endTime": 56.64,
       "german": "Sehen wir fern?",
-      "chinese": "我们在看电视吗？"
+      "chinese": "我们看电视吧？"
     },
     {
       "id": "c13",
@@ -107,7 +159,7 @@
       "startTime": 57.48,
       "endTime": 58.68,
       "german": "– Nein.",
-      "chinese": "- 不。"
+      "chinese": "– 不行。"
     },
     {
       "id": "c14",
@@ -115,7 +167,15 @@
       "startTime": 59.6,
       "endTime": 64.68,
       "german": "Zuerst machen wir die Hausaufgaben, dann räumen wir auf und dann sehen wir fern.",
-      "chinese": "我们首先做作业，然后打扫卫生，然后看电视。"
+      "chinese": "我们先写作业，再收拾房间，然后才看电视。",
+      "liaisons": [
+        {
+          "phrase": "und dann",
+          "spoken": "un dann [ʊn dan]",
+          "type": "assimilation",
+          "note": "und 词尾 -d 与 dann 词首 d- 同化合并，快读时省略重复塞音。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +183,21 @@
       "startTime": 72.8,
       "endTime": 75.16,
       "german": "– So, ich hab Lust auf Eis!",
-      "chinese": "– 嗯，我感觉像冰淇淋！"
+      "chinese": "– 好啦，我想吃冰淇淋了！",
+      "liaisons": [
+        {
+          "phrase": "hab",
+          "spoken": "hab [haːp / hap]",
+          "type": "elision",
+          "note": "第一人称动词 habe 在日常口语中省去词尾 -e，直接读作 hab。"
+        },
+        {
+          "phrase": "Lust auf",
+          "spoken": "Lus-tauf [lʊst‿aʊ̯f]",
+          "type": "linking",
+          "note": "Lust 词尾 -t 与 auf 首元音连读，弱化元音前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +205,15 @@
       "startTime": 82.8,
       "endTime": 85.96,
       "german": "Oh, mir ist schlecht!",
-      "chinese": "哦，我感觉不舒服！"
+      "chinese": "哎呀，我好难受！",
+      "liaisons": [
+        {
+          "phrase": "mir ist",
+          "spoken": "mie-rist [miːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "mir 末尾弱化元音与 ist 首元音顺滑连读，喉塞音减弱。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +221,15 @@
       "startTime": 88.64,
       "endTime": 89.76,
       "german": "– Was ist das?",
-      "chinese": "- 那是什么？"
+      "chinese": "– 这是怎么回事？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "Wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "Was 词尾 -s 与 ist 首元音连读，快语速提问时常一气呵成。"
+        }
+      ]
     }
   ]
 }

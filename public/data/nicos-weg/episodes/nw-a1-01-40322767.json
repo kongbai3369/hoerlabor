@@ -11,7 +11,21 @@
       "startTime": 10.48,
       "endTime": 13.04,
       "german": "– Guten Morgen, Herr Müller, wie geht es Ihnen?",
-      "chinese": "– 早上好，穆勒先生，你好吗？"
+      "chinese": "– 早上好，穆勒先生，您最近好吗？",
+      "liaisons": [
+        {
+          "phrase": "Guten Morgen",
+          "spoken": "gu-tn̩ Mor-gn̩ [ˈɡuːtn̩ ˈmɔʁɡn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 常弱化为成音节鼻音 n̩，与前辅音直接连缀，不重读元音 e。"
+        },
+        {
+          "phrase": "geht es Ihnen",
+          "spoken": "geh-te-sIhnen [ɡeːt‿əs‿ˈiːnən]",
+          "type": "linking",
+          "note": "快语速中 geht 尾音 t 与 es、Ihnen 弱化喉塞音后顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,21 @@
       "startTime": 13.12,
       "endTime": 17.76,
       "german": "– Guten Morgen, Frau Schneider. Danke, gut! Und Ihnen?",
-      "chinese": "– 早上好，施耐德女士。谢谢好！你呢？"
+      "chinese": "– 早上好，施耐德女士。谢谢，我很好！您呢？",
+      "liaisons": [
+        {
+          "phrase": "Guten Morgen",
+          "spoken": "gu-tn̩ Mor-gn̩ [ˈɡuːtn̩ ˈmɔʁɡn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读成鼻音成音节，跟读时收短尾音，轻快过渡到 Morgen。"
+        },
+        {
+          "phrase": "Und Ihnen",
+          "spoken": "un-tIhnen [ʊnt‿ˈiːnən]",
+          "type": "linking",
+          "note": "und 词尾清化 t 在元音前直接连读 Ihnen，弱化元音前的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +55,21 @@
       "startTime": 17.84,
       "endTime": 20.48,
       "german": "– Guten Morgen, Herr Müller, wie geht es Ihnen?",
-      "chinese": "– 早上好，穆勒先生，你好吗？"
+      "chinese": "– 早上好，穆勒先生，您最近好吗？",
+      "liaisons": [
+        {
+          "phrase": "Guten Morgen",
+          "spoken": "gu-tn̩ Mor-gn̩ [ˈɡuːtn̩ ˈmɔʁɡn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 常弱化为成音节鼻音 n̩，与前辅音直接连缀，不重读元音 e。"
+        },
+        {
+          "phrase": "geht es Ihnen",
+          "spoken": "geh-te-sIhnen [ɡeːt‿əs‿ˈiːnən]",
+          "type": "linking",
+          "note": "快语速中 geht 尾音 t 与 es、Ihnen 弱化喉塞音后顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +77,21 @@
       "startTime": 20.56,
       "endTime": 24.4,
       "german": "– Guten Morgen, Frau Schneider. Danke, gut! Und Ihnen?",
-      "chinese": "– 早上好，施耐德女士。谢谢好！你呢？"
+      "chinese": "– 早上好，施耐德女士。谢谢，我很好！您呢？",
+      "liaisons": [
+        {
+          "phrase": "Guten Morgen",
+          "spoken": "gu-tn̩ Mor-gn̩ [ˈɡuːtn̩ ˈmɔʁɡn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读成鼻音成音节，跟读时收短尾音，轻快过渡到 Morgen。"
+        },
+        {
+          "phrase": "Und Ihnen",
+          "spoken": "un-tIhnen [ʊnt‿ˈiːnən]",
+          "type": "linking",
+          "note": "und 词尾清化 t 在元音前直接连读 Ihnen，弱化元音前的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +99,15 @@
       "startTime": 26.52,
       "endTime": 27.76,
       "german": "– Guten Tag, Frau Kamp.",
-      "chinese": "– 下午好，坎普女士。"
+      "chinese": "– 您好，坎普女士。",
+      "liaisons": [
+        {
+          "phrase": "Guten Tag",
+          "spoken": "gu-tn̩ Tag [ˈɡuːtn̩ taːk]",
+          "type": "assimilation",
+          "note": "Guten 词尾 -en 弱化为成音节鼻音 n̩，与 Tag 连贯衔接不拖音。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +115,21 @@
       "startTime": 27.84,
       "endTime": 29.84,
       "german": "– Guten Tag! Wie geht es Ihnen?",
-      "chinese": "– 您好！你好吗？"
+      "chinese": "– 您好！您最近好吗？",
+      "liaisons": [
+        {
+          "phrase": "Guten Tag",
+          "spoken": "gu-tn̩ Tag [ˈɡuːtn̩ taːk]",
+          "type": "assimilation",
+          "note": "Guten 词尾 -en 省略元音直接发鼻音 n̩，紧凑带出后面的 Tag。"
+        },
+        {
+          "phrase": "geht es Ihnen",
+          "spoken": "geh-te-sIhnen [ɡeːt‿əs‿ˈiːnən]",
+          "type": "linking",
+          "note": "geht 的 t 与 es、Ihnen 连续跨越词界拼读，注意 es 轻读。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +137,15 @@
       "startTime": 29.88,
       "endTime": 32.4,
       "german": "– Sehr gut, danke. Und Ihnen?",
-      "chinese": "- 非常好，谢谢。你呢？"
+      "chinese": "– 非常好，谢谢。您呢？",
+      "liaisons": [
+        {
+          "phrase": "Und Ihnen",
+          "spoken": "un-tIhnen [ʊnt‿ˈiːnən]",
+          "type": "linking",
+          "note": "Und 词尾 d 清化为 t 并直接连向 Ihnen 的长元音 iː，减少停顿。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +153,15 @@
       "startTime": 34.24,
       "endTime": 36.68,
       "german": "– Hey, Lena! Na, wie geht’s?",
-      "chinese": "– 嘿，莉娜！嘿，你怎么样？"
+      "chinese": "– 嘿，莉娜！最近怎么样呀？",
+      "liaisons": [
+        {
+          "phrase": "wie geht’s",
+          "spoken": "wie gehts [viː ˈɡeːts]",
+          "type": "contraction",
+          "note": "geht es 缩略为 geht’s，尾音合并为清塞擦音 ts，一气呵成读出。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -83,7 +177,15 @@
       "startTime": 39.52,
       "endTime": 41.76,
       "german": "– Hallo, Sarah. Wie geht’s dir?",
-      "chinese": "– 你好，莎拉。你好吗？"
+      "chinese": "– 你好，莎拉。你最近怎么样？",
+      "liaisons": [
+        {
+          "phrase": "geht’s",
+          "spoken": "gehts [ɡeːts]",
+          "type": "contraction",
+          "note": "geht es 在口语中缩略为 geht’s，合并成单音节，结尾发清脆的 ts。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +193,7 @@
       "startTime": 41.8,
       "endTime": 43.96,
       "german": "– Hi, Tom! Super, danke.",
-      "chinese": "– 嗨，汤姆！太好了，谢谢。"
+      "chinese": "– 嗨，汤姆！好极了，谢谢。"
     },
     {
       "id": "c12",
@@ -99,7 +201,15 @@
       "startTime": 44.04,
       "endTime": 44.84,
       "german": "Und dir?",
-      "chinese": "你呢？"
+      "chinese": "你呢？",
+      "liaisons": [
+        {
+          "phrase": "Und dir",
+          "spoken": "un-dir [ʊnˈdiːɐ̯]",
+          "type": "assimilation",
+          "note": "und 在辅音 d 前常吞掉自身尾音，两词同化连读，听感类似 un-dir。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +217,7 @@
       "startTime": 47.96,
       "endTime": 49.48,
       "german": "– Oh, schön!",
-      "chinese": "– 哦，美丽！"
+      "chinese": "– 哇，真好看！"
     },
     {
       "id": "c14",
@@ -115,7 +225,7 @@
       "startTime": 50.76,
       "endTime": 51.4,
       "german": "– Hm?",
-      "chinese": "- 唔？"
+      "chinese": "– 嗯？"
     },
     {
       "id": "c15",
@@ -123,7 +233,21 @@
       "startTime": 51.56,
       "endTime": 52.96,
       "german": "– Die Tasche ist schön!",
-      "chinese": "– 这个包很漂亮！"
+      "chinese": "– 这个包真好看！",
+      "liaisons": [
+        {
+          "phrase": "Tasche ist",
+          "spoken": "Ta-sche-ist [ˈtaʃə‿ɪst]",
+          "type": "linking",
+          "note": "Tasche 词尾弱读元音 e 与 ist 顺滑过渡，弱化词间停顿与喉塞音。"
+        },
+        {
+          "phrase": "ist schön",
+          "spoken": "is schön [ɪs ʃøːn]",
+          "type": "elision",
+          "note": "ist 在辅音前常弱读脱落尾音 t，只发 is，顺势滑向 schön 的擦音。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +255,7 @@
       "startTime": 53.4,
       "endTime": 55.96,
       "german": "– Entschuldigung? Schön?",
-      "chinese": "- 打扰一下？好的？"
+      "chinese": "– 不好意思？好看？"
     },
     {
       "id": "c17",
@@ -139,7 +263,7 @@
       "startTime": 56.32,
       "endTime": 57.56,
       "german": "– Ja, die Tasche!",
-      "chinese": "– 是的，包！"
+      "chinese": "– 对呀，这个包！"
     },
     {
       "id": "c18",
@@ -147,7 +271,15 @@
       "startTime": 63.0,
       "endTime": 65.84,
       "german": "– Emma, komm jetzt! Entschuldigung!",
-      "chinese": "– 艾玛，快来吧！打扰一下！"
+      "chinese": "– 艾玛，快走了！真不好意思！",
+      "liaisons": [
+        {
+          "phrase": "komm jetzt",
+          "spoken": "komm jetz [kɔm jɛt͡s]",
+          "type": "elision",
+          "note": "jetzt 句末弱读常吞掉尾音 t，读作 jetz，与前面动词紧密衔接。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +287,7 @@
       "startTime": 73.68,
       "endTime": 76.68,
       "german": "– Adalbert-Stifter-Straße …",
-      "chinese": "– 阿达尔伯特施蒂夫特大街…"
+      "chinese": "– 阿达尔贝特-施蒂夫特大街……"
     }
   ]
 }

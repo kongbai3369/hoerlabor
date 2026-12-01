@@ -27,7 +27,15 @@
       "startTime": 20.36,
       "endTime": 21.76,
       "german": "– Wie geht’s?",
-      "chinese": "- 你好吗？"
+      "chinese": "– 最近怎么样？",
+      "liaisons": [
+        {
+          "phrase": "Wie geht’s",
+          "spoken": "wie gehts [viː ˈɡeːts]",
+          "type": "contraction",
+          "note": "geht es 缩略为 geht’s，词尾清辅音 /ts/ 短促收音，日常寒暄高频连读。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +43,7 @@
       "startTime": 22.96,
       "endTime": 24.64,
       "german": "– Okay …",
-      "chinese": "- 好的…"
+      "chinese": "– 还行……"
     },
     {
       "id": "c5",
@@ -43,7 +51,15 @@
       "startTime": 27.72,
       "endTime": 29.72,
       "german": "Du hast gesagt, …",
-      "chinese": "你说，……"
+      "chinese": "你说过，……",
+      "liaisons": [
+        {
+          "phrase": "hast gesagt",
+          "spoken": "has-gesagt [has‿ɡəˈzaːkt]",
+          "type": "elision",
+          "note": "hast 词尾 /t/ 在软腭音 /ɡ/ 前易弱化脱落，两词连成一体，听感轻快。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +67,15 @@
       "startTime": 31.04,
       "endTime": 32.72,
       "german": "– Ich habe einen Job für dich, richtig.",
-      "chinese": "– 我有一份工作给你，对吧。"
+      "chinese": "– 我有份工作给你，对吧。",
+      "liaisons": [
+        {
+          "phrase": "habe einen",
+          "spoken": "ha-beinen [ˈhaːb‿aɪ̯nən]",
+          "type": "elision",
+          "note": "口语中 habe 词尾 -e 脱落并与 einen 连读，einen 词干常弱读收成鼻音。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +83,21 @@
       "startTime": 32.76,
       "endTime": 34.52,
       "german": "Aber du hast einfach aufgelegt.",
-      "chinese": "但你刚刚挂了电话。"
+      "chinese": "但你直接就把电话挂了。",
+      "liaisons": [
+        {
+          "phrase": "hast einfach",
+          "spoken": "has-teinfach [hast‿ˈaɪ̯nfaχ]",
+          "type": "linking",
+          "note": "hast 词尾 -t 越过词界与 einfach 首元音连读，弱化了元音前的喉塞音。"
+        },
+        {
+          "phrase": "einfach aufgelegt",
+          "spoken": "einfa-chaufgelegt [ˈaɪ̯nfaχ‿ˈaʊ̯fɡəleːkt]",
+          "type": "linking",
+          "note": "einfach 尾音小舌擦音 /χ/ 直接滑向 auf 的双元音，中间不停顿。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +105,21 @@
       "startTime": 34.68,
       "endTime": 39.24,
       "german": "– Tut mir leid. Die Situation, in der du angerufen hast, die war’n bisschen ... blöd.",
-      "chinese": "- 对不起。你打电话的情况有点……愚蠢。"
+      "chinese": "– 抱歉。你打电话过来那会儿，情况有点……尴尬。",
+      "liaisons": [
+        {
+          "phrase": "Tut mir leid",
+          "spoken": "tu-mia-leid [tuːt‿miːɐ̯ ˈlaɪ̯t]",
+          "type": "assimilation",
+          "note": "高频道歉固定搭配，tut 尾音 /t/ 弱化，与轻读的 mir 快速连缀。"
+        },
+        {
+          "phrase": "war’n bisschen",
+          "spoken": "wa-rn biss-chen [vaːɐ̯n ˈbɪsçən]",
+          "type": "contraction",
+          "note": "war ein 缩略为 war’n，与 bisschen 连读时 ein 仅剩轻弱的鼻音 -n。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +127,7 @@
       "startTime": 39.52,
       "endTime": 40.4,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好的。"
     },
     {
       "id": "c10",
@@ -83,7 +135,15 @@
       "startTime": 40.64,
       "endTime": 42.52,
       "german": "– Gibt’s den Job noch?",
-      "chinese": "– 这份工作还有空吗？"
+      "chinese": "– 这份工作还有吗？",
+      "liaisons": [
+        {
+          "phrase": "Gibt’s",
+          "spoken": "gip-ts [ɡɪpts]",
+          "type": "contraction",
+          "note": "gibt es 缩略为 gibt’s，b 清化为 [p] 并与 ts 合成塞擦音，极为紧凑。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +151,7 @@
       "startTime": 46.48,
       "endTime": 47.64,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 有啊。"
     },
     {
       "id": "c12",
@@ -99,7 +159,7 @@
       "startTime": 49.2,
       "endTime": 49.92,
       "german": "– Und …",
-      "chinese": "- 和 …"
+      "chinese": "– 那……"
     },
     {
       "id": "c13",
@@ -107,7 +167,21 @@
       "startTime": 51.68,
       "endTime": 53.48,
       "german": "was ist das für eine Arbeit?",
-      "chinese": "这是什么工作？"
+      "chinese": "这是份什么工作？",
+      "liaisons": [
+        {
+          "phrase": "was ist das",
+          "spoken": "wa-sis-das [vas‿ɪs‿das]",
+          "type": "linking",
+          "note": "was 尾音 /s/ 连向 ist，同时 ist 词尾 /t/ 常在 das 前弱读脱落。"
+        },
+        {
+          "phrase": "für eine",
+          "spoken": "fü-reine [fyːɐ̯‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "für 的尾音与 eine 首元音自然过渡，口语中 eine 常弱化得更短促。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +189,15 @@
       "startTime": 53.72,
       "endTime": 55.84,
       "german": "– Es ist ein Praktikum am Filmset.",
-      "chinese": "– 这是在电影片场的实习。"
+      "chinese": "– 是一份电影片场的实习。",
+      "liaisons": [
+        {
+          "phrase": "Es ist ein",
+          "spoken": "e-sis-tein [ɛs‿ɪst‿aɪ̯n]",
+          "type": "linking",
+          "note": "三个高频短词连续跨词连音，喉塞音弱化，整体一口气轻快滑过。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +205,7 @@
       "startTime": 56.56,
       "endTime": 57.6,
       "german": "– Beim Film?",
-      "chinese": "– 看电影？"
+      "chinese": "– 拍电影？"
     },
     {
       "id": "c16",
@@ -131,7 +213,15 @@
       "startTime": 57.68,
       "endTime": 60.64,
       "german": "– Ja. Ein Team dreht hier bald eine aktuelle Serie fürs Fernsehen,",
-      "chinese": "- 是的。一个团队很快将在这里拍摄当前的电视连续剧，"
+      "chinese": "– 是的。有个团队很快要在这儿拍一部新的电视剧，",
+      "liaisons": [
+        {
+          "phrase": "fürs Fernsehen",
+          "spoken": "fürs-Fernsehn [fyːɐ̯s ˈfɛʁnzeːn]",
+          "type": "contraction",
+          "note": "für das 缩略为 fürs，与后面的 Fernsehen 连读时常略去词尾 -e。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +229,15 @@
       "startTime": 60.68,
       "endTime": 62.36,
       "german": "bei der du mitarbeiten kannst.",
-      "chinese": "你可以在哪里工作。"
+      "chinese": "你可以去帮忙参与拍摄。",
+      "liaisons": [
+        {
+          "phrase": "bei der du",
+          "spoken": "bei-dea-du [baɪ̯‿deːɐ̯‿duː]",
+          "type": "assimilation",
+          "note": "关系代词 der 轻读，r 音弱化为央元音，与前后词平滑连成一串。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +245,7 @@
       "startTime": 62.56,
       "endTime": 63.44,
       "german": "– Wirklich?",
-      "chinese": "- 真的吗？"
+      "chinese": "– 真的吗？"
     },
     {
       "id": "c19",
@@ -155,7 +253,7 @@
       "startTime": 63.48,
       "endTime": 65.32,
       "german": "– Ja, wirklich.",
-      "chinese": "- 是的，真的。"
+      "chinese": "– 对，真的。"
     },
     {
       "id": "c20",
@@ -163,7 +261,15 @@
       "startTime": 65.48,
       "endTime": 67.32,
       "german": "Die Serie ist ziemlich lustig.",
-      "chinese": "该系列非常有趣。"
+      "chinese": "这部剧挺搞笑的。",
+      "liaisons": [
+        {
+          "phrase": "Serie ist",
+          "spoken": "Serie is [ˈzeːʁiə ɪs]",
+          "type": "elision",
+          "note": "日常口语中 ist 词尾的 -t 常被吞掉，读作短促的 is。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +277,15 @@
       "startTime": 67.8,
       "endTime": 69.96,
       "german": "– Und ... was soll ich da machen?",
-      "chinese": "– 还有……我该怎么办？"
+      "chinese": "– 那……我在那儿要做什么呢？",
+      "liaisons": [
+        {
+          "phrase": "soll ich",
+          "spoken": "sol-lich [zɔl‿ɪç]",
+          "type": "linking",
+          "note": "soll 词尾 /l/ 直接与 ich 首元音连读，弱化喉塞音，听感像一个词。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +293,15 @@
       "startTime": 70.52,
       "endTime": 72.4,
       "german": "– Na ja, du hilfst, wo du kannst.",
-      "chinese": "– 嗯，你能帮忙的就帮忙吧。"
+      "chinese": "– 嗯，就是能帮上什么忙就帮什么。",
+      "liaisons": [
+        {
+          "phrase": "Na ja",
+          "spoken": "na-ja [naˈjaː]",
+          "type": "assimilation",
+          "note": "口语高频缓冲词组，两音节紧密连读，第一个音节短促轻读。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +309,21 @@
       "startTime": 72.44,
       "endTime": 76.4,
       "german": "Du bringst dem Team Kaffee. Du passt auf, dass kein Fußgänger in die Szene läuft.",
-      "chinese": "你给团队带来咖啡。您确保没有行人走进现场。"
+      "chinese": "比如给剧组人员端咖啡，留神别让路人闯进拍摄画面。",
+      "liaisons": [
+        {
+          "phrase": "passt auf",
+          "spoken": "pass-tauf [past‿ˈaʊ̯f]",
+          "type": "linking",
+          "note": "passt 词尾 /t/ 越过词界与可分动词前缀 auf 连读，重心落在 auf 上。"
+        },
+        {
+          "phrase": "in die Szene",
+          "spoken": "in-die-Szene [ɪn‿diː ˈstseːnə]",
+          "type": "assimilation",
+          "note": "介词短语连读，in 与定冠词 die 轻快带过，重音落在 Szene。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +331,7 @@
       "startTime": 76.44,
       "endTime": 77.8,
       "german": "Solche Sachen.",
-      "chinese": "诸如此类的事情。"
+      "chinese": "诸如此类的活儿。"
     },
     {
       "id": "c25",
@@ -203,7 +339,7 @@
       "startTime": 78.28,
       "endTime": 79.32,
       "german": "– Klasse!",
-      "chinese": "- 班级！"
+      "chinese": "– 太棒了！"
     },
     {
       "id": "c26",
@@ -211,7 +347,7 @@
       "startTime": 79.44,
       "endTime": 80.64,
       "german": "Ich liebe Serien!",
-      "chinese": "我喜欢系列！"
+      "chinese": "我超爱看电视剧！"
     },
     {
       "id": "c27",
@@ -219,7 +355,7 @@
       "startTime": 81.48,
       "endTime": 82.76,
       "german": "– Na ja.",
-      "chinese": "- 那好吧。"
+      "chinese": "– 嗯，还行吧。"
     },
     {
       "id": "c28",
@@ -227,7 +363,15 @@
       "startTime": 82.84,
       "endTime": 85.24,
       "german": "Ich schau am liebsten Dokumentationen.",
-      "chinese": "我比较喜欢看纪录片。"
+      "chinese": "我最爱看的还是纪录片。",
+      "liaisons": [
+        {
+          "phrase": "Ich schau am",
+          "spoken": "ich schau-am [ɪç ˈʃaʊ̯‿am]",
+          "type": "elision",
+          "note": "口语中 schaue 省略词尾 -e 变为 schau，并与介词 am 自然连读。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +379,15 @@
       "startTime": 86.28,
       "endTime": 87.92,
       "german": "– Könntest du …?",
-      "chinese": "- 您可以...吗 …？"
+      "chinese": "– 那你能……？",
+      "liaisons": [
+        {
+          "phrase": "Könntest du",
+          "spoken": "könn-tes-du [ˈkœntəst‿duː]",
+          "type": "assimilation",
+          "note": "动词词尾 /t/ 与 du 的 /d/ 相邻发生同化，中间的 t 音常轻化融合。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +395,21 @@
       "startTime": 88.8,
       "endTime": 90.68,
       "german": "– Ich muss den Leuten, mit denen ich gesprochen habe,",
-      "chinese": "– 我必须感谢与我交谈过的人"
+      "chinese": "– 我必须给跟我谈过的人",
+      "liaisons": [
+        {
+          "phrase": "denen ich",
+          "spoken": "de-nen-ich [ˈdeːnən‿ɪç]",
+          "type": "linking",
+          "note": "denen 词尾鼻音 /n/ 直接连向 ich 首元音，轻快顺滑地过渡。"
+        },
+        {
+          "phrase": "gesprochen habe",
+          "spoken": "gespro-chn̩ hab [ɡəˈʃpʁɔxn̩ ˈhaːbə]",
+          "type": "elision",
+          "note": "gesprochen 词尾 -en 弱化为成音节鼻音，整组连读节奏紧凑。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +417,15 @@
       "startTime": 90.72,
       "endTime": 92.08,
       "german": "noch heute eine Zusage geben.",
-      "chinese": "今天做出承诺。"
+      "chinese": "就在今天给出答复。",
+      "liaisons": [
+        {
+          "phrase": "eine Zusage",
+          "spoken": "ne Zusage [nə ˈtsuːzaːɡə]",
+          "type": "elision",
+          "note": "快速口语中不定冠词 eine 常弱读甚至缩略为轻短的 ne，重音在 Zusage。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +433,15 @@
       "startTime": 92.12,
       "endTime": 93.96,
       "german": "Sonst ist das Angebot weg.",
-      "chinese": "否则优惠就消失了。"
+      "chinese": "不然这个机会就没了。",
+      "liaisons": [
+        {
+          "phrase": "Sonst ist",
+          "spoken": "sons is [zɔns ɪs]",
+          "type": "elision",
+          "note": "sonst 和 ist 词尾的 -t 在口语中双双弱化脱落，连起来轻快流畅。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +449,7 @@
       "startTime": 95.0,
       "endTime": 95.72,
       "german": "Also?",
-      "chinese": "所以？"
+      "chinese": "怎么样？"
     },
     {
       "id": "c34",
@@ -275,7 +457,7 @@
       "startTime": 96.76,
       "endTime": 97.72,
       "german": "– Okay!",
-      "chinese": "- 好的！"
+      "chinese": "– 没问题！"
     },
     {
       "id": "c35",
@@ -291,7 +473,7 @@
       "startTime": 103.44,
       "endTime": 104.64,
       "german": "– Gerne.",
-      "chinese": "- 很高兴。"
+      "chinese": "– 不客气。"
     }
   ]
 }

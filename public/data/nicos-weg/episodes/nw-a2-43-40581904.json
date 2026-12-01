@@ -11,7 +11,15 @@
       "startTime": 7.24,
       "endTime": 9.28,
       "german": "– Was? Auf gar keinen Fall!",
-      "chinese": "- 什么？绝对没办法！"
+      "chinese": "– 什么？绝对不行！",
+      "liaisons": [
+        {
+          "phrase": "keinen Fall",
+          "spoken": "kei-nn̩ Fall [ˈkaɪ̯nn̩ fal]",
+          "type": "assimilation",
+          "note": "keinen 词尾 -en 同化为成音节鼻音 [n̩]，顺势重读后面的 Fall。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,21 @@
       "startTime": 9.72,
       "endTime": 12.88,
       "german": "Ich finde alleine einen Job. Ich brauch deine Hilfe nicht.",
-      "chinese": "我会自己找工作。我不需要你的帮助。"
+      "chinese": "我自己能找到工作，用不着你帮忙。",
+      "liaisons": [
+        {
+          "phrase": "finde alleine",
+          "spoken": "fin-da-lei-ne [ˈfɪndə‿aˈlaɪ̯nə]",
+          "type": "linking",
+          "note": "finde 词尾 -e 与 alleine 滑音过渡，中间不加硬停顿。"
+        },
+        {
+          "phrase": "Ich brauch",
+          "spoken": "ich brauch [ɪç bʁaʊ̯x]",
+          "type": "elision",
+          "note": "brauche 词尾 -e 在口语中省音脱落，直接读单音节 brauch。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,15 @@
       "startTime": 20.88,
       "endTime": 22.6,
       "german": "– Wohin stellen wir das Regal?",
-      "chinese": "– 我们把架子放在哪里？"
+      "chinese": "– 我们把这个架子放哪儿？",
+      "liaisons": [
+        {
+          "phrase": "stellen wir",
+          "spoken": "schte-lln̩-wir [ˈʃtɛln̩ viːɐ̯]",
+          "type": "assimilation",
+          "note": "stellen 词尾 -en 弱化为成音节 [n̩]，迅速带出轻读的 wir。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +65,21 @@
       "startTime": 22.64,
       "endTime": 26.6,
       "german": "– Das Regal können wir hinten auf die Ladefläche stellen.",
-      "chinese": "– 我们可以将架子放在装载区的后面。"
+      "chinese": "– 架子可以放到后面车斗上。",
+      "liaisons": [
+        {
+          "phrase": "können wir",
+          "spoken": "kön-n̩-wir [ˈkœnn̩ viːɐ̯]",
+          "type": "assimilation",
+          "note": "können 词尾 -en 缩为鼻音 [n̩]，与轻读的 wir 平滑连缀。"
+        },
+        {
+          "phrase": "hinten auf",
+          "spoken": "hin-te-nauf [ˈhɪntn̩‿aʊ̯f]",
+          "type": "linking",
+          "note": "hinten 鼻音尾音与 auf 起始元音连读，弱化 auf 前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +87,15 @@
       "startTime": 26.76,
       "endTime": 30.04,
       "german": "– Okay. Dann legen wir die Matratzen neben das Regal.",
-      "chinese": "- 好的。然后我们把床垫放在架子旁边。"
+      "chinese": "– 好的。那我们把床垫放在架子旁边。",
+      "liaisons": [
+        {
+          "phrase": "legen wir",
+          "spoken": "le-gn̩-wir [ˈleːɡn̩ viːɐ̯]",
+          "type": "assimilation",
+          "note": "legen 词尾 -en 鼻音同化为 [ɡn̩]，与轻读 wir 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +103,21 @@
       "startTime": 30.36,
       "endTime": 32.84,
       "german": "Wohin sollen denn die Kisten? Kann da was kaputtgehen?",
-      "chinese": "箱子应该去哪里？有什么东西可以打破吗？"
+      "chinese": "箱子放哪儿呢？里面有容易摔坏的东西吗？",
+      "liaisons": [
+        {
+          "phrase": "sollen denn",
+          "spoken": "sol-ln̩-denn [ˈzɔln̩ dɛn]",
+          "type": "assimilation",
+          "note": "sollen 词尾 -en 弱化为成音节 [n̩]，直接顺滑衔接 denn。"
+        },
+        {
+          "phrase": "kaputtgehen",
+          "spoken": "ka-put-ge-hn̩ [kaˈpʊtɡeːən]",
+          "type": "assimilation",
+          "note": "词尾 -en 常并入单音节 gehn，中间 t 轻微停顿不重爆破。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +125,15 @@
       "startTime": 32.88,
       "endTime": 36.44,
       "german": "– Nein, eigentlich nicht. Die Kisten können auch nach hinten.",
-      "chinese": "– 不，不是真的。盒子也可以放在后面。"
+      "chinese": "– 没有，应该不会。箱子也可以放后边。",
+      "liaisons": [
+        {
+          "phrase": "können auch",
+          "spoken": "kön-n̩-auch [ˈkœnn̩‿aʊ̯x]",
+          "type": "linking",
+          "note": "können 鼻音词尾与 auch 起始双元音连读，省去喉塞音。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +141,21 @@
       "startTime": 36.48,
       "endTime": 40.16,
       "german": "Wir stellen sie einfach hinter das Regal auf den Boden.",
-      "chinese": "我们只是把它们放在架子后面的地板上。"
+      "chinese": "我们直接把它们放在架子后面的地板上就行。",
+      "liaisons": [
+        {
+          "phrase": "sie einfach",
+          "spoken": "si-ein-fach [ziː‿ˈaɪ̯nfax]",
+          "type": "linking",
+          "note": "sie 长元音滑向 einfach，弱化重读前喉塞音。"
+        },
+        {
+          "phrase": "Regal auf",
+          "spoken": "re-ga-lauf [ʁeˈɡaːl‿aʊ̯f]",
+          "type": "linking",
+          "note": "Regal 尾音 l 与 auf 起始元音连读，衔接自然。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +163,21 @@
       "startTime": 40.4,
       "endTime": 43.56,
       "german": "– Okay. Dann legen wir die kleinen Sachen an die Seite.",
-      "chinese": "- 好的。然后我们就把这些小事放在一边。"
+      "chinese": "– 好的。那我们把这些小件物品放到旁边去。",
+      "liaisons": [
+        {
+          "phrase": "legen wir",
+          "spoken": "le-gn̩-wir [ˈleːɡn̩ viːɐ̯]",
+          "type": "assimilation",
+          "note": "legen 词尾 -en 弱化为成音节鼻音 [n̩]，与轻读 wir 连缀。"
+        },
+        {
+          "phrase": "Sachen an",
+          "spoken": "sa-che-nan [ˈzaxn̩‿an]",
+          "type": "linking",
+          "note": "Sachen 鼻音尾音直接连向 an，弱化 an 前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +185,7 @@
       "startTime": 48.68,
       "endTime": 49.4,
       "german": "– Hey, Selma!",
-      "chinese": "– 嘿，塞尔玛！"
+      "chinese": "– 嗨，塞尔玛！"
     },
     {
       "id": "c11",
@@ -91,7 +193,15 @@
       "startTime": 49.44,
       "endTime": 51.64,
       "german": "– Nico! Was machst du hier?",
-      "chinese": "– 尼科！你在这里做什么？"
+      "chinese": "– 尼科！你怎么在这儿？",
+      "liaisons": [
+        {
+          "phrase": "machst du",
+          "spoken": "machs-tu / machs-te [ˈmaxstu / ˈmaxstə]",
+          "type": "contraction",
+          "note": "machst 与 du 融合连读，日常口语常弱读为 machs-te。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +209,15 @@
       "startTime": 51.88,
       "endTime": 54.16,
       "german": "– Ich will wissen, warum du unser Treffen abgesagt hast.",
-      "chinese": "– 我想知道你为什么取消我们的会议。"
+      "chinese": "– 我想知道，你为什么取消了我们的见面。",
+      "liaisons": [
+        {
+          "phrase": "Treffen abgesagt",
+          "spoken": "tref-fn̩-ap-ɡə-zaːkt [ˈtʁɛfn̩‿ˈapɡəzaːkt]",
+          "type": "linking",
+          "note": "Treffen 鼻音尾音与 abgesagt 首元音直接衔接，不作硬断。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +225,15 @@
       "startTime": 54.24,
       "endTime": 57.24,
       "german": "– Ich habe das Treffen nicht abgesagt. Das war meine Mutter.",
-      "chinese": "– 我没有取消会议。那是我的母亲。"
+      "chinese": "– 我没有取消见面。是我妈妈取消的。",
+      "liaisons": [
+        {
+          "phrase": "nicht abgesagt",
+          "spoken": "nich-tap-ɡə-zaːkt [nɪçt‿ˈapɡəzaːkt]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与 abgesagt 首元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +241,7 @@
       "startTime": 57.64,
       "endTime": 58.56,
       "german": "– Deine Mutter?",
-      "chinese": "- 你的母亲？"
+      "chinese": "– 你妈妈？"
     },
     {
       "id": "c15",
@@ -123,7 +249,7 @@
       "startTime": 58.6,
       "endTime": 59.72,
       "german": "– Ja!",
-      "chinese": "- 是的！"
+      "chinese": "– 对！"
     },
     {
       "id": "c16",
@@ -131,7 +257,15 @@
       "startTime": 59.92,
       "endTime": 61.36,
       "german": "Natürlich wollte ich dich treffen.",
-      "chinese": "我当然想见见你。"
+      "chinese": "我当然想见你。",
+      "liaisons": [
+        {
+          "phrase": "wollte ich",
+          "spoken": "woll-tich [ˈvɔltə‿ɪç]",
+          "type": "linking",
+          "note": "wollte 词尾 -e 弱读甚至脱落，与 ich 连成 woll-tich。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +273,15 @@
       "startTime": 61.4,
       "endTime": 63.08,
       "german": "Und da hat sie mich gefragt, wohin ich gehe.",
-      "chinese": "然后她问我要去哪里。"
+      "chinese": "当时她问我要去哪儿。",
+      "liaisons": [
+        {
+          "phrase": "wohin ich",
+          "spoken": "wo-hi-nich [voˈhɪn‿ɪç]",
+          "type": "linking",
+          "note": "wohin 尾音 n 与 ich 首元音连读，省去 ich 前喉塞音。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +289,21 @@
       "startTime": 63.12,
       "endTime": 65.36,
       "german": "Und da hab ich ihr gesagt, dass ich im Deutschunterricht bin.",
-      "chinese": "然后我告诉她我在上德语课。"
+      "chinese": "我就跟她说我在上德语课。",
+      "liaisons": [
+        {
+          "phrase": "hab ich ihr",
+          "spoken": "ha-bi-chihr [hap‿ɪç‿iːɐ̯]",
+          "type": "linking",
+          "note": "hab、ich、ihr 连续跨词连音，虚词整体快带过。"
+        },
+        {
+          "phrase": "dass ich im",
+          "spoken": "da-si-chim [das‿ɪç‿ɪm]",
+          "type": "linking",
+          "note": "dass、ich、im 连成一串，元音前不作硬停顿。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +311,21 @@
       "startTime": 65.4,
       "endTime": 66.92,
       "german": "Sie hat mich beim Lügen erwischt.",
-      "chinese": "她发现我撒谎了。"
+      "chinese": "她当场抓到我在撒谎。",
+      "liaisons": [
+        {
+          "phrase": "beim",
+          "spoken": "beim [baɪ̯m]",
+          "type": "contraction",
+          "note": "bei dem 缩略为 beim，轻量快速带过。"
+        },
+        {
+          "phrase": "Lügen erwischt",
+          "spoken": "lü-gn̩-er-wischt [ˈlyːɡn̩‿ɛɐ̯ˈvɪʃt]",
+          "type": "linking",
+          "note": "Lügen 鼻音尾音直接连向 erwischt，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +333,7 @@
       "startTime": 66.96,
       "endTime": 68.64,
       "german": "– Was? Aber wieso?",
-      "chinese": "- 什么？但为什么？"
+      "chinese": "– 什么？可为什么呀？"
     },
     {
       "id": "c21",
@@ -171,7 +341,15 @@
       "startTime": 69.0,
       "endTime": 70.64,
       "german": "– Nico, ich kann dir das jetzt nicht erklären.",
-      "chinese": "– 尼科，我现在无法向你解释这一点。"
+      "chinese": "– 尼科，我现在没法跟你解释。",
+      "liaisons": [
+        {
+          "phrase": "nicht erklären",
+          "spoken": "nich-ter-klä-rn̩ [nɪçt‿ɛɐ̯ˈklɛːʁən]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与 erklären 首元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +357,21 @@
       "startTime": 70.68,
       "endTime": 72.32,
       "german": "Ich habe jede Menge Ärger mit meinen Eltern",
-      "chinese": "我和父母之间有很多麻烦"
+      "chinese": "我跟父母闹得很僵，",
+      "liaisons": [
+        {
+          "phrase": "Menge Ärger",
+          "spoken": "meng-är-ger [ˈmɛŋə‿ˈɛʁɡɐ]",
+          "type": "linking",
+          "note": "两词元音间滑音过渡，不作明显中断。"
+        },
+        {
+          "phrase": "meinen Eltern",
+          "spoken": "mei-nn̩-el-tern [ˈmaɪ̯nn̩‿ˈɛltɐn]",
+          "type": "linking",
+          "note": "meinen 鼻音尾音直接连向 Eltern 首元音，衔接顺滑。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +379,15 @@
       "startTime": 72.36,
       "endTime": 74.52,
       "german": "und darf mich nicht mit Fremden treffen.",
-      "chinese": "并且不被允许会见陌生人。"
+      "chinese": "他们不准我和陌生人见面。",
+      "liaisons": [
+        {
+          "phrase": "nicht mit",
+          "spoken": "nich mit [nɪç mɪt]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在 m 前常弱读脱落，直接连向 mit。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +395,21 @@
       "startTime": 74.92,
       "endTime": 76.04,
       "german": "– Aber ich bin doch nicht fremd.",
-      "chinese": "– 但我并不陌生。"
+      "chinese": "– 可我又不是陌生人。",
+      "liaisons": [
+        {
+          "phrase": "Aber ich",
+          "spoken": "a-be-rich [ˈaːbɐ‿ɪç]",
+          "type": "linking",
+          "note": "aber 尾音与 ich 连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "bin doch",
+          "spoken": "bin-doch [bɪn dɔx]",
+          "type": "assimilation",
+          "note": "鼻音 n 与 doch 平滑连缀，重音落在后面的 doch。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +417,21 @@
       "startTime": 76.24,
       "endTime": 78.64,
       "german": "– Für meine Eltern schon. Sie dürfen dich hier nicht sehen.",
-      "chinese": "– 对于我的父母来说，是的。他们不被允许在这里见到你。"
+      "chinese": "– 对我父母来说就是。他们不能在这儿看到你。",
+      "liaisons": [
+        {
+          "phrase": "meine Eltern",
+          "spoken": "mei-ne-el-tern [ˈmaɪ̯nə‿ˈɛltɐn]",
+          "type": "linking",
+          "note": "meine 词尾元音滑向 Eltern，弱化首元音前的喉塞音。"
+        },
+        {
+          "phrase": "nicht sehen",
+          "spoken": "nich sehn [nɪç ˈzeːən]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在 s 前易脱落，sehen 缩近单音节 sehn。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -219,7 +447,7 @@
       "startTime": 80.68,
       "endTime": 82.08,
       "german": "– Nein! Mein Vater!",
-      "chinese": "- 不！我的父亲！"
+      "chinese": "– 糟了！是我爸爸！"
     }
   ]
 }

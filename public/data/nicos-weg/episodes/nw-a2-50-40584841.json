@@ -11,7 +11,7 @@
       "startTime": 6.68,
       "endTime": 10.52,
       "german": "– Also, welche Informationen gehören in den Lebenslauf?",
-      "chinese": "– 那么，简历中应该包含哪些信息呢？"
+      "chinese": "– 那么，个人简历里应该包含哪些信息呢？"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 10.64,
       "endTime": 12.08,
       "german": "– Name und Adresse?",
-      "chinese": "– 姓名和地址？"
+      "chinese": "– 姓名和住址？",
+      "liaisons": [
+        {
+          "phrase": "und Adresse",
+          "spoken": "un-da-dres-se [ʊnt‿aˈdʁɛsə]",
+          "type": "linking",
+          "note": "und 词尾 -d/-t 与 Adresse 词首元音跨词连读，取消喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,7 @@
       "startTime": 12.16,
       "endTime": 13.52,
       "german": "– Sehr gut. Was noch?",
-      "chinese": "- 非常好。还有什么？"
+      "chinese": "– 很好。还有呢？"
     },
     {
       "id": "c4",
@@ -35,7 +43,7 @@
       "startTime": 13.56,
       "endTime": 15.16,
       "german": "– Wo ich gelernt habe?",
-      "chinese": "– 我在哪里学的？"
+      "chinese": "– 我在哪里上的学？"
     },
     {
       "id": "c5",
@@ -43,7 +51,7 @@
       "startTime": 15.2,
       "endTime": 16.88,
       "german": "– Ja genau, die Schulbildung.",
-      "chinese": "– 是的，确切地说，是学校教育。"
+      "chinese": "– 对，没错，就是学校教育经历。"
     },
     {
       "id": "c6",
@@ -51,7 +59,21 @@
       "startTime": 16.92,
       "endTime": 20.96,
       "german": "Wart ihr in Deutschland auf einem Gymnasium oder einer Realschule?",
-      "chinese": "您在德国上过高中或中学吗？"
+      "chinese": "你们在德国上过文理中学还是实科中学？",
+      "liaisons": [
+        {
+          "phrase": "Wart ihr",
+          "spoken": "war-tihr [vaːɐ̯t‿iːɐ̯]",
+          "type": "linking",
+          "note": "Wart 词尾 t 与 ihr 词首元音跨词连读成 war-tihr，衔接紧凑。"
+        },
+        {
+          "phrase": "auf einem",
+          "spoken": "au-fei-nem [aʊ̯f‿aɪ̯nəm]",
+          "type": "linking",
+          "note": "auf 词尾 f 与 einem 词首双元音自然连读成 au-fei-nem。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +81,15 @@
       "startTime": 21.0,
       "endTime": 23.44,
       "german": "Oder wie hieß die Schule in eurem Heimatland?",
-      "chinese": "或者您所在国家/地区的学校名称是什么？"
+      "chinese": "或者在你们祖国那所学校叫什么名字？",
+      "liaisons": [
+        {
+          "phrase": "in eurem",
+          "spoken": "i-neu-rem [ɪn‿ɔɪ̯ʁəm]",
+          "type": "linking",
+          "note": "in 词尾 n 与 eurem 词首双元音跨词连读成 i-neu-rem。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +97,7 @@
       "startTime": 23.68,
       "endTime": 26.28,
       "german": "Dazu gehört auch der Schulabschluss.",
-      "chinese": "这还包括毕业证书。"
+      "chinese": "这其中也包括中学毕业文凭。"
     },
     {
       "id": "c9",
@@ -75,7 +105,21 @@
       "startTime": 26.32,
       "endTime": 30.16,
       "german": "Habt ihr Abitur oder einen anderen Abschluss? Schreibt es auf.",
-      "chinese": "您有高中文凭或其他资格吗？把它写下来。"
+      "chinese": "你们有德国高中毕业文凭还是其他毕业证书？都写上去。",
+      "liaisons": [
+        {
+          "phrase": "Habt ihr",
+          "spoken": "hab-tihr [haːpt‿iːɐ̯]",
+          "type": "linking",
+          "note": "Habt 词尾清辅音 t 与 ihr 词首元音跨词连读成 hab-tihr。"
+        },
+        {
+          "phrase": "Schreibt es",
+          "spoken": "schreib-tes [ʃʁaɪ̯pt‿əs]",
+          "type": "linking",
+          "note": "Schreibt 词尾 t 与弱读代词 es 连读，合并成顺滑的 schreib-tes。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +127,15 @@
       "startTime": 30.6,
       "endTime": 32.64,
       "german": "– Könnten Praktikums wichtig sein?",
-      "chinese": "– 实习很重要吗？"
+      "chinese": "– 实习经历会不会也很重要？",
+      "liaisons": [
+        {
+          "phrase": "Könnten",
+          "spoken": "könn-tn̩ [ˈkœntn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在 t 后弱化为成音节鼻音 [n̩]，读作 könn-tn̩。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +143,15 @@
       "startTime": 32.84,
       "endTime": 37.72,
       "german": "– Die Mehrzahl von „Praktikum“ ist „Praktika“. Das ist ein lateinisches Wort.",
-      "chinese": "– “实习”的复数形式是“实习”。那是一个拉丁词。"
+      "chinese": "– “Praktikum”（实习）的复数形式是“Praktika”。这是个拉丁语词。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "Das 词尾 s 与 ist 连读成 da-sist，消除元音前喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +159,7 @@
       "startTime": 37.84,
       "endTime": 41.2,
       "german": "Aber ja, Praktika sind auch wichtig.",
-      "chinese": "但是，是的，实习也很重要。"
+      "chinese": "不过是的，实习经历也很重要。"
     },
     {
       "id": "c13",
@@ -107,7 +167,15 @@
       "startTime": 41.24,
       "endTime": 46.0,
       "german": "Dazu gehört auch Berufserfahrung. Habt ihr eine Ausbildung gemacht?",
-      "chinese": "这也包括专业经验。你有做过任何训练吗？"
+      "chinese": "这也包括工作经验。你们接受过职业培训吗？",
+      "liaisons": [
+        {
+          "phrase": "Habt ihr",
+          "spoken": "hab-tihr [haːpt‿iːɐ̯]",
+          "type": "linking",
+          "note": "Habt 词尾 t 与 ihr 跨词连读成 hab-tihr，过渡自然紧凑。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +183,7 @@
       "startTime": 46.04,
       "endTime": 49.4,
       "german": "Ihr könnt auch ein Auslandssemester in den Lebenslauf schreiben.",
-      "chinese": "您还可以在简历上写出国外一个学期的信息。"
+      "chinese": "你们也可以把海外交换学期的经历写进简历里。"
     },
     {
       "id": "c15",
@@ -123,7 +191,15 @@
       "startTime": 49.44,
       "endTime": 50.36,
       "german": "Das ist immer gut.",
-      "chinese": "这总是好的。"
+      "chinese": "这总是很加分的。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "Das 词尾 s 与 ist 连读成 da-sist，是德语日常口语极高频连音。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +207,7 @@
       "startTime": 50.4,
       "endTime": 52.0,
       "german": "– Also, Deutschkenntnisse.",
-      "chinese": "– 所以，了解德语。"
+      "chinese": "– 还有，德语水平。"
     },
     {
       "id": "c17",
@@ -139,7 +215,7 @@
       "startTime": 52.04,
       "endTime": 54.68,
       "german": "– Ja! Perfekt. Sehr wichtig!",
-      "chinese": "- 是的！完美的。非常重要！"
+      "chinese": "– 对！太棒了，非常重要！"
     },
     {
       "id": "c18",
@@ -147,7 +223,7 @@
       "startTime": 54.76,
       "endTime": 58.2,
       "german": "Schreibt bitte unter „Sprachkenntnisse“ alle Sprachen",
-      "chinese": "请将所有语言写在“语言知识”下。"
+      "chinese": "请你们在“语言能力”一栏下，把所有"
     },
     {
       "id": "c19",
@@ -155,7 +231,7 @@
       "startTime": 58.24,
       "endTime": 60.8,
       "german": "in den Lebenslauf, die ihr gelernt habt.",
-      "chinese": "在你的简历中你学到了什么。"
+      "chinese": "你们学过的语言都写进简历里。"
     },
     {
       "id": "c20",
@@ -163,7 +239,7 @@
       "startTime": 60.92,
       "endTime": 63.8,
       "german": "Computerkenntnisse sind auch wichtig.",
-      "chinese": "计算机技能也很重要。"
+      "chinese": "电脑技能也很重要。"
     },
     {
       "id": "c21",
@@ -171,7 +247,7 @@
       "startTime": 63.84,
       "endTime": 66.72,
       "german": "Ihr könnt auch eure Hobbys in den Lebenslauf schreiben,",
-      "chinese": "你也可以在简历中写下你的兴趣爱好，"
+      "chinese": "你们也可以把自己的兴趣爱好写进简历里，"
     },
     {
       "id": "c22",
@@ -179,7 +255,21 @@
       "startTime": 66.76,
       "endTime": 68.6,
       "german": "aber das ist nicht unbedingt nötig.",
-      "chinese": "但这并不是绝对必要的。"
+      "chinese": "但这并不是非写不可的。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 词尾 s 与 ist 跨词连读成 da-sist，减弱元音前顿挫。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "nicht 在口语中词尾 -t 常弱读脱落，读成短促的 nich。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +277,15 @@
       "startTime": 68.64,
       "endTime": 72.8,
       "german": "Wichtig ist nur, dass man sieht, was ihr gut könnt.",
-      "chinese": "重要的是你要看到自己擅长什么。"
+      "chinese": "最重要的是能让别人看出你们擅长什么。",
+      "liaisons": [
+        {
+          "phrase": "Wichtig ist",
+          "spoken": "wich-ti-gist [ˈvɪçtɪç‿ɪst]",
+          "type": "linking",
+          "note": "Wichtig 词尾音在 ist 元音前自然滑入连读，语流不断开。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +293,15 @@
       "startTime": 73.8,
       "endTime": 76.32,
       "german": "Okay, dann legt mal los.",
-      "chinese": "好吧，那么我们就开始吧。"
+      "chinese": "好了，那你们开始动手写吧。",
+      "liaisons": [
+        {
+          "phrase": "legt mal",
+          "spoken": "leg-mal [leːk maːl]",
+          "type": "elision",
+          "note": "legt 词尾 -t 在辅音 m 前常弱化脱落，使 leg-mal 连贯顺口。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +309,15 @@
       "startTime": 76.68,
       "endTime": 80.92,
       "german": "Ich möchte bis zum Ende der Stunde eure Lebensläufe sehen.",
-      "chinese": "我想在课程结束时看到你的简历。"
+      "chinese": "我想在这节课结束前看到你们写的简历。",
+      "liaisons": [
+        {
+          "phrase": "zum",
+          "spoken": "zum [tsʊm]",
+          "type": "contraction",
+          "note": "zu dem 缩略为 zum，介词和定冠词合二为一轻读带过。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +325,15 @@
       "startTime": 81.08,
       "endTime": 84.84,
       "german": "Und wenn ihr Fragen habt, dann meldet euch einfach.",
-      "chinese": "如果您有任何疑问，请联系我们。"
+      "chinese": "如果你们有什么问题，直接举手问我就行。",
+      "liaisons": [
+        {
+          "phrase": "wenn ihr",
+          "spoken": "wen-nihr [vɛn‿iːɐ̯]",
+          "type": "linking",
+          "note": "wenn 词尾 n 与 ihr 词首元音跨词连读成 wen-nihr。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +341,15 @@
       "startTime": 94.16,
       "endTime": 97.72,
       "german": "„Hallo, Lisa, mein Vater und ich brauchen deine Hilfe.",
-      "chinese": "“你好，丽莎，我和我的父亲需要你的帮助。"
+      "chinese": "“你好，丽莎，我和我爸爸需要你的帮助。",
+      "liaisons": [
+        {
+          "phrase": "und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 词尾 -d/-t 与 ich 词首元音跨词连读成 un-dich。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +357,15 @@
       "startTime": 97.76,
       "endTime": 99.44,
       "german": "Hast du Zeit?“",
-      "chinese": "你有时间吗？”"
+      "chinese": "你有空吗？”",
+      "liaisons": [
+        {
+          "phrase": "Hast du",
+          "spoken": "has-tu / has-te [hastə]",
+          "type": "contraction",
+          "note": "Hast du 在日常口语中极常缩略同化为 has-tu 或弱读为 has-te。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +373,21 @@
       "startTime": 100.24,
       "endTime": 104.4,
       "german": "Ich rufe in einer halben Stunde zurück.",
-      "chinese": "我半小时后回电。"
+      "chinese": "我半小时后给你回电话。",
+      "liaisons": [
+        {
+          "phrase": "rufe in",
+          "spoken": "ru-fe_in [ˈʁuːfə‿ɪn]",
+          "type": "linking",
+          "note": "rufe 词尾非重读 e 与 in 词首元音平滑衔接，减弱喉塞音。"
+        },
+        {
+          "phrase": "halben",
+          "spoken": "hal-bm̩ [ˈhalbm̩]",
+          "type": "assimilation",
+          "note": "halben 词尾 -en 受前面双唇音 b 同化，读作闭口鼻音 [m̩]。"
+        }
+      ]
     }
   ]
 }

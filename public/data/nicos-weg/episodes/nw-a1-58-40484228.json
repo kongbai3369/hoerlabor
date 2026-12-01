@@ -11,7 +11,15 @@
       "startTime": 7.88,
       "endTime": 9.44,
       "german": "– Du hast sie gefunden?",
-      "chinese": "– 你找到她了吗？"
+      "chinese": "– 你找到它了？",
+      "liaisons": [
+        {
+          "phrase": "gefunden",
+          "spoken": "ge-fun-dn̩ [ɡəˈfʊndn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化同化为成音节鼻音 [dn̩]，听感干净紧凑。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,7 @@
       "startTime": 10.12,
       "endTime": 12.0,
       "german": "Wo war das denn? Welche Straße war das?",
-      "chinese": "那是哪里？那是哪条街？"
+      "chinese": "那是在哪儿找到的？在哪条街？"
     },
     {
       "id": "c3",
@@ -27,7 +35,21 @@
       "startTime": 12.04,
       "endTime": 15.76,
       "german": "– Die Tasche stand einfach so auf der Straße vor einem großen Haus.",
-      "chinese": "– 包就站在一栋大房子前面的街道上。"
+      "chinese": "– 这包就那么放在一栋大房子前的马路上。",
+      "liaisons": [
+        {
+          "phrase": "vor einem",
+          "spoken": "vo-reinem [foːɐ̯‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "vor 词尾 r 轻化为央元音，弱化喉塞音直接连读 einem。"
+        },
+        {
+          "phrase": "großen",
+          "spoken": "gro-ßn̩ [ˈɡʁoːsn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化同化为成音节鼻音 [sn̩]，语速自然收尾。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +57,15 @@
       "startTime": 20.6,
       "endTime": 22.36,
       "german": "Das ist ein cooles T-Shirt!",
-      "chinese": "这是一件很酷的 T 恤！"
+      "chinese": "这件 T 恤真酷！",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 词尾 s 与 ist 弱化喉塞音连读，ist 尾音 t 常轻读。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +73,15 @@
       "startTime": 22.44,
       "endTime": 23.8,
       "german": "Und du hast tolle Mützen!",
-      "chinese": "你还有很棒的帽子！"
+      "chinese": "而且你的帽子都很棒！",
+      "liaisons": [
+        {
+          "phrase": "Und du",
+          "spoken": "un du [ʊn duː]",
+          "type": "assimilation",
+          "note": "und 词尾 d 与 du 声母 d 合并同化，只发一次 d 音。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +89,7 @@
       "startTime": 24.72,
       "endTime": 26.4,
       "german": "– Danke!",
-      "chinese": "- 谢谢！"
+      "chinese": "– 谢谢！"
     },
     {
       "id": "c7",
@@ -59,7 +97,15 @@
       "startTime": 26.56,
       "endTime": 28.52,
       "german": "– Du trägst gerne Mützen, hm?",
-      "chinese": "– 你喜欢戴帽子，是吗？"
+      "chinese": "– 你很喜欢戴帽子，对吧？",
+      "liaisons": [
+        {
+          "phrase": "Mützen",
+          "spoken": "Müt-zn̩ [ˈmʏtsn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化同化为鼻音成音节 [tsn̩]，收尾简短有力。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +113,7 @@
       "startTime": 28.56,
       "endTime": 30.28,
       "german": "– Ja, sehr gern.",
-      "chinese": "- 是的，非常喜欢。"
+      "chinese": "– 是的，特别喜欢。"
     },
     {
       "id": "c9",
@@ -75,7 +121,21 @@
       "startTime": 30.56,
       "endTime": 33.8,
       "german": "– Und welche Farbe magst du am liebsten? Blau? Grün?",
-      "chinese": "– 你最喜欢哪种颜色？蓝色的？绿色的？"
+      "chinese": "– 那你最喜欢什么颜色？蓝色？还是绿色？",
+      "liaisons": [
+        {
+          "phrase": "magst du",
+          "spoken": "mags-tu / mags-te [ˈmaːkstʊ / ˈmaːkstə]",
+          "type": "contraction",
+          "note": "magst 与 du 口语常融合缩略，t 与 d 合并顺滑带过。"
+        },
+        {
+          "phrase": "am liebsten",
+          "spoken": "am liebs-tn̩ [am ˈliːpstn̩]",
+          "type": "contraction",
+          "note": "am 为 an + dem 缩合，liebsten 尾音同化为成音节 [tn̩]。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +143,15 @@
       "startTime": 33.84,
       "endTime": 36.24,
       "german": "– Grün, das ist meine Lieblingsfarbe.",
-      "chinese": "– 绿色，那是我最喜欢的颜色。"
+      "chinese": "– 绿色，这是我最喜欢的颜色。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 词尾 s 与 ist 弱化喉塞音连读，ist 尾音 t 常轻读。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +159,15 @@
       "startTime": 36.28,
       "endTime": 38.24,
       "german": "– Ja, stimmt. Du hast ziemlich viele grüne Sachen:",
-      "chinese": "- 是的，没错。你有很多绿色的东西："
+      "chinese": "– 是啊，看得出来。你绿色衣物真不少：",
+      "liaisons": [
+        {
+          "phrase": "hast ziemlich",
+          "spoken": "has-ziemlich [has ˈtsiːmlɪç]",
+          "type": "assimilation",
+          "note": "hast 词尾 t 与 ziemlich 词首 ts 合并，避免重复爆破。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +175,21 @@
       "startTime": 38.28,
       "endTime": 43.08,
       "german": "Das T-Shirt ist grün. Dieses Hemd ist grün. Und dieses hier auch.",
-      "chinese": "T 恤是绿色的。这件衬衫是绿色的。还有这个。"
+      "chinese": "这件 T 恤是绿色的。这件衬衫是绿色的。这件也是。",
+      "liaisons": [
+        {
+          "phrase": "ist grün",
+          "spoken": "is grün [ɪs ɡʁyːn]",
+          "type": "elision",
+          "note": "ist 词尾 t 在辅音 g 前常弱读脱落，顺滑连向 grün。"
+        },
+        {
+          "phrase": "hier auch",
+          "spoken": "hie-rauch [hiːɐ̯‿aʊ̯x]",
+          "type": "linking",
+          "note": "hier 尾音 r 轻化后与 auch 弱化喉塞音直接连读。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +197,15 @@
       "startTime": 43.4,
       "endTime": 45.76,
       "german": "– Mein warmer Pullover ist nicht in der Tasche.",
-      "chinese": "– 我的保暖毛衣不在包里。"
+      "chinese": "– 我的厚毛衣不在包里。",
+      "liaisons": [
+        {
+          "phrase": "nicht in",
+          "spoken": "nich-tin [nɪçt‿ɪn]",
+          "type": "linking",
+          "note": "nicht 尾音 t 与介词 in 弱化喉塞音连读，听感如同一词。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +213,7 @@
       "startTime": 45.92,
       "endTime": 46.72,
       "german": "– Pullover?",
-      "chinese": "- 毛衣？"
+      "chinese": "– 毛衣？"
     },
     {
       "id": "c15",
@@ -123,7 +221,15 @@
       "startTime": 46.76,
       "endTime": 48.32,
       "german": "– Ja. Er ist weg.",
-      "chinese": "- 是的。他走了。"
+      "chinese": "– 是的，它不见了。",
+      "liaisons": [
+        {
+          "phrase": "Er ist",
+          "spoken": "e-rist [eːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "er 尾音轻化并与 ist 词首元音连读，ist 尾音常轻落。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +237,15 @@
       "startTime": 48.36,
       "endTime": 50.32,
       "german": "– Welchen Pullover meinst du?",
-      "chinese": "– 你指的是哪件毛衣？"
+      "chinese": "– 你说的是哪件毛衣？",
+      "liaisons": [
+        {
+          "phrase": "meinst du",
+          "spoken": "meins-tu / meins-te [ˈmaɪ̯nstʊ / ˈmaɪ̯nstə]",
+          "type": "contraction",
+          "note": "meinst 与 du 口语融合，t 与 d 合并常读成 meinste。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +253,15 @@
       "startTime": 51.28,
       "endTime": 52.36,
       "german": "Diesen Pullover hier?",
-      "chinese": "这件毛衣在这儿吗？"
+      "chinese": "是这件毛衣吗？",
+      "liaisons": [
+        {
+          "phrase": "Diesen",
+          "spoken": "die-zn̩ [ˈdiːzn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化同化为成音节鼻音 [zn̩]，前接长元音。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +269,15 @@
       "startTime": 53.16,
       "endTime": 55.56,
       "german": "– Nein, das ist nicht mein warmer Pullover.",
-      "chinese": "– 不，这不是我的保暖毛衣。"
+      "chinese": "– 不是，这不是我那件厚毛衣。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 词尾 s 与 ist 弱化喉塞音连读，ist 尾音 t 常轻读。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +285,15 @@
       "startTime": 55.6,
       "endTime": 57.64,
       "german": "– Ist denn sonst alles da?",
-      "chinese": "– 还有其他的东西吗？"
+      "chinese": "– 那其他东西都还在吗？",
+      "liaisons": [
+        {
+          "phrase": "sonst alles",
+          "spoken": "sons-talles [zɔnst‿ˈaləs]",
+          "type": "linking",
+          "note": "sonst 词尾 t 与 alles 词首元音连读，语流不断开。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +301,7 @@
       "startTime": 64.16,
       "endTime": 65.36,
       "german": "– Pass und Handy …",
-      "chinese": "– 护照和手机..."
+      "chinese": "– 护照和手机都还在……"
     },
     {
       "id": "c21",
@@ -171,7 +309,15 @@
       "startTime": 67.4,
       "endTime": 69.8,
       "german": "Mein Hemd, ich hatte ein buntes Hemd.",
-      "chinese": "我的衬衫，我有一件彩色衬衫。"
+      "chinese": "我的衬衫，我本来还有一件花衬衫。",
+      "liaisons": [
+        {
+          "phrase": "hatte ein",
+          "spoken": "hatt-ein [ˈhat‿aɪ̯n]",
+          "type": "elision",
+          "note": "hatte 词尾非重读 -e 弱化脱落并与 ein 直接连读。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +325,15 @@
       "startTime": 69.84,
       "endTime": 71.8,
       "german": "Das ist auch weg. Das war mein Lieblingshemd.",
-      "chinese": "那也消失了。那是我最喜欢的衬衫。"
+      "chinese": "那件也不见了。那可是我最喜欢的衬衫。",
+      "liaisons": [
+        {
+          "phrase": "Das ist auch",
+          "spoken": "da-sis-tauch [das‿ɪst‿aʊ̯x]",
+          "type": "linking",
+          "note": "das 尾音 s 连 ist，ist 尾音 t 连 auch，三词连贯如一。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +341,21 @@
       "startTime": 71.92,
       "endTime": 75.16,
       "german": "– Ich habe eine Idee: Wir gehen in die Stadt und du kaufst dir ein neues Hemd",
-      "chinese": "– 我有一个主意：我们进城，你给自己买一件新衬衫"
+      "chinese": "– 我有个主意：我们去市里逛逛，你给自己买件新衬衫",
+      "liaisons": [
+        {
+          "phrase": "Ich habe eine",
+          "spoken": "ich hab ne [ɪç haːp nə]",
+          "type": "elision",
+          "note": "habe 词尾 -e 常脱落，eine 口语常缩略为 ’ne。"
+        },
+        {
+          "phrase": "gehen in",
+          "spoken": "gehn in [ɡeːn‿ɪn]",
+          "type": "elision",
+          "note": "gehen 中间非重读 e 略读为 gehn，顺滑过渡到 in。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +363,21 @@
       "startTime": 75.2,
       "endTime": 77.76,
       "german": "und einen warmen Pullover. Hast du Lust?",
-      "chinese": "和一件温暖的毛衣。你觉得像吗？"
+      "chinese": "和一件厚毛衣。你想去吗？",
+      "liaisons": [
+        {
+          "phrase": "und einen",
+          "spoken": "u-neinen [ʊn‿ˈaɪ̯nən]",
+          "type": "linking",
+          "note": "und 尾音 d 脱落，n 与 einen 词首元音直接连读。"
+        },
+        {
+          "phrase": "Hast du",
+          "spoken": "has-tu / has-te [ˈhastʊ / ˈhastə]",
+          "type": "contraction",
+          "note": "hast 与 du 口语高频融合缩略，常听作 haste 或 hastu。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +385,21 @@
       "startTime": 78.16,
       "endTime": 81.16,
       "german": "Ich weiß, wo man günstig einkaufen kann. Ich habe auch nicht viel Geld.",
-      "chinese": "我知道哪里可以买到便宜的东西。我也没有多少钱。"
+      "chinese": "我知道哪儿买衣服实惠。我钱也不多。",
+      "liaisons": [
+        {
+          "phrase": "habe auch",
+          "spoken": "hab auch [haːp‿aʊ̯x]",
+          "type": "elision",
+          "note": "habe 词尾 -e 常弱读脱落，以 b 音直接连读后面的 auch。"
+        },
+        {
+          "phrase": "nicht viel",
+          "spoken": "nich viel [nɪç fiːl]",
+          "type": "elision",
+          "note": "nicht 尾音 t 在辅音 f 前弱读脱落，只发 nich 顺接 viel。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +407,7 @@
       "startTime": 81.8,
       "endTime": 83.64,
       "german": "– Ja, sehr gerne!",
-      "chinese": "- 是的，非常喜欢！"
+      "chinese": "– 好啊，我很乐意！"
     },
     {
       "id": "c27",
@@ -219,7 +415,7 @@
       "startTime": 83.68,
       "endTime": 84.76,
       "german": "– Cool!",
-      "chinese": "- 凉爽的！"
+      "chinese": "– 太酷了！"
     }
   ]
 }

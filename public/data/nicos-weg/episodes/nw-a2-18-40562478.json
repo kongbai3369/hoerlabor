@@ -11,7 +11,21 @@
       "startTime": 18.16,
       "endTime": 19.96,
       "german": "– Guten Abend, was kann ich für Sie tun?",
-      "chinese": "– 晚上好，有什么可以为您效劳的吗？"
+      "chinese": "– 晚上好，请问有什么可以帮您的吗？",
+      "liaisons": [
+        {
+          "phrase": "Guten Abend",
+          "spoken": "gu-tn̩ A-bmt [ˈɡuːtn̩ ˈaːbm̩t]",
+          "type": "assimilation",
+          "note": "guten 尾音成音节鼻音化，Abend 词尾 -end 同化为双唇鼻音加轻 /t/。"
+        },
+        {
+          "phrase": "kann ich",
+          "spoken": "kan-nich [kan‿ɪç]",
+          "type": "linking",
+          "note": "情态动词尾音 /n/ 与 ich 首元音直接跨词连读，代词 ich 轻读带过。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,21 @@
       "startTime": 20.0,
       "endTime": 21.52,
       "german": "– Haben Sie noch ein Zimmer frei?",
-      "chinese": "– 还有房间吗？"
+      "chinese": "– 请问您这儿还有空房吗？",
+      "liaisons": [
+        {
+          "phrase": "Haben Sie",
+          "spoken": "ha-bm̩ Sie [ˈhaːbm̩ ziː]",
+          "type": "assimilation",
+          "note": "haben 词尾 -en 被 /b/ 同化为双唇成音节鼻音 /m̩/，直接接 Sie。"
+        },
+        {
+          "phrase": "noch ein",
+          "spoken": "no-chein [nɔx‿aɪ̯n]",
+          "type": "linking",
+          "note": "noch 尾音 /x/ 与不定冠词 ein 弱化喉塞音后连读，ein 可略微轻读。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +55,15 @@
       "startTime": 21.76,
       "endTime": 25.0,
       "german": "– Nehmen Sie das Zimmer für eine Nacht oder für mehrere Nächte?",
-      "chinese": "– 您要住一晚还是住几晚？"
+      "chinese": "– 您要订一晚还是住几晚？",
+      "liaisons": [
+        {
+          "phrase": "für eine",
+          "spoken": "fü-rei-ne [fyːɐ̯‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "介词 für 尾音与 eine 词首双元音自然连读，减弱中间喉塞停顿。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +71,21 @@
       "startTime": 25.04,
       "endTime": 27.8,
       "german": "– Erst einmal für eine Nacht. Vielleicht bleibe ich länger.",
-      "chinese": "– 只住一晚。也许我会停留更长时间。"
+      "chinese": "– 先住一晚。也许会多住几天。",
+      "liaisons": [
+        {
+          "phrase": "Erst einmal",
+          "spoken": "ers-tein-mal [eːɐ̯st‿ˈaɪ̯nmaːl]",
+          "type": "linking",
+          "note": "erst 尾音 /t/ 与 einmal 首音连读，einmal 在口语中常轻读为 ’nmal。"
+        },
+        {
+          "phrase": "bleibe ich",
+          "spoken": "blei-be-ich [ˈblaɪ̯bə‿ɪç]",
+          "type": "linking",
+          "note": "动词词尾 -e 弱读甚至轻落，与后接代词 ich 顺滑连读成一拍。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +93,27 @@
       "startTime": 28.68,
       "endTime": 31.12,
       "german": "– Ich nehme an, dass Sie ein Einzelzimmer möchten. Ist das richtig?",
-      "chinese": "– 我猜你想要一间单人间。是这样吗？"
+      "chinese": "– 我想您是要一间单人间，对吗？",
+      "liaisons": [
+        {
+          "phrase": "nehme an",
+          "spoken": "neh-me-an [ˈneːmə‿an]",
+          "type": "linking",
+          "note": "可分动词前部分尾元音与重读前缀 an 直接滑音过渡，省去喉塞停顿。"
+        },
+        {
+          "phrase": "dass Sie",
+          "spoken": "das-Sie [das‿ziː]",
+          "type": "assimilation",
+          "note": "清音 /s/ 与浊音 /z/ 相邻时清化合并延长，发一个清晰的长 /s/ 即可。"
+        },
+        {
+          "phrase": "Ist das",
+          "spoken": "is das [ɪs das]",
+          "type": "elision",
+          "note": "句首系动词 ist 词尾 -t 在辅音前弱读脱落，轻快引出后面的疑问。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +121,15 @@
       "startTime": 31.16,
       "endTime": 32.76,
       "german": "– Ja bitte. Ein Einzelzimmer.",
-      "chinese": "- 是的，请。一个单人间。"
+      "chinese": "– 是的，麻烦您，要一间单人间。",
+      "liaisons": [
+        {
+          "phrase": "Ein Einzelzimmer",
+          "spoken": "ei-nEin-zel-zim-mer [aɪ̯n‿ˈaɪ̯nt͡sl̩t͡sɪmɐ]",
+          "type": "linking",
+          "note": "不定冠词 ein 尾音 /n/ 与复合名词首元音跨词连读，重心落在 Ein-。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +137,15 @@
       "startTime": 33.08,
       "endTime": 36.32,
       "german": "– Möchten Sie das Zimmer mit oder ohne Frühstück?",
-      "chinese": "– 您想要含早餐的房间还是不含早餐的房间？"
+      "chinese": "– 您的房间要含早餐还是不含早餐？",
+      "liaisons": [
+        {
+          "phrase": "mit oder",
+          "spoken": "mi-to-der [mɪt‿ˈoːdɐ]",
+          "type": "linking",
+          "note": "介词 mit 尾音 /t/ 与 oder 词首元音跨词连读，听起来自然流畅。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +153,21 @@
       "startTime": 36.36,
       "endTime": 38.52,
       "german": "Das Frühstück ist nicht im Preis inbegriffen.",
-      "chinese": "早餐不包含在房价内。"
+      "chinese": "早餐不包含在房费内。",
+      "liaisons": [
+        {
+          "phrase": "ist nicht",
+          "spoken": "is nich [ɪs nɪç]",
+          "type": "elision",
+          "note": "ist 与 nicht 的词尾 -t 在快语速中双双弱读脱落，连贯带出后面词组。"
+        },
+        {
+          "phrase": "Preis inbegriffen",
+          "spoken": "Prei-sin-be-griffn̩ [pʁaɪ̯s‿ˈɪnbəɡʁɪfn̩]",
+          "type": "linking",
+          "note": "Preis 尾音 /s/ 与 in- 首元音连读，末尾 -en 弱化成鼻音。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +175,7 @@
       "startTime": 38.56,
       "endTime": 40.08,
       "german": "– Ohne Frühstück bitte.",
-      "chinese": "– 请不吃早餐。"
+      "chinese": "– 不要早餐，谢谢。"
     },
     {
       "id": "c10",
@@ -83,7 +183,21 @@
       "startTime": 40.96,
       "endTime": 43.64,
       "german": "– Dann benötige ich noch Ihren Ausweis oder Reisepass.",
-      "chinese": "– 那我需要你的身份证或护照。"
+      "chinese": "– 那我还需要您的身份证或护照。",
+      "liaisons": [
+        {
+          "phrase": "benötige ich",
+          "spoken": "be-nö-ti-ge-ich [bəˈnøːtɪɡə‿ɪç]",
+          "type": "linking",
+          "note": "动词尾音 -e 弱读并与代词 ich 连读，整体作为轻拍迅速带过。"
+        },
+        {
+          "phrase": "noch Ihren",
+          "spoken": "no-chIh-rn̩ [nɔx‿ˈiːʁən]",
+          "type": "linking",
+          "note": "noch 尾音 /x/ 与 Ihren 首元音弱化喉塞音后顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +205,21 @@
       "startTime": 43.68,
       "endTime": 46.2,
       "german": "Das Zimmer ist in der vierten Etage.",
-      "chinese": "房间位于四楼。"
+      "chinese": "房间在四楼。",
+      "liaisons": [
+        {
+          "phrase": "ist in",
+          "spoken": "is-tin [ɪst‿ɪn]",
+          "type": "linking",
+          "note": "系动词 ist 尾音 /t/ 与介词 in 首元音连读，介词弱读轻快带过。"
+        },
+        {
+          "phrase": "vierten Etage",
+          "spoken": "vier-tn̩ E-ta-ge [ˈfiːɐ̯tn̩‿eˈtaːʒə]",
+          "type": "linking",
+          "note": "vierten 词尾成音节鼻音化并与 Etage 首元音自然衔接。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +227,15 @@
       "startTime": 55.64,
       "endTime": 59.64,
       "german": "Das macht dann 139 Euro für eine Übernachtung ohne Frühstück.",
-      "chinese": "住宿一晚（不含早餐）为 139 欧元。"
+      "chinese": "不含早餐住一晚，一共是 139 欧元。",
+      "liaisons": [
+        {
+          "phrase": "für eine",
+          "spoken": "fü-rei-ne [fyːɐ̯‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "介词 für 尾音与 eine 首双元音减弱喉塞音后连读，语流顺畅。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +243,15 @@
       "startTime": 59.68,
       "endTime": 61.32,
       "german": "Zahlen Sie bar oder mit Kreditkarte?",
-      "chinese": "您支付现金还是信用卡？"
+      "chinese": "您付现金还是刷信用卡？",
+      "liaisons": [
+        {
+          "phrase": "Zahlen Sie",
+          "spoken": "zah-ln̩ Sie [ˈt͡saːln̩ ziː]",
+          "type": "assimilation",
+          "note": "zahlen 词尾 -en 弱化为成音节鼻音 /n̩/，舌尖顺势衔接 Sie。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +259,15 @@
       "startTime": 61.36,
       "endTime": 62.88,
       "german": "– Ich zahl mit Karte.",
-      "chinese": "– 我用卡付款。"
+      "chinese": "– 我刷卡。",
+      "liaisons": [
+        {
+          "phrase": "Ich zahl",
+          "spoken": "ich zahl [ɪç t͡saːl]",
+          "type": "elision",
+          "note": "动词省略第一人称词尾 -e（原形 zahle），是日常口语的典型缩略。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +275,21 @@
       "startTime": 74.12,
       "endTime": 78.4,
       "german": "– Entschuldigen Sie, aber Ihre Karte wird nicht akzeptiert.",
-      "chinese": "– 抱歉，您的卡不被接受。"
+      "chinese": "– 抱歉，您的卡无法使用。",
+      "liaisons": [
+        {
+          "phrase": "Entschuldigen Sie",
+          "spoken": "ent-schul-di-gn̩ Sie [ɛntˈʃʊldɪɡn̩ ziː]",
+          "type": "assimilation",
+          "note": "动词词尾 -en 同化为成音节鼻音 /n̩/，后接 Sie 轻快顺滑。"
+        },
+        {
+          "phrase": "nicht akzeptiert",
+          "spoken": "nich-tak-zep-tiert [nɪçt‿akt͡sɛpˈtiːɐ̯t]",
+          "type": "linking",
+          "note": "nicht 尾音 /t/ 与 akzeptiert 首元音跨词连读，消除喉塞音。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -139,7 +305,15 @@
       "startTime": 86.76,
       "endTime": 88.32,
       "german": "Entschuldigen Sie die Umstände.",
-      "chinese": "带来不便敬请谅解。"
+      "chinese": "给您添麻烦了，请见谅。",
+      "liaisons": [
+        {
+          "phrase": "Entschuldigen Sie",
+          "spoken": "ent-schul-di-gn̩ Sie [ɛntˈʃʊldɪɡn̩ ziː]",
+          "type": "assimilation",
+          "note": "动词词尾 -en 弱化同化为成音节鼻音 /n̩/，衔接后面的 Sie。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +321,27 @@
       "startTime": 88.36,
       "endTime": 92.88,
       "german": "Wie gesagt, Ihr Zimmer ist in der vierten Etage. Den Aufzug finden Sie vorne rechts.",
-      "chinese": "正如我所说，你的房间在四楼。您会在右前方找到电梯。"
+      "chinese": "正如刚才所说，您的房间在四楼。电梯就在右前方。",
+      "liaisons": [
+        {
+          "phrase": "ist in",
+          "spoken": "is-tin [ɪst‿ɪn]",
+          "type": "linking",
+          "note": "ist 尾音 /t/ 与介词 in 首元音跨词连读，减弱喉塞音停顿。"
+        },
+        {
+          "phrase": "Den Aufzug",
+          "spoken": "de-nAuf-zug [deːn‿ˈaʊ̯ft͡suːk]",
+          "type": "linking",
+          "note": "冠词 den 轻读，尾音 /n/ 与 Aufzug 首元音自然连读。"
+        },
+        {
+          "phrase": "finden Sie",
+          "spoken": "fin-dn̩ Sie [ˈfɪndn̩ ziː]",
+          "type": "assimilation",
+          "note": "finden 词尾 -en 同化为成音节鼻音 /n̩/，省略央元音直连 Sie。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +349,21 @@
       "startTime": 93.04,
       "endTime": 94.96,
       "german": "Ich wünsche Ihnen einen angenehmen Aufenthalt!",
-      "chinese": "祝您住得愉快！"
+      "chinese": "祝您入住愉快！",
+      "liaisons": [
+        {
+          "phrase": "wünsche Ihnen",
+          "spoken": "wün-sche-Ih-nen [ˈvʏnʃə‿ˈiːnən]",
+          "type": "linking",
+          "note": "wünsche 尾元音与 Ihnen 首元音滑音过渡，省去生硬喉塞音。"
+        },
+        {
+          "phrase": "einen angenehmen",
+          "spoken": "ei-nen‿an-ge-neh-mn̩ [aɪ̯nən‿ˈanɡəneːmən]",
+          "type": "linking",
+          "note": "einen 尾音与 angenehmen 首元音连读，结尾鼻音轻化带过。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +371,15 @@
       "startTime": 95.0,
       "endTime": 97.4,
       "german": "– Ja, danke. Ich mir auch!",
-      "chinese": "- 是的，谢谢。我也是！"
+      "chinese": "– 嗯，谢谢。我也祝自己愉快！",
+      "liaisons": [
+        {
+          "phrase": "mir auch",
+          "spoken": "mie-rauch [miːɐ̯‿aʊ̯x]",
+          "type": "linking",
+          "note": "mir 尾音与重读词 auch 首双元音减弱喉塞音后连读，节奏轻快。"
+        }
+      ]
     }
   ]
 }

@@ -11,7 +11,7 @@
       "startTime": 7.28,
       "endTime": 8.36,
       "german": "– Yara.",
-      "chinese": "——雅拉。"
+      "chinese": "– 雅拉。"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 9.88,
       "endTime": 11.56,
       "german": "– Wer ist Yara?",
-      "chinese": "– 雅拉是谁？"
+      "chinese": "– 雅拉是谁？",
+      "liaisons": [
+        {
+          "phrase": "Wer ist",
+          "spoken": "we-rist [veːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "Wer 尾音 r 弱化为央元音，在口语中顺势与 ist 连读，减弱停顿。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -35,7 +43,7 @@
       "startTime": 15.4,
       "endTime": 16.6,
       "german": "– Deine Tante?",
-      "chinese": "– 你的阿姨？"
+      "chinese": "– 你的姨妈？"
     },
     {
       "id": "c5",
@@ -43,7 +51,15 @@
       "startTime": 16.64,
       "endTime": 21.0,
       "german": "– Nicht schlecht! Du willst zu deiner Tante? Zu Yara?",
-      "chinese": "- 不错！你想去你姨妈那里吗？去雅拉？"
+      "chinese": "– 不错嘛！你想去找你姨妈？去找雅拉？",
+      "liaisons": [
+        {
+          "phrase": "Nicht schlecht",
+          "spoken": "nich schlecht [nɪç ʃlɛçt]",
+          "type": "elision",
+          "note": "nicht 在辅音前极易弱读脱落尾音 t，只发 nich，再顺滑接入 schlecht。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +67,21 @@
       "startTime": 21.56,
       "endTime": 26.0,
       "german": "Hast du die Adresse? Adresse: Straße, Hausnummer?",
-      "chinese": "你有地址吗？地址：街道、门牌号？"
+      "chinese": "你有地址吗？地址：街道名、门牌号？",
+      "liaisons": [
+        {
+          "phrase": "Hast du",
+          "spoken": "has-tu / has-te [ˈhastʊ / ˈhastə]",
+          "type": "contraction",
+          "note": "Hast 与 du 在快语速中常融合成 has-tu 或弱读为 haste，注意轻读。"
+        },
+        {
+          "phrase": "die Adresse",
+          "spoken": "die‿Adresse [diː‿aˈdʁɛsə]",
+          "type": "linking",
+          "note": "定冠词 die 的长元音直接滑向 Adresse 首音节，减弱词间喉塞感。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -67,7 +97,21 @@
       "startTime": 31.0,
       "endTime": 32.36,
       "german": "– Die kenn ich nicht ...",
-      "chinese": "– 我不认识她..."
+      "chinese": "– 这条街我不知道……",
+      "liaisons": [
+        {
+          "phrase": "kenn ich",
+          "spoken": "ke-nnich [ˈkɛn‿ɪç]",
+          "type": "linking",
+          "note": "kenne 省去词尾 -e 后与 ich 跨词连读为 ke-nnich，听感流畅。"
+        },
+        {
+          "phrase": "ich nicht",
+          "spoken": "ich nich [ɪç nɪç]",
+          "type": "elision",
+          "note": "nicht 在句尾常弱读脱落尾音 t，仅发成 nich，语气更显随口自然。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +119,15 @@
       "startTime": 38.52,
       "endTime": 40.2,
       "german": "Komm, wir helfen dir!",
-      "chinese": "来吧，我们会帮助你！"
+      "chinese": "来吧，我们来帮你！",
+      "liaisons": [
+        {
+          "phrase": "helfen dir",
+          "spoken": "hel-fn̩ dir [ˈhɛlfn̩ diːɐ̯]",
+          "type": "assimilation",
+          "note": "helfen 词尾 -en 弱化为成音节鼻音 n̩，紧凑衔接后面的 dir。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +135,7 @@
       "startTime": 40.24,
       "endTime": 41.32,
       "german": "– Yippie!",
-      "chinese": "– 耶皮！"
+      "chinese": "– 太棒了！"
     },
     {
       "id": "c11",
@@ -91,7 +143,7 @@
       "startTime": 52.76,
       "endTime": 53.76,
       "german": "– Emma!",
-      "chinese": "——艾玛！"
+      "chinese": "– 艾玛！"
     },
     {
       "id": "c12",
@@ -99,7 +151,15 @@
       "startTime": 53.88,
       "endTime": 55.76,
       "german": "– Mein Name ist Emma!",
-      "chinese": "– 我的名字是艾玛！"
+      "chinese": "– 我叫艾玛！",
+      "liaisons": [
+        {
+          "phrase": "ist Emma",
+          "spoken": "is-tEmma [ɪst‿ˈɛma]",
+          "type": "linking",
+          "note": "ist 词尾 t 跨越词界与 Emma 首元音 e 连读，弱化喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +167,15 @@
       "startTime": 55.92,
       "endTime": 57.48,
       "german": "Und das ist meine Tante.",
-      "chinese": "这是我的阿姨。"
+      "chinese": "这是我阿姨。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 的尾音 s 与 ist 顺滑连读为 da-sist，常见于日常自我介绍。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +183,7 @@
       "startTime": 57.56,
       "endTime": 58.76,
       "german": "– Deine Mama?",
-      "chinese": "- 你妈妈？"
+      "chinese": "– 你妈妈？"
     },
     {
       "id": "c15",
@@ -123,7 +191,21 @@
       "startTime": 58.84,
       "endTime": 62.08,
       "german": "– Nein, Lisa ist nicht meine Mama. Sie ist meine Tante.",
-      "chinese": "– 不，丽莎不是我妈妈。她是我的阿姨。"
+      "chinese": "– 不是，丽莎不是我妈妈。她是我阿姨。",
+      "liaisons": [
+        {
+          "phrase": "ist nicht",
+          "spoken": "is nich [ɪs nɪç]",
+          "type": "elision",
+          "note": "ist 和 nicht 在快语速中常双双弱读脱落尾音 t，只发 is nich。"
+        },
+        {
+          "phrase": "Sie ist",
+          "spoken": "sie‿ist [ziː‿ɪst]",
+          "type": "linking",
+          "note": "长元音 sie 与 ist 之间减弱喉塞音，口语中轻快带过成连音。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +213,7 @@
       "startTime": 62.52,
       "endTime": 63.64,
       "german": "Meine Mama ...",
-      "chinese": "我的妈妈..."
+      "chinese": "我妈妈……"
     },
     {
       "id": "c17",
@@ -139,7 +221,15 @@
       "startTime": 65.8,
       "endTime": 68.36,
       "german": "... fliegt nach Amerika. Sie arbeitet da.",
-      "chinese": "...飞往美国。她在那里工作。"
+      "chinese": "……飞去美国了。她在那里工作。",
+      "liaisons": [
+        {
+          "phrase": "nach Amerika",
+          "spoken": "na-chAmerika [naːx‿aˈmeːʁika]",
+          "type": "linking",
+          "note": "介词 nach 尾音直接滑入 Amerika 首音节 a，缩短词间停顿。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +237,7 @@
       "startTime": 69.48,
       "endTime": 70.56,
       "german": "Bitte!",
-      "chinese": "请！"
+      "chinese": "给你！"
     },
     {
       "id": "c19",
@@ -155,7 +245,7 @@
       "startTime": 71.6,
       "endTime": 72.84,
       "german": "– Danke.",
-      "chinese": "- 谢谢。"
+      "chinese": "– 谢谢。"
     },
     {
       "id": "c20",
@@ -163,7 +253,7 @@
       "startTime": 79.24,
       "endTime": 80.4,
       "german": "– Nico.",
-      "chinese": "– 尼科."
+      "chinese": "– 尼科。"
     },
     {
       "id": "c21",
@@ -171,7 +261,15 @@
       "startTime": 80.44,
       "endTime": 83.12,
       "german": "– Mein Name ist Nico.",
-      "chinese": "– 我叫尼科。"
+      "chinese": "– 我叫尼科。",
+      "liaisons": [
+        {
+          "phrase": "ist Nico",
+          "spoken": "is Nico [ɪs ˈniːko]",
+          "type": "elision",
+          "note": "ist 在鼻音 n 前常脱落尾音 t，读作 is，顺势接入人名 Nico。"
+        }
+      ]
     },
     {
       "id": "c22",

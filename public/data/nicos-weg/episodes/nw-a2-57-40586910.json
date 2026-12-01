@@ -11,7 +11,21 @@
       "startTime": 6.88,
       "endTime": 11.56,
       "german": "– Geh deinen Weg. Sag mir, woher du kommst und …",
-      "chinese": "– 走你的路。告诉我你从哪里来，然后..."
+      "chinese": "– 走你的路。告诉我你从何而来，又……",
+      "liaisons": [
+        {
+          "phrase": "Sag mir",
+          "spoken": "sak-miɐ [zaːk‿miːɐ̯]",
+          "type": "assimilation",
+          "note": "词尾清化辅音与鼻音 m 顺滑衔接，语流紧凑不停顿。"
+        },
+        {
+          "phrase": "kommst und",
+          "spoken": "komm-stunt [kɔmst‿ʊnt]",
+          "type": "linking",
+          "note": "动词尾音与 und 首元音连读，跳过喉塞音使节奏连贯。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,15 @@
       "startTime": 12.16,
       "endTime": 17.88,
       "german": "– … wohin du gehst. Wo ist dein Weg?",
-      "chinese": "– ……你要去哪里。你的路在哪里？"
+      "chinese": "– ……将去往何方。你的路在何处？",
+      "liaisons": [
+        {
+          "phrase": "ist dein",
+          "spoken": "is-dein [ɪs‿daɪ̯n]",
+          "type": "elision",
+          "note": "ist 词尾 -t 在辅音 d 前常脱落弱读，与 dein 连成一片。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,7 @@
       "startTime": 18.6,
       "endTime": 21.48,
       "german": "– Geh deinen Weg. Sag mir, woher du",
-      "chinese": "– 走你的路。告诉我你来自哪里"
+      "chinese": "– 走你的路。告诉我你从何而来"
     },
     {
       "id": "c4",
@@ -35,7 +57,15 @@
       "startTime": 21.52,
       "endTime": 25.88,
       "german": "kommst und wohin du gehst.",
-      "chinese": "来吧，你要去哪里。"
+      "chinese": "又将去往何方。",
+      "liaisons": [
+        {
+          "phrase": "kommst und",
+          "spoken": "komm-stunt [kɔmst‿ʊnt]",
+          "type": "linking",
+          "note": "前词尾辅音与 und 元音直接连读，避免生硬停顿。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +73,21 @@
       "startTime": 26.24,
       "endTime": 29.36,
       "german": "Was ist dein Ziel?",
-      "chinese": "你的目标是什么？"
+      "chinese": "你的目标是什么？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "Was 尾音 s 与 ist 首元音连读，跳过喉塞音更流畅。"
+        },
+        {
+          "phrase": "ist dein",
+          "spoken": "is-dein [ɪs‿daɪ̯n]",
+          "type": "elision",
+          "note": "ist 词尾 -t 在辅音 d 前常弱读脱落，口语听感更自然。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +95,21 @@
       "startTime": 32.24,
       "endTime": 40.16,
       "german": "Was ist dein Ziel?",
-      "chinese": "你的目标是什么？"
+      "chinese": "你的目标是什么？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "Was 尾音 s 与 ist 首元音直接拼读，是高频句首连音。"
+        },
+        {
+          "phrase": "ist dein",
+          "spoken": "is-dein [ɪs‿daɪ̯n]",
+          "type": "elision",
+          "note": "ist 词尾 -t 在 d 前常省略，两词顺滑连缀为 is-dein。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -67,7 +125,7 @@
       "startTime": 60.44,
       "endTime": 62.08,
       "german": "– Super, ganz toll, wirklich!",
-      "chinese": "– 太棒了，真的太棒了，真的！"
+      "chinese": "– 超赞的，太厉害了，真的！"
     },
     {
       "id": "c9",
@@ -75,7 +133,7 @@
       "startTime": 62.12,
       "endTime": 63.0,
       "german": "– Danke!",
-      "chinese": "- 谢谢！"
+      "chinese": "– 谢谢！"
     },
     {
       "id": "c10",
@@ -83,7 +141,15 @@
       "startTime": 63.04,
       "endTime": 64.68,
       "german": "– Nico, das ist Sarah.",
-      "chinese": "– 尼科，这是莎拉。"
+      "chinese": "– 尼科，这位是莎拉。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 直接连读 ist 元音，日常对话最高频连音之一。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +157,7 @@
       "startTime": 64.72,
       "endTime": 67.12,
       "german": "Ich war bei Sarah in Zürich, als du mich gesucht hast.",
-      "chinese": "你找我的时候我和莎拉在苏黎世。"
+      "chinese": "你找我那会儿，我和莎拉在苏黎世呢。"
     },
     {
       "id": "c12",
@@ -99,7 +165,7 @@
       "startTime": 67.16,
       "endTime": 69.64,
       "german": "– Oh, okay. Freut mich, dich kennenzulernen.",
-      "chinese": "- 哦好的。很高兴见到你。"
+      "chinese": "– 哦，好呀。很高兴认识你。"
     },
     {
       "id": "c13",
@@ -107,7 +173,15 @@
       "startTime": 70.28,
       "endTime": 73.52,
       "german": "– Wir wollen jetzt häufiger so kleine Partys feiern.",
-      "chinese": "– 我们现在希望更经常举办这样的小型聚会。"
+      "chinese": "– 我们打算以后多办一些这样的小聚会。",
+      "liaisons": [
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "日常口语中 jetzt 词尾 -t 常弱读脱落，听感近 jetz。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +189,7 @@
       "startTime": 73.6,
       "endTime": 75.4,
       "german": "Zum Beispiel nächstes Jahr zu Halloween.",
-      "chinese": "例如，明年的万圣节。"
+      "chinese": "比如明年万圣节的时候。"
     },
     {
       "id": "c15",
@@ -123,7 +197,21 @@
       "startTime": 75.48,
       "endTime": 77.12,
       "german": "– Oh, dann müsst ihr ’ne Menge Kürbisse besorgen ...",
-      "chinese": "– 哦，那么你必须得到很多南瓜......"
+      "chinese": "– 哦，那你们可得准备一大堆南瓜……",
+      "liaisons": [
+        {
+          "phrase": "müsst ihr",
+          "spoken": "müss-tihr [mʏst‿iːɐ̯]",
+          "type": "linking",
+          "note": "动词词尾 -t 与人称代词 ihr 元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "’ne",
+          "spoken": "ne [nə]",
+          "type": "contraction",
+          "note": "不定冠词 eine 口语缩略为 ’ne，轻读并紧贴前后词。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +219,7 @@
       "startTime": 77.16,
       "endTime": 77.56,
       "german": "- Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 对啊。"
     },
     {
       "id": "c17",
@@ -139,7 +227,7 @@
       "startTime": 77.6,
       "endTime": 80.12,
       "german": "... weil Halloween ohne Kürbisse kein Halloween ist, oder?",
-      "chinese": "...因为没有南瓜的万圣节就不是万圣节，对吗？"
+      "chinese": "……因为没有南瓜的万圣节就不算万圣节了，对吧？"
     },
     {
       "id": "c18",
@@ -147,7 +235,21 @@
       "startTime": 80.2,
       "endTime": 82.48,
       "german": "Ich erinner mich: Wir haben damals im Herbst immer",
-      "chinese": "我记得：那时候我们总是在秋天"
+      "chinese": "我记得那时候一到秋天，我们总是会",
+      "liaisons": [
+        {
+          "phrase": "erinner",
+          "spoken": "e-rin-nɐ [ɛɐ̯ˈɪnɐ]",
+          "type": "elision",
+          "note": "第一人称动词口语省略词尾 -e，读起来更轻快干脆。"
+        },
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化并与 b 同化为双唇鼻音，常听感近 ham。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +257,7 @@
       "startTime": 82.52,
       "endTime": 84.48,
       "german": "ganz viele Gerichte aus Kürbissen gemacht.",
-      "chinese": "很多菜肴都是用南瓜做的。"
+      "chinese": "用南瓜做各种各样的菜。"
     },
     {
       "id": "c20",
@@ -163,7 +265,7 @@
       "startTime": 84.52,
       "endTime": 89.16,
       "german": "Also, zum Beispiel Kürbissuppe, Kürbiskuchen, Kürbismarmelade,",
-      "chinese": "例如，南瓜汤、南瓜派、南瓜酱、"
+      "chinese": "比如说南瓜汤、南瓜蛋糕、南瓜酱、"
     },
     {
       "id": "c21",
@@ -171,7 +273,7 @@
       "startTime": 89.2,
       "endTime": 92.08,
       "german": "Kürbismuffins, Kürbisbrot, Kürbisbier, Kürbis…",
-      "chinese": "南瓜松饼、南瓜面包、南瓜啤酒、南瓜……"
+      "chinese": "南瓜玛芬、南瓜面包、南瓜啤酒、南瓜……"
     },
     {
       "id": "c22",
@@ -179,7 +281,15 @@
       "startTime": 92.12,
       "endTime": 93.88,
       "german": "– Ja, wir kriegen das schon hin mit den Kürbissen.",
-      "chinese": "– 是的，我们可以管理南瓜。"
+      "chinese": "– 放心吧，南瓜的事我们搞得定。",
+      "liaisons": [
+        {
+          "phrase": "mit den",
+          "spoken": "mit-dn̩ [mɪt‿dn̩]",
+          "type": "assimilation",
+          "note": "mit 尾音与定冠词连缀，den 常弱化为成音节鼻音 dn̩。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +297,15 @@
       "startTime": 93.92,
       "endTime": 96.32,
       "german": "Wo habt ihr denn dieses Jahr Halloween gefeiert?",
-      "chinese": "今年你在哪里庆祝万圣节？"
+      "chinese": "那你们今年在哪儿过的万圣节？",
+      "liaisons": [
+        {
+          "phrase": "habt ihr",
+          "spoken": "hab-tihr [haːpt‿iːɐ̯]",
+          "type": "linking",
+          "note": "词尾清化辅音 t 与 ihr 首元音连读，跳过喉塞音更流畅。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +313,15 @@
       "startTime": 96.4,
       "endTime": 99.88,
       "german": "– Wir? Wir haben dieses Jahr überhaupt kein Halloween gefeiert.",
-      "chinese": "- 我们？今年我们根本没有庆祝万圣节。"
+      "chinese": "– 我们吗？我们今年根本没过万圣节。",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "口语中 haben 常同化缩读为 ha-bm̩ 或 ham，轻快带过。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +329,7 @@
       "startTime": 99.92,
       "endTime": 100.36,
       "german": "– Nee.",
-      "chinese": "- 没有。"
+      "chinese": "– 没过。"
     },
     {
       "id": "c26",
@@ -211,7 +337,15 @@
       "startTime": 100.4,
       "endTime": 102.36,
       "german": "– Was? Nächstes Jahr feiert ihr hier!",
-      "chinese": "- 什么？明年你将在这里庆祝！"
+      "chinese": "– 什么？明年你们就来这儿过！",
+      "liaisons": [
+        {
+          "phrase": "feiert ihr",
+          "spoken": "feier-tihr [ˈfaɪ̯ɐt‿iːɐ̯]",
+          "type": "linking",
+          "note": "动词词尾 -t 与 ihr 首元音直接拼读，避免词间生硬停顿。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +353,7 @@
       "startTime": 102.56,
       "endTime": 104.2,
       "german": "– Ja! – Außerdem wollen wir noch",
-      "chinese": "- 是的！ – 我们也想"
+      "chinese": "– 好啊！ – 另外我们还想"
     },
     {
       "id": "c28",
@@ -227,7 +361,15 @@
       "startTime": 104.24,
       "endTime": 107.76,
       "german": "St. Patrick’s Day feiern und Valentinstag.",
-      "chinese": "庆祝圣帕特里克节和情人节。"
+      "chinese": "一起过圣帕特里克节和情人节。",
+      "liaisons": [
+        {
+          "phrase": "feiern und",
+          "spoken": "feier-nun [ˈfaɪ̯ɐn‿ʊn]",
+          "type": "linking",
+          "note": "词尾鼻音 n 与 und 首元音连读，und 常弱化为 un。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +377,15 @@
       "startTime": 107.8,
       "endTime": 109.6,
       "german": "– Valentinstag find ich ganz gut.",
-      "chinese": "– 我真的很喜欢情人节。"
+      "chinese": "– 我觉得情人节挺不错的。",
+      "liaisons": [
+        {
+          "phrase": "find ich",
+          "spoken": "fin-dich [fɪnt‿ɪç]",
+          "type": "linking",
+          "note": "口语中 finde 省去词尾 -e，并与 ich 连读成 fin-dich。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +393,15 @@
       "startTime": 109.64,
       "endTime": 111.8,
       "german": "– Mit wem willst du denn Valentinstag feiern?",
-      "chinese": "– 你想和谁一起庆祝情人节？"
+      "chinese": "– 那你想和谁一起过情人节呀？",
+      "liaisons": [
+        {
+          "phrase": "willst du",
+          "spoken": "will-stu / wills-te [ˈvɪlst‿duː]",
+          "type": "contraction",
+          "note": "willst 与 du 在快语速下常融合成 will-stu 或 wills-te。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +409,15 @@
       "startTime": 111.84,
       "endTime": 113.48,
       "german": "– Mit wem ich …? – Ja.",
-      "chinese": "– 我……和谁在一起？ - 是的。"
+      "chinese": "– 我和谁……？ – 对啊。",
+      "liaisons": [
+        {
+          "phrase": "wem ich",
+          "spoken": "we-mich [veːm‿ɪç]",
+          "type": "linking",
+          "note": "wem 尾音 m 与 ich 首元音连读，弱化喉塞音使反问更紧凑。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +425,15 @@
       "startTime": 114.28,
       "endTime": 115.52,
       "german": "– Mal sehen.",
-      "chinese": "- 让我们来看看。"
+      "chinese": "– 到时候再看吧。",
+      "liaisons": [
+        {
+          "phrase": "Mal sehen",
+          "spoken": "ma-sehn [maː‿zeːn]",
+          "type": "elision",
+          "note": "mal 尾音 l 常弱化，sehen 缩读为鼻音，听感如 ma-sehn。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +441,7 @@
       "startTime": 116.28,
       "endTime": 118.08,
       "german": "– Aha …",
-      "chinese": "– 啊…"
+      "chinese": "– 哦……"
     }
   ]
 }

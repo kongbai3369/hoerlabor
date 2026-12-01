@@ -11,7 +11,7 @@
       "startTime": 9.68,
       "endTime": 11.08,
       "german": "– So …",
-      "chinese": "- 所以…"
+      "chinese": "– 好了……"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 18.56,
       "endTime": 20.2,
       "german": "Das Hemd ist toll.",
-      "chinese": "这件衬衫很棒。"
+      "chinese": "这件衬衫真不错。",
+      "liaisons": [
+        {
+          "phrase": "ist toll",
+          "spoken": "is toll [ɪs tɔl]",
+          "type": "assimilation",
+          "note": "ist 词尾 t 与 toll 词首 t 合并，只做一次清塞音爆破。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,7 @@
       "startTime": 20.32,
       "endTime": 22.08,
       "german": "– Ja, das gefällt mir.",
-      "chinese": "– 是的，我喜欢这样。"
+      "chinese": "– 嗯，我很喜欢。"
     },
     {
       "id": "c4",
@@ -35,7 +43,15 @@
       "startTime": 24.24,
       "endTime": 25.96,
       "german": "– Die Jacke auch?",
-      "chinese": "– 还有夹克吗？"
+      "chinese": "– 这件夹克也喜欢吗？",
+      "liaisons": [
+        {
+          "phrase": "Jacke auch",
+          "spoken": "Ja-cke‿auch [ˈjakə‿aʊ̯x]",
+          "type": "linking",
+          "note": "Jacke 与 auch 间喉塞音弱化，前后元音顺滑过渡。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +59,7 @@
       "startTime": 26.0,
       "endTime": 27.04,
       "german": "– Super.",
-      "chinese": "- 伟大的。"
+      "chinese": "– 超赞。"
     },
     {
       "id": "c6",
@@ -51,7 +67,15 @@
       "startTime": 28.2,
       "endTime": 29.8,
       "german": "– Nein, die ist besser.",
-      "chinese": "– 不，这样更好。"
+      "chinese": "– 不，这件更好看。",
+      "liaisons": [
+        {
+          "phrase": "ist besser",
+          "spoken": "is besser [ɪs ˈbɛsɐ]",
+          "type": "elision",
+          "note": "ist 词尾 t 在辅音 b 前弱读脱落，使语流更加紧凑。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +83,7 @@
       "startTime": 33.72,
       "endTime": 35.04,
       "german": "Wie süß!",
-      "chinese": "多么甜蜜啊！"
+      "chinese": "好可爱啊！"
     },
     {
       "id": "c8",
@@ -67,7 +91,15 @@
       "startTime": 35.16,
       "endTime": 37.04,
       "german": "Wie findest du die Farbe?",
-      "chinese": "你觉得这个颜色怎么样？"
+      "chinese": "你觉得这个颜色怎么样？",
+      "liaisons": [
+        {
+          "phrase": "findest du",
+          "spoken": "findes-tu / findes-te [ˈfɪndəstʊ / ˈfɪndəstə]",
+          "type": "contraction",
+          "note": "findest 与 du 口语合并，t 与 d 融合常听作 findeste。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +107,7 @@
       "startTime": 38.12,
       "endTime": 39.52,
       "german": "Für mich!",
-      "chinese": "为我！"
+      "chinese": "这件归我了！"
     },
     {
       "id": "c10",
@@ -83,7 +115,15 @@
       "startTime": 42.08,
       "endTime": 43.76,
       "german": "Wie findest du das Hemd?",
-      "chinese": "你觉得这件衬衫怎么样？"
+      "chinese": "你觉得这件衬衫怎么样？",
+      "liaisons": [
+        {
+          "phrase": "findest du",
+          "spoken": "findes-tu / findes-te [ˈfɪndəstʊ / ˈfɪndəstə]",
+          "type": "contraction",
+          "note": "findest 与 du 口语融合，t 与 d 合并顺滑带过。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +131,15 @@
       "startTime": 44.4,
       "endTime": 46.24,
       "german": "– Wie viel kostet das?",
-      "chinese": "- 费用多少？"
+      "chinese": "– 这件多少钱？",
+      "liaisons": [
+        {
+          "phrase": "kostet das",
+          "spoken": "kos-te-das [ˈkɔstət das]",
+          "type": "assimilation",
+          "note": "kostet 尾音 t 在 d 前弱化同化，避免生硬停顿。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -107,7 +155,15 @@
       "startTime": 49.68,
       "endTime": 50.8,
       "german": "Ist das okay?",
-      "chinese": "可以吗？"
+      "chinese": "这个价格可以吗？",
+      "liaisons": [
+        {
+          "phrase": "Ist das",
+          "spoken": "is das [ɪs das]",
+          "type": "elision",
+          "note": "ist 词尾 t 在 d 前常弱读脱落，直接连读后面的 das。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +171,15 @@
       "startTime": 50.84,
       "endTime": 52.44,
       "german": "– Ja, das ist okay.",
-      "chinese": "– 是的，没关系。"
+      "chinese": "– 可以，没问题。",
+      "liaisons": [
+        {
+          "phrase": "das ist okay",
+          "spoken": "da-sis-tokay [das‿ɪst‿oˈkeː]",
+          "type": "linking",
+          "note": "das 尾音 s 连 ist，ist 尾音 t 连 okay 元音，三词连读。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +187,7 @@
       "startTime": 52.48,
       "endTime": 53.64,
       "german": "– Super!",
-      "chinese": "- 伟大的！"
+      "chinese": "– 太棒了！"
     },
     {
       "id": "c16",
@@ -131,7 +195,15 @@
       "startTime": 62.92,
       "endTime": 64.64,
       "german": "Das steht dir gut!",
-      "chinese": "你穿起来很好看！"
+      "chinese": "这件很衬你！",
+      "liaisons": [
+        {
+          "phrase": "steht dir",
+          "spoken": "steh-dir [ʃteː dɪɐ̯]",
+          "type": "assimilation",
+          "note": "steht 词尾 t 与 dir 声母 d 同化合并，只保留一次爆破。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +211,15 @@
       "startTime": 64.76,
       "endTime": 66.52,
       "german": "– Ja, das passt auch.",
-      "chinese": "– 是的，这也很合适。"
+      "chinese": "– 是啊，这件也很合身。",
+      "liaisons": [
+        {
+          "phrase": "passt auch",
+          "spoken": "pas-tauch [past‿aʊ̯x]",
+          "type": "linking",
+          "note": "passt 词尾 t 与 auch 弱化喉塞音直接连读。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +227,15 @@
       "startTime": 68.48,
       "endTime": 70.6,
       "german": "Wie findest du den Pullover?",
-      "chinese": "你觉得这件毛衣怎么样？"
+      "chinese": "你觉得这件毛衣怎么样？",
+      "liaisons": [
+        {
+          "phrase": "findest du",
+          "spoken": "findes-tu / findes-te [ˈfɪndəstʊ / ˈfɪndəstə]",
+          "type": "contraction",
+          "note": "findest 与 du 口语常融合缩略为 findeste。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +243,7 @@
       "startTime": 70.84,
       "endTime": 71.84,
       "german": "– Schön.",
-      "chinese": "- 好的。"
+      "chinese": "– 挺好看的。"
     },
     {
       "id": "c20",
@@ -163,7 +251,21 @@
       "startTime": 71.88,
       "endTime": 73.56,
       "german": "Probier mal das andere Hemd an.",
-      "chinese": "试穿另一件衬衫。"
+      "chinese": "把另一件衬衫也试穿一下吧。",
+      "liaisons": [
+        {
+          "phrase": "Probier mal",
+          "spoken": "pro-bier mal [pʁoˈbiːɐ̯ maːl]",
+          "type": "assimilation",
+          "note": "r 轻化后顺滑衔接双唇鼻音 m，语速连贯轻快。"
+        },
+        {
+          "phrase": "Hemd an",
+          "spoken": "Hem-dan [hɛmt‿an]",
+          "type": "linking",
+          "note": "Hemd 词尾清化 t 与 an 弱化喉塞音直接连读。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +273,15 @@
       "startTime": 75.0,
       "endTime": 76.68,
       "german": "Welche Größe ist das?",
-      "chinese": "这多大？"
+      "chinese": "这件是什么尺码？",
+      "liaisons": [
+        {
+          "phrase": "ist das",
+          "spoken": "is das [ɪs das]",
+          "type": "elision",
+          "note": "ist 词尾 t 在 d 前弱读脱落，顺滑带出后面的 das。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +289,15 @@
       "startTime": 77.6,
       "endTime": 78.68,
       "german": "– Ich weiß nicht.",
-      "chinese": "- 我不知道。"
+      "chinese": "– 我不知道。",
+      "liaisons": [
+        {
+          "phrase": "weiß nicht",
+          "spoken": "weiß nich [vaɪ̯s nɪç]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在句末弱读轻化或脱落，读作 nich。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +305,7 @@
       "startTime": 81.36,
       "endTime": 82.48,
       "german": "– L.",
-      "chinese": "第 1 条"
+      "chinese": "– L 码。"
     },
     {
       "id": "c24",
@@ -195,7 +313,21 @@
       "startTime": 83.0,
       "endTime": 85.32,
       "german": "Probier mal M an. Das ist zu groß.",
-      "chinese": "试试 M。这太大了。"
+      "chinese": "试试 M 码吧，这件太大了。",
+      "liaisons": [
+        {
+          "phrase": "M an",
+          "spoken": "Em-man [ɛm‿an]",
+          "type": "linking",
+          "note": "字母 M 尾音 m 与 an 词首元音直接连读，几乎无停顿。"
+        },
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 弱化喉塞音连读，ist 尾音轻读。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +335,15 @@
       "startTime": 87.52,
       "endTime": 89.92,
       "german": "Ja, die Jacke steht dir sehr gut.",
-      "chinese": "是的，这件夹克很适合你。"
+      "chinese": "嗯，这件夹克很衬你。",
+      "liaisons": [
+        {
+          "phrase": "steht dir",
+          "spoken": "steh-dir [ʃteː dɪɐ̯]",
+          "type": "assimilation",
+          "note": "steht 尾音 t 与 dir 声母 d 发生同化合并。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +351,15 @@
       "startTime": 97.12,
       "endTime": 98.6,
       "german": "Das finde ich schön.",
-      "chinese": "我认为这很好。"
+      "chinese": "我觉得这件很好看。",
+      "liaisons": [
+        {
+          "phrase": "finde ich",
+          "spoken": "find-ich [ˈfɪnd‿ɪç]",
+          "type": "elision",
+          "note": "finde 词尾 -e 弱化脱落，d 与 ich 直接连读。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +367,7 @@
       "startTime": 98.92,
       "endTime": 99.88,
       "german": "So! Bitte schön.",
-      "chinese": "所以！请。"
+      "chinese": "好了，请拿好。"
     },
     {
       "id": "c28",
@@ -227,7 +375,15 @@
       "startTime": 99.92,
       "endTime": 101.2,
       "german": "– Vielen Dank.",
-      "chinese": "- 谢谢。"
+      "chinese": "– 非常感谢。",
+      "liaisons": [
+        {
+          "phrase": "Vielen Dank",
+          "spoken": "vie-ln̩ Dank [ˈfiːln̩ daŋk]",
+          "type": "assimilation",
+          "note": "vielen 词尾 -en 弱化同化为鼻音成音节 [ln̩]。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +391,21 @@
       "startTime": 101.96,
       "endTime": 104.24,
       "german": "– Eigentlich wollte ich gar nichts kaufen.",
-      "chinese": "– 其实我不想买任何东西。"
+      "chinese": "– 其实我本来什么都不打算买的。",
+      "liaisons": [
+        {
+          "phrase": "wollte ich",
+          "spoken": "wollt-ich [ˈvɔlt‿ɪç]",
+          "type": "elision",
+          "note": "wollte 词尾 -e 在快语速中常脱落并与 ich 连读。"
+        },
+        {
+          "phrase": "nichts kaufen",
+          "spoken": "nichs kaufen [nɪçs ˈkaʊ̯fn̩]",
+          "type": "elision",
+          "note": "nichts 中的 t 常弱读省去，由 chs 直接过渡到 kaufen。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +413,7 @@
       "startTime": 104.8,
       "endTime": 106.6,
       "german": "– Aber die Jacke …",
-      "chinese": "– 但是夹克……"
+      "chinese": "– 可那件夹克……"
     },
     {
       "id": "c31",
@@ -251,7 +421,15 @@
       "startTime": 107.36,
       "endTime": 109.64,
       "german": "die Jacke steht dir sehr gut.",
-      "chinese": "这件夹克很适合你。"
+      "chinese": "那件夹克你穿着真合适。",
+      "liaisons": [
+        {
+          "phrase": "steht dir",
+          "spoken": "steh-dir [ʃteː dɪɐ̯]",
+          "type": "assimilation",
+          "note": "steht 词尾 t 与 dir 声母 d 合并同化，听感流畅。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +437,7 @@
       "startTime": 110.4,
       "endTime": 112.04,
       "german": "– Das hat Spaß gemacht.",
-      "chinese": "– 很有趣。"
+      "chinese": "– 今天逛得很开心。"
     },
     {
       "id": "c33",
@@ -267,7 +445,15 @@
       "startTime": 117.0,
       "endTime": 118.84,
       "german": "Gib mal deine Hand!",
-      "chinese": "把你的手给我！"
+      "chinese": "把手伸给我！",
+      "liaisons": [
+        {
+          "phrase": "Gib mal",
+          "spoken": "gib-mal [ɡiːp maːl]",
+          "type": "assimilation",
+          "note": "b 清化与双唇音 m 同部位顺滑连接，几乎无停顿。"
+        }
+      ]
     },
     {
       "id": "c34",
@@ -275,7 +461,7 @@
       "startTime": 119.48,
       "endTime": 120.8,
       "german": "Nein …",
-      "chinese": "不 …"
+      "chinese": "别……"
     },
     {
       "id": "c35",
@@ -283,7 +469,15 @@
       "startTime": 127.56,
       "endTime": 130.4,
       "german": "Falls du mal wieder einkaufen willst.",
-      "chinese": "如果您还想再次购物。"
+      "chinese": "万一你下次还想再去买东西呢。",
+      "liaisons": [
+        {
+          "phrase": "einkaufen",
+          "spoken": "ein-kau-fn̩ [ˈaɪ̯nkaʊ̯fn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化同化为唇齿鼻音成音节 [fn̩]。"
+        }
+      ]
     },
     {
       "id": "c36",
@@ -291,7 +485,15 @@
       "startTime": 133.36,
       "endTime": 135.04,
       "german": "– Wo ist meine Tasche?",
-      "chinese": "– 我的包在哪里？"
+      "chinese": "– 我的包呢？",
+      "liaisons": [
+        {
+          "phrase": "Wo ist",
+          "spoken": "wo-ist [voː‿ɪst]",
+          "type": "linking",
+          "note": "wo 与 ist 间喉塞音弱化连读，ist 尾音 t 常轻读。"
+        }
+      ]
     },
     {
       "id": "c37",
@@ -299,7 +501,7 @@
       "startTime": 135.24,
       "endTime": 136.48,
       "german": "– Da vorne!",
-      "chinese": "– 就在前面！"
+      "chinese": "– 在前面那儿！"
     }
   ]
 }

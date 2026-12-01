@@ -11,7 +11,21 @@
       "startTime": 8.12,
       "endTime": 12.2,
       "german": "– ’tschuldigen Sie! Welche Linie hält am Krankenhaus?",
-      "chinese": "- 对不起！哪条线在医院停靠？"
+      "chinese": "– 打扰一下！请问哪路车在医院停靠？",
+      "liaisons": [
+        {
+          "phrase": "’tschuldigen Sie",
+          "spoken": "’tschul-di-gn̩ Sie [ˈt͡ʃʊldɪɡn̩ ziː]",
+          "type": "contraction",
+          "note": "口语中省略 entschuldigen 词首非重读音节 en-，词尾并鼻音化。"
+        },
+        {
+          "phrase": "hält am",
+          "spoken": "häl-tam [hɛlt‿am]",
+          "type": "linking",
+          "note": "动词 hält 尾音 /t/ 与介词 am 首元音连读，am 轻读带过。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,15 @@
       "startTime": 12.76,
       "endTime": 14.92,
       "german": "– Die 66, die hält am Krankenhaus.",
-      "chinese": "– 66路，停在医院。"
+      "chinese": "– 66 路，那趟车停医院。",
+      "liaisons": [
+        {
+          "phrase": "hält am",
+          "spoken": "häl-tam [hɛlt‿am]",
+          "type": "linking",
+          "note": "动词 hält 尾音 /t/ 与弱读介词 am 跨词连读，语流不断。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,15 @@
       "startTime": 14.96,
       "endTime": 15.96,
       "german": "Sind Sie krank?",
-      "chinese": "你生病了吗？"
+      "chinese": "您生病了吗？",
+      "liaisons": [
+        {
+          "phrase": "Sind Sie",
+          "spoken": "sin Sie [zɪn ziː]",
+          "type": "elision",
+          "note": "sind 词尾 -d 在辅音前常弱读脱落，由 /n/ 直接滑向 Sie。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +65,21 @@
       "startTime": 16.0,
       "endTime": 17.96,
       "german": "Soll ich lieber ein Taxi rufen?",
-      "chinese": "我应该叫出租车吗？"
+      "chinese": "要不要我帮您叫辆出租车？",
+      "liaisons": [
+        {
+          "phrase": "Soll ich",
+          "spoken": "sol-lich [zɔl‿ɪç]",
+          "type": "linking",
+          "note": "情态动词尾音 /l/ 与代词 ich 首元音跨词连读，ich 轻读带过。"
+        },
+        {
+          "phrase": "rufen",
+          "spoken": "ru-fn̩ [ˈʁuːfn̩]",
+          "type": "assimilation",
+          "note": "动词词尾 -en 弱化为成音节鼻音 /n̩/，上齿轻触下唇后转鼻腔。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +87,15 @@
       "startTime": 18.24,
       "endTime": 19.48,
       "german": "– Vielen Dank,",
-      "chinese": "- 谢谢你，"
+      "chinese": "– 非常感谢，",
+      "liaisons": [
+        {
+          "phrase": "Vielen Dank",
+          "spoken": "vie-ln̩ Dank [ˈfiːln̩ daŋk]",
+          "type": "assimilation",
+          "note": "vielen 词尾 -en 成音节鼻音化，由 /n̩/ 顺滑过渡到浊塞音 /d/。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +103,21 @@
       "startTime": 19.68,
       "endTime": 22.36,
       "german": "aber ich habe dort nur meinen Ausweis vergessen.",
-      "chinese": "但我只是忘记了我的身份证。"
+      "chinese": "不过我只是把身份证忘在那儿了。",
+      "liaisons": [
+        {
+          "phrase": "meinen Ausweis",
+          "spoken": "mei-ne-nAus-weis [maɪ̯nən‿ˈaʊ̯svaɪ̯s]",
+          "type": "linking",
+          "note": "物主代词尾音 /n/ 与 Ausweis 首双元音连读，去掉喉塞停顿。"
+        },
+        {
+          "phrase": "vergessen",
+          "spoken": "ver-ges-sn̩ [fɛɐ̯ˈɡɛsn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读为成音节鼻音 /n̩/，由 /s/ 直接过渡到鼻音。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +125,7 @@
       "startTime": 22.48,
       "endTime": 23.6,
       "german": "– Ärgerlich!",
-      "chinese": "- 恼人的！"
+      "chinese": "– 那可真够烦人的！"
     },
     {
       "id": "c8",
@@ -67,7 +133,15 @@
       "startTime": 23.68,
       "endTime": 27.44,
       "german": "– Die 64? Die hält auch am Krankenhaus?",
-      "chinese": "– 64？也停在医院吗？"
+      "chinese": "– 那 64 路呢？也停在医院吗？",
+      "liaisons": [
+        {
+          "phrase": "hält auch",
+          "spoken": "häl-tauch [hɛlt‿aʊ̯x]",
+          "type": "linking",
+          "note": "动词尾音 /t/ 与 auch 首元音连读，衔接后方的 am 形成紧凑节奏。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +149,21 @@
       "startTime": 27.52,
       "endTime": 30.96,
       "german": "– Die 64 fährt in die andere Richtung, zum Flughafen.",
-      "chinese": "– 64 路往另一个方向行驶，前往机场。"
+      "chinese": "– 64 路是反方向的，开往机场。",
+      "liaisons": [
+        {
+          "phrase": "fährt in",
+          "spoken": "fähr-tin [fɛːɐ̯t‿ɪn]",
+          "type": "linking",
+          "note": "动词尾音 /t/ 与介词 in 首元音跨词连读，介词轻读不重发。"
+        },
+        {
+          "phrase": "zum",
+          "spoken": "zum [t͡sʊm]",
+          "type": "contraction",
+          "note": "介词 zu 与定冠词 dem 融合缩略为单音节，标准高频口语用法。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +171,21 @@
       "startTime": 31.04,
       "endTime": 32.52,
       "german": "Das hilft Ihnen nicht weiter.",
-      "chinese": "那对你没有帮助。"
+      "chinese": "坐那路车可帮不到您。",
+      "liaisons": [
+        {
+          "phrase": "hilft Ihnen",
+          "spoken": "hilf-tIh-nen [hɪlft‿ˈiːnən]",
+          "type": "linking",
+          "note": "hilft 尾音 /t/ 与尊称代词 Ihnen 首元音跨词连读，自然流畅。"
+        },
+        {
+          "phrase": "nicht weiter",
+          "spoken": "nich wei-ter [nɪç ˈvaɪ̯tɐ]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在后续辅音前弱读脱落，听感更轻快顺滑。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +193,7 @@
       "startTime": 32.6,
       "endTime": 33.64,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好的。"
     },
     {
       "id": "c12",
@@ -99,7 +201,21 @@
       "startTime": 33.92,
       "endTime": 38.28,
       "german": "Und reicht da ein normaler Fahrschein? Wissen Sie das?",
-      "chinese": "普通票就够了吗？你知道吗？"
+      "chinese": "那买普通车票就行吗？您知道吗？",
+      "liaisons": [
+        {
+          "phrase": "da ein",
+          "spoken": "da‿ein [daː‿aɪ̯n]",
+          "type": "linking",
+          "note": "da 尾元音与 ein 首双元音减弱喉塞音直接滑音过渡，ein 轻读。"
+        },
+        {
+          "phrase": "Wissen Sie",
+          "spoken": "wis-sn̩ Sie [ˈvɪsn̩ ziː]",
+          "type": "assimilation",
+          "note": "wissen 词尾 -en 弱读为成音节鼻音 /n̩/，无缝衔接 Sie。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +223,21 @@
       "startTime": 39.88,
       "endTime": 44.36,
       "german": "– Zum Krankenhaus brauchen Sie ein Ticket für 3,80 Euro.",
-      "chinese": "– 您需要一张去医院的门票，价格为 3.80 欧元。"
+      "chinese": "– 去医院您需要买一张 3.80 欧元的车票。",
+      "liaisons": [
+        {
+          "phrase": "Zum",
+          "spoken": "zum [t͡sʊm]",
+          "type": "contraction",
+          "note": "介词 zu 与冠词 dem 缩略融合，短促轻读引出目的地名词。"
+        },
+        {
+          "phrase": "brauchen Sie",
+          "spoken": "brau-chn̩ Sie [ˈbʁaʊ̯xn̩ ziː]",
+          "type": "assimilation",
+          "note": "brauchen 词尾 -en 同化为成音节鼻音，直接带出尊称代词 Sie。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +245,15 @@
       "startTime": 44.6,
       "endTime": 46.36,
       "german": "Moment, ich helfe Ihnen!",
-      "chinese": "等一下，我来帮你！"
+      "chinese": "等一下，我来帮您！",
+      "liaisons": [
+        {
+          "phrase": "helfe Ihnen",
+          "spoken": "hel-fe-Ih-nen [ˈhɛlfə‿ˈiːnən]",
+          "type": "linking",
+          "note": "动词词尾弱读元音与 Ihnen 首元音滑音连读，消除喉塞停顿。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +261,15 @@
       "startTime": 47.32,
       "endTime": 50.6,
       "german": "Ach, es gibt noch eine schnellere Verbindung mit der 16.",
-      "chinese": "哦，16号有更快的连接。"
+      "chinese": "哦，坐 16 路其实有更快的车次。",
+      "liaisons": [
+        {
+          "phrase": "noch eine",
+          "spoken": "no-chei-ne [nɔx‿ˈaɪ̯nə]",
+          "type": "linking",
+          "note": "noch 尾音 /x/ 与 eine 首双元音连读，eine 可略微轻读带过。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +277,15 @@
       "startTime": 50.76,
       "endTime": 53.12,
       "german": "Die Strecke ist kürzer, aber Sie müssen einmal umsteigen.",
-      "chinese": "路线较短，但必须换乘一次。"
+      "chinese": "路程更短，不过您得换乘一次。",
+      "liaisons": [
+        {
+          "phrase": "einmal umsteigen",
+          "spoken": "ein-ma-lum-stei-gn̩ [ˈaɪ̯nmaːl‿ˈʊmʃtaɪ̯ɡn̩]",
+          "type": "linking",
+          "note": "einmal 尾音 /l/ 与 umsteigen 首元音连读，末尾 -en 鼻音化。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +293,15 @@
       "startTime": 53.16,
       "endTime": 55.36,
       "german": "– Wie lange dauert die Fahrt ohne Umsteigen?",
-      "chinese": "– 如果不换乘火车，旅程需要多长时间？"
+      "chinese": "– 不换乘的话要坐多久？",
+      "liaisons": [
+        {
+          "phrase": "ohne Umsteigen",
+          "spoken": "oh-ne‿Um-stei-gn̩ [ˈoːnə‿ˈʊmʃtaɪ̯ɡn̩]",
+          "type": "linking",
+          "note": "ohne 词尾元音与 Umsteigen 首元音平滑过渡，末尾 -en 鼻音化。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +309,15 @@
       "startTime": 55.88,
       "endTime": 57.36,
       "german": "– 15 Minuten länger.",
-      "chinese": "– 多了 15 分钟。"
+      "chinese": "– 要多花 15 分钟。",
+      "liaisons": [
+        {
+          "phrase": "Minuten",
+          "spoken": "Mi-nu-tn̩ [miˈnuːtn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 /n̩/，舌尖抵住上齿龈鼻腔出气。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +325,15 @@
       "startTime": 57.52,
       "endTime": 59.84,
       "german": "– Dann ohne Umsteigen.",
-      "chinese": "– 然后不换车。"
+      "chinese": "– 那还是不换乘吧。",
+      "liaisons": [
+        {
+          "phrase": "ohne Umsteigen",
+          "spoken": "oh-ne‿Um-stei-gn̩ [ˈoːnə‿ˈʊmʃtaɪ̯ɡn̩]",
+          "type": "linking",
+          "note": "ohne 词尾元音与 Umsteigen 首元音平滑过渡，末尾 -en 鼻音化。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +341,7 @@
       "startTime": 63.4,
       "endTime": 64.48,
       "german": "– Bitte schön.",
-      "chinese": "- 请。"
+      "chinese": "– 好了，请您拿好。"
     },
     {
       "id": "c21",
@@ -171,7 +349,15 @@
       "startTime": 74.4,
       "endTime": 75.76,
       "german": "– Vielen Dank!",
-      "chinese": "- 谢谢你！"
+      "chinese": "– 非常感谢！",
+      "liaisons": [
+        {
+          "phrase": "Vielen Dank",
+          "spoken": "vie-ln̩ Dank [ˈfiːln̩ daŋk]",
+          "type": "assimilation",
+          "note": "vielen 词尾 -en 成音节鼻音化，顺滑过渡到 Dank 的词首浊塞音。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +365,21 @@
       "startTime": 75.84,
       "endTime": 77.92,
       "german": "Ich wünsche Ihnen noch einen schönen Abend.",
-      "chinese": "祝您度过一个美好的夜晚。"
+      "chinese": "祝您今晚愉快。",
+      "liaisons": [
+        {
+          "phrase": "wünsche Ihnen",
+          "spoken": "wün-sche-Ih-nen [ˈvʏnʃə‿ˈiːnən]",
+          "type": "linking",
+          "note": "动词尾音 -e 与 Ihnen 首元音滑音过渡，省去喉塞音切分。"
+        },
+        {
+          "phrase": "noch einen",
+          "spoken": "no-chei-nen [nɔx‿ˈaɪ̯nən]",
+          "type": "linking",
+          "note": "noch 尾音 /x/ 与 einen 首元音连读，后词轻读顺势接出。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +387,15 @@
       "startTime": 78.28,
       "endTime": 80.36,
       "german": "– Bitte schön, Ihnen auch!",
-      "chinese": "– 给你，你也是！"
+      "chinese": "– 不客气，也祝您愉快！",
+      "liaisons": [
+        {
+          "phrase": "Ihnen auch",
+          "spoken": "Ih-ne-nauch [ˈiːnən‿aʊ̯x]",
+          "type": "linking",
+          "note": "Ihnen 尾音 /n/ 与 auch 首双元音跨词连读，语调上扬收尾。"
+        }
+      ]
     }
   ]
 }

@@ -11,7 +11,7 @@
       "startTime": 9.68,
       "endTime": 12.48,
       "german": "– Ich weiß, Sie ärgern sich über den neuen Termin.",
-      "chinese": "– 我知道你对新的约会感到不安。"
+      "chinese": "– 我知道，您对新的时间安排很不满。"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 12.6,
       "endTime": 13.6,
       "german": "Ja, wenn es gut werden soll,",
-      "chinese": "是的，如果它应该是好的，"
+      "chinese": "是啊，要想把事情做好，",
+      "liaisons": [
+        {
+          "phrase": "wenn es",
+          "spoken": "wen-nes [vɛn‿əs]",
+          "type": "linking",
+          "note": "wenn 尾音 n 与弱读代词 es 连读，快语速下几乎合为一词。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,21 @@
       "startTime": 13.64,
       "endTime": 15.24,
       "german": "dann dauert es eben manchmal ’n bisschen länger.",
-      "chinese": "有时需要更长的时间。"
+      "chinese": "有时候就是得花更长一点的时间。",
+      "liaisons": [
+        {
+          "phrase": "dauert es",
+          "spoken": "dauer-tes [ˈdaʊ̯ɐt‿əs]",
+          "type": "linking",
+          "note": "动词尾音 t 与弱读 es 连读，读起来像一个三音节词组。"
+        },
+        {
+          "phrase": "’n bisschen",
+          "spoken": "n-bisschen [n̩ ˈbɪsçən]",
+          "type": "contraction",
+          "note": "ein 口语缩略为鼻音 ’n，并与后面的 bisschen 紧密贴合连读。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +57,7 @@
       "startTime": 15.28,
       "endTime": 17.76,
       "german": "Aber das Warten lohnt sich ja dann auch.",
-      "chinese": "但等待是值得的。"
+      "chinese": "不过等一等也确实是值得的。"
     },
     {
       "id": "c5",
@@ -43,7 +65,15 @@
       "startTime": 19.08,
       "endTime": 21.24,
       "german": "Sie müssen mich auch verstehen.",
-      "chinese": "你也得理解我。"
+      "chinese": "您也得体谅我啊。",
+      "liaisons": [
+        {
+          "phrase": "mich auch",
+          "spoken": "mi-chauch [mɪç‿aʊ̯x]",
+          "type": "linking",
+          "note": "mich 尾音 ç 与 auch 首元音跨词连读，不用刻意停顿换气。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +81,7 @@
       "startTime": 21.6,
       "endTime": 22.8,
       "german": "Nein.",
-      "chinese": "不。"
+      "chinese": "不用。"
     },
     {
       "id": "c7",
@@ -59,7 +89,15 @@
       "startTime": 23.36,
       "endTime": 26.12,
       "german": "Okay, müssen Sie nicht. Aber bitte, regen Sie sich nicht so auf.",
-      "chinese": "好吧，你不必这样做。但请不要如此沮丧。"
+      "chinese": "好吧，您不用体谅也行。但请您别这么动气。",
+      "liaisons": [
+        {
+          "phrase": "müssen",
+          "spoken": "müs-sn̩ [ˈmʏsn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在 s 后发生鼻音成音节同化，省去中间央元音 e。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +105,15 @@
       "startTime": 26.16,
       "endTime": 27.92,
       "german": "Wir kriegen das schon hin!",
-      "chinese": "我们会处理好的！"
+      "chinese": "我们肯定能搞定的！",
+      "liaisons": [
+        {
+          "phrase": "das schon",
+          "spoken": "da-schon [das‿ʃoːn]",
+          "type": "assimilation",
+          "note": "das 尾音 s 与 schon 首音 ʃ 相邻同化，听感合并成一声擦音。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +121,7 @@
       "startTime": 29.16,
       "endTime": 31.24,
       "german": "Die neue Deadline steht.",
-      "chinese": "新的截止日期已经确定。"
+      "chinese": "新的截止日期已经定下来了。"
     },
     {
       "id": "c10",
@@ -91,7 +137,15 @@
       "startTime": 33.56,
       "endTime": 34.88,
       "german": "vielen Dank!",
-      "chinese": "谢谢你！"
+      "chinese": "非常感谢！",
+      "liaisons": [
+        {
+          "phrase": "vielen Dank",
+          "spoken": "vie-ln̩ Dank [ˈfiːln̩ daŋk]",
+          "type": "assimilation",
+          "note": "vielen 词尾同化为鼻音 n̩，日常寒暄中常轻快带过。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +153,15 @@
       "startTime": 38.8,
       "endTime": 40.88,
       "german": "Oh, ich werd wahnsinnig.",
-      "chinese": "哦，我要疯了。"
+      "chinese": "哦，我简直要疯了。",
+      "liaisons": [
+        {
+          "phrase": "werd",
+          "spoken": "werd [veːɐ̯t]",
+          "type": "elision",
+          "note": "口语中第一人称 werde 常吞掉词尾 -e，短促读作 werd。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +169,7 @@
       "startTime": 41.24,
       "endTime": 43.4,
       "german": "Hallo, Pepe González.",
-      "chinese": "你好，佩佩·冈萨雷斯。"
+      "chinese": "你好，我是佩佩·冈萨雷斯。"
     },
     {
       "id": "c14",
@@ -115,7 +177,15 @@
       "startTime": 44.28,
       "endTime": 47.68,
       "german": "Herr Al-Pascha! Ich freu mich, Sie zu hören.",
-      "chinese": "阿尔帕夏先生！我很高兴听到你的声音。"
+      "chinese": "阿尔帕夏先生！很高兴接到您的电话。",
+      "liaisons": [
+        {
+          "phrase": "freu",
+          "spoken": "freu [fʁɔɪ̯]",
+          "type": "elision",
+          "note": "动词 freue 口语脱落词尾 -e 读作 freu，语气更自然轻松。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +193,15 @@
       "startTime": 48.28,
       "endTime": 51.08,
       "german": "Sie haben den Job, seit zwei Wochen?",
-      "chinese": "你已经工作两周了？"
+      "chinese": "您入职那份工作已经两周了？",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [haːm]",
+          "type": "assimilation",
+          "note": "haben 口语常发生唇音同化，词尾并入 m 音，读如 ha-bm̩ 或 ham。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +209,15 @@
       "startTime": 51.48,
       "endTime": 55.32,
       "german": "Ja, großartig! Das wundert mich aber nicht. Sie waren sehr gut vorbereitet.",
-      "chinese": "是的，太棒了！但这并不令我感到惊讶。他们准备得很充分。"
+      "chinese": "嗯，太棒了！不过这我倒不意外，您当时准备得非常充分。",
+      "liaisons": [
+        {
+          "phrase": "mich aber",
+          "spoken": "mi-chaber [mɪç‿ˈaːbɐ]",
+          "type": "linking",
+          "note": "mich 尾音 ç 与 aber 首元音连读，弱化了句中重读元音前的切分。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +225,7 @@
       "startTime": 57.04,
       "endTime": 60.4,
       "german": "Natürlich, sehr gern, jederzeit wieder.",
-      "chinese": "当然，很高兴，随时可以再次。"
+      "chinese": "当然了，我很乐意，随时欢迎再联系。"
     },
     {
       "id": "c18",
@@ -147,7 +233,15 @@
       "startTime": 63.32,
       "endTime": 64.84,
       "german": "Ach, Herr Al-Pascha, das ist ja witzig,",
-      "chinese": "哦，阿尔帕夏先生，这很有趣，"
+      "chinese": "哎呀，阿尔帕夏先生，这可真巧，",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 与 ist 跨词连读成 da-sist，且 ist 词尾 t 极轻。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +249,21 @@
       "startTime": 64.88,
       "endTime": 67.64,
       "german": "ich seh hier grad Ihre Tochter mit meinem Bruder im Park.",
-      "chinese": "我刚刚在公园里看到你的女儿和我的兄弟。"
+      "chinese": "我正好在公园里看见您女儿和我弟弟在一起呢。",
+      "liaisons": [
+        {
+          "phrase": "seh",
+          "spoken": "seh [zeː]",
+          "type": "elision",
+          "note": "第一人称 sehe 吞掉词尾 -e，直接发长元音 seh。"
+        },
+        {
+          "phrase": "grad",
+          "spoken": "grad [ɡʁaːt]",
+          "type": "elision",
+          "note": "gerade 口语弱读吞掉非重读音节 e，常缩为单音节 grad。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +271,15 @@
       "startTime": 67.68,
       "endTime": 70.4,
       "german": "Soll ich die beiden Turteltauben mal von Ihnen grüßen?",
-      "chinese": "我应该向这两只爱情鸟打个招呼吗？"
+      "chinese": "要不要我代您去跟那对小情侣打声招呼？",
+      "liaisons": [
+        {
+          "phrase": "von Ihnen",
+          "spoken": "vo-nIhnen [fɔn‿ˈiːnən]",
+          "type": "linking",
+          "note": "von 尾音 n 与 Ihnen 首元音顺滑连读，注意弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +287,7 @@
       "startTime": 70.8,
       "endTime": 73.2,
       "german": "Da wären sie bestimmt überrascht.",
-      "chinese": "他们肯定会感到惊讶。"
+      "chinese": "他们俩肯定会大吃一惊的。"
     },
     {
       "id": "c22",
@@ -179,7 +295,15 @@
       "startTime": 74.52,
       "endTime": 76.8,
       "german": "Ja natürlich, wir hören uns.",
-      "chinese": "是的，当然，我们听到彼此的声音。"
+      "chinese": "嗯，当然，咱们回头再联系。",
+      "liaisons": [
+        {
+          "phrase": "hören uns",
+          "spoken": "hörn-uns [ˈhøːʁn‿ʊns]",
+          "type": "linking",
+          "note": "hören 词尾吞音同化后与 uns 首元音连读，听感顺滑紧凑。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +311,21 @@
       "startTime": 76.84,
       "endTime": 78.84,
       "german": "In Ordnung. Bis später und alles Gute!",
-      "chinese": "为了。稍后再见，祝一切顺利！"
+      "chinese": "好的。回头见，祝您一切顺利！",
+      "liaisons": [
+        {
+          "phrase": "In Ordnung",
+          "spoken": "i-nOrdnung [ɪn‿ˈɔʁtnʊŋ]",
+          "type": "linking",
+          "note": "介词 in 尾音 n 与 Ordnung 首元音连读，日常高频固定搭配。"
+        },
+        {
+          "phrase": "und alles",
+          "spoken": "un-talles [ʊnt‿ˈaləs]",
+          "type": "linking",
+          "note": "und 尾音在后词首元音前轻化并与 alles 连读成 un-talles。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +333,15 @@
       "startTime": 81.8,
       "endTime": 82.88,
       "german": "– Ist die Höhe gut?",
-      "chinese": "– 海拔好吗？"
+      "chinese": "– 这个高度合适吗？",
+      "liaisons": [
+        {
+          "phrase": "Ist die",
+          "spoken": "is-die [ɪs diː]",
+          "type": "elision",
+          "note": "ist 尾音 t 在浊辅音 d 前常被省略，听感接近 is die。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +349,7 @@
       "startTime": 82.92,
       "endTime": 83.8,
       "german": "– Ja, perfekt!",
-      "chinese": "– 是的，完美！"
+      "chinese": "– 嗯，正合适！"
     },
     {
       "id": "c26",
@@ -211,7 +357,7 @@
       "startTime": 87.72,
       "endTime": 89.92,
       "german": "Eine Sekunde ...",
-      "chinese": "一秒钟..."
+      "chinese": "稍等一下……"
     },
     {
       "id": "c27",
@@ -219,7 +365,7 @@
       "startTime": 93.16,
       "endTime": 94.96,
       "german": "Oh nein!",
-      "chinese": "哦不！"
+      "chinese": "哎呀不好！"
     },
     {
       "id": "c28",
@@ -227,7 +373,15 @@
       "startTime": 96.12,
       "endTime": 97.68,
       "german": "– Was ist?",
-      "chinese": "- 什么是？"
+      "chinese": "– 怎么了？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "Was 尾音 s 与 ist 首元音连读，语调上扬提问。"
+        }
+      ]
     }
   ]
 }

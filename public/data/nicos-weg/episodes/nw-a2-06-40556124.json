@@ -11,7 +11,21 @@
       "startTime": 8.72,
       "endTime": 12.08,
       "german": "– Das ist wirklich nicht schwer. Du gehst zur Bank und nennst deinen Namen:",
-      "chinese": "——其实并不难。你去银行并说出你的名字："
+      "chinese": "– 这其实真不难。你去银行后报上你的名字：",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist / da-sis [das‿ɪs]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 首元音连读，快语速中 ist 常省去词尾 t。"
+        },
+        {
+          "phrase": "und nennst",
+          "spoken": "un-nennst [ʊn‿ˈnɛnst]",
+          "type": "elision",
+          "note": "und 词尾 d 在鼻音 n 前脱落，与 nennst 合并顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +33,27 @@
       "startTime": 12.12,
       "endTime": 16.32,
       "german": "Guten Tag, ich heiße Nico González und ich möchte bitte ein Konto eröffnen.",
-      "chinese": "您好，我的名字是 Nico González，我想开设一个账户。"
+      "chinese": "您好，我叫尼科·冈萨雷斯，我想开一个银行账户。",
+      "liaisons": [
+        {
+          "phrase": "Guten Tag",
+          "spoken": "gu-tn̩ Tak [ˈɡuːtn̩ ˈtaːk]",
+          "type": "assimilation",
+          "note": "Guten 词尾 -en 弱化为成音节鼻音，几乎听不到中间的 e。"
+        },
+        {
+          "phrase": "und ich",
+          "spoken": "un-tich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 尾音与元音 ich 紧凑连读，略去元音前的喉塞停顿。"
+        },
+        {
+          "phrase": "Konto eröffnen",
+          "spoken": "Kon-to‿eröffn’n [ˈkɔnto‿ɛɐ̯ˈʔœfnən]",
+          "type": "linking",
+          "note": "Konto 尾元音顺滑过渡到 eröffnen，后词词尾 -en 鼻音化。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +61,15 @@
       "startTime": 16.36,
       "endTime": 17.32,
       "german": "– Das ist alles?",
-      "chinese": "- 就这样？"
+      "chinese": "– 就这些吗？",
+      "liaisons": [
+        {
+          "phrase": "Das ist alles",
+          "spoken": "da-sis-talles [das‿ɪst‿ˈaləs]",
+          "type": "linking",
+          "note": "三词间的喉塞音均弱化，连成一串 da-sis-talles，一气呵成。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +77,15 @@
       "startTime": 17.36,
       "endTime": 18.6,
       "german": "– Nicht ganz.",
-      "chinese": "- 不完全是。"
+      "chinese": "– 也不全是。",
+      "liaisons": [
+        {
+          "phrase": "Nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "在辅音 g 前，nicht 词尾的 t 常脱落弱读为 nich，听感更轻快。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +93,7 @@
       "startTime": 18.64,
       "endTime": 20.8,
       "german": "Die Bank will wissen, woher du kommst.",
-      "chinese": "银行想知道你来自哪里。"
+      "chinese": "银行会想知道你是从哪儿来的。"
     },
     {
       "id": "c6",
@@ -51,7 +101,15 @@
       "startTime": 20.84,
       "endTime": 22.48,
       "german": "– Ich komm aus Spanien, aus Sevilla.",
-      "chinese": "– 我来自西班牙，来自塞维利亚。"
+      "chinese": "– 我来自西班牙，塞维利亚。",
+      "liaisons": [
+        {
+          "phrase": "komm aus",
+          "spoken": "kom-maus [kɔm‿aʊ̯s]",
+          "type": "linking",
+          "note": "口语中 komme 省略词尾 -e，且 komm 尾音 m 直接连读 aus。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +117,7 @@
       "startTime": 22.6,
       "endTime": 24.12,
       "german": "– Ja. – Ja.",
-      "chinese": "- 是的。 - 是的。"
+      "chinese": "– 对。 – 对。"
     },
     {
       "id": "c8",
@@ -67,7 +125,15 @@
       "startTime": 24.2,
       "endTime": 26.4,
       "german": "– Die Antwort kannst du mittlerweile im Schlaf.",
-      "chinese": "– 现在您可以在睡梦中找到答案。"
+      "chinese": "– 这个问题你现在闭着眼睛都能答上来了。",
+      "liaisons": [
+        {
+          "phrase": "kannst du",
+          "spoken": "kanns-tu / kanns-te [ˈkanstə]",
+          "type": "contraction",
+          "note": "kannst 词尾 t 与 du 融合，日常语速下常弱读成 kannste。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +141,21 @@
       "startTime": 26.48,
       "endTime": 31.0,
       "german": "Dann musst du ein Formular ausfüllen: dein Geburtsdatum, deine Adresse …",
-      "chinese": "然后你必须填写一张表格：你的出生日期，你的地址......"
+      "chinese": "接着你得填一张表格：你的出生日期、住址……",
+      "liaisons": [
+        {
+          "phrase": "musst du",
+          "spoken": "mus-stu / mus-ste [ˈmʊstə]",
+          "type": "contraction",
+          "note": "musst 与 du 融合连读，两个塞音合并为一，常弱化为 musste。"
+        },
+        {
+          "phrase": "Formular ausfüllen",
+          "spoken": "Formu-la-rausfüll’n [fɔʁmuˈlaːɐ̯‿aʊ̯sfʏln̩]",
+          "type": "linking",
+          "note": "Formular 尾音与 ausfüllen 连读，后词词尾 -en 弱化为鼻音。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +163,15 @@
       "startTime": 31.04,
       "endTime": 31.88,
       "german": "Du kennst das ja.",
-      "chinese": "你知道的。"
+      "chinese": "这些流程你都懂的。",
+      "liaisons": [
+        {
+          "phrase": "kennst das",
+          "spoken": "kenns-das [kɛns‿das]",
+          "type": "assimilation",
+          "note": "kennst 词尾 t 在 d 前同化减弱甚至脱落，听感接近 kenns-das。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +179,15 @@
       "startTime": 32.08,
       "endTime": 33.72,
       "german": "– Ich schreibe einfach die …",
-      "chinese": "– 我只是写..."
+      "chinese": "– 我就直接写……",
+      "liaisons": [
+        {
+          "phrase": "schreibe einfach",
+          "spoken": "schreib‿einfach [ˈʃʁaɪ̯b‿ˈaɪ̯nfax]",
+          "type": "elision",
+          "note": "快语速中 schreibe 词尾 -e 常弱化脱落，直接以 b 连读 einfach。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +195,15 @@
       "startTime": 34.24,
       "endTime": 36.28,
       "german": "– Tarek? Zwei Schnitzel bitte!",
-      "chinese": "——塔里克？请来两块炸肉排！"
+      "chinese": "– 塔里克？麻烦来两份炸肉排！",
+      "liaisons": [
+        {
+          "phrase": "Schnitzel bitte",
+          "spoken": "Schnitzl bitte [ˈʃnɪt͡sl̩ ˈbɪtə]",
+          "type": "assimilation",
+          "note": "Schnitzel 非重读尾音 -el 弱化为成音节 l̩，与 bitte 轻快衔接。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +211,21 @@
       "startTime": 36.76,
       "endTime": 39.6,
       "german": "– Ich schreibe einfach die Adresse von Tante Yara, oder?",
-      "chinese": "– 我就写雅拉阿姨的地址吧？"
+      "chinese": "– 我就直接写雅拉阿姨的地址，行吗？",
+      "liaisons": [
+        {
+          "phrase": "schreibe einfach",
+          "spoken": "schreib‿einfach [ˈʃʁaɪ̯b‿ˈaɪ̯nfax]",
+          "type": "elision",
+          "note": "schreibe 词尾 -e 在元音前常吞音，顺滑连读 einfach。"
+        },
+        {
+          "phrase": "die Adresse",
+          "spoken": "di-j‿Adresse [di‿aˈdʁɛsə]",
+          "type": "linking",
+          "note": "die 的长元音 i 直接滑动过渡到 Adresse，中间常产生轻微滑音。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +233,15 @@
       "startTime": 39.64,
       "endTime": 41.16,
       "german": "– Ja, das ist in Ordnung.",
-      "chinese": "– 是的，没关系。"
+      "chinese": "– 行，这样没问题。",
+      "liaisons": [
+        {
+          "phrase": "das ist in Ordnung",
+          "spoken": "da-sis-tin-Ordnung [das‿ɪst‿ɪn‿ˈʔɔʁdnʊŋ]",
+          "type": "linking",
+          "note": "高频连读串：抹平各词间喉塞音连成一气，in 尾音直接连向 Ordnung。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +249,15 @@
       "startTime": 43.2,
       "endTime": 45.84,
       "german": "Dann fragen sie dich vielleicht, wo du arbeitest.",
-      "chinese": "然后他们可能会问你在哪里工作。"
+      "chinese": "之后他们可能会问你在哪儿工作。",
+      "liaisons": [
+        {
+          "phrase": "fragen sie",
+          "spoken": "fragŋ-sie [ˈfʁaːɡŋ̩ ziː]",
+          "type": "assimilation",
+          "note": "fragen 词尾 -en 受 g 影响同化为后鼻音 ŋ̩，与 sie 紧凑相连。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +265,21 @@
       "startTime": 45.88,
       "endTime": 49.16,
       "german": "Die Bank findet es natürlich besser, wenn du ein festes Einkommen hast.",
-      "chinese": "当然，如果你有固定收入，银行会更喜欢你。"
+      "chinese": "当然，如果你有固定收入的话，银行会更放心。",
+      "liaisons": [
+        {
+          "phrase": "findet es",
+          "spoken": "fin-de-tes [ˈfɪndət‿ɛs]",
+          "type": "linking",
+          "note": "findet 词尾 t 直接连读弱读代词 es，省去元音前的停顿。"
+        },
+        {
+          "phrase": "festes Einkommen",
+          "spoken": "fes-te-s‿Einkomm’n [ˈfɛstəs‿ˈaɪ̯nkɔmn̩]",
+          "type": "linking",
+          "note": "形容词词尾 s 跨越词界连读 Einkommen，后者尾音 -en 鼻音化。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +287,27 @@
       "startTime": 49.6,
       "endTime": 52.0,
       "german": "– Kann ich sagen, dass ich noch keinen Job habe?",
-      "chinese": "– 我可以说我还没有工作吗？"
+      "chinese": "– 我能说我还没有工作吗？",
+      "liaisons": [
+        {
+          "phrase": "Kann ich",
+          "spoken": "ka-nich [kan‿ɪç]",
+          "type": "linking",
+          "note": "kann 尾音 n 直接与 ich 连读，消除喉塞音，听感如 ka-nich。"
+        },
+        {
+          "phrase": "dass ich",
+          "spoken": "da-sich [das‿ɪç]",
+          "type": "linking",
+          "note": "从句连词 dass 尾音 s 与 ich 紧密连读，弱化后轻快带过。"
+        },
+        {
+          "phrase": "keinen Job",
+          "spoken": "kein’n Job [ˈkaɪ̯nən d͡ʒɔp]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化压缩为延长鼻音 kein’n，快速过渡到 Job。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +315,15 @@
       "startTime": 52.04,
       "endTime": 53.24,
       "german": "– Ja, das ist okay.",
-      "chinese": "– 是的，没关系。"
+      "chinese": "– 可以，那样没问题。",
+      "liaisons": [
+        {
+          "phrase": "das ist okay",
+          "spoken": "da-sis-tokay [das‿ɪst‿oˈkeː]",
+          "type": "linking",
+          "note": "das、ist、okay 三词连读成一体，ist 在口语中轻短且无停顿。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +331,7 @@
       "startTime": 53.36,
       "endTime": 54.28,
       "german": "– Gut ...",
-      "chinese": "- 好的 ..."
+      "chinese": "– 好的……"
     },
     {
       "id": "c20",
@@ -163,7 +339,21 @@
       "startTime": 54.36,
       "endTime": 56.6,
       "german": "Und dann kann ich ein Konto eröffnen?",
-      "chinese": "然后我可以开户吗？"
+      "chinese": "那之后我就能开户了吗？",
+      "liaisons": [
+        {
+          "phrase": "Und dann",
+          "spoken": "un-dann [ʊn‿ˈdan]",
+          "type": "assimilation",
+          "note": "und 词尾 d 与 dann 的 d 同化合并，只做一次发音，读作 un-dann。"
+        },
+        {
+          "phrase": "kann ich",
+          "spoken": "ka-nich [kan‿ɪç]",
+          "type": "linking",
+          "note": "kann 尾音 n 与 ich 无缝连读，省略元音前的喉塞停顿。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +361,7 @@
       "startTime": 56.64,
       "endTime": 57.36,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 是的。"
     },
     {
       "id": "c22",
@@ -179,7 +369,27 @@
       "startTime": 57.4,
       "endTime": 60.12,
       "german": "Und wenn es ein Problem gibt, rufst du mich einfach an. Okay?",
-      "chinese": "如果有问题，请给我打电话。好的？"
+      "chinese": "要是遇到什么问题，你直接给我打电话就好，行吗？",
+      "liaisons": [
+        {
+          "phrase": "wenn es",
+          "spoken": "we-nes [vɛn‿ɛs]",
+          "type": "linking",
+          "note": "wenn 尾音 n 与 es 顺滑连读，省略喉塞音，听感如 we-nes。"
+        },
+        {
+          "phrase": "rufst du",
+          "spoken": "rufs-tu / rufs-te [ˈʁuːfstə]",
+          "type": "contraction",
+          "note": "rufst 词尾 t 与 du 融合弱化，日常口语听感类似 rufste。"
+        },
+        {
+          "phrase": "einfach an",
+          "spoken": "einfa-chan [ˈaɪ̯nfax‿an]",
+          "type": "linking",
+          "note": "副词 einfach 尾音 ch 连读重读可分前缀 an，衔接紧密。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +397,7 @@
       "startTime": 60.2,
       "endTime": 60.68,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好的。"
     },
     {
       "id": "c24",
@@ -195,7 +405,7 @@
       "startTime": 60.72,
       "endTime": 61.56,
       "german": "– Gut.",
-      "chinese": "- 好的。"
+      "chinese": "– 行。"
     },
     {
       "id": "c25",
@@ -203,7 +413,7 @@
       "startTime": 64.52,
       "endTime": 65.6,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好的。"
     }
   ]
 }

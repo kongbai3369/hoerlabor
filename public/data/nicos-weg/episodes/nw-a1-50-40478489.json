@@ -11,7 +11,15 @@
       "startTime": 6.96,
       "endTime": 8.88,
       "german": "– Ich hätte gerne ein Brot.",
-      "chinese": "– 我想要一些面包。"
+      "chinese": "– 我想要一个面包。",
+      "liaisons": [
+        {
+          "phrase": "gerne ein",
+          "spoken": "ger-nein [ˈɡɛʁn‿aɪ̯n]",
+          "type": "elision",
+          "note": "gerne 词尾非重读 -e 在日常口语中常弱化脱落成 gern，并与 ein 自然连读。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 8.92,
       "endTime": 11.44,
       "german": "Was kostet das Roggenbrot?",
-      "chinese": "黑麦面包多少钱？"
+      "chinese": "这个黑麦面包多少钱？",
+      "liaisons": [
+        {
+          "phrase": "Roggenbrot",
+          "spoken": "Rog-gn̩-brot [ˈʁɔɡŋ̩bʁoːt]",
+          "type": "assimilation",
+          "note": "词中 -en 在 g 后常同化为软腭鼻音 ŋ̩，无需把 e 音念得太饱满。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -35,7 +51,15 @@
       "startTime": 13.0,
       "endTime": 14.76,
       "german": "– Hm. Und ein halbes?",
-      "chinese": "– 嗯。还有一半？"
+      "chinese": "– 嗯，那买半个呢？",
+      "liaisons": [
+        {
+          "phrase": "Und ein",
+          "spoken": "un-tain [ʊnt‿aɪ̯n]",
+          "type": "linking",
+          "note": "und 尾音与元音起首的 ein 连读成 un-tain，省去喉塞音。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +67,15 @@
       "startTime": 14.8,
       "endTime": 18.84,
       "german": "– Die Hälfte. Ein halbes Roggenbrot kostet 1,60 Euro.",
-      "chinese": "- 一半。半个黑麦面包售价 1.60 欧元。"
+      "chinese": "– 算一半的价钱。半个黑麦面包 1.60 欧元。",
+      "liaisons": [
+        {
+          "phrase": "Roggenbrot",
+          "spoken": "Rog-gn̩-brot [ˈʁɔɡŋ̩bʁoːt]",
+          "type": "assimilation",
+          "note": "-en 在 g 后弱化为鼻音 ŋ̩，口语节奏更紧凑。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +83,7 @@
       "startTime": 19.0,
       "endTime": 20.36,
       "german": "– Hm … Ja …",
-      "chinese": "– 嗯……是的……"
+      "chinese": "– 嗯……好吧……"
     },
     {
       "id": "c7",
@@ -59,7 +91,15 @@
       "startTime": 20.52,
       "endTime": 24.12,
       "german": "Welches Brot möchtest du denn, Nico?",
-      "chinese": "尼科，你想要哪种面包？"
+      "chinese": "尼科，你想要哪种面包呢？",
+      "liaisons": [
+        {
+          "phrase": "möchtest du",
+          "spoken": "möch-tes-du / möch-teste [ˈmœçtəstə]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与 du 紧缩连读，t 音常被省略或与 d 融合。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +107,7 @@
       "startTime": 28.08,
       "endTime": 29.2,
       "german": "– Das.",
-      "chinese": "- 这。"
+      "chinese": "– 这个。"
     },
     {
       "id": "c9",
@@ -75,7 +115,7 @@
       "startTime": 29.48,
       "endTime": 30.32,
       "german": "– Hm.",
-      "chinese": "- 唔。"
+      "chinese": "– 嗯。"
     },
     {
       "id": "c10",
@@ -83,7 +123,7 @@
       "startTime": 31.2,
       "endTime": 32.28,
       "german": "Ja.",
-      "chinese": "是的。"
+      "chinese": "好吧。"
     },
     {
       "id": "c11",
@@ -91,7 +131,21 @@
       "startTime": 32.52,
       "endTime": 37.72,
       "german": "Ich denke, ich nehme ein halbes Weißbrot und ein halbes Vollkornbrot.",
-      "chinese": "我想我会用一半白面包和一半全麦面包。"
+      "chinese": "我想，我就买半个白面包和半个全麦面包吧。",
+      "liaisons": [
+        {
+          "phrase": "ich nehme ein",
+          "spoken": "ich neh-mein [ɪç ˈneːm‿aɪ̯n]",
+          "type": "elision",
+          "note": "口语中 nehme 词尾 -e 常脱落成 nehm，并与后面的 ein 顺滑连成 neh-mein。"
+        },
+        {
+          "phrase": "und ein",
+          "spoken": "un-tain [ʊnt‿aɪ̯n]",
+          "type": "linking",
+          "note": "und 尾音与 ein 跨词连音，弱化词首喉塞音。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +153,21 @@
       "startTime": 37.76,
       "endTime": 39.64,
       "german": "– Sind Sie sich da auch sicher?",
-      "chinese": "– 你也确定吗？"
+      "chinese": "– 您确定要买这些吗？",
+      "liaisons": [
+        {
+          "phrase": "Sind Sie",
+          "spoken": "sin(t) Sie [zɪn ziː]",
+          "type": "elision",
+          "note": "快语速中 sind 尾音常弱读不爆破，顺势带出后面的 Sie。"
+        },
+        {
+          "phrase": "da auch",
+          "spoken": "da-auch [daː‿aʊ̯x]",
+          "type": "linking",
+          "note": "两个相邻元音在口语中弱化喉塞音，顺滑过渡不停顿。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +175,7 @@
       "startTime": 41.04,
       "endTime": 41.92,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 确定。"
     },
     {
       "id": "c14",
@@ -123,7 +191,15 @@
       "startTime": 49.4,
       "endTime": 51.4,
       "german": "– Darf es sonst noch was sein?",
-      "chinese": "——还有别的事吗？"
+      "chinese": "– 您还需要点别的吗？",
+      "liaisons": [
+        {
+          "phrase": "Darf es",
+          "spoken": "dar-fes [daʁf‿ɛs]",
+          "type": "linking",
+          "note": "词尾 f 与弱读代词 es 直接连读，店员高频问候语常一口气带过。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +207,7 @@
       "startTime": 51.44,
       "endTime": 53.08,
       "german": "– Och ja,",
-      "chinese": "- 哦是的，"
+      "chinese": "– 哦，对，"
     },
     {
       "id": "c17",
@@ -139,7 +215,15 @@
       "startTime": 53.84,
       "endTime": 57.8,
       "german": "ich hätte gerne noch zwei Stück Apfelkuchen. Oder, Nico?",
-      "chinese": "我还想要两块苹果派。或者，尼科？"
+      "chinese": "我还想要两块苹果蛋糕。尼科，你说呢？",
+      "liaisons": [
+        {
+          "phrase": "Apfelkuchen",
+          "spoken": "Ap-fl̩-ku-chn̩ [ˈapfl̩kuːxn̩]",
+          "type": "assimilation",
+          "note": "词尾 -el 和 -en 在口语中弱化为成音节辅音 l̩ 与 n̩，轻快带过。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +231,7 @@
       "startTime": 57.84,
       "endTime": 58.72,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 好。"
     },
     {
       "id": "c19",
@@ -155,7 +239,7 @@
       "startTime": 59.8,
       "endTime": 61.16,
       "german": "– Alles klar.",
-      "chinese": "- 明白了。"
+      "chinese": "– 好的，没问题。"
     },
     {
       "id": "c20",
@@ -163,7 +247,7 @@
       "startTime": 63.32,
       "endTime": 66.0,
       "german": "Zwei Stück Apfelkuchen …",
-      "chinese": "两块苹果派..."
+      "chinese": "两块苹果蛋糕……"
     },
     {
       "id": "c21",
@@ -171,7 +255,21 @@
       "startTime": 70.32,
       "endTime": 72.64,
       "german": "Kann ich sonst noch etwas für Sie tun?",
-      "chinese": "我还能为您做些什么吗？"
+      "chinese": "我还能为您做点什么吗？",
+      "liaisons": [
+        {
+          "phrase": "Kann ich",
+          "spoken": "ka-nich [kan‿ɪç]",
+          "type": "linking",
+          "note": "情态动词 kann 尾音 n 与 ich 跨词连音，省略喉塞音。"
+        },
+        {
+          "phrase": "noch etwas",
+          "spoken": "no-chet-was [nɔx‿ˈɛtvas]",
+          "type": "linking",
+          "note": "noch 尾音 ch 与 etwas 词首元音连读，听感接近 no-chet-was。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +277,7 @@
       "startTime": 73.88,
       "endTime": 75.52,
       "german": "– Nein, danke.",
-      "chinese": "- 不，谢谢。"
+      "chinese": "– 不用了，谢谢。"
     },
     {
       "id": "c23",
@@ -187,7 +285,15 @@
       "startTime": 76.28,
       "endTime": 79.0,
       "german": "– Das macht dann … 8,60 Euro.",
-      "chinese": "– 这样……8.60 欧元。"
+      "chinese": "– 一共是……8.60 欧元。",
+      "liaisons": [
+        {
+          "phrase": "macht dann",
+          "spoken": "mach-dann [max dan]",
+          "type": "elision",
+          "note": "macht 尾音 t 在同部位辅音 d 前常省略或只做无声闭塞，顺势发出 dann。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +301,7 @@
       "startTime": 82.36,
       "endTime": 83.96,
       "german": "– So. – Danke schön.",
-      "chinese": "- 所以。 - 非常感谢。"
+      "chinese": "– 给您。 – 非常感谢。"
     },
     {
       "id": "c25",
@@ -203,7 +309,7 @@
       "startTime": 87.8,
       "endTime": 89.72,
       "german": "Und 1,40 zurück.",
-      "chinese": "又回到了1.40。"
+      "chinese": "找您 1.40 欧元。"
     },
     {
       "id": "c26",
@@ -211,7 +317,15 @@
       "startTime": 94.44,
       "endTime": 96.24,
       "german": "Und Ihr Apfelkuchen.",
-      "chinese": "还有你的苹果派。"
+      "chinese": "还有您的苹果蛋糕。",
+      "liaisons": [
+        {
+          "phrase": "Und Ihr",
+          "spoken": "un-tihr [ʊnt‿iːɐ̯]",
+          "type": "linking",
+          "note": "und 尾音与 Ihr 词首元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +333,7 @@
       "startTime": 96.28,
       "endTime": 97.36,
       "german": "– Danke schön.",
-      "chinese": "- 非常感谢。"
+      "chinese": "– 非常感谢。"
     },
     {
       "id": "c28",
@@ -227,7 +341,15 @@
       "startTime": 97.4,
       "endTime": 99.96,
       "german": "Das dauert hier immer so lange.",
-      "chinese": "这里总是要花很长时间。"
+      "chinese": "这儿每次都要等这么久。",
+      "liaisons": [
+        {
+          "phrase": "hier immer",
+          "spoken": "hie-rimmer [hiːɐ̯‿ˈɪmɐ]",
+          "type": "linking",
+          "note": "hier 尾音与元音起首的 immer 连读，带出轻微 r 音衔接。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +357,7 @@
       "startTime": 100.0,
       "endTime": 100.72,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 是啊。"
     }
   ]
 }

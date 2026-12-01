@@ -11,7 +11,15 @@
       "startTime": 7.24,
       "endTime": 9.28,
       "german": "– Das ist mein Zimmer.",
-      "chinese": "– 这是我的房间。"
+      "chinese": "– 这是我的房间。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 词尾 s 与 ist 跨词连读，弱化元音前喉塞音，读作 da-sist。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,7 @@
       "startTime": 9.32,
       "endTime": 11.44,
       "german": "Vielleicht bald dein Zimmer?",
-      "chinese": "也许很快你的房间？"
+      "chinese": "说不定很快就是你的房间了？"
     },
     {
       "id": "c3",
@@ -27,7 +35,15 @@
       "startTime": 14.0,
       "endTime": 16.96,
       "german": "– Ist das auch deine? – Oh.",
-      "chinese": "——那也是你的吗？ -哦。"
+      "chinese": "– 这也是你的吗？ – 哦。",
+      "liaisons": [
+        {
+          "phrase": "Ist das",
+          "spoken": "is das [ɪs das]",
+          "type": "elision",
+          "note": "ist 词尾的 t 在辅音 d 前常被吞掉，口语中快速连读为 is das。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +51,15 @@
       "startTime": 17.56,
       "endTime": 19.24,
       "german": "Nein, das ist meine.",
-      "chinese": "不，那是我的。"
+      "chinese": "不是，这是我的。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 自然连读成 da-sist，语流更紧凑。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +67,15 @@
       "startTime": 19.28,
       "endTime": 21.44,
       "german": "Die habe ich schon gesucht. Danke, Ulla!",
-      "chinese": "我已经在寻找那个了。谢谢你，乌拉！"
+      "chinese": "我找它好久了，谢谢你，乌拉！",
+      "liaisons": [
+        {
+          "phrase": "habe ich",
+          "spoken": "ha-bich [haːb‿ɪç]",
+          "type": "linking",
+          "note": "habe 词尾 -e 在快语速中常弱化脱落，并与 ich 连读成 ha-bich。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +83,15 @@
       "startTime": 24.08,
       "endTime": 26.2,
       "german": "– Ist das mein Bad?",
-      "chinese": "– 这是我的浴室吗？"
+      "chinese": "– 这是我的浴室吗？",
+      "liaisons": [
+        {
+          "phrase": "Ist das",
+          "spoken": "is das [ɪs das]",
+          "type": "elision",
+          "note": "ist 词尾 t 在 d 音前常脱落弱化，读作 is das。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +99,15 @@
       "startTime": 27.4,
       "endTime": 29.84,
       "german": "– Nein, wir haben nur ein Bad.",
-      "chinese": "– 不，我们只有一间浴室。"
+      "chinese": "– 不是，我们就这一间浴室。",
+      "liaisons": [
+        {
+          "phrase": "wir haben",
+          "spoken": "wir ha-bm̩ [viːɐ̯ ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "haben 词尾 -en 在口语中同化为鼻音 -bm̩，不必刻意发饱满的 e。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +115,15 @@
       "startTime": 30.28,
       "endTime": 32.08,
       "german": "Hier duschen alle.",
-      "chinese": "大家都在这里洗澡。"
+      "chinese": "大家都在这儿洗澡。",
+      "liaisons": [
+        {
+          "phrase": "duschen alle",
+          "spoken": "du-schn̩‿a-lle [ˈduːʃn̩‿ˈalə]",
+          "type": "linking",
+          "note": "duschen 词尾成音节鼻音直接连向 alle，弱化喉塞音使语流更顺滑。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +131,7 @@
       "startTime": 32.8,
       "endTime": 34.04,
       "german": "– Alle?",
-      "chinese": "- 全部？"
+      "chinese": "– 所有人都用？"
     },
     {
       "id": "c10",
@@ -83,7 +139,21 @@
       "startTime": 37.08,
       "endTime": 39.68,
       "german": "Hier ist es nicht sehr sauber.",
-      "chinese": "这里不是很干净。"
+      "chinese": "这儿看着不太干净啊。",
+      "liaisons": [
+        {
+          "phrase": "ist es",
+          "spoken": "is-tes [ɪst‿ɛs]",
+          "type": "linking",
+          "note": "ist 词尾 t 与后面的弱读代词 es 跨词连读，听感近似 is-tes。"
+        },
+        {
+          "phrase": "nicht sehr",
+          "spoken": "nich sehr [nɪç zeːɐ̯]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在辅音前常弱化脱落，口语中轻快连读为 nich sehr。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +161,15 @@
       "startTime": 39.92,
       "endTime": 41.52,
       "german": "Wie oft putzt ihr denn?",
-      "chinese": "您多久清洁一次？"
+      "chinese": "你们平时多久打扫一次呀？",
+      "liaisons": [
+        {
+          "phrase": "Wie oft",
+          "spoken": "wie-oft [viː‿ɔft]",
+          "type": "linking",
+          "note": "wie 与 oft 之间喉塞音弱化，元音平滑过渡衔接。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +177,15 @@
       "startTime": 41.92,
       "endTime": 43.8,
       "german": "– Na ja, das kommt drauf an.",
-      "chinese": "– 嗯，这要看情况。"
+      "chinese": "– 嗯，这得看情况。",
+      "liaisons": [
+        {
+          "phrase": "drauf an",
+          "spoken": "drau-fan [dʁaʊ̯f‿an]",
+          "type": "linking",
+          "note": "drauf 为 darauf 的口语缩略，尾音 f 直接连向 an，读作 drau-fan。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +193,15 @@
       "startTime": 43.84,
       "endTime": 46.36,
       "german": "Ist es dreckig, dann putzen wir.",
-      "chinese": "如果脏了，我们就清理它。"
+      "chinese": "要是脏了，我们就打扫一下。",
+      "liaisons": [
+        {
+          "phrase": "Ist es",
+          "spoken": "is-tes [ɪst‿ɛs]",
+          "type": "linking",
+          "note": "句首 ist 词尾 t 与弱读代词 es 紧密连读成 is-tes。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +209,15 @@
       "startTime": 49.16,
       "endTime": 51.16,
       "german": "– Und wie sind die Nachbarn?",
-      "chinese": "– 邻居是什么样的？"
+      "chinese": "– 那邻居们怎么样？",
+      "liaisons": [
+        {
+          "phrase": "sind die",
+          "spoken": "sin die [zɪn diː]",
+          "type": "assimilation",
+          "note": "sind 词尾辅音与 die 的 d 同化合并，听起来就像 sin die。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +225,15 @@
       "startTime": 51.2,
       "endTime": 52.76,
       "german": "Die sind nicht zu laut, oder?",
-      "chinese": "他们不太吵，是吗？"
+      "chinese": "他们应该不怎么吵吧？",
+      "liaisons": [
+        {
+          "phrase": "nicht zu",
+          "spoken": "nich zu [nɪç tsuː]",
+          "type": "elision",
+          "note": "nicht 词尾 t 在 zu 前常弱化脱落，避免连发两个 t 音造成卡顿。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +241,15 @@
       "startTime": 55.4,
       "endTime": 59.24,
       "german": "– Doch! Die sind superlaut und nicht nett!",
-      "chinese": "- 但！他们声音超级大而且不友善！"
+      "chinese": "– 才不是呢！他们吵死了，人也不友善！",
+      "liaisons": [
+        {
+          "phrase": "und nicht",
+          "spoken": "un nich [ʊn nɪç]",
+          "type": "elision",
+          "note": "und 词尾在 n 前吞音且 nicht 尾音 t 脱落，口语连读如 un nich。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +257,7 @@
       "startTime": 62.8,
       "endTime": 63.72,
       "german": "– Na dann …",
-      "chinese": "- 那么……"
+      "chinese": "– 那好吧……"
     },
     {
       "id": "c18",
@@ -147,7 +265,15 @@
       "startTime": 63.76,
       "endTime": 66.16,
       "german": "– Na dann. Wir rufen dich an.",
-      "chinese": "- 那么。我们会给你打电话。"
+      "chinese": "– 那就这样，我们再给你打电话。",
+      "liaisons": [
+        {
+          "phrase": "dich an",
+          "spoken": "di-chan [dɪç‿an]",
+          "type": "linking",
+          "note": "dich 词尾辅音 ch 直接连向可分动词前缀 an，读作 di-chan。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +281,7 @@
       "startTime": 66.2,
       "endTime": 67.44,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好的。"
     },
     {
       "id": "c20",
@@ -171,7 +297,15 @@
       "startTime": 75.04,
       "endTime": 77.8,
       "german": "– Was für eine Katastrophe!",
-      "chinese": "– 真是一场灾难！"
+      "chinese": "– 简直是一场灾难！",
+      "liaisons": [
+        {
+          "phrase": "für eine",
+          "spoken": "fü-rei-ne [fyːɐ̯‿aɪ̯nə]",
+          "type": "linking",
+          "note": "für 词尾弱化后直接连向 eine 的元音开头，连贯读作 fü-rei-ne。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +313,15 @@
       "startTime": 79.36,
       "endTime": 82.92,
       "german": "– Ich glaube, wir finden nie einen Mieter für Nawins Zimmer!",
-      "chinese": "– 我想我们永远找不到纳温房间的房客！"
+      "chinese": "– 我看咱们永远也找不到人租纳温的房间了！",
+      "liaisons": [
+        {
+          "phrase": "finden nie",
+          "spoken": "fin-dn̩ nie [ˈfɪndn̩ niː]",
+          "type": "assimilation",
+          "note": "finden 词尾 -en 同化为鼻音后直接衔接 nie，鼻音连成一片。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +329,7 @@
       "startTime": 84.68,
       "endTime": 86.36,
       "german": "– Die Sprachschule …",
-      "chinese": "– 语言学校..."
+      "chinese": "– 语言学校……"
     },
     {
       "id": "c24",
@@ -195,7 +337,7 @@
       "startTime": 88.4,
       "endTime": 89.64,
       "german": "Oh nein!",
-      "chinese": "哦不！"
+      "chinese": "哦，糟糕！"
     },
     {
       "id": "c25",
@@ -203,7 +345,15 @@
       "startTime": 91.88,
       "endTime": 93.4,
       "german": "– Was ist denn?",
-      "chinese": "- 这是什么？"
+      "chinese": "– 怎么了？",
+      "liaisons": [
+        {
+          "phrase": "Was ist",
+          "spoken": "wa-sis [vas‿ɪs]",
+          "type": "linking",
+          "note": "was 与 ist 连读且 ist 词尾 t 在 d 前常弱化脱落，读作 wa-sis。"
+        }
+      ]
     }
   ]
 }

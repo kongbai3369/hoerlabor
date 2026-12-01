@@ -11,7 +11,7 @@
       "startTime": 7.56,
       "endTime": 9.2,
       "german": "– Ja, okay, in zwei Stunden.",
-      "chinese": "– 是的，好的，两个小时后。"
+      "chinese": "– 嗯，好的，两小时后见。"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 9.24,
       "endTime": 10.64,
       "german": "Ich hole dich ab!",
-      "chinese": "我来接你！"
+      "chinese": "我去接你！",
+      "liaisons": [
+        {
+          "phrase": "dich ab",
+          "spoken": "di-chab [dɪç‿ap]",
+          "type": "linking",
+          "note": "dich 尾音 [ç] 与 ab 的元音直接连读，减弱喉塞停顿，顺滑收尾。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,15 @@
       "startTime": 10.68,
       "endTime": 12.04,
       "german": "Ich freue mich auch!",
-      "chinese": "我也很高兴！"
+      "chinese": "我也很期待！",
+      "liaisons": [
+        {
+          "phrase": "mich auch",
+          "spoken": "mi-chauch [mɪç‿aʊ̯x]",
+          "type": "linking",
+          "note": "mich 尾音 [ç] 与 auch 连续滑读，减弱喉塞音使情感表达更连贯。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -43,7 +59,15 @@
       "startTime": 13.72,
       "endTime": 16.88,
       "german": "Das kann doch nicht wahr sein!",
-      "chinese": "这不可能是真的！"
+      "chinese": "这也太不像话了！",
+      "liaisons": [
+        {
+          "phrase": "nicht wahr",
+          "spoken": "nich wahr [nɪç vaːɐ̯]",
+          "type": "elision",
+          "note": "nicht 在辅音前常省去词尾 t，轻读成 nich，重音放在 wahr 上。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +75,7 @@
       "startTime": 18.64,
       "endTime": 19.44,
       "german": "– Morgen!",
-      "chinese": "- 早晨！"
+      "chinese": "– 早！"
     },
     {
       "id": "c7",
@@ -59,7 +83,15 @@
       "startTime": 19.48,
       "endTime": 21.08,
       "german": "– Guten Morgen.",
-      "chinese": "- 早上好。"
+      "chinese": "– 早上好。",
+      "liaisons": [
+        {
+          "phrase": "Guten Morgen",
+          "spoken": "gu-tn̩ Mor-gn̩ [ˈɡuːtn̩ ˈmɔʁɡn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 常弱化为成音节鼻音 n̩，省略 e 元音后两词衔接更自然。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +99,15 @@
       "startTime": 21.12,
       "endTime": 22.68,
       "german": "Sehen Sie das?",
-      "chinese": "你看到了吗？"
+      "chinese": "您看到了吗？",
+      "liaisons": [
+        {
+          "phrase": "Sehen Sie",
+          "spoken": "sehn Sie [zeːn ziː]",
+          "type": "elision",
+          "note": "Sehen 中间非重读 -e- 常脱落缩为单音节 sehn，口语中极为常见。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +115,15 @@
       "startTime": 22.72,
       "endTime": 25.48,
       "german": "Ich möchte nicht, dass die Mülltonne vor meinem Laden steht.",
-      "chinese": "我不希望垃圾桶在我的商店前面。"
+      "chinese": "我不希望垃圾桶摆在我的店门口。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "停顿前或快语速中 nicht 尾音 t 常弱化脱落，读作轻巧的 nich。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +131,15 @@
       "startTime": 25.52,
       "endTime": 28.12,
       "german": "Wie oft soll ich das noch sagen?",
-      "chinese": "这句话我要说多少次？"
+      "chinese": "这话还要我说多少遍？",
+      "liaisons": [
+        {
+          "phrase": "soll ich",
+          "spoken": "sol-lich [zɔl‿ɪç]",
+          "type": "linking",
+          "note": "soll 尾音 l 与 ich 首元音连读，减弱喉塞音，听感近似 sol-lich。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +147,15 @@
       "startTime": 29.2,
       "endTime": 32.72,
       "german": "– Ich finde ja, Sie sollten sich einfach mal entspannen und …",
-      "chinese": "– 我认为你应该放松一下......"
+      "chinese": "– 我倒觉得，您真该好好放松一下，然后……",
+      "liaisons": [
+        {
+          "phrase": "mal entspannen",
+          "spoken": "ma-lent-span-nen [maːl‿ɛntˈʃpanən]",
+          "type": "linking",
+          "note": "mal 尾音 l 直接连向 entspannen 首元音，不作停顿，一气带出。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +163,7 @@
       "startTime": 32.76,
       "endTime": 33.32,
       "german": "- Entspannen?",
-      "chinese": "- 放松？"
+      "chinese": "– 放松？"
     },
     {
       "id": "c13",
@@ -107,7 +171,21 @@
       "startTime": 33.36,
       "endTime": 36.04,
       "german": "– Ja. Außerdem wollte ich gerade zu Ihnen, weil …",
-      "chinese": "- 是的。再说了，我只是想见你，因为……"
+      "chinese": "– 是啊。而且我本来正要去找您，因为……",
+      "liaisons": [
+        {
+          "phrase": "wollte ich",
+          "spoken": "woll-tich / woll-te-ich [ˈvɔltə‿ɪç]",
+          "type": "linking",
+          "note": "动词词尾 -e 在 ich 前易弱化连读，语流连成 woll-te-ich。"
+        },
+        {
+          "phrase": "zu Ihnen",
+          "spoken": "zu‿Ih-nen [tsuː‿ˈiːnən]",
+          "type": "linking",
+          "note": "两元音相邻时在自然语速下减弱喉塞音，顺滑过渡到 Ihnen。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +193,15 @@
       "startTime": 36.08,
       "endTime": 37.76,
       "german": "– Ich habe jetzt keine Zeit für Diskussionen.",
-      "chinese": "– 我现在没有时间讨论。"
+      "chinese": "– 我现在没时间和您理论。",
+      "liaisons": [
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "jetzt 词尾 t 在辅音前常吞音省略，轻快读到 [ts] 即可。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +209,15 @@
       "startTime": 37.8,
       "endTime": 40.36,
       "german": "Ich bekomme Besuch und muss eine Stadtbesichtigung planen.",
-      "chinese": "我有访客，必须计划游览这座城市。"
+      "chinese": "我有客人要来，得安排一趟城市观光游览。",
+      "liaisons": [
+        {
+          "phrase": "und muss",
+          "spoken": "un muss [ʊn mʊs]",
+          "type": "elision",
+          "note": "und 在辅音 m 前常脱落尾音 d，弱读成 un 迅速衔接下一词。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +225,21 @@
       "startTime": 40.4,
       "endTime": 44.24,
       "german": "– Oh, da kann ich Ihnen vielleicht helfen und Ihnen ein paar Tipps geben.",
-      "chinese": "– 哦，也许我可以帮助你并给你一些建议。"
+      "chinese": "– 哦，那说不定我能帮上您，给您出点主意。",
+      "liaisons": [
+        {
+          "phrase": "kann ich Ihnen",
+          "spoken": "kan-ni-chIh-nen [kan‿ɪç‿ˈiːnən]",
+          "type": "linking",
+          "note": "连续三词跨词连音：n 连 i，ch 连 I，去掉喉塞停顿一气呵成。"
+        },
+        {
+          "phrase": "und Ihnen",
+          "spoken": "un-dIh-nen [ʊnt‿ˈiːnən]",
+          "type": "linking",
+          "note": "und 尾音 d 与 Ihnen 首元音连读，过渡紧凑不卡顿。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +247,15 @@
       "startTime": 44.28,
       "endTime": 47.0,
       "german": "Sie sollten auf jeden Fall das Stadtschloss besuchen.",
-      "chinese": "您绝对应该参观城市宫殿。"
+      "chinese": "您一定要去参观一下城市宫殿。",
+      "liaisons": [
+        {
+          "phrase": "auf jeden Fall",
+          "spoken": "au-fje-dn̩ Fall [aʊ̯f ˈjeːdn̩ fal]",
+          "type": "assimilation",
+          "note": "固定搭配快读时 jeden 缩为 je-dn̩，整个短语如同一个词组连贯滑出。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +263,15 @@
       "startTime": 47.04,
       "endTime": 49.52,
       "german": "Die aktuelle Dürer-Ausstellung ist wirklich sehr schön.",
-      "chinese": "现在的丢勒展览真的非常漂亮。"
+      "chinese": "最近正在举办的丢勒画展真的非常精彩。",
+      "liaisons": [
+        {
+          "phrase": "ist wirklich",
+          "spoken": "is wirk-lich [ɪs ˈvɪʁklɪç]",
+          "type": "elision",
+          "note": "ist 在辅音 w 前常脱落词尾 t，弱读为 is，重音落在 wirklich。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +279,15 @@
       "startTime": 49.56,
       "endTime": 50.16,
       "german": "– Danke, aber ich …",
-      "chinese": "– 谢谢，但是我……"
+      "chinese": "– 谢谢，不过我……",
+      "liaisons": [
+        {
+          "phrase": "aber ich",
+          "spoken": "a-be-rich [ˈaːbɐ‿ɪç]",
+          "type": "linking",
+          "note": "aber 尾音央化并与 ich 元音顺滑相连，省去生硬的喉塞断开。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +295,15 @@
       "startTime": 50.2,
       "endTime": 53.88,
       "german": "– Im kleinen Theater gibt es außerdem ein neues Programm.",
-      "chinese": "——小剧场里还有新节目。"
+      "chinese": "– 此外，小剧院里还有新剧目上演。",
+      "liaisons": [
+        {
+          "phrase": "gibt es",
+          "spoken": "gib-tes / gip-ts [ɡiːpt‿ɛs]",
+          "type": "linking",
+          "note": "gibt 尾音 t 与 es 连读，快语速中常进一步缩成 gibt’s。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +311,15 @@
       "startTime": 53.92,
       "endTime": 56.16,
       "german": "Ich bin wirklich neugierig auf die Faust-Interpretation.",
-      "chinese": "我真的很好奇浮士德的解释。"
+      "chinese": "我真的很好奇他们会怎么演绎《浮士德》。",
+      "liaisons": [
+        {
+          "phrase": "neugierig auf",
+          "spoken": "neu-gie-ri-chauf [ˈnɔɪ̯ɡiːʁɪç‿aʊ̯f]",
+          "type": "linking",
+          "note": "词尾 -ig 读作 [ɪç]，直接与介词 auf 的元音连读，减弱喉塞音。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +327,7 @@
       "startTime": 56.2,
       "endTime": 57.16,
       "german": "Sie kennen doch „Faust“ von Goethe, oder?",
-      "chinese": "你知道歌德的《浮士德》吗？"
+      "chinese": "您肯定知道歌德的《浮士德》吧？"
     },
     {
       "id": "c23",
@@ -187,7 +335,21 @@
       "startTime": 57.2,
       "endTime": 59.12,
       "german": "– Ja natürlich. Aber ich hab … – Hier, sehen Sie:",
-      "chinese": "- 是的当然。但我有... - 在这里你可以看到："
+      "chinese": "– 当然知道。可是我…… – 您看这儿：",
+      "liaisons": [
+        {
+          "phrase": "ich hab",
+          "spoken": "ich hab [ɪç hap]",
+          "type": "elision",
+          "note": "habe 口语省去词尾 -e 缩为 hab，使未说完的打断感更真实。"
+        },
+        {
+          "phrase": "sehen Sie",
+          "spoken": "sehn Sie [zeːn ziː]",
+          "type": "elision",
+          "note": "sehen 弱化省略中间的 e，双音节常缩读成紧凑的单音节 sehn。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +357,15 @@
       "startTime": 59.16,
       "endTime": 61.4,
       "german": "Ein Kritiker schreibt in der Zeitung – hier:",
-      "chinese": "一位评论家在报纸上写道："
+      "chinese": "一位剧评人在报上写道——就在这儿：",
+      "liaisons": [
+        {
+          "phrase": "schreibt in",
+          "spoken": "schreib-tin [ʃʁaɪ̯pt‿ɪn]",
+          "type": "linking",
+          "note": "动词尾音 t 与介词 in 首元音连读，减弱停顿使语流更连贯。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +373,15 @@
       "startTime": 61.44,
       "endTime": 66.12,
       "german": "„Goethes Faust begeisterte die Theaterbesucher gleich am ersten Abend.“",
-      "chinese": "“歌德的《浮士德》在第一晚就让观众兴奋不已。”"
+      "chinese": "“歌德的《浮士德》首演当晚便令观众赞叹不已。”",
+      "liaisons": [
+        {
+          "phrase": "gleich am",
+          "spoken": "glei-cham [ɡlaɪ̯ç‿am]",
+          "type": "linking",
+          "note": "gleich 尾音 [ç] 与 am 元音连读，同时 am 本身也是缩略介词。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +389,15 @@
       "startTime": 66.16,
       "endTime": 67.48,
       "german": "Ja. Es gab langen Applaus:",
-      "chinese": "是的。全场响起长时间的掌声："
+      "chinese": "没错。现场响起了经久不息的掌声：",
+      "liaisons": [
+        {
+          "phrase": "langen Applaus",
+          "spoken": "lan-gen‿Ap-plaus [ˈlaŋən‿aˈplaʊ̯s]",
+          "type": "linking",
+          "note": "形容词词尾 n 轻带向名词首元音 A，诵读时语流自然连缀。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +405,15 @@
       "startTime": 67.52,
       "endTime": 70.08,
       "german": "„Die Schauspieler mussten dreimal wieder auf die Bühne kommen.“",
-      "chinese": "“演员们必须回到舞台三次。”"
+      "chinese": "“演员们不得不三次重返舞台谢幕。”",
+      "liaisons": [
+        {
+          "phrase": "wieder auf",
+          "spoken": "wie-de-rauf [ˈviːdɐ‿aʊ̯f]",
+          "type": "linking",
+          "note": "wieder 尾音央化为 [ɐ] 并滑向 auf，减弱元音间的喉塞分隔。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +421,7 @@
       "startTime": 70.12,
       "endTime": 72.04,
       "german": "– Ja, sehr schön. Aber …",
-      "chinese": "– 是的，非常好。但 …"
+      "chinese": "– 是的，听起来不错。不过……"
     },
     {
       "id": "c29",
@@ -235,7 +429,15 @@
       "startTime": 72.08,
       "endTime": 75.48,
       "german": "– Die Gemälde aus dem Mittelalter im Stadtmuseum",
-      "chinese": "– 城市博物馆中的中世纪绘画"
+      "chinese": "– 市立博物馆里的中世纪画作——",
+      "liaisons": [
+        {
+          "phrase": "Gemälde aus",
+          "spoken": "Ge-mäl-de‿aus [ɡəˈmɛːldə‿aʊ̯s]",
+          "type": "linking",
+          "note": "两词元音相邻时减弱喉塞音，顺滑过渡，不刻意断音。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +445,15 @@
       "startTime": 75.52,
       "endTime": 77.72,
       "german": "– die sind auch ein echter Geheimtipp.",
-      "chinese": "– 它们也是真正的内幕消息。"
+      "chinese": "– 那也是个真正的小众宝藏去处。",
+      "liaisons": [
+        {
+          "phrase": "sind auch",
+          "spoken": "sin-dauch [zɪnt‿aʊ̯x]",
+          "type": "linking",
+          "note": "sind 词尾辅音与 auch 首元音连读，自然带出后面的重音词 echter。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +461,7 @@
       "startTime": 77.76,
       "endTime": 78.6,
       "german": "Sehr schöne Bilder!",
-      "chinese": "非常好的图片！"
+      "chinese": "非常精美的画作！"
     },
     {
       "id": "c32",
@@ -259,7 +469,15 @@
       "startTime": 78.64,
       "endTime": 79.96,
       "german": "Das steht in keinem Stadtführer.",
-      "chinese": "这在任何城市指南中都没有。"
+      "chinese": "这在任何城市旅游指南里都找不到。",
+      "liaisons": [
+        {
+          "phrase": "steht in",
+          "spoken": "steh-tin [ʃteːt‿ɪn]",
+          "type": "linking",
+          "note": "动词尾音 t 与 in 元音直接连读，助于连贯带出地点状语。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +485,21 @@
       "startTime": 80.0,
       "endTime": 83.52,
       "german": "Aber gehen Sie bitte auf keinen Fall in das Museum für moderne Kunst.",
-      "chinese": "但在任何情况下你都不应该去现代艺术博物馆。"
+      "chinese": "不过请您千万别去现代艺术博物馆。",
+      "liaisons": [
+        {
+          "phrase": "gehen Sie",
+          "spoken": "gehn Sie [ɡeːn ziː]",
+          "type": "elision",
+          "note": "gehen 口语弱化省去非重读 -e-，常读作单音节 gehn。"
+        },
+        {
+          "phrase": "auf keinen Fall",
+          "spoken": "au-fkein’n Fall [aʊ̯f ˈkaɪ̯nən fal]",
+          "type": "assimilation",
+          "note": "固定强语气短语，keinen 鼻音常弱化缩并，整组连贯加重语气。"
+        }
+      ]
     },
     {
       "id": "c34",
@@ -275,7 +507,15 @@
       "startTime": 83.56,
       "endTime": 85.96,
       "german": "Das lohnt sich gar nicht.",
-      "chinese": "这根本不值得。"
+      "chinese": "那儿完全不值得一去。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 在口语中尾音 t 常弱化脱落，听感更轻柔自然。"
+        }
+      ]
     }
   ]
 }

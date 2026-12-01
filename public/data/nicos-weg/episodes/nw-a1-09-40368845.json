@@ -11,7 +11,15 @@
       "startTime": 11.8,
       "endTime": 15.04,
       "german": "– Wie ist die Hausnummer, Emma? 38 oder 83?",
-      "chinese": "– 艾玛，门牌号码是多少？ 38还是83？"
+      "chinese": "– 艾玛，门牌号是多少？38 还是 83？",
+      "liaisons": [
+        {
+          "phrase": "ist die",
+          "spoken": "is die [ɪs diː]",
+          "type": "elision",
+          "note": "快语速中 ist 词尾 t 在辅音 d 前常脱落弱读，直接顺滑过渡到 die。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,7 @@
       "startTime": 15.08,
       "endTime": 17.04,
       "german": "– Moment … elf.",
-      "chinese": "– 等等……十一点。"
+      "chinese": "– 等等……11 号。"
     },
     {
       "id": "c3",
@@ -27,7 +35,15 @@
       "startTime": 18.0,
       "endTime": 20.08,
       "german": "– Ah, ja. Dann sind wir richtig hier.",
-      "chinese": "- 啊，是的。那么我们就在这里。"
+      "chinese": "– 啊，对。那我们找对地方了。",
+      "liaisons": [
+        {
+          "phrase": "sind wir",
+          "spoken": "sin wir [zɪn viːɐ̯]",
+          "type": "elision",
+          "note": "口语中 sind 词尾清化的 d 常脱落，wir 弱读为轻短音，合听如 sin-wir。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +51,7 @@
       "startTime": 21.16,
       "endTime": 22.12,
       "german": "– Da.",
-      "chinese": "- 那里。"
+      "chinese": "– 就在那儿。"
     },
     {
       "id": "c5",
@@ -43,7 +59,15 @@
       "startTime": 22.44,
       "endTime": 24.44,
       "german": "– Wie viele Zahlen sind das?",
-      "chinese": "– 那是多少个数字？"
+      "chinese": "– 那一共有多少个数字？",
+      "liaisons": [
+        {
+          "phrase": "sind das",
+          "spoken": "sin-das [zɪn‿das]",
+          "type": "assimilation",
+          "note": "sind 词尾清化辅音与 das 词首 d 相遇发生同化合并，只需发一次 d 音即可。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +75,7 @@
       "startTime": 25.16,
       "endTime": 26.28,
       "german": "– Wie viele?",
-      "chinese": "– 有多少？"
+      "chinese": "– 有多少个？"
     },
     {
       "id": "c7",
@@ -59,7 +83,15 @@
       "startTime": 26.68,
       "endTime": 30.28,
       "german": "– Das sind 31 Zahlen. – 31 …",
-      "chinese": "– 那是 31 个数字。 – 31…"
+      "chinese": "– 一共有 31 个数字。 – 31……",
+      "liaisons": [
+        {
+          "phrase": "Das sind",
+          "spoken": "da-sind [da‿zɪnt]",
+          "type": "assimilation",
+          "note": "Das 词尾擦音与 sind 词首擦音自然同化过渡，连读轻快不留明显停顿。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +99,7 @@
       "startTime": 30.56,
       "endTime": 38.76,
       "german": "– Eins, zwei, drei, vier, fünf …",
-      "chinese": "——一二三四五……"
+      "chinese": "– 一、二、三、四、五……"
     },
     {
       "id": "c9",
@@ -75,7 +107,7 @@
       "startTime": 39.32,
       "endTime": 44.12,
       "german": "– Eins, zwei, drei, vier, fünf.",
-      "chinese": "- 一二三四五。"
+      "chinese": "– 一、二、三、四、五。"
     },
     {
       "id": "c10",
@@ -83,7 +115,7 @@
       "startTime": 44.84,
       "endTime": 54.04,
       "german": "– ... sechs, sieben, acht, neun, zehn, elf, zwölf.",
-      "chinese": "——……六、七、八、九、十、十一、十二。"
+      "chinese": "– ……六、七、八、九、十、十一、十二。"
     },
     {
       "id": "c11",
@@ -99,7 +131,15 @@
       "startTime": 64.16,
       "endTime": 65.52,
       "german": "Was ist das?",
-      "chinese": "那是什么？"
+      "chinese": "这是什么？",
+      "liaisons": [
+        {
+          "phrase": "ist das",
+          "spoken": "is-das [ɪs‿das]",
+          "type": "elision",
+          "note": "高频短句中 ist 词尾 t 常在辅音 d 前吞音，连成紧凑的 is-das。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +147,15 @@
       "startTime": 65.6,
       "endTime": 68.6,
       "german": "– Eine Einladung zum Geburtstag von Charlotte.",
-      "chinese": "– 夏洛特生日邀请函。"
+      "chinese": "– 夏洛特的生日请柬。",
+      "liaisons": [
+        {
+          "phrase": "zum",
+          "spoken": "zum [t͡sʊm]",
+          "type": "contraction",
+          "note": "介词 zu 与定冠词 dem 标准缩合为 zum，口语中短促轻读带出后续名词。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +163,7 @@
       "startTime": 69.36,
       "endTime": 70.12,
       "german": "– Geburtstag?",
-      "chinese": "- 生日？"
+      "chinese": "– 生日？"
     },
     {
       "id": "c15",
@@ -123,7 +171,7 @@
       "startTime": 70.48,
       "endTime": 72.84,
       "german": "– Happy birthday to you …",
-      "chinese": "- 祝你生日快乐 …"
+      "chinese": "– 祝你生日快乐……"
     },
     {
       "id": "c16",
@@ -131,7 +179,7 @@
       "startTime": 72.88,
       "endTime": 74.28,
       "german": "– Ah, Geburtstag!",
-      "chinese": "– 啊，生日！"
+      "chinese": "– 啊，过生日！"
     },
     {
       "id": "c17",
@@ -139,7 +187,21 @@
       "startTime": 74.32,
       "endTime": 78.08,
       "german": "– Ja, und das hier ist ein Geschenk.",
-      "chinese": "– 是的，这是一份礼物。"
+      "chinese": "– 对，而且这是一份礼物。",
+      "liaisons": [
+        {
+          "phrase": "und das",
+          "spoken": "un das [ʊn das]",
+          "type": "elision",
+          "note": "und 词尾 d 在辅音前常弱读脱落，轻读为 un 并直接衔接 das。"
+        },
+        {
+          "phrase": "ist ein",
+          "spoken": "is-tein [ɪst‿aɪ̯n]",
+          "type": "linking",
+          "note": "ist 词尾 t 与 ein 词首元音的喉塞音弱化连读，听感接近 is-tein。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +209,7 @@
       "startTime": 86.4,
       "endTime": 88.08,
       "german": "– Tschüss, Nico! Bis morgen!",
-      "chinese": "– 再见，尼科！早上见！"
+      "chinese": "– 再见，尼科！明天见！"
     },
     {
       "id": "c19",

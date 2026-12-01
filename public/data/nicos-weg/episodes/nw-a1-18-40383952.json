@@ -11,7 +11,15 @@
       "startTime": 7.32,
       "endTime": 10.56,
       "german": "– Nico! Komm und spiel mit!",
-      "chinese": "– 尼科！快来和我们一起玩吧！"
+      "chinese": "– 尼科！快来一起玩吧！",
+      "liaisons": [
+        {
+          "phrase": "und spiel",
+          "spoken": "un-spiel [ʊn ʃpiːl]",
+          "type": "elision",
+          "note": "und 在辅音前尾音 /d/ 常弱读脱落，只留鼻音“un”顺滑接 spiel。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,7 @@
       "startTime": 12.04,
       "endTime": 13.56,
       "german": "– So.",
-      "chinese": "- 所以。"
+      "chinese": "– 好了。"
     },
     {
       "id": "c3",
@@ -27,7 +35,15 @@
       "startTime": 14.4,
       "endTime": 17.12,
       "german": "Also, es gibt vier Teams:",
-      "chinese": "所以，有四支球队："
+      "chinese": "那么，一共有四个小队：",
+      "liaisons": [
+        {
+          "phrase": "es gibt",
+          "spoken": "es gip [ɛs ɡɪp]",
+          "type": "elision",
+          "note": "口语快读时 gibt 尾音 /t/ 常弱化或略去，仅保留轻微闭塞感。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +51,15 @@
       "startTime": 17.16,
       "endTime": 21.52,
       "german": "Team Osten, Team Süden, Team Westen und Team Norden. Ja?",
-      "chinese": "东队、南队、西队、北队。是的？"
+      "chinese": "东队、南队、西队和北队，好吗？",
+      "liaisons": [
+        {
+          "phrase": "und Team",
+          "spoken": "un-Team [ʊn tiːm]",
+          "type": "elision",
+          "note": "und 在 Team 的 /t/ 前失去爆破，尾音 /d/ 弱读脱落成“un”。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +67,7 @@
       "startTime": 21.56,
       "endTime": 23.2,
       "german": "– Team Süden!",
-      "chinese": "– 南方队！"
+      "chinese": "– 南队！"
     },
     {
       "id": "c6",
@@ -51,7 +75,7 @@
       "startTime": 24.56,
       "endTime": 25.44,
       "german": "– Süden?",
-      "chinese": "- 南？"
+      "chinese": "– 南方？"
     },
     {
       "id": "c7",
@@ -59,7 +83,15 @@
       "startTime": 25.48,
       "endTime": 30.92,
       "german": "– Hier! Das ist Süden, das ist Norden, das ist Osten und das ist Westen.",
-      "chinese": "- 这里！这是南，这是北，这是东，这是西。"
+      "chinese": "– 看这儿！这边是南，这边是北，这边是东，这边是西。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "Das 尾音 /s/ 直接与 ist 连读，词尾 /t/ 在快速列举中也常弱化。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -75,7 +107,15 @@
       "startTime": 40.0,
       "endTime": 42.04,
       "german": "Ich komme aus Spanien … aus Sevilla.",
-      "chinese": "我来自西班牙……来自塞维利亚。"
+      "chinese": "我来自西班牙……塞维利亚。",
+      "liaisons": [
+        {
+          "phrase": "komme aus",
+          "spoken": "kom-maus [ˈkɔm‿aʊ̯s]",
+          "type": "elision",
+          "note": "komme 词尾 -e 在口语中极易脱落，辅音 /m/ 直接与 aus 连读。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +123,15 @@
       "startTime": 42.24,
       "endTime": 44.4,
       "german": "– Spanien – das ist im Süden, oder?",
-      "chinese": "– 西班牙 – 那是在南部，对吧？"
+      "chinese": "– 西班牙——那是在南边，对吧？",
+      "liaisons": [
+        {
+          "phrase": "ist im",
+          "spoken": "is-tim [ɪst‿ɪm]",
+          "type": "linking",
+          "note": "ist 尾音 /t/ 与元音词 im 连读，带出清晰的“is-tim”听感。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -99,7 +147,15 @@
       "startTime": 45.8,
       "endTime": 49.28,
       "german": "– Ja. Und Sevilla ist im Süden von Spanien.",
-      "chinese": "- 是的。塞维利亚位于西班牙南部。"
+      "chinese": "– 是的。塞维利亚也在西班牙的南部。",
+      "liaisons": [
+        {
+          "phrase": "ist im",
+          "spoken": "is-tim [ɪst‿ɪm]",
+          "type": "linking",
+          "note": "ist 尾音 /t/ 与 im 连读，句中虚词弱读快带而过。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -115,7 +171,15 @@
       "startTime": 50.28,
       "endTime": 53.44,
       "german": "– Ich bin Selma. Ich komme aus Syrien … aus Damaskus.",
-      "chinese": "– 我是塞尔玛。我来自叙利亚……来自大马士革。"
+      "chinese": "– 我是塞尔玛。我来自叙利亚……大马士革。",
+      "liaisons": [
+        {
+          "phrase": "komme aus",
+          "spoken": "kom-maus [ˈkɔm‿aʊ̯s]",
+          "type": "elision",
+          "note": "komme 词尾 -e 脱落，/m/ 与后面的 aus 连成“kom-maus”。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +187,7 @@
       "startTime": 53.56,
       "endTime": 55.08,
       "german": "– Damaskus, das ist …",
-      "chinese": "– 大马士革，那是……"
+      "chinese": "– 大马士革，那是在……"
     },
     {
       "id": "c16",
@@ -131,7 +195,15 @@
       "startTime": 55.12,
       "endTime": 58.2,
       "german": "– Damaskus ist auch im Süden. Im Süden von Syrien.",
-      "chinese": "– 大马士革也在南部。在叙利亚南部。"
+      "chinese": "– 大马士革也在南边，在叙利亚南部。",
+      "liaisons": [
+        {
+          "phrase": "ist auch",
+          "spoken": "is-tauch [ɪst‿aʊ̯x]",
+          "type": "linking",
+          "note": "ist 尾音 /t/ 与 auch 首元音连读成“is-tauch”，不作停顿。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +211,15 @@
       "startTime": 58.24,
       "endTime": 60.16,
       "german": "Komm jetzt! Wir gewinnen!",
-      "chinese": "来吧！我们赢了！"
+      "chinese": "快来吧！我们一定会赢的！",
+      "liaisons": [
+        {
+          "phrase": "Komm jetzt",
+          "spoken": "komm jetz [kɔm jɛts]",
+          "type": "elision",
+          "note": "口语中 jetzt 词尾的 /t/ 常被吞掉，只发到 /ts/ 为止。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +227,7 @@
       "startTime": 61.2,
       "endTime": 62.32,
       "german": "– Gewinnen?",
-      "chinese": "- 赢？"
+      "chinese": "– 赢？"
     },
     {
       "id": "c19",
@@ -155,7 +235,15 @@
       "startTime": 62.36,
       "endTime": 64.36,
       "german": "– Nico spricht noch nicht so gut Deutsch.",
-      "chinese": "– 尼科的德语还不太好。"
+      "chinese": "– 尼科的德语还说得不太好。",
+      "liaisons": [
+        {
+          "phrase": "nicht so",
+          "spoken": "nich so [nɪç zoː]",
+          "type": "elision",
+          "note": "nicht 尾音 /t/ 在高频口语中经常脱落，直接弱读成“nich”。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +251,7 @@
       "startTime": 64.4,
       "endTime": 66.64,
       "german": "– Wir gewinnen!",
-      "chinese": "– 我们赢了！"
+      "chinese": "– 我们会赢的！"
     },
     {
       "id": "c21",
@@ -171,7 +259,7 @@
       "startTime": 67.08,
       "endTime": 67.72,
       "german": "– Gewinnen.",
-      "chinese": "- 赢。"
+      "chinese": "– 赢。"
     },
     {
       "id": "c22",
@@ -179,7 +267,7 @@
       "startTime": 67.76,
       "endTime": 70.44,
       "german": "Okay, alle: Gewinnen!",
-      "chinese": "好吧，大家：赢了！"
+      "chinese": "好，大家一起：赢！"
     },
     {
       "id": "c23",
@@ -187,7 +275,15 @@
       "startTime": 71.2,
       "endTime": 73.68,
       "german": "– Ja gut, dann fangt ihr an.",
-      "chinese": "– 是的，好吧，那么你就开始吧。"
+      "chinese": "– 行吧，那就由你们先开始。",
+      "liaisons": [
+        {
+          "phrase": "fangt ihr",
+          "spoken": "fang-tihr [faŋt‿iːɐ̯]",
+          "type": "linking",
+          "note": "fangt 词尾 /t/ 直接与 ihr 连读，听起来像“fang-tihr”。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +291,7 @@
       "startTime": 93.68,
       "endTime": 94.68,
       "german": "– Wir waren gut!",
-      "chinese": "– 我们很好！"
+      "chinese": "– 我们表现真不错！"
     },
     {
       "id": "c25",
@@ -203,7 +299,15 @@
       "startTime": 94.8,
       "endTime": 96.84,
       "german": "– Kommt, gehen wir tanzen!",
-      "chinese": "– 来吧，我们去跳舞吧！"
+      "chinese": "– 走，我们去跳舞吧！",
+      "liaisons": [
+        {
+          "phrase": "gehen wir",
+          "spoken": "gehn wa [ˈɡeːn vɐ]",
+          "type": "assimilation",
+          "note": "口语中 gehen 常缩为单音节“gehn”，wir 弱读，连读接近“gehn-wa”。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +315,7 @@
       "startTime": 104.2,
       "endTime": 105.68,
       "german": "– Mama?",
-      "chinese": "- 妈妈？"
+      "chinese": "– 妈妈？"
     },
     {
       "id": "c27",
@@ -219,7 +323,7 @@
       "startTime": 107.12,
       "endTime": 108.8,
       "german": "Ja, ich komme.",
-      "chinese": "是的，我来了。"
+      "chinese": "好，我这就来。"
     },
     {
       "id": "c28",
@@ -227,7 +331,7 @@
       "startTime": 108.88,
       "endTime": 110.28,
       "german": "Entschuldigung.",
-      "chinese": "打扰一下。"
+      "chinese": "不好意思，我失陪一下。"
     }
   ]
 }

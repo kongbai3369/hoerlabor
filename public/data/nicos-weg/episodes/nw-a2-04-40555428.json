@@ -11,7 +11,7 @@
       "startTime": 8.52,
       "endTime": 10.2,
       "german": "– Yara, bitte!",
-      "chinese": "– 亚拉，拜托！"
+      "chinese": "– 亚拉，求你了！"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 10.44,
       "endTime": 12.2,
       "german": "– Du weißt nicht einmal, was du willst.",
-      "chinese": "– 你甚至不知道自己想要什么。"
+      "chinese": "– 你连自己想要什么都不知道。",
+      "liaisons": [
+        {
+          "phrase": "nicht einmal",
+          "spoken": "nich-teinmal [nɪçt‿ˈaɪ̯nmaːl]",
+          "type": "linking",
+          "note": "词尾 -t 与 einmal 连读为 nich-teinmal，重音在后。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +35,21 @@
       "startTime": 12.36,
       "endTime": 14.28,
       "german": "Was willst du denn hier in Deutschland machen?",
-      "chinese": "你想在德国做什么？"
+      "chinese": "你到底想在德国干什么？",
+      "liaisons": [
+        {
+          "phrase": "willst du",
+          "spoken": "wills-te [ˈvɪlstuː]",
+          "type": "contraction",
+          "note": "高频词尾 -st 与 du 缩略融合，口语常弱读作 wills-te。"
+        },
+        {
+          "phrase": "hier in",
+          "spoken": "hie-rin [hiːɐ̯‿ɪn]",
+          "type": "linking",
+          "note": "hier 尾音 r 弱化后直接与介词 in 跨词连读。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +57,21 @@
       "startTime": 14.32,
       "endTime": 15.92,
       "german": "Und was ist mit deinem Jurastudium?",
-      "chinese": "那么你的法律研究呢？"
+      "chinese": "那你的法律学业怎么办？",
+      "liaisons": [
+        {
+          "phrase": "was ist",
+          "spoken": "wa-sist [vas‿ɪst]",
+          "type": "linking",
+          "note": "疑问词 was 与 ist 跨词连读，听感接近 wa-sist。"
+        },
+        {
+          "phrase": "ist mit",
+          "spoken": "is mit [ɪs mɪt]",
+          "type": "elision",
+          "note": "ist 在辅音 m 前常省去词尾 -t，轻快读作 is mit。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +79,21 @@
       "startTime": 16.36,
       "endTime": 20.0,
       "german": "– Ich weiß, was ich nicht will. Ich will nicht weiterstudieren.",
-      "chinese": "– 我知道我不想要什么。我不想继续读书了"
+      "chinese": "– 我知道我不想要什么，我不想再继续读下去了。",
+      "liaisons": [
+        {
+          "phrase": "was ich",
+          "spoken": "wa-sich [vas‿ɪç]",
+          "type": "linking",
+          "note": "was 尾音 s 与 ich 跨词连读，听感接近 wa-sich。"
+        },
+        {
+          "phrase": "nicht will",
+          "spoken": "nich will [nɪç vɪl]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在辅音 w 前常弱读脱落，读作 nich will。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +101,15 @@
       "startTime": 20.08,
       "endTime": 21.32,
       "german": "– Das reicht nicht.",
-      "chinese": "– 这还不够。"
+      "chinese": "– 光这样可不够。",
+      "liaisons": [
+        {
+          "phrase": "reicht nicht",
+          "spoken": "reicht nich [ʁaɪ̯çt nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 的词尾 -t 在日常口语中常弱读或脱落。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +117,21 @@
       "startTime": 21.36,
       "endTime": 23.6,
       "german": "– Du bist doch auch einfach aus Spanien weggegangen.",
-      "chinese": "– 你也刚刚离开西班牙。"
+      "chinese": "– 你当初不也一样直接离开西班牙了吗？",
+      "liaisons": [
+        {
+          "phrase": "auch einfach",
+          "spoken": "au-cheinfach [aʊ̯x‿ˈaɪ̯nfax]",
+          "type": "linking",
+          "note": "词尾 ch 与 einfach 首元音跨词连读，弱化喉塞音停顿。"
+        },
+        {
+          "phrase": "einfach aus",
+          "spoken": "einfa-chaus [ˈaɪ̯nfax‿aʊ̯s]",
+          "type": "linking",
+          "note": "词尾 ch 与介词 aus 连读，听感接近 einfa-chaus。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +139,27 @@
       "startTime": 23.64,
       "endTime": 26.32,
       "german": "– Und ich kann dir sagen, dass ein Neuanfang sehr schwer ist!",
-      "chinese": "– 我可以告诉你，重新开始是非常困难的！"
+      "chinese": "– 那我可以告诉你，重新开始非常不容易！",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "连词 und 尾音与 ich 连读，弱化喉塞音后近 un-dich。"
+        },
+        {
+          "phrase": "dass ein",
+          "spoken": "das-sain [das‿aɪ̯n]",
+          "type": "linking",
+          "note": "连词 dass 与 ein 跨词连读，听感接近 das-sain。"
+        },
+        {
+          "phrase": "schwer ist",
+          "spoken": "schwe-rist [ʃveːɐ̯‿ɪst]",
+          "type": "linking",
+          "note": "词尾 r 音带出后面的 ist，两词连读不额外停顿。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +167,21 @@
       "startTime": 26.4,
       "endTime": 28.36,
       "german": "Und ohne Deutschkenntnisse ist es noch schwerer!",
-      "chinese": "如果不懂德语那就更难了！"
+      "chinese": "而且不会德语就更难了！",
+      "liaisons": [
+        {
+          "phrase": "Und ohne",
+          "spoken": "un-tohne [ʊnt‿ˈoːnə]",
+          "type": "linking",
+          "note": "连词 und 尾音与 ohne 连读，注意轻重音自然衔接。"
+        },
+        {
+          "phrase": "ist es",
+          "spoken": "is-tes [ɪst‿ɛs]",
+          "type": "linking",
+          "note": "动词 ist 尾音 -t 与代词 es 跨词连读为 is-tes。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +189,15 @@
       "startTime": 28.44,
       "endTime": 31.44,
       "german": "– Ich schaffe das! Ich übe die Sprache jeden Tag, Yara!",
-      "chinese": "- 我能做到！我每天都练习语言，Yara！"
+      "chinese": "– 我做得到的！亚拉，我每天都在练习德语！",
+      "liaisons": [
+        {
+          "phrase": "jeden Tag",
+          "spoken": "je-dn̩ Tag [ˈjeːdn̩ taːk]",
+          "type": "assimilation",
+          "note": "jeden 词尾弱化同化为成音节 n，再紧接 Tag 发音。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +205,21 @@
       "startTime": 31.64,
       "endTime": 33.08,
       "german": "Und jetzt lerne ich noch schneller!",
-      "chinese": "现在我学得更快了！"
+      "chinese": "而且现在我学得更快了！",
+      "liaisons": [
+        {
+          "phrase": "jetzt lerne",
+          "spoken": "jetz lerne [jɛts ˈlɛʁnə]",
+          "type": "elision",
+          "note": "jetzt 词尾 -t 在辅音 l 前常弱读脱落为 jetz。"
+        },
+        {
+          "phrase": "lerne ich",
+          "spoken": "ler-nich [ˈlɛʁnə‿ɪç]",
+          "type": "linking",
+          "note": "快语速中 lerne 词尾 -e 弱化并与 ich 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -107,7 +235,15 @@
       "startTime": 34.64,
       "endTime": 35.84,
       "german": "– Ich suche mir eine.",
-      "chinese": "– 我会找一个。"
+      "chinese": "– 我自己去找一份。",
+      "liaisons": [
+        {
+          "phrase": "suche mir",
+          "spoken": "such mir [zuːx mɪɐ̯]",
+          "type": "elision",
+          "note": "口语中第一人称动词词尾 -e 常弱读脱落，听感近 such mir。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +251,7 @@
       "startTime": 35.88,
       "endTime": 36.96,
       "german": "– Einfach so?",
-      "chinese": "- 就这样？"
+      "chinese": "– 说得这么轻巧？"
     },
     {
       "id": "c15",
@@ -123,7 +259,15 @@
       "startTime": 37.64,
       "endTime": 39.0,
       "german": "Viel Erfolg!",
-      "chinese": "祝你好运！"
+      "chinese": "那祝你好运！",
+      "liaisons": [
+        {
+          "phrase": "Viel Erfolg",
+          "spoken": "Vie-lErfolg [fiːl‿ɛɐ̯ˈfɔlk]",
+          "type": "linking",
+          "note": "词尾边音 l 与 Erfolg 元音连读，注意重音落在后词。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +275,21 @@
       "startTime": 39.44,
       "endTime": 41.12,
       "german": "– Du denkst, ich schaffe das nicht.",
-      "chinese": "– 你认为我做不到。"
+      "chinese": "– 你也觉得我做不到。",
+      "liaisons": [
+        {
+          "phrase": "schaffe das",
+          "spoken": "schaff das [ˈʃaf das]",
+          "type": "elision",
+          "note": "口语中动词词尾 -e 常轻微弱化脱落，节奏更利落。"
+        },
+        {
+          "phrase": "das nicht",
+          "spoken": "das nich [das nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 词尾 -t 常弱读脱落，口语常听作 nich。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +297,7 @@
       "startTime": 41.68,
       "endTime": 43.16,
       "german": "Wie alle.",
-      "chinese": "像每个人一样。"
+      "chinese": "跟所有人一样。"
     },
     {
       "id": "c18",
@@ -147,7 +305,15 @@
       "startTime": 53.36,
       "endTime": 56.56,
       "german": "– Okay. Aber du kümmerst dich um alles:",
-      "chinese": "- 好的。但你会照顾一切："
+      "chinese": "– 行吧。不过所有事情都得你自己打理：",
+      "liaisons": [
+        {
+          "phrase": "um alles",
+          "spoken": "u-malles [ʊm‿ˈaləs]",
+          "type": "linking",
+          "note": "介词 um 尾音 m 与 alles 跨词连读，听感如 u-malles。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +321,15 @@
       "startTime": 57.0,
       "endTime": 59.32,
       "german": "Wohnung, Job und so weiter.",
-      "chinese": "公寓、工作等等。"
+      "chinese": "房子、工作，诸如此类。",
+      "liaisons": [
+        {
+          "phrase": "und so",
+          "spoken": "un so [ʊn zoː]",
+          "type": "elision",
+          "note": "固定搭配 und so weiter 中 und 常省去 -d 读作 un。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +337,15 @@
       "startTime": 59.68,
       "endTime": 61.04,
       "german": "Ich mache das nicht für dich.",
-      "chinese": "我这样做不是为了你。"
+      "chinese": "这些我可不会替你包办。",
+      "liaisons": [
+        {
+          "phrase": "nicht für",
+          "spoken": "nich für [nɪç fyːɐ̯]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在 f 前常弱读脱落，顺滑连向 für。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +353,7 @@
       "startTime": 61.8,
       "endTime": 63.04,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好。"
     },
     {
       "id": "c22",
@@ -179,7 +361,15 @@
       "startTime": 64.24,
       "endTime": 66.04,
       "german": "– Ich helfe dir ein bisschen.",
-      "chinese": "– 我会帮助你一点。"
+      "chinese": "– 我会稍微帮帮你。",
+      "liaisons": [
+        {
+          "phrase": "dir ein",
+          "spoken": "di-rein [diːɐ̯‿aɪ̯n]",
+          "type": "linking",
+          "note": "代词 dir 尾音 r 弱化后直接与 ein 跨词连读。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +377,21 @@
       "startTime": 66.8,
       "endTime": 69.04,
       "german": "Und du kannst fürs Erste einmal bei mir wohnen.",
-      "chinese": "现在你可以和我住在一起了。"
+      "chinese": "你暂时可以先住在我这儿。",
+      "liaisons": [
+        {
+          "phrase": "Und du",
+          "spoken": "un-du [ʊnt‿duː]",
+          "type": "assimilation",
+          "note": "und 尾音与 du 词首 d- 同化合并持阻，避免两次爆破。"
+        },
+        {
+          "phrase": "fürs",
+          "spoken": "fürs [fyːɐ̯s]",
+          "type": "contraction",
+          "note": "介词 für 与定冠词 das 的高频口语缩略融合形式。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +399,7 @@
       "startTime": 69.44,
       "endTime": 70.24,
       "german": "– Danke!",
-      "chinese": "- 谢谢！"
+      "chinese": "– 谢谢！"
     },
     {
       "id": "c25",
@@ -203,7 +407,15 @@
       "startTime": 70.28,
       "endTime": 71.4,
       "german": "– Und ich will, dass du ...",
-      "chinese": "– 我想要你..."
+      "chinese": "– 而且我要你……",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "连词 und 尾音与 ich 跨词连读，听感接近 un-dich。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +423,7 @@
       "startTime": 71.44,
       "endTime": 73.0,
       "german": "– Voy a hacer todo …",
-      "chinese": "– 寻找一个待办事项..."
+      "chinese": "– 我会做好一切……"
     },
     {
       "id": "c27",
@@ -219,7 +431,21 @@
       "startTime": 73.44,
       "endTime": 77.72,
       "german": "– Du sprichst kein Spanisch mehr. Ab jetzt sprichst du nur noch Deutsch.",
-      "chinese": "– 你不再说西班牙语了。从现在开始你只会说德语。"
+      "chinese": "– 你不准再说西班牙语了。从现在起，你只能说德语。",
+      "liaisons": [
+        {
+          "phrase": "Ab jetzt",
+          "spoken": "a-bjetzt [ap‿jɛtst]",
+          "type": "linking",
+          "note": "介词 ab 尾音与 jetzt 顺滑连缀，同时词尾可轻微弱化。"
+        },
+        {
+          "phrase": "sprichst du",
+          "spoken": "sprichs-te [ˈʃpʁɪçstuː]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与 du 口语融合缩略，读作 sprichs-te。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +453,15 @@
       "startTime": 77.76,
       "endTime": 79.96,
       "german": "Dann lernst du die Sprache am besten.",
-      "chinese": "那么你的语言学得最好。"
+      "chinese": "这样学这门语言效果最好。",
+      "liaisons": [
+        {
+          "phrase": "lernst du",
+          "spoken": "lerns-te [ˈlɛʁnstuː]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与 du 缩略融合，口语常轻读为 lerns-te。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +469,15 @@
       "startTime": 81.32,
       "endTime": 83.12,
       "german": "Du rufst sofort deine Eltern an.",
-      "chinese": "你立即给你的父母打电话。"
+      "chinese": "你马上给你父母打电话。",
+      "liaisons": [
+        {
+          "phrase": "Eltern an",
+          "spoken": "El-tern-an [ˈɛltɐn‿an]",
+          "type": "linking",
+          "note": "Eltern 尾音 n 与可分动词前缀 an 跨词连读。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +485,15 @@
       "startTime": 83.32,
       "endTime": 84.96,
       "german": "Sie müssen wissen, dass du bei mir bist.",
-      "chinese": "他们需要知道你和我在一起。"
+      "chinese": "他们必须知道你现在跟我在一起。",
+      "liaisons": [
+        {
+          "phrase": "müssen wissen",
+          "spoken": "müss-n̩ wiss-n̩ [ˈmʏsn̩ ˈvɪsn̩]",
+          "type": "assimilation",
+          "note": "两个动词词尾 -en 均同化压缩为鼻音成音节 n。"
+        }
+      ]
     },
     {
       "id": "c31",
@@ -251,7 +501,7 @@
       "startTime": 85.0,
       "endTime": 86.96,
       "german": "– Was? Wieso?",
-      "chinese": "- 什么？怎么会？"
+      "chinese": "– 什么？为什么啊？"
     },
     {
       "id": "c32",
@@ -259,7 +509,7 @@
       "startTime": 87.04,
       "endTime": 88.76,
       "german": "– Weil sie sich Sorgen machen.",
-      "chinese": "– 因为他们担心。"
+      "chinese": "– 因为他们会担心。"
     },
     {
       "id": "c33",
@@ -267,7 +517,7 @@
       "startTime": 89.08,
       "endTime": 90.84,
       "german": "Und ich werde meine Schwester nicht belügen.",
-      "chinese": "而且我不会对我妹妹撒谎。"
+      "chinese": "而且我不会对我姐姐撒谎。"
     },
     {
       "id": "c34",
@@ -275,7 +525,15 @@
       "startTime": 91.68,
       "endTime": 93.48,
       "german": "– Meine Eltern verstehen kein Deutsch.",
-      "chinese": "– 我的父母不懂德语。"
+      "chinese": "– 我父母听不懂德语。",
+      "liaisons": [
+        {
+          "phrase": "verstehen",
+          "spoken": "ver-stehn [fɛɐ̯ˈʃteːn]",
+          "type": "assimilation",
+          "note": "双元音或长元音后的词尾 -en 常同化压缩为单音节 -n。"
+        }
+      ]
     },
     {
       "id": "c35",
@@ -283,7 +541,7 @@
       "startTime": 93.96,
       "endTime": 95.36,
       "german": "– Sehr witzig.",
-      "chinese": "- 很搞笑。"
+      "chinese": "– 真够幽默的。"
     },
     {
       "id": "c36",
@@ -291,7 +549,15 @@
       "startTime": 96.6,
       "endTime": 99.04,
       "german": "Es wird nicht besser, wenn du länger wartest.",
-      "chinese": "如果再等下去，情况也不会好转。"
+      "chinese": "再拖下去也不会变好的。",
+      "liaisons": [
+        {
+          "phrase": "nicht besser",
+          "spoken": "nich besser [nɪç ˈbɛsɐ]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在双唇音 b 前常弱读脱落为 nich。"
+        }
+      ]
     }
   ]
 }

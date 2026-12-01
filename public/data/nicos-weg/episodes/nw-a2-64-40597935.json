@@ -11,7 +11,7 @@
       "startTime": 13.56,
       "endTime": 14.88,
       "german": "– Hm …",
-      "chinese": "- 唔…"
+      "chinese": "– 嗯……"
     },
     {
       "id": "c2",
@@ -19,7 +19,15 @@
       "startTime": 17.04,
       "endTime": 22.0,
       "german": "Inge, das schmeckt fantastisch. Das erinnert mich an Ostern.",
-      "chinese": "英格，味道棒极了。这让我想起了复活节。"
+      "chinese": "英格，这味道简直绝了。这让我想起了复活节。",
+      "liaisons": [
+        {
+          "phrase": "mich an",
+          "spoken": "mi-chan [mɪç‿an]",
+          "type": "linking",
+          "note": "mich 尾音 ch 与 an 首元音连读，减少喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -35,7 +43,21 @@
       "startTime": 23.36,
       "endTime": 28.08,
       "german": "– Ja. In unserer Familie gab es zu Ostern oft Roulade zum Mittagessen.",
-      "chinese": "- 是的。我们一家人在复活节午餐时经常吃肉卷。"
+      "chinese": "– 是啊。我们家以前复活节午餐经常吃肉卷。",
+      "liaisons": [
+        {
+          "phrase": "gab es",
+          "spoken": "ga-bes [ɡaːp‿əs]",
+          "type": "linking",
+          "note": "gab 与弱读的 es 连读成 ga-bes，语流平顺不停顿。"
+        },
+        {
+          "phrase": "zum",
+          "spoken": "zum [t͡sʊm]",
+          "type": "contraction",
+          "note": "zu dem 缩略为 zum，作为时间介词轻快带过。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +65,15 @@
       "startTime": 28.12,
       "endTime": 29.72,
       "german": "– Es gab keinen Hasenbraten?",
-      "chinese": "– 没有烤兔吗？"
+      "chinese": "– 没吃烤兔肉吗？",
+      "liaisons": [
+        {
+          "phrase": "keinen",
+          "spoken": "kein’n [kaɪ̯nn̩]",
+          "type": "assimilation",
+          "note": "keinen 词尾 -en 同化为成音节鼻音 [n̩]，读作 kein’n。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +81,15 @@
       "startTime": 29.76,
       "endTime": 35.76,
       "german": "– Doch, einmal. Da war ich noch sehr klein und dachte, dass wir den Osterhasen essen.",
-      "chinese": "– 是的，一次。那时我还很小，以为我们会吃复活节兔子。"
+      "chinese": "– 吃过，有一次。那时候我还很小，以为我们要把复活节兔子给吃了。",
+      "liaisons": [
+        {
+          "phrase": "war ich",
+          "spoken": "wa-rich [vaːʁ‿ɪç]",
+          "type": "linking",
+          "note": "war 与 ich 弱化喉塞音后连读成 wa-rich，轻快过渡。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +97,15 @@
       "startTime": 36.44,
       "endTime": 37.72,
       "german": "Ich habe so geweint,",
-      "chinese": "我哭得很厉害"
+      "chinese": "我当时哭得特别伤心，",
+      "liaisons": [
+        {
+          "phrase": "habe",
+          "spoken": "hab [haːp]",
+          "type": "elision",
+          "note": "口语中助动词 habe 词尾 -e 常弱化脱落为 hab。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +113,15 @@
       "startTime": 37.76,
       "endTime": 42.16,
       "german": "dass meine Eltern seit diesem Tag nie wieder einen Hasenbraten gemacht haben.",
-      "chinese": "从那天起我父母就再也没有做过烤兔子了。"
+      "chinese": "以至于我爸妈从那天起再也没做过烤兔肉。",
+      "liaisons": [
+        {
+          "phrase": "gemacht haben",
+          "spoken": "gemacht ha-bm̩ [ɡəˈmaxt ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "haben 词尾 -en 在 b 后同化为双唇鼻音 [m̩]，口语常缩为 ham。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +129,15 @@
       "startTime": 45.32,
       "endTime": 49.76,
       "german": "Ostern war für mich als Kind immer ein tolles Fest.",
-      "chinese": "复活节对我小时候来说一直是一个伟大的庆祝活动。"
+      "chinese": "我小时候一直觉得复活节是个特别棒的节日。",
+      "liaisons": [
+        {
+          "phrase": "immer ein",
+          "spoken": "im-me-rein [ˈɪmɐ‿aɪ̯n]",
+          "type": "linking",
+          "note": "immer 尾音 [ɐ] 与 ein 首元音顺滑连读，喉塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +145,7 @@
       "startTime": 50.0,
       "endTime": 51.72,
       "german": "Meine Eltern",
-      "chinese": "我的父母"
+      "chinese": "我爸妈"
     },
     {
       "id": "c11",
@@ -91,7 +153,21 @@
       "startTime": 52.2,
       "endTime": 56.56,
       "german": "haben überall im Garten bunte Eier und manchmal auch Schokolade versteckt",
-      "chinese": "花园里到处都藏着五颜六色的鸡蛋，有时还有巧克力"
+      "chinese": "会在花园里到处藏上五颜六色的彩蛋，有时候还会藏巧克力",
+      "liaisons": [
+        {
+          "phrase": "haben überall",
+          "spoken": "ha-bm̩ überall [ˈhaːbm̩‿ˈyːbɐʔal]",
+          "type": "assimilation",
+          "note": "haben 词尾 -en 同化为 [m̩]，并顺滑衔接后面的元音 überall。"
+        },
+        {
+          "phrase": "und manchmal",
+          "spoken": "un manchmal [ʊn ˈmançmaːl]",
+          "type": "elision",
+          "note": "und 词尾 -d 在辅音 m 前常脱落，读成 un manchmal。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +175,15 @@
       "startTime": 56.6,
       "endTime": 58.0,
       "german": "und ich musste suchen.",
-      "chinese": "我不得不寻找。"
+      "chinese": "然后让我去找。",
+      "liaisons": [
+        {
+          "phrase": "und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 尾音与 ich 首元音连读，弱化喉塞音读作 un-dich。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +191,21 @@
       "startTime": 58.2,
       "endTime": 60.92,
       "german": "Gab es bei euch zu Ostern auch bunt gefärbte Eier?",
-      "chinese": "复活节你也吃过颜色鲜艳的鸡蛋吗？"
+      "chinese": "你们家过复活节的时候也有染成五颜六色的彩蛋吗？",
+      "liaisons": [
+        {
+          "phrase": "Gab es",
+          "spoken": "ga-bes [ɡaːp‿əs]",
+          "type": "linking",
+          "note": "gab 与弱读 es 连读成 ga-bes，句首快速轻读。"
+        },
+        {
+          "phrase": "bei euch",
+          "spoken": "bei-euch [baɪ̯‿ɔɪ̯ç]",
+          "type": "linking",
+          "note": "两个双元音之间弱化喉塞音，顺滑连读成 bei-euch。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +213,7 @@
       "startTime": 60.96,
       "endTime": 65.56,
       "german": "– Natürlich. Aber mein Lieblingsfest war immer Weihnachten.",
-      "chinese": "- 当然。但我最喜欢的节日始终是圣诞节。"
+      "chinese": "– 当然有啊。不过我最喜欢的节日一直是圣诞节。"
     },
     {
       "id": "c15",
@@ -123,7 +221,15 @@
       "startTime": 65.72,
       "endTime": 68.88,
       "german": "– Brachte bei euch der Weihnachtsmann oder das Christkind die Geschenke?",
-      "chinese": "– 圣诞老人或圣婴给你带来礼物了吗？"
+      "chinese": "– 你们家是圣诞老人还是圣婴送礼物呀？",
+      "liaisons": [
+        {
+          "phrase": "bei euch",
+          "spoken": "bei-euch [baɪ̯‿ɔɪ̯ç]",
+          "type": "linking",
+          "note": "bei 与 euch 间弱化喉塞音顺滑连读，避免生硬断开。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +237,7 @@
       "startTime": 68.92,
       "endTime": 70.24,
       "german": "– Das Christkind.",
-      "chinese": "– 圣婴。"
+      "chinese": "– 是圣婴。"
     },
     {
       "id": "c17",
@@ -139,7 +245,15 @@
       "startTime": 70.28,
       "endTime": 71.76,
       "german": "– Ja, bei uns auch.",
-      "chinese": "– 是的，我们也一样。"
+      "chinese": "– 对，我们家也是。",
+      "liaisons": [
+        {
+          "phrase": "bei uns",
+          "spoken": "bei-uns [baɪ̯‿ʊns]",
+          "type": "linking",
+          "note": "bei 与 uns 间弱化喉塞音，双元音顺滑过渡到 uns。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +261,15 @@
       "startTime": 71.84,
       "endTime": 74.72,
       "german": "– Aber die Geschenke waren nicht das Wichtigste.",
-      "chinese": "——但礼物并不是最重要的。"
+      "chinese": "– 不过礼物并不是最重要的。",
+      "liaisons": [
+        {
+          "phrase": "nicht das",
+          "spoken": "nich das [nɪç das]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在辅音 d 前常弱读脱落，读成 nich das。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +277,21 @@
       "startTime": 74.92,
       "endTime": 78.44,
       "german": "Ich habe mit meinem Mann Günther immer den Weihnachtsbaum geschmückt.",
-      "chinese": "我总是和我的丈夫冈瑟一起装饰圣诞树。"
+      "chinese": "我以前总是和我先生君特一起装饰圣诞树。",
+      "liaisons": [
+        {
+          "phrase": "habe",
+          "spoken": "hab [haːp]",
+          "type": "elision",
+          "note": "口语中 habe 词尾 -e 常脱落轻读为 hab。"
+        },
+        {
+          "phrase": "mit meinem",
+          "spoken": "mit mein’m [mɪt ˈmaɪ̯nm̩]",
+          "type": "assimilation",
+          "note": "meinem 末尾 -em 常弱化同化为成音节鼻音 [m̩]，整体轻快带过。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +299,15 @@
       "startTime": 78.48,
       "endTime": 81.24,
       "german": "Wir haben jedes Jahr im Advent Stollen gegessen",
-      "chinese": "每年降临节期间我们都会吃果子馅饼"
+      "chinese": "每年降临节我们都会吃圣诞果脯蛋糕",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ / ham [ˈhaːbm̩ / ham]",
+          "type": "assimilation",
+          "note": "haben 词尾 -en 同化为双唇鼻音 [m̩]，口语常缩成 ham。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +315,15 @@
       "startTime": 81.28,
       "endTime": 84.0,
       "german": "und die Kerzen am Adventskranz angezündet.",
-      "chinese": "并点燃了降临节花环上的蜡烛。"
+      "chinese": "还会点亮降临节花环上的蜡烛。",
+      "liaisons": [
+        {
+          "phrase": "und die",
+          "spoken": "un die [ʊn diː]",
+          "type": "elision",
+          "note": "und 词尾 -d 在辅音 d 前常弱化脱落为 un，顺滑衔接 die。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +331,7 @@
       "startTime": 84.04,
       "endTime": 85.4,
       "german": "– Das klingt schön.",
-      "chinese": "– 听起来不错。"
+      "chinese": "– 听起来真美好。"
     },
     {
       "id": "c23",
@@ -187,7 +339,7 @@
       "startTime": 85.48,
       "endTime": 88.4,
       "german": "– Das war schön. Aber allein?",
-      "chinese": "– 太好了。但独自一人？"
+      "chinese": "– 以前是很美好。可是一个人呢？"
     },
     {
       "id": "c24",
@@ -195,7 +347,15 @@
       "startTime": 89.36,
       "endTime": 92.6,
       "german": "Weihnachten ist kein schönes Fest, wenn man allein ist.",
-      "chinese": "当你独自一人时，圣诞节并不是一个愉快的庆祝活动。"
+      "chinese": "一个人的话，圣诞节就不是什么愉快的节日了。",
+      "liaisons": [
+        {
+          "phrase": "man allein",
+          "spoken": "ma-nallein [man‿aˈlaɪ̯n]",
+          "type": "linking",
+          "note": "man 尾音 n 与 allein 首元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +363,15 @@
       "startTime": 96.52,
       "endTime": 99.4,
       "german": "– Dann lass es uns doch gemeinsam feiern.",
-      "chinese": "——那就一起庆祝吧。"
+      "chinese": "– 那我们今年一起过吧。",
+      "liaisons": [
+        {
+          "phrase": "lass es uns",
+          "spoken": "las-ses uns [ˈlas‿əs ʊns]",
+          "type": "linking",
+          "note": "lass 与弱读代词 es 连读成 las-ses，并紧凑衔接 uns。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +379,15 @@
       "startTime": 100.48,
       "endTime": 104.24,
       "german": "Nicht hier … Lass uns wegfahren!",
-      "chinese": "不在这里……我们开车走吧！"
+      "chinese": "不待在这里……我们出去旅行吧！",
+      "liaisons": [
+        {
+          "phrase": "Lass uns",
+          "spoken": "las-suns [las‿ʊns]",
+          "type": "linking",
+          "note": "lass 尾音 s 与 uns 首元音连读成 las-suns，语气果断自然。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +395,7 @@
       "startTime": 105.48,
       "endTime": 107.2,
       "german": "Ein Weihnachtsabenteuer.",
-      "chinese": "圣诞冒险。"
+      "chinese": "来一场圣诞大冒险。"
     },
     {
       "id": "c28",
@@ -227,7 +403,15 @@
       "startTime": 108.36,
       "endTime": 110.28,
       "german": "– Meinst du das ernst?",
-      "chinese": "- 你是认真的吗？"
+      "chinese": "– 你是认真的吗？",
+      "liaisons": [
+        {
+          "phrase": "Meinst du",
+          "spoken": "meins-tu / meins-te [ˈmaɪ̯nstə]",
+          "type": "contraction",
+          "note": "meinst du 在日常口语中常融合为 meinste，d 音被同化弱读。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +419,7 @@
       "startTime": 112.96,
       "endTime": 114.24,
       "german": "– Vollkommen ernst!",
-      "chinese": "– 完全认真的！"
+      "chinese": "– 绝对认真的！"
     },
     {
       "id": "c30",
@@ -243,7 +427,15 @@
       "startTime": 114.44,
       "endTime": 115.8,
       "german": "– Das wär schön.",
-      "chinese": "——那就太好了。"
+      "chinese": "– 那可太好了。",
+      "liaisons": [
+        {
+          "phrase": "wär",
+          "spoken": "wär [vɛːɐ̯]",
+          "type": "elision",
+          "note": "wäre 词尾 -e 脱落后的口语缩略形式，语气轻柔自然。"
+        }
+      ]
     }
   ]
 }

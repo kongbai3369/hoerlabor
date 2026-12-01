@@ -11,7 +11,15 @@
       "startTime": 6.88,
       "endTime": 8.84,
       "german": "– Meine Eltern verstehen mich nicht.",
-      "chinese": "– 我的父母不理解我。"
+      "chinese": "– 我父母不理解我。",
+      "liaisons": [
+        {
+          "phrase": "mich nicht",
+          "spoken": "mich nich [mɪç nɪç]",
+          "type": "elision",
+          "note": "口语中 nicht 词尾 -t 常弱读脱落，听感接近 mich nich。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 8.88,
       "endTime": 12.12,
       "german": "Sie sagen, ich muss weiterstudieren. Aber ich will nicht mehr studieren.",
-      "chinese": "他们说我必须继续学习。但我不想再学习了。"
+      "chinese": "他们说我必须继续读大学，可我不想再念下去了。",
+      "liaisons": [
+        {
+          "phrase": "nicht mehr",
+          "spoken": "nich mehr [nɪç meːɐ̯]",
+          "type": "elision",
+          "note": "nicht 在辅音 m 前常省去词尾 -t，顺滑过渡到 mehr。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,21 @@
       "startTime": 12.48,
       "endTime": 14.84,
       "german": "Ich hasse es. Ich hasse Jura, ich hasse alles daran.",
-      "chinese": "我恨它。我讨厌法律，我讨厌与它有关的一切。"
+      "chinese": "我讨厌这样。我讨厌法律专业，讨厌跟它有关的一切。",
+      "liaisons": [
+        {
+          "phrase": "hasse es",
+          "spoken": "has-ses [ˈhasə‿ɛs]",
+          "type": "linking",
+          "note": "动词词尾弱读后与 es 连读，口语常合并为 has-ses。"
+        },
+        {
+          "phrase": "hasse alles",
+          "spoken": "has-salles [ˈhasə‿ˈaləs]",
+          "type": "linking",
+          "note": "词尾弱读 -e 与元音开头的 alles 连缀，减少中间喉塞音。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +65,21 @@
       "startTime": 14.88,
       "endTime": 17.64,
       "german": "Ich bin eben nicht so perfekt wie mein Bruder …",
-      "chinese": "我只是没有我哥哥那么完美..."
+      "chinese": "我就是没有我哥哥那么完美……",
+      "liaisons": [
+        {
+          "phrase": "bin eben",
+          "spoken": "bi-neben [bɪn‿ˈeːbn̩]",
+          "type": "linking",
+          "note": "系动词 bin 尾音 n 与 eben 连读，听感接近 bi-neben。"
+        },
+        {
+          "phrase": "nicht so",
+          "spoken": "nich so [nɪç zoː]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在 s 前极易弱读脱落，轻读作 nich so。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +87,21 @@
       "startTime": 17.68,
       "endTime": 20.0,
       "german": "Ich möchte mit den Händen arbeiten.",
-      "chinese": "我想用我的双手工作。"
+      "chinese": "我想用双手工作。",
+      "liaisons": [
+        {
+          "phrase": "mit den",
+          "spoken": "mit-n̩ [mɪtn̩]",
+          "type": "assimilation",
+          "note": "快语速中介词与定冠词常同化融合，听感接近 mit-n̩。"
+        },
+        {
+          "phrase": "Händen arbeiten",
+          "spoken": "Hän-dn̩-arbeiten [ˈhɛndn̩‿ˈaʁbaɪ̯tn̩]",
+          "type": "linking",
+          "note": "Händen 成音节 n 与 arbeiten 元音连读，衔接顺滑。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +109,15 @@
       "startTime": 20.36,
       "endTime": 22.08,
       "german": "– Das verstehe ich.",
-      "chinese": "- 我明白。"
+      "chinese": "– 我理解你的感受。",
+      "liaisons": [
+        {
+          "phrase": "verstehe ich",
+          "spoken": "versteh-ich [fɛɐ̯ˈʃteː‿ɪç]",
+          "type": "elision",
+          "note": "口语常弱化词尾 -e，直接将动词词干与 ich 连读。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +125,21 @@
       "startTime": 22.8,
       "endTime": 26.4,
       "german": "– Und was willst du jetzt machen? Wo willst du wohnen?",
-      "chinese": "– 那你现在想做什么？你想住在哪里？"
+      "chinese": "– 那你现在打算做什么？想住在哪里？",
+      "liaisons": [
+        {
+          "phrase": "willst du",
+          "spoken": "wills-te [ˈvɪlstuː]",
+          "type": "contraction",
+          "note": "情态动词词尾 -st 与 du 融合缩略，口语常读作 wills-te。"
+        },
+        {
+          "phrase": "jetzt machen",
+          "spoken": "jetz machen [jɛts ˈmaxn̩]",
+          "type": "elision",
+          "note": "jetzt 词尾 -t 在辅音前常弱读脱落，轻读为 jetz。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +147,15 @@
       "startTime": 26.44,
       "endTime": 29.16,
       "german": "Wie möchtest du Geld verdienen und leben?",
-      "chinese": "你想怎样赚钱、怎样生活？"
+      "chinese": "你打算怎么赚钱生活？",
+      "liaisons": [
+        {
+          "phrase": "möchtest du",
+          "spoken": "möchtes-te [ˈmœçtəstuː]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与 du 口语缩略融合，听感近 möchtes-te。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +163,21 @@
       "startTime": 30.28,
       "endTime": 32.32,
       "german": "– Ich will auf keinen Fall zurück nach Spanien.",
-      "chinese": "– 我绝对不想回西班牙。"
+      "chinese": "– 反正我绝对不想回西班牙。",
+      "liaisons": [
+        {
+          "phrase": "will auf",
+          "spoken": "wil-lauf [vɪl‿aʊ̯f]",
+          "type": "linking",
+          "note": "词尾边音 l 与 auf 跨词连读，听感接近 wil-lauf。"
+        },
+        {
+          "phrase": "auf keinen Fall",
+          "spoken": "auf kein-n̩ Fall [aʊ̯f ˈkaɪ̯nn̩ fal]",
+          "type": "assimilation",
+          "note": "keinen 尾音节同化压缩为成音节 n，整体节奏更紧凑。"
+        }
+      ]
     }
   ]
 }

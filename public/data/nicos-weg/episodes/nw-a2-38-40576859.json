@@ -11,7 +11,7 @@
       "startTime": 7.76,
       "endTime": 8.76,
       "german": "– Zum Wohl!",
-      "chinese": "- 为了利益！"
+      "chinese": "– 干杯！"
     },
     {
       "id": "c2",
@@ -19,7 +19,7 @@
       "startTime": 8.8,
       "endTime": 9.84,
       "german": "– Danke.",
-      "chinese": "- 谢谢。"
+      "chinese": "– 谢谢。"
     },
     {
       "id": "c3",
@@ -27,7 +27,15 @@
       "startTime": 10.68,
       "endTime": 12.64,
       "german": "– Inge! Da bist du ja wieder.",
-      "chinese": "——英格！你又来了。"
+      "chinese": "– 英格！你可算回来了。",
+      "liaisons": [
+        {
+          "phrase": "bist du",
+          "spoken": "bis-tu / bis-te [ˈbɪstə]",
+          "type": "contraction",
+          "note": "bist du 口语缩合连读，d 弱化，常读作轻快的 bis-te。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +43,7 @@
       "startTime": 12.72,
       "endTime": 13.96,
       "german": "– Hallo!",
-      "chinese": "- 你好！"
+      "chinese": "– 你好！"
     },
     {
       "id": "c5",
@@ -43,7 +51,15 @@
       "startTime": 15.16,
       "endTime": 17.72,
       "german": "Ach mein Tisch ist ja frei.",
-      "chinese": "哦，我的桌子是免费的。"
+      "chinese": "啊，我的那张桌子正好空着呢。",
+      "liaisons": [
+        {
+          "phrase": "ist",
+          "spoken": "is [ɪs]",
+          "type": "elision",
+          "note": "快语速下 ist 词尾 -t 常弱读脱落，听感接近 is ja。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +67,7 @@
       "startTime": 18.28,
       "endTime": 19.6,
       "german": "– Das Mäntelchen.",
-      "chinese": "– 小外套。"
+      "chinese": "– 来，我帮你把外套挂起来。"
     },
     {
       "id": "c7",
@@ -59,7 +75,7 @@
       "startTime": 19.64,
       "endTime": 20.56,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 好的。"
     },
     {
       "id": "c8",
@@ -67,7 +83,7 @@
       "startTime": 20.92,
       "endTime": 22.52,
       "german": "– Danke.",
-      "chinese": "- 谢谢。"
+      "chinese": "– 谢谢。"
     },
     {
       "id": "c9",
@@ -75,7 +91,15 @@
       "startTime": 25.52,
       "endTime": 27.4,
       "german": "Was hättest du denn gern?",
-      "chinese": "那你想要什么？"
+      "chinese": "你想吃点什么呢？",
+      "liaisons": [
+        {
+          "phrase": "hättest du",
+          "spoken": "hät-tes-te [ˈhɛtəstə]",
+          "type": "contraction",
+          "note": "动词尾 -st 与 du 融合弱化，读作 hät-tes-te，注意轻读尾音。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +107,15 @@
       "startTime": 27.8,
       "endTime": 29.96,
       "german": "– Ich möchte heute kein Fleisch essen.",
-      "chinese": "– 我今天不想吃肉。"
+      "chinese": "– 我今天不想吃肉。",
+      "liaisons": [
+        {
+          "phrase": "essen",
+          "spoken": "es-sn̩ [ˈɛsn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 [n̩]，略去非重读元音 e。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +123,7 @@
       "startTime": 30.04,
       "endTime": 31.04,
       "german": "Ich würde …",
-      "chinese": "我会..."
+      "chinese": "我想点……"
     },
     {
       "id": "c12",
@@ -99,7 +131,15 @@
       "startTime": 31.08,
       "endTime": 32.24,
       "german": "– Ich bring dir mal die Karte.",
-      "chinese": "– 我会给你拿地图。"
+      "chinese": "– 我去给你拿菜单来。",
+      "liaisons": [
+        {
+          "phrase": "Ich bring",
+          "spoken": "ich bring [ɪç bʁɪŋ]",
+          "type": "elision",
+          "note": "口语中 bringe 省略词尾 -e，直接接后面的 dir。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +147,7 @@
       "startTime": 32.28,
       "endTime": 34.6,
       "german": "Max! Karte!",
-      "chinese": "最大限度！地图！"
+      "chinese": "马克斯！拿一下菜单！"
     },
     {
       "id": "c14",
@@ -115,7 +155,15 @@
       "startTime": 38.24,
       "endTime": 40.92,
       "german": "– Sag mal, wie war eigentlich dein Ausflug?",
-      "chinese": "– 告诉我，你的旅行怎么样？"
+      "chinese": "– 对了，你那趟出游到底怎么样呀？",
+      "liaisons": [
+        {
+          "phrase": "Sag mal",
+          "spoken": "zak-mal / za-ma [ˈzaːk‿maːl]",
+          "type": "assimilation",
+          "note": "日常高频招呼语，g 与 m 顺滑连缀，快语速时 g 常弱化。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +171,7 @@
       "startTime": 40.96,
       "endTime": 42.4,
       "german": "– Na ja!",
-      "chinese": "- 那好吧！"
+      "chinese": "– 也就那样吧！"
     },
     {
       "id": "c16",
@@ -131,7 +179,7 @@
       "startTime": 42.6,
       "endTime": 44.96,
       "german": "– Was? Wieso nur na ja?",
-      "chinese": "- 什么？为什么只是哦好吧？"
+      "chinese": "– 什么？怎么只是“也就那样”呀？"
     },
     {
       "id": "c17",
@@ -139,7 +187,7 @@
       "startTime": 45.0,
       "endTime": 48.04,
       "german": "– Es war unorganisiert, das Wetter war schlecht",
-      "chinese": "– 秩序混乱，天气不好"
+      "chinese": "– 组织得一团糟，天气也不好，"
     },
     {
       "id": "c18",
@@ -147,7 +195,21 @@
       "startTime": 48.08,
       "endTime": 50.68,
       "german": "und der Rest der Gruppe stand mit einem Bein im Grab.",
-      "chinese": "其余的人都已经一只脚踩进了坟墓。"
+      "chinese": "而且团里其他人简直都一只脚踏进坟墓里了。",
+      "liaisons": [
+        {
+          "phrase": "und der",
+          "spoken": "un der [ʊn dɛɐ̯]",
+          "type": "elision",
+          "note": "und 词尾 d 在 der 前常弱化脱落，只发成轻短的 un der。"
+        },
+        {
+          "phrase": "mit einem",
+          "spoken": "mi-tei-nem [mɪt‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "mit 尾音 [t] 与 einem 首元音跨词连读，减弱喉塞音。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +217,7 @@
       "startTime": 50.72,
       "endTime": 52.04,
       "german": "– Ach, Inge …",
-      "chinese": "– 哦，英格……"
+      "chinese": "– 哎呀，英格……"
     },
     {
       "id": "c20",
@@ -163,7 +225,15 @@
       "startTime": 52.08,
       "endTime": 53.56,
       "german": "– Na, ich mein ja nur …",
-      "chinese": "– 好吧，我只是说……"
+      "chinese": "– 哎，我就是随口一说嘛……",
+      "liaisons": [
+        {
+          "phrase": "ich mein",
+          "spoken": "ich mein [ɪç maɪ̯n]",
+          "type": "elision",
+          "note": "口语中 meine 省略词尾 -e，使整个插入语更短促自然。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +241,21 @@
       "startTime": 53.64,
       "endTime": 56.04,
       "german": "Es hat mir aber trotzdem gut gefallen.",
-      "chinese": "但我还是喜欢它。"
+      "chinese": "不过我还是玩得挺开心的。",
+      "liaisons": [
+        {
+          "phrase": "mir aber",
+          "spoken": "mi-ra-ber [miːɐ̯‿ˈaːbɐ]",
+          "type": "linking",
+          "note": "mir 尾音与 aber 首元音间弱化喉塞音，顺滑过渡不断开。"
+        },
+        {
+          "phrase": "gefallen",
+          "spoken": "ge-fal-ln̩ [ɡəˈfaln̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 [n̩]，听感轻柔收尾。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +263,15 @@
       "startTime": 58.48,
       "endTime": 59.72,
       "german": "– Hast du jemanden kennengelernt?",
-      "chinese": "– 你见过什么人吗？"
+      "chinese": "– 那你认识什么新朋友了吗？",
+      "liaisons": [
+        {
+          "phrase": "Hast du",
+          "spoken": "has-tu / has-te [hastə]",
+          "type": "contraction",
+          "note": "hast du 口语缩合连读，d 弱化，常连读为 has-te。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +279,15 @@
       "startTime": 60.4,
       "endTime": 62.44,
       "german": "Also, Leute lernt man am besten auf Reisen kennen.",
-      "chinese": "嗯，认识人最好的方式就是旅行。"
+      "chinese": "话说回来，出门旅游是最容易认识新朋友的。",
+      "liaisons": [
+        {
+          "phrase": "man am",
+          "spoken": "ma-nam [man‿am]",
+          "type": "linking",
+          "note": "man 尾鼻音 [n] 与 am 首元音跨词连读，合成 ma-nam。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +295,21 @@
       "startTime": 62.48,
       "endTime": 64.48,
       "german": "– Wir beide haben uns auch auf einer Reise kennengelernt.",
-      "chinese": "– 我们都是在一次旅行中认识的。"
+      "chinese": "– 咱俩不也是在一次旅行中认识的嘛。",
+      "liaisons": [
+        {
+          "phrase": "haben uns",
+          "spoken": "ha-bm̩‿uns [ˈhaːbm̩‿ʊns]",
+          "type": "linking",
+          "note": "haben 词尾同化为鼻音后，直接与 uns 首元音顺滑连读。"
+        },
+        {
+          "phrase": "auf einer",
+          "spoken": "au-fei-ner [aʊ̯f‿ˈaɪ̯nɐ]",
+          "type": "linking",
+          "note": "auf 尾辅音 [f] 与 einer 首元音连读，减弱喉塞音。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +317,7 @@
       "startTime": 64.52,
       "endTime": 65.56,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 是啊。"
     },
     {
       "id": "c26",
@@ -211,7 +325,15 @@
       "startTime": 65.76,
       "endTime": 69.4,
       "german": "Aber die anderen in der Gruppe waren wirklich nicht sehr interessant.",
-      "chinese": "但小组中的其他人确实不太有趣。"
+      "chinese": "不过团里其他人确实都不太有意思。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "口语中 nicht 词尾 -t 常弱读吞音，听感接近 nich。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +341,15 @@
       "startTime": 69.76,
       "endTime": 71.56,
       "german": "– Warum nicht sehr interessant?",
-      "chinese": "– 为什么不是很有趣？"
+      "chinese": "– 为什么不太有意思？",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "口语中 nicht 尾音 -t 常弱化省略，轻读过渡。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +357,7 @@
       "startTime": 72.12,
       "endTime": 76.24,
       "german": "– Weil der Club der Rentner sich nur über Krankheiten unterhält.",
-      "chinese": "– 因为养老金领取者俱乐部只谈论疾病。"
+      "chinese": "– 因为那帮退休老人聚在一起光聊各种疾病。"
     },
     {
       "id": "c29",
@@ -235,7 +365,15 @@
       "startTime": 76.32,
       "endTime": 78.16,
       "german": "– Okay, das ist wirklich nervig.",
-      "chinese": "– 好吧，这真的很烦人。"
+      "chinese": "– 好吧，那确实挺烦人的。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sis [das‿ɪs]",
+          "type": "linking",
+          "note": "das 尾音 [s] 与 ist 首元音连读，且 ist 尾音 -t 常弱读脱落。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +381,7 @@
       "startTime": 82.56,
       "endTime": 84.04,
       "german": "– Schickes Smartphone.",
-      "chinese": "– 时尚的智能手机。"
+      "chinese": "– 这部智能手机挺别致啊。"
     },
     {
       "id": "c31",
@@ -251,7 +389,21 @@
       "startTime": 84.2,
       "endTime": 85.56,
       "german": "Wusste gar nicht, dass du so eins hast.",
-      "chinese": "我什至不知道你有其中之一。"
+      "chinese": "我之前都不知道你还有这么一部呢。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "口语中 nicht 词尾 -t 常弱读脱落，听感近 nich。"
+        },
+        {
+          "phrase": "so eins",
+          "spoken": "so‿eins [zoː‿aɪ̯ns]",
+          "type": "linking",
+          "note": "元音 so 与 eins 相连时弱化喉塞音，顺滑连读过渡。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +411,15 @@
       "startTime": 86.24,
       "endTime": 87.8,
       "german": "– Das gehört mir nicht.",
-      "chinese": "– 那不属于我。"
+      "chinese": "– 这不是我的。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句尾 nicht 在自然口语中也常吞掉尾音 -t，读作 nich。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +427,15 @@
       "startTime": 87.92,
       "endTime": 90.24,
       "german": "Das ist von Jacques.",
-      "chinese": "这是雅克发来的。"
+      "chinese": "这是雅克的。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist / da-sis [das‿ɪs]",
+          "type": "linking",
+          "note": "das 尾音 [s] 与 ist 连读，快语速下常听成 da-sis。"
+        }
+      ]
     },
     {
       "id": "c34",
@@ -275,7 +443,7 @@
       "startTime": 91.88,
       "endTime": 92.96,
       "german": "– Inge?",
-      "chinese": "——英格？"
+      "chinese": "– 英格？"
     },
     {
       "id": "c35",
@@ -283,7 +451,15 @@
       "startTime": 94.64,
       "endTime": 96.4,
       "german": "Wer ist Jacques?",
-      "chinese": "雅克是谁？"
+      "chinese": "雅克是谁？",
+      "liaisons": [
+        {
+          "phrase": "ist",
+          "spoken": "is [ɪs]",
+          "type": "elision",
+          "note": "句中 ist 词尾 -t 在快语速下常弱读脱落，只留擦音 [s]。"
+        }
+      ]
     }
   ]
 }

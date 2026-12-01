@@ -11,7 +11,15 @@
       "startTime": 8.84,
       "endTime": 10.52,
       "german": "– Dein Bruder arbeitet also in Deutschland?",
-      "chinese": "– 那么你的兄弟在德国工作？"
+      "chinese": "– 这么说，你哥哥也在德国工作？",
+      "liaisons": [
+        {
+          "phrase": "also in",
+          "spoken": "al-so-in [alzo‿ɪn]",
+          "type": "linking",
+          "note": "also 尾元音顺滑过渡到 in 的短元音，语流不断开。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,21 @@
       "startTime": 10.56,
       "endTime": 13.64,
       "german": "– Ja. Seit ein paar Jahren. Er hat eine eigene Firma.",
-      "chinese": "- 是的。几年了。他有自己的公司。"
+      "chinese": "– 是的，好几年了。他有自己的公司。",
+      "liaisons": [
+        {
+          "phrase": "Seit ein",
+          "spoken": "sei-tein [zaɪ̯t‿aɪ̯n]",
+          "type": "linking",
+          "note": "seit 尾音 t 与 ein 直接连读，喉塞音弱化，语气更流畅。"
+        },
+        {
+          "phrase": "hat eine",
+          "spoken": "ha-teine [hat‿aɪ̯nə]",
+          "type": "linking",
+          "note": "hat 尾音 t 顺滑连入 eine，听感如 hateine。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +49,15 @@
       "startTime": 14.24,
       "endTime": 17.6,
       "german": "– Und warum will er, dass du dann zurück nach Spanien gehst?",
-      "chinese": "– 那他为什么要你回西班牙呢？"
+      "chinese": "– 那他为什么要你回西班牙呢？",
+      "liaisons": [
+        {
+          "phrase": "will er",
+          "spoken": "wil-ler [vɪl‿eːɐ̯]",
+          "type": "linking",
+          "note": "will 尾音 l 与 er 连读，快语速中人称代词略微弱读。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +65,15 @@
       "startTime": 17.76,
       "endTime": 19.76,
       "german": "– Er macht immer, was meine Eltern sagen.",
-      "chinese": "– 他总是听我父母的话。"
+      "chinese": "– 他总是听我父母的话。",
+      "liaisons": [
+        {
+          "phrase": "macht immer",
+          "spoken": "mach-tim-mer [maxt‿ɪmɐ]",
+          "type": "linking",
+          "note": "macht 尾音 t 与 immer 首元音连读，消除词间停顿。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +81,21 @@
       "startTime": 20.04,
       "endTime": 23.04,
       "german": "Pepe interessiert sich überhaupt nicht für mich. Ich bin für ihn egal …",
-      "chinese": "佩佩对我一点也不感兴趣。我对他来说不重要..."
+      "chinese": "佩佩根本就不关心我。我在他眼里根本无所谓……",
+      "liaisons": [
+        {
+          "phrase": "nicht für",
+          "spoken": "nich für [nɪç fyːɐ̯]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在唇齿擦音 f 前极易脱落，口语读成 nich。"
+        },
+        {
+          "phrase": "für ihn",
+          "spoken": "fü-rihn [fyːɐ̯‿iːn]",
+          "type": "linking",
+          "note": "für 尾化央元音与 ihn 平滑过渡，中间不加硬性停顿。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +103,15 @@
       "startTime": 23.16,
       "endTime": 24.28,
       "german": "– Du bist ihm egal.",
-      "chinese": "– 他不关心你。"
+      "chinese": "– 他不在乎你。",
+      "liaisons": [
+        {
+          "phrase": "bist ihm",
+          "spoken": "bis-tihm [bɪst‿iːm]",
+          "type": "linking",
+          "note": "bist 尾音 t 与弱读的 ihm 连读，整体节奏紧凑。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +119,15 @@
       "startTime": 24.32,
       "endTime": 26.16,
       "german": "– Ich bin ihm egal.",
-      "chinese": "– 他不关心我。"
+      "chinese": "– 他不在乎我。",
+      "liaisons": [
+        {
+          "phrase": "bin ihm",
+          "spoken": "bi-nihm [bɪn‿iːm]",
+          "type": "linking",
+          "note": "bin 尾鼻音 n 直接连读 ihm，弱化喉塞音使句末更自然。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +135,15 @@
       "startTime": 27.52,
       "endTime": 29.04,
       "german": "– Du ärgerst dich über deinen Bruder, oder?",
-      "chinese": "– 你对你哥哥很生气，不是吗？"
+      "chinese": "– 你很生你哥哥的气，对吧？",
+      "liaisons": [
+        {
+          "phrase": "dich über",
+          "spoken": "di-chüber [dɪç‿yːbɐ]",
+          "type": "linking",
+          "note": "dich 尾擦音直接与介词 über 连读，带出流利语感。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +151,15 @@
       "startTime": 29.08,
       "endTime": 32.6,
       "german": "– Ärgern? Ja. Ich ärgere mich oft über meinen Bruder.",
-      "chinese": "- 惹恼？是的。我经常生我弟弟的气。"
+      "chinese": "– 生气？对。我经常生我哥哥的气。",
+      "liaisons": [
+        {
+          "phrase": "oft über",
+          "spoken": "of-tüber [ɔft‿yːbɐ]",
+          "type": "linking",
+          "note": "oft 尾音 t 顺滑连入 über，减弱元音前的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +167,27 @@
       "startTime": 36.16,
       "endTime": 38.44,
       "german": "Komm, jetzt reg dich nicht so über ihn auf.",
-      "chinese": "得了吧，现在别对他这么生气了。"
+      "chinese": "好啦，别为他这么生气了。",
+      "liaisons": [
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "口语中 jetzt 末尾 -t 常脱落，避免在句中产生过多爆破音。"
+        },
+        {
+          "phrase": "nicht so",
+          "spoken": "nich so [nɪç zoː]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在擦音 s 前弱化省略，读感接近 nich so。"
+        },
+        {
+          "phrase": "über ihn",
+          "spoken": "ü-ber-ihn [yːbɐ‿iːn]",
+          "type": "linking",
+          "note": "über 尾音与 ihn 顺滑连读，代词轻读一带而过。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +195,15 @@
       "startTime": 38.68,
       "endTime": 40.04,
       "german": "Hier hat er Hausverbot.",
-      "chinese": "他被禁止进入这里的房子。"
+      "chinese": "这儿禁止他入内。",
+      "liaisons": [
+        {
+          "phrase": "hat er",
+          "spoken": "ha-ter [hat‿eːɐ̯]",
+          "type": "linking",
+          "note": "hat 尾音 t 与弱读代词 er 连读成 hater，口语十分地道。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +211,7 @@
       "startTime": 40.28,
       "endTime": 41.48,
       "german": "– Danke. – Ja.",
-      "chinese": "- 谢谢。 - 是的。"
+      "chinese": "– 谢谢。 – 嗯。"
     },
     {
       "id": "c13",
@@ -107,7 +219,15 @@
       "startTime": 43.2,
       "endTime": 44.76,
       "german": "Was war in der Post?",
-      "chinese": "邮件里写的是什么？"
+      "chinese": "今天有什么信？",
+      "liaisons": [
+        {
+          "phrase": "war in",
+          "spoken": "wa-rin [vaːɐ̯‿ɪn]",
+          "type": "linking",
+          "note": "war 尾化元音直接滑向 in，两词之间不加硬停顿。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +235,7 @@
       "startTime": 46.08,
       "endTime": 48.56,
       "german": "– Ein Brief von der Abendschule.",
-      "chinese": "–一封来自夜校的信。"
+      "chinese": "– 一封夜校寄来的信。"
     },
     {
       "id": "c15",
@@ -123,7 +243,7 @@
       "startTime": 48.6,
       "endTime": 50.0,
       "german": "– Oh, eine Antwort?",
-      "chinese": "– 哦，答案？"
+      "chinese": "– 哦，有回信了？"
     },
     {
       "id": "c16",
@@ -131,7 +251,15 @@
       "startTime": 51.24,
       "endTime": 53.6,
       "german": "– Na los. Mach ihn auf!",
-      "chinese": "- 快点。打开它！"
+      "chinese": "– 快拆开看看！",
+      "liaisons": [
+        {
+          "phrase": "Mach ihn auf",
+          "spoken": "ma-chi-nauf [max‿iːn‿aʊ̯f]",
+          "type": "linking",
+          "note": "整组动词与代词连续弱化喉塞音，快读接近 ma-chi-nauf。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +267,15 @@
       "startTime": 53.64,
       "endTime": 55.12,
       "german": "– Ich trau mich nicht.",
-      "chinese": "- 我不敢。"
+      "chinese": "– 我不敢看。",
+      "liaisons": [
+        {
+          "phrase": "trau",
+          "spoken": "trau [tʁaʊ̯]",
+          "type": "elision",
+          "note": "动词 traue 在口语中省略词尾 -e，短促有力，常作 trau。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +283,21 @@
       "startTime": 55.16,
       "endTime": 56.56,
       "german": "– Es ist bestimmt ’ne Zusage.",
-      "chinese": "——这绝对是一个承诺。"
+      "chinese": "– 肯定是一封录取通知！",
+      "liaisons": [
+        {
+          "phrase": "Es ist",
+          "spoken": "e-sist [ɛs‿ɪst]",
+          "type": "linking",
+          "note": "es 与 ist 连读成 esist，喉塞音消失，起步干脆。"
+        },
+        {
+          "phrase": "’ne",
+          "spoken": "ne [nə]",
+          "type": "contraction",
+          "note": "不定冠词 eine 在口语中缩略为 ’ne，只保留轻读音节。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +305,15 @@
       "startTime": 56.6,
       "endTime": 60.48,
       "german": "– Das ... Nina? Das ist ein Brief. Hm?",
-      "chinese": "– 那个……尼娜？这是一封信。嗯？"
+      "chinese": "– 那……尼娜？这是一封信，对吧？",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "口语高频连读，das 尾音 s 直接滑入 ist 首元音。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +321,15 @@
       "startTime": 60.56,
       "endTime": 64.0,
       "german": "– Genau. Das ist ein Umschlag.",
-      "chinese": "- 确切地。这是一个信封。"
+      "chinese": "– 没错。这是一个信封。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 尾音 s 与 ist 连读，快语速下几乎听作一个词 dasist。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +337,15 @@
       "startTime": 64.04,
       "endTime": 65.92,
       "german": "Und das ist die Briefmarke.",
-      "chinese": "这就是邮票。"
+      "chinese": "这个是邮票。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 与 ist 连读成 dasist，带出流畅的讲解节奏。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +353,15 @@
       "startTime": 66.0,
       "endTime": 68.76,
       "german": "Dann schreibst du die Adresse auf den Umschlag",
-      "chinese": "然后把地址写在信封上"
+      "chinese": "然后你把地址写在信封上，",
+      "liaisons": [
+        {
+          "phrase": "schreibst du",
+          "spoken": "schreibs-te [ʃʁaɪ̯pstə]",
+          "type": "contraction",
+          "note": "动词词尾 -st 与 du 融合弱化，听感近似 schreibste。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +369,15 @@
       "startTime": 68.8,
       "endTime": 71.2,
       "german": "und wirfst den Brief dann in den Briefkasten.",
-      "chinese": "然后把信投进邮箱。"
+      "chinese": "再把信投进邮箱里。",
+      "liaisons": [
+        {
+          "phrase": "in den",
+          "spoken": "inn̩ [ɪnː]",
+          "type": "assimilation",
+          "note": "介词 in 与冠词 den 连读时，常同化缩减为延长的鼻音 inn。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +385,7 @@
       "startTime": 71.28,
       "endTime": 73.0,
       "german": "– Okay. Verstanden.",
-      "chinese": "- 好的。明白了。"
+      "chinese": "– 好的，明白了。"
     },
     {
       "id": "c25",
@@ -203,7 +393,7 @@
       "startTime": 75.68,
       "endTime": 77.0,
       "german": "– Eine Zusage!",
-      "chinese": "– 一个承诺！"
+      "chinese": "– 是录取通知！"
     },
     {
       "id": "c26",
@@ -211,7 +401,15 @@
       "startTime": 79.32,
       "endTime": 82.48,
       "german": "– Toll! Ich hoffe, du hast dann auch noch Zeit für mein Fotoprojekt?",
-      "chinese": "- 伟大的！我希望您还有时间参与我的摄影项目吗？"
+      "chinese": "– 太棒了！我希望你到时候还能抽出时间参加我的摄影项目吧？",
+      "liaisons": [
+        {
+          "phrase": "dann auch",
+          "spoken": "dan-nauch [dan‿aʊ̯x]",
+          "type": "linking",
+          "note": "dann 尾鼻音 n 直接连读 auch，中间不停顿。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +417,27 @@
       "startTime": 82.8,
       "endTime": 85.4,
       "german": "– Na klar. Ich freu mich auf dein Projekt. Ich mach mit!",
-      "chinese": "- 当然，当然。我期待着你的项目。我也来参加！"
+      "chinese": "– 那当然！我很期待你的项目，我参加！",
+      "liaisons": [
+        {
+          "phrase": "freu",
+          "spoken": "freu [fʁɔɪ̯]",
+          "type": "elision",
+          "note": "口语中省略 freue 词尾 -e，直接说 freu，节奏轻快。"
+        },
+        {
+          "phrase": "mich auf",
+          "spoken": "mi-chauf [mɪç‿aʊ̯f]",
+          "type": "linking",
+          "note": "mich 尾擦音直接与介词 auf 连读，语流连贯。"
+        },
+        {
+          "phrase": "mach mit",
+          "spoken": "mach mit [max mɪt]",
+          "type": "elision",
+          "note": "mache 省去词尾 -e，直接接重读可分前缀 mit。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +445,15 @@
       "startTime": 86.04,
       "endTime": 87.76,
       "german": "– Das ist mein Mädchen!",
-      "chinese": "– 那是我的女孩！"
+      "chinese": "– 真不愧是我的好姑娘！",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 与 ist 连读成 dasist，口语中极其常见。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +461,7 @@
       "startTime": 88.44,
       "endTime": 90.56,
       "german": "– Pizza? Zur Feier des Tages?",
-      "chinese": "- 比萨？为了庆祝这一天？"
+      "chinese": "– 吃披萨吗？庆祝一下今天的好日子？"
     },
     {
       "id": "c30",
@@ -243,7 +469,15 @@
       "startTime": 90.6,
       "endTime": 93.16,
       "german": "– Ich möchte bitte eine Salami-Pizza.",
-      "chinese": "– 我想要一份萨拉米披萨。"
+      "chinese": "– 我想要一份萨拉米香肠披萨。",
+      "liaisons": [
+        {
+          "phrase": "bitte eine",
+          "spoken": "bit-te-eine [bɪtə‿aɪ̯nə]",
+          "type": "linking",
+          "note": "bitte 尾央元音顺滑过渡到 eine，减少词间喉塞音。"
+        }
+      ]
     }
   ]
 }

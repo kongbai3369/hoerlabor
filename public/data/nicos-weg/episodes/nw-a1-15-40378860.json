@@ -11,7 +11,15 @@
       "startTime": 25.04,
       "endTime": 28.32,
       "german": "– Hey, Nawin. Möchtest du etwas essen?",
-      "chinese": "– 嘿，纳温。你想吃点东西吗？"
+      "chinese": "– 嘿，纳温。你想吃点什么吗？",
+      "liaisons": [
+        {
+          "phrase": "Möchtest du",
+          "spoken": "möchtes-tu / möchtes-te [ˈmœçtəstə]",
+          "type": "contraction",
+          "note": "词尾 t 与代词 du 缩略融合，du 弱化为轻读音节。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 28.6,
       "endTime": 29.76,
       "german": "– Was gibt es denn?",
-      "chinese": "– 那儿有什么？"
+      "chinese": "– 都有什么吃的呀？",
+      "liaisons": [
+        {
+          "phrase": "gibt es",
+          "spoken": "gib-tes [ɡiːpt‿əs]",
+          "type": "linking",
+          "note": "gibt 词尾 t 与 es 顺滑连读，语流不断开。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -35,7 +51,7 @@
       "startTime": 32.8,
       "endTime": 34.0,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好呀。"
     },
     {
       "id": "c5",
@@ -43,7 +59,15 @@
       "startTime": 35.2,
       "endTime": 37.12,
       "german": "– Nico, was möchtest du essen?",
-      "chinese": "– 尼科，你想吃什么？"
+      "chinese": "– 尼科，你想吃什么？",
+      "liaisons": [
+        {
+          "phrase": "möchtest du",
+          "spoken": "möchtes-tu / möchtes-te [ˈmœçtəstə]",
+          "type": "contraction",
+          "note": "动词词尾 t 与主语 du 紧密结合，听感接近 möchtes-te。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -59,7 +83,21 @@
       "startTime": 39.88,
       "endTime": 42.92,
       "german": "– Hier, das ist die Speisekarte von unserem Lieblingsitaliener.",
-      "chinese": "– 这是我们最喜欢的意大利餐厅的菜单。"
+      "chinese": "– 给，这是我们最喜欢的那家意大利餐厅的菜单。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 词尾 s 与 ist 连读，省去 ist 前的喉塞音停顿。"
+        },
+        {
+          "phrase": "von unserem",
+          "spoken": "vo-nunserem [fɔn‿ˈʊnzəʁəm]",
+          "type": "linking",
+          "note": "介词 von 词尾 n 与 unserem 首元音连读，节奏流畅。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +105,7 @@
       "startTime": 42.96,
       "endTime": 44.12,
       "german": "– Danke.",
-      "chinese": "- 谢谢。"
+      "chinese": "– 谢谢。"
     },
     {
       "id": "c9",
@@ -75,7 +113,7 @@
       "startTime": 46.0,
       "endTime": 47.84,
       "german": "– So ... Nico,",
-      "chinese": "– 所以...尼科,"
+      "chinese": "– 对了……尼科，"
     },
     {
       "id": "c10",
@@ -83,7 +121,15 @@
       "startTime": 48.68,
       "endTime": 50.92,
       "german": "das ist Nawin. Nawin, Nico.",
-      "chinese": "这是纳温。纳温、尼科."
+      "chinese": "这位是纳温。纳温，这是尼科。",
+      "liaisons": [
+        {
+          "phrase": "das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 与 ist 跨词连读成紧凑音群，是介绍他人时的高频连音。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +137,7 @@
       "startTime": 50.96,
       "endTime": 52.4,
       "german": "– Hallo! Ich bin Nico.",
-      "chinese": "- 你好！我是尼科。"
+      "chinese": "– 你好！我是尼科。"
     },
     {
       "id": "c12",
@@ -99,7 +145,21 @@
       "startTime": 52.68,
       "endTime": 55.44,
       "german": "– Nico? Bist du der Nico aus dem Radio?",
-      "chinese": "– 尼科？你是广播里的Nico吗？"
+      "chinese": "– 尼科？你就是广播里说的那个尼科吗？",
+      "liaisons": [
+        {
+          "phrase": "Bist du",
+          "spoken": "bis-tu / bis-te [ˈbɪstə]",
+          "type": "contraction",
+          "note": "bist 与 du 在口语中融合缩略，du 的元音常被弱化。"
+        },
+        {
+          "phrase": "aus dem",
+          "spoken": "aus-m [aʊ̯sm̩]",
+          "type": "assimilation",
+          "note": "aus dem 语速快时常连缀弱化，听感接近 aus-m。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +167,15 @@
       "startTime": 55.48,
       "endTime": 57.8,
       "german": "– Ja, Nico war im Radio.",
-      "chinese": "– 是的，尼科在广播中。"
+      "chinese": "– 对，尼科上过广播。",
+      "liaisons": [
+        {
+          "phrase": "war im",
+          "spoken": "wa-rim [vaːɐ̯‿ɪm]",
+          "type": "linking",
+          "note": "war 词尾轻化后的 r 与介词 im 首元音连读，过渡自然。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +183,7 @@
       "startTime": 58.04,
       "endTime": 59.08,
       "german": "– Du suchst deine Tasche!",
-      "chinese": "– 您正在寻找您的包！"
+      "chinese": "– 你在找你的包吧！"
     },
     {
       "id": "c15",
@@ -123,7 +191,7 @@
       "startTime": 59.12,
       "endTime": 60.04,
       "german": "– Ja.",
-      "chinese": "- 是的。"
+      "chinese": "– 是的。"
     },
     {
       "id": "c16",
@@ -131,7 +199,15 @@
       "startTime": 60.72,
       "endTime": 63.32,
       "german": "– Leute, die Speisekarte. Was nehmt ihr?",
-      "chinese": "– 伙计们，菜单。你要吃什么？"
+      "chinese": "– 大家看看菜单，你们点什么？",
+      "liaisons": [
+        {
+          "phrase": "nehmt ihr",
+          "spoken": "nehm-tihr [neːmt‿iːɐ̯]",
+          "type": "linking",
+          "note": "词尾 t 直接连向代词 ihr 的长元音，中间无需停顿。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -147,7 +223,21 @@
       "startTime": 66.04,
       "endTime": 69.2,
       "german": "– Sehr gut. Ich nehme auch eine Pizza mit Salami.",
-      "chinese": "- 非常好。我还有一份披萨配萨拉米香肠。"
+      "chinese": "– 很好。我也点一份萨拉米香肠披萨。",
+      "liaisons": [
+        {
+          "phrase": "nehme auch",
+          "spoken": "nehm auch [neːm‿aʊ̯x]",
+          "type": "elision",
+          "note": "nehme 词尾 e 弱化脱落，鼻音 m 直接与 auch 连读。"
+        },
+        {
+          "phrase": "auch eine",
+          "spoken": "au-cheine [aʊ̯x‿aɪ̯nə]",
+          "type": "linking",
+          "note": "auch 词尾摩擦音直接连向 eine，听感顺滑。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +245,15 @@
       "startTime": 69.24,
       "endTime": 73.4,
       "german": "Und Nico, möchtest du eine Pizza mit Thunfisch,",
-      "chinese": "尼科，你想要一份金枪鱼披萨吗？"
+      "chinese": "尼科，你是想点金枪鱼披萨、",
+      "liaisons": [
+        {
+          "phrase": "möchtest du",
+          "spoken": "möchtes-tu / möchtes-te [ˈmœçtəstə]",
+          "type": "contraction",
+          "note": "词尾 t 与 du 缩略融合成连贯音节，跟读时注意尾音轻读。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +261,7 @@
       "startTime": 73.44,
       "endTime": 76.56,
       "german": "eine mit Salami oder eine mit Tomate Mozzarella?",
-      "chinese": "一份加萨拉米香肠还是一份加番茄马苏里拉奶酪？"
+      "chinese": "萨拉米香肠披萨，还是番茄马苏里拉奶酪披萨？"
     },
     {
       "id": "c21",
@@ -171,7 +269,7 @@
       "startTime": 76.88,
       "endTime": 79.6,
       "german": "– Ich nehme eine Pizza mit Salami bitte.",
-      "chinese": "– 请给我一份意大利腊肠披萨。"
+      "chinese": "– 请给我一份萨拉米香肠披萨。"
     },
     {
       "id": "c22",
@@ -179,7 +277,21 @@
       "startTime": 79.64,
       "endTime": 83.36,
       "german": "– Gut. Und ich nehm wie immer meine Pizza Hawaii ohne Schinken.",
-      "chinese": "- 好的。和往常一样，我的夏威夷披萨没有火腿。"
+      "chinese": "– 好的。那我就老样子，点不加火腿的夏威夷披萨。",
+      "liaisons": [
+        {
+          "phrase": "Und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 词尾清化辅音与 ich 首元音连读，听感如同单音群。"
+        },
+        {
+          "phrase": "ich nehm",
+          "spoken": "ich nehm [ɪç neːm]",
+          "type": "elision",
+          "note": "动词 nehm 在口语中省略第一人称词尾 e，直接收在 m 上。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -203,7 +315,27 @@
       "startTime": 85.84,
       "endTime": 89.0,
       "german": "– Das ist eine Pizza mit Ananas und Schinken.",
-      "chinese": "– 这是菠萝和火腿披萨。"
+      "chinese": "– 那是一种加了菠萝和火腿的披萨。",
+      "liaisons": [
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sist [das‿ɪst]",
+          "type": "linking",
+          "note": "das 与 ist 连读，不要在两个词之间刻意断开。"
+        },
+        {
+          "phrase": "ist eine",
+          "spoken": "is-teine [ɪst‿aɪ̯nə]",
+          "type": "linking",
+          "note": "ist 词尾 t 直接连向不定冠词 eine，听感接近 is-t’ne。"
+        },
+        {
+          "phrase": "mit Ananas",
+          "spoken": "mi-tAnanas [mɪt‿ˈananas]",
+          "type": "linking",
+          "note": "介词 mit 词尾 t 与元音开头的 Ananas 连读，切勿加喉塞音。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +343,15 @@
       "startTime": 89.04,
       "endTime": 91.4,
       "german": "Nina liebt Ananas, sie ist aber Vegetarierin",
-      "chinese": "尼娜喜欢菠萝，但她是素食主义者"
+      "chinese": "尼娜特别喜欢菠萝，不过她是素食主义者，",
+      "liaisons": [
+        {
+          "phrase": "ist aber",
+          "spoken": "is-taber [ɪst‿aːbɐ]",
+          "type": "linking",
+          "note": "ist 词尾 t 与弱读连词 aber 连读，过渡非常紧凑。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +359,15 @@
       "startTime": 91.44,
       "endTime": 95.12,
       "german": "und deshalb nimmt sie die Pizza jedes Mal ohne Schinken.",
-      "chinese": "这就是为什么她每次都吃不加火腿的披萨。"
+      "chinese": "所以她每次点这款披萨都不加火腿。",
+      "liaisons": [
+        {
+          "phrase": "und deshalb",
+          "spoken": "un deshalb [ʊn ˈdɛshalp]",
+          "type": "assimilation",
+          "note": "und 词尾 d 与后面词首 d 合并，只需发一次清晰的 d 音。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +375,15 @@
       "startTime": 95.36,
       "endTime": 97.6,
       "german": "– So ... und ich bestelle.",
-      "chinese": "– 所以...我订购了。"
+      "chinese": "– 好了……我这就下单。",
+      "liaisons": [
+        {
+          "phrase": "und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 词尾与 ich 首元音直接连读，起句更自然流畅。"
+        }
+      ]
     },
     {
       "id": "c29",
@@ -235,7 +391,7 @@
       "startTime": 97.96,
       "endTime": 99.48,
       "german": "Wo ist mein Handy?",
-      "chinese": "我的手机在哪里？"
+      "chinese": "我手机放哪儿了？"
     },
     {
       "id": "c30",
@@ -251,7 +407,7 @@
       "startTime": 106.68,
       "endTime": 109.8,
       "german": "Ach, eine Nachricht auf Book!",
-      "chinese": "哦，书上有留言！"
+      "chinese": "哎呀，Book 上来新消息了！"
     },
     {
       "id": "c32",
@@ -259,7 +415,7 @@
       "startTime": 109.84,
       "endTime": 110.8,
       "german": "– Das Foto?",
-      "chinese": "- 照片？"
+      "chinese": "– 是那张照片有回复了吗？"
     },
     {
       "id": "c33",

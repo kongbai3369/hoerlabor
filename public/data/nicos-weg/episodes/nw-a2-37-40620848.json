@@ -11,7 +11,7 @@
       "startTime": 6.96,
       "endTime": 9.8,
       "german": "– Also: „alles unter einen Hut bringen“.",
-      "chinese": "– 所以：“把一切放在一起”。"
+      "chinese": "– 好，首先是：“把一切都归到一顶帽子下（妥善兼顾）”。"
     },
     {
       "id": "c2",
@@ -19,7 +19,21 @@
       "startTime": 9.88,
       "endTime": 11.68,
       "german": "– Hast du so einen großen Hut?",
-      "chinese": "– 你有这么大的帽子吗？"
+      "chinese": "– 你有这么大的帽子吗？",
+      "liaisons": [
+        {
+          "phrase": "Hast du",
+          "spoken": "has-tu / has-te [hastə]",
+          "type": "contraction",
+          "note": "hast du 口语缩合连读，词尾 t 与 du 融合弱化为轻读音节。"
+        },
+        {
+          "phrase": "so einen",
+          "spoken": "so‿einen [zoː‿ˈaɪ̯nən]",
+          "type": "linking",
+          "note": "快语速下 so 与 einen 间喉塞音弱化并连读，口语中也常缩为 so’n。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +41,15 @@
       "startTime": 11.72,
       "endTime": 13.52,
       "german": "– Ich arbeite mit Perspektive.",
-      "chinese": "– 我以前瞻性的方式工作。"
+      "chinese": "– 我是利用透视原理来拍的。",
+      "liaisons": [
+        {
+          "phrase": "Ich arbeite",
+          "spoken": "i-char-bei-te [ɪç‿ˈaʁbaɪ̯tə]",
+          "type": "linking",
+          "note": "ich 尾辅音 [ç] 与后词首元音连读，弱化喉塞音，听感连成一气。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +57,7 @@
       "startTime": 13.64,
       "endTime": 16.8,
       "german": "Dann: „ jemanden über den Tisch ziehen“ ,",
-      "chinese": "然后：“敲诈某人”"
+      "chinese": "然后是：“把人拉过桌子（坑某人）”，"
     },
     {
       "id": "c5",
@@ -43,7 +65,15 @@
       "startTime": 17.36,
       "endTime": 18.68,
       "german": "„ein dickes Fell haben“",
-      "chinese": "“脸皮厚”"
+      "chinese": "“脸皮厚（经得起风浪）”",
+      "liaisons": [
+        {
+          "phrase": "haben",
+          "spoken": "ha-bm̩ [ˈhaːbm̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 在双唇音 b 后同化为成音节鼻音 [m̩]，常读作 ha-bm̩。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +81,15 @@
       "startTime": 18.72,
       "endTime": 22.92,
       "german": "und „Unter den Blinden ist der Einäugige König“ .",
-      "chinese": "和“盲人之中，独眼者为王”。"
+      "chinese": "还有“盲人之中，独眼者为王”。",
+      "liaisons": [
+        {
+          "phrase": "ist der",
+          "spoken": "is der [ɪs dɛɐ̯]",
+          "type": "elision",
+          "note": "快语速中 ist 词尾 -t 常弱化脱落，顺滑过渡到后面的 der。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +97,15 @@
       "startTime": 23.48,
       "endTime": 25.2,
       "german": "– Das sind wirklich gute Redewendungen.",
-      "chinese": "——这真是好话。"
+      "chinese": "– 这些习语确实都很棒。",
+      "liaisons": [
+        {
+          "phrase": "Das sind",
+          "spoken": "da-sind [das‿zɪnt]",
+          "type": "assimilation",
+          "note": "相邻齿龈擦音 [s] 与 [z] 连缀合并，跟读时只需拖长一次擦音即可。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +113,15 @@
       "startTime": 25.24,
       "endTime": 26.84,
       "german": "Hast du schon Ideen für die Fotos?",
-      "chinese": "您已经对照片有了想法吗？"
+      "chinese": "你对这些照片已经有构思了吗？",
+      "liaisons": [
+        {
+          "phrase": "Hast du",
+          "spoken": "has-tu / has-te [hastə]",
+          "type": "contraction",
+          "note": "hast du 口语缩合连读，d 弱化清化，听感接近轻快的 has-te。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +129,27 @@
       "startTime": 26.88,
       "endTime": 29.04,
       "german": "– Ich hab schon alles organisiert. Ich mach heute die Fotos.",
-      "chinese": "——我已经把一切都安排好了。今天我就去拍照片。"
+      "chinese": "– 我已经全都安排好了。我今天就拍这些照片。",
+      "liaisons": [
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hab [ɪç hap]",
+          "type": "elision",
+          "note": "口语省略 habe 词尾 -e，读作短促的 ich hab，节奏更紧凑。"
+        },
+        {
+          "phrase": "alles organisiert",
+          "spoken": "al-le-sor-ga-ni-siert [ˈaləs‿ɔʁɡaniˈziːɐ̯t]",
+          "type": "linking",
+          "note": "alles 尾辅音 [s] 与 organisiert 首元音跨词连读，减弱喉塞音。"
+        },
+        {
+          "phrase": "Ich mach",
+          "spoken": "ich mach [ɪç max]",
+          "type": "elision",
+          "note": "口语中 mache 省略词尾 -e，直接收在擦音 [x] 上。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +157,7 @@
       "startTime": 29.08,
       "endTime": 29.96,
       "german": "– Wirklich?",
-      "chinese": "- 真的吗？"
+      "chinese": "– 真的吗？"
     },
     {
       "id": "c11",
@@ -91,7 +165,21 @@
       "startTime": 30.0,
       "endTime": 31.24,
       "german": "Das hast du uns gar nicht erzählt.",
-      "chinese": "你甚至没有告诉我们这一点。"
+      "chinese": "这事你根本没跟我们说过啊。",
+      "liaisons": [
+        {
+          "phrase": "hast du",
+          "spoken": "has-tu / has-te [hastə]",
+          "type": "contraction",
+          "note": "hast du 口语融合连读，d 弱化，常连读为 has-te。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "日常口语中 nicht 词尾 -t 常弱读脱落，听感常为 nich。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +187,15 @@
       "startTime": 31.56,
       "endTime": 33.84,
       "german": "– Doch! Ich hab euch das letzte Woche erzählt.",
-      "chinese": "- 但！我上周就告诉过你了。"
+      "chinese": "– 我说过啊！我上周就告诉你们了。",
+      "liaisons": [
+        {
+          "phrase": "Ich hab euch",
+          "spoken": "ich ha-beuch [ɪç ˈhaːb‿ɔɪ̯ç]",
+          "type": "linking",
+          "note": "hab 省略 -e 后，尾音与 euch 首元音直接连读，声门塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +203,7 @@
       "startTime": 35.36,
       "endTime": 37.04,
       "german": "Ich mache die Fotos hier.",
-      "chinese": "我在这里拍照。"
+      "chinese": "我就在这儿拍照片。"
     },
     {
       "id": "c14",
@@ -115,7 +211,15 @@
       "startTime": 37.2,
       "endTime": 38.56,
       "german": "Seid ihr dabei?",
-      "chinese": "你在吗？"
+      "chinese": "你们参加吗？",
+      "liaisons": [
+        {
+          "phrase": "Seid ihr",
+          "spoken": "sei-tihr [zaɪ̯t‿iːɐ̯]",
+          "type": "linking",
+          "note": "seid 尾音清化为 [t]，弱化喉塞音后与 ihr 连读为 sei-tihr。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +227,27 @@
       "startTime": 39.32,
       "endTime": 43.6,
       "german": "– Ich hab nicht den ganzen Tag Zeit, aber ’n paar Stunden ... vielleicht.",
-      "chinese": "– 我没有一整天的时间，但有几个小时......也许吧。"
+      "chinese": "– 我没有一整天的时间，不过几个小时……倒是可以。",
+      "liaisons": [
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hab [ɪç hap]",
+          "type": "elision",
+          "note": "口语中 habe 省略词尾 -e，轻快短促地带过。"
+        },
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "口语中 nicht 词尾 -t 在辅音前常弱读吞音，读作 nich。"
+        },
+        {
+          "phrase": "’n paar",
+          "spoken": "n’paar [n̩ paːɐ̯]",
+          "type": "contraction",
+          "note": "ein 缩略为 ’n，弱读成鼻音附着在 paar 前，不可重读。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +255,7 @@
       "startTime": 43.64,
       "endTime": 44.68,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好的。"
     },
     {
       "id": "c17",
@@ -139,7 +263,15 @@
       "startTime": 46.0,
       "endTime": 48.12,
       "german": "Nico? Hilfst du mir?",
-      "chinese": "尼科？你会帮我吗？"
+      "chinese": "尼科？你能帮帮我吗？",
+      "liaisons": [
+        {
+          "phrase": "Hilfst du",
+          "spoken": "hilfs-te [ˈhɪlfstə]",
+          "type": "contraction",
+          "note": "动词尾 -st 与 du 融合连缀，t/d 合并弱化，读作 hilfs-te。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +279,15 @@
       "startTime": 48.4,
       "endTime": 49.48,
       "german": "– Klar helf ich dir.",
-      "chinese": "– 我当然会帮助你。"
+      "chinese": "– 当然，我来帮你。",
+      "liaisons": [
+        {
+          "phrase": "helf ich",
+          "spoken": "hel-fich [ˈhɛlf‿ɪç]",
+          "type": "linking",
+          "note": "helf（省去 -e）尾辅音 [f] 与 ich 跨词连读，读作 hel-fich。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +295,7 @@
       "startTime": 53.84,
       "endTime": 55.28,
       "german": "– Ich bin mit Dario verabredet.",
-      "chinese": "– 我和达里奥有个约会。"
+      "chinese": "– 我和达里奥约好见面了。"
     },
     {
       "id": "c20",
@@ -163,7 +303,21 @@
       "startTime": 55.56,
       "endTime": 57.44,
       "german": "Ich hab ihm versprochen, dass ich komme.",
-      "chinese": "我答应过他我会来。"
+      "chinese": "我答应过他一定会去的。",
+      "liaisons": [
+        {
+          "phrase": "Ich hab ihm",
+          "spoken": "ich ha-bihm [ɪç ˈhaːb‿iːm]",
+          "type": "linking",
+          "note": "hab 省去 -e 后与不发音的 h 相遇，直接与 ihm 连读为 ha-bihm。"
+        },
+        {
+          "phrase": "dass ich",
+          "spoken": "das-sich [das‿ɪç]",
+          "type": "linking",
+          "note": "dass 尾音 [s] 与 ich 首元音平滑连读，听感近似 das-sich。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +325,7 @@
       "startTime": 57.64,
       "endTime": 58.32,
       "german": "– Okay.",
-      "chinese": "- 好的。"
+      "chinese": "– 好吧。"
     },
     {
       "id": "c22",
@@ -179,7 +333,21 @@
       "startTime": 58.64,
       "endTime": 62.92,
       "german": "Kein Problem. Dann … dann ruf ich eben noch ’n paar Freunde an.",
-      "chinese": "没问题。那……那我就打电话给几个朋友吧。"
+      "chinese": "没关系。那……那我就再给几个朋友打个电话吧。",
+      "liaisons": [
+        {
+          "phrase": "ruf ich",
+          "spoken": "ru-fich [ˈʁuːf‿ɪç]",
+          "type": "linking",
+          "note": "ruf 尾辅音 [f] 与 ich 首元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "’n paar",
+          "spoken": "n’paar [n̩ paːɐ̯]",
+          "type": "contraction",
+          "note": "ein 口语缩略为 ’n，轻读成鼻音节附着在 paar 前。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +355,15 @@
       "startTime": 63.52,
       "endTime": 65.4,
       "german": "Ich brauch schließlich Models.",
-      "chinese": "毕竟，我需要模型。"
+      "chinese": "毕竟我需要模特嘛。",
+      "liaisons": [
+        {
+          "phrase": "Ich brauch",
+          "spoken": "ich bʁauch [ɪç bʁaʊ̯x]",
+          "type": "elision",
+          "note": "口语中 brauche 省略词尾 -e，直接收在擦音 [x] 上。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +371,15 @@
       "startTime": 66.12,
       "endTime": 70.96,
       "german": "Hi, Beatrice! Ja, wir machen heute Fotos.",
-      "chinese": "嗨，比阿特丽斯！是的，我们今天拍照。"
+      "chinese": "嗨，比阿特丽斯！对，我们今天要拍照片。",
+      "liaisons": [
+        {
+          "phrase": "machen",
+          "spoken": "ma-chn̩ [ˈmaxn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 [n̩]，略去中间非重读元音 e。"
+        }
+      ]
     },
     {
       "id": "c25",
@@ -203,7 +387,7 @@
       "startTime": 72.36,
       "endTime": 73.52,
       "german": "Komm doch vorbei!",
-      "chinese": "过来！"
+      "chinese": "过来玩吧！"
     },
     {
       "id": "c26",
@@ -211,7 +395,21 @@
       "startTime": 73.88,
       "endTime": 76.32,
       "german": "Hast du Lust vorbeizukommen? Wir machen heute Fotos.",
-      "chinese": "你愿意过来吗？今天我们去拍照。"
+      "chinese": "你有兴趣过来吗？我们今天要拍照片。",
+      "liaisons": [
+        {
+          "phrase": "Hast du",
+          "spoken": "has-tu / has-te [hastə]",
+          "type": "contraction",
+          "note": "hast du 口语缩合连读，d 弱化，读作轻快的 has-te。"
+        },
+        {
+          "phrase": "machen",
+          "spoken": "ma-chn̩ [ˈmaxn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱化为成音节鼻音 [n̩]，收尾干脆自然。"
+        }
+      ]
     },
     {
       "id": "c27",
@@ -219,7 +417,15 @@
       "startTime": 76.92,
       "endTime": 79.2,
       "german": "Ja, du, das wird Spaß machen.",
-      "chinese": "是的，你，那会很有趣。"
+      "chinese": "是呀，肯定会特别有意思的。",
+      "liaisons": [
+        {
+          "phrase": "machen",
+          "spoken": "ma-chn̩ [ˈmaxn̩]",
+          "type": "assimilation",
+          "note": "词尾 -en 弱读为成音节鼻音 [n̩]，避免把尾音节读得过重。"
+        }
+      ]
     },
     {
       "id": "c28",
@@ -227,7 +433,7 @@
       "startTime": 79.72,
       "endTime": 80.84,
       "german": "Okay, cool!",
-      "chinese": "好吧，酷！"
+      "chinese": "好的，太酷了！"
     },
     {
       "id": "c29",
@@ -235,7 +441,15 @@
       "startTime": 80.92,
       "endTime": 83.88,
       "german": "Ja, super! So gegen Mittag.",
-      "chinese": "是的，太棒了！中午左右。"
+      "chinese": "太棒了！大概中午左右吧。",
+      "liaisons": [
+        {
+          "phrase": "gegen",
+          "spoken": "ge-gŋ̍ [ˈɡeːɡŋ̍]",
+          "type": "assimilation",
+          "note": "词尾 -en 在软腭音 g 后同化为成音节鼻音 [ŋ̍]，读作 ge-gŋ̍。"
+        }
+      ]
     },
     {
       "id": "c30",
@@ -243,7 +457,7 @@
       "startTime": 84.6,
       "endTime": 87.96,
       "german": "Okay! Bis dann. Tschüss!",
-      "chinese": "好的！到时候见。再见！"
+      "chinese": "好的！一会儿见。拜拜！"
     },
     {
       "id": "c31",
@@ -251,7 +465,27 @@
       "startTime": 89.12,
       "endTime": 90.88,
       "german": "– Jetzt hast du zwei Motive in einem.",
-      "chinese": "– 现在您将两个主题合而为一。"
+      "chinese": "– 这下你把两个主题融进一张照片里了。",
+      "liaisons": [
+        {
+          "phrase": "Jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "日常口语中 jetzt 词尾 -t 常弱读脱落，听感接近 jetz。"
+        },
+        {
+          "phrase": "hast du",
+          "spoken": "has-tu / has-te [hastə]",
+          "type": "contraction",
+          "note": "hast du 口语融合连读，常弱化为 has-te。"
+        },
+        {
+          "phrase": "in einem",
+          "spoken": "i-nei-nem [ɪn‿ˈaɪ̯nəm]",
+          "type": "linking",
+          "note": "in 尾鼻音 [n] 与 einem 首元音跨词连读，声门塞音弱化。"
+        }
+      ]
     },
     {
       "id": "c32",
@@ -259,7 +493,15 @@
       "startTime": 91.16,
       "endTime": 95.12,
       "german": "So, drei, zwei, eins und Schuss!",
-      "chinese": "所以，三、二、一，射击！"
+      "chinese": "来，三、二、一，拍！",
+      "liaisons": [
+        {
+          "phrase": "und",
+          "spoken": "un [ʊn]",
+          "type": "elision",
+          "note": "und 在辅音前常弱读并省略词尾 d，听感近轻短的 un。"
+        }
+      ]
     },
     {
       "id": "c33",
@@ -267,7 +509,21 @@
       "startTime": 95.4,
       "endTime": 99.2,
       "german": "So, jetzt musst du den Hut hier so hinhalten? Sehr gut.",
-      "chinese": "所以现在你必须像这样把帽子扣在这里吗？非常好。"
+      "chinese": "好，现在你得把帽子像这样举在这儿……对，非常好。",
+      "liaisons": [
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "快语速中 jetzt 词尾 -t 常脱落，直接过渡到后续词。"
+        },
+        {
+          "phrase": "musst du",
+          "spoken": "mus-te [ˈmʊstə]",
+          "type": "contraction",
+          "note": "musst du 口语缩合连读，d 弱化，常连成 mus-te。"
+        }
+      ]
     },
     {
       "id": "c34",
@@ -275,7 +531,15 @@
       "startTime": 100.44,
       "endTime": 103.32,
       "german": "Und los geht’s! Zapp, zapp!",
-      "chinese": "我们开始吧！噗，噗！"
+      "chinese": "我们开始吧！咔嚓，咔嚓！",
+      "liaisons": [
+        {
+          "phrase": "geht’s",
+          "spoken": "geht’s [ɡeːts]",
+          "type": "contraction",
+          "note": "geht es 口语缩略为 geht’s，音节紧凑，尾音清脆。"
+        }
+      ]
     },
     {
       "id": "c35",
@@ -283,7 +547,27 @@
       "startTime": 103.72,
       "endTime": 108.56,
       "german": "Und jetzt ziehst du sie übern Tisch. Mit aller Kraft. Genau so bleiben!",
-      "chinese": "现在你却在欺骗她。尽我所能。保持原样！"
+      "chinese": "现在你把她往桌子这边拽。使出全身力气。就保持这样别动！",
+      "liaisons": [
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛts]",
+          "type": "elision",
+          "note": "jetzt 词尾 -t 在连贯口语中常弱读脱落。"
+        },
+        {
+          "phrase": "ziehst du",
+          "spoken": "ziehs-te [ˈtsiːstə]",
+          "type": "contraction",
+          "note": "ziehst du 口语中辅音连缀并弱化 du，读作 ziehs-te。"
+        },
+        {
+          "phrase": "übern",
+          "spoken": "übern [ˈyːbɐn]",
+          "type": "contraction",
+          "note": "über den 在日常口语中常直接缩略为 übern，重音在 ü 上。"
+        }
+      ]
     }
   ]
 }

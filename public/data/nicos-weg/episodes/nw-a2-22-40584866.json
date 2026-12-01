@@ -27,7 +27,15 @@
       "startTime": 13.68,
       "endTime": 15.64,
       "german": "– Ich hab nur ganz wenig Zeit.",
-      "chinese": "– 我只有一点时间。"
+      "chinese": "– 我只有一点儿时间。",
+      "liaisons": [
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "动词 habe 省略词尾 -e，口语固定简读为 ich hab，节奏更紧凑。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +43,15 @@
       "startTime": 15.68,
       "endTime": 18.64,
       "german": "Ich wollte dir gerne ein paar Sachen für den Umzug mitbringen –",
-      "chinese": "我想给你带来一些搬家的东西 -"
+      "chinese": "我想给你带几样搬家用的东西——",
+      "liaisons": [
+        {
+          "phrase": "ein paar",
+          "spoken": "ei-mpaar [aɪ̯m paːɐ̯]",
+          "type": "assimilation",
+          "note": "ein 鼻音受双唇音 p 同化趋近 m，常弱读成轻快的 ei-mpaar。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +59,21 @@
       "startTime": 18.68,
       "endTime": 22.32,
       "german": "ein paar Kleinigkeiten. Die kannst du sicher gut gebrauchen.",
-      "chinese": "一些小事。您绝对可以充分利用它们。"
+      "chinese": "都是些小物件。你肯定能用得上。",
+      "liaisons": [
+        {
+          "phrase": "ein paar",
+          "spoken": "ei-mpaar [aɪ̯m paːɐ̯]",
+          "type": "assimilation",
+          "note": "受后面双唇音 p 影响，ein 的鼻音同化为 m，口语常轻快带过。"
+        },
+        {
+          "phrase": "kannst du",
+          "spoken": "kanns-te [kanstə]",
+          "type": "contraction",
+          "note": "kannst du 在快语速中高频缩略，弱化代词元音听感近 kannste。"
+        }
+      ]
     },
     {
       "id": "c6",
@@ -51,7 +81,15 @@
       "startTime": 22.92,
       "endTime": 24.96,
       "german": "Tut mir leid, ich muss gleich wieder los.",
-      "chinese": "对不起，我得赶紧回去了。"
+      "chinese": "真不好意思，我待会儿就得走了。",
+      "liaisons": [
+        {
+          "phrase": "Tut mir",
+          "spoken": "tut-mia [tuːt miːɐ̯]",
+          "type": "assimilation",
+          "note": "tut 尾音不完全爆破，直接过渡到双唇鼻音 m，两词衔接非常紧凑。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +97,21 @@
       "startTime": 25.16,
       "endTime": 27.2,
       "german": "Ich hab doch diesen Ausflug gebucht.",
-      "chinese": "我预订了这次旅行。"
+      "chinese": "我不是预订了那次短途旅行嘛。",
+      "liaisons": [
+        {
+          "phrase": "Ich hab",
+          "spoken": "ich hab [ɪç haːp]",
+          "type": "elision",
+          "note": "省略 habe 词尾 -e，是日常德语最典型的弱读吞音形式之一。"
+        },
+        {
+          "phrase": "diesen Ausflug",
+          "spoken": "die-zn̩-Aus-flug [diːzn̩‿aʊ̯sfluːk]",
+          "type": "linking",
+          "note": "diesen 成音节鼻音直接滑入 Ausflug 首元音，减弱喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +119,15 @@
       "startTime": 27.24,
       "endTime": 30.8,
       "german": "Also, Tarek und Max haben den Ausflug gebucht.",
-      "chinese": "于是，塔里克和马克斯预订了这次旅行。"
+      "chinese": "确切地说，是塔里克和马克斯订的这次旅行。",
+      "liaisons": [
+        {
+          "phrase": "haben den",
+          "spoken": "ha-bm̩ den [haːbm̩ deːn]",
+          "type": "assimilation",
+          "note": "haben 词尾 -en 弱化同化为成音节 m，再顺滑接后面的 den。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +135,15 @@
       "startTime": 30.84,
       "endTime": 32.8,
       "german": "Am liebsten würde ich ihn absagen.",
-      "chinese": "我想取消它。"
+      "chinese": "我真想干脆把它取消算了。",
+      "liaisons": [
+        {
+          "phrase": "würde ich",
+          "spoken": "wür-dich [vʏʁd‿ɪç]",
+          "type": "linking",
+          "note": "würde 词尾轻央元音与 ich 连读，快语速中常直接融合成 wür-dich。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +151,15 @@
       "startTime": 32.84,
       "endTime": 37.56,
       "german": "Heute kriege ich fünf E-Mails mit Freizeitangeboten, Tickets, Werbung.",
-      "chinese": "今天我收到五封电子邮件，内容涉及休闲活动、门票、广告。"
+      "chinese": "今天我收到五封电子邮件，全是什么休闲活动、门票、广告。",
+      "liaisons": [
+        {
+          "phrase": "kriege ich",
+          "spoken": "krie-gich [kʁiːɡ‿ɪç]",
+          "type": "linking",
+          "note": "kriege 尾音弱化，动词与 ich 紧连成 krie-gich，省去明显断句。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +167,21 @@
       "startTime": 37.68,
       "endTime": 40.12,
       "german": "Ich weiß doch gar nicht, was ich damit machen soll.",
-      "chinese": "我什至不知道该怎么办。"
+      "chinese": "我根本不知道该拿这些怎么办才好。",
+      "liaisons": [
+        {
+          "phrase": "gar nicht",
+          "spoken": "gar nich [ɡaːɐ̯ nɪç]",
+          "type": "elision",
+          "note": "日常口语中 nicht 词尾 -t 经常脱落，听感就是轻快的 gar nich。"
+        },
+        {
+          "phrase": "was ich",
+          "spoken": "wa-sich [vas‿ɪç]",
+          "type": "linking",
+          "note": "疑问词 was 尾音 s 直接与 ich 连读，弱化 ich 前的喉塞音。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +189,15 @@
       "startTime": 40.2,
       "endTime": 42.8,
       "german": "Wahrscheinlich ist das meiste Werbung, ja.",
-      "chinese": "可能大部分都是广告，是的。"
+      "chinese": "估计大部分都是广告吧，是啊。",
+      "liaisons": [
+        {
+          "phrase": "ist das",
+          "spoken": "is das [ɪs das]",
+          "type": "elision",
+          "note": "ist 词尾 -t 在辅音 d 前常弱化脱落，快读听起来像 is das。"
+        }
+      ]
     },
     {
       "id": "c13",
@@ -107,7 +205,15 @@
       "startTime": 42.84,
       "endTime": 48.24,
       "german": "Es gibt sehr viele Angebote: Ich soll wandern gehen, ich soll segeln oder surfen.",
-      "chinese": "有很多提议：我应该去徒步旅行，我应该航行或冲浪。"
+      "chinese": "上面的项目特别多：让我去徒步，让我去玩帆船或者冲浪。",
+      "liaisons": [
+        {
+          "phrase": "segeln oder",
+          "spoken": "se-gl̩n-oder [zeːɡl̩n‿oːdɐ]",
+          "type": "linking",
+          "note": "segeln 词尾鼻音与 oder 首元音连读，省去喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c14",
@@ -115,7 +221,15 @@
       "startTime": 48.32,
       "endTime": 50.36,
       "german": "Kannst du dir das vorstellen? Surfen?",
-      "chinese": "你能想象吗？冲浪？"
+      "chinese": "你能想象吗？让我去冲浪？",
+      "liaisons": [
+        {
+          "phrase": "Kannst du",
+          "spoken": "kanns-te [kanstə]",
+          "type": "contraction",
+          "note": "kannst du 口语中几乎必缩略，合并中间爆破音并将 du 弱读。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +237,15 @@
       "startTime": 50.4,
       "endTime": 52.8,
       "german": "Was denken die sich nur? In meinem Alter! Also ...",
-      "chinese": "他们在想什么？在我这个年纪！所以..."
+      "chinese": "他们到底是怎么想的？我都这把年纪了！真是的……",
+      "liaisons": [
+        {
+          "phrase": "denken die",
+          "spoken": "den-kn̩ die [dɛŋkn̩ diː]",
+          "type": "assimilation",
+          "note": "denken 词尾缩减为舌根成音节鼻音，直接滑向后面的 die。"
+        }
+      ]
     },
     {
       "id": "c16",
@@ -131,7 +253,21 @@
       "startTime": 52.84,
       "endTime": 56.44,
       "german": "Nein, nein, nein, macht gleich weiter. Ich will euch nicht von der Arbeit abhalten.",
-      "chinese": "不不不，继续吧。我不想让你耽误工作。"
+      "chinese": "不用不用，你们赶紧继续忙吧。我不想耽误你们干活。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "口语中 nicht 词尾 -t 在唇齿音前极易脱落，弱读成 nich。"
+        },
+        {
+          "phrase": "der Arbeit",
+          "spoken": "der-Ar-beit [deːɐ̯‿aʁbaɪ̯t]",
+          "type": "linking",
+          "note": "der 尾化央元音与 Arbeit 首元音相连，快读时喉塞音减弱。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +275,15 @@
       "startTime": 56.48,
       "endTime": 57.88,
       "german": "Ich hab auch überhaupt keine Zeit.",
-      "chinese": "我也根本没有时间。"
+      "chinese": "我也确实一点儿时间都没有。",
+      "liaisons": [
+        {
+          "phrase": "hab auch",
+          "spoken": "ha-bauch [haːb‿aʊ̯x]",
+          "type": "linking",
+          "note": "hab 省略 -e 后直接与 auch 连读成 ha-bauch，语流非常连贯。"
+        }
+      ]
     },
     {
       "id": "c18",
@@ -147,7 +291,21 @@
       "startTime": 57.92,
       "endTime": 61.24,
       "german": "Ich muss noch einkaufen gehen und ich muss Tarek und Max fragen,",
-      "chinese": "我还得去购物 我得问问塔里克和麦克斯"
+      "chinese": "我还得去买东西，还得问问塔里克和马克斯，",
+      "liaisons": [
+        {
+          "phrase": "noch einkaufen",
+          "spoken": "no-chein-kau-fn̩ [nɔx‿aɪ̯nkaʊ̯fn̩]",
+          "type": "linking",
+          "note": "noch 尾擦音直接滑入 einkaufen 首元音，减少词间停顿。"
+        },
+        {
+          "phrase": "und ich",
+          "spoken": "un-dich [ʊnt‿ɪç]",
+          "type": "linking",
+          "note": "und 尾音弱化并与 ich 连读成 un-dich，轻快过渡到主语。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +313,21 @@
       "startTime": 61.28,
       "endTime": 66.08,
       "german": "ob sie schon ein Hotel für mich gefunden haben. Es ist alles furchtbar stressig …",
-      "chinese": "他们是否已经为我找到了酒店。一切压力都非常大..."
+      "chinese": "看他们是不是已经帮我找到酒店了。一切都让人压力山大……",
+      "liaisons": [
+        {
+          "phrase": "schon ein",
+          "spoken": "scho-nein [ʃoːn‿aɪ̯n]",
+          "type": "linking",
+          "note": "schon 尾鼻音直接连读不定冠词 ein，避免生硬断开。"
+        },
+        {
+          "phrase": "Es ist",
+          "spoken": "e-sist [ɛs‿ɪst]",
+          "type": "linking",
+          "note": "es 尾音 s 与 ist 首元音连读，常听作一个整体 esist。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +335,15 @@
       "startTime": 66.2,
       "endTime": 67.08,
       "german": "– Kann ich dir helfen?",
-      "chinese": "- 我可以帮你吗？"
+      "chinese": "– 我能帮你吗？",
+      "liaisons": [
+        {
+          "phrase": "Kann ich",
+          "spoken": "kan-nich [kan‿ɪç]",
+          "type": "linking",
+          "note": "情态动词 kann 与 ich 无缝连读，去掉喉塞音，听感如 kannich。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +351,15 @@
       "startTime": 67.12,
       "endTime": 69.12,
       "german": "– Nein, ihr habt doch genug zu tun.",
-      "chinese": "– 不，你有足够多的事情要做。"
+      "chinese": "– 不用啦，你们手头的事本来就够多的了。",
+      "liaisons": [
+        {
+          "phrase": "habt doch",
+          "spoken": "hap-doch [hapt dɔx]",
+          "type": "assimilation",
+          "note": "habt 尾音 t 与 doch 首音 d 同部位紧接，共用一次舌尖阻塞。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +367,21 @@
       "startTime": 69.16,
       "endTime": 73.6,
       "german": "Also, ihr Lieben, macht’s gut. Und komm mich mal besuchen, Nico, hm?",
-      "chinese": "所以，亲爱的们，要保重。来拜访我吧，尼科，嗯？"
+      "chinese": "好啦，亲爱的们，保重啊。尼科，有空来我家坐坐，好吗？",
+      "liaisons": [
+        {
+          "phrase": "macht’s",
+          "spoken": "machts [maxts]",
+          "type": "contraction",
+          "note": "macht es 缩略为 macht’s，将代词融入动词尾音，为高频告别语。"
+        },
+        {
+          "phrase": "komm mich",
+          "spoken": "kom-mich [kɔm mɪç]",
+          "type": "assimilation",
+          "note": "两词相邻均为双唇鼻音 m，合并成一个延长的 m 音顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +389,21 @@
       "startTime": 73.64,
       "endTime": 75.96,
       "german": "– Danke, Inge, mach ich. Und vielen Dank für die Sachen.",
-      "chinese": "– 谢谢，英格，我会做到的。非常感谢你所做的事情。"
+      "chinese": "– 谢谢，英格，我会的。也太感谢你带这些东西过来了。",
+      "liaisons": [
+        {
+          "phrase": "mach ich",
+          "spoken": "ma-chich [max‿ɪç]",
+          "type": "linking",
+          "note": "mach 省略 -e 后，尾擦音直接与 ich 连读，听感接近 machich。"
+        },
+        {
+          "phrase": "vielen Dank",
+          "spoken": "fie-ln̩ Dank [fiːln̩ daŋk]",
+          "type": "assimilation",
+          "note": "vielen 词尾弱化为成音节鼻音 n，顺滑衔接到后面的 Dank。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +411,7 @@
       "startTime": 76.0,
       "endTime": 77.24,
       "german": "– Ja …",
-      "chinese": "- 是的…"
+      "chinese": "– 嗯……"
     },
     {
       "id": "c25",
@@ -203,7 +419,15 @@
       "startTime": 78.56,
       "endTime": 80.52,
       "german": "– Die hat echt keine Zeit.",
-      "chinese": "——她真的没有时间。"
+      "chinese": "– 她是真的一点儿时间都没有。",
+      "liaisons": [
+        {
+          "phrase": "hat echt",
+          "spoken": "ha-techt [hat‿ɛçt]",
+          "type": "linking",
+          "note": "hat 尾音 t 与 echt 首元音连读，快语速中弱化喉塞音停顿。"
+        }
+      ]
     },
     {
       "id": "c26",
@@ -211,7 +435,7 @@
       "startTime": 80.84,
       "endTime": 82.2,
       "german": "– Keine Zeit.",
-      "chinese": "- 没有时间。"
+      "chinese": "– 确实没时间。"
     }
   ]
 }

@@ -11,7 +11,15 @@
       "startTime": 7.84,
       "endTime": 10.16,
       "german": "– Aber du kennst ihn doch überhaupt nicht.",
-      "chinese": "– 但你根本不认识他。"
+      "chinese": "– 可你根本就不认识他呀。",
+      "liaisons": [
+        {
+          "phrase": "kennst ihn",
+          "spoken": "kenns-tihn [ˈkɛnst‿iːn]",
+          "type": "linking",
+          "note": "kennst 尾音 -t 与 ihn 首元音连读，减弱喉塞音顺滑过渡。"
+        }
+      ]
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 10.24,
       "endTime": 11.72,
       "german": "Nico hasst seinen Bruder.",
-      "chinese": "尼科讨厌他的兄弟。"
+      "chinese": "尼科讨厌他哥哥。",
+      "liaisons": [
+        {
+          "phrase": "seinen",
+          "spoken": "sein’n [zaɪ̯nn̩]",
+          "type": "assimilation",
+          "note": "seinen 词尾 -en 在口语中常同化为长鼻音 [n̩]，读作 sein’n。"
+        }
+      ]
     },
     {
       "id": "c3",
@@ -27,7 +43,15 @@
       "startTime": 11.76,
       "endTime": 13.16,
       "german": "– Nico hasst seinen Bruder nicht.",
-      "chinese": "– 尼科不恨他的兄弟。"
+      "chinese": "– 尼科并没有讨厌他哥哥。",
+      "liaisons": [
+        {
+          "phrase": "nicht",
+          "spoken": "nich [nɪç]",
+          "type": "elision",
+          "note": "句末 nicht 在口语中词尾 -t 常弱读脱落成 nich。"
+        }
+      ]
     },
     {
       "id": "c4",
@@ -35,7 +59,21 @@
       "startTime": 13.2,
       "endTime": 15.4,
       "german": "Es ist kompliziert, aber eigentlich ist Pepe in Ordnung.",
-      "chinese": "这很复杂，但实际上佩佩很好。"
+      "chinese": "情况比较复杂，不过其实佩佩人还不错。",
+      "liaisons": [
+        {
+          "phrase": "Es ist",
+          "spoken": "e-sist [ɛs‿ɪst]",
+          "type": "linking",
+          "note": "es 与 ist 跨词连读成 e-sist，句首快速轻读带过。"
+        },
+        {
+          "phrase": "ist Pepe",
+          "spoken": "is Pepe [ɪs ˈpeːpə]",
+          "type": "elision",
+          "note": "ist 在辅音 p 前词尾 -t 常弱化脱落，连说成 is Pepe。"
+        }
+      ]
     },
     {
       "id": "c5",
@@ -43,7 +81,7 @@
       "startTime": 16.04,
       "endTime": 17.36,
       "german": "– Na klar …",
-      "chinese": "- 当然，当然……"
+      "chinese": "– 得了吧……"
     },
     {
       "id": "c6",
@@ -51,7 +89,21 @@
       "startTime": 17.4,
       "endTime": 21.2,
       "german": "– Und er kennt sich aus. Das ist die Gelegenheit für meine Idee.",
-      "chinese": "– 他知道他的事情。这是我的想法的机会。"
+      "chinese": "– 而且他很懂行。这正是实现我那个主意的好机会。",
+      "liaisons": [
+        {
+          "phrase": "sich aus",
+          "spoken": "si-chaus [zɪç‿aʊ̯s]",
+          "type": "linking",
+          "note": "sich 尾音 ch 与 aus 首元音连读成 si-chaus，避免停顿。"
+        },
+        {
+          "phrase": "Das ist",
+          "spoken": "da-sis [das‿ɪs]",
+          "type": "linking",
+          "note": "das 与 ist 连读且 ist 尾音 -t 在 d 前常弱化，听作 da-sis。"
+        }
+      ]
     },
     {
       "id": "c7",
@@ -59,7 +111,15 @@
       "startTime": 21.24,
       "endTime": 25.0,
       "german": "– Genau. Deine Idee! Ich bin nicht überzeugt!",
-      "chinese": "- 确切地。你的主意！我不相信！"
+      "chinese": "– 对对对，你的主意！我可不太看好！",
+      "liaisons": [
+        {
+          "phrase": "nicht überzeugt",
+          "spoken": "nich überzeugt [nɪç‿yːbɐˈt͡sɔɪ̯kt]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 常脱落成 nich，随后顺滑衔接 überzeugt。"
+        }
+      ]
     },
     {
       "id": "c8",
@@ -67,7 +127,15 @@
       "startTime": 25.72,
       "endTime": 28.16,
       "german": "– Jungs, ich brauche eure Hilfe!",
-      "chinese": "– 伙计们，我需要你们的帮助！"
+      "chinese": "– 小伙子们，我需要你们帮忙！",
+      "liaisons": [
+        {
+          "phrase": "brauche eure",
+          "spoken": "brauch eure [ˈbʁaʊ̯x‿ˈɔɪ̯ʁə]",
+          "type": "elision",
+          "note": "brauche 词尾 -e 常弱化脱落，辅音 ch 直接顺滑衔接 eure。"
+        }
+      ]
     },
     {
       "id": "c9",
@@ -75,7 +143,15 @@
       "startTime": 28.2,
       "endTime": 29.32,
       "german": "– Inge, was ist denn los?",
-      "chinese": "– 英格，发生了什么事？"
+      "chinese": "– 英格，出什么事了？",
+      "liaisons": [
+        {
+          "phrase": "ist denn",
+          "spoken": "is denn [ɪs dɛn]",
+          "type": "elision",
+          "note": "ist 在 denn 前词尾 -t 常同化脱落，口语常读作 is denn。"
+        }
+      ]
     },
     {
       "id": "c10",
@@ -83,7 +159,15 @@
       "startTime": 29.36,
       "endTime": 31.96,
       "german": "– Ach, ich habe ein großes Problem.",
-      "chinese": "– 哦，我有一个大问题。"
+      "chinese": "– 哎呀，我遇到大麻烦了。",
+      "liaisons": [
+        {
+          "phrase": "habe ein",
+          "spoken": "ha-bein [ˈhaːb‿aɪ̯n]",
+          "type": "linking",
+          "note": "habe 词尾 -e 脱落，辅音 b 与 ein 连读成 ha-bein。"
+        }
+      ]
     },
     {
       "id": "c11",
@@ -91,7 +175,21 @@
       "startTime": 32.04,
       "endTime": 33.88,
       "german": "– Ja, jetzt setz dich erst mal hin ...",
-      "chinese": "– 是的，现在先坐下……"
+      "chinese": "– 好，你先坐下来再说……",
+      "liaisons": [
+        {
+          "phrase": "jetzt",
+          "spoken": "jetz [jɛt͡s]",
+          "type": "elision",
+          "note": "jetzt 词尾 -t 在辅音 s 前常弱化脱落为 jetz。"
+        },
+        {
+          "phrase": "erst mal",
+          "spoken": "ers-mal [ˈeːɐ̯s maːl]",
+          "type": "elision",
+          "note": "erst 尾音 -t 在 mal 前常省略，连说成 ers-mal。"
+        }
+      ]
     },
     {
       "id": "c12",
@@ -99,7 +197,7 @@
       "startTime": 33.92,
       "endTime": 36.44,
       "german": "– Ach. Ich bin mit Jacques verabredet.",
-      "chinese": "- 哦。我和雅克有个约会。"
+      "chinese": "– 哎，我和雅克约好了。"
     },
     {
       "id": "c13",
@@ -107,7 +205,7 @@
       "startTime": 36.48,
       "endTime": 37.2,
       "german": "– Oh …",
-      "chinese": "-哦..."
+      "chinese": "– 哦……"
     },
     {
       "id": "c14",
@@ -115,7 +213,27 @@
       "startTime": 37.32,
       "endTime": 41.96,
       "german": "– Das ist nicht lustig! Ich habe ihn zu mir nach Hause eingeladen.",
-      "chinese": "- 这不好笑！我邀请他来我家。"
+      "chinese": "– 这可一点都不好笑！我请他来我家吃饭了。",
+      "liaisons": [
+        {
+          "phrase": "nicht lustig",
+          "spoken": "nich lustig [nɪç ˈlʊstɪç]",
+          "type": "elision",
+          "note": "nicht 词尾 -t 在辅音 l 前常弱读脱落，读成 nich lustig。"
+        },
+        {
+          "phrase": "habe ihn",
+          "spoken": "ha-bihn [ˈhaːb‿iːn]",
+          "type": "linking",
+          "note": "habe 词尾 -e 脱落，与 ihn 跨词连读成 ha-bihn。"
+        },
+        {
+          "phrase": "nach Hause",
+          "spoken": "na-chause [naːx‿ˈhaʊ̯zə]",
+          "type": "assimilation",
+          "note": "固定短语快说时 h 音常弱化，连缀听感接近 na-chause。"
+        }
+      ]
     },
     {
       "id": "c15",
@@ -123,7 +241,7 @@
       "startTime": 42.6,
       "endTime": 43.24,
       "german": "– Ja und?",
-      "chinese": "- 是的，还有？"
+      "chinese": "– 然后呢？"
     },
     {
       "id": "c16",
@@ -131,7 +249,15 @@
       "startTime": 43.76,
       "endTime": 45.76,
       "german": "– Ich habe gesagt, ich koche.",
-      "chinese": "– 我说我正在做饭。"
+      "chinese": "– 我跟他说，我亲自下厨。",
+      "liaisons": [
+        {
+          "phrase": "habe gesagt",
+          "spoken": "hab gesagt [haːp ɡəˈzaːkt]",
+          "type": "elision",
+          "note": "口语中 habe 词尾 -e 常弱化脱落为 hab，轻快带过。"
+        }
+      ]
     },
     {
       "id": "c17",
@@ -139,7 +265,7 @@
       "startTime": 45.92,
       "endTime": 47.04,
       "german": "– Oh …",
-      "chinese": "-哦..."
+      "chinese": "– 哦……"
     },
     {
       "id": "c18",
@@ -147,7 +273,21 @@
       "startTime": 47.36,
       "endTime": 50.24,
       "german": "– Jacques weiß nicht, wie schlecht ich koche.",
-      "chinese": "– 雅克不知道我做饭有多糟糕。"
+      "chinese": "– 雅克不知道我做饭有多糟糕。",
+      "liaisons": [
+        {
+          "phrase": "weiß nicht",
+          "spoken": "weiß nich [vaɪ̯s nɪç]",
+          "type": "elision",
+          "note": "nicht 在口语中词尾 -t 常脱落成 nich，语气更自然。"
+        },
+        {
+          "phrase": "schlecht ich",
+          "spoken": "schlech-tich [ʃlɛçt‿ɪç]",
+          "type": "linking",
+          "note": "schlecht 尾音 -t 与 ich 首元音连读，弱化喉塞音。"
+        }
+      ]
     },
     {
       "id": "c19",
@@ -155,7 +295,15 @@
       "startTime": 50.4,
       "endTime": 52.36,
       "german": "Er ist Restaurantbesitzer.",
-      "chinese": "他是一家餐馆老板。"
+      "chinese": "他可是开餐厅的。",
+      "liaisons": [
+        {
+          "phrase": "Er ist",
+          "spoken": "er is [eːɐ̯‿ɪs]",
+          "type": "elision",
+          "note": "ist 词尾 -t 在 r 前常轻化脱落，与 er 顺滑连读。"
+        }
+      ]
     },
     {
       "id": "c20",
@@ -163,7 +311,21 @@
       "startTime": 52.4,
       "endTime": 55.76,
       "german": "Sicher will er mich nach dem Essen nie wiedersehen.",
-      "chinese": "我确信晚饭后他再也不想见到我了。"
+      "chinese": "吃完这顿饭，他肯定再也不想见到我了。",
+      "liaisons": [
+        {
+          "phrase": "will er",
+          "spoken": "wil-ler [ˈvɪl‿ɐ]",
+          "type": "linking",
+          "note": "will 尾音 l 与弱读的 er 连读，读作 wil-ler。"
+        },
+        {
+          "phrase": "nach dem",
+          "spoken": "nach’m [naːxəm / naːxm̩]",
+          "type": "contraction",
+          "note": "nach dem 在快语速中常弱读缩略，接近 nach’m。"
+        }
+      ]
     },
     {
       "id": "c21",
@@ -171,7 +333,15 @@
       "startTime": 55.92,
       "endTime": 58.0,
       "german": "– Ach, Inge. So blöd ist er nicht.",
-      "chinese": "– 哦，英格。他没那么傻。"
+      "chinese": "– 哎呀，英格，他才没那么傻呢。",
+      "liaisons": [
+        {
+          "phrase": "ist er",
+          "spoken": "is-ter [ˈɪst‿ɐ]",
+          "type": "linking",
+          "note": "ist 尾音 t 与弱读代词 er 连读，听感如 is-ter。"
+        }
+      ]
     },
     {
       "id": "c22",
@@ -179,7 +349,21 @@
       "startTime": 58.28,
       "endTime": 63.48,
       "german": "Außerdem musst du das Essen nur warm machen. Wir bereiten alles vor.",
-      "chinese": "另外，您只需加热食物即可。我们准备一切。"
+      "chinese": "再说了，你只需要把菜热一下就行了。我们来把所有菜都准备好。",
+      "liaisons": [
+        {
+          "phrase": "musst du",
+          "spoken": "muss-tu / muss-te [ˈmʊstə]",
+          "type": "contraction",
+          "note": "musst du 在口语中常融合为 musste，d 音被同化弱读。"
+        },
+        {
+          "phrase": "warm machen",
+          "spoken": "warm-machen [ˈvaʁmˌmaxn̩]",
+          "type": "assimilation",
+          "note": "warm 尾音 m 与 machen 首音 m 合并拉长，中间不断开。"
+        }
+      ]
     },
     {
       "id": "c23",
@@ -187,7 +371,15 @@
       "startTime": 66.72,
       "endTime": 69.24,
       "german": "– Roulade mit Rotkraut und Klößen?",
-      "chinese": "– 肉卷配红甘蓝和饺子？"
+      "chinese": "– 德式肉卷配紫甘蓝和土豆丸子？",
+      "liaisons": [
+        {
+          "phrase": "und Klößen",
+          "spoken": "un Klößen [ʊn ˈkløːsn̩]",
+          "type": "elision",
+          "note": "und 词尾 -d 在辅音 k 前常弱化脱落为 un，轻读带过。"
+        }
+      ]
     },
     {
       "id": "c24",
@@ -195,7 +387,7 @@
       "startTime": 69.8,
       "endTime": 72.04,
       "german": "– Ihr seid zwei Schätze!",
-      "chinese": "——你们两个都是宝啊！"
+      "chinese": "– 你们俩真是太棒了！"
     }
   ]
 }
