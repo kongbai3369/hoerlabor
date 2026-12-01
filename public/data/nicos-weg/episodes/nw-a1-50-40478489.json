@@ -19,7 +19,15 @@
           "type": "elision",
           "note": "gerne 词尾非重读 -e 在日常口语中常弱化脱落成 gern，并与 ein 自然连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gerne",
+          "Brot"
+        ],
+        "contour": "↘",
+        "note": "副词与核心名词重读，代词虚拟式与冠词轻读，陈述降调"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +43,15 @@
           "type": "assimilation",
           "note": "词中 -en 在 g 后常同化为软腭鼻音 ŋ̩，无需把 e 音念得太饱满。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kostet",
+          "Roggenbrot"
+        ],
+        "contour": "↘",
+        "note": "动词与复合名词首部重读，疑问词与定冠词轻读，特殊问句降调"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +59,15 @@
       "startTime": 11.48,
       "endTime": 12.8,
       "german": "– 3,20 Euro.",
-      "chinese": "– 3.20 欧元。"
+      "chinese": "– 3.20 欧元。",
+      "rhythm": {
+        "stressed": [
+          "3,20",
+          "Euro"
+        ],
+        "contour": "↘",
+        "note": "价格数字与货币单位重读，停顿清晰，报数降调收尾"
+      }
     },
     {
       "id": "c4",
@@ -59,7 +83,14 @@
           "type": "linking",
           "note": "und 尾音与元音起首的 ein 连读成 un-tain，省去喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "halbes"
+        ],
+        "contour": "↗",
+        "note": "形容词名词化核心重读，感叹词连词与冠词轻读，问句上扬"
+      }
     },
     {
       "id": "c5",
@@ -75,7 +106,17 @@
           "type": "assimilation",
           "note": "-en 在 g 后弱化为鼻音 ŋ̩，口语节奏更紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hälfte",
+          "halbes",
+          "Roggenbrot",
+          "1,60"
+        ],
+        "contour": "↘",
+        "note": "数量词品类与价格重读，冠词与系动词轻读，陈述降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -83,7 +124,14 @@
       "startTime": 19.0,
       "endTime": 20.36,
       "german": "– Hm … Ja …",
-      "chinese": "– 嗯……好吧……"
+      "chinese": "– 嗯……好吧……",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↗",
+        "note": "犹豫思考语气拉长，弱读叹词衔接，未完悬念语调微扬"
+      }
     },
     {
       "id": "c7",
@@ -99,7 +147,16 @@
           "type": "contraction",
           "note": "动词词尾 -st 与 du 紧缩连读，t 音常被省略或与 d 融合。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Brot",
+          "möchtest",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "名词动词与人名重读，小品词denn与代词轻读，特殊问句降调"
+      }
     },
     {
       "id": "c8",
@@ -107,7 +164,14 @@
       "startTime": 28.08,
       "endTime": 29.2,
       "german": "– Das.",
-      "chinese": "– 这个。"
+      "chinese": "– 这个。",
+      "rhythm": {
+        "stressed": [
+          "Das"
+        ],
+        "contour": "↘",
+        "note": "指示代词作指代核心重读，干脆利落指明对象，降调收尾"
+      }
     },
     {
       "id": "c9",
@@ -115,7 +179,14 @@
       "startTime": 29.48,
       "endTime": 30.32,
       "german": "– Hm.",
-      "chinese": "– 嗯。"
+      "chinese": "– 嗯。",
+      "rhythm": {
+        "stressed": [
+          "Hm"
+        ],
+        "contour": "↘",
+        "note": "单字沉吟应答，鼻音短促平稳，句末平缓降调收尾"
+      }
     },
     {
       "id": "c10",
@@ -123,7 +194,14 @@
       "startTime": 31.2,
       "endTime": 32.28,
       "german": "Ja.",
-      "chinese": "好吧。"
+      "chinese": "好吧。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "简短确认应答重读，语气平实自然，直接降调收尾"
+      }
     },
     {
       "id": "c11",
@@ -145,7 +223,17 @@
           "type": "linking",
           "note": "und 尾音与 ein 跨词连音，弱化词首喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "denke",
+          "nehme",
+          "Weißbrot",
+          "Vollkornbrot"
+        ],
+        "contour": "↘",
+        "note": "动词与两类面包复合词重读，代词冠词轻读压缩，句末降调"
+      }
     },
     {
       "id": "c12",
@@ -167,7 +255,14 @@
           "type": "linking",
           "note": "两个相邻元音在口语中弱化喉塞音，顺滑过渡不停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sicher"
+        ],
+        "contour": "↗",
+        "note": "表语形容词核心重读，系动词代词与副词轻读，疑问句上扬"
+      }
     },
     {
       "id": "c13",
@@ -175,7 +270,14 @@
       "startTime": 41.04,
       "endTime": 41.92,
       "german": "– Ja.",
-      "chinese": "– 确定。"
+      "chinese": "– 确定。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单字肯定答复清晰重读，态度明确，句末降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -183,7 +285,14 @@
       "startTime": 42.12,
       "endTime": 43.28,
       "german": "Danke!",
-      "chinese": "谢谢！"
+      "chinese": "谢谢！",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "单字礼貌致谢重读，重音落于首音节，感叹降调收尾"
+      }
     },
     {
       "id": "c15",
@@ -199,7 +308,15 @@
           "type": "linking",
           "note": "词尾 f 与弱读代词 es 直接连读，店员高频问候语常一口气带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sonst",
+          "sein"
+        ],
+        "contour": "↗",
+        "note": "关键副词sonst核心重读，情态动词与代词轻读，一般疑问上扬"
+      }
     },
     {
       "id": "c16",
@@ -207,7 +324,14 @@
       "startTime": 51.44,
       "endTime": 53.08,
       "german": "– Och ja,",
-      "chinese": "– 哦，对，"
+      "chinese": "– 哦，对，",
+      "rhythm": {
+        "stressed": [
+          "ja"
+        ],
+        "contour": "↗",
+        "note": "语气词轻起接肯定词，表达想起补充事项，语调微扬续接"
+      }
     },
     {
       "id": "c17",
@@ -223,7 +347,17 @@
           "type": "assimilation",
           "note": "词尾 -el 和 -en 在口语中弱化为成音节辅音 l̩ 与 n̩，轻快带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zwei",
+          "Stück",
+          "Apfelkuchen",
+          "Nico"
+        ],
+        "contour": "↗",
+        "note": "数量词复合名词与人名重读，虚拟式与冠词轻读，反问句上扬"
+      }
     },
     {
       "id": "c18",
@@ -231,7 +365,14 @@
       "startTime": 57.84,
       "endTime": 58.72,
       "german": "– Ja.",
-      "chinese": "– 好。"
+      "chinese": "– 好。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单字赞同应答重读，简短有力配合对方，句末降调收尾"
+      }
     },
     {
       "id": "c19",
@@ -239,7 +380,15 @@
       "startTime": 59.8,
       "endTime": 61.16,
       "german": "– Alles klar.",
-      "chinese": "– 好的，没问题。"
+      "chinese": "– 好的，没问题。",
+      "rhythm": {
+        "stressed": [
+          "Alles",
+          "klar"
+        ],
+        "contour": "↘",
+        "note": "固定短语以klar为核心重读，节奏紧凑，确认降调收尾"
+      }
     },
     {
       "id": "c20",
@@ -247,7 +396,16 @@
       "startTime": 63.32,
       "endTime": 66.0,
       "german": "Zwei Stück Apfelkuchen …",
-      "chinese": "两块苹果蛋糕……"
+      "chinese": "两块苹果蛋糕……",
+      "rhythm": {
+        "stressed": [
+          "Zwei",
+          "Stück",
+          "Apfelkuchen"
+        ],
+        "contour": "↗",
+        "note": "数词量词与糕点名词重读，核对点单内容，未完待续微扬"
+      }
     },
     {
       "id": "c21",
@@ -269,7 +427,16 @@
           "type": "linking",
           "note": "noch 尾音 ch 与 etwas 词首元音连读，听感接近 no-chet-was。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sonst",
+          "etwas",
+          "tun"
+        ],
+        "contour": "↗",
+        "note": "副词与实义动词重读，情态动词代词与介词轻读，问句上扬"
+      }
     },
     {
       "id": "c22",
@@ -277,7 +444,15 @@
       "startTime": 73.88,
       "endTime": 75.52,
       "german": "– Nein, danke.",
-      "chinese": "– 不用了，谢谢。"
+      "chinese": "– 不用了，谢谢。",
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "danke"
+        ],
+        "contour": "↘",
+        "note": "否定词与致谢词依次重读，礼貌婉拒，句末平稳降调收尾"
+      }
     },
     {
       "id": "c23",
@@ -293,7 +468,16 @@
           "type": "elision",
           "note": "macht 尾音 t 在同部位辅音 d 前常省略或只做无声闭塞，顺势发出 dann。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "macht",
+          "8,60",
+          "Euro"
+        ],
+        "contour": "↘",
+        "note": "动词后稍作停顿再重读总价，代词副词轻读，报数降调收尾"
+      }
     },
     {
       "id": "c24",
@@ -301,7 +485,16 @@
       "startTime": 82.36,
       "endTime": 83.96,
       "german": "– So. – Danke schön.",
-      "chinese": "– 给您。 – 非常感谢。"
+      "chinese": "– 给您。 – 非常感谢。",
+      "rhythm": {
+        "stressed": [
+          "So",
+          "Danke",
+          "schön"
+        ],
+        "contour": "↘",
+        "note": "提示词与致谢短语清晰重读，节奏自然切换，句末降调收尾"
+      }
     },
     {
       "id": "c25",
@@ -309,7 +502,15 @@
       "startTime": 87.8,
       "endTime": 89.72,
       "german": "Und 1,40 zurück.",
-      "chinese": "找您 1.40 欧元。"
+      "chinese": "找您 1.40 欧元。",
+      "rhythm": {
+        "stressed": [
+          "1,40",
+          "zurück"
+        ],
+        "contour": "↘",
+        "note": "找零数字与副词重读，连词轻读弱化，交代零钱降调收尾"
+      }
     },
     {
       "id": "c26",
@@ -325,7 +526,14 @@
           "type": "linking",
           "note": "und 尾音与 Ihr 词首元音连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Apfelkuchen"
+        ],
+        "contour": "↘",
+        "note": "核心复合名词首部重读，连词与物主代词轻读，句末降调"
+      }
     },
     {
       "id": "c27",
@@ -333,7 +541,15 @@
       "startTime": 96.28,
       "endTime": 97.36,
       "german": "– Danke schön.",
-      "chinese": "– 非常感谢。"
+      "chinese": "– 非常感谢。",
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "schön"
+        ],
+        "contour": "↘",
+        "note": "礼貌致谢词组重读，重音落在Danke首音节，降调收尾"
+      }
     },
     {
       "id": "c28",
@@ -349,7 +565,16 @@
           "type": "linking",
           "note": "hier 尾音与元音起首的 immer 连读，带出轻微 r 音衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "dauert",
+          "immer",
+          "lange"
+        ],
+        "contour": "↘",
+        "note": "动词与时间程度副词重读，代词弱读压缩，抱怨语气降调"
+      }
     },
     {
       "id": "c29",
@@ -357,7 +582,14 @@
       "startTime": 100.0,
       "endTime": 100.72,
       "german": "– Ja.",
-      "chinese": "– 是啊。"
+      "chinese": "– 是啊。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单字附和应答重读，语气平淡认同，句末直接降调收尾"
+      }
     }
   ]
 }

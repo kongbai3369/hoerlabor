@@ -11,7 +11,14 @@
       "startTime": 9.52,
       "endTime": 11.12,
       "german": "– Unsere Öffnungszeiten?",
-      "chinese": "– 我们的营业时间吗？"
+      "chinese": "– 我们的营业时间吗？",
+      "rhythm": {
+        "stressed": [
+          "Öffnungszeiten"
+        ],
+        "contour": "↗",
+        "note": "复合名词重读首音节，物主冠词Unsere轻读；问句上扬"
+      }
     },
     {
       "id": "c2",
@@ -33,7 +40,17 @@
           "type": "elision",
           "note": "数字连读中 `und` 尾音 `d` 常弱化脱落，词尾 `-ig` 发轻擦音 `[ɪç]`，连贯快读即可。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Dienstag",
+          "Sonntag",
+          "neun",
+          "geöffnet"
+        ],
+        "contour": "↘",
+        "note": "星期、时间数词与分词geöffnet重读，介词轻读；降调"
+      }
     },
     {
       "id": "c3",
@@ -49,7 +66,16 @@
           "type": "assimilation",
           "note": "日常快语速中 `haben` 常同化为 `ham`，与后面的 `wir` 顺滑连读，注意轻量带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Montag",
+          "leider",
+          "geschlossen"
+        ],
+        "contour": "↘",
+        "note": "星期、副词leider与分词重读，助动词与代词轻读；降调"
+      }
     },
     {
       "id": "c4",
@@ -57,7 +83,14 @@
       "startTime": 19.36,
       "endTime": 19.96,
       "german": "Ja!",
-      "chinese": "好的！"
+      "chinese": "好的！",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单音节确认应答词重读，语气明快干脆；句末降调"
+      }
     },
     {
       "id": "c5",
@@ -65,7 +98,14 @@
       "startTime": 20.8,
       "endTime": 21.8,
       "german": "Danke!",
-      "chinese": "谢谢！"
+      "chinese": "谢谢！",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "礼貌谢词重读首音节，尾音轻收；句末降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -73,7 +113,14 @@
       "startTime": 22.6,
       "endTime": 23.04,
       "german": "Tschüss!",
-      "chinese": "再见！"
+      "chinese": "再见！",
+      "rhythm": {
+        "stressed": [
+          "Tschüss"
+        ],
+        "contour": "↘",
+        "note": "告别语单字重读，语气轻松干脆；句末降调收尾"
+      }
     },
     {
       "id": "c7",
@@ -95,7 +142,16 @@
           "type": "linking",
           "note": "`noch` 尾音 `[x]` 与元音开头的 `eine` 弱化喉塞音直接连读，听起来像 `no-cheine`。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Magst",
+          "Limonade",
+          "Nico"
+        ],
+        "contour": "↗",
+        "note": "动词、饮品名词与人名重读，冠词代词轻读；问句上扬"
+      }
     },
     {
       "id": "c8",
@@ -111,7 +167,16 @@
           "type": "linking",
           "note": "副词 `noch` 的擦音 `[x]` 与 `eine` 连缀，弱化元音前的喉塞音，顺滑过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nehme",
+          "noch",
+          "Limonade"
+        ],
+        "contour": "↘",
+        "note": "实义动词、副词noch与名词重读，功能词轻读；降调"
+      }
     },
     {
       "id": "c9",
@@ -127,7 +192,15 @@
           "type": "linking",
           "note": "`es` 尾音 `s` 与 `ist` 首元音连读，且句末 `ist` 尾音 `t` 常轻读，听感接近 `e-sis`。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zwölf",
+          "Uhr"
+        ],
+        "contour": "↘",
+        "note": "整点数词zwölf主重读，引导词与系动词轻读；降调"
+      }
     },
     {
       "id": "c10",
@@ -143,7 +216,16 @@
           "type": "elision",
           "note": "词尾复辅音 `-tzt` 在日常口语中常省略末尾的 `t`，读作 `jetz`，收音干脆不拖沓。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mittagsangebot",
+          "beginnt",
+          "jetzt"
+        ],
+        "contour": "↘",
+        "note": "复合名词、动词与时间副词重读，连词冠词轻读；降调"
+      }
     },
     {
       "id": "c11",
@@ -151,7 +233,14 @@
       "startTime": 34.68,
       "endTime": 35.2,
       "german": "– Ja!",
-      "chinese": "– 好啊！"
+      "chinese": "– 好啊！",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单字欣喜应答重读，语气饱满积极；句末降调收尾"
+      }
     },
     {
       "id": "c12",
@@ -167,7 +256,15 @@
           "type": "contraction",
           "note": "`gibt es` 缩略为 `gibt’s` 后，口语中 `t` 音常被省略，直接读成 `gibs`，短促收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gibt’s",
+          "heute"
+        ],
+        "contour": "↘",
+        "note": "动词与时间副词heute重读，小品词denn轻读；降调"
+      }
     },
     {
       "id": "c13",
@@ -189,7 +286,17 @@
           "type": "elision",
           "note": "连词 `und` 在辅音 `k` 前常弱读并省去词尾 `d`，读作轻短的 `un`，起到连接节奏作用。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Heute",
+          "Rouladen",
+          "Rotkraut",
+          "Kartoffeln"
+        ],
+        "contour": "↗",
+        "note": "时间词与菜名名词重读，介词连词轻读；列举未完上扬"
+      }
     },
     {
       "id": "c14",
@@ -197,7 +304,23 @@
       "startTime": 41.96,
       "endTime": 43.32,
       "german": "oder Fisch mit Gemüse",
-      "chinese": "，或者鱼肉配蔬菜"
+      "chinese": "，或者鱼肉配蔬菜",
+      "liaisons": [
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fisch",
+          "Gemüse"
+        ],
+        "contour": "↗",
+        "note": "菜名名词Fisch与Gemüse重读，连词介词轻读；微扬"
+      }
     },
     {
       "id": "c15",
@@ -205,7 +328,23 @@
       "startTime": 43.68,
       "endTime": 46.52,
       "german": "oder die türkische Linsensuppe.",
-      "chinese": "，或者土耳其扁豆汤。"
+      "chinese": "，或者土耳其扁豆汤。",
+      "liaisons": [
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "türkische",
+          "Linsensuppe"
+        ],
+        "contour": "↘",
+        "note": "定语形容词与汤品名词重读，连词冠词轻读；末项降调"
+      }
     },
     {
       "id": "c16",
@@ -220,8 +359,23 @@
           "spoken": "neh-mich [ˈneːm‿ɪç]",
           "type": "linking",
           "note": "动词词尾 `-e` 在口语中常脱落，使 `nehm` 的尾音 `m` 直接与 `ich` 连读成 `neh-mich`。"
+        },
+        {
+          "phrase": "Vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vielleicht",
+          "nehme",
+          "Fisch"
+        ],
+        "contour": "↗",
+        "note": "副词、动词与名词Fisch重读，冠词迟疑停顿；句末微扬"
+      }
     },
     {
       "id": "c17",
@@ -229,7 +383,15 @@
       "startTime": 50.4,
       "endTime": 51.92,
       "german": "Nein, die Suppe …",
-      "chinese": "不，还是点汤吧……"
+      "chinese": "不，还是点汤吧……",
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "Suppe"
+        ],
+        "contour": "↗",
+        "note": "否定词与名词Suppe重读，冠词die轻读；犹豫未完微扬"
+      }
     },
     {
       "id": "c18",
@@ -237,7 +399,14 @@
       "startTime": 52.08,
       "endTime": 53.4,
       "german": "Oder warte!",
-      "chinese": "还是等等！"
+      "chinese": "还是等等！",
+      "rhythm": {
+        "stressed": [
+          "warte"
+        ],
+        "contour": "↘",
+        "note": "祈使动词warte主重读，连词Oder轻读；句末降调"
+      }
     },
     {
       "id": "c19",
@@ -245,7 +414,16 @@
       "startTime": 53.44,
       "endTime": 56.76,
       "german": "Die Rouladen, ich nehme die Rouladen.",
-      "chinese": "牛肉卷，我要点牛肉卷。"
+      "chinese": "牛肉卷，我要点牛肉卷。",
+      "rhythm": {
+        "stressed": [
+          "Rouladen",
+          "nehme",
+          "Rouladen"
+        ],
+        "contour": "↘",
+        "note": "重复点餐名词与动词重读，冠词代词轻读压缩；降调"
+      }
     },
     {
       "id": "c20",
@@ -253,7 +431,14 @@
       "startTime": 56.8,
       "endTime": 57.72,
       "german": "– Sicher?",
-      "chinese": "– 确定吗？"
+      "chinese": "– 确定吗？",
+      "rhythm": {
+        "stressed": [
+          "Sicher"
+        ],
+        "contour": "↗",
+        "note": "确认形容词重读首音节，语气略带疑虑；句末上扬"
+      }
     },
     {
       "id": "c21",
@@ -261,7 +446,15 @@
       "startTime": 58.28,
       "endTime": 59.32,
       "german": "– Bitte schön.",
-      "chinese": "– 请慢用。"
+      "chinese": "– 请慢用。",
+      "rhythm": {
+        "stressed": [
+          "Bitte",
+          "schön"
+        ],
+        "contour": "↘",
+        "note": "礼貌用语重读Bitte与schön，节奏柔和；句末降调"
+      }
     },
     {
       "id": "c22",
@@ -277,7 +470,17 @@
           "type": "linking",
           "note": "问句末尾 `ist` 的尾音 `t` 与 `es` 连读，弱化 `es` 前喉塞音，常连成紧凑的 `is-tes`。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "Entschuldigung",
+          "viel",
+          "Uhr"
+        ],
+        "contour": "↘",
+        "note": "礼貌词与时间词重读，系动词与疑问词轻读；特殊问句降调"
+      }
     },
     {
       "id": "c23",
@@ -293,7 +496,15 @@
           "type": "linking",
           "note": "句首 `Es` 尾音 `s` 与 `ist` 连读成 `e-sist`，注意 `ist` 末尾 `t` 轻读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zwölf",
+          "Uhr"
+        ],
+        "contour": "↘",
+        "note": "数词zwölf与Uhr重读，代词Es与ist轻读；降调"
+      }
     },
     {
       "id": "c24",
@@ -308,8 +519,22 @@
           "spoken": "war-tes-tauf [ˈvaʁtəst‿aʊ̯f]",
           "type": "linking",
           "note": "动词词尾 `st` 与介词 `auf` 元音连读，弱化喉塞音，整句语调在句末 `oder` 上扬。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wartest",
+          "Lisa"
+        ],
+        "contour": "↗",
+        "note": "动词与人名Lisa重读，句末oder上扬确认"
+      }
     },
     {
       "id": "c25",
@@ -317,7 +542,14 @@
       "startTime": 66.32,
       "endTime": 66.88,
       "german": "– Mhm.",
-      "chinese": "– 嗯。"
+      "chinese": "– 嗯。",
+      "rhythm": {
+        "stressed": [
+          "Mhm"
+        ],
+        "contour": "↘",
+        "note": "鼻音应答词轻缓重读，表肯定回应；句末平稳降调"
+      }
     },
     {
       "id": "c26",
@@ -332,8 +564,24 @@
           "spoken": "hal-beins [halp‿ˈaɪ̯ns]",
           "type": "linking",
           "note": "`halb` 虽单独读作清音 `p` 结尾，但快读与 `eins` 连音时常带出轻浊化过渡，像 `hal-beins`。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kommt",
+          "Viertel",
+          "zwölf",
+          "eins"
+        ],
+        "contour": "↘",
+        "note": "动词与两组时刻词重读，前项微升、后项降调收尾"
+      }
     },
     {
       "id": "c27",
@@ -341,7 +589,15 @@
       "startTime": 69.28,
       "endTime": 70.64,
       "german": "– Um halb zwölf.",
-      "chinese": "– 十一点半。"
+      "chinese": "– 十一点半。",
+      "rhythm": {
+        "stressed": [
+          "halb",
+          "zwölf"
+        ],
+        "contour": "↘",
+        "note": "时刻词halb与zwölf重读，介词Um轻读；句末降调"
+      }
     },
     {
       "id": "c28",
@@ -357,7 +613,15 @@
           "type": "assimilation",
           "note": "两个齿龈音相邻，`ist` 尾音 `t` 在 `sie` 前常脱落同化，连读成干脆的 `is-sie`。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "normalerweise",
+          "pünktlich"
+        ],
+        "contour": "↘",
+        "note": "频率副词与形容词重读，系动词与代词轻读；句末降调"
+      }
     },
     {
       "id": "c29",
@@ -370,10 +634,19 @@
         {
           "phrase": "Hier ist",
           "spoken": "hie-rist [hiːɐ̯‿ˈɪst]",
-          "type": "linking",
+          "type": "reduction",
           "note": "`Hier` 词尾央化过渡到 `ist` 首元音，弱化喉塞音，听感接近 `hie-rist`。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Marek",
+          "Hier",
+          "Tarek"
+        ],
+        "contour": "↘",
+        "note": "店名、地点词与人名重读，冠词与ist轻读；降调报号"
+      }
     },
     {
       "id": "c30",
@@ -381,7 +654,15 @@
       "startTime": 77.08,
       "endTime": 78.56,
       "german": "Hallo, Lisa!",
-      "chinese": "你好，丽莎！"
+      "chinese": "你好，丽莎！",
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Lisa"
+        ],
+        "contour": "↘",
+        "note": "问候词与人名清晰重读，语气亲切自然；句末降调"
+      }
     },
     {
       "id": "c31",
@@ -389,7 +670,14 @@
       "startTime": 79.96,
       "endTime": 81.4,
       "german": "Nico?",
-      "chinese": "尼科吗？"
+      "chinese": "尼科吗？",
+      "rhythm": {
+        "stressed": [
+          "Nico"
+        ],
+        "contour": "↗",
+        "note": "人名重读首音节，用于电话确认对方身份；句末上扬"
+      }
     },
     {
       "id": "c32",
@@ -405,7 +693,14 @@
           "type": "elision",
           "note": "高频词 `ist` 在快语速中常省去词尾 `t`，弱读为 `is`，与后面的 `hier` 自然衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hier"
+        ],
+        "contour": "↘",
+        "note": "地点副词hier核心重读，应答词与代词轻读；降调"
+      }
     },
     {
       "id": "c33",
@@ -421,7 +716,17 @@
           "type": "elision",
           "note": "口语中动词 `sage` 词尾 `-e` 常弱化或直接与 `es` 融合成 `sa-ges`，读起来更紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sage",
+          "Nico",
+          "gleich",
+          "Tschüss"
+        ],
+        "contour": "↘",
+        "note": "动词、人名与告别词重读，代词介词轻读；句末降调"
+      }
     },
     {
       "id": "c34",
@@ -429,7 +734,15 @@
       "startTime": 89.6,
       "endTime": 90.52,
       "german": "– War das Lisa?",
-      "chinese": "– 是丽莎打来的吗？"
+      "chinese": "– 是丽莎打来的吗？",
+      "rhythm": {
+        "stressed": [
+          "War",
+          "Lisa"
+        ],
+        "contour": "↗",
+        "note": "动词与人名Lisa重读，指示代词das轻读；问句上扬"
+      }
     },
     {
       "id": "c35",
@@ -445,7 +758,17 @@
           "type": "linking",
           "note": "介词 `vor` 词尾弱化 `r` 与 `eins` 直接连读，听感如同 `vo-reins`，避免生硬停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kommt",
+          "Viertel",
+          "eins",
+          "12:45"
+        ],
+        "contour": "↘",
+        "note": "动词与两次时刻表达重读，介词代词轻读；句末降调"
+      }
     },
     {
       "id": "c36",
@@ -453,7 +776,17 @@
       "startTime": 97.84,
       "endTime": 102.76,
       "german": "Ich meine: Sie kommt in 45 Minuten. Das Bewerbungsgespräch dauert länger.",
-      "chinese": "我是说：她四十五分钟后才到。求职面试时间比较长。"
+      "chinese": "我是说：她四十五分钟后才到。求职面试时间比较长。",
+      "rhythm": {
+        "stressed": [
+          "45",
+          "Minuten",
+          "Bewerbungsgespräch",
+          "länger"
+        ],
+        "contour": "↘",
+        "note": "时长词、复合名词与比较级重读，虚词轻读；句末降调"
+      }
     },
     {
       "id": "c37",
@@ -461,7 +794,15 @@
       "startTime": 102.8,
       "endTime": 104.64,
       "german": "– Okay, ich verstehe.",
-      "chinese": "– 好的，我明白了。"
+      "chinese": "– 好的，我明白了。",
+      "rhythm": {
+        "stressed": [
+          "Okay",
+          "verstehe"
+        ],
+        "contour": "↘",
+        "note": "应答词与动词verstehe重读，代词ich轻读；降调"
+      }
     },
     {
       "id": "c38",
@@ -477,7 +818,14 @@
           "type": "linking",
           "note": "系动词 `bin` 尾音 `n` 与 `übrigens` 首元音 `ü` 自然连读，听感接近 `bi-nübrigens`。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tarek"
+        ],
+        "contour": "↘",
+        "note": "核心人名Tarek重读，主系词与过渡副词轻读；降调"
+      }
     },
     {
       "id": "c39",
@@ -485,7 +833,15 @@
       "startTime": 106.0,
       "endTime": 107.76,
       "german": "– Hallo, ich bin Nico!",
-      "chinese": "– 你好，我是尼科！"
+      "chinese": "– 你好，我是尼科！",
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "问候词与人名Nico重读，主系词ich bin轻读；降调"
+      }
     },
     {
       "id": "c40",
@@ -500,8 +856,23 @@
           "spoken": "kanns-du / kanns-te [kanst‿duː]",
           "type": "contraction",
           "note": "`kannst` 尾音 `t` 在 `du` 前常弱化脱落，口语连读为 `kanns-du` 或弱读成 `kanns-te`。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "kannst",
+          "helfen"
+        ],
+        "contour": "↗",
+        "note": "人名、情态动词与实义动词重读，代词轻读；问句上扬"
+      }
     },
     {
       "id": "c41",
@@ -509,7 +880,14 @@
       "startTime": 112.44,
       "endTime": 114.08,
       "german": "– Ja, gerne.",
-      "chinese": "– 好的，很乐意！"
+      "chinese": "– 好的，很乐意！",
+      "rhythm": {
+        "stressed": [
+          "gerne"
+        ],
+        "contour": "↘",
+        "note": "副词gerne重读表乐意，应答词Ja轻带过；句末降调"
+      }
     }
   ]
 }

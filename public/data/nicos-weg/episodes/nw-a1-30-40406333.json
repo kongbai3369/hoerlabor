@@ -25,7 +25,17 @@
           "type": "elision",
           "note": "动词词尾 -t 在 sie 前弱读脱落，避免塞擦音与擦音连续碰撞。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "steht",
+          "sieben",
+          "auf",
+          "Zähne"
+        ],
+        "contour": "↘",
+        "note": "介词um与代词sie轻读，时间、前缀及名词重读降调"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +51,16 @@
           "type": "linking",
           "note": "Das 词尾 -s 与 ist 首元音连读，日常口语中常紧贴带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wichtig",
+          "Emma",
+          "okay"
+        ],
+        "contour": "↗",
+        "note": "代词与系动词轻读，句末okay上扬表叮嘱确认"
+      }
     },
     {
       "id": "c3",
@@ -57,7 +76,16 @@
           "type": "elision",
           "note": "putze 词尾弱音 -e 在 immer 前常省音脱落并直接连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "putze",
+          "immer",
+          "Zähne"
+        ],
+        "contour": "↘",
+        "note": "代词与物主词轻读，动词、频率词与名词重读降调"
+      }
     },
     {
       "id": "c4",
@@ -65,7 +93,23 @@
       "startTime": 13.28,
       "endTime": 14.44,
       "german": "– Immer oder manchmal?",
-      "chinese": "– 每次都刷，还是有时候刷？"
+      "chinese": "– 每次都刷，还是有时候刷？",
+      "liaisons": [
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Immer",
+          "manchmal"
+        ],
+        "contour": "↗",
+        "note": "连词oder轻读，两频率词对比重读且句末上扬"
+      }
     },
     {
       "id": "c5",
@@ -81,7 +125,15 @@
           "type": "linking",
           "note": "Fast 词尾 -t 与 immer 首元音轻度连读，喉塞音减弱。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fast",
+          "immer"
+        ],
+        "contour": "↘",
+        "note": "限定词与频率词先后重读，句末平稳降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -89,7 +141,14 @@
       "startTime": 15.56,
       "endTime": 16.64,
       "german": "– Okay …",
-      "chinese": "– 好吧……"
+      "chinese": "– 好吧……",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↗",
+        "note": "第二音节重读并略微拉长，微扬表示半信半疑"
+      }
     },
     {
       "id": "c7",
@@ -105,7 +164,17 @@
           "type": "linking",
           "note": "isst 词尾 -t 与 Emma 首元音连读，保持语流顺滑不断句。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Frühstück",
+          "normalerweise",
+          "Müsli",
+          "Milch"
+        ],
+        "contour": "↘",
+        "note": "介冠词zum/mit与动词轻顺，主食名词重读降调"
+      }
     },
     {
       "id": "c8",
@@ -127,7 +196,16 @@
           "type": "assimilation",
           "note": "einen 词尾 -en 弱化同化，并与 Apfel 首元音顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "manchmal",
+          "isst",
+          "Apfel"
+        ],
+        "contour": "↘",
+        "note": "连词、代词与冠词轻读，频率词、动词与名词重读"
+      }
     },
     {
       "id": "c9",
@@ -143,7 +221,16 @@
           "type": "contraction",
           "note": "gibt es 在快语速口语中常紧缩连读，听感接近 gibts。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mittagessen",
+          "oft",
+          "Gemüse"
+        ],
+        "contour": "↘",
+        "note": "连词、介词zum与gibt es轻读，实词重读降调"
+      }
     },
     {
       "id": "c10",
@@ -151,7 +238,14 @@
       "startTime": 26.84,
       "endTime": 28.08,
       "german": "– Gemüse?",
-      "chinese": "– 蔬菜？"
+      "chinese": "– 蔬菜？",
+      "rhythm": {
+        "stressed": [
+          "Gemüse"
+        ],
+        "contour": "↗",
+        "note": "词干第二音节重读，单字复述疑问语调明显上扬"
+      }
     },
     {
       "id": "c11",
@@ -159,7 +253,14 @@
       "startTime": 28.44,
       "endTime": 29.84,
       "german": "– Ja, Gemüse ...",
-      "chinese": "– 对，蔬菜……"
+      "chinese": "– 对，蔬菜……",
+      "rhythm": {
+        "stressed": [
+          "Gemüse"
+        ],
+        "contour": "↗",
+        "note": "确认词ja略顿，名词重读后留白悬停微扬引出下文"
+      }
     },
     {
       "id": "c12",
@@ -167,7 +268,16 @@
       "startTime": 34.16,
       "endTime": 37.6,
       "german": "Tomaten, Salat, Brokkoli.",
-      "chinese": "西红柿、生菜、西兰花。"
+      "chinese": "西红柿、生菜、西兰花。",
+      "rhythm": {
+        "stressed": [
+          "Tomaten",
+          "Salat",
+          "Brokkoli"
+        ],
+        "contour": "↘",
+        "note": "列举名词前两项略扬衔接，末项重读后降调收尾"
+      }
     },
     {
       "id": "c13",
@@ -183,7 +293,15 @@
           "type": "contraction",
           "note": "gibt es 在日常口语中高度紧缩，es 常弱化并紧贴前词发成 gibts。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mittagessen",
+          "zwölf"
+        ],
+        "contour": "↘",
+        "note": "gibt es与介词um轻读带过，名词与时间重读降调"
+      }
     },
     {
       "id": "c14",
@@ -199,7 +317,17 @@
           "type": "linking",
           "note": "macht 词尾 -t 与 Emma 首元音连读，弱化停顿感。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zwei",
+          "drei",
+          "normalerweise",
+          "Hausaufgaben"
+        ],
+        "contour": "↘",
+        "note": "介词与动词轻读，时间段数词及句末名词重读降调"
+      }
     },
     {
       "id": "c15",
@@ -215,7 +343,17 @@
           "type": "elision",
           "note": "übt 词尾 -t 在 sie 前弱读脱落，使辅音衔接更流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "vier",
+          "fünf",
+          "übt",
+          "Flöte"
+        ],
+        "contour": "↘",
+        "note": "连词、介词与代词轻读，时间点与乐器练习重读降调"
+      }
     },
     {
       "id": "c16",
@@ -223,7 +361,14 @@
       "startTime": 46.84,
       "endTime": 48.04,
       "german": "Ich kontrolliere das!",
-      "chinese": "我可是会检查的！"
+      "chinese": "我可是会检查的！",
+      "rhythm": {
+        "stressed": [
+          "kontrolliere"
+        ],
+        "contour": "↘",
+        "note": "人称与指示代词轻读，动词重音在-ie-后降调收尾"
+      }
     },
     {
       "id": "c17",
@@ -231,7 +376,14 @@
       "startTime": 48.08,
       "endTime": 48.92,
       "german": "– Ja, ja …",
-      "chinese": "– 知道啦，知道啦……"
+      "chinese": "– 知道啦，知道啦……",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↗",
+        "note": "叠词轻快带过，尾音拉长微扬呈敷衍停顿感"
+      }
     },
     {
       "id": "c18",
@@ -253,7 +405,17 @@
           "type": "contraction",
           "note": "动词词尾 -st 与 du 融合缩合，du 在快语速中常弱化为 -te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "siehst",
+          "fern",
+          "Spielen",
+          "auf"
+        ],
+        "contour": "↘",
+        "note": "连词、代词与介冠词轻读，可分前缀fern/auf重读"
+      }
     },
     {
       "id": "c19",
@@ -268,8 +430,22 @@
           "spoken": "ha-bm̩ / ham [ˈhaːbm̩ / ham]",
           "type": "assimilation",
           "note": "词尾 -en 在 b 后同化为双唇鼻音 [m̩]，快读时常听成 ham。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "möchte",
+          "Chaos"
+        ],
+        "contour": "↘",
+        "note": "代词、副词hier与kein轻读，核心名词Chaos重读"
+      }
     },
     {
       "id": "c20",
@@ -277,7 +453,14 @@
       "startTime": 54.12,
       "endTime": 55.48,
       "german": "– Kein Problem.",
-      "chinese": "– 没问题。"
+      "chinese": "– 没问题。",
+      "rhythm": {
+        "stressed": [
+          "Problem"
+        ],
+        "contour": "↘",
+        "note": "冠词kein轻读带过，核心名词重读并降调收尾"
+      }
     },
     {
       "id": "c21",
@@ -285,7 +468,14 @@
       "startTime": 55.72,
       "endTime": 56.56,
       "german": "– Ich weiß.",
-      "chinese": "– 我知道。"
+      "chinese": "– 我知道。",
+      "rhythm": {
+        "stressed": [
+          "weiß"
+        ],
+        "contour": "↘",
+        "note": "主语代词ich轻读压缩，动词重读并干脆降调"
+      }
     },
     {
       "id": "c22",
@@ -301,7 +491,16 @@
           "type": "linking",
           "note": "ist 词尾 -t 与不定冠词 ein 首元音连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Morgen",
+          "super",
+          "Tag"
+        ],
+        "contour": "↘",
+        "note": "系动词与冠词ein轻读，时间、形容词与名词重读"
+      }
     },
     {
       "id": "c23",
@@ -309,7 +508,15 @@
       "startTime": 60.44,
       "endTime": 61.64,
       "german": "– Danke, Nico!",
-      "chinese": "– 谢谢你，尼科！"
+      "chinese": "– 谢谢你，尼科！",
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "致谢词与人名首音节重读，句末热情降调收尾"
+      }
     },
     {
       "id": "c24",
@@ -324,8 +531,24 @@
           "spoken": "zu-mAbendessen [tsʊm‿ˈaːbn̩tʔɛsn̩]",
           "type": "linking",
           "note": "缩合介词 zum 尾音 -m 与 Abendessen 首元音连读，且 -en 弱化。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "morgen",
+          "sechs",
+          "Abendessen",
+          "Hause"
+        ],
+        "contour": "↘",
+        "note": "代词、系动词与介冠词轻读压缩，时间地点重读降调"
+      }
     }
   ]
 }

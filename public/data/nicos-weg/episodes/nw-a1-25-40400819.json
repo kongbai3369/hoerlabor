@@ -11,7 +11,14 @@
       "startTime": 10.84,
       "endTime": 11.48,
       "german": "– Nico?",
-      "chinese": "– 尼科？"
+      "chinese": "– 尼科？",
+      "rhythm": {
+        "stressed": [
+          "Nico"
+        ],
+        "contour": "↗",
+        "note": "呼唤人名重读首音节，句末声调上扬表询问"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +26,14 @@
       "startTime": 11.52,
       "endTime": 12.68,
       "german": "– Hmm?",
-      "chinese": "– 嗯？"
+      "chinese": "– 嗯？",
+      "rhythm": {
+        "stressed": [
+          "Hmm"
+        ],
+        "contour": "↗",
+        "note": "应答感叹词拉长并上扬，表示疑惑回应"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +49,15 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化同化为鼻音，与后面的 ein 顺滑连读，不要刻意停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "haben",
+          "Problem"
+        ],
+        "contour": "↘",
+        "note": "代词与冠词轻读压缩，重音落句末名词并降调"
+      }
     },
     {
       "id": "c4",
@@ -43,7 +65,14 @@
       "startTime": 16.4,
       "endTime": 17.6,
       "german": "– Ein Problem?",
-      "chinese": "– 什么问题？"
+      "chinese": "– 什么问题？",
+      "rhythm": {
+        "stressed": [
+          "Problem"
+        ],
+        "contour": "↗",
+        "note": "不定冠词ein轻读，核心名词重读且尾音上扬"
+      }
     },
     {
       "id": "c5",
@@ -51,7 +80,14 @@
       "startTime": 17.68,
       "endTime": 19.64,
       "german": "– Ja, ein Problem.",
-      "chinese": "– 对，是有个问题。"
+      "chinese": "– 对，是有个问题。",
+      "rhythm": {
+        "stressed": [
+          "Problem"
+        ],
+        "contour": "↘",
+        "note": "确认词略顿，冠词轻读，重音落Problem降调"
+      }
     },
     {
       "id": "c6",
@@ -67,7 +103,17 @@
           "type": "elision",
           "note": "kannst 词尾的 t 在辅音 n 前常被吞音弱化，连起来读作 kanns nur。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zwei",
+          "Tage",
+          "WG",
+          "bleiben"
+        ],
+        "contour": "↘",
+        "note": "情态词、小品词与介冠词轻读，数词实词重读"
+      }
     },
     {
       "id": "c7",
@@ -89,7 +135,15 @@
           "type": "contraction",
           "note": "动词第二人称词尾 -st 与弱读代词 du 缩合，听起来接近 ver-stehs-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "umziehen",
+          "Verstehst"
+        ],
+        "contour": "↗",
+        "note": "前句重读umziehen微降，一般疑问句尾音上扬"
+      }
     },
     {
       "id": "c8",
@@ -97,7 +151,15 @@
       "startTime": 25.8,
       "endTime": 28.04,
       "german": "– Okay. Kein Problem.",
-      "chinese": "– 好的，没问题。"
+      "chinese": "– 好的，没问题。",
+      "rhythm": {
+        "stressed": [
+          "Okay",
+          "Problem"
+        ],
+        "contour": "↘",
+        "note": "冠词kein轻读带过，Okay与Problem重读降调"
+      }
     },
     {
       "id": "c9",
@@ -113,7 +175,15 @@
           "type": "elision",
           "note": "ist 词尾的 t 在辅音 k 前常弱化脱落，口语快速连读为 is kaputt。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Heizung",
+          "kaputt"
+        ],
+        "contour": "↘",
+        "note": "物主词与系动词轻读，主语及表语形容词重读降调"
+      }
     },
     {
       "id": "c10",
@@ -135,7 +205,16 @@
           "type": "linking",
           "note": "介词 in 词尾 n 直接连向 Urlaub 的元音开头，注意不要重读断开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sebastian",
+          "fahren",
+          "Urlaub"
+        ],
+        "contour": "↘",
+        "note": "连词、代词与介词轻读，人名与动作目标重读降调"
+      }
     },
     {
       "id": "c11",
@@ -151,7 +230,15 @@
           "type": "elision",
           "note": "bist 与 nicht 词尾的 t 在快速口语中常同时弱读吞音，读作 bis nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "da"
+        ],
+        "contour": "↗",
+        "note": "主语和系动词轻读，否定词与地点副词重读上扬"
+      }
     },
     {
       "id": "c12",
@@ -167,7 +254,15 @@
           "type": "linking",
           "note": "mir 尾音弱化为央元音，直接滑向 ein 形成连读，跟读时一气呵成。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "suche",
+          "Hotel"
+        ],
+        "contour": "↘",
+        "note": "代词与冠词弱化轻读，动词与句末名词重读降调"
+      }
     },
     {
       "id": "c13",
@@ -183,7 +278,16 @@
           "type": "linking",
           "note": "das 词尾 s 与 ist 跨词连读，且 ist 末尾 t 常弱化，连起来近似 da-sis。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "sehr",
+          "teuer"
+        ],
+        "contour": "↘",
+        "note": "代词与系动词轻读，否定与程度形容词重读降调"
+      }
     },
     {
       "id": "c14",
@@ -199,7 +303,15 @@
           "type": "elision",
           "note": "ist 词尾 t 在辅音 b 前常被吞掉，口语中轻快连读为 is besser。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Jugendherberge",
+          "besser"
+        ],
+        "contour": "↘",
+        "note": "冠词与系动词轻读压缩，复合名词与比较级重读降调"
+      }
     },
     {
       "id": "c15",
@@ -207,7 +319,14 @@
       "startTime": 47.24,
       "endTime": 48.6,
       "german": "– Jugendherberge?",
-      "chinese": "– 青年旅舍？"
+      "chinese": "– 青年旅舍？",
+      "rhythm": {
+        "stressed": [
+          "Jugendherberge"
+        ],
+        "contour": "↗",
+        "note": "复合名词首成分重读，复述确认时句末语调上扬"
+      }
     },
     {
       "id": "c16",
@@ -223,7 +342,15 @@
           "type": "linking",
           "note": "oder 词尾弱化后直接连向 ein，弱化喉塞音使语流更自然顺畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Jugendherberge",
+          "Hostel"
+        ],
+        "contour": "↘",
+        "note": "冠词与连词oder轻读，两项核心名词并列重读降调"
+      }
     },
     {
       "id": "c17",
@@ -245,7 +372,17 @@
           "type": "linking",
           "note": "wie 与 ein 两个元音词之间喉塞音弱化，自然过渡连读不卡顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Jugendherbergen",
+          "Hostels",
+          "teuer",
+          "Hotel"
+        ],
+        "contour": "↘",
+        "note": "连词、系动词及比较词轻读，核心名词形容词重读"
+      }
     },
     {
       "id": "c18",
@@ -253,7 +390,17 @@
       "startTime": 55.52,
       "endTime": 57.84,
       "german": "Viele junge Leute übernachten dort.",
-      "chinese": "很多年轻人都会去那里过夜。"
+      "chinese": "很多年轻人都会去那里过夜。",
+      "rhythm": {
+        "stressed": [
+          "Viele",
+          "junge",
+          "Leute",
+          "übernachten"
+        ],
+        "contour": "↘",
+        "note": "名词短语与主要动词依次重读，句末自然降调收尾"
+      }
     },
     {
       "id": "c19",
@@ -275,7 +422,16 @@
           "type": "elision",
           "note": "动词第一人称词尾 -e 在口语中省音脱落，不说 frage 而直接说 frag。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "frag",
+          "Freunde",
+          "Bekannten"
+        ],
+        "contour": "↘",
+        "note": "连词、代词轻读连贯，动词及并列名词重读降调"
+      }
     },
     {
       "id": "c20",
@@ -290,8 +446,23 @@
           "spoken": "ha-bm̩ sie [ˈhaːbm̩ ziː]",
           "type": "assimilation",
           "note": "haben 词尾 -en 同化为鼻音连向 sie，快速口语常听起来像 ham sie。"
+        },
+        {
+          "phrase": "Vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vielleicht",
+          "Zimmer",
+          "frei"
+        ],
+        "contour": "↘",
+        "note": "动词、代词与冠词轻读，重点落Zimmer与frei降调"
+      }
     },
     {
       "id": "c21",
@@ -299,7 +470,15 @@
       "startTime": 66.8,
       "endTime": 69.48,
       "german": "– Okay, danke.",
-      "chinese": "– 好的，谢谢。"
+      "chinese": "– 好的，谢谢。",
+      "rhythm": {
+        "stressed": [
+          "Okay",
+          "danke"
+        ],
+        "contour": "↘",
+        "note": "两个礼貌实词自然重读，句末平稳降调收尾"
+      }
     }
   ]
 }

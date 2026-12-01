@@ -19,7 +19,16 @@
           "type": "linking",
           "note": "Sie 与 ist 之间喉塞音弱化，元音顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "Spanien",
+          "geflogen"
+        ],
+        "contour": "↘",
+        "note": "否定词、国名与句末分词重读，连接副词also与介词轻读；降调"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +50,17 @@
           "type": "linking",
           "note": "Familie 词尾元音与介词 in 弱化喉塞音顺滑衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wohnt",
+          "jemand",
+          "Familie",
+          "Zürich"
+        ],
+        "contour": "↗",
+        "note": "动词、名词与地名重读，介词与物主代词轻读；一般疑问升调"
+      }
     },
     {
       "id": "c3",
@@ -49,7 +68,14 @@
       "startTime": 12.84,
       "endTime": 14.04,
       "german": "– Nein.",
-      "chinese": "– 没有。"
+      "chinese": "– 没有。",
+      "rhythm": {
+        "stressed": [
+          "Nein"
+        ],
+        "contour": "↘",
+        "note": "单字否定明确重读，元音饱满；干脆果断地降调收尾"
+      }
     },
     {
       "id": "c4",
@@ -65,7 +91,16 @@
           "type": "linking",
           "note": "wohnt 尾音 -t 与介词 in 首元音连读，消除词界顿挫。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Familie",
+          "wohnt",
+          "Sevilla"
+        ],
+        "contour": "↘",
+        "note": "主语、动词与城市名Sevilla重读，物主词与介词轻读；降调"
+      }
     },
     {
       "id": "c5",
@@ -73,7 +108,15 @@
       "startTime": 18.2,
       "endTime": 19.52,
       "german": "Nur mein Bruder …",
-      "chinese": "只有我哥哥……"
+      "chinese": "只有我哥哥……",
+      "rhythm": {
+        "stressed": [
+          "Nur",
+          "Bruder"
+        ],
+        "contour": "↗",
+        "note": "限定词Nur与名词Bruder重读，物主词轻读；欲言又止微扬"
+      }
     },
     {
       "id": "c6",
@@ -81,7 +124,16 @@
       "startTime": 20.48,
       "endTime": 21.56,
       "german": "– Wo wohnt dein Bruder?",
-      "chinese": "– 你哥哥住在哪里？"
+      "chinese": "– 你哥哥住在哪里？",
+      "rhythm": {
+        "stressed": [
+          "Wo",
+          "wohnt",
+          "Bruder"
+        ],
+        "contour": "↘",
+        "note": "疑问词、动词与名词Bruder重读，物主代词轻读；句末降调"
+      }
     },
     {
       "id": "c7",
@@ -89,7 +141,14 @@
       "startTime": 21.8,
       "endTime": 23.24,
       "german": "– In Deutschland.",
-      "chinese": "– 在德国。"
+      "chinese": "– 在德国。",
+      "rhythm": {
+        "stressed": [
+          "Deutschland"
+        ],
+        "contour": "↘",
+        "note": "国名首音节重读突出，介词In轻读依附；短语降调收尾"
+      }
     },
     {
       "id": "c8",
@@ -97,7 +156,14 @@
       "startTime": 23.4,
       "endTime": 24.8,
       "german": "In …",
-      "chinese": "在……"
+      "chinese": "在……",
+      "rhythm": {
+        "stressed": [
+          "In"
+        ],
+        "contour": "↗",
+        "note": "介词拉长试探，略作停顿与犹豫微扬，引出后面城市名称"
+      }
     },
     {
       "id": "c9",
@@ -105,7 +171,14 @@
       "startTime": 26.28,
       "endTime": 26.96,
       "german": "München.",
-      "chinese": "慕尼黑。"
+      "chinese": "慕尼黑。",
+      "rhythm": {
+        "stressed": [
+          "München"
+        ],
+        "contour": "↘",
+        "note": "城市名首音节Mün重读，第二音节轻收；确认信息降调收尾"
+      }
     },
     {
       "id": "c10",
@@ -127,7 +200,17 @@
           "type": "linking",
           "note": "auch 尾擦音 [x] 直接过渡到介词 in 首元音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "witzig",
+          "Bruder",
+          "auch",
+          "München"
+        ],
+        "contour": "↘",
+        "note": "感叹词、名词与对比副词auch重读，物主词与介词轻读；降调"
+      }
     },
     {
       "id": "c11",
@@ -146,10 +229,18 @@
         {
           "phrase": "Bruder in",
           "spoken": "Bru-de-rin [ˈbʁuːdɐ‿ɪn]",
-          "type": "linking",
+          "type": "reduction",
           "note": "Bruder 词尾央化音 [ɐ] 与介词 in 首元音连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bruder",
+          "Deutschland"
+        ],
+        "contour": "↗",
+        "note": "核心名词Bruder与国名重读，动词冠词介词轻读；惊讶升调"
+      }
     },
     {
       "id": "c12",
@@ -164,8 +255,22 @@
           "spoken": "ih-nan-ru-fn̩ [iːn‿ˈanʁuːfn̩]",
           "type": "linking",
           "note": "ihn 尾鼻音 -n 与 anrufen 首元音连读，减弱喉塞音。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sollen",
+          "anrufen"
+        ],
+        "contour": "↗",
+        "note": "情态动词与句末可分动词重读，代词wir与ihn连读轻化；升调"
+      }
     },
     {
       "id": "c13",
@@ -173,7 +278,14 @@
       "startTime": 33.72,
       "endTime": 34.52,
       "german": "– Nein.",
-      "chinese": "– 不用。"
+      "chinese": "– 不用。",
+      "rhythm": {
+        "stressed": [
+          "Nein"
+        ],
+        "contour": "↘",
+        "note": "单字断然否定重读，发音干脆不拖音；句末直接降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -188,8 +300,22 @@
           "spoken": "a-be-rer [ˈaːbɐ‿eːɐ̯]",
           "type": "linking",
           "note": "aber 词尾 [ɐ] 与代词 er 顺滑连读，不另起喉塞音。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sicher",
+          "helfen"
+        ],
+        "contour": "↘",
+        "note": "副词sicher与不定式helfen重读，连词代词情态词轻读"
+      }
     },
     {
       "id": "c15",
@@ -197,7 +323,17 @@
       "startTime": 36.32,
       "endTime": 38.24,
       "german": "– Ich brauche keine Hilfe von meinem Bruder!",
-      "chinese": "– 我不需要我哥哥帮忙！"
+      "chinese": "– 我不需要我哥哥帮忙！",
+      "rhythm": {
+        "stressed": [
+          "brauche",
+          "keine",
+          "Hilfe",
+          "Bruder"
+        ],
+        "contour": "↘",
+        "note": "动词、否定词keine与两个名词重读，介词物主词轻读；降调"
+      }
     },
     {
       "id": "c16",
@@ -205,7 +341,14 @@
       "startTime": 38.28,
       "endTime": 39.16,
       "german": "– Okay.",
-      "chinese": "– 好吧。"
+      "chinese": "– 好吧。",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↘",
+        "note": "第二音节kay重读，表示妥协接受；简短平稳降调收尾"
+      }
     },
     {
       "id": "c17",
@@ -218,10 +361,18 @@
         {
           "phrase": "hier ist",
           "spoken": "hie-rist [hiːɐ̯‿ɪst]",
-          "type": "linking",
+          "type": "reduction",
           "note": "hier 词尾央化元音 [ɐ] 与 ist 首元音自然连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hier",
+          "nichts"
+        ],
+        "contour": "↘",
+        "note": "地点词与否定词nichts重读，衔接词also与系词轻读；降调"
+      }
     },
     {
       "id": "c18",
@@ -229,7 +380,23 @@
       "startTime": 42.72,
       "endTime": 44.68,
       "german": "– Sollen wir weitersuchen?",
-      "chinese": "– 我们还要继续找吗？"
+      "chinese": "– 我们还要继续找吗？",
+      "liaisons": [
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sollen",
+          "weitersuchen"
+        ],
+        "contour": "↗",
+        "note": "情态词与可分动词重读，代词wir轻读弱化；一般疑问升调"
+      }
     },
     {
       "id": "c19",
@@ -244,8 +411,24 @@
           "spoken": "fin-dn̩-nichts [ˈfɪndn̩ nɪçts]",
           "type": "assimilation",
           "note": "finden 词尾吞音成鼻音 n̩ 后，与 nichts 词首鼻音连缀顺滑。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "glaube",
+          "finden",
+          "nichts"
+        ],
+        "contour": "↘",
+        "note": "Nein、动词与否定词nichts重读，人称代词均轻读弱化；降调"
+      }
     },
     {
       "id": "c20",
@@ -267,7 +450,17 @@
           "type": "linking",
           "note": "Verwandten 尾鼻音成音节后，直接与介词 in 连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sicher",
+          "keine",
+          "Verwandten",
+          "Zürich"
+        ],
+        "contour": "↗",
+        "note": "形容词、否定词、名词与地名重读，连词介词助动词轻读；升调"
+      }
     },
     {
       "id": "c21",
@@ -275,7 +468,15 @@
       "startTime": 51.92,
       "endTime": 53.24,
       "german": "– Ganz sicher.",
-      "chinese": "– 非常确定。"
+      "chinese": "– 非常确定。",
+      "rhythm": {
+        "stressed": [
+          "Ganz",
+          "sicher"
+        ],
+        "contour": "↘",
+        "note": "程度副词Ganz与sicher双重强调，语气笃定；降调收尾"
+      }
     },
     {
       "id": "c22",
@@ -283,7 +484,24 @@
       "startTime": 54.16,
       "endTime": 55.96,
       "german": "– Dann müssen wir warten.",
-      "chinese": "– 那我们就只能等了。"
+      "chinese": "– 那我们就只能等了。",
+      "liaisons": [
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Dann",
+          "müssen",
+          "warten"
+        ],
+        "contour": "↘",
+        "note": "句首副词、情态词与句末动词重读，代词wir轻读压缩；降调"
+      }
     },
     {
       "id": "c23",
@@ -291,7 +509,23 @@
       "startTime": 59.88,
       "endTime": 61.68,
       "german": "– Sie kommt wieder!",
-      "chinese": "– 她会回来的！"
+      "chinese": "– 她会回来的！",
+      "liaisons": [
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "kommt",
+          "wieder"
+        ],
+        "contour": "↘",
+        "note": "动词kommt与副词wieder重读，主语代词Sie轻读；肯定降调"
+      }
     }
   ]
 }

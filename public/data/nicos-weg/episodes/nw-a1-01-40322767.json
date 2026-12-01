@@ -25,7 +25,17 @@
           "type": "linking",
           "note": "快语速中 geht 尾音 t 与 es、Ihnen 弱化喉塞音后顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Guten",
+          "Morgen",
+          "Müller",
+          "geht"
+        ],
+        "contour": "↘",
+        "note": "问候语、姓氏与动词重读，代词轻读连贯，句末降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -47,7 +57,17 @@
           "type": "linking",
           "note": "und 词尾清化 t 在元音前直接连读 Ihnen，弱化元音前的喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Morgen",
+          "Schneider",
+          "Danke",
+          "gut"
+        ],
+        "contour": "↗",
+        "note": "名与核心回应重读，前句降调收尾，句末追问代词轻起上扬"
+      }
     },
     {
       "id": "c3",
@@ -69,7 +89,17 @@
           "type": "linking",
           "note": "快语速中 geht 尾音 t 与 es、Ihnen 弱化喉塞音后顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Guten",
+          "Morgen",
+          "Müller",
+          "geht"
+        ],
+        "contour": "↘",
+        "note": "问候语、姓氏与动词重读，代词轻读连贯，句末降调收尾"
+      }
     },
     {
       "id": "c4",
@@ -91,7 +121,17 @@
           "type": "linking",
           "note": "und 词尾清化 t 在元音前直接连读 Ihnen，弱化元音前的喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Morgen",
+          "Schneider",
+          "Danke",
+          "gut"
+        ],
+        "contour": "↗",
+        "note": "名词与回应词重读，前句降调，句末反问上扬收尾"
+      }
     },
     {
       "id": "c5",
@@ -107,7 +147,16 @@
           "type": "assimilation",
           "note": "Guten 词尾 -en 弱化为成音节鼻音 n̩，与 Tag 连贯衔接不拖音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Guten",
+          "Tag",
+          "Kamp"
+        ],
+        "contour": "↘",
+        "note": "问候核心词与姓氏重读，称谓词轻带，句末自然降调"
+      }
     },
     {
       "id": "c6",
@@ -129,7 +178,16 @@
           "type": "linking",
           "note": "geht 的 t 与 es、Ihnen 连续跨越词界拼读，注意 es 轻读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Guten",
+          "Tag",
+          "geht"
+        ],
+        "contour": "↘",
+        "note": "问候语与动词重读，代词轻读压缩，句末降调收尾"
+      }
     },
     {
       "id": "c7",
@@ -145,7 +203,16 @@
           "type": "linking",
           "note": "Und 词尾 d 清化为 t 并直接连向 Ihnen 的长元音 iː，减少停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sehr",
+          "gut",
+          "danke"
+        ],
+        "contour": "↗",
+        "note": "程度副词与形容词重读，前句降调，句末追问升调收尾"
+      }
     },
     {
       "id": "c8",
@@ -161,7 +228,16 @@
           "type": "contraction",
           "note": "geht es 缩略为 geht’s，尾音合并为清塞擦音 ts，一气呵成读出。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hey",
+          "Lena",
+          "geht’s"
+        ],
+        "contour": "↘",
+        "note": "人名与动词重读，感叹词与疑问词轻读，句末降调"
+      }
     },
     {
       "id": "c9",
@@ -169,7 +245,15 @@
       "startTime": 36.76,
       "endTime": 37.96,
       "german": "– Hallo, Opa!",
-      "chinese": "– 你好，爷爷！"
+      "chinese": "– 你好，爷爷！",
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Opa"
+        ],
+        "contour": "↘",
+        "note": "招呼语与称呼并列重读，节奏轻快明朗，句末降调"
+      }
     },
     {
       "id": "c10",
@@ -184,8 +268,23 @@
           "spoken": "gehts [ɡeːts]",
           "type": "contraction",
           "note": "geht es 在口语中缩略为 geht’s，合并成单音节，结尾发清脆的 ts。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Sarah",
+          "geht’s"
+        ],
+        "contour": "↘",
+        "note": "人名与核心动词重读，疑问词与代词轻读压缩，句末降调"
+      }
     },
     {
       "id": "c11",
@@ -193,7 +292,17 @@
       "startTime": 41.8,
       "endTime": 43.96,
       "german": "– Hi, Tom! Super, danke.",
-      "chinese": "– 嗨，汤姆！好极了，谢谢。"
+      "chinese": "– 嗨，汤姆！好极了，谢谢。",
+      "rhythm": {
+        "stressed": [
+          "Hi",
+          "Tom",
+          "Super",
+          "danke"
+        ],
+        "contour": "↘",
+        "note": "呼语与评价词重读且间隔紧凑，语调自然下沉收尾"
+      }
     },
     {
       "id": "c12",
@@ -209,7 +318,14 @@
           "type": "assimilation",
           "note": "und 在辅音 d 前常吞掉自身尾音，两词同化连读，听感类似 un-dir。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "dir"
+        ],
+        "contour": "↗",
+        "note": "连词轻读带过，反问代词对比重读，句末升调上扬"
+      }
     },
     {
       "id": "c13",
@@ -217,7 +333,14 @@
       "startTime": 47.96,
       "endTime": 49.48,
       "german": "– Oh, schön!",
-      "chinese": "– 哇，真好看！"
+      "chinese": "– 哇，真好看！",
+      "rhythm": {
+        "stressed": [
+          "schön"
+        ],
+        "contour": "↘",
+        "note": "感叹词轻短带过，形容词核心重读，句末降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -225,7 +348,14 @@
       "startTime": 50.76,
       "endTime": 51.4,
       "german": "– Hm?",
-      "chinese": "– 嗯？"
+      "chinese": "– 嗯？",
+      "rhythm": {
+        "stressed": [
+          "Hm"
+        ],
+        "contour": "↗",
+        "note": "单音节疑惑应答重读，音量轻巧，句末明显升调上扬"
+      }
     },
     {
       "id": "c15",
@@ -247,7 +377,15 @@
           "type": "elision",
           "note": "ist 在辅音前常弱读脱落尾音 t，只发 is，顺势滑向 schön 的擦音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tasche",
+          "schön"
+        ],
+        "contour": "↘",
+        "note": "名词与表语形容词重读，定冠词与系词轻读降调"
+      }
     },
     {
       "id": "c16",
@@ -255,7 +393,15 @@
       "startTime": 53.4,
       "endTime": 55.96,
       "german": "– Entschuldigung? Schön?",
-      "chinese": "– 不好意思？好看？"
+      "chinese": "– 不好意思？好看？",
+      "rhythm": {
+        "stressed": [
+          "Entschuldigung",
+          "Schön"
+        ],
+        "contour": "↗",
+        "note": "礼貌用语与重复确认词重读，两段均呈升调上扬"
+      }
     },
     {
       "id": "c17",
@@ -263,7 +409,14 @@
       "startTime": 56.32,
       "endTime": 57.56,
       "german": "– Ja, die Tasche!",
-      "chinese": "– 对呀，这个包！"
+      "chinese": "– 对呀，这个包！",
+      "rhythm": {
+        "stressed": [
+          "Tasche"
+        ],
+        "contour": "↘",
+        "note": "肯定词与冠词轻快带过，核心名词重读，句末降调收尾"
+      }
     },
     {
       "id": "c18",
@@ -279,7 +432,17 @@
           "type": "elision",
           "note": "jetzt 句末弱读常吞掉尾音 t，读作 jetz，与前面动词紧密衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Emma",
+          "komm",
+          "jetzt",
+          "Entschuldigung"
+        ],
+        "contour": "↘",
+        "note": "呼名、祈使动词与时间副词重读，句末降调收尾"
+      }
     },
     {
       "id": "c19",
@@ -287,7 +450,14 @@
       "startTime": 73.68,
       "endTime": 76.68,
       "german": "– Adalbert-Stifter-Straße …",
-      "chinese": "– 阿达尔贝特-施蒂夫特大街……"
+      "chinese": "– 阿达尔贝特-施蒂夫特大街……",
+      "rhythm": {
+        "stressed": [
+          "Adalbert-Stifter-Straße"
+        ],
+        "contour": "↗",
+        "note": "复合路名重音在首词干，其余音节连贯，句末悬念微扬"
+      }
     }
   ]
 }

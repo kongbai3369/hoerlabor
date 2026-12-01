@@ -19,7 +19,15 @@
           "type": "contraction",
           "note": "动词词尾 -st 与倒装代词 du 融合，口语中 du 常弱化为 te 或 tu。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "denkst",
+          "Selma"
+        ],
+        "contour": "↘",
+        "note": "特殊疑问句句末降调，人称代词轻读，实义动词与呼语重读。"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +49,15 @@
           "type": "elision",
           "note": "句末 nicht 在口语中词尾 t 极易弱读脱落，听感类似 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "主语与宾语代词轻读弱化，实义动词与否定词重读后降调。"
+      }
     },
     {
       "id": "c3",
@@ -56,8 +72,22 @@
           "spoken": "mus-sich [mʊs‿ɪç]",
           "type": "linking",
           "note": "情态动词 muss 词尾 s 与代词 ich 首元音连读，喉塞音弱化。"
+        },
+        {
+          "phrase": "Eigentlich",
+          "spoken": "ei(g)n-tlich [ˈaɪ̯ɡn̩tlɪç]",
+          "type": "elision",
+          "note": "多音节词内部在快语速中常弱化中间音节并轻读 -t-，整体紧凑带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Eigentlich",
+          "glücklich"
+        ],
+        "contour": "↘",
+        "note": "情态动词与代词轻读压缩，句首态度副词与形容词重读降调。"
+      }
     },
     {
       "id": "c4",
@@ -72,8 +102,23 @@
           "spoken": "jetz in [jɛt͡s‿ɪn]",
           "type": "elision",
           "note": "jetzt 词尾 t 在连读时常简化脱落，并顺滑衔接介词 in。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "jetzt",
+          "Deutschland",
+          "bleiben"
+        ],
+        "contour": "↗",
+        "note": "代词情态词与介词轻读，时间地点与动词重读，句末悬念微升。"
+      }
     },
     {
       "id": "c5",
@@ -89,7 +134,15 @@
           "type": "linking",
           "note": "高频连读组合，Das 词尾 s 直接带出 ist，口语中一气呵成。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "Heimat"
+        ],
+        "contour": "↘",
+        "note": "指示代词、系动词与物主代词轻读，否定副词与名词重读降调。"
+      }
     },
     {
       "id": "c6",
@@ -111,7 +164,17 @@
           "type": "linking",
           "note": "动词 ist 词尾 t 与不定冠词 eine 连读，与前面构成连续语流。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Doch",
+          "andere",
+          "neue",
+          "Heimat"
+        ],
+        "contour": "↘",
+        "note": "句首反驳重读，冠词系动词轻读，对比形容词与名词重读降调。"
+      }
     },
     {
       "id": "c7",
@@ -119,7 +182,16 @@
       "startTime": 32.36,
       "endTime": 34.12,
       "german": "Ich finde Deutschland schön.",
-      "chinese": "我觉得德国很美。"
+      "chinese": "我觉得德国很美。",
+      "rhythm": {
+        "stressed": [
+          "finde",
+          "Deutschland",
+          "schön"
+        ],
+        "contour": "↘",
+        "note": "人称代词轻读带过，动词、国名与核心形容词依次重读降调。"
+      }
     },
     {
       "id": "c8",
@@ -140,8 +212,24 @@
           "spoken": "an-der-sals [ˈandɐs‿als]",
           "type": "linking",
           "note": "anders 词尾 s 与连词 als 首元音连读，注意不要在中间刻意断开。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Deutschland",
+          "anders",
+          "Heimat",
+          "Syrien"
+        ],
+        "contour": "↗",
+        "note": "连词冠词与系动词轻读，核心名词与对比词重读，句尾反问上扬。"
+      }
     },
     {
       "id": "c9",
@@ -157,7 +245,17 @@
           "type": "linking",
           "note": "定冠词 Das 词尾 s 与名词 Essen 首元音自然连读，减弱喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Essen",
+          "anders",
+          "Wetter",
+          "Sprache"
+        ],
+        "contour": "↘",
+        "note": "定冠词与系动词轻读带过，列举的核心名词与对比词重读降调。"
+      }
     },
     {
       "id": "c10",
@@ -173,7 +271,15 @@
           "type": "elision",
           "note": "连词 Und 词尾 d 在相同发音部位的 d 前脱落，只发一次浊爆破音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Menschen",
+          "auch"
+        ],
+        "contour": "↘",
+        "note": "连词与定冠词轻读，核心名词与递进副词并重读出后降调。"
+      }
     },
     {
       "id": "c11",
@@ -189,7 +295,15 @@
           "type": "linking",
           "note": "Alles 词尾 s 与 ist 首元音连读，快读时整个短语连成流畅的音节串。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Alles",
+          "anders"
+        ],
+        "contour": "↘",
+        "note": "系动词ist轻读连接，前后两个实词一呼一应重读，句末降调。"
+      }
     },
     {
       "id": "c12",
@@ -211,7 +325,17 @@
           "type": "linking",
           "note": "语气词 denn 词尾鼻音 n 与 auch 首元音顺滑连读，自然过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Syrien",
+          "Frühling",
+          "Sommer",
+          "Winter"
+        ],
+        "contour": "↗",
+        "note": "小品词denn与介代词轻读，国名与季节词并列重读，未完微升。"
+      }
     },
     {
       "id": "c13",
@@ -219,7 +343,14 @@
       "startTime": 51.2,
       "endTime": 52.36,
       "german": "wie in Deutschland?",
-      "chinese": "跟在德国一样吗？"
+      "chinese": "跟在德国一样吗？",
+      "rhythm": {
+        "stressed": [
+          "Deutschland"
+        ],
+        "contour": "↗",
+        "note": "比较连词与介词轻读带过，句末国名重读，一般疑问语调上扬。"
+      }
     },
     {
       "id": "c14",
@@ -234,8 +365,22 @@
           "spoken": "ha-bm̩‿auch [ˈhaːbm̩‿aʊ̯x]",
           "type": "assimilation",
           "note": "haben 词尾 -en 同化为成音节 m，并接着向 auch 首元音过渡。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "haben",
+          "Jahreszeiten"
+        ],
+        "contour": "↘",
+        "note": "人称代词轻读弱化，动词与核心复合名词重读，句末降调收尾。"
+      }
     },
     {
       "id": "c15",
@@ -257,7 +402,16 @@
           "type": "elision",
           "note": "nicht 在辅音 s 前词尾 t 常弱读省略，直接过渡到后面的 so。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Winter",
+          "nicht",
+          "kalt"
+        ],
+        "contour": "↘",
+        "note": "连词介词及系代词轻读压缩，季节词、否定词与形容词重读降调。"
+      }
     },
     {
       "id": "c16",
@@ -273,7 +427,14 @@
           "type": "elision",
           "note": "连词 Und 词尾 d 在辅音 d 前合并脱落，只保留一次辅音成阻。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Essen"
+        ],
+        "contour": "↗",
+        "note": "连词与定冠词轻读带过，省略问句仅重读核心名词并上扬。"
+      }
     },
     {
       "id": "c17",
@@ -281,7 +442,16 @@
       "startTime": 59.44,
       "endTime": 61.4,
       "german": "– Wir essen viel Fleisch.",
-      "chinese": "– 我们吃很多肉。"
+      "chinese": "– 我们吃很多肉。",
+      "rhythm": {
+        "stressed": [
+          "essen",
+          "viel",
+          "Fleisch"
+        ],
+        "contour": "↘",
+        "note": "人称代词轻读，动词、数量词与名词形成节奏重拍后降调。"
+      }
     },
     {
       "id": "c18",
@@ -297,7 +467,16 @@
           "type": "contraction",
           "note": "高频表达 gibt es 口语中极易连读弱化，甚至直接缩略成 gibt’s。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "viele",
+          "Vegetarier"
+        ],
+        "contour": "↘",
+        "note": "句首介代词与存在句型轻读，否定词、数量词与名词重读降调。"
+      }
     },
     {
       "id": "c19",
@@ -319,7 +498,17 @@
           "type": "contraction",
           "note": "gibt 与弱读的 es 连读并常缩略为 gibt’s，后面顺势接介词 in。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Syrien",
+          "viele",
+          "Regeln",
+          "Deutschland"
+        ],
+        "contour": "↘",
+        "note": "虚词与存在句结构轻读压缩，两地国名与核心名词对比重读降调。"
+      }
     },
     {
       "id": "c20",
@@ -341,7 +530,17 @@
           "type": "linking",
           "note": "介词 am 词尾 m 与 Abend 首元音连读，弱化喉塞音使时间短语更连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "mehr",
+          "Leben",
+          "Straße",
+          "Abend"
+        ],
+        "contour": "↘",
+        "note": "连词介词与冠词轻读带过，核心名词与修饰副词依次重读降调。"
+      }
     },
     {
       "id": "c21",
@@ -349,7 +548,17 @@
       "startTime": 72.52,
       "endTime": 76.32,
       "german": "Die Läden sind länger geöffnet, die Menschen sind draußen.",
-      "chinese": "商店营业到很晚，大家都在外面活动。"
+      "chinese": "商店营业到很晚，大家都在外面活动。",
+      "rhythm": {
+        "stressed": [
+          "Läden",
+          "länger",
+          "geöffnet",
+          "draußen"
+        ],
+        "contour": "↘",
+        "note": "定冠词与系动词轻读弱化，两个分句的名词、分词与副词重读降调。"
+      }
     },
     {
       "id": "c22",
@@ -365,7 +574,15 @@
           "type": "linking",
           "note": "动词 ist 词尾 t 与 ein 首元音连读，并与后面 bisschen 连成一组。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "spontaner",
+          "lockerer"
+        ],
+        "contour": "↘",
+        "note": "系动词、冠词与连词轻读滑过，句末两个并列比较级重读降调。"
+      }
     },
     {
       "id": "c23",
@@ -380,8 +597,23 @@
           "spoken": "fas-talles [fast‿ˈaləs]",
           "type": "linking",
           "note": "副词 fast 词尾 t 与 alles 首元音连读，语流连贯不生硬断音。"
+        },
+        {
+          "phrase": "eigentlich",
+          "spoken": "ei(g)n-tlich [ˈaɪ̯ɡn̩tlɪç]",
+          "type": "elision",
+          "note": "多音节词内部在快语速中常弱化中间音节并轻读 -t-，整体紧凑带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "eigentlich",
+          "fast",
+          "anders"
+        ],
+        "contour": "↘",
+        "note": "系动词轻读带过，态度副词、程度词与核心形容词依次重读降调。"
+      }
     },
     {
       "id": "c24",
@@ -397,7 +629,17 @@
           "type": "linking",
           "note": "副词 hier 词尾弱化 r 与介词 in 首元音顺滑连读，无需明显停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "finde",
+          "Menschen",
+          "hier",
+          "Deutschland"
+        ],
+        "contour": "↗",
+        "note": "连词代词与介冠词轻读，核心名词与地点词重读，句末悬停微升。"
+      }
     },
     {
       "id": "c25",
@@ -413,7 +655,17 @@
           "type": "linking",
           "note": "Menschen 词尾 -en 弱读为鼻音 n，直接带出介词 in 的首元音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "genauso",
+          "nett",
+          "Menschen",
+          "Syrien"
+        ],
+        "contour": "↘",
+        "note": "系动词、连词与介冠词轻读压缩，评价形容词与对比国名重读降调。"
+      }
     }
   ]
 }

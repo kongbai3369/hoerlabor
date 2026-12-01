@@ -19,7 +19,15 @@
           "type": "linking",
           "note": "动词词尾 t 与第二人称复数 ihr 词首元音连读，弱化喉塞音，听起来像 spiel-tihr。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Spielt",
+          "gut"
+        ],
+        "contour": "↗",
+        "note": "动词与句末副词gut重读，代词ihr轻读夹心；一般疑问升调"
+      }
     },
     {
       "id": "c2",
@@ -40,8 +48,24 @@
           "spoken": "kön-n̩ [ˈkœnən]",
           "type": "assimilation",
           "note": "词尾 -en 在鼻音 n 后缩合并读成延长的成音节鼻音 [n̩]，不要刻意分开两音节。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "leider",
+          "nicht",
+          "oft",
+          "trainieren"
+        ],
+        "contour": "↘",
+        "note": "副词、否定词与句末动词重读，语气词代词情态词轻读；降调"
+      }
     },
     {
       "id": "c3",
@@ -63,7 +87,16 @@
           "type": "linking",
           "note": "trainiert 词尾 t 与 ihr 词首元音连读，连成 trai-nier-tihr。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wie",
+          "oft",
+          "trainiert"
+        ],
+        "contour": "↘",
+        "note": "疑问词组与动词trainiert重读，代词ihr轻读；句末降调"
+      }
     },
     {
       "id": "c4",
@@ -79,7 +112,15 @@
           "type": "contraction",
           "note": "介词 in 与定冠词 dem 缩略为 im，在句中弱读带过，重音放在 Monat 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zweimal",
+          "Monat"
+        ],
+        "contour": "↗",
+        "note": "频率副词与时间名词重读，弱化词So与缩略介词im轻读；升调"
+      }
     },
     {
       "id": "c5",
@@ -101,7 +142,17 @@
           "type": "assimilation",
           "note": "词尾 -en 在 s 后脱落元音 e，直接发成音节鼻音 [n̩]，收音轻快。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Montag",
+          "Freitag",
+          "arbeiten",
+          "Termine"
+        ],
+        "contour": "↘",
+        "note": "起止星期、动词与名词重读，介词连词与情态词轻读；陈述降调"
+      }
     },
     {
       "id": "c6",
@@ -129,7 +180,17 @@
           "type": "assimilation",
           "note": "und 词尾 d/t 在 die 的 d 前脱落合并，直接连读成 un-die。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Max",
+          "vollen",
+          "Terminkalender",
+          "anderen"
+        ],
+        "contour": "↘",
+        "note": "人名、定语、长复合名词与anderen重读，连词冠词轻读；降调"
+      }
     },
     {
       "id": "c7",
@@ -144,8 +205,24 @@
           "spoken": "kön-n̩ [ˈkœnən]",
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音，两音节连成轻快的 könn'n，跟读时不要重读尾音。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "meistens",
+          "samstags",
+          "sonntags",
+          "trainieren"
+        ],
+        "contour": "↘",
+        "note": "频率词、周末副词与句末动词重读，代词情态词连词轻读；降调"
+      }
     },
     {
       "id": "c8",
@@ -161,7 +238,15 @@
           "type": "elision",
           "note": "连续两个非重读词尾 -er 均弱化为轻短央元音 [ɐ]，语速较快，顺滑连过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "abends",
+          "Woche"
+        ],
+        "contour": "↘",
+        "note": "时间词abends与Woche重读，小品词mal与介冠词轻读"
+      }
     },
     {
       "id": "c9",
@@ -176,8 +261,23 @@
           "spoken": "nich [nɪç]",
           "type": "elision",
           "note": "口语中 nicht 常脱落词尾 -t，轻读为 nich，语调自然下沉。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "schlecht",
+          "denkst"
+        ],
+        "contour": "↘",
+        "note": "否定词、形容词与从句动词重读，连词代词系词轻读；降调收尾"
+      }
     },
     {
       "id": "c10",
@@ -199,7 +299,16 @@
           "type": "assimilation",
           "note": "词尾 -en 在 m 后同化吸收，末尾双唇鼻音略微延长，读作 zu-sam-m̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lange",
+          "spielt",
+          "zusammen"
+        ],
+        "contour": "↘",
+        "note": "疑问词、动词与zusammen重读，代词schon轻读；降调"
+      }
     },
     {
       "id": "c11",
@@ -215,7 +324,16 @@
           "type": "assimilation",
           "note": "词尾 -en 弱读省略 e，r 与 n 直接衔接成音节鼻音，听起来更紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "fünf",
+          "Jahren",
+          "Ungefähr"
+        ],
+        "contour": "↘",
+        "note": "数词、时间名词与补充副词重读，介词Seit轻读；双句皆降调"
+      }
     },
     {
       "id": "c12",
@@ -231,7 +349,16 @@
           "type": "elision",
           "note": "动词词尾 t 夹在 f 与 m 之间，快语速中常弱化或省音，直接过渡到 mal。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hey",
+          "Helft",
+          "mit"
+        ],
+        "contour": "↘",
+        "note": "招呼词、祈使动词与可分前缀mit重读，小品词mal轻读；降调"
+      }
     },
     {
       "id": "c13",
@@ -247,7 +374,17 @@
           "type": "assimilation",
           "note": "trainieren 词尾 -en 弱化压缩为成音节鼻音，紧接着带出轻读的 wir。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Erst",
+          "trainieren",
+          "dann",
+          "gespielt"
+        ],
+        "contour": "↘",
+        "note": "时间对比词与两个核心动词重读，代词与助动词wird轻读；降调"
+      }
     }
   ]
 }

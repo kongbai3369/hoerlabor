@@ -19,7 +19,17 @@
           "type": "linking",
           "note": "介词 in 词尾鼻音 n 与不定冠词 einem 首元音连读，喉塞音弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wohnen",
+          "Damaskus",
+          "großen",
+          "Haus"
+        ],
+        "contour": "↘",
+        "note": "动词与核心名词形容词重读，介冠代词轻读，句末降调。"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +45,16 @@
           "type": "elision",
           "note": "连词 und 在辅音 m 前词尾 d 常弱读脱落，顺滑过渡到 mein。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Großmutter",
+          "Großvater",
+          "wohnen"
+        ],
+        "contour": "↘",
+        "note": "主语亲属名词与动词重读，物主代词和介词轻读，句末降调。"
+      }
     },
     {
       "id": "c3",
@@ -51,7 +70,16 @@
           "type": "assimilation",
           "note": "动词 haben 快读时词尾 -en 同化为双唇鼻音 m，甚至缩读为 ham。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kleinen",
+          "Vogel",
+          "Papagei"
+        ],
+        "contour": "↘",
+        "note": "重读形容词与鸟类名词，同位语作补充重音，句末降调收尾。"
+      }
     },
     {
       "id": "c4",
@@ -59,7 +87,15 @@
       "startTime": 16.64,
       "endTime": 18.24,
       "german": "Er heißt Leli.",
-      "chinese": "它叫莱利。"
+      "chinese": "它叫莱利。",
+      "rhythm": {
+        "stressed": [
+          "heißt",
+          "Leli"
+        ],
+        "contour": "↘",
+        "note": "人称代词轻读，动词与专有名词重读，句末降调。"
+      }
     },
     {
       "id": "c5",
@@ -67,7 +103,15 @@
       "startTime": 19.6,
       "endTime": 20.84,
       "german": "Wir wohnen am Stadtrand.",
-      "chinese": "我们住在城郊。"
+      "chinese": "我们住在城郊。",
+      "rhythm": {
+        "stressed": [
+          "wohnen",
+          "Stadtrand"
+        ],
+        "contour": "↘",
+        "note": "动词与复合名词重读，缩合介词轻读带过，句末降调。"
+      }
     },
     {
       "id": "c6",
@@ -83,7 +127,16 @@
           "type": "linking",
           "note": "代词 Es 词尾 s 与后续 ist 首元音连读，常弱读为连续音节 e-sis。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "fast",
+          "Dorf",
+          "kennt"
+        ],
+        "contour": "↘",
+        "note": "系动词与虚词轻读，副词、名词和实义动词重读，句末降调。"
+      }
     },
     {
       "id": "c7",
@@ -99,7 +152,16 @@
           "type": "linking",
           "note": "介词 am 词尾 m 与 Ende 首元音连读，弱化喉塞音使词组衔接更紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ende",
+          "viele",
+          "weggegangen"
+        ],
+        "contour": "↘",
+        "note": "连词助动词轻读，核心名词、数量词与分词重读，句末降调。"
+      }
     },
     {
       "id": "c8",
@@ -107,7 +169,22 @@
       "startTime": 26.76,
       "endTime": 27.84,
       "german": "So wie wir.",
-      "chinese": "就像我们一样。"
+      "chinese": "就像我们一样。",
+      "liaisons": [
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "So"
+        ],
+        "contour": "↘",
+        "note": "短句节奏紧凑，句首副词重读引领对比语气，句末降调。"
+      }
     },
     {
       "id": "c9",
@@ -123,7 +200,16 @@
           "type": "linking",
           "note": "副词 noch 词尾清擦音 ch 与介词 in 首元音顺滑连读，不作明显停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Großeltern",
+          "noch",
+          "Syrien"
+        ],
+        "contour": "↗",
+        "note": "一般疑问句句末上扬，动词与代词轻读，核心名词重读。"
+      }
     },
     {
       "id": "c10",
@@ -131,7 +217,15 @@
       "startTime": 35.44,
       "endTime": 36.76,
       "german": "– Leli auch.",
-      "chinese": "– 莱利也在。"
+      "chinese": "– 莱利也在。",
+      "rhythm": {
+        "stressed": [
+          "Leli",
+          "auch"
+        ],
+        "contour": "↘",
+        "note": "专有名词与焦点副词并重读出，语气肯定，句末降调收尾。"
+      }
     },
     {
       "id": "c11",
@@ -153,7 +247,17 @@
           "type": "assimilation",
           "note": "词尾 -en 中非重读元音脱落，鼻音 n 成音节并与 d 顺滑同化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Großmutter",
+          "schreibt",
+          "Fenster",
+          "sitzt"
+        ],
+        "contour": "↗",
+        "note": "从句语序中核心名词与句末动词重读，未完续接略微上扬。"
+      }
     },
     {
       "id": "c12",
@@ -169,7 +273,14 @@
           "type": "linking",
           "note": "连词 und 词尾 d 与后续介词 auf 首元音直接连读，无需刻意断开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wartet"
+        ],
+        "contour": "↘",
+        "note": "连词、介词与代词快速轻读连带，句末实义动词重读降调。"
+      }
     },
     {
       "id": "c13",
@@ -177,7 +288,14 @@
       "startTime": 43.84,
       "endTime": 44.72,
       "german": "– Aya?!",
-      "chinese": "– 阿雅？！"
+      "chinese": "– 阿雅？！",
+      "rhythm": {
+        "stressed": [
+          "Aya"
+        ],
+        "contour": "↗",
+        "note": "呼唤兼惊讶询问，专有名词重读且句末语调明显上扬。"
+      }
     },
     {
       "id": "c14",
@@ -185,7 +303,14 @@
       "startTime": 45.76,
       "endTime": 47.08,
       "german": "Aya?!",
-      "chinese": "阿雅？！"
+      "chinese": "阿雅？！",
+      "rhythm": {
+        "stressed": [
+          "Aya"
+        ],
+        "contour": "↗",
+        "note": "再次急切呼唤，重音落在首音节，句末高升询问语调。"
+      }
     },
     {
       "id": "c15",
@@ -201,7 +326,17 @@
           "type": "assimilation",
           "note": "动词词尾 t 在后续 sh 音前常弱化脱落，两个擦音顺滑连缀。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sprichst",
+          "sehr",
+          "gut",
+          "Deutsch"
+        ],
+        "contour": "↘",
+        "note": "主句轻快带过，从句程度副词与语言名词重读，句末降调。"
+      }
     },
     {
       "id": "c16",
@@ -209,7 +344,15 @@
       "startTime": 51.8,
       "endTime": 53.48,
       "german": "Wirklich klasse!",
-      "chinese": "真的很棒！"
+      "chinese": "真的很棒！",
+      "rhythm": {
+        "stressed": [
+          "Wirklich",
+          "klasse"
+        ],
+        "contour": "↘",
+        "note": "感叹短句两个实词均重读强化赞叹，末尾干脆降调收尾。"
+      }
     },
     {
       "id": "c17",
@@ -217,7 +360,14 @@
       "startTime": 56.32,
       "endTime": 57.84,
       "german": "– Mama?",
-      "chinese": "– 妈妈？"
+      "chinese": "– 妈妈？",
+      "rhythm": {
+        "stressed": [
+          "Mama"
+        ],
+        "contour": "↗",
+        "note": "单名试探性询问呼唤，首音节重读，末尾语调轻轻上扬。"
+      }
     },
     {
       "id": "c18",
@@ -233,7 +383,17 @@
           "type": "assimilation",
           "note": "词尾 -en 弱读，鼻音 n 受前面双唇音 b 影响同化为双唇鼻音 m。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Aufenthaltserlaubnis",
+          "dürfen",
+          "Deutschland",
+          "bleiben"
+        ],
+        "contour": "↘",
+        "note": "复合长名词主重音突出，后句情态词助势，句末兴奋降调。"
+      }
     }
   ]
 }

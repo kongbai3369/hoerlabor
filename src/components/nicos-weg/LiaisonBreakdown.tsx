@@ -1,6 +1,6 @@
 import React from 'react';
 import { Check, Gauge, Play, Repeat1, Sparkles } from 'lucide-react';
-import type { NicosLiaison, NicosLiaisonType } from '../../types/nicosWeg';
+import type { NicosLiaison, NicosLiaisonType, NicosRhythm } from '../../types/nicosWeg';
 
 export const LIAISON_TYPE_META: Record<
   NicosLiaisonType,
@@ -25,6 +25,11 @@ export const LIAISON_TYPE_META: Record<
     label: '同化连缀',
     badgeClass: 'bg-teal-50 text-teal-800 border-teal-200',
     highlightClass: 'border-b-2 border-teal-500 bg-teal-100/70 text-teal-950',
+  },
+  reduction: {
+    label: '弱化缩读',
+    badgeClass: 'bg-sky-50 text-sky-700 border-sky-200',
+    highlightClass: 'border-b-2 border-sky-500 bg-sky-100/70 text-sky-950',
   },
 };
 
@@ -77,6 +82,7 @@ export function renderGermanWithLiaisons(
 
 interface LiaisonCardPanelProps {
   liaisons: NicosLiaison[];
+  rhythm?: NicosRhythm;
   isPracticed: boolean;
   isLoopingThisCue: boolean;
   onPlayNormal: () => void;
@@ -87,6 +93,7 @@ interface LiaisonCardPanelProps {
 
 export const LiaisonCardPanel: React.FC<LiaisonCardPanelProps> = ({
   liaisons,
+  rhythm,
   isPracticed,
   isLoopingThisCue,
   onPlayNormal,
@@ -124,6 +131,23 @@ export const LiaisonCardPanel: React.FC<LiaisonCardPanelProps> = ({
         <p className="text-[11px] text-slate-400 flex items-center gap-1">
           <Sparkles className="w-3 h-3" /> 本句吐字相对清晰，可对照原速与慢速听辨重音节奏
         </p>
+      )}
+
+      {rhythm && (
+        <div className="flex flex-wrap items-center gap-1.5 pt-1 border-t border-violet-200/50 text-[11px]">
+          <span className="shrink-0 px-1.5 py-0.5 rounded bg-indigo-50 text-indigo-700 border border-indigo-200 font-bold text-[10px]">
+            {rhythm.contour} {rhythm.contour === '↗' ? '疑问升调' : '陈述降调'}
+          </span>
+          {rhythm.stressed.length > 0 && (
+            <span className="text-slate-700">
+              重音词：
+              <span className="font-semibold text-slate-900">
+                {rhythm.stressed.join(' · ')}
+              </span>
+            </span>
+          )}
+          <span className="text-slate-500">{rhythm.note}</span>
+        </div>
       )}
 
       <div className="flex flex-wrap items-center gap-1.5 pt-1 border-t border-violet-200/60">

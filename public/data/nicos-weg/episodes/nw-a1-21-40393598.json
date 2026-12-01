@@ -11,7 +11,15 @@
       "startTime": 15.8,
       "endTime": 17.32,
       "german": "– Wo ist meine Brille?",
-      "chinese": "– 我的眼镜在哪里？"
+      "chinese": "– 我的眼镜在哪里？",
+      "rhythm": {
+        "stressed": [
+          "Wo",
+          "Brille"
+        ],
+        "contour": "↘",
+        "note": "疑问词与名词重读，系动词与物主代词轻读降调"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +35,15 @@
           "type": "elision",
           "note": "词尾 -t 在 du 前常弱化脱落，连读成顺滑的一体音，听感接近 suchs-du。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "suchst"
+        ],
+        "contour": "↘",
+        "note": "疑问词与动词重读，代词du轻读，特殊疑问降调"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +51,14 @@
       "startTime": 19.16,
       "endTime": 20.4,
       "german": "– Meine Brille.",
-      "chinese": "– 我的眼镜。"
+      "chinese": "– 我的眼镜。",
+      "rhythm": {
+        "stressed": [
+          "Brille"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读，物主代词meine轻带，降调收尾"
+      }
     },
     {
       "id": "c4",
@@ -57,7 +80,16 @@
           "type": "elision",
           "note": "und 在辅音前常弱读为 un，再与 das 顺滑衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wo",
+          "Stifte",
+          "Buch"
+        ],
+        "contour": "↘",
+        "note": "疑问词与并列名词重读，连词冠词轻读，特殊疑问降调"
+      }
     },
     {
       "id": "c5",
@@ -79,7 +111,17 @@
           "type": "elision",
           "note": "und 弱读吞掉词尾 -d，轻快地带出后面的 das。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sucht",
+          "Brille",
+          "Stifte",
+          "Buch"
+        ],
+        "contour": "↘",
+        "note": "动词与三件物品名词重读，冠词连词轻读，末项降调"
+      }
     },
     {
       "id": "c6",
@@ -95,7 +137,15 @@
           "type": "contraction",
           "note": "zu dem 的缩略融合形式，读作短元音单音节，不要拆分重读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "muss",
+          "Unterricht"
+        ],
+        "contour": "↘",
+        "note": "情态动词与名词重读，代词与缩合介词轻读降调"
+      }
     },
     {
       "id": "c7",
@@ -111,7 +161,17 @@
           "type": "linking",
           "note": "前词尾 n 与后词首元音弱化喉塞音直接连读，听起来像 i-neiner。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lisa",
+          "gibt",
+          "Deutschkurse",
+          "Sprachschule"
+        ],
+        "contour": "↘",
+        "note": "主语、动词与两个复合名词重读，介词冠词轻读降调"
+      }
     },
     {
       "id": "c8",
@@ -127,7 +187,17 @@
           "type": "elision",
           "note": "ist 在辅音前常吞掉词尾 -t，轻读为 is，注意跟读节奏。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lisa",
+          "Lehrerin",
+          "unterrichtet",
+          "Deutsch"
+        ],
+        "contour": "↘",
+        "note": "职业名词、实义动词与语言重读，系动词轻读降调"
+      }
     },
     {
       "id": "c9",
@@ -143,7 +213,14 @@
           "type": "linking",
           "note": "bist 尾音 t 与 eine 首元音连读，省去词间明显喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lehrerin"
+        ],
+        "contour": "↗",
+        "note": "核心职业名词重读，代词系动词冠词轻读，疑问升调"
+      }
     },
     {
       "id": "c10",
@@ -151,7 +228,14 @@
       "startTime": 36.64,
       "endTime": 38.12,
       "german": "– [Ja.]",
-      "chinese": "– [是的。]"
+      "chinese": "– [是的。]",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "肯定词单核轻重读，平稳降调简短回应"
+      }
     },
     {
       "id": "c11",
@@ -159,7 +243,14 @@
       "startTime": 40.72,
       "endTime": 42.36,
       "german": "– Die Stifte …",
-      "chinese": "– 笔……"
+      "chinese": "– 笔……",
+      "rhythm": {
+        "stressed": [
+          "Stifte"
+        ],
+        "contour": "↗",
+        "note": "核心名词重读，定冠词轻读，未完列举微升衔接"
+      }
     },
     {
       "id": "c12",
@@ -167,7 +258,14 @@
       "startTime": 44.92,
       "endTime": 46.76,
       "german": "die Brille und …",
-      "chinese": "眼镜，还有……"
+      "chinese": "眼镜，还有……",
+      "rhythm": {
+        "stressed": [
+          "Brille"
+        ],
+        "contour": "↗",
+        "note": "核心名词重读，冠词连词轻读，话语未完持续微升"
+      }
     },
     {
       "id": "c13",
@@ -183,7 +281,17 @@
           "type": "linking",
           "note": "hier 词尾轻音直接滑向 auf 开头元音，弱化喉塞音，听感连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wie",
+          "heißt",
+          "hier",
+          "Deutsch"
+        ],
+        "contour": "↘",
+        "note": "疑问词、动词与核心词重读，介词代词轻读降调"
+      }
     },
     {
       "id": "c14",
@@ -191,7 +299,16 @@
       "startTime": 50.68,
       "endTime": 52.72,
       "german": "– Das Buch! Danke, Nico!",
-      "chinese": "– 书！谢谢你，尼科！"
+      "chinese": "– 书！谢谢你，尼科！",
+      "rhythm": {
+        "stressed": [
+          "Buch",
+          "Danke",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "名词、致谢词与人名重读，冠词轻读，感叹降调"
+      }
     },
     {
       "id": "c15",
@@ -207,7 +324,16 @@
           "type": "linking",
           "note": "wartet 词尾 -t 与 auch 首元音顺滑连读，不作硬性停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Emma",
+          "wartet",
+          "schon"
+        ],
+        "contour": "↘",
+        "note": "人名、动词与时间副词重读，auch轻带降调收尾"
+      }
     },
     {
       "id": "c16",
@@ -229,7 +355,16 @@
           "type": "linking",
           "note": "hol 尾音 l 与 Emma 首元音自然连读，听感接近 ho-lEmma。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Problem",
+          "hol",
+          "Emma"
+        ],
+        "contour": "↘",
+        "note": "名词与动词人名重读，冠词代词轻读压缩降调"
+      }
     },
     {
       "id": "c17",
@@ -245,7 +380,16 @@
           "type": "linking",
           "note": "bist 词尾 t 直接连向 echt 开头元音，弱化喉塞音使语速更自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Echt",
+          "Danke",
+          "Beste"
+        ],
+        "contour": "↘",
+        "note": "反问词先扬后抑，致谢词与最高级名词重读降调"
+      }
     },
     {
       "id": "c18",
@@ -261,7 +405,17 @@
           "type": "assimilation",
           "note": "fahren 口语中常弱读吞掉 -e- 音节成 fahrn，再与 wir 连贯衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Unterricht",
+          "fahren",
+          "Yara",
+          "okay"
+        ],
+        "contour": "↗",
+        "note": "名词与动词重读，介词冠词轻读，句末okay升调"
+      }
     },
     {
       "id": "c19",
@@ -269,7 +423,16 @@
       "startTime": 68.04,
       "endTime": 71.44,
       "german": "– Yara. August-Straußberg-Gasse 23.",
-      "chinese": "– 雅拉。奥古斯特·施特劳斯伯格巷 23 号。"
+      "chinese": "– 雅拉。奥古斯特·施特劳斯伯格巷 23 号。",
+      "rhythm": {
+        "stressed": [
+          "Yara",
+          "August-Straußberg-Gasse",
+          "23"
+        ],
+        "contour": "↘",
+        "note": "人名、街名复合词与门牌号重读，确认地址降调收尾"
+      }
     },
     {
       "id": "c20",
@@ -277,7 +440,15 @@
       "startTime": 71.48,
       "endTime": 72.8,
       "german": "– Ja. Ja, genau.",
-      "chinese": "– 对。对，没错。"
+      "chinese": "– 对。对，没错。",
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "genau"
+        ],
+        "contour": "↘",
+        "note": "肯定副词genau重读，前词连读轻带降调收尾"
+      }
     },
     {
       "id": "c21",
@@ -285,7 +456,14 @@
       "startTime": 72.84,
       "endTime": 73.68,
       "german": "– Lisa!",
-      "chinese": "– 丽莎！"
+      "chinese": "– 丽莎！",
+      "rhythm": {
+        "stressed": [
+          "Lisa"
+        ],
+        "contour": "↘",
+        "note": "呼唤人名单核重读，音量提高提醒后降调收尾"
+      }
     },
     {
       "id": "c22",
@@ -293,7 +471,14 @@
       "startTime": 73.72,
       "endTime": 74.56,
       "german": "– Mhm …",
-      "chinese": "– 嗯……"
+      "chinese": "– 嗯……",
+      "rhythm": {
+        "stressed": [
+          "Mhm"
+        ],
+        "contour": "↗",
+        "note": "应答语气词拖长微升，表示正在思考或回应"
+      }
     },
     {
       "id": "c23",
@@ -301,7 +486,14 @@
       "startTime": 74.6,
       "endTime": 75.76,
       "german": "– Der Schlüssel!",
-      "chinese": "– 钥匙！"
+      "chinese": "– 钥匙！",
+      "rhythm": {
+        "stressed": [
+          "Schlüssel"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读，定冠词der轻读压缩，提醒降调"
+      }
     },
     {
       "id": "c24",
@@ -309,7 +501,14 @@
       "startTime": 75.8,
       "endTime": 77.28,
       "german": "– Danke!",
-      "chinese": "– 谢谢！"
+      "chinese": "– 谢谢！",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "致谢词首音节重读，干脆降调收尾表感谢"
+      }
     }
   ]
 }

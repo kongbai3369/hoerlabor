@@ -19,7 +19,14 @@
           "type": "linking",
           "note": "das 词尾 s 与 ist 跨词连读，弱化元音前喉塞音，读作 da-sist。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zimmer"
+        ],
+        "contour": "↘",
+        "note": "指示代词、系动词与物主词轻读，重音落句末名词降调"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +34,24 @@
       "startTime": 9.32,
       "endTime": 11.44,
       "german": "Vielleicht bald dein Zimmer?",
-      "chinese": "说不定很快就是你的房间了？"
+      "chinese": "说不定很快就是你的房间了？",
+      "liaisons": [
+        {
+          "phrase": "Vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vielleicht",
+          "bald",
+          "Zimmer"
+        ],
+        "contour": "↗",
+        "note": "物主词轻读，副词与核心名词重读，询问语调上扬"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +67,15 @@
           "type": "elision",
           "note": "ist 词尾的 t 在辅音 d 前常被吞掉，口语中快速连读为 is das。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "auch",
+          "Oh"
+        ],
+        "contour": "↘",
+        "note": "前句问句语调上扬，后接感叹词Oh重读并降调收尾"
+      }
     },
     {
       "id": "c4",
@@ -59,7 +91,14 @@
           "type": "linking",
           "note": "das 尾音 s 与 ist 自然连读成 da-sist，语流更紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein"
+        ],
+        "contour": "↘",
+        "note": "否定词Nein高起重读，代词与系动词轻读并降调"
+      }
     },
     {
       "id": "c5",
@@ -75,7 +114,17 @@
           "type": "linking",
           "note": "habe 词尾 -e 在快语速中常弱化脱落，并与 ich 连读成 ha-bich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schon",
+          "gesucht",
+          "Danke",
+          "Ulla"
+        ],
+        "contour": "↘",
+        "note": "代词与助动词轻读，分词与致谢称呼依次重读降调"
+      }
     },
     {
       "id": "c6",
@@ -91,7 +140,14 @@
           "type": "elision",
           "note": "ist 词尾 t 在 d 音前常脱落弱化，读作 is das。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bad"
+        ],
+        "contour": "↗",
+        "note": "指示代词、系动词与物主词轻读，名词重读且上扬"
+      }
     },
     {
       "id": "c7",
@@ -107,7 +163,17 @@
           "type": "assimilation",
           "note": "haben 词尾 -en 在口语中同化为鼻音 -bm̩，不必刻意发饱满的 e。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "haben",
+          "nur",
+          "Bad"
+        ],
+        "contour": "↘",
+        "note": "代词与冠词ein轻读，否定词、限定副词与名词重读"
+      }
     },
     {
       "id": "c8",
@@ -123,7 +189,16 @@
           "type": "linking",
           "note": "duschen 词尾成音节鼻音直接连向 alle，弱化喉塞音使语流更顺滑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hier",
+          "duschen",
+          "alle"
+        ],
+        "contour": "↘",
+        "note": "地点副词、主要动词与句末alle依次重读，平稳降调"
+      }
     },
     {
       "id": "c9",
@@ -131,7 +206,14 @@
       "startTime": 32.8,
       "endTime": 34.04,
       "german": "– Alle?",
-      "chinese": "– 所有人都用？"
+      "chinese": "– 所有人都用？",
+      "rhythm": {
+        "stressed": [
+          "Alle"
+        ],
+        "contour": "↗",
+        "note": "单字反问重读首音节，句末声调明显上扬表惊讶"
+      }
     },
     {
       "id": "c10",
@@ -153,7 +235,16 @@
           "type": "elision",
           "note": "nicht 词尾 t 在辅音前常弱化脱落，口语中轻快连读为 nich sehr。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "sehr",
+          "sauber"
+        ],
+        "contour": "↘",
+        "note": "副词hier与系代词轻读，否定及表语形容词重读降调"
+      }
     },
     {
       "id": "c11",
@@ -169,7 +260,15 @@
           "type": "linking",
           "note": "wie 与 oft 之间喉塞音弱化，元音平滑过渡衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "oft",
+          "putzt"
+        ],
+        "contour": "↘",
+        "note": "代词与小品词denn轻读，频率词与动词重读降调"
+      }
     },
     {
       "id": "c12",
@@ -185,7 +284,15 @@
           "type": "linking",
           "note": "drauf 为 darauf 的口语缩略，尾音 f 直接连向 an，读作 drau-fan。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kommt",
+          "an"
+        ],
+        "contour": "↘",
+        "note": "语气词na ja与代词轻读，动词及可分前缀重读降调"
+      }
     },
     {
       "id": "c13",
@@ -200,8 +307,22 @@
           "spoken": "is-tes [ɪst‿ɛs]",
           "type": "linking",
           "note": "句首 ist 词尾 t 与弱读代词 es 紧密连读成 is-tes。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "dreckig",
+          "putzen"
+        ],
+        "contour": "↘",
+        "note": "代词、系动词与dann轻读，前句微扬后句动词降调"
+      }
     },
     {
       "id": "c14",
@@ -217,7 +338,15 @@
           "type": "assimilation",
           "note": "sind 词尾辅音与 die 的 d 同化合并，听起来就像 sin die。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wie",
+          "Nachbarn"
+        ],
+        "contour": "↘",
+        "note": "连词、系动词与冠词轻读，疑问词与名词重读降调"
+      }
     },
     {
       "id": "c15",
@@ -232,8 +361,22 @@
           "spoken": "nich zu [nɪç tsuː]",
           "type": "elision",
           "note": "nicht 词尾 t 在 zu 前常弱化脱落，避免连发两个 t 音造成卡顿。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "laut"
+        ],
+        "contour": "↗",
+        "note": "代词、系动词与反问词轻读，否定与laut重读上扬"
+      }
     },
     {
       "id": "c16",
@@ -249,7 +392,16 @@
           "type": "elision",
           "note": "und 词尾在 n 前吞音且 nicht 尾音 t 脱落，口语连读如 un nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "superlaut",
+          "nicht",
+          "nett"
+        ],
+        "contour": "↘",
+        "note": "反驳词Doch重读，代词系动词轻读，形容词重读降调"
+      }
     },
     {
       "id": "c17",
@@ -257,7 +409,14 @@
       "startTime": 62.8,
       "endTime": 63.72,
       "german": "– Na dann …",
-      "chinese": "– 那好吧……"
+      "chinese": "– 那好吧……",
+      "rhythm": {
+        "stressed": [
+          "dann"
+        ],
+        "contour": "↗",
+        "note": "语气词na轻读，副词dann拖音微扬留出言外之意"
+      }
     },
     {
       "id": "c18",
@@ -273,7 +432,16 @@
           "type": "linking",
           "note": "dich 词尾辅音 ch 直接连向可分动词前缀 an，读作 di-chan。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "dann",
+          "rufen",
+          "an"
+        ],
+        "contour": "↘",
+        "note": "语气词na与人称代词轻读，可分前缀an重读降调"
+      }
     },
     {
       "id": "c19",
@@ -281,7 +449,14 @@
       "startTime": 66.2,
       "endTime": 67.44,
       "german": "– Okay.",
-      "chinese": "– 好的。"
+      "chinese": "– 好的。",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↘",
+        "note": "应答词第二音节重读，礼貌敷衍并平稳降调收尾"
+      }
     },
     {
       "id": "c20",
@@ -289,7 +464,14 @@
       "startTime": 68.2,
       "endTime": 69.32,
       "german": "Tschüss!",
-      "chinese": "再见！"
+      "chinese": "再见！",
+      "rhythm": {
+        "stressed": [
+          "Tschüss"
+        ],
+        "contour": "↘",
+        "note": "道别单字干脆重读，句末自然降调结束对话"
+      }
     },
     {
       "id": "c21",
@@ -305,7 +487,14 @@
           "type": "linking",
           "note": "für 词尾弱化后直接连向 eine 的元音开头，连贯读作 fü-rei-ne。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Katastrophe"
+        ],
+        "contour": "↘",
+        "note": "感叹结构词与冠词轻读带过，长名词重读并降调"
+      }
     },
     {
       "id": "c22",
@@ -320,8 +509,24 @@
           "spoken": "fin-dn̩ nie [ˈfɪndn̩ niː]",
           "type": "assimilation",
           "note": "finden 词尾 -en 同化为鼻音后直接衔接 nie，鼻音连成一片。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "finden",
+          "nie",
+          "Mieter",
+          "Zimmer"
+        ],
+        "contour": "↘",
+        "note": "代词、冠词与介词für轻读，核心动词名词重读降调"
+      }
     },
     {
       "id": "c23",
@@ -329,7 +534,14 @@
       "startTime": 84.68,
       "endTime": 86.36,
       "german": "– Die Sprachschule …",
-      "chinese": "– 语言学校……"
+      "chinese": "– 语言学校……",
+      "rhythm": {
+        "stressed": [
+          "Sprachschule"
+        ],
+        "contour": "↗",
+        "note": "定冠词轻读，复合名词首成分重读后语调悬停微扬"
+      }
     },
     {
       "id": "c24",
@@ -337,7 +549,14 @@
       "startTime": 88.4,
       "endTime": 89.64,
       "german": "Oh nein!",
-      "chinese": "哦，糟糕！"
+      "chinese": "哦，糟糕！",
+      "rhythm": {
+        "stressed": [
+          "nein"
+        ],
+        "contour": "↘",
+        "note": "感叹词oh轻短起音，核心词nein重读并降调收尾"
+      }
     },
     {
       "id": "c25",
@@ -353,7 +572,14 @@
           "type": "linking",
           "note": "was 与 ist 连读且 ist 词尾 t 在 d 前常弱化脱落，读作 wa-sis。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was"
+        ],
+        "contour": "↘",
+        "note": "系动词与小品词denn轻读附着，疑问词重读后降调"
+      }
     }
   ]
 }

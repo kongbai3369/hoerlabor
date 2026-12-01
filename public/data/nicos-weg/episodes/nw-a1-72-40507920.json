@@ -11,7 +11,14 @@
       "startTime": 8.72,
       "endTime": 10.32,
       "german": "– Vorsicht.",
-      "chinese": "– 小心点。"
+      "chinese": "– 小心点。",
+      "rhythm": {
+        "stressed": [
+          "Vorsicht"
+        ],
+        "contour": "↘",
+        "note": "名词重读首音节Vor，提醒动作小心，句末降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +26,15 @@
       "startTime": 11.24,
       "endTime": 12.84,
       "german": "Ja … Gut.",
-      "chinese": "好……慢慢来。"
+      "chinese": "好……慢慢来。",
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "Gut"
+        ],
+        "contour": "↘",
+        "note": "两词短促确认，中间略作动作停顿，最终以肯定降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -40,8 +55,23 @@
           "spoken": "is denn [ɪs dɛn]",
           "type": "assimilation",
           "note": "ist 吞掉 t 后由擦音 s 直接过渡到 denn，语流更轻快。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "herrje",
+          "Was",
+          "passiert"
+        ],
+        "contour": "↘",
+        "note": "惊叹词、疑问词与分词重读，denn与介词代词轻读；降调"
+      }
     },
     {
       "id": "c4",
@@ -63,7 +93,16 @@
           "type": "linking",
           "note": "nur 尾音 r 弱化后轻滑过渡到不定冠词 ein，无明显停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nichts",
+          "kleiner",
+          "Unfall"
+        ],
+        "contour": "↘",
+        "note": "否定代词、形容词与名词重读，系动词与冠词轻读；句末降调"
+      }
     },
     {
       "id": "c5",
@@ -91,7 +130,16 @@
           "type": "linking",
           "note": "nicht 尾音 t 直接滑向可分前缀 aus，连贯收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "So",
+          "nicht",
+          "aus"
+        ],
+        "contour": "↘",
+        "note": "指示词、否定词与重读前缀aus重读，aber与代词轻读；降调"
+      }
     },
     {
       "id": "c6",
@@ -99,7 +147,15 @@
       "startTime": 21.48,
       "endTime": 22.56,
       "german": "Hallo, Lisa!",
-      "chinese": "你好，丽莎！"
+      "chinese": "你好，丽莎！",
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Lisa"
+        ],
+        "contour": "↘",
+        "note": "问候语与人名清晰重读，语气热情亲切，句末降调收尾"
+      }
     },
     {
       "id": "c7",
@@ -121,7 +177,16 @@
           "type": "linking",
           "note": "es 尾音 s 直接连向敬称 Ihnen 长元音，词间不停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Wie",
+          "geht"
+        ],
+        "contour": "↘",
+        "note": "问候后接特殊疑问句，疑问词与动词重读，代词轻读；降调"
+      }
     },
     {
       "id": "c8",
@@ -137,7 +202,15 @@
           "type": "linking",
           "note": "geht 与弱读代词 es 连读，常听作紧凑的 geh-tes。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gut",
+          "Nico"
+        ],
+        "contour": "↗",
+        "note": "前半句表语重读，后半转折指向Nico未完待续；句末微扬"
+      }
     },
     {
       "id": "c9",
@@ -159,7 +232,17 @@
           "type": "elision",
           "note": "nicht 在辅音 g 前常吞掉词尾 t 读成 nich，减轻发音负担。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Arzt",
+          "sagt",
+          "nicht",
+          "gebrochen"
+        ],
+        "contour": "↘",
+        "note": "主语、动词、否定词与过去分词重读，冠词代词轻读；降调"
+      }
     },
     {
       "id": "c10",
@@ -175,7 +258,17 @@
           "type": "linking",
           "note": "sagt 尾音 t 直接连向 auch，省去词间停顿自然过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Arzt",
+          "sagt",
+          "auch",
+          "ausruhen"
+        ],
+        "contour": "↘",
+        "note": "名词、副词与句末动词重读，情态动词与代词轻读；句末降调"
+      }
     },
     {
       "id": "c11",
@@ -191,7 +284,17 @@
           "type": "linking",
           "note": "und 尾音直接连读 eine 词首元音，消除喉塞音阻滞。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Grube",
+          "Schmerztabletten",
+          "Salbe",
+          "verschrieben"
+        ],
+        "contour": "↘",
+        "note": "人名、医疗名词与句末分词重读，助动词与冠词轻读；降调"
+      }
     },
     {
       "id": "c12",
@@ -213,7 +316,16 @@
           "type": "elision",
           "note": "定冠词 der 在介词后弱读为 [dɐ]，与 bei 紧凑相连。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Rezept",
+          "schon",
+          "Apotheke"
+        ],
+        "contour": "↘",
+        "note": "核心名词与时间副词重读，代词、介词与冠词轻读压缩；降调"
+      }
     },
     {
       "id": "c13",
@@ -229,7 +341,17 @@
           "type": "elision",
           "note": "nicht 尾音 t 在 b 前常脱落读成 nich，衔接更顺滑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bein",
+          "nicht",
+          "bewegen",
+          "okay"
+        ],
+        "contour": "↗",
+        "note": "身体名词、否定词与动词重读，句末确认词okay明显上扬"
+      }
     },
     {
       "id": "c14",
@@ -237,7 +359,17 @@
       "startTime": 44.6,
       "endTime": 48.56,
       "german": "Nimm die Tabletten dreimal täglich.",
-      "chinese": "这药片每天吃三次。"
+      "chinese": "这药片每天吃三次。",
+      "rhythm": {
+        "stressed": [
+          "Nimm",
+          "Tabletten",
+          "dreimal",
+          "täglich"
+        ],
+        "contour": "↘",
+        "note": "祈使动词、名词与频率副词重读，定冠词die轻读；降调"
+      }
     },
     {
       "id": "c15",
@@ -259,7 +391,17 @@
           "type": "elision",
           "note": "dem 在介词 vor 后弱读，顺滑承接 vor 的央元音尾音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Salbe",
+          "abends",
+          "Schlafengehen",
+          "Okay"
+        ],
+        "contour": "↗",
+        "note": "名词与时间修饰重读，功能词轻读，句末确认词Okay上扬"
+      }
     },
     {
       "id": "c16",
@@ -267,7 +409,14 @@
       "startTime": 53.28,
       "endTime": 54.32,
       "german": "– Okay.",
-      "chinese": "– 好的。"
+      "chinese": "– 好的。",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↘",
+        "note": "单句应答重读末音节，表示明白照办，句末降调收尾"
+      }
     },
     {
       "id": "c17",
@@ -283,7 +432,14 @@
           "type": "elision",
           "note": "machen 词尾 -en 弱化成鼻音，与后方 wir 紧连读出。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "实义动词machen主重读，前后代词轻读带过；句末降调"
+      }
     },
     {
       "id": "c18",
@@ -311,7 +467,17 @@
           "type": "linking",
           "note": "dem 闭唇鼻音 m 直接连向 Essen 的开元音，连贯自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tabletten",
+          "morgens",
+          "Essen",
+          "nehmen"
+        ],
+        "contour": "↘",
+        "note": "名词与时间副词重读，对比介词vor/nach突出；降调"
+      }
     },
     {
       "id": "c19",
@@ -327,7 +493,16 @@
           "type": "linking",
           "note": "für 尾音 r 与 Ihre 长元音连读，弱化词间停顿感。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Essen",
+          "Danke",
+          "Hilfe"
+        ],
+        "contour": "↘",
+        "note": "名词与致谢词重读，对比介词Nach顺带突出；句末降调"
+      }
     },
     {
       "id": "c20",
@@ -348,8 +523,24 @@
           "spoken": "sehn‿uns [ˈzeːn‿ʊns]",
           "type": "elision",
           "note": "sehen 弱化中音成 sehn 并连向 uns，快语速中十分连贯。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gehen",
+          "sehen",
+          "nachher",
+          "okay"
+        ],
+        "contour": "↗",
+        "note": "动词与时间副词重读，代词轻读，句末确认词okay上扬收尾"
+      }
     },
     {
       "id": "c21",
@@ -357,7 +548,15 @@
       "startTime": 66.52,
       "endTime": 68.04,
       "german": "– Ja, gerne!",
-      "chinese": "– 好呀！"
+      "chinese": "– 好呀！",
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "gerne"
+        ],
+        "contour": "↘",
+        "note": "肯定词与副词gerne重读，语气欢快热情，句末降调收尾"
+      }
     },
     {
       "id": "c22",
@@ -379,7 +578,17 @@
           "type": "linking",
           "note": "zu 与 essen 相邻元音之间弱化喉塞音，平滑连读过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "komme",
+          "mit",
+          "besorge",
+          "essen"
+        ],
+        "contour": "↘",
+        "note": "可分动词与不定式核心重读，代词与连词轻读压缩；句末降调"
+      }
     },
     {
       "id": "c23",
@@ -395,7 +604,15 @@
           "type": "linking",
           "note": "darf 唇齿擦音 f 直接连向 ich，是非常高频的跨词连音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Darf",
+          "mitkommen"
+        ],
+        "contour": "↗",
+        "note": "情态动词与可分动词重读，人称代词ich轻读；一般疑问句上扬"
+      }
     },
     {
       "id": "c24",
@@ -411,7 +628,15 @@
           "type": "elision",
           "note": "musst 词尾 t 在 d 前常弱化脱落，简化辅音群读作 muss dich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "musst",
+          "ausruhen"
+        ],
+        "contour": "↘",
+        "note": "情态动词表强调与核心动词重读，代词轻读；祈使感叹降调"
+      }
     },
     {
       "id": "c25",
@@ -419,7 +644,14 @@
       "startTime": 77.24,
       "endTime": 78.76,
       "german": "– Tschüss!",
-      "chinese": "– 再见！"
+      "chinese": "– 再见！",
+      "rhythm": {
+        "stressed": [
+          "Tschüss"
+        ],
+        "contour": "↘",
+        "note": "告别词单音节清晰重读，语气轻松明快，句末降调收尾"
+      }
     },
     {
       "id": "c26",
@@ -427,7 +659,14 @@
       "startTime": 78.84,
       "endTime": 80.52,
       "german": "– Tschüss!",
-      "chinese": "– 再见！"
+      "chinese": "– 再见！",
+      "rhythm": {
+        "stressed": [
+          "Tschüss"
+        ],
+        "contour": "↘",
+        "note": "回应告别单音节重读，语调干脆自然，句末降调收尾"
+      }
     }
   ]
 }

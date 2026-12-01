@@ -11,7 +11,15 @@
       "startTime": 35.52,
       "endTime": 37.08,
       "german": "– Du bist so still.",
-      "chinese": "– 你怎么这么安静。"
+      "chinese": "– 你怎么这么安静。",
+      "rhythm": {
+        "stressed": [
+          "so",
+          "still"
+        ],
+        "contour": "↘",
+        "note": "程度副词与形容词重读突出观察，人称代词与系动词轻读；陈述降调。"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +35,14 @@
           "type": "linking",
           "note": "was 词尾 s 与 ist 的元音 i 直接连读，喉塞音弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was"
+        ],
+        "contour": "↘",
+        "note": "疑问词重读表达关切，系动词与小品词 denn 轻读；问句降调。"
+      }
     },
     {
       "id": "c3",
@@ -48,8 +63,24 @@
           "spoken": "studiern [ʃtuˈdiːʁn̩]",
           "type": "assimilation",
           "note": "词尾 -en 弱化压缩，r 后直接收在鼻音 n 上。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "studieren",
+          "Nie",
+          "wieder"
+        ],
+        "contour": "↘",
+        "note": "否定短语、实义动词与强调副词重读，代词与情态动词轻读；降调。"
+      }
     },
     {
       "id": "c4",
@@ -65,7 +96,14 @@
           "type": "linking",
           "note": "hasse 词尾弱读 -e 与后面的 es 滑音连读，语速快时几乎合并。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hasse"
+        ],
+        "contour": "↘",
+        "note": "情绪动词重读表达强烈厌恶，前后两个人称代词均轻读压缩；降调。"
+      }
     },
     {
       "id": "c5",
@@ -73,7 +111,14 @@
       "startTime": 56.4,
       "endTime": 57.56,
       "german": "– Aber?",
-      "chinese": "– 可是……？"
+      "chinese": "– 可是……？",
+      "rhythm": {
+        "stressed": [
+          "Aber"
+        ],
+        "contour": "↗",
+        "note": "单字连词重读用作追问，留白引导对方说出原因；反问句句末升调。"
+      }
     },
     {
       "id": "c6",
@@ -89,7 +134,15 @@
           "type": "assimilation",
           "note": "wollen 词尾 -en 弱化为成音节 n̩，直接滑向后面的 das。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Eltern",
+          "wollen"
+        ],
+        "contour": "↘",
+        "note": "核心名词与意愿情态动词重读，连词、物主与指示代词轻读；降调。"
+      }
     },
     {
       "id": "c7",
@@ -110,8 +163,24 @@
           "spoken": "studiern [ʃtuˈdiːʁn̩]",
           "type": "assimilation",
           "note": "词尾 -en 压缩弱读，由 r 直接连向鼻音 n。"
+        },
+        {
+          "phrase": "Vater",
+          "spoken": "Vata [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vater",
+          "immer",
+          "muss",
+          "studieren"
+        ],
+        "contour": "↘",
+        "note": "主语、副词、情态与实义动词重读，物主与人称代词轻读；降调。"
+      }
     },
     {
       "id": "c8",
@@ -127,7 +196,15 @@
           "type": "contraction",
           "note": "动词词尾 -st 与 du 缩略连读，d 音弱化，常听起来像 bis-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "deshalb",
+          "Deutschland"
+        ],
+        "contour": "↗",
+        "note": "因果副词与国名重读点明猜测，系动词、代词与介词轻读；疑问升调。"
+      }
     },
     {
       "id": "c9",
@@ -135,7 +212,15 @@
       "startTime": 68.0,
       "endTime": 69.76,
       "german": "– Ich will weg von zu Hause.",
-      "chinese": "– 我想离开家。"
+      "chinese": "– 我想离开家。",
+      "rhythm": {
+        "stressed": [
+          "weg",
+          "Hause"
+        ],
+        "contour": "↘",
+        "note": "方向副词与核心名词重读，代词、情态动词与双重介词轻读；降调。"
+      }
     },
     {
       "id": "c10",
@@ -143,7 +228,15 @@
       "startTime": 70.36,
       "endTime": 72.0,
       "german": "Weit weg!",
-      "chinese": "离得远远的！"
+      "chinese": "离得远远的！",
+      "rhythm": {
+        "stressed": [
+          "Weit",
+          "weg"
+        ],
+        "contour": "↘",
+        "note": "两个副词短促重读强化逃离情绪，节奏坚定有力；感叹短句降调收尾。"
+      }
     },
     {
       "id": "c11",
@@ -164,8 +257,23 @@
           "spoken": "ma-chn̩ [ˈmaxn̩]",
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音 n̩，听感上省去中间元音 e。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "was",
+          "hier",
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "疑问词、地点副词与动词重读，连词、情态动词与代词轻读；降调。"
+      }
     },
     {
       "id": "c12",
@@ -173,7 +281,14 @@
       "startTime": 83.16,
       "endTime": 84.48,
       "german": "– Und?",
-      "chinese": "– 怎么样？"
+      "chinese": "– 怎么样？",
+      "rhythm": {
+        "stressed": [
+          "Und"
+        ],
+        "contour": "↗",
+        "note": "单字连词重读用来急切追问结果，简短留白；悬念问句句末升调收尾。"
+      }
     },
     {
       "id": "c13",
@@ -189,7 +304,15 @@
           "type": "elision",
           "note": "habe 省略词尾 -e 的口语缩略读法，读得短促并紧接后面的 den。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hab",
+          "Job"
+        ],
+        "contour": "↘",
+        "note": "动词与核心名词重读表达喜讯，代词与冠词轻读压缩；兴奋感叹降调。"
+      }
     },
     {
       "id": "c14",
@@ -197,7 +320,14 @@
       "startTime": 86.48,
       "endTime": 87.76,
       "german": "– Ja!",
-      "chinese": "– 太棒了！"
+      "chinese": "– 太棒了！",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单字欢呼重读拉长或短促爆发，传递惊喜情绪；感叹语气降调收尾。"
+      }
     }
   ]
 }

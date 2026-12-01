@@ -11,7 +11,15 @@
       "startTime": 8.12,
       "endTime": 9.28,
       "german": "– Max? – Ja?",
-      "chinese": "– 马克斯？ – 什么事？"
+      "chinese": "– 马克斯？ – 什么事？",
+      "rhythm": {
+        "stressed": [
+          "Max",
+          "Ja"
+        ],
+        "contour": "↗",
+        "note": "呼唤人名与应答词均带疑问上扬，短促清晰；句末上扬"
+      }
     },
     {
       "id": "c2",
@@ -26,8 +34,23 @@
           "spoken": "kanns-du / kanns-te [kanst‿duː]",
           "type": "contraction",
           "note": "助动词尾音 `t` 与 `du` 相邻时常省去 `t`，连读成 `kanns-du` 或轻读作 `kanns-te`。"
+        },
+        {
+          "phrase": "vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "morgen",
+          "früher",
+          "kommen"
+        ],
+        "contour": "↗",
+        "note": "时间词、比较级副词与动词重读，情态词轻读；上扬"
+      }
     },
     {
       "id": "c3",
@@ -55,7 +78,17 @@
           "type": "linking",
           "note": "`halb` 与元音开头的 `eins` 顺滑连音，弱化喉塞音，听感接近 `hal-beins`。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Morgen",
+          "Zweiundzwanzigste",
+          "eins",
+          "Termin"
+        ],
+        "contour": "↘",
+        "note": "时间词、序数词与名词重读，doch与介词轻读；降调"
+      }
     },
     {
       "id": "c4",
@@ -63,7 +96,14 @@
       "startTime": 15.76,
       "endTime": 17.76,
       "german": "– Ja, kein Problem.",
-      "chinese": "– 嗯，没问题。"
+      "chinese": "– 嗯，没问题。",
+      "rhythm": {
+        "stressed": [
+          "Problem"
+        ],
+        "contour": "↘",
+        "note": "名词Problem核心重读，否定冠词与Ja轻读；降调"
+      }
     },
     {
       "id": "c5",
@@ -71,7 +111,15 @@
       "startTime": 18.48,
       "endTime": 19.64,
       "german": "Übermorgen auch?",
-      "chinese": "后天也要吗？"
+      "chinese": "后天也要吗？",
+      "rhythm": {
+        "stressed": [
+          "Übermorgen",
+          "auch"
+        ],
+        "contour": "↗",
+        "note": "时间副词与焦点词auch重读，语气探询；句末上扬"
+      }
     },
     {
       "id": "c6",
@@ -79,7 +127,14 @@
       "startTime": 19.8,
       "endTime": 20.8,
       "german": "– Übermorgen?",
-      "chinese": "– 后天？"
+      "chinese": "– 后天？",
+      "rhythm": {
+        "stressed": [
+          "Übermorgen"
+        ],
+        "contour": "↗",
+        "note": "复述时间词重读，用于确认日期；疑问句句末上扬"
+      }
     },
     {
       "id": "c7",
@@ -87,7 +142,14 @@
       "startTime": 20.84,
       "endTime": 23.52,
       "german": "Also am Dreiundzwanzigsten?",
-      "chinese": "你是说二十三号吗？"
+      "chinese": "你是说二十三号吗？",
+      "rhythm": {
+        "stressed": [
+          "Dreiundzwanzigsten"
+        ],
+        "contour": "↗",
+        "note": "长序数词重读数字核心，连词与介词轻读；问句上扬"
+      }
     },
     {
       "id": "c8",
@@ -95,7 +157,17 @@
       "startTime": 25.28,
       "endTime": 27.24,
       "german": "– Kleiner Tipp: Morgen ist der Zweiundzwanzigste,",
-      "chinese": "– 友情提示一下：明天是二十二号，"
+      "chinese": "– 友情提示一下：明天是二十二号，",
+      "rhythm": {
+        "stressed": [
+          "Kleiner",
+          "Tipp",
+          "Morgen",
+          "Zweiundzwanzigste"
+        ],
+        "contour": "↗",
+        "note": "提示语、时间词与序数词重读，冠词系词轻读；未完微扬"
+      }
     },
     {
       "id": "c9",
@@ -111,7 +183,15 @@
           "type": "linking",
           "note": "`ist` 尾音 `t` 与 `übermorgen` 首元音 `ü` 连读，弱化喉塞音，过渡更连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "übermorgen",
+          "Dreiundzwanzigste"
+        ],
+        "contour": "↘",
+        "note": "时间词与序数词重读，停顿制造调侃感；句末降调"
+      }
     },
     {
       "id": "c10",
@@ -119,7 +199,15 @@
       "startTime": 30.16,
       "endTime": 31.4,
       "german": "– Sehr witzig.",
-      "chinese": "– 真幽默。"
+      "chinese": "– 真幽默。",
+      "rhythm": {
+        "stressed": [
+          "Sehr",
+          "witzig"
+        ],
+        "contour": "↘",
+        "note": "副词与形容词反讽重读，语气平直略沉；句末降调"
+      }
     },
     {
       "id": "c11",
@@ -135,7 +223,17 @@
           "type": "linking",
           "note": "口语中 `habe` 词尾 `-e` 脱落并与 `ich` 连读，整体念作轻快的 `ha-bich`。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "übermorgen",
+          "mittags",
+          "Termine",
+          "morgen"
+        ],
+        "contour": "↘",
+        "note": "时间词与宾语名词对比重读，功能词轻读；句末降调"
+      }
     },
     {
       "id": "c12",
@@ -151,7 +249,16 @@
           "type": "contraction",
           "note": "动词词尾 `st` 与 `du` 相连时 `t` 常脱落，连读成 `denks-du`，语气自然轻松。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Okay",
+          "denkst",
+          "dran"
+        ],
+        "contour": "↗",
+        "note": "应答词、动词与代副词dran重读；引出下文微扬"
+      }
     },
     {
       "id": "c13",
@@ -173,7 +280,17 @@
           "type": "assimilation",
           "note": "`noch` 与 `mal` 连用成固定口语短语，重音多落在 `mal` 上，`noch` 轻短带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "ersten",
+          "siebten",
+          "November",
+          "Frühdienst"
+        ],
+        "contour": "↘",
+        "note": "起止序数词、月份与名词重读，mal与介词轻读；降调"
+      }
     },
     {
       "id": "c14",
@@ -181,7 +298,16 @@
       "startTime": 41.72,
       "endTime": 43.92,
       "german": "– Vom ersten bis zum siebten November.",
-      "chinese": "– 十一月一号到七号。"
+      "chinese": "– 十一月一号到七号。",
+      "rhythm": {
+        "stressed": [
+          "ersten",
+          "siebten",
+          "November"
+        ],
+        "contour": "↘",
+        "note": "重复日期数词与月份重读，介词组合轻读压缩；降调"
+      }
     },
     {
       "id": "c15",
@@ -197,7 +323,16 @@
           "type": "linking",
           "note": "`habe` 与 `ich` 常发生词尾 `-e` 弱读脱落并连音，快语速下接近 `ha-bich`。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "auch",
+          "Kalender",
+          "stehen"
+        ],
+        "contour": "↘",
+        "note": "焦点副词、名词与动词重读，助动词与介词轻读；降调"
+      }
     },
     {
       "id": "c16",
@@ -205,7 +340,15 @@
       "startTime": 46.24,
       "endTime": 47.8,
       "german": "– Gut, okay!",
-      "chinese": "– 好，没问题！"
+      "chinese": "– 好，没问题！",
+      "rhythm": {
+        "stressed": [
+          "Gut",
+          "okay"
+        ],
+        "contour": "↘",
+        "note": "两个确认词并列轻快重读，语气爽快；句末降调收尾"
+      }
     },
     {
       "id": "c17",
@@ -218,10 +361,19 @@
         {
           "phrase": "hier ist",
           "spoken": "hie-rist [hiːɐ̯‿ˈɪst]",
-          "type": "linking",
+          "type": "reduction",
           "note": "`hier` 尾音央化过渡到 `ist` 首元音，减少喉塞停顿，连读成 `hie-rist`。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Marek",
+          "hier",
+          "Tarek"
+        ],
+        "contour": "↘",
+        "note": "店名、地点副词与人名重读，冠词系词轻读；降调"
+      }
     },
     {
       "id": "c18",
@@ -229,7 +381,14 @@
       "startTime": 53.96,
       "endTime": 55.16,
       "german": "Hallo.",
-      "chinese": "您好。"
+      "chinese": "您好。",
+      "rhythm": {
+        "stressed": [
+          "Hallo"
+        ],
+        "contour": "↘",
+        "note": "电话问候单字重读，声调清晰友好；句末自然降调"
+      }
     },
     {
       "id": "c19",
@@ -244,8 +403,24 @@
           "spoken": "mor-gn̩-sum [ˈmɔʁɡn̩s‿ʊm]",
           "type": "linking",
           "note": "`morgens` 词尾清擦音 `s` 直接连读到 `um`，形成 `mor-gn̩-sum` 的顺滑节奏。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wochenende",
+          "öffnen",
+          "morgens",
+          "neun"
+        ],
+        "contour": "↗",
+        "note": "时间词、动词与数词重读，功能词轻读；分句未完微扬"
+      }
     },
     {
       "id": "c20",
@@ -261,7 +436,17 @@
           "type": "linking",
           "note": "`abends` 词尾 `-ds` 与 `um` 连读，同时 `-en-` 发生鼻音同化，读作 `a-bn̩t-sum`。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schließen",
+          "abends",
+          "elf",
+          "Uhr"
+        ],
+        "contour": "↘",
+        "note": "动词、时段词与整点数词重读，连词介词轻读；降调"
+      }
     },
     {
       "id": "c21",
@@ -269,7 +454,14 @@
       "startTime": 60.56,
       "endTime": 61.72,
       "german": "Ja!",
-      "chinese": "是的！"
+      "chinese": "是的！",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单字肯定回应清晰重读，节奏干脆；句末降调收尾"
+      }
     },
     {
       "id": "c22",
@@ -277,7 +469,15 @@
       "startTime": 62.0,
       "endTime": 62.88,
       "german": "Heute Abend?",
-      "chinese": "今天晚上吗？"
+      "chinese": "今天晚上吗？",
+      "rhythm": {
+        "stressed": [
+          "Heute",
+          "Abend"
+        ],
+        "contour": "↗",
+        "note": "两个时间词重读确认时段，语气简练；疑问句末上扬"
+      }
     },
     {
       "id": "c23",
@@ -293,7 +493,16 @@
           "type": "assimilation",
           "note": "`möchten` 词尾 `-en` 鼻音同化为成音节 `tn̩`，随后 `n` 与 `einen` 轻快连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "möchten",
+          "Tisch",
+          "reservieren"
+        ],
+        "contour": "↗",
+        "note": "情态动词、名词与不定式重读，代词冠词轻读；上扬"
+      }
     },
     {
       "id": "c24",
@@ -301,7 +510,15 @@
       "startTime": 68.08,
       "endTime": 70.88,
       "german": "Um Viertel vor sieben …",
-      "chinese": "六点四十五分……"
+      "chinese": "六点四十五分……",
+      "rhythm": {
+        "stressed": [
+          "Viertel",
+          "sieben"
+        ],
+        "contour": "↗",
+        "note": "时刻数词Viertel与sieben重读，介词轻读；迟疑微扬"
+      }
     },
     {
       "id": "c25",
@@ -329,7 +546,17 @@
           "type": "linking",
           "note": "介词 `vor` 末尾弱化 `r` 与 `acht` 直接连音，减少喉塞停顿，连成 `vo-racht`。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "leid",
+          "leider",
+          "acht",
+          "frei"
+        ],
+        "contour": "↘",
+        "note": "核心词leid、时刻词与frei重读，虚词轻读；降调"
+      }
     },
     {
       "id": "c26",
@@ -337,7 +564,23 @@
       "startTime": 74.88,
       "endTime": 77.04,
       "german": "Am Fenster, natürlich.",
-      "chinese": "靠窗的位置，没问题。"
+      "chinese": "靠窗的位置，没问题。",
+      "liaisons": [
+        {
+          "phrase": "natürlich",
+          "spoken": "natü-lich [naˈtyːɐ̯lɪç]",
+          "type": "elision",
+          "note": "快语速中 r 常弱化为轻滑音或与 l 连缀，听感像少了一拍。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fenster",
+          "natürlich"
+        ],
+        "contour": "↘",
+        "note": "名词Fenster与副词natürlich重读，Am轻读；降调"
+      }
     },
     {
       "id": "c27",
@@ -345,7 +588,14 @@
       "startTime": 77.24,
       "endTime": 78.08,
       "german": "Alles klar.",
-      "chinese": "好的，明白了。"
+      "chinese": "好的，明白了。",
+      "rhythm": {
+        "stressed": [
+          "klar"
+        ],
+        "contour": "↘",
+        "note": "形容词klar核心重读，Alles轻带；句末降调收尾"
+      }
     },
     {
       "id": "c28",
@@ -361,7 +611,16 @@
           "type": "linking",
           "note": "`freuen` 尾音 `n` 与后面的 `uns` 首元音连读，弱化喉塞音，整体听起来很连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "freuen",
+          "Danke",
+          "Wiederhören"
+        ],
+        "contour": "↘",
+        "note": "核心动词与礼貌告别词重读，代词介词轻读；降调"
+      }
     },
     {
       "id": "c29",
@@ -369,7 +628,16 @@
       "startTime": 82.52,
       "endTime": 84.36,
       "german": "Danke, Nico, für deine Hilfe!",
-      "chinese": "尼科，谢谢你的帮忙！"
+      "chinese": "尼科，谢谢你的帮忙！",
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "Nico",
+          "Hilfe"
+        ],
+        "contour": "↘",
+        "note": "谢词、人名与名词Hilfe重读，介词物主词轻读；降调"
+      }
     },
     {
       "id": "c30",
@@ -385,7 +653,15 @@
           "type": "linking",
           "note": "动词词尾 `-e` 在口语中常脱落，使 `mach` 的擦音 `[x]` 直接与 `ich` 连读成 `ma-chich`。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "mache",
+          "gern"
+        ],
+        "contour": "↘",
+        "note": "动词mache与副词gern重读，代词Das和ich轻读；降调"
+      }
     }
   ]
 }

@@ -19,7 +19,14 @@
           "type": "linking",
           "note": "das 与 ist 跨词连读，语流中省去 ist 前的喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Yara"
+        ],
+        "contour": "↘",
+        "note": "焦点人名重读，指示代词与系词轻读，陈述降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +34,14 @@
       "startTime": 13.08,
       "endTime": 14.4,
       "german": "Ja, sie ist hübsch.",
-      "chinese": "是啊，她挺漂亮的。"
+      "chinese": "是啊，她挺漂亮的。",
+      "rhythm": {
+        "stressed": [
+          "hübsch"
+        ],
+        "contour": "↘",
+        "note": "评价形容词重读突出，主语代词与系词轻读，句末降调"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +57,15 @@
           "type": "linking",
           "note": "动词词尾 t 直接与介词 in 的首元音连读，发音更紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lebt",
+          "Deutschland"
+        ],
+        "contour": "↘",
+        "note": "动词与国名重读，人称代词及介词轻读连贯，降调收尾"
+      }
     },
     {
       "id": "c4",
@@ -65,7 +87,16 @@
           "type": "assimilation",
           "note": "口语中 der 的词首 d 受前面 n 同化减弱，听感接近 in-ner。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wohnt",
+          "hier",
+          "Stadt"
+        ],
+        "contour": "↗",
+        "note": "动词、地点副词与名词重读，介词冠词轻读；疑问上扬"
+      }
     },
     {
       "id": "c5",
@@ -87,7 +118,17 @@
           "type": "elision",
           "note": "ist 词尾 t 在后续辅音前常弱读脱落，仅发出轻快的 is。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wo",
+          "Kennt",
+          "Yaras",
+          "Fahrradladen"
+        ],
+        "contour": "↗",
+        "note": "疑问词、动词与复合名词重读；末尾一般疑问句调上扬"
+      }
     },
     {
       "id": "c6",
@@ -95,7 +136,14 @@
       "startTime": 24.28,
       "endTime": 25.52,
       "german": "– [Nein.]",
-      "chinese": "– [不知道。]"
+      "chinese": "– [不知道。]",
+      "rhythm": {
+        "stressed": [
+          "Nein"
+        ],
+        "contour": "↘",
+        "note": "否定应答词独立重读，语气干脆利落，自然降调收尾"
+      }
     },
     {
       "id": "c7",
@@ -111,7 +159,15 @@
           "type": "linking",
           "note": "动词词尾 t 与主语 ihr 跨词连读，语速快时连成一个整体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "trinken"
+        ],
+        "contour": "↘",
+        "note": "疑问代词与实义动词重读，情态动词与代词轻读，末降"
+      }
     },
     {
       "id": "c8",
@@ -127,7 +183,15 @@
           "type": "linking",
           "note": "gibt 与 es 连读且中间无停顿，日常口语也常缩略成 gibt’s。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "gibt"
+        ],
+        "contour": "↘",
+        "note": "疑问词与核心动词重读，形式主语及小品词轻读，末降"
+      }
     },
     {
       "id": "c9",
@@ -149,7 +213,17 @@
           "type": "elision",
           "note": "und 词尾 d 在辅音 l 前脱落，顺滑带出后面的 Limonade。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Apfelsaft",
+          "Wasser",
+          "Bier",
+          "Limonade"
+        ],
+        "contour": "↘",
+        "note": "列举饮品名词依次重读，前段虚词轻读；结尾项降调"
+      }
     },
     {
       "id": "c10",
@@ -165,7 +239,15 @@
           "type": "linking",
           "note": "nehm 已省略词尾 e，双唇鼻音 m 直接与 ein 连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nehm",
+          "Bier"
+        ],
+        "contour": "↘",
+        "note": "动词与饮品名词重读，口语缩略及冠词代词轻读，末降"
+      }
     },
     {
       "id": "c11",
@@ -187,7 +269,16 @@
           "type": "linking",
           "note": "介词 im 词尾 m 与 Angebot 首元音直接连读，切勿断开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kaffee",
+          "Tee",
+          "Angebot"
+        ],
+        "contour": "↗",
+        "note": "饮品与核心名词重读，介词冠词轻读；句尾悬念微扬"
+      }
     },
     {
       "id": "c12",
@@ -195,7 +286,15 @@
       "startTime": 40.68,
       "endTime": 41.68,
       "german": "– Bier, danke.",
-      "chinese": "– 啤酒就好，谢谢。"
+      "chinese": "– 啤酒就好，谢谢。",
+      "rhythm": {
+        "stressed": [
+          "Bier",
+          "danke"
+        ],
+        "contour": "↘",
+        "note": "焦点名词与礼貌致谢重读，节奏紧凑，句末降调收尾"
+      }
     },
     {
       "id": "c13",
@@ -203,7 +302,14 @@
       "startTime": 42.56,
       "endTime": 43.36,
       "german": "– Alles klar.",
-      "chinese": "– 好的，没问题。"
+      "chinese": "– 好的，没问题。",
+      "rhythm": {
+        "stressed": [
+          "klar"
+        ],
+        "contour": "↘",
+        "note": "核心形容词重读表确认，不定代词轻读带过，句末降调"
+      }
     },
     {
       "id": "c14",
@@ -219,7 +325,15 @@
           "type": "elision",
           "note": "词尾非重读音节弱化为成音节鼻音，语流中接近 ’nen。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bitte",
+          "Kaffee"
+        ],
+        "contour": "↘",
+        "note": "礼貌词与饮品名词重读，介词、代词及冠词轻读，末降"
+      }
     },
     {
       "id": "c15",
@@ -235,7 +349,15 @@
           "type": "elision",
           "note": "und 词尾 d 在塞擦音 ts 前脱落，只发轻短的 un。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Milch",
+          "Zucker"
+        ],
+        "contour": "↗",
+        "note": "两个并列名词重读，介词与连词轻读压缩；疑问上扬"
+      }
     },
     {
       "id": "c16",
@@ -250,8 +372,24 @@
           "spoken": "ich mach [ɪç max]",
           "type": "elision",
           "note": "第一人称动词词尾 e 在日常口语中自然省去，说成 ich mach。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "viel",
+          "Milch",
+          "wenig",
+          "Zucker"
+        ],
+        "contour": "↘",
+        "note": "对比限定词与名词重读突出，连词代词轻读，句末降调"
+      }
     },
     {
       "id": "c17",
@@ -279,7 +417,16 @@
           "type": "contraction",
           "note": "词尾 t 与代词 du 紧贴融合，du 弱化为轻短尾音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "Durst",
+          "trinken"
+        ],
+        "contour": "↘",
+        "note": "人名、名词与实义动词重读，介词代词轻读；特殊疑问降调"
+      }
     },
     {
       "id": "c18",
@@ -287,7 +434,15 @@
       "startTime": 58.28,
       "endTime": 59.52,
       "german": "– Cola bitte.",
-      "chinese": "– 请给我可乐。"
+      "chinese": "– 请给我可乐。",
+      "rhythm": {
+        "stressed": [
+          "Cola",
+          "bitte"
+        ],
+        "contour": "↘",
+        "note": "饮品名词重读突出需求，礼貌词平稳跟进，降调收尾"
+      }
     },
     {
       "id": "c19",
@@ -303,7 +458,16 @@
           "type": "linking",
           "note": "nehme 词尾 e 常弱化脱落，m 直接连向代词 ich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "klar",
+          "nehme",
+          "Limonade"
+        ],
+        "contour": "↘",
+        "note": "形容词、动词与饮品名词重读，副词代词轻读，末降"
+      }
     },
     {
       "id": "c20",
@@ -325,7 +489,16 @@
           "type": "contraction",
           "note": "不定冠词 eine 的标准口语缩略形式，重音在后面的 Idee 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Freunde",
+          "hab",
+          "Idee"
+        ],
+        "contour": "↗",
+        "note": "呼语名词与核心宾语重读，缩略冠词轻读；句未完微扬"
+      }
     },
     {
       "id": "c21",
@@ -333,7 +506,25 @@
       "startTime": 65.52,
       "endTime": 67.96,
       "german": "wir posten das Foto von Yara bei Book",
-      "chinese": "我们把雅拉的照片发到 Book 上，"
+      "chinese": "我们把雅拉的照片发到 Book 上，",
+      "liaisons": [
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "posten",
+          "Foto",
+          "Yara",
+          "Book"
+        ],
+        "contour": "↗",
+        "note": "动词、核心名词与专名重读，介词冠词轻读；句未完微扬"
+      }
     },
     {
       "id": "c22",
@@ -355,7 +546,17 @@
           "type": "assimilation",
           "note": "词尾 -en 的非重读 e 脱落，鼻音 n 直接同化附着在 s 后。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "fragen",
+          "Wer",
+          "kennt",
+          "Fahrradladen"
+        ],
+        "contour": "↘",
+        "note": "动词与复合名词重读，连词与指示词轻读；疑问句降调"
+      }
     },
     {
       "id": "c23",
@@ -370,8 +571,23 @@
           "spoken": "fin-dn̩ [ˈfɪndn̩]",
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音，无需清晰读出中间的 e。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "finden",
+          "Adresse",
+          "raus"
+        ],
+        "contour": "↘",
+        "note": "核心动词、名词与可分前缀重读，代词冠词轻读，末降"
+      }
     },
     {
       "id": "c24",
@@ -379,7 +595,22 @@
       "startTime": 73.4,
       "endTime": 74.8,
       "german": "– Ja, vielleicht.",
-      "chinese": "– 嗯，也许吧。"
+      "chinese": "– 嗯，也许吧。",
+      "liaisons": [
+        {
+          "phrase": "vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "vielleicht"
+        ],
+        "contour": "↘",
+        "note": "情态副词重读表推测，应答词轻带起音，自然降调收尾"
+      }
     },
     {
       "id": "c25",
@@ -395,7 +626,15 @@
           "type": "linking",
           "note": "动词词尾 t 与主语 ihr 顺滑连读，不要刻意加喉塞音隔开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Habt",
+          "Hunger"
+        ],
+        "contour": "↗",
+        "note": "动词与核心名词重读，人称代词轻读；一般疑问上扬"
+      }
     },
     {
       "id": "c26",
@@ -403,7 +642,15 @@
       "startTime": 80.56,
       "endTime": 82.12,
       "german": "– Hunger? Hungry?",
-      "chinese": "– “饿”？你是说肚子饿吗？"
+      "chinese": "– “饿”？你是说肚子饿吗？",
+      "rhythm": {
+        "stressed": [
+          "Hunger",
+          "Hungry"
+        ],
+        "contour": "↗",
+        "note": "德英双词均重读确认词义，两处疑问语调均明显上扬"
+      }
     },
     {
       "id": "c27",
@@ -411,7 +658,14 @@
       "startTime": 83.28,
       "endTime": 84.48,
       "german": "– Ja!",
-      "chinese": "– 对！"
+      "chinese": "– 对！",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "肯定回应词短促重读，语气明确，句末果断降调收尾"
+      }
     },
     {
       "id": "c28",
@@ -419,7 +673,14 @@
       "startTime": 86.8,
       "endTime": 87.8,
       "german": "– Hier.",
-      "chinese": "– 给。"
+      "chinese": "– 给。",
+      "rhythm": {
+        "stressed": [
+          "Hier"
+        ],
+        "contour": "↘",
+        "note": "地点指示副词单独重读，指向清晰，句末降调收尾"
+      }
     },
     {
       "id": "c29",
@@ -435,7 +696,15 @@
           "type": "assimilation",
           "note": "sind 词尾 d 脱落并与 die 的词首 d 合流，衔接非常顺滑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hier",
+          "Speisekarten"
+        ],
+        "contour": "↘",
+        "note": "副词与复数名词重读，系词与定冠词轻读，降调收尾"
+      }
     },
     {
       "id": "c30",
@@ -443,7 +712,14 @@
       "startTime": 94.48,
       "endTime": 98.12,
       "german": "– So, also dann prost!",
-      "chinese": "– 来，那大家干杯！"
+      "chinese": "– 来，那大家干杯！",
+      "rhythm": {
+        "stressed": [
+          "prost"
+        ],
+        "contour": "↘",
+        "note": "祝酒词重读突出核心动作，过渡副词轻读压缩，末降"
+      }
     },
     {
       "id": "c31",
@@ -451,7 +727,14 @@
       "startTime": 98.24,
       "endTime": 99.08,
       "german": "– Prost!",
-      "chinese": "– 干杯！"
+      "chinese": "– 干杯！",
+      "rhythm": {
+        "stressed": [
+          "Prost"
+        ],
+        "contour": "↘",
+        "note": "单音节祝酒词饱满重读，短促有力，自然降调收尾"
+      }
     },
     {
       "id": "c32",
@@ -459,7 +742,14 @@
       "startTime": 100.52,
       "endTime": 101.8,
       "german": "– Prost!",
-      "chinese": "– 干杯！"
+      "chinese": "– 干杯！",
+      "rhythm": {
+        "stressed": [
+          "Prost"
+        ],
+        "contour": "↘",
+        "note": "单音节祝酒词干脆重读，呼应干杯节奏，降调收尾"
+      }
     },
     {
       "id": "c33",
@@ -480,8 +770,24 @@
           "spoken": "nich [nɪç]",
           "type": "elision",
           "note": "口语中 nicht 常吞掉词尾 t，收尾听感为轻快的 nich。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wo",
+          "Nawin",
+          "nicht",
+          "hier"
+        ],
+        "contour": "↗",
+        "note": "人名、否定词与副词重读，小品词轻读；末尾疑问上扬"
+      }
     }
   ]
 }

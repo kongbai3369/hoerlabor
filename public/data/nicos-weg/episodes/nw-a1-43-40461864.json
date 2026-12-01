@@ -18,8 +18,23 @@
           "spoken": "hie-rist [hiːɐ̯‿ɪst]",
           "type": "linking",
           "note": "hier 尾音与 ist 首元音跨词连读，减弱元音前喉塞音。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hier",
+          "Yaras",
+          "Fahrradladen"
+        ],
+        "contour": "↘",
+        "note": "副词hier与核心名词重读，系词ist轻读，句末降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +42,15 @@
       "startTime": 9.0,
       "endTime": 9.92,
       "german": "– Also dann …",
-      "chinese": "– 那我们就……"
+      "chinese": "– 那我们就……",
+      "rhythm": {
+        "stressed": [
+          "Also",
+          "dann"
+        ],
+        "contour": "↗",
+        "note": "话语过渡轻快带过，尾音略微上扬留出悬念"
+      }
     },
     {
       "id": "c3",
@@ -55,7 +78,17 @@
           "type": "linking",
           "note": "固定搭配中 nach 与 Hause 轻柔连缀，h 音不重读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kommt",
+          "Hause",
+          "Fahrt",
+          "Bus"
+        ],
+        "contour": "↗",
+        "note": "动词与名词重读，连词介词及冠词轻读；一般疑问句尾上扬"
+      }
     },
     {
       "id": "c4",
@@ -77,7 +110,17 @@
           "type": "assimilation",
           "note": "gehen 弱化压缩后与 wir 紧凑衔接，节奏轻快。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "U-Bahn",
+          "Uni",
+          "Rest",
+          "Fuß"
+        ],
+        "contour": "↘",
+        "note": "交通与地点名词重读，代词介词冠词连读压缩，句末降调"
+      }
     },
     {
       "id": "c5",
@@ -93,7 +136,16 @@
           "type": "assimilation",
           "note": "fahren 词尾 -en 弱化为成音节鼻音 [n̩]，与 wir 顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "fahren",
+          "Straßenbahn",
+          "Emma"
+        ],
+        "contour": "↗",
+        "note": "动词与复合名词重读，介词冠词轻读压缩；疑问句尾上扬"
+      }
     },
     {
       "id": "c6",
@@ -101,7 +153,14 @@
       "startTime": 18.76,
       "endTime": 19.8,
       "german": "– Straßenbahn!",
-      "chinese": "– 坐有轨电车！"
+      "chinese": "– 坐有轨电车！",
+      "rhythm": {
+        "stressed": [
+          "Straßenbahn"
+        ],
+        "contour": "↘",
+        "note": "复合名词首音节强重读，赞同语气干脆降调收尾"
+      }
     },
     {
       "id": "c7",
@@ -117,7 +176,17 @@
           "type": "linking",
           "note": "词尾弱读元音 -e 与 ist 滑音衔接，减弱词间停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nächste",
+          "Haltestelle",
+          "direkt",
+          "Kreuzung"
+        ],
+        "contour": "↘",
+        "note": "形容词与方位名词重读，冠词系词介词轻读，句末降调"
+      }
     },
     {
       "id": "c8",
@@ -133,7 +202,17 @@
           "type": "linking",
           "note": "动词尾音 ß 与 ich 跨词连读，减弱喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "nächste",
+          "Straße",
+          "links"
+        ],
+        "contour": "↗",
+        "note": "动词weiß与方位词重读，小品词doch轻读，未完句上扬"
+      }
     },
     {
       "id": "c9",
@@ -155,7 +234,16 @@
           "type": "elision",
           "note": "快语速口语中 jetzt 词尾 -t 常弱读脱落，读感接近 jetz。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Emma",
+          "musst",
+          "verabschieden"
+        ],
+        "contour": "↘",
+        "note": "人名、情态动词与句末不定式重读，代词轻读，降调收尾"
+      }
     },
     {
       "id": "c10",
@@ -171,7 +259,14 @@
           "type": "linking",
           "note": "动词尾音 ss 与 ich 跨词连读，听感顺滑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Muss"
+        ],
+        "contour": "↗",
+        "note": "情态动词句首重读，人称代词ich轻读，疑问句尾上扬"
+      }
     },
     {
       "id": "c11",
@@ -186,8 +281,30 @@
           "spoken": "komms-te / komms-tu [ˈkɔmstə]",
           "type": "contraction",
           "note": "动词尾 -st 与 du 在口语中缩略融合，听感接近 kommste。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tschüss",
+          "schön",
+          "Kommst",
+          "wieder"
+        ],
+        "contour": "↗",
+        "note": "形容词与分离动词重读，功能词轻读压缩；疑问句尾上扬"
+      }
     },
     {
       "id": "c12",
@@ -202,8 +319,23 @@
           "spoken": "is-te-sim-mer [ˈɪst‿əs‿ˈɪmɐ]",
           "type": "linking",
           "note": "ist 尾音连读弱读的 es，再滑向 immer 首元音，一气呵成。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "immer",
+          "cool"
+        ],
+        "contour": "↘",
+        "note": "肯定词与副词形容词重读，介词系词代词轻读，降调收尾"
+      }
     },
     {
       "id": "c13",
@@ -211,7 +343,15 @@
       "startTime": 35.56,
       "endTime": 37.16,
       "german": "– Okay. Tschüss.",
-      "chinese": "– 好的，再见。"
+      "chinese": "– 好的，再见。",
+      "rhythm": {
+        "stressed": [
+          "Okay",
+          "Tschüss"
+        ],
+        "contour": "↘",
+        "note": "告别短语两词平稳重读，语气自然降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -226,8 +366,22 @@
           "spoken": "wie-runs [viːɐ̯‿ʊns]",
           "type": "linking",
           "note": "wir 尾音与 uns 首元音连贯滑读，减弱喉塞音停顿。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sehen",
+          "wieder"
+        ],
+        "contour": "↗",
+        "note": "动词与可分前缀重读，代词wir uns轻读连带，句末上扬"
+      }
     },
     {
       "id": "c15",
@@ -249,7 +403,15 @@
           "type": "elision",
           "note": "句末 nicht 在口语中常弱化脱落词尾 -t，读作 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "动词与否定词nicht重读，主宾代词轻读，句末降调收尾"
+      }
     },
     {
       "id": "c16",
@@ -257,7 +419,15 @@
       "startTime": 49.2,
       "endTime": 50.96,
       "german": "– Viel Glück!",
-      "chinese": "– 祝你好运！"
+      "chinese": "– 祝你好运！",
+      "rhythm": {
+        "stressed": [
+          "Viel",
+          "Glück"
+        ],
+        "contour": "↘",
+        "note": "核心名词Glück重读突出，祝福感叹干脆降调收尾"
+      }
     },
     {
       "id": "c17",
@@ -265,7 +435,14 @@
       "startTime": 51.04,
       "endTime": 52.4,
       "german": "– Danke!",
-      "chinese": "– 谢谢！"
+      "chinese": "– 谢谢！",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "首音节重读、尾音轻落，礼貌致谢降调收尾"
+      }
     },
     {
       "id": "c18",
@@ -273,7 +450,15 @@
       "startTime": 53.16,
       "endTime": 55.08,
       "german": "– Ciao! – Tschüss!",
-      "chinese": "– 拜拜！ – 再见！"
+      "chinese": "– 拜拜！ – 再见！",
+      "rhythm": {
+        "stressed": [
+          "Ciao",
+          "Tschüss"
+        ],
+        "contour": "↘",
+        "note": "双方简短告别词分别重读，各自干脆降调收尾"
+      }
     }
   ]
 }

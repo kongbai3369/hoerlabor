@@ -11,7 +11,14 @@
       "startTime": 37.76,
       "endTime": 39.04,
       "german": "– Hallo!",
-      "chinese": "– 你好！"
+      "chinese": "– 你好！",
+      "rhythm": {
+        "stressed": [
+          "Hallo"
+        ],
+        "contour": "↘",
+        "note": "单句招呼核心词重读，第二音节略扬后自然降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +26,14 @@
       "startTime": 44.32,
       "endTime": 45.28,
       "german": "Mist!",
-      "chinese": "糟糕！"
+      "chinese": "糟糕！",
+      "rhythm": {
+        "stressed": [
+          "Mist"
+        ],
+        "contour": "↘",
+        "note": "单字感叹重读饱满有力，干脆利落，句末降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +49,15 @@
           "type": "linking",
           "note": "gut 尾音 t 在自然语速中弱化喉塞音，直接连向 angekommen 的重读元音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gut",
+          "angekommen"
+        ],
+        "contour": "↘",
+        "note": "副词与可分动词重读，应答词与助动词轻读，句末降调"
+      }
     },
     {
       "id": "c4",
@@ -57,7 +79,17 @@
           "type": "contraction",
           "note": "in dem 缩合为介冠词 im，日常听感紧凑，与后面的 Hotel 连贯带出。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Unterlagen",
+          "Meeting",
+          "Hotel",
+          "hinterlegen"
+        ],
+        "contour": "↘",
+        "note": "核心名词与实义动词重读，代词冠词介词轻读压缩，降调"
+      }
     },
     {
       "id": "c5",
@@ -73,7 +105,15 @@
           "type": "assimilation",
           "note": "noch 与 mal 在口语中连成一体，mal 常轻读，语调上扬表催促。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Cool",
+          "Noch"
+        ],
+        "contour": "↘",
+        "note": "感叹词与副词重读，小品词轻带，短促降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -95,7 +135,16 @@
           "type": "contraction",
           "note": "zu dem 缩合为 zum，读时双唇迅速闭合过渡到 Königshof。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zentrum",
+          "bitte",
+          "Königshof"
+        ],
+        "contour": "↘",
+        "note": "目的地名词重读突出，缩合介词轻读压缩，句末降调"
+      }
     },
     {
       "id": "c7",
@@ -117,7 +166,15 @@
           "type": "contraction",
           "note": "zu dem 缩略为 zum，确认地址时重音仍在 Königshof 首音节。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zentrum",
+          "Königshof"
+        ],
+        "contour": "↘",
+        "note": "两个地名核心重读，缩合介词轻读压缩，句末降调收尾"
+      }
     },
     {
       "id": "c8",
@@ -138,8 +195,23 @@
           "spoken": "zum Hotel [t͡sʊm hoˈtɛl]",
           "type": "contraction",
           "note": "zu dem 缩略为 zum，快语速中与 Hotel 紧密相连，注意重音在后。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Restaurant",
+          "Hotel",
+          "Königshof"
+        ],
+        "contour": "↗",
+        "note": "对比重读两处场所名，介词与连词轻读，句末微扬待确认"
+      }
     },
     {
       "id": "c9",
@@ -147,7 +219,15 @@
       "startTime": 75.44,
       "endTime": 76.56,
       "german": "– Hotel Königshof.",
-      "chinese": "– Königshof 酒店。"
+      "chinese": "– Königshof 酒店。",
+      "rhythm": {
+        "stressed": [
+          "Hotel",
+          "Königshof"
+        ],
+        "contour": "↘",
+        "note": "场所名词对比重读明确答复，节奏沉稳，句末降调收尾"
+      }
     },
     {
       "id": "c10",
@@ -155,7 +235,15 @@
       "startTime": 76.68,
       "endTime": 78.24,
       "german": "– Okay, kein Problem.",
-      "chinese": "– 好的，没问题。"
+      "chinese": "– 好的，没问题。",
+      "rhythm": {
+        "stressed": [
+          "Okay",
+          "Problem"
+        ],
+        "contour": "↘",
+        "note": "应答词与名词重读，否定冠词轻带连读，句末降调收尾"
+      }
     },
     {
       "id": "c11",
@@ -163,7 +251,15 @@
       "startTime": 84.2,
       "endTime": 86.28,
       "german": "– Hey, stopp!",
-      "chinese": "– 嘿，停车！"
+      "chinese": "– 嘿，停车！",
+      "rhythm": {
+        "stressed": [
+          "Hey",
+          "stopp"
+        ],
+        "contour": "↘",
+        "note": "呼喊词与祈使动词急促重读，短促有力，句末降调收尾"
+      }
     }
   ]
 }

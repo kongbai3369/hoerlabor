@@ -19,7 +19,16 @@
           "type": "contraction",
           "note": "词尾 t 与代词 du 缩略融合，du 弱化为轻读音节。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nawin",
+          "Möchtest",
+          "essen"
+        ],
+        "contour": "↗",
+        "note": "人名与动词重读，代词与不定代词轻读；一般疑问上扬"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +44,15 @@
           "type": "linking",
           "note": "gibt 词尾 t 与 es 顺滑连读，语流不断开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "gibt"
+        ],
+        "contour": "↘",
+        "note": "疑问词与核心动词重读，形式主语及小品词轻读，末降"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +60,16 @@
       "startTime": 29.8,
       "endTime": 32.4,
       "german": "– Sushi, Pizza, Salat.",
-      "chinese": "– 寿司、披萨、沙拉。"
+      "chinese": "– 寿司、披萨、沙拉。",
+      "rhythm": {
+        "stressed": [
+          "Sushi",
+          "Pizza",
+          "Salat"
+        ],
+        "contour": "↘",
+        "note": "三个食物名词逐一重读，列举节奏均匀，末项降调"
+      }
     },
     {
       "id": "c4",
@@ -51,7 +77,14 @@
       "startTime": 32.8,
       "endTime": 34.0,
       "german": "– Okay.",
-      "chinese": "– 好呀。"
+      "chinese": "– 好呀。",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↘",
+        "note": "表示同意的感叹词重读次音节，语调平稳下沉收尾"
+      }
     },
     {
       "id": "c5",
@@ -67,7 +100,16 @@
           "type": "contraction",
           "note": "动词词尾 t 与主语 du 紧密结合，听感接近 möchtes-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "was",
+          "essen"
+        ],
+        "contour": "↘",
+        "note": "呼语人名、疑问词与动词重读，情态词轻读，末降"
+      }
     },
     {
       "id": "c6",
@@ -75,7 +117,15 @@
       "startTime": 37.16,
       "endTime": 39.68,
       "german": "– Ich möchte eine Pizza bitte.",
-      "chinese": "– 我想要一份披萨。"
+      "chinese": "– 我想要一份披萨。",
+      "rhythm": {
+        "stressed": [
+          "Pizza",
+          "bitte"
+        ],
+        "contour": "↘",
+        "note": "核心名词与礼貌词重读，主语与冠词轻读连贯，降调"
+      }
     },
     {
       "id": "c7",
@@ -97,7 +147,16 @@
           "type": "linking",
           "note": "介词 von 词尾 n 与 unserem 首元音连读，节奏流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hier",
+          "Speisekarte",
+          "Lieblingsitaliener"
+        ],
+        "contour": "↘",
+        "note": "副词与复合长名词重读，介词冠词及物主词轻读，末降"
+      }
     },
     {
       "id": "c8",
@@ -105,7 +164,14 @@
       "startTime": 42.96,
       "endTime": 44.12,
       "german": "– Danke.",
-      "chinese": "– 谢谢。"
+      "chinese": "– 谢谢。",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "致谢词首音节重读，尾音节轻化，自然降调收尾"
+      }
     },
     {
       "id": "c9",
@@ -113,7 +179,15 @@
       "startTime": 46.0,
       "endTime": 47.84,
       "german": "– So ... Nico,",
-      "chinese": "– 对了……尼科，"
+      "chinese": "– 对了……尼科，",
+      "rhythm": {
+        "stressed": [
+          "So",
+          "Nico"
+        ],
+        "contour": "↗",
+        "note": "过渡词与人名重读，停顿引出介绍，句末微扬待续"
+      }
     },
     {
       "id": "c10",
@@ -129,7 +203,15 @@
           "type": "linking",
           "note": "das 与 ist 跨词连读成紧凑音群，是介绍他人时的高频连音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nawin",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "双方人名重读区分介绍对象，代词系词轻读，降调"
+      }
     },
     {
       "id": "c11",
@@ -137,7 +219,15 @@
       "startTime": 50.96,
       "endTime": 52.4,
       "german": "– Hallo! Ich bin Nico.",
-      "chinese": "– 你好！我是尼科。"
+      "chinese": "– 你好！我是尼科。",
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "问候语与人名重读，人称代词与系词轻读，降调收尾"
+      }
     },
     {
       "id": "c12",
@@ -159,7 +249,15 @@
           "type": "assimilation",
           "note": "aus dem 语速快时常连缀弱化，听感接近 aus-m。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "Radio"
+        ],
+        "contour": "↗",
+        "note": "人名与焦点名词重读，系词介词冠词轻读；疑问上扬"
+      }
     },
     {
       "id": "c13",
@@ -175,7 +273,15 @@
           "type": "linking",
           "note": "war 词尾轻化后的 r 与介词 im 首元音连读，过渡自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "Radio"
+        ],
+        "contour": "↘",
+        "note": "人名与名词重读确认信息，系词与缩合介词轻读，末降"
+      }
     },
     {
       "id": "c14",
@@ -183,7 +289,15 @@
       "startTime": 58.04,
       "endTime": 59.08,
       "german": "– Du suchst deine Tasche!",
-      "chinese": "– 你在找你的包吧！"
+      "chinese": "– 你在找你的包吧！",
+      "rhythm": {
+        "stressed": [
+          "suchst",
+          "Tasche"
+        ],
+        "contour": "↘",
+        "note": "核心动词与宾语名词重读，代词轻读带过，感叹降调"
+      }
     },
     {
       "id": "c15",
@@ -191,7 +305,14 @@
       "startTime": 59.12,
       "endTime": 60.04,
       "german": "– Ja.",
-      "chinese": "– 是的。"
+      "chinese": "– 是的。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单音节肯定回应清晰重读，语气简短，降调收尾"
+      }
     },
     {
       "id": "c16",
@@ -207,7 +328,16 @@
           "type": "linking",
           "note": "词尾 t 直接连向代词 ihr 的长元音，中间无需停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Leute",
+          "Speisekarte",
+          "nehmt"
+        ],
+        "contour": "↘",
+        "note": "名词与核心动词重读，冠词及人称代词轻读；疑问降调"
+      }
     },
     {
       "id": "c17",
@@ -215,7 +345,15 @@
       "startTime": 63.36,
       "endTime": 65.88,
       "german": "– Ich möchte eine Pizza mit Thunfisch.",
-      "chinese": "– 我想要一份金枪鱼披萨。"
+      "chinese": "– 我想要一份金枪鱼披萨。",
+      "rhythm": {
+        "stressed": [
+          "Pizza",
+          "Thunfisch"
+        ],
+        "contour": "↘",
+        "note": "主宾名词与配料名词重读，介词冠词及代词轻读，末降"
+      }
     },
     {
       "id": "c18",
@@ -237,7 +375,17 @@
           "type": "linking",
           "note": "auch 词尾摩擦音直接连向 eine，听感顺滑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sehr",
+          "gut",
+          "Pizza",
+          "Salami"
+        ],
+        "contour": "↘",
+        "note": "评价短语与菜品名词重读，冠词介词轻读压缩，末降"
+      }
     },
     {
       "id": "c19",
@@ -253,7 +401,16 @@
           "type": "contraction",
           "note": "词尾 t 与 du 缩略融合成连贯音节，跟读时注意尾音轻读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "Pizza",
+          "Thunfisch"
+        ],
+        "contour": "↗",
+        "note": "人名、食物与配料名词重读；选择疑问前半句上扬"
+      }
     },
     {
       "id": "c20",
@@ -261,7 +418,24 @@
       "startTime": 73.44,
       "endTime": 76.56,
       "german": "eine mit Salami oder eine mit Tomate Mozzarella?",
-      "chinese": "萨拉米香肠披萨，还是番茄马苏里拉奶酪披萨？"
+      "chinese": "萨拉米香肠披萨，还是番茄马苏里拉奶酪披萨？",
+      "liaisons": [
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Salami",
+          "Tomate",
+          "Mozzarella"
+        ],
+        "contour": "↘",
+        "note": "选项名词依次重读突出对比，连词介词轻读；末项降调"
+      }
     },
     {
       "id": "c21",
@@ -269,7 +443,16 @@
       "startTime": 76.88,
       "endTime": 79.6,
       "german": "– Ich nehme eine Pizza mit Salami bitte.",
-      "chinese": "– 请给我一份萨拉米香肠披萨。"
+      "chinese": "– 请给我一份萨拉米香肠披萨。",
+      "rhythm": {
+        "stressed": [
+          "Pizza",
+          "Salami",
+          "bitte"
+        ],
+        "contour": "↘",
+        "note": "食物、配料与礼貌词重读，代词冠词介词轻读，末降"
+      }
     },
     {
       "id": "c22",
@@ -290,8 +473,24 @@
           "spoken": "ich nehm [ɪç neːm]",
           "type": "elision",
           "note": "动词 nehm 在口语中省略第一人称词尾 e，直接收在 m 上。"
+        },
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gut",
+          "Pizza",
+          "Hawaii",
+          "Schinken"
+        ],
+        "contour": "↘",
+        "note": "评价词、菜名与重点配料重读，虚词轻读连贯，末降"
+      }
     },
     {
       "id": "c23",
@@ -299,7 +498,15 @@
       "startTime": 83.68,
       "endTime": 84.72,
       "german": "– Pizza Hawaii?",
-      "chinese": "– 夏威夷披萨？"
+      "chinese": "– 夏威夷披萨？",
+      "rhythm": {
+        "stressed": [
+          "Pizza",
+          "Hawaii"
+        ],
+        "contour": "↗",
+        "note": "菜名核心双词重读，重复确认未知食物，句末上扬"
+      }
     },
     {
       "id": "c24",
@@ -307,7 +514,14 @@
       "startTime": 84.76,
       "endTime": 85.76,
       "german": "– Mhm.",
-      "chinese": "– 嗯。"
+      "chinese": "– 嗯。",
+      "rhythm": {
+        "stressed": [
+          "Mhm"
+        ],
+        "contour": "↘",
+        "note": "鼻音应答词平稳重读，语气自然肯定，微降调收尾"
+      }
     },
     {
       "id": "c25",
@@ -335,7 +549,16 @@
           "type": "linking",
           "note": "介词 mit 词尾 t 与元音开头的 Ananas 连读，切勿加喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Pizza",
+          "Ananas",
+          "Schinken"
+        ],
+        "contour": "↘",
+        "note": "食物与两项配料名词重读，系词冠词介词轻读，末降"
+      }
     },
     {
       "id": "c26",
@@ -351,7 +574,17 @@
           "type": "linking",
           "note": "ist 词尾 t 与弱读连词 aber 连读，过渡非常紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nina",
+          "liebt",
+          "Ananas",
+          "Vegetarierin"
+        ],
+        "contour": "↗",
+        "note": "主语、动词与关键名词重读，连词系词轻读；未完微扬"
+      }
     },
     {
       "id": "c27",
@@ -367,7 +600,17 @@
           "type": "assimilation",
           "note": "und 词尾 d 与后面词首 d 合并，只需发一次清晰的 d 音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "deshalb",
+          "nimmt",
+          "Pizza",
+          "Schinken"
+        ],
+        "contour": "↘",
+        "note": "因果副词、动词与名词重读，冠词介词轻读，降调收尾"
+      }
     },
     {
       "id": "c28",
@@ -383,7 +626,14 @@
           "type": "linking",
           "note": "und 词尾与 ich 首元音直接连读，起句更自然流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bestelle"
+        ],
+        "contour": "↘",
+        "note": "核心实义动词重读，过渡词、连词与代词轻读，末降"
+      }
     },
     {
       "id": "c29",
@@ -391,7 +641,15 @@
       "startTime": 97.96,
       "endTime": 99.48,
       "german": "Wo ist mein Handy?",
-      "chinese": "我手机放哪儿了？"
+      "chinese": "我手机放哪儿了？",
+      "rhythm": {
+        "stressed": [
+          "Wo",
+          "Handy"
+        ],
+        "contour": "↘",
+        "note": "疑问词与核心名词重读，系词与物主代词轻读，末降"
+      }
     },
     {
       "id": "c30",
@@ -399,7 +657,14 @@
       "startTime": 103.56,
       "endTime": 105.04,
       "german": "Danke!",
-      "chinese": "谢谢！"
+      "chinese": "谢谢！",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "致谢词首音节饱满重读，短促明确，自然降调收尾"
+      }
     },
     {
       "id": "c31",
@@ -407,7 +672,15 @@
       "startTime": 106.68,
       "endTime": 109.8,
       "german": "Ach, eine Nachricht auf Book!",
-      "chinese": "哎呀，Book 上来新消息了！"
+      "chinese": "哎呀，Book 上来新消息了！",
+      "rhythm": {
+        "stressed": [
+          "Nachricht",
+          "Book"
+        ],
+        "contour": "↘",
+        "note": "核心名词与平台专名重读，冠词与介词轻读，感叹降调"
+      }
     },
     {
       "id": "c32",
@@ -415,7 +688,14 @@
       "startTime": 109.84,
       "endTime": 110.8,
       "german": "– Das Foto?",
-      "chinese": "– 是那张照片有回复了吗？"
+      "chinese": "– 是那张照片有回复了吗？",
+      "rhythm": {
+        "stressed": [
+          "Foto"
+        ],
+        "contour": "↗",
+        "note": "焦点名词重读表追问确认，定冠词轻读，句末上扬"
+      }
     },
     {
       "id": "c33",
@@ -423,7 +703,14 @@
       "startTime": 111.68,
       "endTime": 113.04,
       "german": "– Mhm.",
-      "chinese": "– 嗯。"
+      "chinese": "– 嗯。",
+      "rhythm": {
+        "stressed": [
+          "Mhm"
+        ],
+        "contour": "↘",
+        "note": "鼻音应答词轻重得当，肯定回应前句，平稳降调收尾"
+      }
     }
   ]
 }

@@ -19,7 +19,14 @@
           "type": "linking",
           "note": "词尾 -s 与 ist 首元音连读，日常提问时喉塞音弱化并快速带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was"
+        ],
+        "contour": "↘",
+        "note": "疑问词重读起调，系动词轻短随附并句末降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +42,17 @@
           "type": "elision",
           "note": "ist 在辅音丛前词尾 -t 常弱读脱落，与 krank 衔接更省力。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kollegin",
+          "krank",
+          "morgen",
+          "Unterricht"
+        ],
+        "contour": "↘",
+        "note": "物主词、系动词与人称代词轻读，核心信息重读降调"
+      }
     },
     {
       "id": "c3",
@@ -51,7 +68,14 @@
           "type": "linking",
           "note": "Das 词尾 -s 与 ist 首元音连读，快语速中弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "super"
+        ],
+        "contour": "↘",
+        "note": "代词、系动词与小品词doch轻读，形容词重读降调"
+      }
     },
     {
       "id": "c4",
@@ -73,7 +97,16 @@
           "type": "linking",
           "note": "介词 mit 词尾 -t 与人名 Emma 首元音轻度连读，弱化停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "was",
+          "mache",
+          "Emma"
+        ],
+        "contour": "↘",
+        "note": "连词、代词与介词mit轻读，疑问词与人名重读降调"
+      }
     },
     {
       "id": "c5",
@@ -81,7 +114,16 @@
       "startTime": 17.2,
       "endTime": 18.28,
       "german": "– Wann beginnt der Kurs?",
-      "chinese": "– 课程什么时候开始？"
+      "chinese": "– 课程什么时候开始？",
+      "rhythm": {
+        "stressed": [
+          "Wann",
+          "beginnt",
+          "Kurs"
+        ],
+        "contour": "↘",
+        "note": "定冠词der轻读压缩，疑问词、动词与名词重读降调"
+      }
     },
     {
       "id": "c6",
@@ -89,7 +131,14 @@
       "startTime": 18.32,
       "endTime": 19.64,
       "german": "– Um neun.",
-      "chinese": "– 九点。"
+      "chinese": "– 九点。",
+      "rhythm": {
+        "stressed": [
+          "neun"
+        ],
+        "contour": "↘",
+        "note": "介词um轻读附着，核心时间数词neun重读降调"
+      }
     },
     {
       "id": "c7",
@@ -105,7 +154,15 @@
           "type": "elision",
           "note": "日常口语中 nicht 词尾 -t 常弱读脱落，听起来接近 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "geht",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "指示代词das轻读带过，动词与否定词重读降调"
+      }
     },
     {
       "id": "c8",
@@ -121,7 +178,16 @@
           "type": "contraction",
           "note": "动词词尾 -st 与 du 缩合连读，双辅音合并并常弱化为 -tu/-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wann",
+          "arbeitest",
+          "morgen"
+        ],
+        "contour": "↘",
+        "note": "人称代词du轻读压缩，疑问词、动词及时间重读降调"
+      }
     },
     {
       "id": "c9",
@@ -137,7 +203,17 @@
           "type": "linking",
           "note": "介词 von 词尾 -n 与 acht 首元音顺滑连读，喉塞音减弱。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "arbeite",
+          "morgen",
+          "acht",
+          "zwölf"
+        ],
+        "contour": "↘",
+        "note": "代词与介词von/bis轻读，动词及时间数词重读降调"
+      }
     },
     {
       "id": "c10",
@@ -153,7 +229,16 @@
           "type": "linking",
           "note": "habe 省去词尾 -e 后，词尾 -b 直接与 ich 连读成 ha-bich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mittagessen",
+          "hab",
+          "Volleyballtraining"
+        ],
+        "contour": "↘",
+        "note": "连词、介冠词与代词轻读，核心复合名词重读降调"
+      }
     },
     {
       "id": "c11",
@@ -169,7 +254,16 @@
           "type": "elision",
           "note": "ist 在擦音 v 前词尾 -t 常弱读脱落，口语快速滑过为 is von。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Training",
+          "zwei",
+          "vier"
+        ],
+        "contour": "↘",
+        "note": "连词、冠词、系动词与介词轻读，时间数词重读降调"
+      }
     },
     {
       "id": "c12",
@@ -185,7 +279,17 @@
           "type": "contraction",
           "note": "hast du 在口语中高频缩合，du 常弱读为 -tu 或 -te，跟读需一气呵成。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nawin",
+          "Wann",
+          "morgen",
+          "Uni"
+        ],
+        "contour": "↘",
+        "note": "前句呼名微扬，后句代词轻读，实词重读降调收尾"
+      }
     },
     {
       "id": "c13",
@@ -201,7 +305,16 @@
           "type": "linking",
           "note": "fünf 词尾 -f 与介词 in 首元音连读，弱化元音前的喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "neun",
+          "fünf",
+          "Uni"
+        ],
+        "contour": "↘",
+        "note": "代词、系动词与介冠词轻读连贯，时间地点重读降调"
+      }
     },
     {
       "id": "c14",
@@ -216,8 +329,24 @@
           "spoken": "den ganzn̩ [deːn ˈɡantsn̩]",
           "type": "assimilation",
           "note": "词尾 -en 在 z 后非重读元音脱落，直接同化为成音节鼻音 [n̩]。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "ganzen",
+          "Tag",
+          "Tut",
+          "Leid"
+        ],
+        "contour": "↘",
+        "note": "衔接词、冠词与代词mir轻读，实词及道歉语重读降调"
+      }
     },
     {
       "id": "c15",
@@ -225,7 +354,16 @@
       "startTime": 45.08,
       "endTime": 46.6,
       "german": "– Was macht Nina morgen?",
-      "chinese": "– 妮娜明天要做什么？"
+      "chinese": "– 妮娜明天要做什么？",
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "Nina",
+          "morgen"
+        ],
+        "contour": "↘",
+        "note": "疑问词、人名与时间副词重读，动词轻顺并降调收尾"
+      }
     },
     {
       "id": "c16",
@@ -247,7 +385,17 @@
           "type": "linking",
           "note": "缩合介词 beim 尾音 -m 与 Arzt 首元音连读，顺滑过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "morgen",
+          "acht",
+          "Termin",
+          "Arzt"
+        ],
+        "contour": "↘",
+        "note": "助动词、介词与冠词轻读压缩，时间与名词重读降调"
+      }
     },
     {
       "id": "c17",
@@ -263,7 +411,17 @@
           "type": "elision",
           "note": "ist 在代词 sie 前词尾 -t 常弱读脱落，连贯读作 is-sie。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "danach",
+          "zehn",
+          "drei",
+          "Schule"
+        ],
+        "contour": "↘",
+        "note": "连词、系代词与介冠词轻读，时间段与地点重读降调"
+      }
     },
     {
       "id": "c18",
@@ -271,7 +429,14 @@
       "startTime": 58.56,
       "endTime": 59.76,
       "german": "– Hm …",
-      "chinese": "– 嗯……"
+      "chinese": "– 嗯……",
+      "rhythm": {
+        "stressed": [
+          "Hm"
+        ],
+        "contour": "↗",
+        "note": "鼻音沉吟声调略拖并微扬，表达思考停顿感"
+      }
     },
     {
       "id": "c19",
@@ -287,7 +452,17 @@
           "type": "linking",
           "note": "名词词尾 -t 与分离前缀 ab 首元音连读，轻化中间停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lösung",
+          "Manja",
+          "Unterricht",
+          "ab"
+        ],
+        "contour": "↘",
+        "note": "代词与冠词轻读带过，核心名词及可分前缀ab重读"
+      }
     },
     {
       "id": "c20",
@@ -303,7 +478,15 @@
           "type": "elision",
           "note": "ist 在塞音 d 前词尾 -t 易弱读脱落，听感上直接接 doch。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "da"
+        ],
+        "contour": "↘",
+        "note": "系动词ist与小品词doch轻读，人名与da重读降调"
+      }
     },
     {
       "id": "c21",
@@ -311,7 +494,15 @@
       "startTime": 71.48,
       "endTime": 72.6,
       "german": "– Wie bitte?",
-      "chinese": "– 什么？"
+      "chinese": "– 什么？",
+      "rhythm": {
+        "stressed": [
+          "Wie",
+          "bitte"
+        ],
+        "contour": "↗",
+        "note": "礼貌追问句末语调明显上扬，表达惊讶未听清"
+      }
     },
     {
       "id": "c22",
@@ -333,7 +524,17 @@
           "type": "linking",
           "note": "介词 auf 词尾 -f 与 Emma 首元音连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "passt",
+          "morgen",
+          "auf"
+        ],
+        "contour": "↗",
+        "note": "代词与介词auf轻读，句末一般疑问句语调上扬"
+      }
     },
     {
       "id": "c23",
@@ -341,7 +542,14 @@
       "startTime": 75.56,
       "endTime": 76.64,
       "german": "– Emma?",
-      "chinese": "– 艾玛？"
+      "chinese": "– 艾玛？",
+      "rhythm": {
+        "stressed": [
+          "Emma"
+        ],
+        "contour": "↗",
+        "note": "单名复述首音节重读，尾音上扬表意外确认"
+      }
     },
     {
       "id": "c24",
@@ -349,7 +557,14 @@
       "startTime": 76.76,
       "endTime": 78.0,
       "german": "– Babysitting.",
-      "chinese": "– 帮忙带小孩。"
+      "chinese": "– 帮忙带小孩。",
+      "rhythm": {
+        "stressed": [
+          "Babysitting"
+        ],
+        "contour": "↘",
+        "note": "复合词首音节重读，简短解释说明后平稳降调"
+      }
     },
     {
       "id": "c25",
@@ -357,7 +572,14 @@
       "startTime": 78.16,
       "endTime": 80.52,
       "german": "– Ja! Gerne!",
-      "chinese": "– 好啊！我很乐意！"
+      "chinese": "– 好啊！我很乐意！",
+      "rhythm": {
+        "stressed": [
+          "Gerne"
+        ],
+        "contour": "↘",
+        "note": "应答词ja带过，副词Gerne重读且语气欢快降调"
+      }
     }
   ]
 }

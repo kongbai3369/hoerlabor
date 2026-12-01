@@ -11,7 +11,15 @@
       "startTime": 10.84,
       "endTime": 13.36,
       "german": "– Oh, Emma, Vorsicht!",
-      "chinese": "– 哎呀，艾玛，小心！"
+      "chinese": "– 哎呀，艾玛，小心！",
+      "rhythm": {
+        "stressed": [
+          "Emma",
+          "Vorsicht"
+        ],
+        "contour": "↘",
+        "note": "人名与警示名词重读，句首叹词轻带过渡，语气紧迫提醒；感叹降调。"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 13.56,
       "endTime": 14.64,
       "german": "– Hallo, Papa!",
-      "chinese": "– 嗨，爸爸！"
+      "chinese": "– 嗨，爸爸！",
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Papa"
+        ],
+        "contour": "↘",
+        "note": "问候语与亲属称谓并列重读，节奏欢快亲昵；呼唤问候句降调收尾。"
+      }
     },
     {
       "id": "c3",
@@ -27,7 +43,15 @@
       "startTime": 14.68,
       "endTime": 16.44,
       "german": "– Hallo, Lisa!",
-      "chinese": "– 嗨，丽莎！"
+      "chinese": "– 嗨，丽莎！",
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Lisa"
+        ],
+        "contour": "↘",
+        "note": "问候词与人名各自重读，音调自然平稳亲切；招呼短句末降调收尾。"
+      }
     },
     {
       "id": "c4",
@@ -35,7 +59,17 @@
       "startTime": 17.36,
       "endTime": 19.16,
       "german": "War die Woche schön bei Tante Lisa?",
-      "chinese": "这周在丽莎阿姨家过得开心吗？"
+      "chinese": "这周在丽莎阿姨家过得开心吗？",
+      "rhythm": {
+        "stressed": [
+          "Woche",
+          "schön",
+          "Tante",
+          "Lisa"
+        ],
+        "contour": "↗",
+        "note": "时间名词、形容词与人名重读，系动词、冠词与介词轻读；疑问升调。"
+      }
     },
     {
       "id": "c5",
@@ -57,7 +91,16 @@
           "type": "linking",
           "note": "喉塞音弱化时，jetzt 尾音 t 与 öfter 首元音自然连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "machen",
+          "jetzt",
+          "öfter"
+        ],
+        "contour": "↘",
+        "note": "动词、时间副词与频率比较级重读，ja 与代词轻读压缩；陈述降调。"
+      }
     },
     {
       "id": "c6",
@@ -65,7 +108,14 @@
       "startTime": 20.76,
       "endTime": 22.4,
       "german": "– Ja klar!",
-      "chinese": "– 那当然啦！"
+      "chinese": "– 那当然啦！",
+      "rhythm": {
+        "stressed": [
+          "klar"
+        ],
+        "contour": "↘",
+        "note": "应答词 ja 轻读顺接，形容词重读表达爽快肯定；感叹短句降调收尾。"
+      }
     },
     {
       "id": "c7",
@@ -81,7 +131,16 @@
           "type": "linking",
           "note": "geht 尾音与弱读的 es 相连，再顺滑带出 Ihnen 的元音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "González",
+          "Wie",
+          "geht"
+        ],
+        "contour": "↘",
+        "note": "姓氏、疑问词与动词重读，称呼词与两个代词轻读带过；问候句降调。"
+      }
     },
     {
       "id": "c8",
@@ -89,7 +148,23 @@
       "startTime": 25.24,
       "endTime": 26.96,
       "german": "– Es geht mir gut, danke!",
-      "chinese": "– 我很好，谢谢！"
+      "chinese": "– 我很好，谢谢！",
+      "liaisons": [
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "gut",
+          "danke"
+        ],
+        "contour": "↘",
+        "note": "状态形容词与道谢词重读，代词与动词短语整体轻读；礼貌回答降调。"
+      }
     },
     {
       "id": "c9",
@@ -105,7 +180,16 @@
           "type": "assimilation",
           "note": "haben 词尾 -en 在 b 后同化为双唇鼻音 [m̩]，与 Sie 顺接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nicos",
+          "Tasche",
+          "gefunden"
+        ],
+        "contour": "↗",
+        "note": "所有格人名、名词与分词重读，问候、助动词与代词轻读；疑问升调。"
+      }
     },
     {
       "id": "c10",
@@ -127,7 +211,17 @@
           "type": "elision",
           "note": "habe 省去词尾 -e 缩略为 hab，使语流节奏更紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Leider",
+          "nicht",
+          "Fahrradladen",
+          "gefunden"
+        ],
+        "contour": "↘",
+        "note": "否定回应、核心复合名词与分词重读，连词、代词与冠词轻读；降调。"
+      }
     },
     {
       "id": "c11",
@@ -135,7 +229,14 @@
       "startTime": 32.24,
       "endTime": 33.0,
       "german": "– Was?",
-      "chinese": "– 什么？"
+      "chinese": "– 什么？",
+      "rhythm": {
+        "stressed": [
+          "Was"
+        ],
+        "contour": "↗",
+        "note": "单字重读表达意外与惊喜，短促发问请求确认；惊讶回声问句升调。"
+      }
     },
     {
       "id": "c12",
@@ -157,7 +258,17 @@
           "type": "elision",
           "note": "einen 在口语中常将词尾 -en 压缩融合成鼻音化的 ein’n。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zumindest",
+          "Yara",
+          "González",
+          "Fahrradladen"
+        ],
+        "contour": "↘",
+        "note": "限定副词、姓名与店铺名词重读，ja、虚词与关系代词轻读；降调。"
+      }
     },
     {
       "id": "c13",
@@ -173,7 +284,15 @@
           "type": "linking",
           "note": "das 尾音 s 与 ist 连读，且 ist 尾音 -t 在 sie 前常弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "das",
+          "sie"
+        ],
+        "contour": "↘",
+        "note": "指认代词重读突出确认人物身份，ja 与系动词轻读带过；感叹降调。"
+      }
     },
     {
       "id": "c14",
@@ -189,7 +308,16 @@
           "type": "linking",
           "note": "ist 尾音 t 与 in 首元音跨词连读，减弱元音前喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fahrradladen",
+          "Adalbert-Stifter-Straße",
+          "43"
+        ],
+        "contour": "↘",
+        "note": "店铺名词、街道名与门牌号重读，系动词与介冠词轻读；陈述降调。"
+      }
     },
     {
       "id": "c15",
@@ -211,7 +339,16 @@
           "type": "linking",
           "note": "vom 尾音 m 顺滑连向 Arbeitsamt 词首元音，减弱停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zentrum",
+          "Nähe",
+          "Arbeitsamt"
+        ],
+        "contour": "↘",
+        "note": "三大方位与地标名词重读，代词、系动词与介冠词轻读压缩；降调。"
+      }
     },
     {
       "id": "c16",
@@ -219,7 +356,14 @@
       "startTime": 45.24,
       "endTime": 45.8,
       "german": "– Und?",
-      "chinese": "– 然后呢？"
+      "chinese": "– 然后呢？",
+      "rhythm": {
+        "stressed": [
+          "Und"
+        ],
+        "contour": "↗",
+        "note": "单字连词重读以催促继续下文，节奏简短留白；追问悬念句句末升调。"
+      }
     },
     {
       "id": "c17",
@@ -227,7 +371,15 @@
       "startTime": 45.88,
       "endTime": 47.32,
       "german": "– Ich war da.",
-      "chinese": "– 我去过了。"
+      "chinese": "– 我去过了。",
+      "rhythm": {
+        "stressed": [
+          "war",
+          "da"
+        ],
+        "contour": "↘",
+        "note": "过去时系动词与地点副词重读确认亲历，人称代词轻读压缩；降调。"
+      }
     },
     {
       "id": "c18",
@@ -249,7 +401,15 @@
           "type": "linking",
           "note": "Laden 词尾弱化为成音节鼻音 [n̩] 后，直接与 auf 连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Laden",
+          "Foto"
+        ],
+        "contour": "↘",
+        "note": "两个核心名词重读突出一致，代词、系动词与介冠词轻读压缩；降调。"
+      }
     },
     {
       "id": "c19",
@@ -257,7 +417,14 @@
       "startTime": 49.64,
       "endTime": 50.52,
       "german": "– Ja!",
-      "chinese": "– 太好了！"
+      "chinese": "– 太好了！",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单字感叹重读表达激动与肯定，语气饱满干脆；兴奋确认后降调收尾。"
+      }
     },
     {
       "id": "c20",
@@ -273,7 +440,16 @@
           "type": "assimilation",
           "note": "kommen 词尾 -en 弱化同化，紧接 wir 读出轻快节奏。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wie",
+          "kommen",
+          "hin"
+        ],
+        "contour": "↘",
+        "note": "疑问词、动作动词与方向副词重读，连词与代词轻读压缩；问句降调。"
+      }
     },
     {
       "id": "c21",
@@ -295,7 +471,16 @@
           "type": "assimilation",
           "note": "介词短语连读时 dem 轻读弱化，两词节奏紧凑合并。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zuerst",
+          "Bus",
+          "Grafenplatz"
+        ],
+        "contour": "↘",
+        "note": "顺序副词、交通工具与广场名重读，动词、代词与介冠词轻读；降调。"
+      }
     },
     {
       "id": "c22",
@@ -311,7 +496,15 @@
           "type": "assimilation",
           "note": "dem 在 mit 后常轻读弱化，复述路名时一气带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bus",
+          "Grafenplatz"
+        ],
+        "contour": "↘",
+        "note": "复述交通工具与目的地名词重读以确认记忆，介词与冠词轻读；降调。"
+      }
     },
     {
       "id": "c23",
@@ -327,7 +520,15 @@
           "type": "elision",
           "note": "口语中 kenne 词尾 -e 常弱读脱落，直接与 ich 连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kenne",
+          "weiter"
+        ],
+        "contour": "↘",
+        "note": "实义动词与追问方向副词重读，okay、代词与连词轻读；问句降调。"
+      }
     },
     {
       "id": "c24",
@@ -349,7 +550,16 @@
           "type": "linking",
           "note": "kommt 尾音 t 与 in 首元音连贯滑读，听感接近 komm-tin。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Grafenplatz",
+          "kommt",
+          "Krugstraße"
+        ],
+        "contour": "↘",
+        "note": "广场名、关键动词与街道名重读，连词、代词与介冠词轻读；降调收尾。"
+      }
     },
     {
       "id": "c25",
@@ -357,7 +567,14 @@
       "startTime": 63.48,
       "endTime": 64.72,
       "german": "– In die Krugstraße?",
-      "chinese": "– 走到 Krugstraße？"
+      "chinese": "– 走到 Krugstraße？",
+      "rhythm": {
+        "stressed": [
+          "Krugstraße"
+        ],
+        "contour": "↗",
+        "note": "街道复合名词重读确认路线细节，介词与定冠词轻读压缩；确认升调。"
+      }
     },
     {
       "id": "c26",
@@ -365,7 +582,14 @@
       "startTime": 64.76,
       "endTime": 65.72,
       "german": "– Ja, genau.",
-      "chinese": "– 对，没错。"
+      "chinese": "– 对，没错。",
+      "rhythm": {
+        "stressed": [
+          "genau"
+        ],
+        "contour": "↘",
+        "note": "应答词 ja 轻读引出，确认副词重读肯定对方复述；肯定语气降调。"
+      }
     },
     {
       "id": "c27",
@@ -381,7 +605,17 @@
           "type": "linking",
           "note": "词尾弱读元音 -e 与后续元音 e 滑音连读，减弱停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Geht",
+          "Krugstraße",
+          "überquert",
+          "Kreuzung"
+        ],
+        "contour": "↗",
+        "note": "祈使动词、路名与路口名词重读，冠词与后置词轻读；指路未完微升调。"
+      }
     },
     {
       "id": "c28",
@@ -403,7 +637,17 @@
           "type": "elision",
           "note": "und 词尾 -d 在口语中常弱读脱落，直接与 an 连读成 un-an。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Theater",
+          "vorbei",
+          "Ampel",
+          "rechts"
+        ],
+        "contour": "↘",
+        "note": "地标、副词、红绿灯与方向词重读，虚词代词轻读；指路结束降调。"
+      }
     },
     {
       "id": "c29",
@@ -419,7 +663,15 @@
           "type": "contraction",
           "note": "动词尾 -t 与 du 常在快语速中融合缩略，听感接近 weißte。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Weißt",
+          "wo"
+        ],
+        "contour": "↗",
+        "note": "实义动词与疑问副词重读，人称代词夹在中间轻读；一般疑问句升调。"
+      }
     },
     {
       "id": "c30",
@@ -441,7 +693,15 @@
           "type": "elision",
           "note": "日常口语中 nicht 词尾 -t 常弱读脱落，读感轻巧。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "weit"
+        ],
+        "contour": "↘",
+        "note": "连声应答词轻快带过，否定与距离形容词重读突出；安慰陈述降调。"
+      }
     },
     {
       "id": "c31",
@@ -463,7 +723,17 @@
           "type": "linking",
           "note": "zweite 尾音 -e 轻滑入 Ampel 首元音，减弱喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Theater",
+          "vorbei",
+          "zweite",
+          "rechts"
+        ],
+        "contour": "↗",
+        "note": "地标、副词、序数词与方向重读，介冠词轻读；记忆复述未完微升调。"
+      }
     },
     {
       "id": "c32",
@@ -479,7 +749,15 @@
           "type": "assimilation",
           "note": "口语常把 noch mal 紧连成一气，词间过渡顺滑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "noch"
+        ],
+        "contour": "↗",
+        "note": "否定词与副词重读企图打断重说，小品词 mal 轻读；话语未完微升。"
+      }
     },
     {
       "id": "c33",
@@ -495,7 +773,17 @@
           "type": "linking",
           "note": "schaue 先省去词尾 -e，再与后续 im 元音顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "okay",
+          "schau",
+          "Handy",
+          "nach"
+        ],
+        "contour": "↘",
+        "note": "安抚词、动词、名词与可分前缀重读，代词与介冠词轻读；安抚降调。"
+      }
     },
     {
       "id": "c34",
@@ -511,7 +799,15 @@
           "type": "assimilation",
           "note": "gehen 常弱化压缩为近单音节 gehn，顺滑衔接 Sie。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gehen",
+          "Grafenplatz"
+        ],
+        "contour": "↘",
+        "note": "祈使动词与目的地广场重读，衔接词、尊称代词与介词轻读；降调。"
+      }
     },
     {
       "id": "c35",
@@ -527,7 +823,16 @@
           "type": "linking",
           "note": "links 尾音 s 与 in 首元音跨词连读，减弱喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Biegen",
+          "links",
+          "Krugstraße"
+        ],
+        "contour": "↘",
+        "note": "转弯动词、方向词与街道名重读，代词、副词与介冠词轻读；降调。"
+      }
     },
     {
       "id": "c36",
@@ -543,7 +848,15 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音 [n̩]，与 Sie 紧凑衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Überqueren",
+          "Schlossstraße"
+        ],
+        "contour": "↗",
+        "note": "祈使动词与街道复合名重读，尊称代词与冠词轻读；指令未完微升调。"
+      }
     },
     {
       "id": "c37",
@@ -565,7 +878,17 @@
           "type": "linking",
           "note": "rechts 尾音 s 与 in 首元音跨词连读，听感接近 recht-sin。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "biegen",
+          "Kreuzung",
+          "rechts",
+          "Adalbert-Stifter-Straße"
+        ],
+        "contour": "↘",
+        "note": "动词、路口、方向与目的路名重读，连词、代词与介冠词轻读；降调。"
+      }
     },
     {
       "id": "c38",
@@ -573,7 +896,14 @@
       "startTime": 97.92,
       "endTime": 98.64,
       "german": "– Okay!",
-      "chinese": "– 好的！"
+      "chinese": "– 好的！",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↘",
+        "note": "单字应答词重音在后音节，明快确认路线清楚；肯定语气降调收尾。"
+      }
     },
     {
       "id": "c39",
@@ -589,7 +919,17 @@
           "type": "contraction",
           "note": "geht es 缩略为单音节 geht’s，口语发音干脆利落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Alles",
+          "klar",
+          "Los",
+          "geht’s"
+        ],
+        "contour": "↘",
+        "note": "收尾短语与出发动词短促重读，节奏振奋干脆；感叹句句末降调收尾。"
+      }
     }
   ]
 }

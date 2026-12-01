@@ -11,7 +11,14 @@
       "startTime": 10.12,
       "endTime": 11.0,
       "german": "– So!",
-      "chinese": "– 好啦！"
+      "chinese": "– 好啦！",
+      "rhythm": {
+        "stressed": [
+          "So"
+        ],
+        "contour": "↘",
+        "note": "单字感叹词干脆重读，起承转合语气降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +34,16 @@
           "type": "elision",
           "note": "ist 在辅音 z 前常弱读省去词尾 -t，连贯滑向 zu。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "glaube",
+          "Kühlschrank",
+          "klein"
+        ],
+        "contour": "↘",
+        "note": "动词、名词与形容词klein重读，冠词介词代词轻读降调"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +59,15 @@
           "type": "elision",
           "note": "sind 词尾 -d 与后面 die 的 d- 合并脱落，连读为 sin die。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Birnen",
+          "Schwester"
+        ],
+        "contour": "↘",
+        "note": "两个核心名词重读突出，代词系词与冠词轻读，句末降调"
+      }
     },
     {
       "id": "c4",
@@ -51,7 +75,15 @@
       "startTime": 26.52,
       "endTime": 30.88,
       "german": "Na ja, das waren die Birnen von meiner Schwester.",
-      "chinese": "好吧，那原本是我姐姐的梨。"
+      "chinese": "好吧，那原本是我姐姐的梨。",
+      "rhythm": {
+        "stressed": [
+          "Birnen",
+          "Schwester"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读，小品词na ja与介词冠词轻读，句末降调"
+      }
     },
     {
       "id": "c5",
@@ -59,7 +91,15 @@
       "startTime": 31.96,
       "endTime": 33.92,
       "german": "Entschuldige, Klara.",
-      "chinese": "抱歉啦，克拉拉。"
+      "chinese": "抱歉啦，克拉拉。",
+      "rhythm": {
+        "stressed": [
+          "Entschuldige",
+          "Klara"
+        ],
+        "contour": "↘",
+        "note": "动词词干与人名重读，轻快致歉自然降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -81,7 +121,16 @@
           "type": "linking",
           "note": "hier 尾音与 ist 首元音跨词连读，喉塞音弱化，听感近 hie-rist。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Jetzt",
+          "hier",
+          "Obst"
+        ],
+        "contour": "↘",
+        "note": "时间与指示副词及句末名词重读，系词冠词轻读降调收尾"
+      }
     },
     {
       "id": "c7",
@@ -97,7 +146,17 @@
           "type": "elision",
           "note": "und 词尾 -d 在辅音 d- 前弱读脱落，顺滑连读为 un die。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Äpfel",
+          "Orangen",
+          "Birnen",
+          "Teller"
+        ],
+        "contour": "↘",
+        "note": "列举水果名词略升停顿，句末落点Teller重读降调"
+      }
     },
     {
       "id": "c8",
@@ -113,7 +172,16 @@
           "type": "linking",
           "note": "hier 尾音与 oben 首元音 o- 跨词连读，减弱喉塞音直接过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fleisch",
+          "oben",
+          "hin"
+        ],
+        "contour": "↘",
+        "note": "核心名词Fleisch与方位词重读，冠词动词轻带，降调收尾"
+      }
     },
     {
       "id": "c9",
@@ -129,7 +197,15 @@
           "type": "linking",
           "note": "was 词尾 -s 与 ist 首元音连读，听感接近连续的 wa-sist。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "Käse"
+        ],
+        "contour": "↘",
+        "note": "疑问词Was与核心名词Käse重读，系词冠词轻读，降调"
+      }
     },
     {
       "id": "c10",
@@ -137,7 +213,14 @@
       "startTime": 60.56,
       "endTime": 61.92,
       "german": "So!",
-      "chinese": "搞定！"
+      "chinese": "搞定！",
+      "rhythm": {
+        "stressed": [
+          "So"
+        ],
+        "contour": "↘",
+        "note": "单字感叹重读，表示整理告一段落干脆降调收尾"
+      }
     },
     {
       "id": "c11",
@@ -153,7 +236,16 @@
           "type": "elision",
           "note": "jetzt 词尾 -t 在辅音前常省音脱落，快读接近 jetz。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Jetzt",
+          "Sachen",
+          "Frühstück"
+        ],
+        "contour": "↘",
+        "note": "时间副词与两个名词重读，介词冠词轻读压缩，降调引出下文"
+      }
     },
     {
       "id": "c12",
@@ -169,7 +261,17 @@
           "type": "elision",
           "note": "und 词尾 -d 在辅音 d- 前脱落，快速连读为 un der。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Marmelade",
+          "Butter",
+          "Quark",
+          "Schinken"
+        ],
+        "contour": "↘",
+        "note": "四个食物名词依次重读，定冠词全部轻读压缩，句末降调收尾"
+      }
     },
     {
       "id": "c13",
@@ -177,7 +279,14 @@
       "startTime": 71.24,
       "endTime": 73.32,
       "german": "Ich bin bereit.",
-      "chinese": "我准备好了。"
+      "chinese": "我准备好了。",
+      "rhythm": {
+        "stressed": [
+          "bereit"
+        ],
+        "contour": "↘",
+        "note": "句末形容词bereit强重读，主语与系词轻读，降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -185,7 +294,16 @@
       "startTime": 75.08,
       "endTime": 77.84,
       "german": "Ich bekomme heute nämlich Besuch, Günther.",
-      "chinese": "因为我今天要来客人了，冈瑟。"
+      "chinese": "因为我今天要来客人了，冈瑟。",
+      "rhythm": {
+        "stressed": [
+          "heute",
+          "Besuch",
+          "Günther"
+        ],
+        "contour": "↘",
+        "note": "时间副词与名词人名重读，代词动词轻读压缩，句末降调"
+      }
     },
     {
       "id": "c15",
@@ -193,7 +311,15 @@
       "startTime": 78.12,
       "endTime": 80.0,
       "german": "Für ein paar Tage.",
-      "chinese": "要来住上几天。"
+      "chinese": "要来住上几天。",
+      "rhythm": {
+        "stressed": [
+          "paar",
+          "Tage"
+        ],
+        "contour": "↘",
+        "note": "数量词组与名词Tage重读，介词与冠词轻读，降调收尾"
+      }
     },
     {
       "id": "c16",
@@ -209,7 +335,15 @@
           "type": "linking",
           "note": "von 词尾 -n 与 einem 首音 ei- 连读，听感接近 vo-neinem。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "jungen",
+          "Mann"
+        ],
+        "contour": "↘",
+        "note": "形容词与名词Mann重读，介词冠词轻读压缩，句末降调"
+      }
     },
     {
       "id": "c17",
@@ -225,7 +359,15 @@
           "type": "linking",
           "note": "das 词尾 -s 与 ist 首元音连读，弱化喉塞音成 da-sist。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hoffe",
+          "okay"
+        ],
+        "contour": "↘",
+        "note": "动词与句末okay重读，代词系词轻读压缩，降调收尾"
+      }
     }
   ]
 }

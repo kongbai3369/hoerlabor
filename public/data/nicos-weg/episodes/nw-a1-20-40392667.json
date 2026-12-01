@@ -11,7 +11,16 @@
       "startTime": 12.4,
       "endTime": 13.72,
       "german": "– War die Party gut?",
-      "chinese": "– 派对好玩吗？"
+      "chinese": "– 派对好玩吗？",
+      "rhythm": {
+        "stressed": [
+          "War",
+          "Party",
+          "gut"
+        ],
+        "contour": "↗",
+        "note": "动词、名词与形容词重读，冠词die轻读，句末升调"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +28,17 @@
       "startTime": 13.76,
       "endTime": 16.44,
       "german": "– Sehr gut! Die Party war super!",
-      "chinese": "– 非常好！派对太棒了！"
+      "chinese": "– 非常好！派对太棒了！",
+      "rhythm": {
+        "stressed": [
+          "Sehr",
+          "gut",
+          "Party",
+          "super"
+        ],
+        "contour": "↘",
+        "note": "程度副词、名词与评价词重读，冠词系动词轻读降调"
+      }
     },
     {
       "id": "c3",
@@ -27,7 +46,23 @@
       "startTime": 16.6,
       "endTime": 18.44,
       "german": "– International, oder?",
-      "chinese": "– 挺国际化的，对吧？"
+      "chinese": "– 挺国际化的，对吧？",
+      "liaisons": [
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "International",
+          "oder"
+        ],
+        "contour": "↗",
+        "note": "形容词重读，反问词oder上扬收尾求确认"
+      }
     },
     {
       "id": "c4",
@@ -49,7 +84,17 @@
           "type": "elision",
           "note": "und 在辅音 Selma 前常脱落尾音 /d/，轻读为“un”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kommt",
+          "Frankreich",
+          "Russland",
+          "Syrien"
+        ],
+        "contour": "↘",
+        "note": "三组国名与动词重读，人名连读轻带，末项降调"
+      }
     },
     {
       "id": "c5",
@@ -65,7 +110,16 @@
           "type": "assimilation",
           "note": "ist 尾音 /t/ 在 /z/ 前常弱化脱落，两个 s 音平滑合并为“is-sie”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Selma",
+          "ist",
+          "refugee"
+        ],
+        "contour": "↗",
+        "note": "人名后停顿思索，英文借词重读并呈升调提问"
+      }
     },
     {
       "id": "c6",
@@ -81,7 +135,15 @@
           "type": "linking",
           "note": "ist 尾音 /t/ 与不定冠词 ein 连读成“is-tein”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "Flüchtling"
+        ],
+        "contour": "↘",
+        "note": "肯定词与核心名词重读，代词系动词冠词轻读降调"
+      }
     },
     {
       "id": "c7",
@@ -89,7 +151,14 @@
       "startTime": 30.6,
       "endTime": 32.08,
       "german": "– Flüchtling.",
-      "chinese": "– 难民。"
+      "chinese": "– 难民。",
+      "rhythm": {
+        "stressed": [
+          "Flüchtling"
+        ],
+        "contour": "↘",
+        "note": "核心名词单核重读，模仿复述并降调收尾"
+      }
     },
     {
       "id": "c8",
@@ -105,7 +174,17 @@
           "type": "linking",
           "note": "元音结尾与元音开头连读时喉塞音弱化，自然过渡不停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Darf",
+          "Selma",
+          "Deutschland",
+          "bleiben"
+        ],
+        "contour": "↗",
+        "note": "情态动词、国名与实义动词重读，介词轻读升调"
+      }
     },
     {
       "id": "c9",
@@ -121,7 +200,15 @@
           "type": "linking",
           "note": "前词尾弱读元音 -e 顺滑过渡到 Ahnung，弱化喉塞音使语气更自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ahnung",
+          "Aufenthaltserlaubnis"
+        ],
+        "contour": "↘",
+        "note": "核心名词与长复合词重读，否定词冠词轻读降调"
+      }
     },
     {
       "id": "c10",
@@ -129,7 +216,17 @@
       "startTime": 37.48,
       "endTime": 39.36,
       "german": "– Sie spricht sehr gut Deutsch!",
-      "chinese": "– 她德语说得真好！"
+      "chinese": "– 她德语说得真好！",
+      "rhythm": {
+        "stressed": [
+          "spricht",
+          "sehr",
+          "gut",
+          "Deutsch"
+        ],
+        "contour": "↘",
+        "note": "动词、程度副词与语言名词重读，代词sie轻读降调"
+      }
     },
     {
       "id": "c11",
@@ -151,7 +248,17 @@
           "type": "elision",
           "note": "und 在辅音 /l/ 前词尾 /d/ 常脱落，仅留“un”一带而过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Stimmt",
+          "Deutschkurs",
+          "lernt",
+          "schnell"
+        ],
+        "contour": "↘",
+        "note": "确认词、名词与动词副词重读，冠词连词轻读降调"
+      }
     },
     {
       "id": "c12",
@@ -167,7 +274,16 @@
           "type": "assimilation",
           "note": "sprichst 尾音 /t/ 与 du 词首 /d/ 同化融合，听感接近“sprichs-tu”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sprachen",
+          "sprichst",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "名词、动词与人名重读，疑问词代词轻读降调"
+      }
     },
     {
       "id": "c13",
@@ -183,7 +299,15 @@
           "type": "assimilation",
           "note": "受后面双唇音 /b/ 影响，ein 尾音 /n/ 常同化为双唇鼻音 /m/。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Englisch",
+          "bisschen"
+        ],
+        "contour": "↘",
+        "note": "语言名词重读，中间停顿缓和，程度短语降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -199,7 +323,16 @@
           "type": "linking",
           "note": "und 与元音词 ein 连读成“un-dein”，语流顺畅不顿挫。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Spanisch",
+          "bisschen",
+          "Deutsch"
+        ],
+        "contour": "↘",
+        "note": "两个语言名词重读，连词与冠词轻读压缩降调"
+      }
     },
     {
       "id": "c15",
@@ -221,7 +354,17 @@
           "type": "linking",
           "note": "und 与 ein 连读成“un-dein”，保持轻快流畅的节奏。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "spreche",
+          "Spanisch",
+          "Englisch",
+          "Deutsch"
+        ],
+        "contour": "↘",
+        "note": "动词与三门语言名词重读，代词冠词轻读，末项降调"
+      }
     },
     {
       "id": "c16",
@@ -237,7 +380,15 @@
           "type": "assimilation",
           "note": "sprichst 尾音 /t/ 与 du 的 /d/ 同化合并，听起来像“sprichs-tu”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sprachen",
+          "sprichst"
+        ],
+        "contour": "↘",
+        "note": "语言名词与动词重读，疑问限定词与代词轻读降调"
+      }
     },
     {
       "id": "c17",
@@ -252,8 +403,24 @@
           "spoken": "un-dItalienisch [ʊnt‿iˈtaːli̯eːnɪʃ]",
           "type": "linking",
           "note": "und 与元音词 Italienisch 连读，带出连贯的“un-dI”音节。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Deutsch",
+          "Englisch",
+          "Italienisch",
+          "schlecht"
+        ],
+        "contour": "↘",
+        "note": "列举语言与转折副词重读，功能词轻读句末降调"
+      }
     },
     {
       "id": "c18",
@@ -275,7 +442,17 @@
           "type": "assimilation",
           "note": "sprichst 尾音 /t/ 与 du 的 /d/ 同化融合，听感接近“sprichs-tu”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Woher",
+          "kommst",
+          "Sprachen",
+          "sprichst"
+        ],
+        "contour": "↘",
+        "note": "两组疑问句实词重读，代词du轻读，句末降调"
+      }
     },
     {
       "id": "c19",
@@ -291,7 +468,15 @@
           "type": "elision",
           "note": "komme 词尾弱读 -e 脱落，/m/ 直接与后面的 aus 连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "komme",
+          "Thailand"
+        ],
+        "contour": "↘",
+        "note": "动词与国名重读，代词ich与介词aus轻读降调"
+      }
     },
     {
       "id": "c20",
@@ -307,7 +492,17 @@
           "type": "linking",
           "note": "und 与元音开头的 Italienisch 连读，顺滑过渡不停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Thai",
+          "Chinesisch",
+          "Englisch",
+          "Italienisch"
+        ],
+        "contour": "↘",
+        "note": "列举各语言名词前略升，末项Italienisch降调"
+      }
     },
     {
       "id": "c21",
@@ -315,7 +510,14 @@
       "startTime": 81.04,
       "endTime": 82.24,
       "german": "– Wow.",
-      "chinese": "– 哇。"
+      "chinese": "– 哇。",
+      "rhythm": {
+        "stressed": [
+          "Wow"
+        ],
+        "contour": "↘",
+        "note": "感叹词单核重读，略拖长并降调表惊叹"
+      }
     },
     {
       "id": "c22",
@@ -323,7 +525,14 @@
       "startTime": 83.24,
       "endTime": 84.72,
       "german": "– Freunde!",
-      "chinese": "– 朋友们！"
+      "chinese": "– 朋友们！",
+      "rhythm": {
+        "stressed": [
+          "Freunde"
+        ],
+        "contour": "↘",
+        "note": "呼唤名词单核重读，提高音量后降调收尾"
+      }
     },
     {
       "id": "c23",
@@ -339,7 +548,16 @@
           "type": "assimilation",
           "note": "kommt 词尾 /t/ 夹在两个 /m/ 之间极易弱化脱落，连读成“komm-mal”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kommt",
+          "schnell",
+          "her"
+        ],
+        "contour": "↘",
+        "note": "祈使动词与副词重读，小品词mal轻读，命令降调"
+      }
     },
     {
       "id": "c24",
@@ -361,7 +579,17 @@
           "type": "linking",
           "note": "und 与 eine 连读成“un-deine”，句末核心词 Adresse 重读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Foto",
+          "Yara",
+          "Antwort",
+          "Adresse"
+        ],
+        "contour": "↘",
+        "note": "四组核心名词重读，介词冠词连词轻读压缩降调"
+      }
     }
   ]
 }

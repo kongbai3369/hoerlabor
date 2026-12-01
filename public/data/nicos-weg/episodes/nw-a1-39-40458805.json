@@ -19,7 +19,17 @@
           "type": "assimilation",
           "note": "guten 词尾 -en 弱化为成音节鼻音 n̩，与后面的 Tag 紧接着读出。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tag",
+          "suche",
+          "Lisa",
+          "Brunner"
+        ],
+        "contour": "↘",
+        "note": "问候语、核心动词及姓名重读，人称代词与形容词轻读衔接；降调。"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +45,16 @@
           "type": "assimilation",
           "note": "suchen 词尾 -en 弱化吞掉 e，紧接着过渡到浊擦音 Sie。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Entschuldigung",
+          "wen",
+          "suchen"
+        ],
+        "contour": "↘",
+        "note": "礼貌致歉词、疑问代词与动词重读，尊称代词轻读带过；问句降调。"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +62,15 @@
       "startTime": 15.64,
       "endTime": 16.52,
       "german": "– Lisa Brunner.",
-      "chinese": "– 丽莎·布伦纳。"
+      "chinese": "– 丽莎·布伦纳。",
+      "rhythm": {
+        "stressed": [
+          "Lisa",
+          "Brunner"
+        ],
+        "contour": "↘",
+        "note": "名与姓并列清晰重读，强调人物身份；简洁回答句末降调收尾。"
+      }
     },
     {
       "id": "c4",
@@ -59,7 +86,17 @@
           "type": "linking",
           "note": "suchen 尾音 n 弱化后与 eine 的双元音 ei 跨词连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Max",
+          "Name",
+          "suchen",
+          "Brunner"
+        ],
+        "contour": "↘",
+        "note": "姓名、核心名词与动词重读，问候词、物主代词与冠词轻读；降调。"
+      }
     },
     {
       "id": "c5",
@@ -81,7 +118,16 @@
           "type": "linking",
           "note": "Uhr 尾音与 ein 首元音连读，连续读出 um vierzehn Uh-rein。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "vierzehn",
+          "Uhr",
+          "Bewerbungsgespräch"
+        ],
+        "contour": "↘",
+        "note": "具体时间与复合名词重读，代词、助动词、副词及介冠词轻读；降调。"
+      }
     },
     {
       "id": "c6",
@@ -97,7 +143,17 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化成成音节鼻音 n̩，日常语速中省去中间元音 e。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bewerbungsgespräche",
+          "normalerweise",
+          "Besprechungsraum",
+          "statt"
+        ],
+        "contour": "↘",
+        "note": "复合名词、副词与可分前缀重读，冠词、动词与介词轻读压缩；降调。"
+      }
     },
     {
       "id": "c7",
@@ -113,7 +169,16 @@
           "type": "assimilation",
           "note": "finden 词尾 -en 弱化为 n̩，直接滑向后面的 wir。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wo",
+          "finden",
+          "Besprechungsraum"
+        ],
+        "contour": "↘",
+        "note": "疑问词、实义动词与复合名词重读，代词与冠词轻读弱化；问句降调。"
+      }
     },
     {
       "id": "c8",
@@ -129,7 +194,15 @@
           "type": "linking",
           "note": "dritten 词尾成音节鼻音 n̩ 直接与 Etage 首元音 e 连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "dritten",
+          "Etage"
+        ],
+        "contour": "↘",
+        "note": "序数词与楼层名词重读突出位置，介词与定冠词轻读带过；降调收尾。"
+      }
     },
     {
       "id": "c9",
@@ -145,7 +218,15 @@
           "type": "assimilation",
           "note": "warten 词尾 -en 弱化为成音节 n̩，与后面的 Sie 紧贴读出。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nein",
+          "warten"
+        ],
+        "contour": "↘",
+        "note": "转折否定词与祈使动词重读以示纠正，连词与尊称代词轻读；降调。"
+      }
     },
     {
       "id": "c10",
@@ -161,7 +242,16 @@
           "type": "elision",
           "note": "日常口语中 glaube 词尾 -e 常弱读或省略，顺滑带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "glaube",
+          "heute",
+          "Bewerbungsgespräche"
+        ],
+        "contour": "↗",
+        "note": "动词、时间副词与复合名词重读，代词与冠词轻读；句子未完微升调。"
+      }
     },
     {
       "id": "c11",
@@ -177,7 +267,17 @@
           "type": "linking",
           "note": "vierten 弱化后的尾音 n 与 Etage 词首元音 e 连读，避免断句。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "vierten",
+          "Etage",
+          "Kantine",
+          "statt"
+        ],
+        "contour": "↘",
+        "note": "序数词、地点名词与句末可分前缀重读，介词与定冠词轻读；降调。"
+      }
     },
     {
       "id": "c12",
@@ -185,7 +285,14 @@
       "startTime": 36.28,
       "endTime": 37.36,
       "german": "– Aha.",
-      "chinese": "– 哦，这样啊。"
+      "chinese": "– 哦，这样啊。",
+      "rhythm": {
+        "stressed": [
+          "Aha"
+        ],
+        "contour": "↘",
+        "note": "单字感叹词第二音节重读，表示恍然明白，语气缓和自然；降调收尾。"
+      }
     },
     {
       "id": "c13",
@@ -207,7 +314,17 @@
           "type": "linking",
           "note": "fahren 弱化为单音节 fahrn，尾音 n 与介词 in 直接连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Aufzug",
+          "fahren",
+          "vierte",
+          "Etage"
+        ],
+        "contour": "↘",
+        "note": "指路动作名词、动词与楼层重读，代词、冠词与介词轻读压缩；降调。"
+      }
     },
     {
       "id": "c14",
@@ -229,7 +346,16 @@
           "type": "elision",
           "note": "在辅音 w 前，und 词尾的 d 常弱化脱落，只读作 un。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "links",
+          "rechts",
+          "links"
+        ],
+        "contour": "↘",
+        "note": "方向副词连续重读形成清晰路线节奏，代词与连词轻读带过；降调。"
+      }
     },
     {
       "id": "c15",
@@ -245,7 +371,15 @@
           "type": "elision",
           "note": "快语速中 ist 词尾的 t 常轻微弱化，由 s 直接滑向 r。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Besprechungsraum",
+          "rechts"
+        ],
+        "contour": "↘",
+        "note": "复合主语名词与方位副词重读，定冠词与系动词轻读弱化；句末降调。"
+      }
     },
     {
       "id": "c16",
@@ -253,7 +387,15 @@
       "startTime": 47.2,
       "endTime": 49.92,
       "german": "Zimmer 431.",
-      "chinese": "431 室。"
+      "chinese": "431 室。",
+      "rhythm": {
+        "stressed": [
+          "Zimmer",
+          "431"
+        ],
+        "contour": "↘",
+        "note": "房间名词与门牌数字依次重读以确认具体位置，节奏清晰；降调收尾。"
+      }
     },
     {
       "id": "c17",
@@ -269,7 +411,16 @@
           "type": "assimilation",
           "note": "vielen 词尾 -en 弱化为成音节 n̩，与 Dank 的首音 d 顺滑相连。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "431",
+          "Vielen",
+          "Dank"
+        ],
+        "contour": "↘",
+        "note": "复述数字与道谢核心名词重读，修饰语自然顺接，语气礼貌；降调。"
+      }
     },
     {
       "id": "c18",
@@ -285,7 +436,15 @@
           "type": "linking",
           "note": "wo 末尾元音 o 直接滑向 ist 首元音 i，中间不加停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "431",
+          "wo"
+        ],
+        "contour": "↘",
+        "note": "急切重复数字与疑问词重读，系动词与定冠词轻读压缩；问句降调。"
+      }
     },
     {
       "id": "c19",
@@ -293,7 +452,15 @@
       "startTime": 58.84,
       "endTime": 60.44,
       "german": "– Da, ein Lageplan!",
-      "chinese": "– 看那儿，有张平面图！"
+      "chinese": "– 看那儿，有张平面图！",
+      "rhythm": {
+        "stressed": [
+          "Da",
+          "Lageplan"
+        ],
+        "contour": "↘",
+        "note": "指示副词与复合名词重读表示发现，不定冠词轻读带过；感叹降调。"
+      }
     },
     {
       "id": "c20",
@@ -308,8 +475,22 @@
           "spoken": "ne-bm̩ den [ˈneːbm̩ deːn]",
           "type": "assimilation",
           "note": "neben 词尾 -en 受 b 同化读作 bm̩，紧接着连读 den。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hier",
+          "Toiletten"
+        ],
+        "contour": "↘",
+        "note": "定位副词与参照名词重读，代词、系动词与介冠词轻读弱化；降调。"
+      }
     },
     {
       "id": "c21",
@@ -325,7 +506,14 @@
           "type": "assimilation",
           "note": "zwischen 词尾弱化为成音节 n̩，快速接向后面的 den。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Da"
+        ],
+        "contour": "↗",
+        "note": "指示副词重读，后接介词与冠词轻读并被打断；话语未完微升调。"
+      }
     },
     {
       "id": "c22",
@@ -333,7 +521,16 @@
       "startTime": 67.12,
       "endTime": 71.52,
       "german": "– … Konferenzräumen. Da lang!",
-      "chinese": "– ……会议室之间。往这边走！"
+      "chinese": "– ……会议室之间。往这边走！",
+      "rhythm": {
+        "stressed": [
+          "Konferenzräumen",
+          "Da",
+          "lang"
+        ],
+        "contour": "↘",
+        "note": "接续复合名词与指路副词短语重读，语气果断指引方向；句末降调。"
+      }
     },
     {
       "id": "c23",
@@ -341,7 +538,16 @@
       "startTime": 73.92,
       "endTime": 75.68,
       "german": "– Nein, da lang!",
-      "chinese": "– 不对，是往这边！"
+      "chinese": "– 不对，是往这边！",
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "da",
+          "lang"
+        ],
+        "contour": "↘",
+        "note": "否定词与方向指示词连读重音，形成干脆的纠正语气；祈使降调收尾。"
+      }
     },
     {
       "id": "c24",
@@ -349,7 +555,14 @@
       "startTime": 77.88,
       "endTime": 79.16,
       "german": "Lisa!",
-      "chinese": "丽莎！"
+      "chinese": "丽莎！",
+      "rhythm": {
+        "stressed": [
+          "Lisa"
+        ],
+        "contour": "↘",
+        "note": "单呼人名首音节强重读，提高音量远距离喊住对方；呼喊感叹降调。"
+      }
     },
     {
       "id": "c25",
@@ -365,7 +578,15 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化吞掉 e，由 s 直接过渡到成音节鼻音 n̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bewerbungsunterlagen",
+          "vergessen"
+        ],
+        "contour": "↘",
+        "note": "长复合名词与句末分词重读，代词、助动词与物主代词轻读；降调。"
+      }
     },
     {
       "id": "c26",
@@ -373,7 +594,16 @@
       "startTime": 81.52,
       "endTime": 84.96,
       "german": "– Oh mein Gott! Ihr seid meine Retter! Danke, danke, danke, danke!",
-      "chinese": "– 我的天啊！你们真是我的救星！谢谢，谢谢，谢谢，谢谢！"
+      "chinese": "– 我的天啊！你们真是我的救星！谢谢，谢谢，谢谢，谢谢！",
+      "rhythm": {
+        "stressed": [
+          "Gott",
+          "Retter",
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "惊呼核心名词、身份名词与连声道谢重读，代词系动词轻读；降调。"
+      }
     }
   ]
 }

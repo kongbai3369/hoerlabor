@@ -19,7 +19,16 @@
           "type": "linking",
           "note": "hier 词尾轻央元音与 ist 顺滑相连，消除明显停顿，听感接近 hie-rist。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hier",
+          "noch",
+          "Handynummer"
+        ],
+        "contour": "↘",
+        "note": "副词与名词Handynummer重读，代词系词轻读，句末降调。"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +50,16 @@
           "type": "linking",
           "note": "双元音结尾后直接滑向 oder，词首喉塞音弱化使两词过渡更平滑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ist",
+          "Zwei",
+          "Sieben"
+        ],
+        "contour": "↘",
+        "note": "两个数字名词对比重读，冠词代词连词轻读，选择疑问末降调。"
+      }
     },
     {
       "id": "c3",
@@ -63,7 +81,17 @@
           "type": "linking",
           "note": "ist 词尾 t 与 eine 词首元音连读，削弱喉塞音听作 is-teine。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sieben",
+          "0173",
+          "76",
+          "58"
+        ],
+        "contour": "↘",
+        "note": "数字Sieben及号码分节重读，代词冠词轻读，报号末尾降调。"
+      }
     },
     {
       "id": "c4",
@@ -71,7 +99,17 @@
       "startTime": 23.36,
       "endTime": 30.16,
       "german": "– 0173 90 76 34 29 58.",
-      "chinese": "– 0173 90 76 34 29 58。"
+      "chinese": "– 0173 90 76 34 29 58。",
+      "rhythm": {
+        "stressed": [
+          "0173",
+          "90",
+          "34",
+          "58"
+        ],
+        "contour": "↘",
+        "note": "号码按两位一组节拍重读核对，末组数字58自然降调收尾。"
+      }
     },
     {
       "id": "c5",
@@ -79,7 +117,15 @@
       "startTime": 30.68,
       "endTime": 31.84,
       "german": "– Alles klar, danke.",
-      "chinese": "– 明白了，谢谢。"
+      "chinese": "– 明白了，谢谢。",
+      "rhythm": {
+        "stressed": [
+          "klar",
+          "danke"
+        ],
+        "contour": "↘",
+        "note": "核心词klar与danke重读，代词alles轻读，句末降调。"
+      }
     },
     {
       "id": "c6",
@@ -95,7 +141,16 @@
           "type": "contraction",
           "note": "动词词尾 -t 与 du 融合连读，仅发一次 t 音且 du 弱化为轻音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hallo",
+          "Wie",
+          "heißt"
+        ],
+        "contour": "↘",
+        "note": "问候语、疑问词与动词重读，小品词ja与代词轻读，降调收尾。"
+      }
     },
     {
       "id": "c7",
@@ -111,7 +166,16 @@
           "type": "contraction",
           "note": "geht es 在口语中高度缩略为一音节 geht’s，词尾发清塞擦音 ts。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "wie",
+          "geht’s"
+        ],
+        "contour": "↘",
+        "note": "人名与动词geht’s重读，附着代词弱读，特殊疑问降调。"
+      }
     },
     {
       "id": "c8",
@@ -126,8 +190,23 @@
           "spoken": "geht’s [ɡeːt͡s]",
           "type": "contraction",
           "note": "geht es 缩略融合为单音节 geht’s，随后紧密衔接 gut。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "geht’s",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "感谢词与副词gut重读，人称代词轻读压缩，句末降调收尾。"
+      }
     },
     {
       "id": "c9",
@@ -143,7 +222,16 @@
           "type": "contraction",
           "note": "geht es 缩略为 geht’s 后迅速带出轻读的 dir，整体节奏紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gott",
+          "Wie",
+          "geht’s"
+        ],
+        "contour": "↘",
+        "note": "名词Gott与动词geht’s重读，代词轻读，特殊疑问降调。"
+      }
     },
     {
       "id": "c10",
@@ -159,7 +247,15 @@
           "type": "elision",
           "note": "口语中 nicht 词尾 t 常脱落弱读为 nich，直接顺滑衔接 so。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nicht",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "否定词与形容词gut重读，程度副词so轻读过渡，句末降调。"
+      }
     },
     {
       "id": "c11",
@@ -175,7 +271,16 @@
           "type": "elision",
           "note": "高频词 nicht 在日常口语中常省去词尾 t，轻快滑向后面的 so。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nicht",
+          "gut",
+          "Warum"
+        ],
+        "contour": "↘",
+        "note": "前句否定确认微扬，后句疑问词Warum与gut重读并降调。"
+      }
     },
     {
       "id": "c12",
@@ -183,7 +288,15 @@
       "startTime": 42.16,
       "endTime": 46.24,
       "german": "– Meine Tasche. Meine Tasche ... Tasche verloren ...",
-      "chinese": "– 我的包。我的包……包丢了……"
+      "chinese": "– 我的包。我的包……包丢了……",
+      "rhythm": {
+        "stressed": [
+          "Tasche",
+          "verloren"
+        ],
+        "contour": "↗",
+        "note": "名词Tasche反复重读，分词未完断续收尾，语调略微上扬。"
+      }
     },
     {
       "id": "c13",
@@ -191,7 +304,15 @@
       "startTime": 46.28,
       "endTime": 48.84,
       "german": "– Oh, okay, Moment ...",
-      "chinese": "– 哦，好吧，稍等一下……"
+      "chinese": "– 哦，好吧，稍等一下……",
+      "rhythm": {
+        "stressed": [
+          "okay",
+          "Moment"
+        ],
+        "contour": "↗",
+        "note": "安抚词与Moment重读，省略号表缓冲衔接下文，语调微扬。"
+      }
     },
     {
       "id": "c14",
@@ -213,7 +334,17 @@
           "type": "elision",
           "note": "ist 词尾 t 在 d 前脱落，与 das 连成紧凑的高频词组 is-das。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tasche",
+          "verloren",
+          "Wie",
+          "passiert"
+        ],
+        "contour": "↘",
+        "note": "名词与两个过去分词重读，代词助动词轻读，特殊疑问句降调。"
+      }
     },
     {
       "id": "c15",
@@ -221,7 +352,14 @@
       "startTime": 53.12,
       "endTime": 53.84,
       "german": "– Hallo?",
-      "chinese": "– 喂？"
+      "chinese": "– 喂？",
+      "rhythm": {
+        "stressed": [
+          "Hallo"
+        ],
+        "contour": "↗",
+        "note": "通话试探呼唤，第二音节重读拉长，句末语调明显上扬。"
+      }
     },
     {
       "id": "c16",
@@ -237,7 +375,16 @@
           "type": "contraction",
           "note": "bist 与 du 在口语中常融合为 biste，只保留一个 t 音且尾音轻短。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hallo",
+          "Wer",
+          "bist"
+        ],
+        "contour": "↘",
+        "note": "问候与疑问词Wer重读，小品词denn与代词轻读，句末降调。"
+      }
     },
     {
       "id": "c17",
@@ -253,7 +400,17 @@
           "type": "elision",
           "note": "nicht 词尾 t 在日常语流中常弱读脱落，与前面 bin 的鼻音 n 顺滑衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Entschuldigung",
+          "nicht",
+          "Nico",
+          "Lisa"
+        ],
+        "contour": "↘",
+        "note": "致歉词与关键人名重读，代词系动词轻读压缩，句末降调。"
+      }
     },
     {
       "id": "c18",
@@ -269,7 +426,17 @@
           "type": "elision",
           "note": "nicht 词尾 t 弱读脱落为 nich，随后流畅滑向后面的 so。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "spricht",
+          "Deutsch",
+          "sucht",
+          "Tasche"
+        ],
+        "contour": "↘",
+        "note": "动词与核心名词重读突出，代词与修饰虚词轻读，句末降调。"
+      }
     },
     {
       "id": "c19",
@@ -285,7 +452,15 @@
           "type": "elision",
           "note": "ist 词尾 t 在辅音群 sch 前常发生吞音弱读，听感接近 is schwarz。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tasche",
+          "schwarz"
+        ],
+        "contour": "↗",
+        "note": "名词与颜色词schwarz重读，停顿等待补充描述，句末上扬。"
+      }
     },
     {
       "id": "c20",
@@ -307,7 +482,15 @@
           "type": "linking",
           "note": "mit 词尾 t 与 einem 词首元音跨词连读，听感如紧凑的 mi-teinem。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Aufnäher",
+          "Fahrrad"
+        ],
+        "contour": "↘",
+        "note": "两个核心名词重读，代词、冠词与介词mit弱化轻读，降调。"
+      }
     },
     {
       "id": "c21",
@@ -315,7 +498,14 @@
       "startTime": 72.72,
       "endTime": 73.56,
       "german": "– Okay.",
-      "chinese": "– 好的。"
+      "chinese": "– 好的。",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↘",
+        "note": "单字回应重音在kay上，语气干脆明了，句末降调收尾。"
+      }
     },
     {
       "id": "c22",
@@ -331,7 +521,16 @@
           "type": "linking",
           "note": "ist 词尾 t 与 in 词首元音连读，削弱喉塞音后听作 is-tin。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nicos",
+          "Pass",
+          "Tasche"
+        ],
+        "contour": "↘",
+        "note": "人名与两个名词重读，介词冠词in der轻读压缩，降调。"
+      }
     },
     {
       "id": "c23",
@@ -353,7 +552,17 @@
           "type": "linking",
           "note": "Ost 词尾 t 与 ab 词首元音跨词连读，听起来像流畅的 os-tab。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tasche",
+          "findet",
+          "Polizeistelle",
+          "Ost"
+        ],
+        "contour": "↘",
+        "note": "名词与动词重读，小品词also、连词介词冠词轻读，句末降调。"
+      }
     },
     {
       "id": "c24",
@@ -369,7 +578,15 @@
           "type": "linking",
           "note": "ist 词尾 t 与 in 词首元音紧密连读，几乎无词间停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schreinerstraße",
+          "144"
+        ],
+        "contour": "↘",
+        "note": "街名与门牌号核心重读，句首代词介词冠词轻读，句末降调。"
+      }
     },
     {
       "id": "c25",
@@ -377,7 +594,15 @@
       "startTime": 83.56,
       "endTime": 85.56,
       "german": "– Scheinerstraße 144?",
-      "chinese": "– 沙伊纳大街 144 号？"
+      "chinese": "– 沙伊纳大街 144 号？",
+      "rhythm": {
+        "stressed": [
+          "Scheinerstraße",
+          "144"
+        ],
+        "contour": "↗",
+        "note": "复述核对街名与门牌号并重读，确认式提问句末语调上扬。"
+      }
     },
     {
       "id": "c26",
@@ -385,7 +610,16 @@
       "startTime": 85.6,
       "endTime": 92.72,
       "german": "– Nein, Schreinerstraße, mit „R“, S-C-H-R-E-I-N-E-R.",
-      "chinese": "– 不，是施莱纳大街（Schreinerstraße），带字母“R”，拼作 S-C-H-R-E-I-N-E-R。"
+      "chinese": "– 不，是施莱纳大街（Schreinerstraße），带字母“R”，拼作 S-C-H-R-E-I-N-E-R。",
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "Schreinerstraße",
+          "R"
+        ],
+        "contour": "↘",
+        "note": "纠正重读Nein与街名首音节，字母逐个拼读，句末降调。"
+      }
     },
     {
       "id": "c27",
@@ -407,7 +641,15 @@
           "type": "elision",
           "note": "ist 词尾 t 在 d 前吞音脱落，直接顺滑衔接 die。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hausnummer",
+          "144"
+        ],
+        "contour": "↘",
+        "note": "名词与数字144重读，连词冠词系动词轻读，句末降调。"
+      }
     },
     {
       "id": "c28",
@@ -423,7 +665,16 @@
           "type": "linking",
           "note": "Danke 词尾非重读元音自然滑向 euch，词间不留明显停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "Viel",
+          "Glück"
+        ],
+        "contour": "↘",
+        "note": "感谢与祝福名词Glück重读，代词euch轻读，感叹降调收尾。"
+      }
     },
     {
       "id": "c29",
@@ -431,7 +682,15 @@
       "startTime": 98.68,
       "endTime": 99.6,
       "german": "– Was soll das denn?",
-      "chinese": "– 这像什么话啊？"
+      "chinese": "– 这像什么话啊？",
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "soll"
+        ],
+        "contour": "↘",
+        "note": "疑问词与动词soll重读，小品词denn与代词轻读，降调。"
+      }
     },
     {
       "id": "c30",
@@ -439,7 +698,14 @@
       "startTime": 99.64,
       "endTime": 100.52,
       "german": "– Entschuldigung ...",
-      "chinese": "– 对不起……"
+      "chinese": "– 对不起……",
+      "rhythm": {
+        "stressed": [
+          "Entschuldigung"
+        ],
+        "contour": "↘",
+        "note": "致歉词干schul重读，语气略带迟疑渐弱，句末平稳降调。"
+      }
     }
   ]
 }

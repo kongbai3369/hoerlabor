@@ -19,7 +19,17 @@
           "type": "assimilation",
           "note": "haben 在快语速中同化缩读为 ha-bm̩，随后紧接 Sie。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lange",
+          "Frau",
+          "González",
+          "gesehen"
+        ],
+        "contour": "↘",
+        "note": "疑问词组、人名与句末分词重读，助动词与代词轻读；降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +37,16 @@
       "startTime": 11.04,
       "endTime": 13.88,
       "german": "– Ungefähr zwei Wochen.",
-      "chinese": "– 大约两周了。"
+      "chinese": "– 大约两周了。",
+      "rhythm": {
+        "stressed": [
+          "Ungefähr",
+          "zwei",
+          "Wochen"
+        ],
+        "contour": "↘",
+        "note": "概数词、数词与时间名词重读，短语节奏紧凑；降调平稳收尾"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +54,14 @@
       "startTime": 14.76,
       "endTime": 16.12,
       "german": "– Und …",
-      "chinese": "– 那……"
+      "chinese": "– 那……",
+      "rhythm": {
+        "stressed": [
+          "Und"
+        ],
+        "contour": "↗",
+        "note": "连词单用引出下文，语调微扬并稍作停顿，留出思考悬念"
+      }
     },
     {
       "id": "c4",
@@ -51,7 +77,17 @@
           "type": "elision",
           "note": "nicht 在辅音 g 前常脱落词尾 -t，听感上轻快读作 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "gesagt",
+          "wohin",
+          "geht"
+        ],
+        "contour": "↗",
+        "note": "否定词、分词与从句核心重读，小品词denn与代词轻读；升调"
+      }
     },
     {
       "id": "c5",
@@ -67,7 +103,16 @@
           "type": "assimilation",
           "note": "wissen 词尾 -en 弱化为成音节 n̩，与后面的 Sie 紧凑衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wissen",
+          "nicht",
+          "verreisen"
+        ],
+        "contour": "↗",
+        "note": "主动词、否定词与不定式重读，代词连词轻读；一般疑问升调"
+      }
     },
     {
       "id": "c6",
@@ -83,7 +128,16 @@
           "type": "linking",
           "note": "hat 尾音 -t 与弱读代词 uns 首元音连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "nichts",
+          "gesagt"
+        ],
+        "contour": "↘",
+        "note": "Nein、否定代词nichts与分词重读，助动词与代词轻读"
+      }
     },
     {
       "id": "c7",
@@ -99,7 +153,17 @@
           "type": "assimilation",
           "note": "haben 同化为双唇鼻音收尾 ha-bm̩，紧接尊称 Sie。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Warum",
+          "Polizei",
+          "früher",
+          "informiert"
+        ],
+        "contour": "↘",
+        "note": "疑问词、名词、副词与句末分词重读，助动词冠词轻读；降调"
+      }
     },
     {
       "id": "c8",
@@ -114,8 +178,24 @@
           "spoken": "kan-mal [kan maːl]",
           "type": "assimilation",
           "note": "kann 与语气词 mal 同化连缀，鼻音顺滑过渡不停顿。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Jeder",
+          "zwei",
+          "Wochen",
+          "weg"
+        ],
+        "contour": "↗",
+        "note": "数词名词与weg重读，语气词与小品词mal轻读；oder升调"
+      }
     },
     {
       "id": "c9",
@@ -137,7 +217,16 @@
           "type": "linking",
           "note": "代词 sie 与动词前缀 an- 之间弱化喉塞音，元音连贯过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Haben",
+          "Handynummer",
+          "angerufen"
+        ],
+        "contour": "↗",
+        "note": "核心名词与句末可分动词重读，助动词与代词轻读；一般疑问升调"
+      }
     },
     {
       "id": "c10",
@@ -152,8 +241,22 @@
           "spoken": "i-cher-rei-che [ɪç‿ɛɐ̯ˈʁaɪ̯çə]",
           "type": "linking",
           "note": "ich 词尾擦音 [ç] 与 erreiche 首元音连读，不中断气流。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "erreiche",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "动词erreiche与否定词nicht重读，连词代词轻读；降调"
+      }
     },
     {
       "id": "c11",
@@ -169,7 +272,14 @@
           "type": "assimilation",
           "note": "das 尾音 -s 与 sind 词首 s- 同部位擦音连缀合并，顺滑过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Eltern"
+        ],
+        "contour": "↘",
+        "note": "句末名词Eltern为信息焦点重读，指示代词与系词轻读；降调"
+      }
     },
     {
       "id": "c12",
@@ -185,7 +295,16 @@
           "type": "linking",
           "note": "denn 尾鼻音 -n 与 Ihre 首元音连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "machen",
+          "Eltern"
+        ],
+        "contour": "↘",
+        "note": "疑问词、动词与名词重读，小品词denn与物主词轻读；降调"
+      }
     },
     {
       "id": "c13",
@@ -206,8 +325,24 @@
           "spoken": "un mei-ne [ʊn ˈmaɪ̯nə]",
           "type": "elision",
           "note": "und 在辅音 m 前常吞掉词尾 -d，弱读为 un。"
+        },
+        {
+          "phrase": "Vater",
+          "spoken": "Vata [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vater",
+          "Anwalt",
+          "Mutter",
+          "Ingenieurin"
+        ],
+        "contour": "↘",
+        "note": "两组亲属与职业名词对比重读，系词连词物主词轻读压缩"
+      }
     },
     {
       "id": "c14",
@@ -235,7 +370,17 @@
           "type": "linking",
           "note": "Spanien 词尾鼻音 -n 与 ist 首元音顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Glauben",
+          "Tante",
+          "Spanien",
+          "besucht"
+        ],
+        "contour": "↗",
+        "note": "主从句关键名词与动词重读，连词介词代词轻读；一般疑问升调"
+      }
     },
     {
       "id": "c15",
@@ -257,7 +402,16 @@
           "type": "linking",
           "note": "Eltern 尾鼻音 -n 与 anrufen 首元音连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Eltern",
+          "anrufen",
+          "fragen"
+        ],
+        "contour": "↗",
+        "note": "名词与并列不定式重读，情态动词与代词轻读压缩；句末升调"
+      }
     },
     {
       "id": "c16",
@@ -273,7 +427,16 @@
           "type": "linking",
           "note": "Sie 结尾长元音直接滑向 ist 首元音，喉塞音明显弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sicher",
+          "nicht",
+          "dort"
+        ],
+        "contour": "↘",
+        "note": "副词sicher、否定词与地点词dort重读，代词系词轻读"
+      }
     },
     {
       "id": "c17",
@@ -289,7 +452,16 @@
           "type": "linking",
           "note": "Kontakt 词尾 -t 与 ist 首元音连读，气流连续不停。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kontakt",
+          "nicht",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "主语Kontakt、否定词与形容词重读，冠词系词轻读；降调"
+      }
     },
     {
       "id": "c18",
@@ -305,7 +477,17 @@
           "type": "linking",
           "note": "wohnen 尾鼻音 -n 与 Ihre 首元音连读，取消喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wo",
+          "Spanien",
+          "wohnen",
+          "Eltern"
+        ],
+        "contour": "↘",
+        "note": "疑问词、地名与动词名词重读，介词与物主词轻读；特殊疑问降调"
+      }
     },
     {
       "id": "c19",
@@ -321,7 +503,16 @@
           "type": "linking",
           "note": "wohnen 尾鼻音 -n 与介词 in 首元音顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Eltern",
+          "wohnen",
+          "Sevilla"
+        ],
+        "contour": "↘",
+        "note": "主语、动词与城市名Sevilla重读，物主词与介词轻读收尾"
+      }
     },
     {
       "id": "c20",
@@ -336,8 +527,22 @@
           "spoken": "schau-n̩ Sie [ˈʃaʊ̯ən ziː]",
           "type": "assimilation",
           "note": "schauen 弱读词尾并紧接 Sie，注意两者间连贯不停顿。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schauen",
+          "hier"
+        ],
+        "contour": "↘",
+        "note": "动词schauen与hier重读，小品词mal与语气词轻读连带"
+      }
     },
     {
       "id": "c21",
@@ -353,7 +558,16 @@
           "type": "linking",
           "note": "Yara 词尾元音与介词 in 之间弱化喉塞音，自然连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "Yara",
+          "Schweiz"
+        ],
+        "contour": "↘",
+        "note": "疑问词、人名与国名Schweiz重读，动词与介冠词轻读；降调"
+      }
     }
   ]
 }

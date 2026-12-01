@@ -11,7 +11,15 @@
       "startTime": 7.28,
       "endTime": 8.68,
       "german": "– Danke für deine Hilfe!",
-      "chinese": "– 谢谢你的帮忙！"
+      "chinese": "– 谢谢你的帮忙！",
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "Hilfe"
+        ],
+        "contour": "↘",
+        "note": "致谢词与名词Hilfe重读，介词物主代词轻读，降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +27,14 @@
       "startTime": 8.72,
       "endTime": 9.72,
       "german": "– Mhm.",
-      "chinese": "– 嗯。"
+      "chinese": "– 嗯。",
+      "rhythm": {
+        "stressed": [
+          "Mhm"
+        ],
+        "contour": "↘",
+        "note": "轻声应答鼻音短促平稳，微微降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -27,7 +42,14 @@
       "startTime": 10.12,
       "endTime": 11.68,
       "german": "– Nico?",
-      "chinese": "– 尼科？"
+      "chinese": "– 尼科？",
+      "rhythm": {
+        "stressed": [
+          "Nico"
+        ],
+        "contour": "↗",
+        "note": "人名首音节重读，呼唤引起注意时语调上扬"
+      }
     },
     {
       "id": "c4",
@@ -43,7 +65,15 @@
           "type": "assimilation",
           "note": "möchtest 词尾 -t 与 du 齿音连缀，口语常听作 möch-testu。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lieber",
+          "abwaschen"
+        ],
+        "contour": "↗",
+        "note": "副词lieber与不定式词首重读，情态动词代词轻带，上扬"
+      }
     },
     {
       "id": "c5",
@@ -51,7 +81,14 @@
       "startTime": 15.36,
       "endTime": 16.44,
       "german": "– Abwaschen?",
-      "chinese": "– 洗碗？"
+      "chinese": "– 洗碗？",
+      "rhythm": {
+        "stressed": [
+          "Abwaschen"
+        ],
+        "contour": "↗",
+        "note": "可分前缀ab重读，对生词确认复述时句末明显上扬"
+      }
     },
     {
       "id": "c6",
@@ -59,7 +96,16 @@
       "startTime": 16.48,
       "endTime": 19.92,
       "german": "– Spülen, das Geschirr spülen.",
-      "chinese": "– 就是刷碗，把碗碟洗干净。"
+      "chinese": "– 就是刷碗，把碗碟洗干净。",
+      "rhythm": {
+        "stressed": [
+          "Spülen",
+          "Geschirr",
+          "spülen"
+        ],
+        "contour": "↘",
+        "note": "动词与名词Geschirr重读解释词义，定冠词轻读降调"
+      }
     },
     {
       "id": "c7",
@@ -67,7 +113,15 @@
       "startTime": 19.96,
       "endTime": 21.88,
       "german": "– Ja, ich möchte lieber abwaschen.",
-      "chinese": "– 嗯，我更想洗碗。"
+      "chinese": "– 嗯，我更想洗碗。",
+      "rhythm": {
+        "stressed": [
+          "lieber",
+          "abwaschen"
+        ],
+        "contour": "↘",
+        "note": "比较副词与动词abwaschen重读，代词轻读，降调收尾"
+      }
     },
     {
       "id": "c8",
@@ -75,7 +129,16 @@
       "startTime": 21.92,
       "endTime": 23.76,
       "german": "– Charmant, der junge Mann.",
-      "chinese": "– 这小伙子真讨人喜欢。"
+      "chinese": "– 这小伙子真讨人喜欢。",
+      "rhythm": {
+        "stressed": [
+          "Charmant",
+          "junge",
+          "Mann"
+        ],
+        "contour": "↘",
+        "note": "赞美形容词与名词Mann重读，定冠词轻读压缩，降调收尾"
+      }
     },
     {
       "id": "c9",
@@ -83,7 +146,14 @@
       "startTime": 23.8,
       "endTime": 24.24,
       "german": "– Hä?",
-      "chinese": "– 啊？"
+      "chinese": "– 啊？",
+      "rhythm": {
+        "stressed": [
+          "Hä"
+        ],
+        "contour": "↗",
+        "note": "单音节疑惑反问短促重读，语调迅速上扬"
+      }
     },
     {
       "id": "c10",
@@ -91,7 +161,14 @@
       "startTime": 24.28,
       "endTime": 25.8,
       "german": "– Ach, nichts.",
-      "chinese": "– 哦，没什么。"
+      "chinese": "– 哦，没什么。",
+      "rhythm": {
+        "stressed": [
+          "nichts"
+        ],
+        "contour": "↘",
+        "note": "叹词Ach轻带，否定词nichts重读，轻描淡写降调收尾"
+      }
     },
     {
       "id": "c11",
@@ -106,8 +183,24 @@
           "spoken": "dor-tan [dɔʁt‿an]",
           "type": "linking",
           "note": "dort 词尾 -t 与 an 首元音连读，弱化喉塞音成 dor-tan。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fang",
+          "dort",
+          "hier",
+          "weiter"
+        ],
+        "contour": "↘",
+        "note": "祈使动词与对比副词dort、hier及weiter重读降调"
+      }
     },
     {
       "id": "c12",
@@ -115,7 +208,14 @@
       "startTime": 31.92,
       "endTime": 32.88,
       "german": "Nico?",
-      "chinese": "尼科？"
+      "chinese": "尼科？",
+      "rhythm": {
+        "stressed": [
+          "Nico"
+        ],
+        "contour": "↗",
+        "note": "人名重读呼唤确认情况，尾音自然上扬"
+      }
     },
     {
       "id": "c13",
@@ -131,7 +231,15 @@
           "type": "linking",
           "note": "in 词尾 -n 与 Ordnung 首元音连读，减少喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Alles",
+          "Ordnung"
+        ],
+        "contour": "↗",
+        "note": "不定代词与名词Ordnung重读，介词in轻读，疑问句上扬"
+      }
     },
     {
       "id": "c14",
@@ -139,7 +247,14 @@
       "startTime": 35.56,
       "endTime": 36.88,
       "german": "– Entschuldigung!",
-      "chinese": "– 不好意思！"
+      "chinese": "– 不好意思！",
+      "rhythm": {
+        "stressed": [
+          "Entschuldigung"
+        ],
+        "contour": "↘",
+        "note": "第二音节强重读，诚恳致歉后迅速降调收尾"
+      }
     },
     {
       "id": "c15",
@@ -147,7 +262,14 @@
       "startTime": 36.96,
       "endTime": 38.92,
       "german": "– Kein Problem.",
-      "chinese": "– 没关系。"
+      "chinese": "– 没关系。",
+      "rhythm": {
+        "stressed": [
+          "Problem"
+        ],
+        "contour": "↘",
+        "note": "核心名词Problem重读突出，否定词kein轻起降调安慰"
+      }
     },
     {
       "id": "c16",
@@ -155,7 +277,15 @@
       "startTime": 40.0,
       "endTime": 41.96,
       "german": "Ich hole den Staubsauger.",
-      "chinese": "我去拿吸尘器。"
+      "chinese": "我去拿吸尘器。",
+      "rhythm": {
+        "stressed": [
+          "hole",
+          "Staubsauger"
+        ],
+        "contour": "↘",
+        "note": "动词与复合名词重读，主代词与定冠词轻读，句末降调"
+      }
     },
     {
       "id": "c17",
@@ -171,7 +301,17 @@
           "type": "elision",
           "note": "nicht 词尾 -t 在辅音前常弱读脱落，听感接近 nich so。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sauge",
+          "oft",
+          "hasse",
+          "Hausarbeit"
+        ],
+        "contour": "↘",
+        "note": "动词、频度副词与名词Hausarbeit重读，降调衔接"
+      }
     },
     {
       "id": "c18",
@@ -179,7 +319,17 @@
       "startTime": 51.08,
       "endTime": 55.64,
       "german": "abwaschen, abtrocknen, kochen, staubsaugen, waschen, putzen!",
-      "chinese": "洗碗、擦盘子、做饭、吸尘、洗衣服、打扫卫生！"
+      "chinese": "洗碗、擦盘子、做饭、吸尘、洗衣服、打扫卫生！",
+      "rhythm": {
+        "stressed": [
+          "abwaschen",
+          "abtrocknen",
+          "staubsaugen",
+          "putzen"
+        ],
+        "contour": "↘",
+        "note": "并列家务动词词首依次重读，连贯枚举到末词降调"
+      }
     },
     {
       "id": "c19",
@@ -194,8 +344,23 @@
           "spoken": "un dann [ʊn dan]",
           "type": "elision",
           "note": "und 词尾 -d 在辅音 d- 前脱落，快速合并成 un dann。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wieder",
+          "vorn",
+          "Furchtbar"
+        ],
+        "contour": "↘",
+        "note": "反问先微升后落，感叹词Furchtbar强重读降调收尾"
+      }
     },
     {
       "id": "c20",
@@ -203,7 +368,16 @@
       "startTime": 58.6,
       "endTime": 60.96,
       "german": "– Ich mag Hausarbeit auch nicht.",
-      "chinese": "– 我也不喜欢做家务。"
+      "chinese": "– 我也不喜欢做家务。",
+      "rhythm": {
+        "stressed": [
+          "mag",
+          "Hausarbeit",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "名词与句末否定词nicht重读，代词与auch轻读降调"
+      }
     },
     {
       "id": "c21",
@@ -219,7 +393,16 @@
           "type": "elision",
           "note": "口语中 habe 常省去词尾 -e 读作 hab，节奏更紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hab",
+          "Beutel",
+          "mehr"
+        ],
+        "contour": "↘",
+        "note": "名词Beutel与mehr重读，叹词代词与否定冠词轻读降调"
+      }
     },
     {
       "id": "c22",
@@ -235,7 +418,15 @@
           "type": "elision",
           "note": "ist 词尾 -t 在辅音 d- 前常弱读省音，连读为 is der。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wo",
+          "Besen"
+        ],
+        "contour": "↘",
+        "note": "疑问词Wo与名词Besen重读，系词冠词轻读降调"
+      }
     },
     {
       "id": "c23",
@@ -251,7 +442,16 @@
           "type": "elision",
           "note": "und 词尾 -d 在辅音 d- 前脱落，顺滑连读为 un das。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hier",
+          "Besen",
+          "Kehrblech"
+        ],
+        "contour": "↘",
+        "note": "指示词与两个工具名词重读，冠词连词轻读压缩，降调收尾"
+      }
     },
     {
       "id": "c24",
@@ -259,7 +459,15 @@
       "startTime": 78.88,
       "endTime": 81.2,
       "german": "Oh nein, das Fleisch!",
-      "chinese": "哎呀糟了，肉！"
+      "chinese": "哎呀糟了，肉！",
+      "rhythm": {
+        "stressed": [
+          "nein",
+          "Fleisch"
+        ],
+        "contour": "↘",
+        "note": "惊呼nein与核心名词Fleisch强重读，冠词轻读降调"
+      }
     }
   ]
 }

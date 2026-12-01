@@ -11,7 +11,14 @@
       "startTime": 7.08,
       "endTime": 7.84,
       "german": "– Nico!",
-      "chinese": "– 尼科！"
+      "chinese": "– 尼科！",
+      "rhythm": {
+        "stressed": [
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "人名首音节重读呼喊，尾音自然落下，句末降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +26,14 @@
       "startTime": 8.08,
       "endTime": 9.04,
       "german": "– Stopp!",
-      "chinese": "– 停下！"
+      "chinese": "– 停下！",
+      "rhythm": {
+        "stressed": [
+          "Stopp"
+        ],
+        "contour": "↘",
+        "note": "单音节指令动词重读有力，短促干脆，句末降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -47,7 +61,16 @@
           "type": "linking",
           "note": "was 词尾 s 跨越词界与 ist 连读，减弱喉塞音，跟读时一气呵成。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sag",
+          "spinnst",
+          "Was"
+        ],
+        "contour": "↘",
+        "note": "动词与疑问词重读，小品词与代词轻读压缩，句末降调"
+      }
     },
     {
       "id": "c4",
@@ -55,7 +78,14 @@
       "startTime": 11.88,
       "endTime": 12.8,
       "german": "– Die Tasche!",
-      "chinese": "– 包！"
+      "chinese": "– 包！",
+      "rhythm": {
+        "stressed": [
+          "Tasche"
+        ],
+        "contour": "↘",
+        "note": "定冠词轻读带过，核心名词重读突出，句末降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -63,7 +93,15 @@
       "startTime": 12.88,
       "endTime": 14.16,
       "german": "– Oh, oh … – Die Tasche? Welche Tasche?",
-      "chinese": "– 哎呀…… – 包？哪个包？"
+      "chinese": "– 哎呀…… – 包？哪个包？",
+      "rhythm": {
+        "stressed": [
+          "Tasche",
+          "Welche"
+        ],
+        "contour": "↘",
+        "note": "前段惊叹与确认微扬，后段疑问词与名词重读、降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -71,7 +109,15 @@
       "startTime": 14.24,
       "endTime": 15.12,
       "german": "– Warte, Emma!",
-      "chinese": "– 等等，艾玛！"
+      "chinese": "– 等等，艾玛！",
+      "rhythm": {
+        "stressed": [
+          "Warte",
+          "Emma"
+        ],
+        "contour": "↘",
+        "note": "祈使动词与人名依次重读，节奏紧凑，句末降调收尾"
+      }
     },
     {
       "id": "c7",
@@ -79,7 +125,15 @@
       "startTime": 15.16,
       "endTime": 17.28,
       "german": "– Die … die Tasche in there!",
-      "chinese": "– 那……那个包在里面！"
+      "chinese": "– 那……那个包在里面！",
+      "rhythm": {
+        "stressed": [
+          "Tasche",
+          "there"
+        ],
+        "contour": "↘",
+        "note": "重复定冠词与介词轻读，名词与方位词重读，降调收尾"
+      }
     },
     {
       "id": "c8",
@@ -95,7 +149,15 @@
           "type": "elision",
           "note": "口语高频词 ist 在辅音 k 前常省略词尾 t，听感接近 is keine。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Da",
+          "Tasche"
+        ],
+        "contour": "↘",
+        "note": "指示副词与名词重读，系词与否定冠词轻读，句末降调"
+      }
     },
     {
       "id": "c9",
@@ -111,7 +173,17 @@
           "type": "linking",
           "note": "das 词尾 s 直接连向 ist 的元音 i，弱化喉塞音，听感为一气连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Brunner",
+          "Nico",
+          "sucht",
+          "Tasche"
+        ],
+        "contour": "↘",
+        "note": "人名、动词与核心名词重读，代词系词与物主词轻读降调"
+      }
     },
     {
       "id": "c10",
@@ -119,7 +191,14 @@
       "startTime": 24.88,
       "endTime": 25.76,
       "german": "– Und?",
-      "chinese": "– 然后呢？"
+      "chinese": "– 然后呢？",
+      "rhythm": {
+        "stressed": [
+          "Und"
+        ],
+        "contour": "↗",
+        "note": "单字连词重读发问，短促追问后续下文，句末升调上扬"
+      }
     },
     {
       "id": "c11",
@@ -135,7 +214,16 @@
           "type": "linking",
           "note": "介词 in 词尾 n 与重读代词 Ihrem 的元音平滑连读，避免生硬切分。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nicos",
+          "Tasche",
+          "Taxi"
+        ],
+        "contour": "↗",
+        "note": "属格人名与核心名词重读，系词介词与物主词轻读升调"
+      }
     },
     {
       "id": "c12",
@@ -151,7 +239,17 @@
           "type": "elision",
           "note": "高频词 ist 与 nicht 在口语中双双吞掉词尾 t，连起来常听成 is nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "Tasche",
+          "nicht",
+          "Taxi"
+        ],
+        "contour": "↘",
+        "note": "前句确认升调，后句名词与否定词重读、功能词轻读降调"
+      }
     },
     {
       "id": "c13",
@@ -159,7 +257,14 @@
       "startTime": 31.72,
       "endTime": 32.96,
       "german": "– Nein.",
-      "chinese": "– 没有。"
+      "chinese": "– 没有。",
+      "rhythm": {
+        "stressed": [
+          "Nein"
+        ],
+        "contour": "↘",
+        "note": "单字否定回答清晰重读，语气肯定明确，句末降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -167,7 +272,14 @@
       "startTime": 34.32,
       "endTime": 35.08,
       "german": "Wo?",
-      "chinese": "在哪儿？"
+      "chinese": "在哪儿？",
+      "rhythm": {
+        "stressed": [
+          "Wo"
+        ],
+        "contour": "↘",
+        "note": "单字特殊疑问词重读急切，短促有力，句末降调收尾"
+      }
     },
     {
       "id": "c15",
@@ -180,7 +292,7 @@
         {
           "phrase": "Hier ist",
           "spoken": "hie-rist [hiːɐ̯‿ɪst]",
-          "type": "linking",
+          "type": "reduction",
           "note": "hier 词尾元音化的 r 与 ist 连读顺滑过渡，弱化元音前的喉塞音。"
         },
         {
@@ -189,7 +301,17 @@
           "type": "elision",
           "note": "日常口语中否定词 nicht 常省去词尾清塞音 t，轻读作 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ahnung",
+          "Tasche",
+          "Hier",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "名词、方位词与否定词重读，冠词系词代词轻读，句末降调"
+      }
     },
     {
       "id": "c16",
@@ -204,8 +326,23 @@
           "spoken": "su-chn̩ [ˈzuːxn̩]",
           "type": "assimilation",
           "note": "词尾 -en 在擦音 ch 后弱化为成音节鼻音，元音 e 几乎不单独发声。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Komm",
+          "suchen",
+          "Tasche"
+        ],
+        "contour": "↘",
+        "note": "祈使词、实义动词与名词重读，代词与冠词轻读，降调收尾"
+      }
     },
     {
       "id": "c17",
@@ -213,7 +350,16 @@
       "startTime": 40.32,
       "endTime": 42.56,
       "german": "Suchen. Komm, Nico!",
-      "chinese": "去找包。走吧，尼科！"
+      "chinese": "去找包。走吧，尼科！",
+      "rhythm": {
+        "stressed": [
+          "Suchen",
+          "Komm",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "动词、祈使词与人名依次重读，节奏紧凑，句末降调收尾"
+      }
     }
   ]
 }

@@ -11,7 +11,25 @@
       "startTime": 10.44,
       "endTime": 13.04,
       "german": "– Polizeirevier Ost, Brunner hier.",
-      "chinese": "– 东区警察局，我是布伦纳。"
+      "chinese": "– 东区警察局，我是布伦纳。",
+      "liaisons": [
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Polizeirevier",
+          "Ost",
+          "Brunner",
+          "hier"
+        ],
+        "contour": "↘",
+        "note": "单位名称、姓氏与hier依次重读，电话报号干脆降调收尾。"
+      }
     },
     {
       "id": "c2",
@@ -39,7 +57,17 @@
           "type": "linking",
           "note": "geht 词尾 t 与非重读 es 顺滑连读为 geh-tes，与 geht’s 仅差轻微元音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hallo",
+          "geht’s",
+          "los",
+          "gut"
+        ],
+        "contour": "↗",
+        "note": "问候与关键谓词重读，代词轻读，末尾一般疑问句语调上扬。"
+      }
     },
     {
       "id": "c3",
@@ -61,7 +89,17 @@
           "type": "linking",
           "note": "hat 词尾 t 与不定冠词 ein 连读成 ha-tein，切勿在 ein 前刻意停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sorge",
+          "gut",
+          "Nico",
+          "Problem"
+        ],
+        "contour": "↘",
+        "note": "名词与gut重读，小品词doch、冠词连词轻读，句末降调。"
+      }
     },
     {
       "id": "c4",
@@ -83,7 +121,17 @@
           "type": "linking",
           "note": "kommt 词尾 t 与 aus 跨词连读成 komm-taus，去掉 aus 前喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "auch",
+          "Flughafen",
+          "kommt",
+          "Spanien"
+        ],
+        "contour": "↘",
+        "note": "地名、动词与auch重读，代词介词弱化压缩，句末降调收尾。"
+      }
     },
     {
       "id": "c5",
@@ -111,7 +159,17 @@
           "type": "linking",
           "note": "hat 词尾 t 与 ein 连读成 ha-tein，口语中非常自然高频。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "genau",
+          "Spanien",
+          "hat",
+          "Problem"
+        ],
+        "contour": "↘",
+        "note": "副词genau与名词重读，小品词ja及冠词介词轻读，降调。"
+      }
     },
     {
       "id": "c6",
@@ -139,7 +197,17 @@
           "type": "elision",
           "note": "nicht 在辅音 g 前常吞掉词尾 t，听起来像 nich gut。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tasche",
+          "weg",
+          "spricht",
+          "Deutsch"
+        ],
+        "contour": "↘",
+        "note": "名词、weg与动词重读，物主代词连词轻读，句末降调收尾。"
+      }
     },
     {
       "id": "c7",
@@ -160,8 +228,24 @@
           "spoken": "ei-ne-nAusweis [aɪ̯nən‿ˈaʊ̯svaɪ̯s]",
           "type": "linking",
           "note": "einen 词尾 n 与 Ausweis 首元音连读，弱化后也可听成 ’nen Ausweis。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hat",
+          "Papiere",
+          "Ausweis",
+          "Pass"
+        ],
+        "contour": "↘",
+        "note": "证件名词对比重读，冠词连词轻读压缩，选择疑问句末降调。"
+      }
     },
     {
       "id": "c8",
@@ -183,7 +267,16 @@
           "type": "elision",
           "note": "不定冠词 einen 在日常口语中常吞掉前半部分，缩读成 ’nen。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hast",
+          "Pass",
+          "Passport"
+        ],
+        "contour": "↗",
+        "note": "动词与名词Pass重读，代词冠词轻读，一般疑问句末上扬。"
+      }
     },
     {
       "id": "c9",
@@ -199,7 +292,16 @@
           "type": "linking",
           "note": "ist 词尾 t 与介词 in 跨词连读成 is-tin，弱化 in 前的喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "Pass",
+          "Tasche"
+        ],
+        "contour": "↘",
+        "note": "否定词与两个名词重读，介词in与物主代词轻读，降调收尾。"
+      }
     },
     {
       "id": "c10",
@@ -215,7 +317,16 @@
           "type": "linking",
           "note": "hat 词尾 t 与 ein 连读为 ha-tein，是陈述句中极高频的连音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hat",
+          "Foto",
+          "Tante"
+        ],
+        "contour": "↘",
+        "note": "名词Foto与Tante重读，连词介词冠词轻读，句末降调。"
+      }
     },
     {
       "id": "c11",
@@ -243,7 +354,17 @@
           "type": "elision",
           "note": "句末 nicht 在口语中常吞掉词尾 t，收尾在轻擦音 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Deutschland",
+          "Nico",
+          "Adresse",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "地名、人名与否定词重读，代词介词冠词轻读，句末降调。"
+      }
     },
     {
       "id": "c12",
@@ -251,7 +372,16 @@
       "startTime": 50.92,
       "endTime": 54.04,
       "german": "– Meine Tante … She has a bicycle shop.",
-      "chinese": "– 我姨妈……她开了一家自行车店。"
+      "chinese": "– 我姨妈……她开了一家自行车店。",
+      "rhythm": {
+        "stressed": [
+          "Tante",
+          "bicycle",
+          "shop"
+        ],
+        "contour": "↘",
+        "note": "名词Tante与英语词组重读，代词冠词轻读，句末降调收尾。"
+      }
     },
     {
       "id": "c13",
@@ -267,7 +397,16 @@
           "type": "linking",
           "note": "hat 词尾 t 与 ein 跨词连读成 ha-tein，过渡连贯自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tante",
+          "Geschäft",
+          "Fahrradgeschäft"
+        ],
+        "contour": "↘",
+        "note": "核心名词及复合词首重读，代词与冠词轻读压缩，句末降调。"
+      }
     },
     {
       "id": "c14",
@@ -289,7 +428,17 @@
           "type": "linking",
           "note": "hat 词尾 t 与不定冠词 ein 连读成 ha-tein，省去喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "suchen",
+          "Adresse",
+          "Fahrradgeschäft",
+          "Richtig"
+        ],
+        "contour": "↗",
+        "note": "动词与名词重读，小品词also、冠词轻读，结尾确认问句上扬。"
+      }
     },
     {
       "id": "c15",
@@ -305,7 +454,16 @@
           "type": "contraction",
           "note": "介词 zu 与定冠词 der 缩略成 zur，日常常轻读作 tsuɐ̯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "komm",
+          "Nico",
+          "Polizei"
+        ],
+        "contour": "↘",
+        "note": "祈使动词与名词重读，小品词doch及介词轻读，句末降调。"
+      }
     },
     {
       "id": "c16",
@@ -313,7 +471,15 @@
       "startTime": 66.04,
       "endTime": 67.16,
       "german": "– Danke, Papa!",
-      "chinese": "– 谢谢你，爸爸！"
+      "chinese": "– 谢谢你，爸爸！",
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "Papa"
+        ],
+        "contour": "↘",
+        "note": "感谢词与称呼并列重读，语气亲切轻快，句末降调收尾。"
+      }
     },
     {
       "id": "c17",
@@ -321,7 +487,15 @@
       "startTime": 67.2,
       "endTime": 68.36,
       "german": "– Gerne. Bis später.",
-      "chinese": "– 不客气。待会儿见。"
+      "chinese": "– 不客气。待会儿见。",
+      "rhythm": {
+        "stressed": [
+          "Gerne",
+          "später"
+        ],
+        "contour": "↘",
+        "note": "副词Gerne与später重读，介词bis轻读带过，句末降调。"
+      }
     },
     {
       "id": "c18",
@@ -329,7 +503,14 @@
       "startTime": 68.4,
       "endTime": 69.76,
       "german": "– Bis später!",
-      "chinese": "– 待会儿见！"
+      "chinese": "– 待会儿见！",
+      "rhythm": {
+        "stressed": [
+          "später"
+        ],
+        "contour": "↘",
+        "note": "时间副词später重读，介词bis轻读压缩，道别降调收尾。"
+      }
     },
     {
       "id": "c19",
@@ -337,7 +518,14 @@
       "startTime": 70.68,
       "endTime": 71.28,
       "german": "– Und?",
-      "chinese": "– 怎么样？"
+      "chinese": "– 怎么样？",
+      "rhythm": {
+        "stressed": [
+          "Und"
+        ],
+        "contour": "↗",
+        "note": "单字追问结果，连词此处重读拉长，句末语调明显上扬。"
+      }
     },
     {
       "id": "c20",
@@ -358,8 +546,23 @@
           "spoken": "hel-fn̩ [ˈhɛlfn̩]",
           "type": "assimilation",
           "note": "词尾 -en 在 f 后弱化为成音节鼻音 n̩，中间的 e 不再单独发声。"
+        },
+        {
+          "phrase": "Vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vielleicht",
+          "Vater",
+          "helfen"
+        ],
+        "contour": "↘",
+        "note": "副词、名词与不定式动词重读，代词与情态动词轻读降调。"
+      }
     },
     {
       "id": "c21",
@@ -367,7 +570,15 @@
       "startTime": 74.12,
       "endTime": 76.44,
       "german": "Er hilft. He helps.",
-      "chinese": "他会帮忙的。"
+      "chinese": "他会帮忙的。",
+      "rhythm": {
+        "stressed": [
+          "hilft",
+          "helps"
+        ],
+        "contour": "↘",
+        "note": "德英核心动词重读突出，主语代词轻读压缩，句末降调。"
+      }
     },
     {
       "id": "c22",
@@ -375,7 +586,15 @@
       "startTime": 77.6,
       "endTime": 78.88,
       "german": "– Super! – Danke!",
-      "chinese": "– 太棒了！ – 谢谢！"
+      "chinese": "– 太棒了！ – 谢谢！",
+      "rhythm": {
+        "stressed": [
+          "Super",
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "两个感叹实词各自重读，节奏干脆明快，句末降调收尾。"
+      }
     },
     {
       "id": "c23",
@@ -391,7 +610,17 @@
           "type": "contraction",
           "note": "mache es 缩略为 Mach’s，词尾连成干脆的清擦音组合 chs。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mach’s",
+          "gut",
+          "Lisa",
+          "Emma"
+        ],
+        "contour": "↘",
+        "note": "道别实词与人名重读，附着代词弱化带过，句末降调收尾。"
+      }
     },
     {
       "id": "c24",
@@ -399,7 +628,15 @@
       "startTime": 82.32,
       "endTime": 83.0,
       "german": "– Tschüss, Max!",
-      "chinese": "– 拜拜，麦克斯！"
+      "chinese": "– 拜拜，麦克斯！",
+      "rhythm": {
+        "stressed": [
+          "Tschüss",
+          "Max"
+        ],
+        "contour": "↘",
+        "note": "告别词与人名重读，短促轻快，句末平稳降调收尾。"
+      }
     },
     {
       "id": "c25",
@@ -415,7 +652,17 @@
           "type": "linking",
           "note": "viel 词尾 l 跨词连向 Erfolg 首元音，连读成 vie-lErfolg。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ciao",
+          "Nico",
+          "Viel",
+          "Erfolg"
+        ],
+        "contour": "↘",
+        "note": "人名与祝福名词Erfolg重读，节奏明快，感叹降调收尾。"
+      }
     }
   ]
 }

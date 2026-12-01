@@ -11,7 +11,17 @@
       "startTime": 6.84,
       "endTime": 9.32,
       "german": "– Tschüss, Martina. Gute Reise!",
-      "chinese": "– 拜拜，玛蒂娜。祝你旅途愉快！"
+      "chinese": "– 拜拜，玛蒂娜。祝你旅途愉快！",
+      "rhythm": {
+        "stressed": [
+          "Tschüss",
+          "Martina",
+          "Gute",
+          "Reise"
+        ],
+        "contour": "↘",
+        "note": "道别词、人名与祝愿名词重读，节奏亲切，句末降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +37,17 @@
           "type": "contraction",
           "note": "mach es 缩略为 mach’s，尾音 x 与 s 迅速收束后紧接 gut。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mach’s",
+          "gut",
+          "Herbert",
+          "bald"
+        ],
+        "contour": "↘",
+        "note": "动词、副词与人名重读，介词轻带过，句末降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +55,14 @@
       "startTime": 11.92,
       "endTime": 13.0,
       "german": "– Tschüss!",
-      "chinese": "– 拜拜！"
+      "chinese": "– 拜拜！",
+      "rhythm": {
+        "stressed": [
+          "Tschüss"
+        ],
+        "contour": "↘",
+        "note": "单音节道别词重读清晰，元音饱满，句末自然降调收尾"
+      }
     },
     {
       "id": "c4",
@@ -51,7 +78,17 @@
           "type": "elision",
           "note": "Wiedersehen 词尾 -en 在口语中常弱读合并为长元音接 n，读作 -sehn。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wiedersehen",
+          "Tillmanns",
+          "Gute",
+          "Reise"
+        ],
+        "contour": "↘",
+        "note": "礼貌告别语、姓氏与祝愿词重读，介词称谓轻读，降调"
+      }
     },
     {
       "id": "c5",
@@ -67,7 +104,17 @@
           "type": "elision",
           "note": "Wiedersehen 结尾的 -ehen 常弱化合音为 -ehn，听感更轻快自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "schön",
+          "Wiedersehen",
+          "Scholl"
+        ],
+        "contour": "↘",
+        "note": "感谢语、道别核心与姓氏重读，虚词称谓轻读，降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -83,7 +130,14 @@
           "type": "linking",
           "note": "Alles 词尾 s 弱化喉塞音后与 okay 首元音连读，形成连续听感。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "okay"
+        ],
+        "contour": "↗",
+        "note": "不定代词轻带而重点落在表语，一般疑问句句末升调"
+      }
     },
     {
       "id": "c7",
@@ -99,7 +153,15 @@
           "type": "assimilation",
           "note": "动词尾音 st 与 du 连缀，快语速下 du 常弱读，听起来像 brauchste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Brauchst",
+          "Hilfe"
+        ],
+        "contour": "↗",
+        "note": "动词与宾语名词重读，人称代词轻读弱化，句末升调上扬"
+      }
     },
     {
       "id": "c8",
@@ -107,7 +169,16 @@
       "startTime": 39.2,
       "endTime": 41.6,
       "german": "Hilfe, help? Do you need help?",
-      "chinese": "帮忙，你需要帮忙吗？"
+      "chinese": "帮忙，你需要帮忙吗？",
+      "rhythm": {
+        "stressed": [
+          "Hilfe",
+          "help",
+          "need"
+        ],
+        "contour": "↗",
+        "note": "核心求助词反复重读突出，辅助功能词轻带，句末升调"
+      }
     },
     {
       "id": "c9",
@@ -115,7 +186,14 @@
       "startTime": 42.52,
       "endTime": 43.88,
       "german": "– Ja! Hilfe!",
-      "chinese": "– 是的！帮帮我！"
+      "chinese": "– 是的！帮帮我！",
+      "rhythm": {
+        "stressed": [
+          "Hilfe"
+        ],
+        "contour": "↘",
+        "note": "肯定词轻快过渡，呼救名词重读突出，句末降调收尾"
+      }
     },
     {
       "id": "c10",
@@ -131,7 +209,15 @@
           "type": "linking",
           "note": "Wo 长元音后弱化 ist 前的喉塞音，两词平滑衔接，ist 常轻读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wo",
+          "Tasche"
+        ],
+        "contour": "↘",
+        "note": "疑问词与核心名词重读，系词与冠词轻读，句末降调"
+      }
     },
     {
       "id": "c11",
@@ -139,7 +225,16 @@
       "startTime": 46.0,
       "endTime": 51.68,
       "german": "– Die Tasche ist … gone … in the ... Taxi!",
-      "chinese": "– 包……不见了……在……出租车里！"
+      "chinese": "– 包……不见了……在……出租车里！",
+      "rhythm": {
+        "stressed": [
+          "Tasche",
+          "gone",
+          "Taxi"
+        ],
+        "contour": "↘",
+        "note": "名词与状态词重读且停顿明显，冠词介词轻读，句末降调"
+      }
     },
     {
       "id": "c12",
@@ -161,7 +256,16 @@
           "type": "assimilation",
           "note": "in 与 dem 快速连读时，d 在鼻音 n 后常被轻化或同化，节奏紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tasche",
+          "weg",
+          "Taxi"
+        ],
+        "contour": "↗",
+        "note": "名词与副词重读，冠词系词介词轻读，确认问句句末升调"
+      }
     },
     {
       "id": "c13",
@@ -177,7 +281,15 @@
           "type": "assimilation",
           "note": "willst 尾音 st 与 du 快速连缀，口语中 du 常弱读近乎 -te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wohin",
+          "willst"
+        ],
+        "contour": "↘",
+        "note": "疑问副词与情态动词重读，代词轻读弱化，句末降调"
+      }
     },
     {
       "id": "c14",
@@ -199,7 +311,16 @@
           "type": "contraction",
           "note": "in das 缩略为 ins，作为非重读前置词快速带出 Zentrum。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wohin",
+          "Willst",
+          "Zentrum"
+        ],
+        "contour": "↗",
+        "note": "前句特殊问词降调，后句动词与地名重读、一般疑问升调"
+      }
     },
     {
       "id": "c15",
@@ -207,7 +328,14 @@
       "startTime": 64.12,
       "endTime": 65.8,
       "german": "– Zentrum, ja!",
-      "chinese": "– 市中心，对！"
+      "chinese": "– 市中心，对！",
+      "rhythm": {
+        "stressed": [
+          "Zentrum"
+        ],
+        "contour": "↘",
+        "note": "核心地名重读确认，句尾肯定词轻收，整体降调收尾"
+      }
     }
   ]
 }

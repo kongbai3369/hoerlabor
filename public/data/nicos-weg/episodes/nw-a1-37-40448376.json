@@ -25,7 +25,15 @@
           "type": "elision",
           "note": "日常语速中 und 词尾的 d 常脱落，直接轻读成 un 并过渡到 die。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Adresse",
+          "Telefonnummer"
+        ],
+        "contour": "↘",
+        "note": "重读两大信息名词，系动词、冠词与连词轻读；句末降调收尾。"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +49,17 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化吞掉元音 e，g 后直接鼻音成音节，收紧舌根即可。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kenne",
+          "Adresse",
+          "morgen",
+          "mit"
+        ],
+        "contour": "↘",
+        "note": "重读动词、名词、时间副词与可分前缀，代词冠词轻读；降调。"
+      }
     },
     {
       "id": "c3",
@@ -57,7 +75,14 @@
           "type": "linking",
           "note": "词尾 s 与后词首元音 i 连读，语速快时中间几乎没有停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "super"
+        ],
+        "contour": "↘",
+        "note": "评价形容词重读突出，主语代词与系动词轻读带过；感叹降调收尾。"
+      }
     },
     {
       "id": "c4",
@@ -73,7 +98,15 @@
           "type": "contraction",
           "note": "动词词尾 t 与 du 的 d 融合弱化，常连读成近似 gehs-te 的音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wohin",
+          "gehst"
+        ],
+        "contour": "↘",
+        "note": "特殊疑问词与实义动词重读，人称代词轻读收尾；特殊疑问句降调。"
+      }
     },
     {
       "id": "c5",
@@ -89,7 +122,15 @@
           "type": "linking",
           "note": "ch [ç] 与后面的不定冠词 ein 连读滑入，注意不要在中间刻意停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gleich",
+          "Bewerbungsgespräch"
+        ],
+        "contour": "↘",
+        "note": "核心复合名词与时间副词重读，代词冠词与轻动词弱读；降调收尾。"
+      }
     },
     {
       "id": "c6",
@@ -117,7 +158,17 @@
           "type": "elision",
           "note": "nicht 词尾 t 在快语速中常弱化脱落，并与后面的 als 顺滑衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "Beruf",
+          "Arbeitest",
+          "Lehrerin"
+        ],
+        "contour": "↗",
+        "note": "重读疑问词、动词与职业名词，物主代词与虚词轻读；一般疑问升调。"
+      }
     },
     {
       "id": "c7",
@@ -133,7 +184,16 @@
           "type": "linking",
           "note": "und 词尾与后面元音开头的 Englisch 连读，形成顺滑的过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lehrerin",
+          "Deutsch",
+          "Englisch"
+        ],
+        "contour": "↘",
+        "note": "职业与学科名词重读，应答词、系动词与介词连词轻读；句末降调。"
+      }
     },
     {
       "id": "c8",
@@ -155,7 +215,16 @@
           "type": "linking",
           "note": "Arbeit 的 t 与 an、einer 连续跨词连音，保持匀速连贯读出。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "feste",
+          "Arbeit",
+          "Schule"
+        ],
+        "contour": "↘",
+        "note": "修饰语与核心名词重读，连词、代词、否定词及介词短语弱读；降调。"
+      }
     },
     {
       "id": "c9",
@@ -171,7 +240,14 @@
           "type": "elision",
           "note": "在辅音 d 前，und 词尾的 d 常弱化脱落，直接由 n 过渡到 die。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sprachkurse"
+        ],
+        "contour": "↗",
+        "note": "焦点复合名词重读，连词与定冠词轻读压缩；省略问句句末上扬。"
+      }
     },
     {
       "id": "c10",
@@ -193,7 +269,17 @@
           "type": "elision",
           "note": "口语中 jetzt 词尾的 t 常吞音省略，直接收在擦音 ts 上更自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sprachkurse",
+          "Nebenjob",
+          "richtige",
+          "Arbeit"
+        ],
+        "contour": "↘",
+        "note": "重读对比名词与形容词，系动词、副词及冠词代词轻读；陈述降调。"
+      }
     },
     {
       "id": "c11",
@@ -209,7 +295,15 @@
           "type": "linking",
           "note": "viel 词尾辅音 l 与 Erfolg 词首元音 e 连读，避免在两词间断气。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Viel",
+          "Erfolg"
+        ],
+        "contour": "↘",
+        "note": "祝福语重音落在核心名词上，修饰词配合节奏带出；热情降调收尾。"
+      }
     },
     {
       "id": "c12",
@@ -217,7 +311,15 @@
       "startTime": 37.28,
       "endTime": 37.92,
       "german": "– Viel Glück!",
-      "chinese": "– 祝你好运！"
+      "chinese": "– 祝你好运！",
+      "rhythm": {
+        "stressed": [
+          "Viel",
+          "Glück"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读，修饰语自然衔接，短促有力；祝愿感叹句降调收尾。"
+      }
     },
     {
       "id": "c13",
@@ -225,7 +327,15 @@
       "startTime": 37.96,
       "endTime": 38.92,
       "german": "– Danke. Tschüss!",
-      "chinese": "– 谢谢。拜拜！"
+      "chinese": "– 谢谢。拜拜！",
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "Tschüss"
+        ],
+        "contour": "↘",
+        "note": "两个礼貌告别词各自独立重读，节奏干脆明快；句末自然降调收尾。"
+      }
     },
     {
       "id": "c14",
@@ -233,7 +343,15 @@
       "startTime": 38.96,
       "endTime": 40.4,
       "german": "– Ciao, Lisa!",
-      "chinese": "– 拜拜，丽莎！"
+      "chinese": "– 拜拜，丽莎！",
+      "rhythm": {
+        "stressed": [
+          "Ciao",
+          "Lisa"
+        ],
+        "contour": "↘",
+        "note": "告别词与人名并列重读，语气温和流畅；呼语短句末降调自然收尾。"
+      }
     },
     {
       "id": "c15",
@@ -249,7 +367,15 @@
           "type": "contraction",
           "note": "动词词尾 -st 与 du 融合连读，d 弱化，常听起来像 arbeites-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Arbeitest",
+          "schon"
+        ],
+        "contour": "↗",
+        "note": "动词与时间副词重读，人称代词夹在中间轻读弱化；一般疑问句升调。"
+      }
     },
     {
       "id": "c16",
@@ -265,7 +391,16 @@
           "type": "contraction",
           "note": "词尾 t 与 du 缩略融合，只需发一次清爆破音并轻带出后面的元音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Beruf",
+          "findest",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "名词、动词与评价形容词重读，疑问限定词与代词轻读；疑问句降调。"
+      }
     },
     {
       "id": "c17",
@@ -281,7 +416,16 @@
           "type": "contraction",
           "note": "动词词尾 -st 与 du 口语融合，弱读成接近 möchtes-te 的连贯音节。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Möchtest",
+          "Lehrer",
+          "werden"
+        ],
+        "contour": "↗",
+        "note": "情态动词、职业名词与不定式重读，代词与副词轻读；一般疑问升调。"
+      }
     },
     {
       "id": "c18",
@@ -303,7 +447,17 @@
           "type": "linking",
           "note": "Ingenieur 词尾弱化 r 与 ist 的元音连读，衔接处平滑过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Eltern",
+          "sagen",
+          "Ingenieur",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "主语、动词及评价表语依次重读，物主代词与系动词轻读；句末降调。"
+      }
     },
     {
       "id": "c19",
@@ -319,7 +473,14 @@
           "type": "elision",
           "note": "und 词尾与 du 的声母 d 合并，只发一次 d 音，听感像 un du。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "du"
+        ],
+        "contour": "↗",
+        "note": "对比人称代词重读突出追问焦点，连词轻读带过；反问句句末升调。"
+      }
     },
     {
       "id": "c20",
@@ -335,7 +496,16 @@
           "type": "linking",
           "note": "介词 in 的尾音 n 与 einer 首元音连读，声带不断开直接滑向 ei。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lange",
+          "Bank",
+          "Bankkaufmann"
+        ],
+        "contour": "↘",
+        "note": "时间副词与场所、职业名词重读，代词系动词与介冠词轻读；降调。"
+      }
     },
     {
       "id": "c21",
@@ -357,7 +527,16 @@
           "type": "elision",
           "note": "句末 nicht 末尾的清塞音 t 在口语中常吞音不发，只留擦音 ch 收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "verstehe",
+          "nicht",
+          "Restaurant"
+        ],
+        "contour": "↘",
+        "note": "动词、否定词与名词重读，代词与小品词 doch 轻读；降调。"
+      }
     },
     {
       "id": "c22",
@@ -365,7 +544,16 @@
       "startTime": 60.12,
       "endTime": 62.24,
       "german": "– Stimmt. Zusammen mit Tarek.",
-      "chinese": "– 没错。我和塔里克一起开的。"
+      "chinese": "– 没错。我和塔里克一起开的。",
+      "rhythm": {
+        "stressed": [
+          "Stimmt",
+          "Zusammen",
+          "Tarek"
+        ],
+        "contour": "↘",
+        "note": "确认动词、副词及人名重读，介词轻读粘连；短促确认后降调收尾。"
+      }
     },
     {
       "id": "c23",
@@ -381,7 +569,16 @@
           "type": "linking",
           "note": "ist 词尾的 t 与 eigentlich 的元音 ei 连读，喉塞音弱化，连贯带出。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tarek",
+          "Elektriker",
+          "Beruf"
+        ],
+        "contour": "↘",
+        "note": "人名与职业信息名词重读，系动词、副词与介词轻读压缩；陈述降调。"
+      }
     },
     {
       "id": "c24",
@@ -389,7 +586,14 @@
       "startTime": 65.6,
       "endTime": 66.92,
       "german": "– Warum?",
-      "chinese": "– 为什么？"
+      "chinese": "– 为什么？",
+      "rhythm": {
+        "stressed": [
+          "Warum"
+        ],
+        "contour": "↘",
+        "note": "单字特殊疑问词重读，重音落在第二音节上；特殊疑问句降调收尾。"
+      }
     },
     {
       "id": "c25",
@@ -410,8 +614,24 @@
           "spoken": "arbei-tim [ˈaʁbaɪt‿ɪm]",
           "type": "linking",
           "note": "Arbeit 词尾的 t 与介词 im 的元音 i 跨词连读，避免中间停顿。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Arbeit",
+          "Restaurant",
+          "interessant",
+          "Spaß"
+        ],
+        "contour": "↘",
+        "note": "名词、形容词与核心宾语重读，语气词、代词与介冠词轻读；降调。"
+      }
     },
     {
       "id": "c26",
@@ -426,8 +646,23 @@
           "spoken": "un-dich [ʊnt‿ɪç]",
           "type": "linking",
           "note": "und 词尾与代词 ich 连读，快语速中常弱化为 un-dich，重音在后。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hier",
+          "Tarek",
+          "Chefs"
+        ],
+        "contour": "↘",
+        "note": "地点、人名与核心身份名词重读，连词、系动词与冠词轻读；降调。"
+      }
     },
     {
       "id": "c27",
@@ -443,7 +678,16 @@
           "type": "linking",
           "note": "gerne 词尾弱化元音 -e 与 im 自然衔接，语速快时几乎弱化带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "arbeitest",
+          "gerne",
+          "Restaurant"
+        ],
+        "contour": "↘",
+        "note": "动词、态度副词与地点名词重读，代词、连词与缩合介词轻读；降调。"
+      }
     },
     {
       "id": "c28",
@@ -451,7 +695,15 @@
       "startTime": 78.28,
       "endTime": 80.56,
       "german": "– Ja. Ich mag meine Arbeit.",
-      "chinese": "– 对。我喜欢我的工作。"
+      "chinese": "– 对。我喜欢我的工作。",
+      "rhythm": {
+        "stressed": [
+          "mag",
+          "Arbeit"
+        ],
+        "contour": "↘",
+        "note": "实义动词与名词重读，应答词、代词与物主代词轻读压缩；句末降调。"
+      }
     },
     {
       "id": "c29",
@@ -467,7 +719,16 @@
           "type": "linking",
           "note": "Tarek 词尾 k 与 auch 的双元音 au 连读，喉塞音弱化，听起来很顺畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tarek",
+          "auch",
+          "Oder"
+        ],
+        "contour": "↗",
+        "note": "人名与副词重读后接确认词 Oder，重读呼应并上扬；征询升调。"
+      }
     },
     {
       "id": "c30",
@@ -483,7 +744,16 @@
           "type": "linking",
           "note": "mag 尾辅音直接与 ich 连读，避免在词间停顿，听起来十分紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Klar",
+          "mag",
+          "Job"
+        ],
+        "contour": "↘",
+        "note": "句首肯定副词、动词与名词重读，人称与物主代词轻读带过；降调。"
+      }
     },
     {
       "id": "c31",
@@ -505,7 +775,17 @@
           "type": "elision",
           "note": "辅音 b 前 findest 词尾的 t 常弱化吞音，由 s 直接滑向 bestimmt。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "findest",
+          "bestimmt",
+          "gute",
+          "Arbeit"
+        ],
+        "contour": "↘",
+        "note": "动词、副词与形容词名词短语重读，口语缩略冠词轻读；鼓励降调。"
+      }
     }
   ]
 }

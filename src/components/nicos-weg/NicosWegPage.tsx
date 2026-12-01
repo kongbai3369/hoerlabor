@@ -531,8 +531,8 @@ export const NicosWegPage: React.FC = () => {
               </div>
             </div>
             <div className="flex flex-wrap items-center gap-2 text-[10px]">
-              <span className="text-slate-500">日常德语 4 类现象：</span>
-              {(['linking', 'contraction', 'elision', 'assimilation'] as const).map((t) => (
+              <span className="text-slate-500">日常德语 5 类机制：</span>
+              {(['linking', 'contraction', 'elision', 'assimilation', 'reduction'] as const).map((t) => (
                 <span
                   key={t}
                   className={`px-1.5 py-0.5 rounded border font-semibold ${LIAISON_TYPE_META[t].badgeClass}`}
@@ -632,6 +632,7 @@ export const NicosWegPage: React.FC = () => {
                   {textMode === 'liaison' && (
                     <LiaisonCardPanel
                       liaisons={liaisons}
+                      rhythm={cue.rhythm}
                       isPracticed={isPracticed}
                       isLoopingThisCue={isSingle && player.isPlaying && player.loopCue}
                       onPlayNormal={() => playCueAtRate(i, 1.0)}

@@ -18,8 +18,24 @@
           "spoken": "is die [ɪs diː]",
           "type": "elision",
           "note": "快语速中 ist 词尾 t 在辅音 d 前常脱落弱读，直接顺滑过渡到 die。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wie",
+          "Hausnummer",
+          "38",
+          "83"
+        ],
+        "contour": "↘",
+        "note": "核心名词与两组数字对比重读，冠词连词轻读，句末降调。"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +43,15 @@
       "startTime": 15.08,
       "endTime": 17.04,
       "german": "– Moment … elf.",
-      "chinese": "– 等等……11 号。"
+      "chinese": "– 等等……11 号。",
+      "rhythm": {
+        "stressed": [
+          "Moment",
+          "elf"
+        ],
+        "contour": "↘",
+        "note": "Moment停顿提示后重读数字elf，语气确认，降调收尾。"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +67,15 @@
           "type": "elision",
           "note": "口语中 sind 词尾清化的 d 常脱落，wir 弱读为轻短音，合听如 sin-wir。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "richtig",
+          "hier"
+        ],
+        "contour": "↘",
+        "note": "核心词richtig与hier重读，小品词ja与代词轻读降调。"
+      }
     },
     {
       "id": "c4",
@@ -51,7 +83,14 @@
       "startTime": 21.16,
       "endTime": 22.12,
       "german": "– Da.",
-      "chinese": "– 就在那儿。"
+      "chinese": "– 就在那儿。",
+      "rhythm": {
+        "stressed": [
+          "Da"
+        ],
+        "contour": "↘",
+        "note": "指示副词单字重读，短促指明位置，句末降调收尾。"
+      }
     },
     {
       "id": "c5",
@@ -67,7 +106,15 @@
           "type": "assimilation",
           "note": "sind 词尾清化辅音与 das 词首 d 相遇发生同化合并，只需发一次 d 音即可。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "viele",
+          "Zahlen"
+        ],
+        "contour": "↘",
+        "note": "数量词与名词Zahlen重读，系动词与代词轻读，特殊疑问降调。"
+      }
     },
     {
       "id": "c6",
@@ -75,7 +122,15 @@
       "startTime": 25.16,
       "endTime": 26.28,
       "german": "– Wie viele?",
-      "chinese": "– 有多少个？"
+      "chinese": "– 有多少个？",
+      "rhythm": {
+        "stressed": [
+          "Wie",
+          "viele"
+        ],
+        "contour": "↗",
+        "note": "短促反问数量，viele重读突出，疑问确认语调上扬。"
+      }
     },
     {
       "id": "c7",
@@ -91,7 +146,15 @@
           "type": "assimilation",
           "note": "Das 词尾擦音与 sind 词首擦音自然同化过渡，连读轻快不留明显停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "31",
+          "Zahlen"
+        ],
+        "contour": "↘",
+        "note": "数字31与名词重读，重复数字时语速放缓并平稳收尾。"
+      }
     },
     {
       "id": "c8",
@@ -99,7 +162,17 @@
       "startTime": 30.56,
       "endTime": 38.76,
       "german": "– Eins, zwei, drei, vier, fünf …",
-      "chinese": "– 一、二、三、四、五……"
+      "chinese": "– 一、二、三、四、五……",
+      "rhythm": {
+        "stressed": [
+          "Eins",
+          "zwei",
+          "drei",
+          "fünf"
+        ],
+        "contour": "↗",
+        "note": "数词依次重读顿挫，末尾未完待续，语调略微上扬悬停。"
+      }
     },
     {
       "id": "c9",
@@ -107,7 +180,17 @@
       "startTime": 39.32,
       "endTime": 44.12,
       "german": "– Eins, zwei, drei, vier, fünf.",
-      "chinese": "– 一、二、三、四、五。"
+      "chinese": "– 一、二、三、四、五。",
+      "rhythm": {
+        "stressed": [
+          "Eins",
+          "zwei",
+          "drei",
+          "fünf"
+        ],
+        "contour": "↘",
+        "note": "跟读数词逐个重读清晰，到fünf结束时语调自然降落。"
+      }
     },
     {
       "id": "c10",
@@ -115,7 +198,17 @@
       "startTime": 44.84,
       "endTime": 54.04,
       "german": "– ... sechs, sieben, acht, neun, zehn, elf, zwölf.",
-      "chinese": "– ……六、七、八、九、十、十一、十二。"
+      "chinese": "– ……六、七、八、九、十、十一、十二。",
+      "rhythm": {
+        "stressed": [
+          "sechs",
+          "sieben",
+          "zehn",
+          "zwölf"
+        ],
+        "contour": "↘",
+        "note": "连续报数保持均匀节拍重读，末词zwölf降调收尾。"
+      }
     },
     {
       "id": "c11",
@@ -123,7 +216,17 @@
       "startTime": 54.16,
       "endTime": 61.56,
       "german": "– Sechs, sieben, acht, neun, zehn, elf, zwölf.",
-      "chinese": "– 六、七、八、九、十、十一、十二。"
+      "chinese": "– 六、七、八、九、十、十一、十二。",
+      "rhythm": {
+        "stressed": [
+          "Sechs",
+          "sieben",
+          "zehn",
+          "zwölf"
+        ],
+        "contour": "↘",
+        "note": "逐一清晰重读数字形成稳定节拍，末词zwölf降调落地。"
+      }
     },
     {
       "id": "c12",
@@ -139,7 +242,14 @@
           "type": "elision",
           "note": "高频短句中 ist 词尾 t 常在辅音 d 前吞音，连成紧凑的 is-das。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was"
+        ],
+        "contour": "↘",
+        "note": "疑问词Was最核心重读，系动词与代词轻读，特殊疑问降调。"
+      }
     },
     {
       "id": "c13",
@@ -155,7 +265,16 @@
           "type": "contraction",
           "note": "介词 zu 与定冠词 dem 标准缩合为 zum，口语中短促轻读带出后续名词。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Einladung",
+          "Geburtstag",
+          "Charlotte"
+        ],
+        "contour": "↘",
+        "note": "三个核心名词重读，冠词与介词zum、von轻读压缩，降调。"
+      }
     },
     {
       "id": "c14",
@@ -163,7 +282,14 @@
       "startTime": 69.36,
       "endTime": 70.12,
       "german": "– Geburtstag?",
-      "chinese": "– 生日？"
+      "chinese": "– 生日？",
+      "rhythm": {
+        "stressed": [
+          "Geburtstag"
+        ],
+        "contour": "↗",
+        "note": "复合词主重音在burts音节，单字确认提问句末上扬。"
+      }
     },
     {
       "id": "c15",
@@ -171,7 +297,15 @@
       "startTime": 70.48,
       "endTime": 72.84,
       "german": "– Happy birthday to you …",
-      "chinese": "– 祝你生日快乐……"
+      "chinese": "– 祝你生日快乐……",
+      "rhythm": {
+        "stressed": [
+          "Happy",
+          "birthday"
+        ],
+        "contour": "↗",
+        "note": "英语歌词实词重读，虚词轻读带过，吟唱未完略微上扬。"
+      }
     },
     {
       "id": "c16",
@@ -179,7 +313,14 @@
       "startTime": 72.88,
       "endTime": 74.28,
       "german": "– Ah, Geburtstag!",
-      "chinese": "– 啊，过生日！"
+      "chinese": "– 啊，过生日！",
+      "rhythm": {
+        "stressed": [
+          "Geburtstag"
+        ],
+        "contour": "↘",
+        "note": "感叹词Ah后重读名词Geburtstag表恍然大悟，降调。"
+      }
     },
     {
       "id": "c17",
@@ -200,8 +341,22 @@
           "spoken": "is-tein [ɪst‿aɪ̯n]",
           "type": "linking",
           "note": "ist 词尾 t 与 ein 词首元音的喉塞音弱化连读，听感接近 is-tein。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hier",
+          "Geschenk"
+        ],
+        "contour": "↘",
+        "note": "指示词hier与名词Geschenk重读，小品词与冠词轻读降调。"
+      }
     },
     {
       "id": "c18",
@@ -209,7 +364,16 @@
       "startTime": 86.4,
       "endTime": 88.08,
       "german": "– Tschüss, Nico! Bis morgen!",
-      "chinese": "– 再见，尼科！明天见！"
+      "chinese": "– 再见，尼科！明天见！",
+      "rhythm": {
+        "stressed": [
+          "Tschüss",
+          "Nico",
+          "morgen"
+        ],
+        "contour": "↘",
+        "note": "告别词、人名与morgen重读，介词bis轻读，句末降调。"
+      }
     },
     {
       "id": "c19",
@@ -217,7 +381,15 @@
       "startTime": 90.8,
       "endTime": 92.44,
       "german": "– Tschüss, Emma!",
-      "chinese": "– 再见，艾玛！"
+      "chinese": "– 再见，艾玛！",
+      "rhythm": {
+        "stressed": [
+          "Tschüss",
+          "Emma"
+        ],
+        "contour": "↘",
+        "note": "道别词与人名轻快重读，语气友好，句末自然降调收尾。"
+      }
     }
   ]
 }

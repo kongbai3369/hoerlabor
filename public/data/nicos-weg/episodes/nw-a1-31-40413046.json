@@ -11,7 +11,14 @@
       "startTime": 10.8,
       "endTime": 11.88,
       "german": "– Hallo!",
-      "chinese": "– 嗨！"
+      "chinese": "– 嗨！",
+      "rhythm": {
+        "stressed": [
+          "Hallo"
+        ],
+        "contour": "↘",
+        "note": "问候语核心词重读，语气明快，句末降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +26,14 @@
       "startTime": 11.92,
       "endTime": 13.64,
       "german": "– Hallo!",
-      "chinese": "– 嗨！"
+      "chinese": "– 嗨！",
+      "rhythm": {
+        "stressed": [
+          "Hallo"
+        ],
+        "contour": "↘",
+        "note": "简短问候重读核心词，声调干脆，句末降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -27,7 +41,14 @@
       "startTime": 13.88,
       "endTime": 14.88,
       "german": "– Hallo!",
-      "chinese": "– 嗨！"
+      "chinese": "– 嗨！",
+      "rhythm": {
+        "stressed": [
+          "Hallo"
+        ],
+        "contour": "↘",
+        "note": "回礼问候重读核心词，节奏轻快，句末降调收尾"
+      }
     },
     {
       "id": "c4",
@@ -43,7 +64,15 @@
           "type": "linking",
           "note": "Was 词尾 -s 与 ist 首元音连读，口语快速带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "ist"
+        ],
+        "contour": "↘",
+        "note": "疑问词与动词略重读，代词与denn轻读；句末降调"
+      }
     },
     {
       "id": "c5",
@@ -51,7 +80,14 @@
       "startTime": 18.44,
       "endTime": 19.6,
       "german": "– Abendessen.",
-      "chinese": "– 晚饭呀。"
+      "chinese": "– 晚饭呀。",
+      "rhythm": {
+        "stressed": [
+          "Abendessen"
+        ],
+        "contour": "↘",
+        "note": "复合名词重读首成分Abend，节奏稳重，句末降调"
+      }
     },
     {
       "id": "c6",
@@ -67,7 +103,14 @@
           "type": "elision",
           "note": "口语中 sehe 词尾 -e 常省音并与 ich 连读，听感接近 seh ich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sehe"
+        ],
+        "contour": "↘",
+        "note": "主要动词sehe重读，代词Das与ich轻读；句末降调"
+      }
     },
     {
       "id": "c7",
@@ -75,7 +118,16 @@
       "startTime": 21.96,
       "endTime": 24.0,
       "german": "– Wie war dein Tag, Tante Lisa?",
-      "chinese": "– 丽莎阿姨，你今天过得怎么样？"
+      "chinese": "– 丽莎阿姨，你今天过得怎么样？",
+      "rhythm": {
+        "stressed": [
+          "Tag",
+          "Tante",
+          "Lisa"
+        ],
+        "contour": "↘",
+        "note": "名词与称呼重读，疑问词与物主冠词轻读；句末降调"
+      }
     },
     {
       "id": "c8",
@@ -83,7 +135,15 @@
       "startTime": 24.64,
       "endTime": 26.96,
       "german": "– Gut, und wie war euer Tag?",
-      "chinese": "– 挺好的，你们今天过得怎么样？"
+      "chinese": "– 挺好的，你们今天过得怎么样？",
+      "rhythm": {
+        "stressed": [
+          "Gut",
+          "Tag"
+        ],
+        "contour": "↘",
+        "note": "形容词Gut与名词Tag重读，连词代词轻读；句末降调"
+      }
     },
     {
       "id": "c9",
@@ -91,7 +151,14 @@
       "startTime": 28.88,
       "endTime": 29.76,
       "german": "– Super.",
-      "chinese": "– 超棒的。"
+      "chinese": "– 超棒的。",
+      "rhythm": {
+        "stressed": [
+          "Super"
+        ],
+        "contour": "↘",
+        "note": "评价形容词重读首音节，语气肯定，句末降调收尾"
+      }
     },
     {
       "id": "c10",
@@ -99,7 +166,17 @@
       "startTime": 30.92,
       "endTime": 33.08,
       "german": "– Ich koche total gerne Gemüse.",
-      "chinese": "– 我超喜欢煮蔬菜的。"
+      "chinese": "– 我超喜欢煮蔬菜的。",
+      "rhythm": {
+        "stressed": [
+          "koche",
+          "total",
+          "gerne",
+          "Gemüse"
+        ],
+        "contour": "↘",
+        "note": "动词、程度副词与宾语名词重读，主语ich轻读；降调"
+      }
     },
     {
       "id": "c11",
@@ -107,7 +184,14 @@
       "startTime": 33.12,
       "endTime": 35.52,
       "german": "– Ja, ich auch.",
-      "chinese": "– 是啊，我也是。"
+      "chinese": "– 是啊，我也是。",
+      "rhythm": {
+        "stressed": [
+          "auch"
+        ],
+        "contour": "↘",
+        "note": "焦点副词auch重读，应答词Ja与代词ich轻读；降调"
+      }
     },
     {
       "id": "c12",
@@ -123,7 +207,17 @@
           "type": "elision",
           "note": "spielst 词尾 -t 在擦音 s 前弱读脱落，使辅音过渡更顺滑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "spielst",
+          "sehr",
+          "gut",
+          "Flöte"
+        ],
+        "contour": "↘",
+        "note": "动词、副词及乐器名词重读，主语Du轻读；句末降调"
+      }
     },
     {
       "id": "c13",
@@ -131,7 +225,14 @@
       "startTime": 45.64,
       "endTime": 47.0,
       "german": "– Meine Ferienwoche:",
-      "chinese": "– 我的假期一周安排："
+      "chinese": "– 我的假期一周安排：",
+      "rhythm": {
+        "stressed": [
+          "Ferienwoche"
+        ],
+        "contour": "↘",
+        "note": "复合名词重读，物主冠词Meine轻读弱化；句末降调"
+      }
     },
     {
       "id": "c14",
@@ -147,7 +248,17 @@
           "type": "elision",
           "note": "spiele 词尾 -e 在 ich 前省音弱读，直接连读为 spie-lich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Montag",
+          "spiele",
+          "draußen",
+          "Fußball"
+        ],
+        "contour": "↘",
+        "note": "时间、动词、地点副词与球类重读，介词代词轻读；降调"
+      }
     },
     {
       "id": "c15",
@@ -163,7 +274,16 @@
           "type": "elision",
           "note": "gehe 词尾 -e 在日常口语中常脱落，并与后面的 ich 顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Dienstag",
+          "gehe",
+          "Musikkurs"
+        ],
+        "contour": "↘",
+        "note": "星期、动词与名词重读，介词冠词及ich轻读；句末降调"
+      }
     },
     {
       "id": "c16",
@@ -171,7 +291,15 @@
       "startTime": 52.4,
       "endTime": 53.92,
       "german": "– Du gehst zum Musikkurs?",
-      "chinese": "– 你要去上音乐课？"
+      "chinese": "– 你要去上音乐课？",
+      "rhythm": {
+        "stressed": [
+          "gehst",
+          "Musikkurs"
+        ],
+        "contour": "↗",
+        "note": "动词与名词重读，主语介词轻读；确认问句句末上扬"
+      }
     },
     {
       "id": "c17",
@@ -179,7 +307,14 @@
       "startTime": 53.96,
       "endTime": 55.32,
       "german": "– Ja, manchmal …",
-      "chinese": "– 对呀，有时候去……"
+      "chinese": "– 对呀，有时候去……",
+      "rhythm": {
+        "stressed": [
+          "manchmal"
+        ],
+        "contour": "↗",
+        "note": "频率副词manchmal重读，Ja轻读；停顿悬念微扬"
+      }
     },
     {
       "id": "c18",
@@ -195,7 +330,17 @@
           "type": "elision",
           "note": "wasche 词尾 -e 在 ich 前脱落，直接连读成 wa-schich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mittwoch",
+          "wasche",
+          "Opa",
+          "Auto"
+        ],
+        "contour": "↘",
+        "note": "星期、动词与名词重读，介词冠词代词轻读；句末降调"
+      }
     },
     {
       "id": "c19",
@@ -211,7 +356,17 @@
           "type": "elision",
           "note": "räume 词尾 -e 在 ich 前弱读省音，连读为 räu-mich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Donnerstag",
+          "räume",
+          "Zimmer",
+          "auf"
+        ],
+        "contour": "↘",
+        "note": "星期、动词与可分前缀auf重读，功能词轻读；降调"
+      }
     },
     {
       "id": "c20",
@@ -233,7 +388,15 @@
           "type": "elision",
           "note": "句末否定词 nicht 词尾 -t 在日常口语中常弱读脱落成 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "glaube",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "动词与否定词nicht重读，代词Das和ich轻读；降调"
+      }
     },
     {
       "id": "c21",
@@ -249,7 +412,16 @@
           "type": "elision",
           "note": "sehe 词尾 -e 在 ich 前弱化脱落，与 ich 顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Freitag",
+          "sehe",
+          "fern"
+        ],
+        "contour": "↘",
+        "note": "星期、动词与可分前缀fern重读，介词代词轻读；降调"
+      }
     },
     {
       "id": "c22",
@@ -265,7 +437,17 @@
           "type": "elision",
           "note": "stehe 词尾 -e 在 ich 前省音脱落，口语中常读作 steh ich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Samstag",
+          "stehe",
+          "spät",
+          "auf"
+        ],
+        "contour": "↘",
+        "note": "星期、副词spät与前缀auf重读，功能词轻读；降调"
+      }
     },
     {
       "id": "c23",
@@ -273,7 +455,14 @@
       "startTime": 66.76,
       "endTime": 67.96,
       "german": "Am Sonntag …",
-      "chinese": "星期天嘛……"
+      "chinese": "星期天嘛……",
+      "rhythm": {
+        "stressed": [
+          "Sonntag"
+        ],
+        "contour": "↗",
+        "note": "名词Sonntag重读，介词Am轻读；话语未完微扬"
+      }
     },
     {
       "id": "c24",
@@ -289,7 +478,17 @@
           "type": "elision",
           "note": "koche 词尾 -e 在 ich 前省音弱读，连读听感为 ko-chich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sonntag",
+          "koche",
+          "Nico",
+          "Paella"
+        ],
+        "contour": "↘",
+        "note": "星期、动词、人名与菜名重读，介词代词轻读；降调"
+      }
     },
     {
       "id": "c25",
@@ -297,7 +496,14 @@
       "startTime": 70.56,
       "endTime": 71.8,
       "german": "– Au ja!",
-      "chinese": "– 哇，太好啦！"
+      "chinese": "– 哇，太好啦！",
+      "rhythm": {
+        "stressed": [
+          "Au"
+        ],
+        "contour": "↘",
+        "note": "感叹词Au重读带出兴奋感，ja轻随；句末降调收尾"
+      }
     },
     {
       "id": "c26",
@@ -313,7 +519,15 @@
           "type": "contraction",
           "note": "bist du 在日常口语中高频缩合连读，常弱化为 bis-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bist",
+          "fertig"
+        ],
+        "contour": "↗",
+        "note": "表语形容词fertig重读，系动词与du轻读；问句上扬"
+      }
     },
     {
       "id": "c27",
@@ -321,7 +535,14 @@
       "startTime": 73.24,
       "endTime": 74.08,
       "german": "– Ja.",
-      "chinese": "– 好了。"
+      "chinese": "– 好了。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单音节肯定应答词重读，干脆利落；句末降调收尾"
+      }
     },
     {
       "id": "c28",
@@ -329,7 +550,14 @@
       "startTime": 74.12,
       "endTime": 75.44,
       "german": "– Cool!",
-      "chinese": "– 太酷了！"
+      "chinese": "– 太酷了！",
+      "rhythm": {
+        "stressed": [
+          "Cool"
+        ],
+        "contour": "↘",
+        "note": "感叹形容词单字重读，语气赞许饱满；句末降调收尾"
+      }
     },
     {
       "id": "c29",
@@ -357,7 +585,17 @@
           "type": "elision",
           "note": "gehe 词尾 -e 脱落并与 ich 连读，避免重读间断。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lese",
+          "Buch",
+          "Schule",
+          "Bett"
+        ],
+        "contour": "↘",
+        "note": "核心动词与宾语名词重读，冠词介词连词轻读压缩；降调"
+      }
     },
     {
       "id": "c30",
@@ -365,7 +603,14 @@
       "startTime": 80.84,
       "endTime": 81.88,
       "german": "– Ah.",
-      "chinese": "– 哦，这样啊。"
+      "chinese": "– 哦，这样啊。",
+      "rhythm": {
+        "stressed": [
+          "Ah"
+        ],
+        "contour": "↘",
+        "note": "感叹词轻缓拉长重读，表恍然大悟；句末自然降调"
+      }
     }
   ]
 }

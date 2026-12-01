@@ -19,7 +19,17 @@
           "type": "assimilation",
           "note": "Lieben 词尾 -en 受双唇音 b 同化，常弱读成鼻音化的 bm̩，收唇即可。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tschüss",
+          "Lieben",
+          "Fisch",
+          "lecker"
+        ],
+        "contour": "↘",
+        "note": "告别语、名词与形容词重读，代词、冠词与系动词轻读；降调收尾。"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +51,17 @@
           "type": "linking",
           "note": "sehen 词尾弱化成鼻音 n 后直接连读 uns，听起来像 sehn-uns。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "freut",
+          "nächste",
+          "Woche",
+          "Fußball"
+        ],
+        "contour": "↘",
+        "note": "动词、时间短语与活动名词重读，代词与缩合介词轻读压缩；降调。"
+      }
     },
     {
       "id": "c3",
@@ -57,7 +77,16 @@
           "type": "linking",
           "note": "介词 um 的鼻音 m 与 eins 词首双元音连读，不停顿直接滑入。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "dann",
+          "Freitag",
+          "eins"
+        ],
+        "contour": "↘",
+        "note": "时间节点词重读突出，应答词 ja 与介词轻读压缩；告别句降调。"
+      }
     },
     {
       "id": "c4",
@@ -72,8 +101,23 @@
           "spoken": "se-hnuns [ˈzeːən‿ʊns]",
           "type": "linking",
           "note": "sehen 词尾轻声收在 n 上，随即顺滑连读后面的 uns。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "Freitag",
+          "zwei"
+        ],
+        "contour": "↘",
+        "note": "纠正词、星期与对比时间重读，人名、代词及介词短语轻读；降调。"
+      }
     },
     {
       "id": "c5",
@@ -81,7 +125,14 @@
       "startTime": 24.04,
       "endTime": 24.72,
       "german": "– Max?",
-      "chinese": "– 马克斯？"
+      "chinese": "– 马克斯？",
+      "rhythm": {
+        "stressed": [
+          "Max"
+        ],
+        "contour": "↗",
+        "note": "单音节呼唤人名重读，语气温和试探以吸引对方注意；疑问升调收尾。"
+      }
     },
     {
       "id": "c6",
@@ -89,7 +140,14 @@
       "startTime": 24.76,
       "endTime": 25.6,
       "german": "– Ja?",
-      "chinese": "– 怎么了？"
+      "chinese": "– 怎么了？",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↗",
+        "note": "单字回应重读，简短轻快地表示倾听与等待下文；回应问句句末升调。"
+      }
     },
     {
       "id": "c7",
@@ -105,7 +163,16 @@
           "type": "linking",
           "note": "muss 词尾 s 与 ein 的双元音 ei 跨词连读，避免中间停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "Bankkaufmann",
+          "machen"
+        ],
+        "contour": "↘",
+        "note": "疑问词、核心职业名词与实义动词重读，情态动词与冠词轻读；降调。"
+      }
     },
     {
       "id": "c8",
@@ -113,7 +180,14 @@
       "startTime": 28.44,
       "endTime": 30.08,
       "german": "– Ein Bankkaufmann?",
-      "chinese": "– 银行职员吗？"
+      "chinese": "– 银行职员吗？",
+      "rhythm": {
+        "stressed": [
+          "Bankkaufmann"
+        ],
+        "contour": "↗",
+        "note": "复合职业名词重音在首词根，不定冠词轻读弱化；回声确认句升调。"
+      }
     },
     {
       "id": "c9",
@@ -129,7 +203,15 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化吞掉 e，由舌尖音 l 直接过渡到成音节鼻音 n̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Geld",
+          "zählen"
+        ],
+        "contour": "↗",
+        "note": "名词与动词不定式并列重读，节奏紧凑询问猜测；一般疑问句升调。"
+      }
     },
     {
       "id": "c10",
@@ -145,7 +227,17 @@
           "type": "linking",
           "note": "muss 词尾 s 与 ein 连读，作为非重读部分快速滑过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "manchmal",
+          "Bankkaufmann",
+          "Geld",
+          "zählen"
+        ],
+        "contour": "↘",
+        "note": "频率副词、职业与动宾短语重读，ja、情态动词与冠词轻读；降调。"
+      }
     },
     {
       "id": "c11",
@@ -167,7 +259,17 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化，t 直接接成音节鼻音 n̩，省去中间的弱读 e。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kunden",
+          "beraten",
+          "Finanzen",
+          "überprüfen"
+        ],
+        "contour": "↗",
+        "note": "两组动宾结构并列重读，连词、代词与情态动词轻读；未完列举微升。"
+      }
     },
     {
       "id": "c12",
@@ -183,7 +285,16 @@
           "type": "linking",
           "note": "Kunden 尾音 n 弱化后与 organisieren 首元音连读，中间不停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Termine",
+          "Kunden",
+          "organisieren"
+        ],
+        "contour": "↘",
+        "note": "核心名词与句末动词重读，连词与介词轻读压缩；列举结束降调收尾。"
+      }
     },
     {
       "id": "c13",
@@ -191,7 +302,14 @@
       "startTime": 42.64,
       "endTime": 43.92,
       "german": "– Ah, okay.",
-      "chinese": "– 啊，明白了。"
+      "chinese": "– 啊，明白了。",
+      "rhythm": {
+        "stressed": [
+          "okay"
+        ],
+        "contour": "↘",
+        "note": "感叹词轻带过渡，核心应答词重读确认理解；舒缓语气句末降调收尾。"
+      }
     },
     {
       "id": "c14",
@@ -207,7 +325,15 @@
           "type": "linking",
           "note": "es 词尾 s 与 ist 的元音 i 连读，听感如同单个双音节词 e-sist。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "viel",
+          "Büroarbeit"
+        ],
+        "contour": "↘",
+        "note": "程度副词与复合名词重读，形式主语与系动词轻读带过；陈述句降调。"
+      }
     },
     {
       "id": "c15",
@@ -215,7 +341,14 @@
       "startTime": 47.68,
       "endTime": 49.08,
       "german": "– Büroarbeit?",
-      "chinese": "– 办公室工作？"
+      "chinese": "– 办公室工作？",
+      "rhythm": {
+        "stressed": [
+          "Büroarbeit"
+        ],
+        "contour": "↗",
+        "note": "复合名词重音落在首成分，单字复述表达疑惑确认；疑问句句末升调。"
+      }
     },
     {
       "id": "c16",
@@ -223,7 +356,14 @@
       "startTime": 49.12,
       "endTime": 50.96,
       "german": "– Ja, Büroarbeit.",
-      "chinese": "– 对，办公室工作。"
+      "chinese": "– 对，办公室工作。",
+      "rhythm": {
+        "stressed": [
+          "Büroarbeit"
+        ],
+        "contour": "↘",
+        "note": "应答词 ja 轻读引出焦点，复合名词重读确认信息；肯定句降调。"
+      }
     },
     {
       "id": "c17",
@@ -239,7 +379,15 @@
           "type": "contraction",
           "note": "介词 zu 与定冠词 dem 的标准缩略，重音落在后面的名词上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "musst",
+          "Beispiel"
+        ],
+        "contour": "↗",
+        "note": "情态动词与名词重读，代词与缩合介词轻读；话语未完停顿微升调。"
+      }
     },
     {
       "id": "c18",
@@ -255,7 +403,17 @@
           "type": "assimilation",
           "note": "词尾 -en 受双唇音 b 同化，常弱读为鼻音化的 bm̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "E-Mails",
+          "schreiben",
+          "Verträge",
+          "unterschreiben"
+        ],
+        "contour": "↘",
+        "note": "两组动宾搭配依次重读形成节奏韵律，连词轻读压缩；句末降调收尾。"
+      }
     },
     {
       "id": "c19",
@@ -263,7 +421,30 @@
       "startTime": 57.56,
       "endTime": 60.68,
       "german": "Und natürlich immer schön freundlich sein!",
-      "chinese": "而且当然要一直保持友好客气！"
+      "chinese": "而且当然要一直保持友好客气！",
+      "liaisons": [
+        {
+          "phrase": "natürlich",
+          "spoken": "natü-lich [naˈtyːɐ̯lɪç]",
+          "type": "elision",
+          "note": "快语速中 r 常弱化为轻滑音或与 l 连缀，听感像少了一拍。"
+        },
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "natürlich",
+          "immer",
+          "freundlich"
+        ],
+        "contour": "↘",
+        "note": "副词与表语形容词重读突出要求，连词与系动词轻读；感叹句降调。"
+      }
     },
     {
       "id": "c20",
@@ -279,7 +460,16 @@
           "type": "assimilation",
           "note": "müssen 词尾 -en 弱化为成音节 n̩，随后轻快带出 wir。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "müssen",
+          "Restaurant",
+          "auch"
+        ],
+        "contour": "↘",
+        "note": "情态动词、地点名词与焦点副词重读，代词与缩合介词轻读；降调。"
+      }
     },
     {
       "id": "c21",
@@ -294,8 +484,22 @@
           "spoken": "nich-timmer [nɪçt‿ˈɪmɐ]",
           "type": "linking",
           "note": "nicht 词尾 t 与 immer 词首元音 i 连读，注意不吞掉 t 而是顺势送气。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "immer"
+        ],
+        "contour": "↘",
+        "note": "否定短语重读构成转折反驳，应答词与连词轻读带过；陈述降调收尾。"
+      }
     },
     {
       "id": "c22",
@@ -311,7 +515,14 @@
           "type": "linking",
           "note": "und 尾音与 ein 首元音连读，喉塞音弱化，连接成 un-dein。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Elektriker"
+        ],
+        "contour": "↗",
+        "note": "职业名词重读引入新话题，连词与不定冠词轻读压缩；省略问句升调。"
+      }
     },
     {
       "id": "c23",
@@ -326,8 +537,24 @@
           "spoken": "reparier-tetwas [ʁepaˈʁiːɐt‿ˈɛtvas]",
           "type": "linking",
           "note": "动词词尾 t 与 etwas 词首元音连读，形成平滑的跨词过渡。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Elektriker",
+          "Geräte",
+          "installieren",
+          "repariert"
+        ],
+        "contour": "↘",
+        "note": "主语、宾语及两个核心动词重读，冠词、连词与不定代词轻读；降调。"
+      }
     },
     {
       "id": "c24",
@@ -335,7 +562,15 @@
       "startTime": 71.96,
       "endTime": 73.04,
       "german": "– Das klingt cool!",
-      "chinese": "– 听起来真酷！"
+      "chinese": "– 听起来真酷！",
+      "rhythm": {
+        "stressed": [
+          "klingt",
+          "cool"
+        ],
+        "contour": "↘",
+        "note": "感官动词与评价形容词重读，指示代词轻读带过；赞叹语气降调收尾。"
+      }
     },
     {
       "id": "c25",
@@ -351,7 +586,15 @@
           "type": "linking",
           "note": "三个短词连续跨词连音，前词尾辅音逐个与后词首元音相连，一气呵成。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "ist",
+          "auch"
+        ],
+        "contour": "↘",
+        "note": "系动词与焦点副词重读加强肯定语气，两个代词轻读；陈述降调收尾。"
+      }
     },
     {
       "id": "c26",
@@ -372,8 +615,24 @@
           "spoken": "ma-gich [maːk‿ɪç]",
           "type": "linking",
           "note": "mag 词尾辅音直接过渡到代词 ich，听感紧凑连贯。"
+        },
+        {
+          "phrase": "besser",
+          "spoken": "bessa [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "recht",
+          "Chefs",
+          "besser",
+          "mag"
+        ],
+        "contour": "↘",
+        "note": "核心表语、身份名词及动词重读，连词、代词与冠词轻读；句末降调。"
+      }
     },
     {
       "id": "c27",
@@ -395,7 +654,17 @@
           "type": "linking",
           "note": "Arbeit 词尾 t 与 ist 词首元音连读，节奏连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "viel",
+          "arbeiten",
+          "Arbeit",
+          "super"
+        ],
+        "contour": "↘",
+        "note": "程度副词、动词、名词与形容词重读，功能词与系动词轻读；降调。"
+      }
     },
     {
       "id": "c28",
@@ -403,7 +672,14 @@
       "startTime": 84.16,
       "endTime": 84.8,
       "german": "– Cool.",
-      "chinese": "– 酷。"
+      "chinese": "– 酷。",
+      "rhythm": {
+        "stressed": [
+          "Cool"
+        ],
+        "contour": "↘",
+        "note": "单字评价形容词重读表达赞同，发音饱满短促；肯定语气降调收尾。"
+      }
     },
     {
       "id": "c29",
@@ -419,7 +695,15 @@
           "type": "linking",
           "note": "was 词尾 s 与 ist 的元音 i 连读成 wa-sist。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "das"
+        ],
+        "contour": "↘",
+        "note": "疑问词与指示代词重读，系动词与小品词 denn 轻读；降调。"
+      }
     },
     {
       "id": "c30",
@@ -435,7 +719,17 @@
           "type": "linking",
           "note": "s 与元音 i 连读，快语速中轻读带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nein",
+          "Lisas",
+          "Mappe",
+          "braucht"
+        ],
+        "contour": "↘",
+        "note": "惊呼词、所有格人名、名词与动词重读，代词与系动词轻读；降调。"
+      }
     },
     {
       "id": "c31",
@@ -443,7 +737,17 @@
       "startTime": 92.72,
       "endTime": 95.48,
       "german": "– Ja, na los! Bringt Lisa die Mappe!",
-      "chinese": "– 对，快去！把文件夹给丽莎送过去！"
+      "chinese": "– 对，快去！把文件夹给丽莎送过去！",
+      "rhythm": {
+        "stressed": [
+          "los",
+          "Bringt",
+          "Lisa",
+          "Mappe"
+        ],
+        "contour": "↘",
+        "note": "催促词、祈使动词及核心名词重读，ja、na 与定冠词轻读；降调。"
+      }
     },
     {
       "id": "c32",
@@ -451,7 +755,14 @@
       "startTime": 95.68,
       "endTime": 96.6,
       "german": "– Komm!",
-      "chinese": "– 快走！"
+      "chinese": "– 快走！",
+      "rhythm": {
+        "stressed": [
+          "Komm"
+        ],
+        "contour": "↘",
+        "note": "单字祈使动词强重读，节奏干脆有力以催促行动；命令句句末降调。"
+      }
     }
   ]
 }

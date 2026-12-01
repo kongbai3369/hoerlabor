@@ -11,7 +11,16 @@
       "startTime": 10.92,
       "endTime": 14.52,
       "german": "– So! Zwei Schnitzel à la Tarek.",
-      "chinese": "– 好嘞！两份塔雷克风味炸肉排。"
+      "chinese": "– 好嘞！两份塔雷克风味炸肉排。",
+      "rhythm": {
+        "stressed": [
+          "Zwei",
+          "Schnitzel",
+          "Tarek"
+        ],
+        "contour": "↘",
+        "note": "数词、主菜名词与人名重读，法语介词轻带，降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +28,17 @@
       "startTime": 14.56,
       "endTime": 16.36,
       "german": "– Danke schön, Max. Sehr nett.",
-      "chinese": "– 谢谢你，马克斯，真周到。"
+      "chinese": "– 谢谢你，马克斯，真周到。",
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "Max",
+          "Sehr",
+          "nett"
+        ],
+        "contour": "↘",
+        "note": "致谢、人名与评价词sehr nett重读，干脆降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +54,15 @@
           "type": "linking",
           "note": "lasst 词尾 -t 与 es 首元音连读，弱化喉塞音成 lass-tes。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lasst",
+          "schmecken"
+        ],
+        "contour": "↘",
+        "note": "动词与句末schmecken重读，两个代词轻读连缀降调"
+      }
     },
     {
       "id": "c4",
@@ -51,7 +78,16 @@
           "type": "assimilation",
           "note": "guten 词尾 -en 同化弱读为成音节鼻音 -tn̩，轻快连向 Appetit。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Guten",
+          "Appetit",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "核心名词Appetit末音节重读，礼貌祝福平稳降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -67,7 +103,16 @@
           "type": "assimilation",
           "note": "guten 词尾 -en 同化弱读为成音节鼻音 -tn̩，轻快连向 Appetit。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Guten",
+          "Appetit",
+          "Inge"
+        ],
+        "contour": "↘",
+        "note": "核心名词Appetit与人名重读，回敬祝福降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -83,7 +128,16 @@
           "type": "elision",
           "note": "口语中常把 habe 省去词尾 -e 缩读成 hab，衔接更紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gehört",
+          "spielst",
+          "Fußball"
+        ],
+        "contour": "↗",
+        "note": "主要动词与名词Fußball重读，陈述句作确认问句上扬"
+      }
     },
     {
       "id": "c7",
@@ -91,7 +145,15 @@
       "startTime": 23.56,
       "endTime": 24.44,
       "german": "– Ja, stimmt.",
-      "chinese": "– 是的，没错。"
+      "chinese": "– 是的，没错。",
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "stimmt"
+        ],
+        "contour": "↘",
+        "note": "肯定词与动词stimmt清晰重读，简短降调收尾"
+      }
     },
     {
       "id": "c8",
@@ -113,7 +175,17 @@
           "type": "linking",
           "note": "mit 词尾 -t 与 uns 首元音连读，减少喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bald",
+          "zusammen",
+          "Fußball",
+          "Woche"
+        ],
+        "contour": "↘",
+        "note": "副词与名词Fußball、Woche重读，介词代词轻读降调"
+      }
     },
     {
       "id": "c9",
@@ -135,7 +207,17 @@
           "type": "assimilation",
           "note": "joggst 词尾 -st 与 du 齿音连缀，d- 轻化为 jogg-stu。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "Freizeit",
+          "Joggst",
+          "gerne"
+        ],
+        "contour": "↗",
+        "note": "前句特殊疑问重读词，小品词denn轻读；末句一般疑问上扬"
+      }
     },
     {
       "id": "c10",
@@ -151,7 +233,17 @@
           "type": "elision",
           "note": "nicht 词尾 -t 在辅音前常弱读脱落，听起来像 nich gern。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "jogge",
+          "nicht",
+          "gern"
+        ],
+        "contour": "↘",
+        "note": "否定回应与动词、nicht gern重读，代词ich轻读降调"
+      }
     },
     {
       "id": "c11",
@@ -167,7 +259,17 @@
           "type": "elision",
           "note": "und 词尾 -d 在辅音 f- 前常弱读脱落，顺滑过渡为 un fahre。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schwimme",
+          "manchmal",
+          "Musik",
+          "Fahrrad"
+        ],
+        "contour": "↘",
+        "note": "各项爱好动词与名词依次重读，连词代词轻读，句末降调"
+      }
     },
     {
       "id": "c12",
@@ -183,7 +285,15 @@
           "type": "linking",
           "note": "mache 词尾弱化并与 ich 首元音连读，听感接近 ma-chich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "liebsten",
+          "mache"
+        ],
+        "contour": "↗",
+        "note": "最高级liebsten重读突出，语流未完刻意悬停上扬"
+      }
     },
     {
       "id": "c13",
@@ -191,7 +301,14 @@
       "startTime": 42.76,
       "endTime": 44.0,
       "german": "das da ...",
-      "chinese": "这个……"
+      "chinese": "这个……",
+      "rhythm": {
+        "stressed": [
+          "da"
+        ],
+        "contour": "↘",
+        "note": "指示副词da重读拉长，配合作出展示动作后降调"
+      }
     },
     {
       "id": "c14",
@@ -199,7 +316,16 @@
       "startTime": 45.04,
       "endTime": 47.16,
       "german": "– Angeln? Du angelst gern?",
-      "chinese": "– 钓鱼？你喜欢钓鱼吗？"
+      "chinese": "– 钓鱼？你喜欢钓鱼吗？",
+      "rhythm": {
+        "stressed": [
+          "Angeln",
+          "angelst",
+          "gern"
+        ],
+        "contour": "↗",
+        "note": "确认词干与副词gern重读，陈述语序作疑问句尾上扬"
+      }
     },
     {
       "id": "c15",
@@ -207,7 +333,16 @@
       "startTime": 47.2,
       "endTime": 49.64,
       "german": "– Angeln, ja. Ich gehe gern angeln.",
-      "chinese": "– 对，钓鱼。我很喜欢去钓鱼。"
+      "chinese": "– 对，钓鱼。我很喜欢去钓鱼。",
+      "rhythm": {
+        "stressed": [
+          "Angeln",
+          "gern",
+          "angeln"
+        ],
+        "contour": "↘",
+        "note": "重复主题词Angeln与副词gern重读，句末降调收尾"
+      }
     },
     {
       "id": "c16",
@@ -223,7 +358,16 @@
           "type": "linking",
           "note": "das 词尾 -s 与 ist 首元音连读，减弱喉塞音成 da-sist。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "beiden",
+          "angelt",
+          "auch"
+        ],
+        "contour": "↘",
+        "note": "动词angelt与auch重读，小品词ja与doch轻读降调"
+      }
     },
     {
       "id": "c17",
@@ -238,8 +382,22 @@
           "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
           "type": "assimilation",
           "note": "haben 词尾 -en 受 b 影响同化为成音节鼻音 -bm̩，常简读成 ham。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zeit",
+          "haben"
+        ],
+        "contour": "↘",
+        "note": "核心名词Zeit重读突出，从句连词与代词轻读，降调收尾"
+      }
     },
     {
       "id": "c18",
@@ -260,8 +418,24 @@
           "spoken": "un-tins [ʊnt‿ɪns]",
           "type": "linking",
           "note": "und 尾音与 ins 首元音连读，弱化喉塞音直接过渡。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Theater",
+          "Kino",
+          "liebsten",
+          "angeln"
+        ],
+        "contour": "↘",
+        "note": "名词与liebsten、angeln重读，介词冠词轻读降调"
+      }
     },
     {
       "id": "c19",
@@ -289,7 +463,17 @@
           "type": "contraction",
           "note": "ein 弱化缩略为 ’n，在双唇音 p 前常同化听作轻鼻音 m。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Komm",
+          "her",
+          "zeig",
+          "Fotos"
+        ],
+        "contour": "↘",
+        "note": "动词与名词Fotos重读，小品词mal与缩写冠词轻读降调"
+      }
     },
     {
       "id": "c20",
@@ -297,7 +481,17 @@
       "startTime": 62.24,
       "endTime": 65.08,
       "german": "Ich suche die Fotos von letztem Jahr.",
-      "chinese": "我找找去年拍的照片。"
+      "chinese": "我找找去年拍的照片。",
+      "rhythm": {
+        "stressed": [
+          "suche",
+          "Fotos",
+          "letztem",
+          "Jahr"
+        ],
+        "contour": "↘",
+        "note": "动词、名词与时间定语重读，冠词介词轻读压缩，降调收尾"
+      }
     },
     {
       "id": "c21",
@@ -305,7 +499,14 @@
       "startTime": 65.88,
       "endTime": 66.96,
       "german": "Das war …",
-      "chinese": "那次可真是……"
+      "chinese": "那次可真是……",
+      "rhythm": {
+        "stressed": [
+          "war"
+        ],
+        "contour": "↗",
+        "note": "过去式系词重读引出回忆，语句未完上扬留白"
+      }
     },
     {
       "id": "c22",
@@ -313,7 +514,14 @@
       "startTime": 68.24,
       "endTime": 69.72,
       "german": "verrückt.",
-      "chinese": "太疯狂了。"
+      "chinese": "太疯狂了。",
+      "rhythm": {
+        "stressed": [
+          "verrückt"
+        ],
+        "contour": "↘",
+        "note": "形容词第二音节强重读，感慨收束干脆降调"
+      }
     },
     {
       "id": "c23",
@@ -335,7 +543,17 @@
           "type": "elision",
           "note": "nichts 中的塞音 t 在辅音丛中常脱落，口语顺滑读为 nichs。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Erst",
+          "nichts",
+          "gefangen",
+          "aufgeben"
+        ],
+        "contour": "↗",
+        "note": "否定与动词分句重读，助动词代词轻读；逗号未完上扬"
+      }
     },
     {
       "id": "c24",
@@ -351,7 +569,14 @@
           "type": "elision",
           "note": "und 词尾 -d 与 dann 合并脱落，连读为 un dann。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "dann"
+        ],
+        "contour": "↗",
+        "note": "连词und轻带，副词dann重读铺垫，句末上扬接下文"
+      }
     },
     {
       "id": "c25",
@@ -373,7 +598,17 @@
           "type": "elision",
           "note": "und 词尾 -d 在辅音 h- 前弱读脱落，轻快滑向 heraus。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zieht",
+          "heraus",
+          "riesiger",
+          "Hecht"
+        ],
+        "contour": "↘",
+        "note": "动作动词与形容词、名词Hecht强重读，句末降调收尾"
+      }
     },
     {
       "id": "c26",
@@ -389,7 +624,16 @@
           "type": "assimilation",
           "note": "müssen 词尾 -en 弱化同化为成音节鼻音 -sn̩，省去元音 e。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Irgendwo",
+          "müssen",
+          "Fotos"
+        ],
+        "contour": "↗",
+        "note": "副词Irgendwo与名词Fotos重读，寻找未果句尾略扬"
+      }
     },
     {
       "id": "c27",
@@ -405,7 +649,14 @@
           "type": "linking",
           "note": "das 尾音 -s 与 ist 首元音连读，听感接近 da-sist。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Yara"
+        ],
+        "contour": "↘",
+        "note": "认出人名Yara强重读突出，句首指示词与系词轻读降调"
+      }
     },
     {
       "id": "c28",
@@ -413,7 +664,15 @@
       "startTime": 85.92,
       "endTime": 87.04,
       "german": "– Du kennst Yara?",
-      "chinese": "– 你认识雅拉？"
+      "chinese": "– 你认识雅拉？",
+      "rhythm": {
+        "stressed": [
+          "kennst",
+          "Yara"
+        ],
+        "contour": "↗",
+        "note": "动词kennst与人名重读，代词du轻读，惊讶问句上扬"
+      }
     },
     {
       "id": "c29",
@@ -429,7 +688,14 @@
           "type": "linking",
           "note": "das 词尾 -s 与 ist 首元音连读，弱化喉塞音成 da-sist。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tante"
+        ],
+        "contour": "↘",
+        "note": "句末名词Tante强重读，代词系词与物主代词轻读降调"
+      }
     },
     {
       "id": "c30",
@@ -437,7 +703,15 @@
       "startTime": 89.64,
       "endTime": 91.36,
       "german": "– Yara ist deine Tante?",
-      "chinese": "– 雅拉是你阿姨？"
+      "chinese": "– 雅拉是你阿姨？",
+      "rhythm": {
+        "stressed": [
+          "Yara",
+          "Tante"
+        ],
+        "contour": "↗",
+        "note": "人名与名词Tante重读，系词物主代词轻读，反问上扬"
+      }
     },
     {
       "id": "c31",
@@ -445,7 +719,15 @@
       "startTime": 91.4,
       "endTime": 93.72,
       "german": "– Ja, meine Tante.",
-      "chinese": "– 对，是我阿姨。"
+      "chinese": "– 对，是我阿姨。",
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "Tante"
+        ],
+        "contour": "↘",
+        "note": "肯定词与名词Tante重读，物主代词meine轻读降调"
+      }
     }
   ]
 }

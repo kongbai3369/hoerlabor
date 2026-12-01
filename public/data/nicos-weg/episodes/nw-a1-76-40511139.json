@@ -25,7 +25,15 @@
           "type": "linking",
           "note": "代词 mir 词尾弱化 r 音顺滑过渡到 auch 首元音，末尾连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wünsche",
+          "auch"
+        ],
+        "contour": "↘",
+        "note": "三个代词连读轻化，实义动词与句末递进副词重读并降调。"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +49,16 @@
           "type": "linking",
           "note": "指示代词 Das 词尾 s 与 ist 首元音连读，常整体快读过去。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "Fahrrad",
+          "meins"
+        ],
+        "contour": "↘",
+        "note": "前两问短促，冠词系动词轻读，名词与所有代词焦点重读降调。"
+      }
     },
     {
       "id": "c3",
@@ -62,8 +79,24 @@
           "spoken": "ei-nn̩ ei-gn̩-n̩ [ˈaɪ̯nən ˈaɪ̯ɡənən]",
           "type": "assimilation",
           "note": "连续的 -en 词尾弱化为成音节鼻音 n，与周围元音快速衔接。"
+        },
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "wünsche",
+          "eigenen",
+          "Laden"
+        ],
+        "contour": "↘",
+        "note": "代词与冠词轻读弱化，否定词、动词、形容词与名词重读降调。"
+      }
     },
     {
       "id": "c4",
@@ -84,8 +117,24 @@
           "spoken": "ha-bauch [haːb‿aʊ̯x]",
           "type": "linking",
           "note": "若 habe 省去 -e，词尾辅音与 auch 首元音自然连读。"
+        },
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "immer",
+          "eigenen",
+          "Laden",
+          "geträumt"
+        ],
+        "contour": "↗",
+        "note": "助动词、介词与物主代词轻读，核心修饰语名词分词重读且续接微升。"
+      }
     },
     {
       "id": "c5",
@@ -101,7 +150,15 @@
           "type": "assimilation",
           "note": "多音节词尾非重读元音弱化，连续鼻音 n 合并简化发音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "eigenen",
+          "Restaurant"
+        ],
+        "contour": "↘",
+        "note": "介词与物主代词轻读带过，形容词与补充名词重读后降调收尾。"
+      }
     },
     {
       "id": "c6",
@@ -117,7 +174,16 @@
           "type": "elision",
           "note": "口语中 habe 省略词尾 -e，随后与代词 ich 紧密连读成 ha-bich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "jetzt",
+          "habe",
+          "eins"
+        ],
+        "contour": "↘",
+        "note": "连词与人称代词轻读，时间副词、动词与重点数代词重读降调。"
+      }
     },
     {
       "id": "c7",
@@ -138,8 +204,24 @@
           "spoken": "da-sauch [das‿aʊ̯x]",
           "type": "linking",
           "note": "句末 das 词尾 s 与 auch 首元音连读，保持收尾语流的流畅性。"
+        },
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "fleißig",
+          "hart",
+          "arbeiten",
+          "funktioniert"
+        ],
+        "contour": "↘",
+        "note": "情态词、代词与连词轻读压缩，方式副词与核心动词重读降调。"
+      }
     },
     {
       "id": "c8",
@@ -154,8 +236,23 @@
           "spoken": "is-dein [ɪs‿daɪ̯n]",
           "type": "assimilation",
           "note": "动词 ist 词尾 t 在发音部位相近的 d 前常弱化合并，只爆破一次。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Warum",
+          "Fahrrad",
+          "hier"
+        ],
+        "contour": "↘",
+        "note": "特殊疑问句句末降调，系动词与物主代词轻读，疑问与名词重读。"
+      }
     },
     {
       "id": "c9",
@@ -177,7 +274,16 @@
           "type": "contraction",
           "note": "过去式 wollte 词尾弱读元音与代词 es 融合成轻快的 woll-tes。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kaputt",
+          "Yara",
+          "reparieren"
+        ],
+        "contour": "↘",
+        "note": "人称代词、系动词与情态词轻读，表语、人名与不定式重读降调。"
+      }
     },
     {
       "id": "c10",
@@ -185,7 +291,14 @@
       "startTime": 36.2,
       "endTime": 37.32,
       "german": "– Kaputt?",
-      "chinese": "– 坏了？"
+      "chinese": "– 坏了？",
+      "rhythm": {
+        "stressed": [
+          "Kaputt"
+        ],
+        "contour": "↗",
+        "note": "单形容词惊讶复述疑问，重音在第二音节，末尾语调明显上扬。"
+      }
     },
     {
       "id": "c11",
@@ -201,7 +314,17 @@
           "type": "elision",
           "note": "句末 nicht 在口语中常吞掉词尾 t，听感接近 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bremse",
+          "hinten",
+          "funktioniert",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "定冠词轻读带过，名词、方位词、动词与否定副词依次重读降调。"
+      }
     },
     {
       "id": "c12",
@@ -217,7 +340,16 @@
           "type": "contraction",
           "note": "动词词尾 -st 与倒装主语 du 同化融合，du 常弱读为 te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kennst",
+          "Fahrrädern",
+          "aus"
+        ],
+        "contour": "↗",
+        "note": "一般疑问句末尾上扬，人称代词与介词轻读，名词与前缀重读。"
+      }
     },
     {
       "id": "c13",
@@ -233,7 +365,14 @@
           "type": "assimilation",
           "note": "不定冠词 Einen 在口语中常紧缩为 ’nen，轻快过渡到 Moment。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Moment"
+        ],
+        "contour": "↘",
+        "note": "应答词与不定冠词轻读过渡，核心时间名词尾音节重读后降调。"
+      }
     },
     {
       "id": "c14",
@@ -241,7 +380,15 @@
       "startTime": 57.44,
       "endTime": 59.72,
       "german": "So! Fertig.",
-      "chinese": "好了！搞定。"
+      "chinese": "好了！搞定。",
+      "rhythm": {
+        "stressed": [
+          "So",
+          "Fertig"
+        ],
+        "contour": "↘",
+        "note": "两个短词依次重读，表达干脆利落的完成感，句末降调收尾。"
+      }
     },
     {
       "id": "c15",
@@ -249,7 +396,15 @@
       "startTime": 67.08,
       "endTime": 70.44,
       "german": "– Nico! Krass!",
-      "chinese": "– 尼科！太厉害了！"
+      "chinese": "– 尼科！太厉害了！",
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "Krass"
+        ],
+        "contour": "↘",
+        "note": "呼语人名与感叹词双双强重读，语势饱满，句末有力降调收尾。"
+      }
     },
     {
       "id": "c16",
@@ -265,7 +420,15 @@
           "type": "contraction",
           "note": "动词词尾 -st 与倒装代词 du 融合，情绪激动时常读作 fährs-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wie",
+          "fährst"
+        ],
+        "contour": "↘",
+        "note": "小品词denn与代词轻读弱化，疑问词与实义动词重读后降调。"
+      }
     },
     {
       "id": "c17",
@@ -287,7 +450,17 @@
           "type": "assimilation",
           "note": "高频语气词搭配连读，mal 在非重读位置上元音常略微缩短弱读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hupen",
+          "Lern",
+          "Auto",
+          "fahren"
+        ],
+        "contour": "↘",
+        "note": "小品词doch mal与连词轻读，核心动词与名词重读，句末降调。"
+      }
     },
     {
       "id": "c18",
@@ -295,7 +468,14 @@
       "startTime": 83.32,
       "endTime": 84.16,
       "german": "Nico ...",
-      "chinese": "尼科……"
+      "chinese": "尼科……",
+      "rhythm": {
+        "stressed": [
+          "Nico"
+        ],
+        "contour": "↗",
+        "note": "单独呼唤人名首音节重读，省略号表示意外悬念，语调微扬。"
+      }
     },
     {
       "id": "c19",
@@ -303,7 +483,14 @@
       "startTime": 84.52,
       "endTime": 85.24,
       "german": "– Yara.",
-      "chinese": "– 雅拉。"
+      "chinese": "– 雅拉。",
+      "rhythm": {
+        "stressed": [
+          "Yara"
+        ],
+        "contour": "↘",
+        "note": "认出对方后的平稳呼唤，人名首音节重读，句末自然降调收尾。"
+      }
     },
     {
       "id": "c20",
@@ -318,8 +505,23 @@
           "spoken": "machs-tu / machs-te [ˈmaxstʊ / ˈmaxstə]",
           "type": "contraction",
           "note": "动词词尾 -st 与倒装人称 du 融合弱化，日常问句中极少重读 du。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "machst",
+          "hier"
+        ],
+        "contour": "↘",
+        "note": "特殊疑问句句末降调，人称代词轻读，疑问词、动词与副词重读。"
+      }
     }
   ]
 }

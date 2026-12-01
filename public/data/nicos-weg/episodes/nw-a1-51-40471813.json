@@ -19,7 +19,15 @@
           "type": "assimilation",
           "note": "词尾 -eln 弱化为成音节辅音 l̩n，收尾轻巧干脆。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gerne",
+          "Datteln"
+        ],
+        "contour": "↘",
+        "note": "副词与水果名词重读，代词虚拟式与指示词轻读，陈述降调"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +35,14 @@
       "startTime": 11.76,
       "endTime": 13.12,
       "german": "– Gern!",
-      "chinese": "– 好的！"
+      "chinese": "– 好的！",
+      "rhythm": {
+        "stressed": [
+          "Gern"
+        ],
+        "contour": "↘",
+        "note": "单字热情应答重读，发音饱满干脆，感叹语气降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +58,15 @@
           "type": "elision",
           "note": "sind 词尾 d 在数字前常弱化不爆破，并与 das 连贯读出。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "300",
+          "Gramm"
+        ],
+        "contour": "↘",
+        "note": "数词与重量单位重读，指示代词与系动词轻读，句末降调"
+      }
     },
     {
       "id": "c4",
@@ -65,7 +88,15 @@
           "type": "linking",
           "note": "noch 尾音 ch 与 etwas 词首元音连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sonst",
+          "etwas"
+        ],
+        "contour": "↗",
+        "note": "关键副词与不定代词重读，情态动词与系词轻读，问句上扬"
+      }
     },
     {
       "id": "c5",
@@ -80,8 +111,23 @@
           "spoken": "sin-tim [zɪnt‿ɪm]",
           "type": "linking",
           "note": "sind 尾音清化为 t 并直接与介词 im 连读，听感接近 sin-tim。"
+        },
+        {
+          "phrase": "vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bananen",
+          "vielleicht",
+          "Angebot"
+        ],
+        "contour": "↘",
+        "note": "推荐品名与核心名词重读，代词系动词与介词轻读，降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -89,7 +135,17 @@
       "startTime": 20.28,
       "endTime": 22.68,
       "german": "Ein Kilo Bananen kostet 1,10 Euro.",
-      "chinese": "香蕉一公斤 1.10 欧元。"
+      "chinese": "香蕉一公斤 1.10 欧元。",
+      "rhythm": {
+        "stressed": [
+          "Kilo",
+          "Bananen",
+          "1,10",
+          "Euro"
+        ],
+        "contour": "↘",
+        "note": "计量品名与价格数字重读，冠词与动词轻读连接，报数降调"
+      }
     },
     {
       "id": "c7",
@@ -97,7 +153,17 @@
       "startTime": 22.72,
       "endTime": 25.36,
       "german": "Oder Äpfel? Ein Kilo für 1,75 Euro.",
-      "chinese": "或者买点苹果？一公斤 1.75 欧元。"
+      "chinese": "或者买点苹果？一公斤 1.75 欧元。",
+      "rhythm": {
+        "stressed": [
+          "Äpfel",
+          "Kilo",
+          "1,75",
+          "Euro"
+        ],
+        "contour": "↘",
+        "note": "水果名词与价格重读，前问短促微扬后半报数降调收尾"
+      }
     },
     {
       "id": "c8",
@@ -105,7 +171,15 @@
       "startTime": 25.4,
       "endTime": 26.64,
       "german": "Sehr gut, sehr günstig.",
-      "chinese": "品质很好，价格也很划算。"
+      "chinese": "品质很好，价格也很划算。",
+      "rhythm": {
+        "stressed": [
+          "gut",
+          "günstig"
+        ],
+        "contour": "↘",
+        "note": "并列褒义形容词重读，程度副词轻重相衬，推荐降调收尾"
+      }
     },
     {
       "id": "c9",
@@ -121,7 +195,17 @@
           "type": "linking",
           "note": "副词 gern 尾音 n 与不定冠词 ein 顺滑连读成 ger-nein。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Pfund",
+          "Tomaten",
+          "drei",
+          "Gurken"
+        ],
+        "contour": "↘",
+        "note": "量词数词与蔬菜名词重读，代词助动词与冠词轻读，句末降调"
+      }
     },
     {
       "id": "c10",
@@ -129,7 +213,16 @@
       "startTime": 30.2,
       "endTime": 31.8,
       "german": "Wie viel kosten die Gurken?",
-      "chinese": "黄瓜多少钱？"
+      "chinese": "黄瓜多少钱？",
+      "rhythm": {
+        "stressed": [
+          "viel",
+          "kosten",
+          "Gurken"
+        ],
+        "contour": "↘",
+        "note": "疑问量词动词与名词重读，定冠词轻读弱化，特殊问句降调"
+      }
     },
     {
       "id": "c11",
@@ -137,7 +230,17 @@
       "startTime": 31.84,
       "endTime": 34.16,
       "german": "– Die Gurken kosten heute nur 90 Cent das Stück.",
-      "chinese": "– 今天的黄瓜每根只要 90 欧分。"
+      "chinese": "– 今天的黄瓜每根只要 90 欧分。",
+      "rhythm": {
+        "stressed": [
+          "Gurken",
+          "heute",
+          "90",
+          "Cent"
+        ],
+        "contour": "↘",
+        "note": "品名时间与特价数字重读，冠词与动词轻读压缩，陈述降调"
+      }
     },
     {
       "id": "c12",
@@ -153,7 +256,17 @@
           "type": "assimilation",
           "note": "口语中双唇鼻音 m 后接 -en 常直接同化缩读成延长的 m̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nehmen",
+          "fünf",
+          "4",
+          "Euro"
+        ],
+        "contour": "↘",
+        "note": "动词数词与价格重读，连词代词与介词轻读，促销陈述降调"
+      }
     },
     {
       "id": "c13",
@@ -161,7 +274,16 @@
       "startTime": 36.6,
       "endTime": 37.96,
       "german": "– Ich nehme fünf Gurken!",
-      "chinese": "– 那我要五根黄瓜！"
+      "chinese": "– 那我要五根黄瓜！",
+      "rhythm": {
+        "stressed": [
+          "nehme",
+          "fünf",
+          "Gurken"
+        ],
+        "contour": "↘",
+        "note": "动词与采购数量品名重读，人称代词轻读，决定购买降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -169,7 +291,17 @@
       "startTime": 38.92,
       "endTime": 41.56,
       "german": "– Sehr gute Wahl! Die sind ganz frisch.",
-      "chinese": "– 您真会挑！这些黄瓜特别新鲜。"
+      "chinese": "– 您真会挑！这些黄瓜特别新鲜。",
+      "rhythm": {
+        "stressed": [
+          "gute",
+          "Wahl",
+          "ganz",
+          "frisch"
+        ],
+        "contour": "↘",
+        "note": "修饰形容词与核心名词重读，代词与系动词轻读，赞叹降调"
+      }
     },
     {
       "id": "c15",
@@ -177,7 +309,15 @@
       "startTime": 41.64,
       "endTime": 43.16,
       "german": "– Was kosten die Tomaten?",
-      "chinese": "– 西红柿多少钱？"
+      "chinese": "– 西红柿多少钱？",
+      "rhythm": {
+        "stressed": [
+          "kosten",
+          "Tomaten"
+        ],
+        "contour": "↘",
+        "note": "动词与核心蔬菜名词重读，疑问词与冠词轻读，特殊问句降调"
+      }
     },
     {
       "id": "c16",
@@ -185,7 +325,17 @@
       "startTime": 43.2,
       "endTime": 46.76,
       "german": "– Ein Pfund Tomaten kostet 2 Euro. Oder drei Pfund für 5 Euro.",
-      "chinese": "– 西红柿一磅 2 欧元，或者三磅 5 欧元。"
+      "chinese": "– 西红柿一磅 2 欧元，或者三磅 5 欧元。",
+      "rhythm": {
+        "stressed": [
+          "Tomaten",
+          "2",
+          "drei",
+          "5"
+        ],
+        "contour": "↘",
+        "note": "品名与对比数量价格重读，冠词动词与介词轻读，句末降调"
+      }
     },
     {
       "id": "c17",
@@ -193,7 +343,15 @@
       "startTime": 47.08,
       "endTime": 48.68,
       "german": "– Nein, nein. Ein Pfund!",
-      "chinese": "– 不了不了，只要一磅就行！"
+      "chinese": "– 不了不了，只要一磅就行！",
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "Pfund"
+        ],
+        "contour": "↘",
+        "note": "连声否定与量词重读强调，不定冠词轻读压缩，感叹降调收尾"
+      }
     },
     {
       "id": "c18",
@@ -214,8 +372,23 @@
           "spoken": "ha-bm̩ dann / ham dann [ˈhaːbm̩ dan]",
           "type": "assimilation",
           "note": "haben 词尾 -en 受 b 影响同化为双唇鼻音 bm̩，快速时常缩为 ham。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "glaub",
+          "alles"
+        ],
+        "contour": "↗",
+        "note": "人名动词与不定代词重读，副词人称轻读，句末确认词上扬"
+      }
     },
     {
       "id": "c19",
@@ -223,7 +396,15 @@
       "startTime": 52.76,
       "endTime": 53.88,
       "german": "– Ich muss noch bezahlen!",
-      "chinese": "– 我还得付钱呢！"
+      "chinese": "– 我还得付钱呢！",
+      "rhythm": {
+        "stressed": [
+          "muss",
+          "bezahlen"
+        ],
+        "contour": "↘",
+        "note": "情态动词与核心动作重读，代词与副词轻读，提醒语气降调"
+      }
     },
     {
       "id": "c20",
@@ -231,7 +412,14 @@
       "startTime": 53.92,
       "endTime": 54.16,
       "german": "– Ah.",
-      "chinese": "– 哦。"
+      "chinese": "– 哦。",
+      "rhythm": {
+        "stressed": [
+          "Ah"
+        ],
+        "contour": "↘",
+        "note": "单字恍然大悟感叹，元音短促拉平，句末自然降调收尾"
+      }
     },
     {
       "id": "c21",
@@ -247,7 +435,16 @@
           "type": "assimilation",
           "note": "前词尾音 s 与后词首音 ts 顺滑衔接，zusammen 词尾常同化为 m̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "viel",
+          "kostet",
+          "zusammen"
+        ],
+        "contour": "↘",
+        "note": "量词动词与总计副词重读，疑问词与代词轻读，特殊问句降调"
+      }
     },
     {
       "id": "c22",
@@ -263,7 +460,17 @@
           "type": "linking",
           "note": "und 尾音与 ein 跨词连读成 un-tain，省去词首喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Datteln",
+          "Gurken",
+          "Tomaten",
+          "macht"
+        ],
+        "contour": "↗",
+        "note": "清单核心品名逐一重读，量词冠词轻重搭配，算账停顿微扬"
+      }
     },
     {
       "id": "c23",
@@ -271,7 +478,15 @@
       "startTime": 60.48,
       "endTime": 61.72,
       "german": "12,40 Euro.",
-      "chinese": "12.40 欧元。"
+      "chinese": "12.40 欧元。",
+      "rhythm": {
+        "stressed": [
+          "12,40",
+          "Euro"
+        ],
+        "contour": "↘",
+        "note": "总价数字与货币单位重读，承接前文报出金额，降调收尾"
+      }
     },
     {
       "id": "c24",
@@ -279,7 +494,17 @@
       "startTime": 69.4,
       "endTime": 71.6,
       "german": "20 Euro. Vielen Dank.",
-      "chinese": "收您 20 欧元，谢谢。"
+      "chinese": "收您 20 欧元，谢谢。",
+      "rhythm": {
+        "stressed": [
+          "20",
+          "Euro",
+          "Vielen",
+          "Dank"
+        ],
+        "contour": "↘",
+        "note": "收款金额与致谢短语重读，语气礼貌清晰，句末降调收尾"
+      }
     },
     {
       "id": "c25",
@@ -287,7 +512,16 @@
       "startTime": 74.2,
       "endTime": 75.68,
       "german": "Und 7,60 Euro zurück.",
-      "chinese": "找您 7.60 欧元。"
+      "chinese": "找您 7.60 欧元。",
+      "rhythm": {
+        "stressed": [
+          "7,60",
+          "Euro",
+          "zurück"
+        ],
+        "contour": "↘",
+        "note": "找零数字单位与副词重读，连词轻读弱化，句末降调收尾"
+      }
     },
     {
       "id": "c26",
@@ -295,7 +529,15 @@
       "startTime": 75.72,
       "endTime": 76.88,
       "german": "– Danke schön.",
-      "chinese": "– 非常感谢。"
+      "chinese": "– 非常感谢。",
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "schön"
+        ],
+        "contour": "↘",
+        "note": "道谢词组重读清晰，首音节突出，句末自然降调收尾"
+      }
     },
     {
       "id": "c27",
@@ -311,7 +553,16 @@
           "type": "linking",
           "note": "schenke 尾音 -e 弱化后与 ich、Ihnen 连续跨词连音，一气呵成。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "beiden",
+          "Orangen",
+          "schenke"
+        ],
+        "contour": "↘",
+        "note": "数量名词与核心动词重读，冠词与代词轻读弱化，陈述降调"
+      }
     },
     {
       "id": "c28",
@@ -319,7 +570,14 @@
       "startTime": 79.64,
       "endTime": 80.36,
       "german": "– Danke!",
-      "chinese": "– 谢谢！"
+      "chinese": "– 谢谢！",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "单字惊喜致谢重读，音调饱满明快，感叹句末降调收尾"
+      }
     },
     {
       "id": "c29",
@@ -327,7 +585,15 @@
       "startTime": 80.4,
       "endTime": 81.28,
       "german": "– Danke! – Gern.",
-      "chinese": "– 谢谢！ – 不客气。"
+      "chinese": "– 谢谢！ – 不客气。",
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "Gern"
+        ],
+        "contour": "↘",
+        "note": "致谢与回应单字交替重读，节奏干脆利落，均以降调收尾"
+      }
     },
     {
       "id": "c30",
@@ -335,7 +601,14 @@
       "startTime": 81.32,
       "endTime": 81.88,
       "german": "– Tschüss.",
-      "chinese": "– 再见。"
+      "chinese": "– 再见。",
+      "rhythm": {
+        "stressed": [
+          "Tschüss"
+        ],
+        "contour": "↘",
+        "note": "告别单字干脆重读，收音清晰短促，句末平稳降调收尾"
+      }
     },
     {
       "id": "c31",
@@ -343,7 +616,14 @@
       "startTime": 81.92,
       "endTime": 83.04,
       "german": "– Tschüss.",
-      "chinese": "– 再见。"
+      "chinese": "– 再见。",
+      "rhythm": {
+        "stressed": [
+          "Tschüss"
+        ],
+        "contour": "↘",
+        "note": "道别单字回应重读，语气温和简短，句末直接降调收尾"
+      }
     }
   ]
 }

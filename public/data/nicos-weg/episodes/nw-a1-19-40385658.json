@@ -11,7 +11,14 @@
       "startTime": 7.08,
       "endTime": 8.72,
       "german": "– Tada!",
-      "chinese": "– 锵锵！"
+      "chinese": "– 锵锵！",
+      "rhythm": {
+        "stressed": [
+          "Tada"
+        ],
+        "contour": "↘",
+        "note": "感叹词单核重读，干脆降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +34,15 @@
           "type": "linking",
           "note": "was 尾音 /s/ 直接连读 ist，在 denn 衬托下语速较快。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wow",
+          "was"
+        ],
+        "contour": "↘",
+        "note": "感叹词与疑问词重读，denn轻读降调"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +58,16 @@
           "type": "linking",
           "note": "词尾 -en 弱读为鼻音 /n/ 后直接连读后面的元音 aus。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Spezialitäten",
+          "verschiedenen",
+          "Ländern"
+        ],
+        "contour": "↘",
+        "note": "核心名词与形容词重读，介词aus轻读降调"
+      }
     },
     {
       "id": "c4",
@@ -51,7 +75,16 @@
       "startTime": 12.76,
       "endTime": 14.4,
       "german": "Ihr müsst die Fähnchen zuordnen.",
-      "chinese": "你们得把这些小国旗对应放好。"
+      "chinese": "你们得把这些小国旗对应放好。",
+      "rhythm": {
+        "stressed": [
+          "müsst",
+          "Fähnchen",
+          "zuordnen"
+        ],
+        "contour": "↘",
+        "note": "情态动词、名词与可分动词重读，功能词轻读降调"
+      }
     },
     {
       "id": "c5",
@@ -67,7 +100,14 @@
           "type": "linking",
           "note": "Das 尾音 /s/ 与 ist 连读成“da-sist”，句中 ja 轻读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "einfach"
+        ],
+        "contour": "↘",
+        "note": "表语形容词重读，代词与小品词ja轻读降调"
+      }
     },
     {
       "id": "c6",
@@ -89,7 +129,16 @@
           "type": "linking",
           "note": "man 尾音 /n/ 顺滑连读 in，语流不中断。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Köttbullar",
+          "isst",
+          "Schweden"
+        ],
+        "contour": "↘",
+        "note": "菜名、动词与国名重读，man与介词轻读降调"
+      }
     },
     {
       "id": "c7",
@@ -111,7 +160,15 @@
           "type": "linking",
           "note": "mal 尾音 /l/ 与 in 连读，顺滑过渡不停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Warst",
+          "Schweden"
+        ],
+        "contour": "↗",
+        "note": "句首动词与国名重读，schon mal轻读升调"
+      }
     },
     {
       "id": "c8",
@@ -124,10 +181,26 @@
         {
           "phrase": "ich fahr",
           "spoken": "ich faa [ɪç faːɐ̯]",
-          "type": "elision",
+          "type": "reduction",
           "note": "第一人称动词词尾 -e 在口语中省略，r 音在句中亦元音化。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nee",
+          "nächstes",
+          "Jahr",
+          "Norwegen"
+        ],
+        "contour": "↘",
+        "note": "否定词、时间短语与国名重读，代词介词轻读降调"
+      }
     },
     {
       "id": "c9",
@@ -143,7 +216,15 @@
           "type": "assimilation",
           "note": "Nimmst 尾音 /t/ 与 du 词首 /d/ 同化，口语连读为“nimms-tu”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nimmst",
+          "mit"
+        ],
+        "contour": "↗",
+        "note": "动词与可分前缀重读，代词du mich轻读升调"
+      }
     },
     {
       "id": "c10",
@@ -151,7 +232,14 @@
       "startTime": 25.6,
       "endTime": 26.28,
       "german": "– Klar!",
-      "chinese": "– 当然啦！"
+      "chinese": "– 当然啦！",
+      "rhythm": {
+        "stressed": [
+          "Klar"
+        ],
+        "contour": "↘",
+        "note": "核心副词干脆重读，肯定回答句末降调收尾"
+      }
     },
     {
       "id": "c11",
@@ -159,7 +247,16 @@
       "startTime": 26.32,
       "endTime": 29.08,
       "german": "– Nawin? Du gehst nach Frankreich.",
-      "chinese": "– 纳温？你来选法国吧。"
+      "chinese": "– 纳温？你来选法国吧。",
+      "rhythm": {
+        "stressed": [
+          "Nawin",
+          "gehst",
+          "Frankreich"
+        ],
+        "contour": "↘",
+        "note": "人名呼唤后动词与国名重读，介词轻读降调收尾"
+      }
     },
     {
       "id": "c12",
@@ -175,7 +272,17 @@
           "type": "assimilation",
           "note": "isst 词尾 /t/ 在 man 的鼻音 /m/ 前常被吞音同化，读作“iss-man”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Frankreich",
+          "isst",
+          "gern",
+          "Käse"
+        ],
+        "contour": "↘",
+        "note": "国名、动词、副词与名词重读，介词man轻读降调"
+      }
     },
     {
       "id": "c13",
@@ -188,10 +295,19 @@
         {
           "phrase": "gar nicht",
           "spoken": "gaa nich [ɡaːɐ̯ nɪç]",
-          "type": "elision",
+          "type": "reduction",
           "note": "gar 中 r 音元音化，且 nicht 尾音 /t/ 在口语中常弱读脱落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gar",
+          "nicht",
+          "schlecht"
+        ],
+        "contour": "↘",
+        "note": "否定与形容词重读，ja轻读，感叹句末降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -199,7 +315,14 @@
       "startTime": 36.28,
       "endTime": 37.4,
       "german": "Und du, Sebastian?",
-      "chinese": "你呢，塞巴斯蒂安？"
+      "chinese": "你呢，塞巴斯蒂安？",
+      "rhythm": {
+        "stressed": [
+          "Sebastian"
+        ],
+        "contour": "↗",
+        "note": "连词与代词轻带，呼唤人名重读并呈升调提问"
+      }
     },
     {
       "id": "c15",
@@ -207,7 +330,16 @@
       "startTime": 37.48,
       "endTime": 39.0,
       "german": "– Hier, gib her.",
-      "chinese": "– 来，给我吧。"
+      "chinese": "– 来，给我吧。",
+      "rhythm": {
+        "stressed": [
+          "Hier",
+          "gib",
+          "her"
+        ],
+        "contour": "↘",
+        "note": "地点副词、祈使动词与方向词重读，降调收尾"
+      }
     },
     {
       "id": "c16",
@@ -215,7 +347,14 @@
       "startTime": 40.52,
       "endTime": 41.68,
       "german": "So.",
-      "chinese": "好了。"
+      "chinese": "好了。",
+      "rhythm": {
+        "stressed": [
+          "So"
+        ],
+        "contour": "↘",
+        "note": "话语标记词单核重读，干脆降调收尾表完结"
+      }
     },
     {
       "id": "c17",
@@ -237,7 +376,16 @@
           "type": "linking",
           "note": "man 尾音 /n/ 直接过渡到元音 in，不作喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sushi",
+          "isst",
+          "Japan"
+        ],
+        "contour": "↗",
+        "note": "菜名、动词与国名重读，未完句句末微升衔接"
+      }
     },
     {
       "id": "c18",
@@ -259,7 +407,16 @@
           "type": "linking",
           "note": "Italien 词尾 /n/ 直接连向 isst 的元音，语流不断开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Italien",
+          "isst",
+          "Pizza"
+        ],
+        "contour": "↘",
+        "note": "国名、动词与菜名重读，连词介词轻读降调收尾"
+      }
     },
     {
       "id": "c19",
@@ -267,7 +424,14 @@
       "startTime": 55.92,
       "endTime": 57.4,
       "german": "– Super!",
-      "chinese": "– 太棒了！"
+      "chinese": "– 太棒了！",
+      "rhythm": {
+        "stressed": [
+          "Super"
+        ],
+        "contour": "↘",
+        "note": "赞叹形容词单核重读，干脆降调收尾表肯定"
+      }
     },
     {
       "id": "c20",
@@ -289,7 +453,17 @@
           "type": "linking",
           "note": "man 尾音 /n/ 与 in 连读，轻松滑入下一词。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "was",
+          "isst",
+          "Spanien"
+        ],
+        "contour": "↘",
+        "note": "人名、疑问词与国名重读，man轻读，特殊疑问降调"
+      }
     },
     {
       "id": "c21",
@@ -305,7 +479,16 @@
           "type": "assimilation",
           "note": "isst 尾音 /t/ 在 /m/ 前弱化省去，直接连成“iss-man”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Spanien",
+          "isst",
+          "Gazpacho"
+        ],
+        "contour": "↘",
+        "note": "国名、动词与菜名重读，介词man轻读降调收尾"
+      }
     },
     {
       "id": "c22",
@@ -313,7 +496,14 @@
       "startTime": 69.2,
       "endTime": 70.2,
       "german": "– Perfekt.",
-      "chinese": "– 完美。"
+      "chinese": "– 完美。",
+      "rhythm": {
+        "stressed": [
+          "Perfekt"
+        ],
+        "contour": "↘",
+        "note": "评价形容词单核重读，平稳降调收尾表认可"
+      }
     },
     {
       "id": "c23",
@@ -329,7 +519,15 @@
           "type": "linking",
           "note": "wohnst 尾音 /t/ 与 in 连读成“wohns-tin”，注意尾音群不要丢。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wohnst",
+          "Frankreich"
+        ],
+        "contour": "↗",
+        "note": "动词与国名重读，连词代词介词轻读，确认升调"
+      }
     },
     {
       "id": "c24",
@@ -345,7 +543,16 @@
           "type": "assimilation",
           "note": "快语速下 einen 常缩合弱读成“ein”或鼻音“ei-nn̩”，一带而过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bald",
+          "habe",
+          "Job"
+        ],
+        "contour": "↘",
+        "note": "时间副词与动词名词重读，ja与冠词轻读降调"
+      }
     },
     {
       "id": "c25",
@@ -353,7 +560,14 @@
       "startTime": 79.8,
       "endTime": 81.12,
       "german": "– Cool …",
-      "chinese": "– 真酷……"
+      "chinese": "– 真酷……",
+      "rhythm": {
+        "stressed": [
+          "Cool"
+        ],
+        "contour": "↗",
+        "note": "赞叹词拖长微扬，带出意犹未尽的悬念感"
+      }
     },
     {
       "id": "c26",
@@ -361,7 +575,14 @@
       "startTime": 81.96,
       "endTime": 83.52,
       "german": "– Na ja.",
-      "chinese": "– 怎么说呢。"
+      "chinese": "– 怎么说呢。",
+      "rhythm": {
+        "stressed": [
+          "Na ja"
+        ],
+        "contour": "↘",
+        "note": "感叹短语轻重相间，句末略降表勉强认同"
+      }
     },
     {
       "id": "c27",
@@ -369,7 +590,15 @@
       "startTime": 84.44,
       "endTime": 87.12,
       "german": "Ich mag Deutschland.",
-      "chinese": "我喜欢德国。"
+      "chinese": "我喜欢德国。",
+      "rhythm": {
+        "stressed": [
+          "mag",
+          "Deutschland"
+        ],
+        "contour": "↘",
+        "note": "动词与国名重读，主语代词ich轻读降调收尾"
+      }
     },
     {
       "id": "c28",
@@ -377,7 +606,14 @@
       "startTime": 90.0,
       "endTime": 91.56,
       "german": "– Ich auch.",
-      "chinese": "– 我也是。"
+      "chinese": "– 我也是。",
+      "rhythm": {
+        "stressed": [
+          "auch"
+        ],
+        "contour": "↘",
+        "note": "核心副词auch重读，主语ich轻带降调收尾"
+      }
     }
   ]
 }

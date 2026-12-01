@@ -11,7 +11,15 @@
       "startTime": 13.08,
       "endTime": 15.36,
       "german": "– Ich heiße Nico.",
-      "chinese": "– 我叫尼科。"
+      "chinese": "– 我叫尼科。",
+      "rhythm": {
+        "stressed": [
+          "heiße",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "动词与人名核心重读，人称代词轻读带过，句末降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 16.08,
       "endTime": 17.6,
       "german": "– Hallo, Nico.",
-      "chinese": "– 你好，尼科。"
+      "chinese": "– 你好，尼科。",
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "招呼语与人名重读，音节起伏清晰，句末自然降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +51,15 @@
           "type": "contraction",
           "note": "词尾 t 与 du 连读融合，常弱化读作 heiß-tu 或 heiß-te，切勿生硬停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "heißt"
+        ],
+        "contour": "↘",
+        "note": "招呼词与动词重读，连接词与疑问代词轻读，句末降调"
+      }
     },
     {
       "id": "c4",
@@ -57,7 +81,16 @@
           "type": "contraction",
           "note": "词尾 t 与 du 融合成一音节，常读作 heiß-tu 或轻读为 heiß-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "heiße",
+          "Nico",
+          "heißt"
+        ],
+        "contour": "↘",
+        "note": "动词与人名重读，人称代词及连词轻读压缩，句末降调"
+      }
     },
     {
       "id": "c5",
@@ -65,7 +98,15 @@
       "startTime": 28.76,
       "endTime": 31.0,
       "german": "– Ich heiße Lisa.",
-      "chinese": "– 我叫丽莎。"
+      "chinese": "– 我叫丽莎。",
+      "rhythm": {
+        "stressed": [
+          "heiße",
+          "Lisa"
+        ],
+        "contour": "↘",
+        "note": "动词与人名重读，人称代词轻读弱化，句末降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -73,7 +114,16 @@
       "startTime": 31.28,
       "endTime": 33.0,
       "german": "– Nein, du heißt Nico.",
-      "chinese": "– 不，你叫尼科。"
+      "chinese": "– 不，你叫尼科。",
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "heißt",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "否定词、动词与人名重读纠正，代词轻读，句末降调"
+      }
     },
     {
       "id": "c7",
@@ -95,7 +145,16 @@
           "type": "elision",
           "note": "日常口语中非重读第一音节的 e 常脱落，整词常快速缩读成两音节 gra-de。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Emma",
+          "spinnt",
+          "gerade"
+        ],
+        "contour": "↘",
+        "note": "人名、动词与副词重读突出，指示代词与系词轻读降调"
+      }
     },
     {
       "id": "c8",
@@ -103,7 +162,14 @@
       "startTime": 38.0,
       "endTime": 40.24,
       "german": "– Ich … heiße …",
-      "chinese": "– 我……叫……"
+      "chinese": "– 我……叫……",
+      "rhythm": {
+        "stressed": [
+          "heiße"
+        ],
+        "contour": "↗",
+        "note": "代词轻读停顿，动词重读后未完悬留，句末微微上扬"
+      }
     },
     {
       "id": "c9",
@@ -111,7 +177,14 @@
       "startTime": 42.32,
       "endTime": 43.32,
       "german": "Ey!",
-      "chinese": "喂！"
+      "chinese": "喂！",
+      "rhythm": {
+        "stressed": [
+          "Ey"
+        ],
+        "contour": "↘",
+        "note": "单音节惊呼感叹重读干脆，情绪突显，句末降调收尾"
+      }
     },
     {
       "id": "c10",
@@ -119,7 +192,14 @@
       "startTime": 43.36,
       "endTime": 44.4,
       "german": "– Emma!",
-      "chinese": "– 艾玛！"
+      "chinese": "– 艾玛！",
+      "rhythm": {
+        "stressed": [
+          "Emma"
+        ],
+        "contour": "↘",
+        "note": "人名首音节重读提醒，语气略急，整体呈降调收尾"
+      }
     },
     {
       "id": "c11",
@@ -135,7 +215,16 @@
           "type": "linking",
           "note": "jetzt 词尾 t 在快语速中常脱落，直接以 s 音与后面的 ist 连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "jetzt",
+          "weg",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "时间副词、状态词与人名重读，连词系词冠词轻读降调"
+      }
     },
     {
       "id": "c12",
@@ -143,7 +232,14 @@
       "startTime": 48.72,
       "endTime": 49.72,
       "german": "– Ich?",
-      "chinese": "– 我？"
+      "chinese": "– 我？",
+      "rhythm": {
+        "stressed": [
+          "Ich"
+        ],
+        "contour": "↗",
+        "note": "单字反问代词对比重读，表达惊讶确认，句末升调上扬"
+      }
     },
     {
       "id": "c13",
@@ -165,7 +261,16 @@
           "type": "assimilation",
           "note": "词尾 -en 在 k 后同化为软腭成音节鼻音，元音 e 完全弱化不发。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Moment",
+          "kurz",
+          "tanken"
+        ],
+        "contour": "↘",
+        "note": "名词、副词与实义动词重读，情态动词与代词轻读降调"
+      }
     },
     {
       "id": "c14",
@@ -173,7 +278,15 @@
       "startTime": 64.4,
       "endTime": 67.52,
       "german": "– Taxi! Stopp!",
-      "chinese": "– 出租车！停下！"
+      "chinese": "– 出租车！停下！",
+      "rhythm": {
+        "stressed": [
+          "Taxi",
+          "Stopp"
+        ],
+        "contour": "↘",
+        "note": "名词与祈使动词并列重读急促呼喊，句末降调收尾"
+      }
     }
   ]
 }

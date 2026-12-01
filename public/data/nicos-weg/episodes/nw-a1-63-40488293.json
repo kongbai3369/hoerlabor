@@ -19,7 +19,17 @@
           "type": "assimilation",
           "note": "ein 尾音 -n 受双唇音 p 逆向同化，口语常带出 m 音滑向 paar。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nur",
+          "gesagt",
+          "Tage",
+          "weg"
+        ],
+        "contour": "↗",
+        "note": "限定词、分词与Tage、weg重读，助动词冠词轻读；未完微扬"
+      }
     },
     {
       "id": "c2",
@@ -34,8 +44,22 @@
           "spoken": "sol-lən-ih-re [ˈzɔlən‿ˈiːʁə]",
           "type": "linking",
           "note": "sollen 尾鼻音 -n 与 ihre 首元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Blumen",
+          "gießen"
+        ],
+        "contour": "↘",
+        "note": "宾语Blumen与句末动词gießen重读，连词代词轻读；降调"
+      }
     },
     {
       "id": "c3",
@@ -51,7 +75,15 @@
           "type": "contraction",
           "note": "war es 口语缩略为 war’s，作为固定短语整体一口气读出。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "dann",
+          "war’s"
+        ],
+        "contour": "↗",
+        "note": "时间词dann与句末缩略词war’s重读，连词轻读；追问升调"
+      }
     },
     {
       "id": "c4",
@@ -67,7 +99,15 @@
           "type": "linking",
           "note": "代词 sie 尾元音与 aufgelegt 之间弱化喉塞音，连贯过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Dann",
+          "aufgelegt"
+        ],
+        "contour": "↘",
+        "note": "句首时间词与句末可分动词重读，助动词与代词轻读；降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -80,10 +120,20 @@
         {
           "phrase": "wir auch",
           "spoken": "wie-rauch [viːɐ̯‿aʊ̯x]",
-          "type": "linking",
+          "type": "reduction",
           "note": "wir 词尾央化元音 [ɐ] 与 auch 首元音顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gesagt",
+          "mehr",
+          "wissen",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "插入语与mehr、nicht重读，代词与auch轻读；陈述降调"
+      }
     },
     {
       "id": "c6",
@@ -91,7 +141,14 @@
       "startTime": 30.2,
       "endTime": 31.56,
       "german": "– Sarah!",
-      "chinese": "– 莎拉！"
+      "chinese": "– 莎拉！",
+      "rhythm": {
+        "stressed": [
+          "Sarah"
+        ],
+        "contour": "↘",
+        "note": "呼唤人名重读首音节，短促有力；感叹句句末略微降调收尾"
+      }
     },
     {
       "id": "c7",
@@ -99,7 +156,16 @@
       "startTime": 32.92,
       "endTime": 36.36,
       "german": "Oh nein … Ich komme sofort!",
-      "chinese": "哦不……我马上就过去！"
+      "chinese": "哦不……我马上就过去！",
+      "rhythm": {
+        "stressed": [
+          "nein",
+          "komme",
+          "sofort"
+        ],
+        "contour": "↘",
+        "note": "感叹后稍顿，动词与时间副词sofort重读突出；坚定降调收尾"
+      }
     },
     {
       "id": "c8",
@@ -115,7 +181,15 @@
           "type": "contraction",
           "note": "bist 与 du 在快语速中融合弱读，听感接近 biste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wo",
+          "bist"
+        ],
+        "contour": "↘",
+        "note": "疑问词Wo重读突出，系词bist与代词du轻读；特殊疑问降调"
+      }
     },
     {
       "id": "c9",
@@ -131,7 +205,14 @@
           "type": "linking",
           "note": "deinen 尾鼻音 -n 与 Eltern 首元音连读，取消词间顿挫。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Eltern"
+        ],
+        "contour": "↗",
+        "note": "核心名词Eltern重读，介词与物主代词轻读；确认问句句末升调"
+      }
     },
     {
       "id": "c10",
@@ -153,7 +234,16 @@
           "type": "linking",
           "note": "neue 词尾轻元音与 Adresse 首元音顺滑衔接，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hab",
+          "neue",
+          "Adresse"
+        ],
+        "contour": "↘",
+        "note": "口语缩略动词、形容词与名词重读，代词轻读；陈述降调收尾"
+      }
     },
     {
       "id": "c11",
@@ -161,7 +251,16 @@
       "startTime": 46.52,
       "endTime": 49.2,
       "german": "Aber deine Eltern, wo leben deine Eltern?",
-      "chinese": "可是你父母呢，你父母住在哪里？"
+      "chinese": "可是你父母呢，你父母住在哪里？",
+      "rhythm": {
+        "stressed": [
+          "Eltern",
+          "wo",
+          "leben"
+        ],
+        "contour": "↘",
+        "note": "前置主题与疑问词、动词重读，连词与物主词轻读；特殊疑问降调"
+      }
     },
     {
       "id": "c12",
@@ -177,7 +276,15 @@
           "type": "elision",
           "note": "ist 在辅音 d 前常省去尾音 -t，轻读为 is。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wo",
+          "Bruder"
+        ],
+        "contour": "↘",
+        "note": "疑问词Wo与名词Bruder重读，系词与物主词轻读；句末降调"
+      }
     },
     {
       "id": "c13",
@@ -193,7 +300,16 @@
           "type": "contraction",
           "note": "einen 缩略为 ’n，并紧附前词 hat 形成鼻音成音节收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Paris",
+          "neuen",
+          "Job"
+        ],
+        "contour": "↘",
+        "note": "地名、形容词与名词Job重读，介词与缩略冠词’n轻读压缩"
+      }
     },
     {
       "id": "c14",
@@ -209,7 +325,16 @@
           "type": "elision",
           "note": "nicht 在辅音 k 前常吞掉尾音 -t，快读为 nich kommen。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kann",
+          "nicht",
+          "kommen"
+        ],
+        "contour": "↘",
+        "note": "省略主语，情态词、否定词与动词依次重读；干脆降调收尾"
+      }
     },
     {
       "id": "c15",
@@ -217,7 +342,14 @@
       "startTime": 63.68,
       "endTime": 65.12,
       "german": "Okay.",
-      "chinese": "好吧。"
+      "chinese": "好吧。",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↘",
+        "note": "第二音节重读，语气平静确认；单字应答平稳降调收尾"
+      }
     },
     {
       "id": "c16",
@@ -239,7 +371,17 @@
           "type": "elision",
           "note": "und 在辅音 k 前常省去尾音 -d，弱读为 un。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "buche",
+          "Flug",
+          "heute",
+          "Zürich"
+        ],
+        "contour": "↘",
+        "note": "动词、名词与时间地名重读，代词冠词介词noch轻读；降调"
+      }
     },
     {
       "id": "c17",
@@ -261,7 +403,16 @@
           "type": "linking",
           "note": "bin 尾鼻音 -n 与 ich 首元音连读，常合并读作 bi-nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Glück",
+          "heute",
+          "da"
+        ],
+        "contour": "↘",
+        "note": "名词Glück、heute与da重读，介词系词代词轻读压缩；降调"
+      }
     },
     {
       "id": "c18",
@@ -280,10 +431,19 @@
         {
           "phrase": "wieder an",
           "spoken": "wie-de-ran [ˈviːdɐ‿an]",
-          "type": "linking",
+          "type": "reduction",
           "note": "wieder 词尾央化音 [ɐ] 顺滑连读可分前缀 an。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "ruf",
+          "wieder",
+          "an"
+        ],
+        "contour": "↘",
+        "note": "动词词干、副词与句末可分前缀an重读，代词轻读；降调收尾"
+      }
     }
   ]
 }

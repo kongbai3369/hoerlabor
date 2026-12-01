@@ -25,7 +25,17 @@
           "type": "elision",
           "note": "ist 词尾 -t 在同部位擦音 s 前常脱落，连读作 is-so。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schuhe",
+          "ausziehen",
+          "rein",
+          "kalt"
+        ],
+        "contour": "↘",
+        "note": "名词、动词与kalt重读，代词冠词轻读；句末降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -33,7 +43,14 @@
       "startTime": 14.44,
       "endTime": 15.44,
       "german": "– Danke.",
-      "chinese": "– 谢谢。"
+      "chinese": "– 谢谢。",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "首音节Dan重读饱满，词尾轻收；短句干脆降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -49,7 +66,15 @@
           "type": "linking",
           "note": "kann 尾鼻音 -n 与 ich 首元音直接连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "tun"
+        ],
+        "contour": "↘",
+        "note": "疑问词与句末动词tun重读，情态词与介词代词连读轻化"
+      }
     },
     {
       "id": "c4",
@@ -57,7 +82,15 @@
       "startTime": 16.88,
       "endTime": 18.12,
       "german": "– Ist Nico da?",
-      "chinese": "– 尼科在吗？"
+      "chinese": "– 尼科在吗？",
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "da"
+        ],
+        "contour": "↗",
+        "note": "核心信息Nico与da重读，系词Ist轻读；一般疑问升调"
+      }
     },
     {
       "id": "c5",
@@ -65,7 +98,15 @@
       "startTime": 18.16,
       "endTime": 19.96,
       "german": "– Ja, sicher. Nico?",
-      "chinese": "– 在，当然在。尼科？"
+      "chinese": "– 在，当然在。尼科？",
+      "rhythm": {
+        "stressed": [
+          "sicher",
+          "Nico"
+        ],
+        "contour": "↗",
+        "note": "sicher降调肯定，随后呼唤Nico句末语调明显上扬"
+      }
     },
     {
       "id": "c6",
@@ -73,7 +114,16 @@
       "startTime": 22.08,
       "endTime": 23.64,
       "german": "Er wird sicher gleich kommen.",
-      "chinese": "他应该马上就过来了。"
+      "chinese": "他应该马上就过来了。",
+      "rhythm": {
+        "stressed": [
+          "sicher",
+          "gleich",
+          "kommen"
+        ],
+        "contour": "↘",
+        "note": "副词与句末实义动词重读，代词Er与助动词wird轻读"
+      }
     },
     {
       "id": "c7",
@@ -92,10 +142,19 @@
         {
           "phrase": "aber ich",
           "spoken": "a-be-rich [ˈaːbɐ‿ɪç]",
-          "type": "linking",
+          "type": "reduction",
           "note": "aber 词尾 -er 央化为 [ɐ]，随后直接滑向 ich 首元音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Dank",
+          "suche",
+          "Portemonnaie"
+        ],
+        "contour": "↘",
+        "note": "Dank、动词与末尾名词重读，连词代词物主词轻读过渡"
+      }
     },
     {
       "id": "c8",
@@ -117,7 +176,17 @@
           "type": "linking",
           "note": "代词 es 尾音 -s 与介词 in 首元音顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "schwarze",
+          "Tasche",
+          "gesteckt"
+        ],
+        "contour": "↘",
+        "note": "主语、定语名词及句末分词重读，助动词与介冠词紧凑轻读"
+      }
     },
     {
       "id": "c9",
@@ -133,7 +202,15 @@
           "type": "linking",
           "note": "werden 弱读成鼻音 n̩ 收尾后，直接与代词 es 连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sicher",
+          "finden"
+        ],
+        "contour": "↘",
+        "note": "副词sicher与不定式finden重读，代词助动词轻读"
+      }
     },
     {
       "id": "c10",
@@ -155,7 +232,16 @@
           "type": "contraction",
           "note": "倒装中 kommst 与 du 常紧密融合，口语轻读作 kommste/komms-tu。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "erzähl",
+          "Woher",
+          "kommst"
+        ],
+        "contour": "↘",
+        "note": "动词与疑问词重读，小品词mal与代词轻读弱化；特殊疑问降调"
+      }
     },
     {
       "id": "c11",
@@ -170,8 +256,23 @@
           "spoken": "nich-taus [nɪçt‿aʊ̯s]",
           "type": "linking",
           "note": "nicht 尾音 -t 与 aus 首元音连读，注意不要在 aus 前顿挫。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kommst",
+          "nicht",
+          "Deutschland"
+        ],
+        "contour": "↗",
+        "note": "否定词与国名重读突出，介词aus轻读；句末oder反问上扬"
+      }
     },
     {
       "id": "c12",
@@ -196,10 +297,20 @@
         {
           "phrase": "Jahr in",
           "spoken": "Jah-rin [jaːɐ̯‿ɪn]",
-          "type": "linking",
+          "type": "reduction",
           "note": "Jahr 词尾央化元音 [ɐ] 顺滑过渡到介词 in 首元音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Syrien",
+          "lebe",
+          "Jahr",
+          "Deutschland"
+        ],
+        "contour": "↘",
+        "note": "国名、动词与时间名词重读，介词冠词连读轻化；陈述降调"
+      }
     },
     {
       "id": "c13",
@@ -221,7 +332,15 @@
           "type": "linking",
           "note": "alleine 词尾轻元音 -e 与介词 in 连续过渡，不加喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "alleine",
+          "Deutschland"
+        ],
+        "contour": "↗",
+        "note": "焦点词alleine与国名重读，系词代词介词轻读；一般疑问升调"
+      }
     },
     {
       "id": "c14",
@@ -236,8 +355,23 @@
           "spoken": "mei-nən-El-tern [ˈmaɪ̯nən‿ˈɛltɐn]",
           "type": "linking",
           "note": "meinen 尾鼻音 -n 与 Eltern 首元音连读，节奏更连贯。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "Eltern",
+          "hier"
+        ],
+        "contour": "↘",
+        "note": "Nein与Eltern、hier重读，介词与物主代词轻读连带"
+      }
     },
     {
       "id": "c15",
@@ -253,7 +387,15 @@
           "type": "contraction",
           "note": "hast 与 du 在口语中高频融合缩略，常弱读为 haste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hast",
+          "Geschwister"
+        ],
+        "contour": "↗",
+        "note": "实义动词与核心名词重读，连词代词轻读弱化；句末升调询问"
+      }
     },
     {
       "id": "c16",
@@ -269,7 +411,17 @@
           "type": "linking",
           "note": "leben 尾音节同化为双唇鼻音 m̩ 后，顺滑连读介词 in。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zwei",
+          "ältere",
+          "Brüder",
+          "Hamburg"
+        ],
+        "contour": "↘",
+        "note": "数词定语、核心名词与地名重读，代词介词轻读；陈述降调收尾"
+      }
     },
     {
       "id": "c17",
@@ -277,7 +429,14 @@
       "startTime": 47.08,
       "endTime": 48.64,
       "german": "– Und deine Großeltern?",
-      "chinese": "– 那你的祖父母呢？"
+      "chinese": "– 那你的祖父母呢？",
+      "rhythm": {
+        "stressed": [
+          "Großeltern"
+        ],
+        "contour": "↗",
+        "note": "核心名词重读，连词与物主词轻读；省略问句句末升调"
+      }
     },
     {
       "id": "c18",
@@ -293,7 +452,16 @@
           "type": "linking",
           "note": "noch 词尾擦音 [x] 直接滑向介词 in 首元音，不额外停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Großeltern",
+          "leben",
+          "Syrien"
+        ],
+        "contour": "↘",
+        "note": "主语、动词与国名重读，物主代词与介词noch轻读压缩"
+      }
     },
     {
       "id": "c19",
@@ -301,7 +469,30 @@
       "startTime": 52.48,
       "endTime": 54.64,
       "german": "– Das braune Portemonnaie gehört dir, oder?",
-      "chinese": "– 这个棕色钱包是你的，对吧？"
+      "chinese": "– 这个棕色钱包是你的，对吧？",
+      "liaisons": [
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "braune",
+          "Portemonnaie",
+          "gehört"
+        ],
+        "contour": "↗",
+        "note": "形容词、名词与动词重读，冠词与dir轻读；句末oder升调"
+      }
     },
     {
       "id": "c20",
@@ -309,7 +500,14 @@
       "startTime": 56.36,
       "endTime": 58.8,
       "german": "– Ja. Danke!",
-      "chinese": "– 对，谢谢！"
+      "chinese": "– 对，谢谢！",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "回应词轻快过渡，Danke首音节重读突出；降调礼貌收尾"
+      }
     }
   ]
 }

@@ -19,7 +19,16 @@
           "type": "contraction",
           "note": "`geht es` 缩略为 `geht’s`，读作单音节的 `[ɡeːt͡s]`，是德语日常打招呼最常见的融合形式。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Max",
+          "Tarek",
+          "geht’s"
+        ],
+        "contour": "↘",
+        "note": "称呼人名与动词geht’s重读，疑问词Wie轻带；降调"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +44,17 @@
           "type": "linking",
           "note": "`geht es` 缩略为 `geht’s` 后，词尾 `s` 直接与 `euch` 的双元音连读，听感像 `geht-seuch`。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Yanis",
+          "gut",
+          "geht’s"
+        ],
+        "contour": "↘",
+        "note": "问候、人名与gut重读，回问euch对比强调；降调"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +62,16 @@
       "startTime": 13.6,
       "endTime": 14.56,
       "german": "– Sehr gut, danke.",
-      "chinese": "– 很好，谢谢。"
+      "chinese": "– 很好，谢谢。",
+      "rhythm": {
+        "stressed": [
+          "Sehr",
+          "gut",
+          "danke"
+        ],
+        "contour": "↘",
+        "note": "程度词、形容词与谢词依次重读，节奏明快；降调"
+      }
     },
     {
       "id": "c4",
@@ -51,7 +79,17 @@
       "startTime": 14.6,
       "endTime": 17.72,
       "german": "Wir hätten gern zweimal das Mittagsmenü mit Fisch.",
-      "chinese": "我们要两份鱼肉午市套餐。"
+      "chinese": "我们要两份鱼肉午市套餐。",
+      "rhythm": {
+        "stressed": [
+          "gern",
+          "zweimal",
+          "Mittagsmenü",
+          "Fisch"
+        ],
+        "contour": "↘",
+        "note": "数量词、菜名与搭配名词重读，代词冠词轻读；降调"
+      }
     },
     {
       "id": "c5",
@@ -67,7 +105,15 @@
           "type": "linking",
           "note": "`setzt` 词尾 `t` 与 `euch` 首元音连读，弱化喉塞音，快语速下听起来像 `setz-teuch`。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gerne",
+          "Setzt"
+        ],
+        "contour": "↘",
+        "note": "副词gerne与祈使动词Setzt重读，代词轻读；降调"
+      }
     },
     {
       "id": "c6",
@@ -75,7 +121,23 @@
       "startTime": 19.28,
       "endTime": 20.28,
       "german": "– Getränke wie immer?",
-      "chinese": "– 饮料还是老样子吗？"
+      "chinese": "– 饮料还是老样子吗？",
+      "liaisons": [
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Getränke",
+          "immer"
+        ],
+        "contour": "↗",
+        "note": "名词Getränke与副词immer重读，wie轻读；问句上扬"
+      }
     },
     {
       "id": "c7",
@@ -83,7 +145,23 @@
       "startTime": 20.32,
       "endTime": 22.4,
       "german": "– Wie immer, Tarek!",
-      "chinese": "– 老样子，塔雷克！"
+      "chinese": "– 老样子，塔雷克！",
+      "liaisons": [
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "immer",
+          "Tarek"
+        ],
+        "contour": "↘",
+        "note": "副词immer与人名Tarek重读，wie轻带过；句末降调"
+      }
     },
     {
       "id": "c8",
@@ -99,7 +177,15 @@
           "type": "assimilation",
           "note": "`sind` 词尾 `d` 与 `das` 词首 `d` 相遇时发生同化合并，只需发一次 `d` 音，读作 `sin-das`。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sind",
+          "Freunde"
+        ],
+        "contour": "↗",
+        "note": "名词Freunde主重读，系动词略重、代词轻读；问句上扬"
+      }
     },
     {
       "id": "c9",
@@ -107,7 +193,25 @@
       "startTime": 24.68,
       "endTime": 28.4,
       "german": "– Ja, wir spielen oft zusammen Fußball.",
-      "chinese": "– 是的，我们经常一起踢足球。"
+      "chinese": "– 是的，我们经常一起踢足球。",
+      "liaisons": [
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "spielen",
+          "oft",
+          "zusammen",
+          "Fußball"
+        ],
+        "contour": "↘",
+        "note": "动词、频度副词与运动名词重读，Ja与wir轻读；降调"
+      }
     },
     {
       "id": "c10",
@@ -122,8 +226,24 @@
           "spoken": "spie-ln̩ wir / spie-lm wa",
           "type": "assimilation",
           "note": "`spielen` 词尾 `-en` 常同化为成音节鼻音 `n̩`，并与轻读的 `wir` 顺滑连读。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "spielen",
+          "zusammen",
+          "Fußball",
+          "Woche"
+        ],
+        "contour": "↗",
+        "note": "动词、名词与时间词重读，小品词mal轻读；末句上扬"
+      }
     },
     {
       "id": "c11",
@@ -145,7 +265,17 @@
           "type": "contraction",
           "note": "`geht es` 缩略为 `geht’s`，合并成一个音节读出，语调自然收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "nächste",
+          "Woche",
+          "geht’s"
+        ],
+        "contour": "↘",
+        "note": "否定词与对比时间词、动词重读，功能词轻读；降调"
+      }
     },
     {
       "id": "c12",
@@ -153,7 +283,23 @@
       "startTime": 37.56,
       "endTime": 38.92,
       "german": "Am Freitag oder Samstag?",
-      "chinese": "周五还是周六？"
+      "chinese": "周五还是周六？",
+      "liaisons": [
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Freitag",
+          "Samstag"
+        ],
+        "contour": "↘",
+        "note": "两个星期名词对比重读，前项微升、后项降调收尾"
+      }
     },
     {
       "id": "c13",
@@ -169,7 +315,15 @@
           "type": "linking",
           "note": "`kann` 尾音 `n` 与 `ich` 连音成 `kan-nich`，句末 `nicht` 常轻读为 `nich`。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Samstag",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "时间名词Samstag与否定词nicht重读，功能词轻读；降调"
+      }
     },
     {
       "id": "c14",
@@ -185,7 +339,17 @@
           "type": "linking",
           "note": "口语中 `treffe` 词尾 `-e` 常脱落，使 `treff` 与 `ich` 连读成紧凑的 `tref-fich`。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "treffe",
+          "Anna",
+          "nachmittags",
+          "Schwimmbad"
+        ],
+        "contour": "↘",
+        "note": "动词、人名、时段词与地点重读，介词代词轻读；降调"
+      }
     },
     {
       "id": "c15",
@@ -200,8 +364,23 @@
           "spoken": "un-sam [ʊns‿am]",
           "type": "linking",
           "note": "`uns` 词尾 `s` 与介词 `am` 首元音连读，弱化喉塞音，听起来像 `un-sam`。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "treffen",
+          "Freitag",
+          "Geht"
+        ],
+        "contour": "↗",
+        "note": "动词与星期重读，末句Geht确认重读；疑问句末上扬"
+      }
     },
     {
       "id": "c16",
@@ -217,7 +396,16 @@
           "type": "assimilation",
           "note": "两个齿龈塞音 `t` 与 `d` 相邻时发生阻塞合并，前一个 `t` 不爆破，连成 `geh-doch`。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "geht",
+          "Moment",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "动词、Moment与否定词nicht重读，doch轻读；降调"
+      }
     },
     {
       "id": "c17",
@@ -233,7 +421,16 @@
           "type": "linking",
           "note": "`kann` 尾音 `n` 与介词 `am` 连读成 `kan-nam`，介词短语重音落在 `Freitag` 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Robert",
+          "Freitag",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "人名、星期与否定词nicht重读，情态词介词轻读；降调"
+      }
     },
     {
       "id": "c18",
@@ -241,7 +438,14 @@
       "startTime": 48.08,
       "endTime": 48.6,
       "german": "– Ah!",
-      "chinese": "– 哎呀！"
+      "chinese": "– 哎呀！",
+      "rhythm": {
+        "stressed": [
+          "Ah"
+        ],
+        "contour": "↘",
+        "note": "单音节感叹词短暂重读，表恍然明白；句末降调收尾"
+      }
     },
     {
       "id": "c19",
@@ -256,8 +460,30 @@
           "spoken": "un-tich / un-dich [ʊnt‿ɪç]",
           "type": "linking",
           "note": "`und` 尾音过渡后直接与 `ich` 连读，快语速下几乎无停顿，听感像 `un-tich`。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nur",
+          "sieben",
+          "Max",
+          "Lasse"
+        ],
+        "contour": "↘",
+        "note": "数词与列举人名重读，连词und与代词轻读；末项降调"
+      }
     },
     {
       "id": "c20",
@@ -273,7 +499,16 @@
           "type": "assimilation",
           "note": "`brauchen` 词尾 `-en` 弱化同化为成音节 `chn̩`，随后与 `eine` 顺滑衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "brauchen",
+          "achte",
+          "Person"
+        ],
+        "contour": "↘",
+        "note": "动词、序数词achte与名词重读，代词冠词轻读；降调"
+      }
     },
     {
       "id": "c21",
@@ -301,7 +536,17 @@
           "type": "contraction",
           "note": "高频口语搭配 `hast du` 中 `t` 常弱化脱落，快读时像 `has-du` 或 `has-te`。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Spielst",
+          "Fußball",
+          "Hast",
+          "Lust"
+        ],
+        "contour": "↗",
+        "note": "动词与名词Fußball、Lust重读，代词轻读；问句上扬"
+      }
     },
     {
       "id": "c22",
@@ -309,7 +554,15 @@
       "startTime": 66.4,
       "endTime": 68.76,
       "german": "– Fußball? Ja, wann?",
-      "chinese": "– 踢足球？好啊，什么时候？"
+      "chinese": "– 踢足球？好啊，什么时候？",
+      "rhythm": {
+        "stressed": [
+          "Fußball",
+          "wann"
+        ],
+        "contour": "↘",
+        "note": "名词重读微升，疑问词wann重读确认；特殊问句降调"
+      }
     },
     {
       "id": "c23",
@@ -325,7 +578,17 @@
           "type": "linking",
           "note": "介词 `um` 尾音 `m` 与 `eins` 首元音连读，减少喉塞停顿，听起来像 `u-meins`。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "treffen",
+          "Freitag",
+          "Uhr",
+          "eins"
+        ],
+        "contour": "↗",
+        "note": "动词、星期与时刻词重读，功能词轻读；末尾问句上扬"
+      }
     },
     {
       "id": "c24",
@@ -341,7 +604,16 @@
           "type": "linking",
           "note": "`das` 尾音 `s` 与 `ist` 连读成 `da-sist`，且 `ist` 尾音 `t` 在快读时常轻读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "früh",
+          "erst",
+          "zwei"
+        ],
+        "contour": "↘",
+        "note": "形容词früh与副词erst、数词zwei对比重读；句末降调"
+      }
     },
     {
       "id": "c25",
@@ -349,7 +621,17 @@
       "startTime": 74.44,
       "endTime": 77.52,
       "german": "– Also nächste Woche Freitag um zwei Uhr!",
-      "chinese": "– 那就定在下周五两点吧！"
+      "chinese": "– 那就定在下周五两点吧！",
+      "rhythm": {
+        "stressed": [
+          "nächste",
+          "Woche",
+          "Freitag",
+          "zwei"
+        ],
+        "contour": "↘",
+        "note": "时间限定词、星期与整点数词重读，虚词轻读；降调"
+      }
     },
     {
       "id": "c26",
@@ -357,7 +639,14 @@
       "startTime": 77.56,
       "endTime": 78.64,
       "german": "– Und wo?",
-      "chinese": "– 在哪儿集合？"
+      "chinese": "– 在哪儿集合？",
+      "rhythm": {
+        "stressed": [
+          "wo"
+        ],
+        "contour": "↘",
+        "note": "疑问词wo核心重读，连词Und轻带过；特殊疑问降调"
+      }
     },
     {
       "id": "c27",
@@ -365,7 +654,24 @@
       "startTime": 78.68,
       "endTime": 81.08,
       "german": "– Wir treffen uns hier im Restaurant.",
-      "chinese": "– 我们就在餐厅这儿碰头。"
+      "chinese": "– 我们就在餐厅这儿碰头。",
+      "liaisons": [
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "treffen",
+          "hier",
+          "Restaurant"
+        ],
+        "contour": "↘",
+        "note": "动词、地点副词与名词重读，代词介词轻读；句末降调"
+      }
     },
     {
       "id": "c28",
@@ -373,7 +679,17 @@
       "startTime": 81.24,
       "endTime": 84.6,
       "german": "– Okay! Ich spiele gerne Fußball!",
-      "chinese": "– 太好了！我很喜欢踢足球！"
+      "chinese": "– 太好了！我很喜欢踢足球！",
+      "rhythm": {
+        "stressed": [
+          "Okay",
+          "spiele",
+          "gerne",
+          "Fußball"
+        ],
+        "contour": "↘",
+        "note": "应答词、动词、副词与名词重读，主语ich轻读；降调"
+      }
     },
     {
       "id": "c29",
@@ -381,7 +697,14 @@
       "startTime": 84.64,
       "endTime": 85.32,
       "german": "– Super!",
-      "chinese": "– 太棒了！"
+      "chinese": "– 太棒了！",
+      "rhythm": {
+        "stressed": [
+          "Super"
+        ],
+        "contour": "↘",
+        "note": "赞叹词重读首音节，语气爽朗肯定；句末干脆降调"
+      }
     },
     {
       "id": "c30",
@@ -389,7 +712,17 @@
       "startTime": 85.56,
       "endTime": 88.36,
       "german": "– Oh, Nico! Entschuldigung, ich bin viel zu spät!",
-      "chinese": "– 哎呀，尼科！真抱歉，我迟到太久了！"
+      "chinese": "– 哎呀，尼科！真抱歉，我迟到太久了！",
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "Entschuldigung",
+          "viel",
+          "spät"
+        ],
+        "contour": "↘",
+        "note": "人名、致歉词与程度形容词重读，主系词轻读；降调"
+      }
     }
   ]
 }

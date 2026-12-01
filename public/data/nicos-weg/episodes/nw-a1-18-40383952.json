@@ -19,7 +19,17 @@
           "type": "elision",
           "note": "und 在辅音前尾音 /d/ 常弱读脱落，只留鼻音“un”顺滑接 spiel。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "Komm",
+          "spiel",
+          "mit"
+        ],
+        "contour": "↘",
+        "note": "人名、祈使动词与可分前缀重读，连词轻读，感叹降调"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +37,14 @@
       "startTime": 12.04,
       "endTime": 13.56,
       "german": "– So.",
-      "chinese": "– 好了。"
+      "chinese": "– 好了。",
+      "rhythm": {
+        "stressed": [
+          "So"
+        ],
+        "contour": "↘",
+        "note": "单音节过渡词重读起头，准备说明规则，降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +60,16 @@
           "type": "elision",
           "note": "口语快读时 gibt 尾音 /t/ 常弱化或略去，仅保留轻微闭塞感。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gibt",
+          "vier",
+          "Teams"
+        ],
+        "contour": "↗",
+        "note": "动词、数词与复数名词重读，虚词轻读；句末微扬待续"
+      }
     },
     {
       "id": "c4",
@@ -59,7 +85,17 @@
           "type": "elision",
           "note": "und 在 Team 的 /t/ 前失去爆破，尾音 /d/ 弱读脱落成“un”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Osten",
+          "Süden",
+          "Westen",
+          "Norden"
+        ],
+        "contour": "↗",
+        "note": "四个方位名词依次重读区分队名，末尾确认问词上扬"
+      }
     },
     {
       "id": "c5",
@@ -67,7 +103,15 @@
       "startTime": 21.56,
       "endTime": 23.2,
       "german": "– Team Süden!",
-      "chinese": "– 南队！"
+      "chinese": "– 南队！",
+      "rhythm": {
+        "stressed": [
+          "Team",
+          "Süden"
+        ],
+        "contour": "↘",
+        "note": "组名双词均重读表明选择，节奏清晰，句末降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -75,7 +119,14 @@
       "startTime": 24.56,
       "endTime": 25.44,
       "german": "– Süden?",
-      "chinese": "– 南方？"
+      "chinese": "– 南方？",
+      "rhythm": {
+        "stressed": [
+          "Süden"
+        ],
+        "contour": "↗",
+        "note": "方位名词首音节重读表疑惑确认，句末语调明显上扬"
+      }
     },
     {
       "id": "c7",
@@ -91,7 +142,17 @@
           "type": "linking",
           "note": "Das 尾音 /s/ 直接与 ist 连读，词尾 /t/ 在快速列举中也常弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Süden",
+          "Norden",
+          "Osten",
+          "Westen"
+        ],
+        "contour": "↘",
+        "note": "四个方位名词逐一对比重读，指示代词与系词轻读，末降"
+      }
     },
     {
       "id": "c8",
@@ -99,7 +160,15 @@
       "startTime": 37.96,
       "endTime": 39.92,
       "german": "– Hi, ich bin Nico.",
-      "chinese": "– 嗨，我是尼科。"
+      "chinese": "– 嗨，我是尼科。",
+      "rhythm": {
+        "stressed": [
+          "Hi",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "问候语与人名重读，主语代词与系词轻读，降调收尾"
+      }
     },
     {
       "id": "c9",
@@ -115,7 +184,16 @@
           "type": "elision",
           "note": "komme 词尾 -e 在口语中极易脱落，辅音 /m/ 直接与 aus 连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "komme",
+          "Spanien",
+          "Sevilla"
+        ],
+        "contour": "↘",
+        "note": "动词、国名与城市名重读，代词与介词轻读，降调收尾"
+      }
     },
     {
       "id": "c10",
@@ -130,8 +208,23 @@
           "spoken": "is-tim [ɪst‿ɪm]",
           "type": "linking",
           "note": "ist 尾音 /t/ 与元音词 im 连读，带出清晰的“is-tim”听感。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Spanien",
+          "Süden",
+          "oder"
+        ],
+        "contour": "↗",
+        "note": "国名、方位与反问词重读，介词系词轻读；句末上扬"
+      }
     },
     {
       "id": "c11",
@@ -139,7 +232,15 @@
       "startTime": 44.44,
       "endTime": 45.76,
       "german": "Im Süden von Europa.",
-      "chinese": "在欧洲南部。"
+      "chinese": "在欧洲南部。",
+      "rhythm": {
+        "stressed": [
+          "Süden",
+          "Europa"
+        ],
+        "contour": "↘",
+        "note": "方位名词与大洲专名重读，缩合介词轻读压缩，末降"
+      }
     },
     {
       "id": "c12",
@@ -155,7 +256,16 @@
           "type": "linking",
           "note": "ist 尾音 /t/ 与 im 连读，句中虚词弱读快带而过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sevilla",
+          "Süden",
+          "Spanien"
+        ],
+        "contour": "↘",
+        "note": "城市、方位与国名三处重读，连词介词轻读，降调收尾"
+      }
     },
     {
       "id": "c13",
@@ -163,7 +273,14 @@
       "startTime": 49.32,
       "endTime": 50.24,
       "german": "Und du?",
-      "chinese": "你呢？"
+      "chinese": "你呢？",
+      "rhythm": {
+        "stressed": [
+          "du"
+        ],
+        "contour": "↗",
+        "note": "对比焦点代词重读反问对方，连词轻读，句末上扬"
+      }
     },
     {
       "id": "c14",
@@ -179,7 +296,16 @@
           "type": "elision",
           "note": "komme 词尾 -e 脱落，/m/ 与后面的 aus 连成“kom-maus”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Selma",
+          "Syrien",
+          "Damaskus"
+        ],
+        "contour": "↘",
+        "note": "人名、国名与城市名重读，代词、系词及介词轻读，末降"
+      }
     },
     {
       "id": "c15",
@@ -187,7 +313,14 @@
       "startTime": 53.56,
       "endTime": 55.08,
       "german": "– Damaskus, das ist …",
-      "chinese": "– 大马士革，那是在……"
+      "chinese": "– 大马士革，那是在……",
+      "rhythm": {
+        "stressed": [
+          "Damaskus"
+        ],
+        "contour": "↗",
+        "note": "城市名重读随后思考停顿，句意未完，语调微扬收尾"
+      }
     },
     {
       "id": "c16",
@@ -203,7 +336,16 @@
           "type": "linking",
           "note": "ist 尾音 /t/ 与 auch 首元音连读成“is-tauch”，不作停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Damaskus",
+          "Süden",
+          "Syrien"
+        ],
+        "contour": "↘",
+        "note": "城市、方位与国名重读，系词介词与连词轻读，降调收尾"
+      }
     },
     {
       "id": "c17",
@@ -219,7 +361,16 @@
           "type": "elision",
           "note": "口语中 jetzt 词尾的 /t/ 常被吞掉，只发到 /ts/ 为止。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Komm",
+          "jetzt",
+          "gewinnen"
+        ],
+        "contour": "↘",
+        "note": "祈使动词、时间副词与核心动词重读，代词轻读，末降"
+      }
     },
     {
       "id": "c18",
@@ -227,7 +378,14 @@
       "startTime": 61.2,
       "endTime": 62.32,
       "german": "– Gewinnen?",
-      "chinese": "– 赢？"
+      "chinese": "– 赢？",
+      "rhythm": {
+        "stressed": [
+          "Gewinnen"
+        ],
+        "contour": "↗",
+        "note": "动词重读次音节表不解复述，句末疑问语调明显上扬"
+      }
     },
     {
       "id": "c19",
@@ -243,7 +401,17 @@
           "type": "elision",
           "note": "nicht 尾音 /t/ 在高频口语中经常脱落，直接弱读成“nich”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "spricht",
+          "nicht",
+          "Deutsch"
+        ],
+        "contour": "↘",
+        "note": "人名、动词、否定词与语言名重读，副词轻读，降调"
+      }
     },
     {
       "id": "c20",
@@ -251,7 +419,14 @@
       "startTime": 64.4,
       "endTime": 66.64,
       "german": "– Wir gewinnen!",
-      "chinese": "– 我们会赢的！"
+      "chinese": "– 我们会赢的！",
+      "rhythm": {
+        "stressed": [
+          "gewinnen"
+        ],
+        "contour": "↘",
+        "note": "核心动词重读鼓舞士气，主语人称代词轻读，感叹降调"
+      }
     },
     {
       "id": "c21",
@@ -259,7 +434,14 @@
       "startTime": 67.08,
       "endTime": 67.72,
       "german": "– Gewinnen.",
-      "chinese": "– 赢。"
+      "chinese": "– 赢。",
+      "rhythm": {
+        "stressed": [
+          "Gewinnen"
+        ],
+        "contour": "↘",
+        "note": "单动词跟读模仿，重音落于词干第二音节，降调收尾"
+      }
     },
     {
       "id": "c22",
@@ -267,7 +449,15 @@
       "startTime": 67.76,
       "endTime": 70.44,
       "german": "Okay, alle: Gewinnen!",
-      "chinese": "好，大家一起：赢！"
+      "chinese": "好，大家一起：赢！",
+      "rhythm": {
+        "stressed": [
+          "Okay",
+          "Gewinnen"
+        ],
+        "contour": "↘",
+        "note": "口号动词与过渡词重读，语气昂扬有力，句末降调收尾"
+      }
     },
     {
       "id": "c23",
@@ -283,7 +473,16 @@
           "type": "linking",
           "note": "fangt 词尾 /t/ 直接与 ihr 连读，听起来像“fang-tihr”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gut",
+          "fangt",
+          "an"
+        ],
+        "contour": "↘",
+        "note": "评价词、动词与可分前缀重读，过渡副词代词轻读，末降"
+      }
     },
     {
       "id": "c24",
@@ -291,7 +490,14 @@
       "startTime": 93.68,
       "endTime": 94.68,
       "german": "– Wir waren gut!",
-      "chinese": "– 我们表现真不错！"
+      "chinese": "– 我们表现真不错！",
+      "rhythm": {
+        "stressed": [
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "核心表语形容词重读欢呼，人称代词与系词轻读，末降"
+      }
     },
     {
       "id": "c25",
@@ -307,7 +513,16 @@
           "type": "assimilation",
           "note": "口语中 gehen 常缩为单音节“gehn”，wir 弱读，连读接近“gehn-wa”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kommt",
+          "gehen",
+          "tanzen"
+        ],
+        "contour": "↘",
+        "note": "三个动作核心词依次重读，主语代词轻读，感叹降调"
+      }
     },
     {
       "id": "c26",
@@ -315,7 +530,14 @@
       "startTime": 104.2,
       "endTime": 105.68,
       "german": "– Mama?",
-      "chinese": "– 妈妈？"
+      "chinese": "– 妈妈？",
+      "rhythm": {
+        "stressed": [
+          "Mama"
+        ],
+        "contour": "↗",
+        "note": "呼唤亲属称谓首音节重读确认来意，句末语调上扬"
+      }
     },
     {
       "id": "c27",
@@ -323,7 +545,14 @@
       "startTime": 107.12,
       "endTime": 108.8,
       "german": "Ja, ich komme.",
-      "chinese": "好，我这就来。"
+      "chinese": "好，我这就来。",
+      "rhythm": {
+        "stressed": [
+          "komme"
+        ],
+        "contour": "↘",
+        "note": "核心动词重读回应呼唤，应答词与代词轻读，降调收尾"
+      }
     },
     {
       "id": "c28",
@@ -331,7 +560,14 @@
       "startTime": 108.88,
       "endTime": 110.28,
       "german": "Entschuldigung.",
-      "chinese": "不好意思，我失陪一下。"
+      "chinese": "不好意思，我失陪一下。",
+      "rhythm": {
+        "stressed": [
+          "Entschuldigung"
+        ],
+        "contour": "↘",
+        "note": "礼貌致歉长词重音在第二音节，尾音节轻化降调收尾"
+      }
     }
   ]
 }

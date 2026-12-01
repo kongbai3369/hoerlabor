@@ -11,7 +11,14 @@
       "startTime": 7.28,
       "endTime": 8.36,
       "german": "– Yara.",
-      "chinese": "– 雅拉。"
+      "chinese": "– 雅拉。",
+      "rhythm": {
+        "stressed": [
+          "Yara"
+        ],
+        "contour": "↘",
+        "note": "人名首音节重读清晰，第二音节轻落，句末降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +34,15 @@
           "type": "linking",
           "note": "Wer 尾音 r 弱化为央元音，在口语中顺势与 ist 连读，减弱停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wer",
+          "Yara"
+        ],
+        "contour": "↘",
+        "note": "疑问词与人名重读突出，系词轻读带过，句末降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +50,14 @@
       "startTime": 11.6,
       "endTime": 15.16,
       "german": "– Meine ... aunt?",
-      "chinese": "– 我的……姨妈？"
+      "chinese": "– 我的……姨妈？",
+      "rhythm": {
+        "stressed": [
+          "aunt"
+        ],
+        "contour": "↗",
+        "note": "物主代词轻读并伴停顿，核心词重读且句末升调探询"
+      }
     },
     {
       "id": "c4",
@@ -43,7 +65,14 @@
       "startTime": 15.4,
       "endTime": 16.6,
       "german": "– Deine Tante?",
-      "chinese": "– 你的姨妈？"
+      "chinese": "– 你的姨妈？",
+      "rhythm": {
+        "stressed": [
+          "Tante"
+        ],
+        "contour": "↗",
+        "note": "物主代词轻读带过，名词重读确认，句末升调上扬"
+      }
     },
     {
       "id": "c5",
@@ -59,7 +88,17 @@
           "type": "elision",
           "note": "nicht 在辅音前极易弱读脱落尾音 t，只发 nich，再顺滑接入 schlecht。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nicht",
+          "schlecht",
+          "Tante",
+          "Yara"
+        ],
+        "contour": "↗",
+        "note": "感叹短语重读后降，后两处确认问句重读名词且句末升调"
+      }
     },
     {
       "id": "c6",
@@ -81,7 +120,17 @@
           "type": "linking",
           "note": "定冠词 die 的长元音直接滑向 Adresse 首音节，减弱词间喉塞感。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hast",
+          "Adresse",
+          "Straße",
+          "Hausnummer"
+        ],
+        "contour": "↗",
+        "note": "动词与三组核心名词重读，代词冠词轻读，问句句末升调"
+      }
     },
     {
       "id": "c7",
@@ -89,7 +138,14 @@
       "startTime": 26.04,
       "endTime": 30.56,
       "german": "– Andel … Adelschiffstraße?",
-      "chinese": "– 安德尔……阿德尔希夫大街？"
+      "chinese": "– 安德尔……阿德尔希夫大街？",
+      "rhythm": {
+        "stressed": [
+          "Adelschiffstraße"
+        ],
+        "contour": "↗",
+        "note": "试探拼读复合路名并重读主干，不确定语气使句末升调"
+      }
     },
     {
       "id": "c8",
@@ -111,7 +167,15 @@
           "type": "elision",
           "note": "nicht 在句尾常弱读脱落尾音 t，仅发成 nich，语气更显随口自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kenn",
+          "nicht"
+        ],
+        "contour": "↗",
+        "note": "动词与否定词重读，代词轻读压缩，尾音略微悬留未尽"
+      }
     },
     {
       "id": "c9",
@@ -126,8 +190,22 @@
           "spoken": "hel-fn̩ dir [ˈhɛlfn̩ diːɐ̯]",
           "type": "assimilation",
           "note": "helfen 词尾 -en 弱化为成音节鼻音 n̩，紧凑衔接后面的 dir。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Komm",
+          "helfen"
+        ],
+        "contour": "↘",
+        "note": "祈使词与实义动词重读，人称代词轻读弱化，句末降调"
+      }
     },
     {
       "id": "c10",
@@ -135,7 +213,14 @@
       "startTime": 40.24,
       "endTime": 41.32,
       "german": "– Yippie!",
-      "chinese": "– 太棒了！"
+      "chinese": "– 太棒了！",
+      "rhythm": {
+        "stressed": [
+          "Yippie"
+        ],
+        "contour": "↘",
+        "note": "欢呼感叹词重读饱满，情绪明快，短促降调干脆收尾"
+      }
     },
     {
       "id": "c11",
@@ -143,7 +228,14 @@
       "startTime": 52.76,
       "endTime": 53.76,
       "german": "– Emma!",
-      "chinese": "– 艾玛！"
+      "chinese": "– 艾玛！",
+      "rhythm": {
+        "stressed": [
+          "Emma"
+        ],
+        "contour": "↘",
+        "note": "人名首音节重读喊出，尾音轻落，整体呈降调收尾"
+      }
     },
     {
       "id": "c12",
@@ -159,7 +251,15 @@
           "type": "linking",
           "note": "ist 词尾 t 跨越词界与 Emma 首元音 e 连读，弱化喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Name",
+          "Emma"
+        ],
+        "contour": "↘",
+        "note": "名词与人名重读，物主代词与系词轻读，句末降调收尾"
+      }
     },
     {
       "id": "c13",
@@ -175,7 +275,14 @@
           "type": "linking",
           "note": "das 的尾音 s 与 ist 顺滑连读为 da-sist，常见于日常自我介绍。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tante"
+        ],
+        "contour": "↘",
+        "note": "连词系词及代词均轻读压缩，末尾名词重读且降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -183,7 +290,14 @@
       "startTime": 57.56,
       "endTime": 58.76,
       "german": "– Deine Mama?",
-      "chinese": "– 你妈妈？"
+      "chinese": "– 你妈妈？",
+      "rhythm": {
+        "stressed": [
+          "Mama"
+        ],
+        "contour": "↗",
+        "note": "物主代词轻带过，名词重读确认，句末升调上扬"
+      }
     },
     {
       "id": "c15",
@@ -205,7 +319,17 @@
           "type": "linking",
           "note": "长元音 sie 与 ist 之间减弱喉塞音，口语中轻快带过成连音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "nicht",
+          "Mama",
+          "Tante"
+        ],
+        "contour": "↘",
+        "note": "否定与对比名词重读突出，系词与代词轻读，句末降调"
+      }
     },
     {
       "id": "c16",
@@ -213,7 +337,14 @@
       "startTime": 62.52,
       "endTime": 63.64,
       "german": "Meine Mama ...",
-      "chinese": "我妈妈……"
+      "chinese": "我妈妈……",
+      "rhythm": {
+        "stressed": [
+          "Mama"
+        ],
+        "contour": "↗",
+        "note": "物主代词轻读，核心名词重读后停顿未完，语调微微上扬"
+      }
     },
     {
       "id": "c17",
@@ -229,7 +360,17 @@
           "type": "linking",
           "note": "介词 nach 尾音直接滑入 Amerika 首音节 a，缩短词间停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "fliegt",
+          "Amerika",
+          "arbeitet",
+          "da"
+        ],
+        "contour": "↘",
+        "note": "动词、地名与方位副词重读，介词与代词轻读降调"
+      }
     },
     {
       "id": "c18",
@@ -237,7 +378,14 @@
       "startTime": 69.48,
       "endTime": 70.56,
       "german": "Bitte!",
-      "chinese": "给你！"
+      "chinese": "给你！",
+      "rhythm": {
+        "stressed": [
+          "Bitte"
+        ],
+        "contour": "↘",
+        "note": "礼貌用语首音节重读，尾音轻柔下落，句末降调收尾"
+      }
     },
     {
       "id": "c19",
@@ -245,7 +393,14 @@
       "startTime": 71.6,
       "endTime": 72.84,
       "german": "– Danke.",
-      "chinese": "– 谢谢。"
+      "chinese": "– 谢谢。",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "感谢词首音节重读，第二音节弱化，句末自然降调收尾"
+      }
     },
     {
       "id": "c20",
@@ -253,7 +408,14 @@
       "startTime": 79.24,
       "endTime": 80.4,
       "german": "– Nico.",
-      "chinese": "– 尼科。"
+      "chinese": "– 尼科。",
+      "rhythm": {
+        "stressed": [
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "人名首音节重读清晰，尾音轻落，整体呈降调收尾"
+      }
     },
     {
       "id": "c21",
@@ -269,7 +431,15 @@
           "type": "elision",
           "note": "ist 在鼻音 n 前常脱落尾音 t，读作 is，顺势接入人名 Nico。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Name",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "名词与人名核心重读，物主代词与系词轻读，句末降调"
+      }
     },
     {
       "id": "c22",
@@ -277,7 +447,15 @@
       "startTime": 83.16,
       "endTime": 84.28,
       "german": "– Hallo, Nico.",
-      "chinese": "– 你好，尼科。"
+      "chinese": "– 你好，尼科。",
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "招呼语与人名并列重读，节奏自然平稳，句末降调收尾"
+      }
     },
     {
       "id": "c23",
@@ -285,7 +463,15 @@
       "startTime": 84.56,
       "endTime": 85.96,
       "german": "– Hallo, Emma.",
-      "chinese": "– 你好，艾玛。"
+      "chinese": "– 你好，艾玛。",
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Emma"
+        ],
+        "contour": "↘",
+        "note": "招呼语与人名并列重读，语气友好温和，句末降调收尾"
+      }
     }
   ]
 }

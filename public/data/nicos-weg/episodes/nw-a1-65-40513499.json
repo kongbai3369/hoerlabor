@@ -11,7 +11,24 @@
       "startTime": 7.24,
       "endTime": 9.16,
       "german": "– Was brauchen wir noch?",
-      "chinese": "– 我们还需要带什么？"
+      "chinese": "– 我们还需要带什么？",
+      "liaisons": [
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "brauchen",
+          "noch"
+        ],
+        "contour": "↘",
+        "note": "疑问词、动词与noch重读，代词wir轻读夹心；特殊疑问降调"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +44,15 @@
           "type": "assimilation",
           "note": "词尾 -en 在鼻音 m 后发生同化弱读，m 后直接带出成音节鼻音，跟读时尾音收干脆。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ballpumpe",
+          "mitnehmen"
+        ],
+        "contour": "↘",
+        "note": "复合名词与句末可分动词重读，代词冠词小词noch轻读；降调"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +68,15 @@
           "type": "linking",
           "note": "habe 弱读省去词尾 -e 后，尾音 b 直接与 ich 连读，听起来像一个双音节词。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hab",
+          "schon"
+        ],
+        "contour": "↘",
+        "note": "动词与副词schon重读，夹在中间的代词ich弱化连读；降调"
+      }
     },
     {
       "id": "c4",
@@ -59,7 +92,14 @@
           "type": "assimilation",
           "note": "und 词尾清化音 t 在同部位辅音 d 前脱落同化，连读成 un-die，只发一次 d 音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fußbälle"
+        ],
+        "contour": "↘",
+        "note": "复合名词重音落在Fuß，连词Und与定冠词die轻读；降调"
+      }
     },
     {
       "id": "c5",
@@ -74,8 +114,21 @@
           "spoken": "lie-gŋ̍ [ˈliːɡŋ̍]",
           "type": "assimilation",
           "note": "词尾 -en 在软腭音 g 后同化为成音节鼻音 [ŋ̍]，省去中间元音，气流从鼻腔自然送出。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "liegen"
+        ],
+        "contour": "↘",
+        "note": "动词liegen重读，代词Sie与介词短语连读压缩；句末降调"
+      }
     },
     {
       "id": "c6",
@@ -83,7 +136,14 @@
       "startTime": 16.6,
       "endTime": 17.56,
       "german": "– Oh!",
-      "chinese": "– 哦！"
+      "chinese": "– 哦！",
+      "rhythm": {
+        "stressed": [
+          "Oh"
+        ],
+        "contour": "↘",
+        "note": "单字感叹词重读拉长，元音饱满表达惊讶；语调自然下沉收尾"
+      }
     },
     {
       "id": "c7",
@@ -105,7 +165,17 @@
           "type": "contraction",
           "note": "介词 zu 与定冠词 dem 缩略融合为 zum，读作短促轻读的 [t͡sʊm]，重心在后面的名词上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zwei",
+          "gekauft",
+          "Würste",
+          "Grillen"
+        ],
+        "contour": "↗",
+        "note": "数词、分词与名词Würste、Grillen重读，未完列举微扬"
+      }
     },
     {
       "id": "c8",
@@ -121,7 +191,16 @@
           "type": "contraction",
           "note": "zu 与 dem 缩略为 zum，弱读轻带过，将重音放到后面的动词名词化成分 Trainieren 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Getränke",
+          "Hütchen",
+          "Trainieren"
+        ],
+        "contour": "↘",
+        "note": "并列名词与动名词重读，连词und与缩略介词zum轻读；降调"
+      }
     },
     {
       "id": "c9",
@@ -129,7 +208,16 @@
       "startTime": 25.32,
       "endTime": 27.56,
       "german": "– Toll! Waren die Fußbälle teuer?",
-      "chinese": "– 太棒了！这些足球贵吗？"
+      "chinese": "– 太棒了！这些足球贵吗？",
+      "rhythm": {
+        "stressed": [
+          "Toll",
+          "Fußbälle",
+          "teuer"
+        ],
+        "contour": "↗",
+        "note": "感叹后稍停，名词与表语形容词重读，系词冠词轻读；问句升调"
+      }
     },
     {
       "id": "c10",
@@ -145,7 +233,15 @@
           "type": "elision",
           "note": "词尾 -en 中的非重读元音 e 常弱化脱落，r 与 n 紧连带过，口语中常接近单音节。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "superbillig"
+        ],
+        "contour": "↘",
+        "note": "Nein与复合形容词superbillig重读，代词系词轻读"
+      }
     },
     {
       "id": "c11",
@@ -161,7 +257,17 @@
           "type": "linking",
           "note": "weniger 词尾 -er 弱化为央元音 [ɐ] 后直接滑向 als 词首元音，减少喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ball",
+          "Euro",
+          "gekostet",
+          "Getränke"
+        ],
+        "contour": "↘",
+        "note": "名词、货币单位、分词与比较名词重读，冠词助动词轻读；降调"
+      }
     },
     {
       "id": "c12",
@@ -177,7 +283,16 @@
           "type": "linking",
           "note": "ist 词尾 t 常弱读或轻擦化，与后面 immer 的词首元音连读，听感接近 is-immer。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Verpflegung",
+          "immer",
+          "teuersten"
+        ],
+        "contour": "↘",
+        "note": "主语、副词immer与最高级重读，语气词与系词介词轻读；降调"
+      }
     },
     {
       "id": "c13",
@@ -185,7 +300,15 @@
       "startTime": 36.2,
       "endTime": 37.04,
       "german": "Hey, Nico.",
-      "chinese": "嗨，尼科。"
+      "chinese": "嗨，尼科。",
+      "rhythm": {
+        "stressed": [
+          "Hey",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "招呼词与人名首音节依次重读，语气亲切自然；平缓降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -193,7 +316,14 @@
       "startTime": 37.08,
       "endTime": 37.68,
       "german": "– Hey.",
-      "chinese": "– 嗨。"
+      "chinese": "– 嗨。",
+      "rhythm": {
+        "stressed": [
+          "Hey"
+        ],
+        "contour": "↘",
+        "note": "单音节招呼词简短重读，语气轻松随意；句末干脆降调收尾"
+      }
     },
     {
       "id": "c15",
@@ -209,7 +339,14 @@
           "type": "contraction",
           "note": "bist 与 du 在快语速中常发生音节缩合，t 与 d 合并，常弱读成 biste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bereit"
+        ],
+        "contour": "↗",
+        "note": "形容词bereit重读，句首系词与代词轻读；一般疑问升调"
+      }
     },
     {
       "id": "c16",
@@ -231,7 +368,17 @@
           "type": "linking",
           "note": "aber 词尾 -er 读作央元音 [ɐ]，直接与 es 连读过渡，中间不刻意断开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "keine",
+          "Fußballschuhe",
+          "mit",
+          "geht"
+        ],
+        "contour": "↘",
+        "note": "否定词、复合名词与geht重读，小品词schon与代词轻读"
+      }
     },
     {
       "id": "c17",
@@ -247,7 +394,15 @@
           "type": "contraction",
           "note": "hast 与 du 连读并缩合，t 与 d 同化只发一次 t 音，du 常弱化为 te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Welche",
+          "Schuhgröße"
+        ],
+        "contour": "↘",
+        "note": "疑问词与复合名词重读突出，动词hast与代词轻读；降调"
+      }
     },
     {
       "id": "c18",
@@ -255,7 +410,14 @@
       "startTime": 43.84,
       "endTime": 45.8,
       "german": "– Warte! Warte!",
-      "chinese": "– 等等！等一下！"
+      "chinese": "– 等等！等一下！",
+      "rhythm": {
+        "stressed": [
+          "Warte"
+        ],
+        "contour": "↘",
+        "note": "祈使动词首音节连呼两次重读，节奏急促；祈使句句末降调收尾"
+      }
     },
     {
       "id": "c19",
@@ -263,7 +425,14 @@
       "startTime": 47.04,
       "endTime": 47.8,
       "german": "– Hepp!",
-      "chinese": "– 嘿！"
+      "chinese": "– 嘿！",
+      "rhythm": {
+        "stressed": [
+          "Hepp"
+        ],
+        "contour": "↘",
+        "note": "短促发力拟声词单字重读，节奏干脆利落；句末降调收尾"
+      }
     },
     {
       "id": "c20",
@@ -285,7 +454,17 @@
           "type": "linking",
           "note": "介词 für 尾音与元音开头的 uns 连读，r 轻滑向 u，保持语流不断开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "schlecht",
+          "viel",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "赞叹语与viel、gut重读，小品词ja与代词介词轻读；降调"
+      }
     },
     {
       "id": "c21",
@@ -293,7 +472,16 @@
       "startTime": 54.16,
       "endTime": 56.56,
       "german": "– Probier die mal. Eins, zwei …",
-      "chinese": "– 你试试这双。一、二……"
+      "chinese": "– 你试试这双。一、二……",
+      "rhythm": {
+        "stressed": [
+          "Probier",
+          "Eins",
+          "zwei"
+        ],
+        "contour": "↗",
+        "note": "动词与数词依次重读，小品词mal与代词轻读；未完计数微扬"
+      }
     },
     {
       "id": "c22",
@@ -309,7 +497,17 @@
           "type": "linking",
           "note": "反身代词 sich 词尾擦音与 immer 词首元音连读，弱化喉塞音，听感像 sich-immer。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Pflaster",
+          "Verbände",
+          "verletzt",
+          "immer"
+        ],
+        "contour": "↘",
+        "note": "两个医疗名词、动词与immer重读，连词反身代词轻读；降调"
+      }
     },
     {
       "id": "c23",
@@ -331,7 +529,17 @@
           "type": "assimilation",
           "note": "letzten 词尾 -en 在 t 后弱化为成音节鼻音 [n̩]，顺滑过渡到后面的 Mal。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tarek",
+          "letzten",
+          "Knie",
+          "verletzt"
+        ],
+        "contour": "↘",
+        "note": "人名、定语、部位名词与分词重读，助动词代词缩略介词轻读"
+      }
     },
     {
       "id": "c24",
@@ -347,7 +555,17 @@
           "type": "elision",
           "note": "口语快读中 nicht 词尾的 -t 常被吞掉，弱读成 nich，直接衔接后面的 laufen。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zwei",
+          "Tage",
+          "nicht",
+          "laufen"
+        ],
+        "contour": "↘",
+        "note": "时间数词、否定词与句末动词重读，代词与情态动词轻读；降调"
+      }
     },
     {
       "id": "c25",
@@ -363,7 +581,16 @@
           "type": "assimilation",
           "note": "vielen 词尾 -en 弱化为成音节鼻音 [n̩]，与后面的 d 同部位顺滑连缀。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schuhe",
+          "passen",
+          "Dank"
+        ],
+        "contour": "↘",
+        "note": "名词、动词与Dank重读突出，定冠词与定语轻读；降调收尾"
+      }
     },
     {
       "id": "c26",
@@ -371,7 +598,14 @@
       "startTime": 67.52,
       "endTime": 68.52,
       "german": "– Perfekt!",
-      "chinese": "– 完美！"
+      "chinese": "– 完美！",
+      "rhythm": {
+        "stressed": [
+          "Perfekt"
+        ],
+        "contour": "↘",
+        "note": "形容词重音在第二音节fekt，干脆有力；感叹句降调收尾"
+      }
     },
     {
       "id": "c27",
@@ -393,7 +627,16 @@
           "type": "contraction",
           "note": "连词 dass 与代词 du 在口语中常连读缩合，du 弱化为 te，跟读时一气呵成。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "find’s",
+          "super",
+          "mitkommst"
+        ],
+        "contour": "↘",
+        "note": "动词、评价词super与从句动词重读，连词代词轻读；降调"
+      }
     },
     {
       "id": "c28",
@@ -401,7 +644,15 @@
       "startTime": 73.6,
       "endTime": 75.0,
       "german": "– Es geht los!",
-      "chinese": "– 我们开始吧！"
+      "chinese": "– 我们开始吧！",
+      "rhythm": {
+        "stressed": [
+          "geht",
+          "los"
+        ],
+        "contour": "↘",
+        "note": "动词与可分重读前缀los突出，形式主语Es轻读；降调收尾"
+      }
     }
   ]
 }

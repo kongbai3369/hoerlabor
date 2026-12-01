@@ -11,7 +11,17 @@
       "startTime": 15.64,
       "endTime": 17.96,
       "german": "– Hallo, ihr Lieben. Kommt rein!",
-      "chinese": "– 你们好呀！快请进！"
+      "chinese": "– 你们好呀！快请进！",
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Lieben",
+          "Kommt",
+          "rein"
+        ],
+        "contour": "↘",
+        "note": "问候语、名词与可分动词重读，代词ihr轻读，祈使降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +29,14 @@
       "startTime": 18.0,
       "endTime": 18.52,
       "german": "– Hallo!",
-      "chinese": "– 您好！"
+      "chinese": "– 您好！",
+      "rhythm": {
+        "stressed": [
+          "Hallo"
+        ],
+        "contour": "↘",
+        "note": "问候词首音节或次音节轻快重读，友好降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -27,7 +44,15 @@
       "startTime": 18.56,
       "endTime": 19.32,
       "german": "– Danke schön!",
-      "chinese": "– 谢谢您！"
+      "chinese": "– 谢谢您！",
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "schön"
+        ],
+        "contour": "↘",
+        "note": "致谢词组重音清晰，两词自然衔接后降调收尾"
+      }
     },
     {
       "id": "c4",
@@ -43,7 +68,16 @@
           "type": "elision",
           "note": "ist 词尾 -t 在辅音 d- 前常省音脱落，连读为 is das。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wo",
+          "Sachen",
+          "alles"
+        ],
+        "contour": "↗",
+        "note": "前句特殊疑问重读Wo与名词，后句一般疑问句尾上扬"
+      }
     },
     {
       "id": "c5",
@@ -51,7 +85,14 @@
       "startTime": 21.76,
       "endTime": 22.28,
       "german": "– Ja.",
-      "chinese": "– 对。"
+      "chinese": "– 对。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单音节肯定回答清晰重读，简短降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -59,7 +100,14 @@
       "startTime": 22.32,
       "endTime": 24.0,
       "german": "– Ach herrje!",
-      "chinese": "– 哎呀天哪！"
+      "chinese": "– 哎呀天哪！",
+      "rhythm": {
+        "stressed": [
+          "herrje"
+        ],
+        "contour": "↘",
+        "note": "感叹词Ach轻起，herrje重读表达惊讶后降调收尾"
+      }
     },
     {
       "id": "c7",
@@ -75,7 +123,17 @@
           "type": "assimilation",
           "note": "noch 与 mal 顺滑连缀成一体，日常重音落在后面的 mal。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "Nico",
+          "Tage",
+          "wohnen"
+        ],
+        "contour": "↘",
+        "note": "致谢、人名、时间与主要动词重读，功能词轻读，句末降调"
+      }
     },
     {
       "id": "c8",
@@ -91,7 +149,14 @@
           "type": "linking",
           "note": "das 尾音 -s 与 ist 首元音连读，听感接近 da-sist。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Problem"
+        ],
+        "contour": "↘",
+        "note": "名词Problem强重读，小品词ja与doch及kein轻带降调"
+      }
     },
     {
       "id": "c9",
@@ -99,7 +164,15 @@
       "startTime": 28.8,
       "endTime": 30.92,
       "german": "Möchten Sie etwas trinken?",
-      "chinese": "您想喝点儿什么吗？"
+      "chinese": "您想喝点儿什么吗？",
+      "rhythm": {
+        "stressed": [
+          "Möchten",
+          "trinken"
+        ],
+        "contour": "↗",
+        "note": "情态动词与trinken重读，代词轻读，疑问句尾上扬"
+      }
     },
     {
       "id": "c10",
@@ -114,8 +187,24 @@
           "spoken": "i-nurlaub [ɪn‿ˈuːɐ̯laʊ̯p]",
           "type": "linking",
           "note": "介词 in 尾音 -n 与 Urlaub 首元音连读，弱化喉塞音。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sofort",
+          "gehen",
+          "fahre",
+          "Urlaub"
+        ],
+        "contour": "↘",
+        "note": "副词、主要动词与Urlaub重读，代词介词轻读，降调"
+      }
     },
     {
       "id": "c11",
@@ -123,7 +212,24 @@
       "startTime": 37.6,
       "endTime": 38.76,
       "german": "Ich komme bald wieder.",
-      "chinese": "我很快就会回来的。"
+      "chinese": "我很快就会回来的。",
+      "liaisons": [
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "komme",
+          "bald",
+          "wieder"
+        ],
+        "contour": "↘",
+        "note": "动词与时间副词、可分前缀重读，主语ich轻读，降调收尾"
+      }
     },
     {
       "id": "c12",
@@ -131,7 +237,16 @@
       "startTime": 38.8,
       "endTime": 41.8,
       "german": "– Okay. Danke, Lisa, für alles.",
-      "chinese": "– 好的。丽莎，非常感谢您帮的忙。"
+      "chinese": "– 好的。丽莎，非常感谢您帮的忙。",
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "Lisa",
+          "alles"
+        ],
+        "contour": "↘",
+        "note": "致谢词、人名与alles重读，介词轻读压缩，降调收尾"
+      }
     },
     {
       "id": "c13",
@@ -139,7 +254,14 @@
       "startTime": 42.32,
       "endTime": 43.12,
       "german": "– Tschüss!",
-      "chinese": "– 拜拜！"
+      "chinese": "– 拜拜！",
+      "rhythm": {
+        "stressed": [
+          "Tschüss"
+        ],
+        "contour": "↘",
+        "note": "简短告别单字清晰重读，干脆降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -147,7 +269,14 @@
       "startTime": 43.16,
       "endTime": 44.92,
       "german": "– Wiedersehen.",
-      "chinese": "– 再见。"
+      "chinese": "– 再见。",
+      "rhythm": {
+        "stressed": [
+          "Wiedersehen"
+        ],
+        "contour": "↘",
+        "note": "复合告别词首音节重读，礼貌平稳降调收尾"
+      }
     },
     {
       "id": "c15",
@@ -163,7 +292,16 @@
           "type": "elision",
           "note": "und 词尾 -d 在相同辅音 d- 前脱落，连读为 un du。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "möchtest",
+          "trinken"
+        ],
+        "contour": "↘",
+        "note": "疑问词与动词重读，小品词denn与代词轻读，特殊疑问降调"
+      }
     },
     {
       "id": "c16",
@@ -179,7 +317,16 @@
           "type": "linking",
           "note": "Apfelsaft 尾音 -t 与 oder 首元音连读，过渡自然顺滑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Apfelsaft",
+          "lieber",
+          "Apfelsaftschorle"
+        ],
+        "contour": "↘",
+        "note": "两项饮品与lieber重读对比，前升后降选择问句收尾"
+      }
     },
     {
       "id": "c17",
@@ -195,7 +342,15 @@
           "type": "linking",
           "note": "was 尾音 -s 与 ist 首元音连读，听感接近连续的 wa-sist。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schorle",
+          "Was"
+        ],
+        "contour": "↘",
+        "note": "先升调重复生词Schorle，后句疑问词Was重读降调"
+      }
     },
     {
       "id": "c18",
@@ -211,7 +366,15 @@
           "type": "linking",
           "note": "das 词尾 -s 与 ist 首元音连读，弱化喉塞音成 da-sist。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Saft",
+          "Mineralwasser"
+        ],
+        "contour": "↘",
+        "note": "两个核心名词重读，代词系词与介词mit轻读，降调收尾"
+      }
     },
     {
       "id": "c19",
@@ -227,7 +390,16 @@
           "type": "linking",
           "note": "nehme 词尾弱读音节与 ich 连读，口语常听作 neh-mich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nehme",
+          "Schorle",
+          "bitte"
+        ],
+        "contour": "↘",
+        "note": "动词与核心名词Schorle重读，代词冠词轻读，礼貌降调"
+      }
     },
     {
       "id": "c20",
@@ -235,7 +407,14 @@
       "startTime": 63.04,
       "endTime": 64.12,
       "german": "– Gut.",
-      "chinese": "– 好的。"
+      "chinese": "– 好的。",
+      "rhythm": {
+        "stressed": [
+          "Gut"
+        ],
+        "contour": "↘",
+        "note": "单字肯定回应清晰重读，干脆降调收尾"
+      }
     },
     {
       "id": "c21",
@@ -251,7 +430,15 @@
           "type": "linking",
           "note": "auch 尾音 ch 与 etwas 首元音 e- 跨词连读，减弱停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Möchtest",
+          "essen"
+        ],
+        "contour": "↗",
+        "note": "情态动词与essen重读，代词轻读，一般疑问上扬"
+      }
     },
     {
       "id": "c22",
@@ -259,7 +446,14 @@
       "startTime": 67.56,
       "endTime": 68.24,
       "german": "– Jetzt?",
-      "chinese": "– 现在吗？"
+      "chinese": "– 现在吗？",
+      "rhythm": {
+        "stressed": [
+          "Jetzt"
+        ],
+        "contour": "↗",
+        "note": "时间副词单字重读，确认性反问句尾明显上扬"
+      }
     },
     {
       "id": "c23",
@@ -275,7 +469,15 @@
           "type": "assimilation",
           "note": "magst 词尾 -st 与 du 连缀同化，口语常弱读接近 mag-ste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "was",
+          "magst"
+        ],
+        "contour": "↘",
+        "note": "疑问词与动词magst重读，小品词ja与denn轻读降调"
+      }
     },
     {
       "id": "c24",
@@ -291,7 +493,15 @@
           "type": "contraction",
           "note": "gibt 与 es 在日常口语中常连读缩略成 gib-ts。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "gibt"
+        ],
+        "contour": "↘",
+        "note": "疑问词Was与动词gibt重读，代词与denn轻读，降调"
+      }
     },
     {
       "id": "c25",
@@ -307,7 +517,17 @@
           "type": "assimilation",
           "note": "magst 与 du 齿音连缀，d- 轻化，听感接近 mag-stu。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fleisch",
+          "Fisch",
+          "Gemüse",
+          "Karotten"
+        ],
+        "contour": "↗",
+        "note": "列举食物名词重读，功能词轻读压缩；末句一般疑问上扬"
+      }
     },
     {
       "id": "c26",
@@ -315,7 +535,14 @@
       "startTime": 77.76,
       "endTime": 78.84,
       "german": "– Karotten …",
-      "chinese": "– 胡萝卜……"
+      "chinese": "– 胡萝卜……",
+      "rhythm": {
+        "stressed": [
+          "Karotten"
+        ],
+        "contour": "↗",
+        "note": "名词重读略拖长，语气犹豫未完呈轻微上扬"
+      }
     },
     {
       "id": "c27",
@@ -331,7 +558,16 @@
           "type": "elision",
           "note": "und 词尾 -d 在辅音 d- 前脱落，连读为 un du。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "esse",
+          "gerne",
+          "Karotten"
+        ],
+        "contour": "↗",
+        "note": "前句副词名词重读降调，末句反问Und du自然上扬"
+      }
     },
     {
       "id": "c28",
@@ -339,7 +575,25 @@
       "startTime": 81.4,
       "endTime": 84.64,
       "german": "– Ich esse auch gern Karotten, aber Tomaten …",
-      "chinese": "– 我也喜欢吃胡萝卜，不过西红柿……"
+      "chinese": "– 我也喜欢吃胡萝卜，不过西红柿……",
+      "liaisons": [
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "esse",
+          "gern",
+          "Karotten",
+          "Tomaten"
+        ],
+        "contour": "↗",
+        "note": "对比重读Karotten与Tomaten，未完转折句尾上扬"
+      }
     },
     {
       "id": "c29",
@@ -347,7 +601,16 @@
       "startTime": 84.96,
       "endTime": 88.12,
       "german": "– Du isst lieber Tomaten.",
-      "chinese": "– 你更喜欢吃西红柿。"
+      "chinese": "– 你更喜欢吃西红柿。",
+      "rhythm": {
+        "stressed": [
+          "isst",
+          "lieber",
+          "Tomaten"
+        ],
+        "contour": "↘",
+        "note": "对比副词lieber与名词重读，代词du轻读，降调确认"
+      }
     },
     {
       "id": "c30",
@@ -355,7 +618,16 @@
       "startTime": 88.56,
       "endTime": 90.92,
       "german": "– Ja, ich esse lieber Tomaten.",
-      "chinese": "– 是的，我更爱吃西红柿。"
+      "chinese": "– 是的，我更爱吃西红柿。",
+      "rhythm": {
+        "stressed": [
+          "esse",
+          "lieber",
+          "Tomaten"
+        ],
+        "contour": "↘",
+        "note": "比较副词lieber与名词重读，肯定词与代词轻读降调"
+      }
     },
     {
       "id": "c31",
@@ -371,7 +643,16 @@
           "type": "assimilation",
           "note": "isst 与 du 齿音连缀合并，听感接近 is-stu 或 is-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kohlrabi",
+          "Isst",
+          "liebsten"
+        ],
+        "contour": "↗",
+        "note": "名词与最高级副词重读，连词介词代词轻读，疑问句上扬"
+      }
     },
     {
       "id": "c32",
@@ -387,7 +668,17 @@
           "type": "elision",
           "note": "nicht 词尾 -t 在辅音前常弱读脱落，听起来像 nich so。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "Kohlrabi",
+          "nicht",
+          "lecker"
+        ],
+        "contour": "↘",
+        "note": "否定词与核心形容词lecker重读，代词动词轻读降调"
+      }
     }
   ]
 }

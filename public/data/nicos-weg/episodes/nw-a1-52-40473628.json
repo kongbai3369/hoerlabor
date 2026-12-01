@@ -19,7 +19,17 @@
           "type": "linking",
           "note": "gut 尾音 t 与可分动词前缀 aus 直接连读成 gu-taus，省去停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "sieht",
+          "gut",
+          "aus"
+        ],
+        "contour": "↘",
+        "note": "肯定感叹与可分动词形容词重读，代词轻读，句末降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -34,8 +44,22 @@
           "spoken": "schaf-fn̩ [ˈʃafn̩]",
           "type": "assimilation",
           "note": "词尾 -en 在 f 后弱化为成音节鼻音 n̩，轻快带过。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Diesmal",
+          "schaffen"
+        ],
+        "contour": "↘",
+        "note": "时间副词与核心动词重读，人称与指示代词轻读，句末降调"
+      }
     },
     {
       "id": "c3",
@@ -51,7 +75,16 @@
           "type": "elision",
           "note": "句末 nicht 在口语中常丢掉尾音 t，读作 nich，语气更自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schwer",
+          "Kochen",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "形容词动名词与否定词重读，小品词doch轻读，句末降调"
+      }
     },
     {
       "id": "c4",
@@ -67,7 +100,16 @@
           "type": "linking",
           "note": "动词词尾 -e 弱化脱落，前音节尾辅音 ch 直接与 ich 连读成 ma-chich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zwiebeln",
+          "schneiden",
+          "mache"
+        ],
+        "contour": "↘",
+        "note": "食材动作停顿后重读动词，指示人称代词轻读，陈述降调"
+      }
     },
     {
       "id": "c5",
@@ -83,7 +125,17 @@
           "type": "elision",
           "note": "动词词尾 -st 中的 t 在辅音 d 前常弱化省略，顺滑过渡到定冠词 den。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schneidest",
+          "Fetakäse",
+          "kleine",
+          "Stücke"
+        ],
+        "contour": "↘",
+        "note": "动词食材与形容词名词重读，代词冠词与介词轻读，降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -91,7 +143,14 @@
       "startTime": 21.8,
       "endTime": 22.48,
       "german": "– Alles?",
-      "chinese": "– 全切了吗？"
+      "chinese": "– 全切了吗？",
+      "rhythm": {
+        "stressed": [
+          "Alles"
+        ],
+        "contour": "↗",
+        "note": "单一不定代词疑问重读，表达核实确认，句末语调明显上扬"
+      }
     },
     {
       "id": "c7",
@@ -106,8 +165,24 @@
           "spoken": "brau-chn̩ [ˈbʁaʊ̯xn̩]",
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音 n̩，与后面的数字快速衔接。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "brauchen",
+          "250",
+          "Gramm"
+        ],
+        "contour": "↘",
+        "note": "肯定词动词与重量数字重读，人称代词轻读弱化，陈述降调"
+      }
     },
     {
       "id": "c8",
@@ -129,7 +204,17 @@
           "type": "elision",
           "note": "und 在辅音 d 前省去尾音，轻读为 un 并直接滑入 den。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schneidest",
+          "Tomaten",
+          "Schinken",
+          "klein"
+        ],
+        "contour": "↘",
+        "note": "动词并列食材与补语副词重读，冠词代词连词轻读，句末降调"
+      }
     },
     {
       "id": "c9",
@@ -151,7 +236,16 @@
           "type": "contraction",
           "note": "动词尾音与 du 紧缩，且弱化的 du 与 alles 顺滑相连。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schluss",
+          "legst",
+          "Pizzateig"
+        ],
+        "contour": "↘",
+        "note": "时间名词动词与复合名词重读，介词冠词与代词轻读，降调"
+      }
     },
     {
       "id": "c10",
@@ -173,7 +267,17 @@
           "type": "linking",
           "note": "hier 尾音与介词 im 连读，中间带出轻微 r 滑音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schau",
+          "Hier",
+          "Kochbuch",
+          "steht"
+        ],
+        "contour": "↘",
+        "note": "动词地点与名词重读，小品词mal与介词轻读，引述降调收尾"
+      }
     },
     {
       "id": "c11",
@@ -189,7 +293,17 @@
           "type": "assimilation",
           "note": "动词词尾 -en 弱化为成音节鼻音 n̩，顺势连出 Sie。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schneiden",
+          "zuerst",
+          "Käse",
+          "klein"
+        ],
+        "contour": "↗",
+        "note": "祈使动词顺序词与食材重读，尊称代词与冠词轻读，步骤未完微扬"
+      }
     },
     {
       "id": "c12",
@@ -211,7 +325,17 @@
           "type": "linking",
           "note": "Schinken 弱化收尾后直接与介词 in 连读，避免生硬停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schneiden",
+          "Tomaten",
+          "Schinken",
+          "Würfel"
+        ],
+        "contour": "↗",
+        "note": "动作与食材形状名词重读，代词冠词与介词轻读，并列步骤微扬"
+      }
     },
     {
       "id": "c13",
@@ -227,7 +351,16 @@
           "type": "linking",
           "note": "词尾 s 与介词 auf 词首元音连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "legen",
+          "alles",
+          "Pizza"
+        ],
+        "contour": "↗",
+        "note": "祈使动词与核心名词重读，代词介词与冠词轻读，衔接下文微扬"
+      }
     },
     {
       "id": "c14",
@@ -249,7 +382,17 @@
           "type": "assimilation",
           "note": "den 弱读与词尾 Ofen 的成音节鼻音 n̩ 让整串节奏紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schieben",
+          "20",
+          "180",
+          "Ofen"
+        ],
+        "contour": "↘",
+        "note": "动作数字与烤箱名词重读，代词介词与冠词轻读，步骤完结降调"
+      }
     },
     {
       "id": "c15",
@@ -257,7 +400,14 @@
       "startTime": 51.8,
       "endTime": 52.52,
       "german": "– Okay.",
-      "chinese": "– 好的。"
+      "chinese": "– 好的。",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↘",
+        "note": "单字回应重读第二音节，表示理解照做，句末平稳降调收尾"
+      }
     },
     {
       "id": "c16",
@@ -273,7 +423,17 @@
           "type": "assimilation",
           "note": "两个不定式词尾 -en 均缩为成音节鼻音 n̩，中间的 und 也轻读省略 d。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schwester",
+          "gut",
+          "kochen",
+          "backen"
+        ],
+        "contour": "↘",
+        "note": "名词副词与并列动词重读，物主代词与情态动词轻读，降调收尾"
+      }
     },
     {
       "id": "c17",
@@ -289,7 +449,15 @@
           "type": "elision",
           "note": "句末 nicht 在日常口语中常弱读省去尾音 t，听起来更自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "leider",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "遗憾副词与否定词重读，句首人称代词轻读略带转折，降调"
+      }
     },
     {
       "id": "c18",
@@ -305,7 +473,15 @@
           "type": "linking",
           "note": "ich 尾音 ch 与元音起首的 auch 直接连读，省去喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "auch",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "附和副词与否定词重读，句首人称代词轻读呼应，句末降调"
+      }
     },
     {
       "id": "c19",
@@ -321,7 +497,15 @@
           "type": "elision",
           "note": "backen 尾音成鼻音化，且 ist 在快语速中常弱读丢掉尾音 t。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Pizzabacken",
+          "leicht"
+        ],
+        "contour": "↘",
+        "note": "复合动名词与表语形容词重读，连词系动词轻读，感叹降调"
+      }
     },
     {
       "id": "c20",
@@ -329,7 +513,14 @@
       "startTime": 61.56,
       "endTime": 62.52,
       "german": "– Ja.",
-      "chinese": "– 嗯。"
+      "chinese": "– 嗯。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单字赞同应答重读，语气轻松干脆，句末直接降调收尾"
+      }
     },
     {
       "id": "c21",
@@ -345,7 +536,15 @@
           "type": "assimilation",
           "note": "guten 词尾 -en 缩弱为成音节鼻音 n̩，并顺滑连到元音起首的 Appetit。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Guten",
+          "Appetit"
+        ],
+        "contour": "↘",
+        "note": "祝福短语以名词末音节为主重读，节奏明快，句末降调收尾"
+      }
     }
   ]
 }

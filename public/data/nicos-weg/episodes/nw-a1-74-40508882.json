@@ -19,7 +19,16 @@
           "type": "linking",
           "note": "guten 词尾 -en 弱读成成音节鼻音 n，并与 Appetit 首元音顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wünschen",
+          "guten",
+          "Appetit"
+        ],
+        "contour": "↘",
+        "note": "人称代词轻读，动词与祝福词组核心重读，句末降调收尾。"
+      }
     },
     {
       "id": "c2",
@@ -35,7 +44,15 @@
           "type": "linking",
           "note": "Augen 词尾鼻音与 auf 首元音连读，喉塞音弱化使呼喊更自然连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Augen",
+          "auf"
+        ],
+        "contour": "↘",
+        "note": "简短祈使感叹，名词与可分重读副词紧扣，末尾降调收尾。"
+      }
     },
     {
       "id": "c3",
@@ -43,7 +60,14 @@
       "startTime": 17.68,
       "endTime": 18.6,
       "german": "– Paella!",
-      "chinese": "– 西班牙海鲜饭！"
+      "chinese": "– 西班牙海鲜饭！",
+      "rhythm": {
+        "stressed": [
+          "Paella"
+        ],
+        "contour": "↘",
+        "note": "单词惊喜感叹，重音落在倒数第二音节，随后干脆降调。"
+      }
     },
     {
       "id": "c4",
@@ -59,7 +83,15 @@
           "type": "assimilation",
           "note": "schmeckt 词尾 t 在相同发音部位的 d 前合并，避免重复爆破。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hoffen",
+          "schmeckt"
+        ],
+        "contour": "↘",
+        "note": "主从两句代词均轻读弱化，仅两个核心动词重读并降调。"
+      }
     },
     {
       "id": "c5",
@@ -80,8 +112,24 @@
           "spoken": "deut-sche-sEssen [ˈdɔɪ̯tʃəs‿ˈɛsn̩]",
           "type": "linking",
           "note": "形容词词尾 -s 与 Essen 首元音连读，注意不要在词间加硬性喉塞音。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sicher",
+          "Lust",
+          "deutsches",
+          "Essen"
+        ],
+        "contour": "↗",
+        "note": "小品词ja与介代词轻读，核心名词重读，句尾反问上扬。"
+      }
     },
     {
       "id": "c6",
@@ -97,7 +145,17 @@
           "type": "linking",
           "note": "名词 Wurst 词尾 t 与连词 und 首元音连读，常带出轻微浊化过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lecker",
+          "Wurst",
+          "Rouladen",
+          "Gulasch"
+        ],
+        "contour": "↘",
+        "note": "代词与连词und轻读弱化，评价词与菜名依次重读降调。"
+      }
     },
     {
       "id": "c7",
@@ -113,7 +171,16 @@
           "type": "linking",
           "note": "动词 mag 词尾辅音与代词 ich 首元音连读，快语速中常听成 ma-gich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "liebsten",
+          "mag",
+          "Paella"
+        ],
+        "contour": "↘",
+        "note": "连词介词及代词轻读，最高级与核心菜名重读，句末降调。"
+      }
     },
     {
       "id": "c8",
@@ -129,7 +196,15 @@
           "type": "assimilation",
           "note": "musst 词尾 t 与后续 ts 破擦音前部同化合并，只做一次清爆破。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zuerst",
+          "probieren"
+        ],
+        "contour": "↘",
+        "note": "代词与情态动词轻读过渡，时间副词与不定式重读后降调。"
+      }
     },
     {
       "id": "c9",
@@ -137,7 +212,15 @@
       "startTime": 36.32,
       "endTime": 37.76,
       "german": "– Schmeckt wie in Spanien!",
-      "chinese": "– 尝起来跟在西班牙吃到的一模一样！"
+      "chinese": "– 尝起来跟在西班牙吃到的一模一样！",
+      "rhythm": {
+        "stressed": [
+          "Schmeckt",
+          "Spanien"
+        ],
+        "contour": "↘",
+        "note": "介词与连词轻读压缩，句首动词与国名重读，句末降调。"
+      }
     },
     {
       "id": "c10",
@@ -145,7 +228,14 @@
       "startTime": 37.84,
       "endTime": 38.48,
       "german": "– Ha!",
-      "chinese": "– 哈！"
+      "chinese": "– 哈！",
+      "rhythm": {
+        "stressed": [
+          "Ha"
+        ],
+        "contour": "↘",
+        "note": "单音节感叹词短促有力重读，随后语调迅速下落收尾。"
+      }
     },
     {
       "id": "c11",
@@ -161,7 +251,15 @@
           "type": "linking",
           "note": "指示代词 Das 词尾 s 与 ist 连读，快读时 ist 词尾 t 也常弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "großes",
+          "Kompliment"
+        ],
+        "contour": "↘",
+        "note": "指示代词、系动词与冠词连读轻化，形容词名词重读降调。"
+      }
     },
     {
       "id": "c12",
@@ -177,7 +275,17 @@
           "type": "elision",
           "note": "第一人称单数动词 vermisse 省略词尾 -e，并与 ich 顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Spanisches",
+          "Essen",
+          "vermiss",
+          "manchmal"
+        ],
+        "contour": "↘",
+        "note": "宾语前置突出食物，动词与频度副词重读，代词轻读降调。"
+      }
     },
     {
       "id": "c13",
@@ -193,7 +301,14 @@
           "type": "elision",
           "note": "口语中动词 verstehe 脱落词尾 -e，并与后面的 ich 连成紧凑语块。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "versteh"
+        ],
+        "contour": "↗",
+        "note": "指示与人称代词轻读，仅动词重读，句末省略号略微悬停。"
+      }
     },
     {
       "id": "c14",
@@ -209,7 +324,15 @@
           "type": "contraction",
           "note": "口语高频融合，t 与 d 合并且非重读的 du 弱化为 tu 或 te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bisschen",
+          "Heimweh"
+        ],
+        "contour": "↗",
+        "note": "一般疑问句句末上扬，动词与代词轻读，核心名词重读。"
+      }
     },
     {
       "id": "c15",
@@ -217,7 +340,14 @@
       "startTime": 54.84,
       "endTime": 55.6,
       "german": "– Heimweh?",
-      "chinese": "– 想家？"
+      "chinese": "– 想家？",
+      "rhythm": {
+        "stressed": [
+          "Heimweh"
+        ],
+        "contour": "↗",
+        "note": "复述确认疑问，复合名词首音节重读，句末语调明显上扬。"
+      }
     },
     {
       "id": "c16",
@@ -239,7 +369,17 @@
           "type": "linking",
           "note": "ist 词尾 t 与连词 und 首元音连读，und 词尾 d 在辅音前常弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Heimweh",
+          "traurig",
+          "Hause",
+          "möchte"
+        ],
+        "contour": "↘",
+        "note": "功能词与系动词轻读，解释中的情绪形容词与地点重读降调。"
+      }
     },
     {
       "id": "c17",
@@ -255,7 +395,15 @@
           "type": "elision",
           "note": "口语中动词 habe 常吞掉词尾 -e 读作 hab，听感更干脆自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "Heimweh"
+        ],
+        "contour": "↘",
+        "note": "感叹与否定词明确重读，代词轻读，结尾重读名词后降调。"
+      }
     },
     {
       "id": "c18",
@@ -270,8 +418,22 @@
           "spoken": "ge-fäll-tes [ɡəˈfɛlt‿ɛs]",
           "type": "linking",
           "note": "动词 gefällt 词尾 t 与弱读代词 es 连读，快速带过不重读。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gefällt",
+          "hier"
+        ],
+        "contour": "↘",
+        "note": "人称代词与形式主语轻读，动词与地点副词重读并降调。"
+      }
     },
     {
       "id": "c19",
@@ -287,7 +449,16 @@
           "type": "elision",
           "note": "动词 vermisse 口语省略词尾 -e，并与后面代词 ich 直接连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Freunde",
+          "vermiss",
+          "bisschen"
+        ],
+        "contour": "↘",
+        "note": "连词、物主与人称代词轻读压缩，名词动词及程度词重读降调。"
+      }
     },
     {
       "id": "c20",
@@ -302,8 +473,23 @@
           "spoken": "Wet-te-rin [ˈvɛtɐ‿ɪn]",
           "type": "linking",
           "note": "Wetter 词尾弱化元音向介词 in 平滑连读，注意词尾不要加多余停顿。"
+        },
+        {
+          "phrase": "besser",
+          "spoken": "bessa [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wetter",
+          "Spanien",
+          "besser"
+        ],
+        "contour": "↘",
+        "note": "连词冠词介词与系动词均轻读，核心名词与比较级重读降调。"
+      }
     },
     {
       "id": "c21",
@@ -325,7 +511,17 @@
           "type": "linking",
           "note": "代词 es 词尾 s 与后续 ist 首元音连读，常整体弱读快速带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "regnet",
+          "nicht",
+          "oft",
+          "wärmer"
+        ],
+        "contour": "↘",
+        "note": "形式主语与连词轻读带过，动词、否定频度词与形容词重读降调。"
+      }
     },
     {
       "id": "c22",
@@ -341,7 +537,17 @@
           "type": "elision",
           "note": "连词 und 在辅音 g 前词尾 d 弱读脱落，直接过渡到动词 gieße。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gleich",
+          "Laden",
+          "gieße",
+          "Blumen"
+        ],
+        "contour": "↘",
+        "note": "代词介词冠词轻读连贯，时间词、地点名词与动作重读降调。"
+      }
     },
     {
       "id": "c23",
@@ -357,7 +563,15 @@
           "type": "contraction",
           "note": "动词词尾 -st 与倒装主语 du 同化融合，日常语速常弱读为 wills-te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Willst",
+          "mitkommen"
+        ],
+        "contour": "↗",
+        "note": "一般疑问句末尾上扬，人称代词轻读，可分动词前缀重读。"
+      }
     },
     {
       "id": "c24",
@@ -365,7 +579,15 @@
       "startTime": 79.2,
       "endTime": 80.52,
       "german": "– Ja, gerne.",
-      "chinese": "– 好呀，我很乐意。"
+      "chinese": "– 好呀，我很乐意。",
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "gerne"
+        ],
+        "contour": "↘",
+        "note": "肯定回应与副词依次重读，语气友善干脆，句末降调收尾。"
+      }
     },
     {
       "id": "c25",
@@ -381,7 +603,16 @@
           "type": "linking",
           "note": "命令式 iss 词尾 s 与副词 erst 首元音连读，节奏紧凑有力。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Okay",
+          "iss",
+          "auf"
+        ],
+        "contour": "↘",
+        "note": "转折连词轻读，祈使动词与可分重读前缀紧扣，句末降调。"
+      }
     }
   ]
 }

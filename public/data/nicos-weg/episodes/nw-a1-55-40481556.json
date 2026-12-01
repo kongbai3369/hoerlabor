@@ -11,7 +11,16 @@
       "startTime": 7.6,
       "endTime": 9.44,
       "german": "– Nawins Party war super!",
-      "chinese": "– Nawin 的聚会太棒了！"
+      "chinese": "– Nawin 的聚会太棒了！",
+      "rhythm": {
+        "stressed": [
+          "Nawins",
+          "Party",
+          "super"
+        ],
+        "contour": "↘",
+        "note": "人名、名词与表语重读，系动词war轻读；感叹句句末降调收尾。"
+      }
     },
     {
       "id": "c2",
@@ -32,8 +41,23 @@
           "spoken": "freu-ich [ˈfʁɔɪ̯‿ɪç]",
           "type": "linking",
           "note": "freue 词尾 -e 弱化脱落，与代词 ich 直接连读。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Jetzt",
+          "freue",
+          "Urlaub"
+        ],
+        "contour": "↘",
+        "note": "时间副词、动词与名词重读，代词及aber轻读；句末降调。"
+      }
     },
     {
       "id": "c3",
@@ -55,7 +79,16 @@
           "type": "linking",
           "note": "für 弱化尾音与 uns 首元音流畅连读，中间不停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "ganzes",
+          "Haus",
+          "alleine"
+        ],
+        "contour": "↘",
+        "note": "形容词、名词与副词重读，代词、冠词及介词轻读；句末降调。"
+      }
     },
     {
       "id": "c4",
@@ -77,7 +110,16 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化省去 e，读成成音节鼻音 n̩ 收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "will",
+          "auch",
+          "wegfahren"
+        ],
+        "contour": "↘",
+        "note": "情态动词、副词与可分动词重读，代词ich轻读；陈述句降调。"
+      }
     },
     {
       "id": "c5",
@@ -85,7 +127,15 @@
       "startTime": 16.72,
       "endTime": 18.08,
       "german": "– Wann war dein letzter Urlaub?",
-      "chinese": "– 你上次度假是什么时候？"
+      "chinese": "– 你上次度假是什么时候？",
+      "rhythm": {
+        "stressed": [
+          "letzter",
+          "Urlaub"
+        ],
+        "contour": "↘",
+        "note": "形容词与名词重读，系动词与代词轻读压缩；特殊疑问句降调。"
+      }
     },
     {
       "id": "c6",
@@ -107,7 +157,17 @@
           "type": "linking",
           "note": "nur 与轻读不定冠词 ein 连读，自然过渡到重读名词。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mai",
+          "Urlaub",
+          "nur",
+          "Ausflug"
+        ],
+        "contour": "↘",
+        "note": "月份与对比名词重读，系动词、冠词及介词轻读；句末降调收尾。"
+      }
     },
     {
       "id": "c7",
@@ -129,7 +189,16 @@
           "type": "assimilation",
           "note": "von 受后续双唇鼻音 m 影响易向双唇靠拢，meinem 轻读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hochzeit",
+          "Onkel",
+          "gefeiert"
+        ],
+        "contour": "↘",
+        "note": "名词与过去分词重读，助动词、冠词与介词轻读；句末降调。"
+      }
     },
     {
       "id": "c8",
@@ -137,7 +206,14 @@
       "startTime": 24.2,
       "endTime": 24.96,
       "german": "– Cool.",
-      "chinese": "– 太酷了！"
+      "chinese": "– 太酷了！",
+      "rhythm": {
+        "stressed": [
+          "Cool"
+        ],
+        "contour": "↘",
+        "note": "单词感叹评价干脆重读，音高自然下滑，句末降调收尾。"
+      }
     },
     {
       "id": "c9",
@@ -165,7 +241,17 @@
           "type": "elision",
           "note": "连词 und 在辅音前常省去尾音 -d，轻快带出下一动作。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "toll",
+          "gegessen",
+          "gesungen",
+          "getanzt"
+        ],
+        "contour": "↘",
+        "note": "副词与并列分词重读，连词und与助动词轻读；句末降调。"
+      }
     },
     {
       "id": "c10",
@@ -187,7 +273,16 @@
           "type": "assimilation",
           "note": "不定冠词非重读时词尾 -en 常同化缩略，口语常读成 ’nen。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gab",
+          "auch",
+          "See"
+        ],
+        "contour": "↘",
+        "note": "动词与名词See重读，虚词es及冠词轻读；句末降调收尾。"
+      }
     },
     {
       "id": "c11",
@@ -208,8 +303,22 @@
           "spoken": "ha-bm̩ / ham [ˈhaːbm̩]",
           "type": "assimilation",
           "note": "词尾 -en 与前双唇音 b 同化，口语中常连读为 ham。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "geschwommen",
+          "gegrillt"
+        ],
+        "contour": "↗",
+        "note": "两个过去分词重读，助动词与代词轻读压缩；分句未完微扬。"
+      }
     },
     {
       "id": "c12",
@@ -225,7 +334,15 @@
           "type": "elision",
           "note": "und 尾音 -d 弱读脱落，同时 haben 缩读为双唇鼻音收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Spaziergänge",
+          "gemacht"
+        ],
+        "contour": "↘",
+        "note": "名词与句末分词重读，连词与助动词轻读；句末降调收尾。"
+      }
     },
     {
       "id": "c13",
@@ -233,7 +350,15 @@
       "startTime": 34.84,
       "endTime": 36.64,
       "german": "– Das klingt schön.",
-      "chinese": "– 听起来真不错。"
+      "chinese": "– 听起来真不错。",
+      "rhythm": {
+        "stressed": [
+          "klingt",
+          "schön"
+        ],
+        "contour": "↘",
+        "note": "动词与形容词表语重读，代词Das轻读带过；陈述句降调。"
+      }
     },
     {
       "id": "c14",
@@ -249,7 +374,14 @@
           "type": "linking",
           "note": "habt 尾音 t 与人称代词 ihr 首元音连读，合并为一拍。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gefeiert"
+        ],
+        "contour": "↘",
+        "note": "句末分词重读，疑问词、助动词与代词轻读；特殊疑问降调。"
+      }
     },
     {
       "id": "c15",
@@ -265,7 +397,17 @@
           "type": "assimilation",
           "note": "助动词 haben 在语流中常省去 e 并同化为双唇鼻音 ham。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nähe",
+          "Hamburg",
+          "Cousine",
+          "übernachtet"
+        ],
+        "contour": "↘",
+        "note": "地点名词与分词重读，介词、冠词与助动词轻读；句末降调。"
+      }
     },
     {
       "id": "c16",
@@ -287,7 +429,17 @@
           "type": "elision",
           "note": "und 词尾 -d 在辅音 f 前弱读脱落，注意轻读并快速衔接。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schön",
+          "super",
+          "Wetter",
+          "Spaß"
+        ],
+        "contour": "↘",
+        "note": "形容词与核心名词重读，代词、动词与连词轻读；句末降调。"
+      }
     },
     {
       "id": "c17",
@@ -303,7 +455,17 @@
           "type": "elision",
           "note": "ist 尾音 -t 在辅音 s 前极易弱读脱落，近似只发 is。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "letzte",
+          "richtige",
+          "Urlaub",
+          "lange"
+        ],
+        "contour": "↗",
+        "note": "形容词、名词与副词重读，连词与系动词轻读；未完微扬。"
+      }
     },
     {
       "id": "c18",
@@ -325,7 +487,16 @@
           "type": "linking",
           "note": "wenn 尾鼻音 n 与 ich 首元音直接连读，省去中间停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sehen",
+          "wiederkomme",
+          "okay"
+        ],
+        "contour": "↗",
+        "note": "主要动词与结尾确认词okay重读，代词轻读；句末反问上扬。"
+      }
     },
     {
       "id": "c19",
@@ -333,7 +504,14 @@
       "startTime": 56.32,
       "endTime": 57.32,
       "german": "– Okay!",
-      "chinese": "– 好的！"
+      "chinese": "– 好的！",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↘",
+        "note": "单词回应重读干脆，表达爽快确认，句末降调收尾。"
+      }
     }
   ]
 }

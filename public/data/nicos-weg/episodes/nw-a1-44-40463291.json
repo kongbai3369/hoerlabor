@@ -19,7 +19,15 @@
           "type": "contraction",
           "note": "口语中 hast 与 du 常融合缩略，听感接近 haste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schrank",
+          "geschaut"
+        ],
+        "contour": "↗",
+        "note": "名词与过去分词重读，助动词介词轻读；一般疑问句上扬"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +35,14 @@
       "startTime": 13.32,
       "endTime": 14.44,
       "german": "– Ja.",
-      "chinese": "– 找过了。"
+      "chinese": "– 找过了。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单音节肯定回应清晰重读，短促降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -42,8 +57,23 @@
           "spoken": "Tas-ta-tu-ro-der [tastaˈtuːɐ̯‿ˈoːdɐ]",
           "type": "linking",
           "note": "前词尾音 -r 与 oder 首元音跨词连读，减弱喉塞音。"
+        },
+        {
+          "phrase": "Vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vielleicht",
+          "Tastatur",
+          "Drucker"
+        ],
+        "contour": "↗",
+        "note": "两个方位名词依次重读，介词冠词轻读压缩；疑问句上扬"
+      }
     },
     {
       "id": "c4",
@@ -51,7 +81,14 @@
       "startTime": 24.04,
       "endTime": 25.4,
       "german": "– Nichts!",
-      "chinese": "– 什么都没有！"
+      "chinese": "– 什么都没有！",
+      "rhythm": {
+        "stressed": [
+          "Nichts"
+        ],
+        "contour": "↘",
+        "note": "否定核心词单字强重读，干脆降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -73,7 +110,16 @@
           "type": "elision",
           "note": "口语中 sehe 词尾 -e 常弱读脱落，直接连成 seh-ich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Regal",
+          "sehe",
+          "nichts"
+        ],
+        "contour": "↘",
+        "note": "名词、动词与否定词重读，介词代词轻读，句末降调"
+      }
     },
     {
       "id": "c6",
@@ -95,7 +141,15 @@
           "type": "elision",
           "note": "口语中 nicht 词尾 -t 常弱读脱落，听感接近 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "da"
+        ],
+        "contour": "↘",
+        "note": "否定词与地点副词重读，系词代词及小品词wohl轻读降调"
+      }
     },
     {
       "id": "c7",
@@ -103,7 +157,17 @@
       "startTime": 31.8,
       "endTime": 34.04,
       "german": "– Doch, es muss da sein, ganz sicher.",
-      "chinese": "– 不，肯定就在这儿，绝对错不了。"
+      "chinese": "– 不，肯定就在这儿，绝对错不了。",
+      "rhythm": {
+        "stressed": [
+          "muss",
+          "da",
+          "ganz",
+          "sicher"
+        ],
+        "contour": "↘",
+        "note": "情态动词与sicher重读强调，代词系词轻读，降调收尾"
+      }
     },
     {
       "id": "c8",
@@ -119,7 +183,15 @@
           "type": "elision",
           "note": "einen 词尾 -en 常弱化压缩为单鼻音节奏，紧接 Moment。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Moment",
+          "bitte"
+        ],
+        "contour": "↘",
+        "note": "名词Moment与礼貌词重读，冠词einen轻读，降调"
+      }
     },
     {
       "id": "c9",
@@ -135,7 +207,14 @@
           "type": "contraction",
           "note": "快语速中 habe 省去词尾 -e 并与弱读 es 缩略连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gefunden"
+        ],
+        "contour": "↘",
+        "note": "句末过去分词gefunden强重读，主代词助动词轻读降调"
+      }
     },
     {
       "id": "c10",
@@ -151,7 +230,14 @@
           "type": "linking",
           "note": "das 尾音 s 与 ist 跨词连读，起句节奏紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fahrradladen"
+        ],
+        "contour": "↘",
+        "note": "句末复合名词首音节强重读，指示代词系词冠词轻读降调"
+      }
     },
     {
       "id": "c11",
@@ -159,7 +245,16 @@
       "startTime": 59.44,
       "endTime": 62.32,
       "german": "– Ja, stimmt. Aber vorübergehend geschlossen …",
-      "chinese": "– 对，没错。不过现在暂停营业……"
+      "chinese": "– 对，没错。不过现在暂停营业……",
+      "rhythm": {
+        "stressed": [
+          "stimmt",
+          "vorübergehend",
+          "geschlossen"
+        ],
+        "contour": "↗",
+        "note": "动词stimmt与状态词重读，小品词ja轻读，未完悬念上扬"
+      }
     },
     {
       "id": "c12",
@@ -167,7 +262,14 @@
       "startTime": 62.36,
       "endTime": 63.6,
       "german": "– Geschlossen?",
-      "chinese": "– 关门了？"
+      "chinese": "– 关门了？",
+      "rhythm": {
+        "stressed": [
+          "Geschlossen"
+        ],
+        "contour": "↗",
+        "note": "核心形容词词干重读，怀疑确认语调在句末明显上扬"
+      }
     },
     {
       "id": "c13",
@@ -183,7 +285,17 @@
           "type": "elision",
           "note": "快语速中 ist 和 nicht 词尾 -t 常双双弱读脱落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zu",
+          "Geschlossen",
+          "Yara",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "状态词与人名否定词依次重读，系词ist轻读，句末降调"
+      }
     },
     {
       "id": "c14",
@@ -205,7 +317,17 @@
           "type": "linking",
           "note": "元音间喉塞音弱化，wo 与 ist 连贯滑读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kann",
+          "nicht",
+          "Wo",
+          "Yara"
+        ],
+        "contour": "↘",
+        "note": "否定词与疑问词Wo及人名重读，特殊疑问句尾降调收尾"
+      }
     },
     {
       "id": "c15",
@@ -213,7 +335,14 @@
       "startTime": 71.88,
       "endTime": 73.24,
       "german": "– Endlich!",
-      "chinese": "– 终于好了！"
+      "chinese": "– 终于好了！",
+      "rhythm": {
+        "stressed": [
+          "Endlich"
+        ],
+        "contour": "↘",
+        "note": "副词首音节强重读表达松气感，句末干脆降调收尾"
+      }
     },
     {
       "id": "c16",
@@ -229,7 +358,15 @@
           "type": "elision",
           "note": "und 词尾 -d 在辅音 d 前常弱读脱落，直接连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Quittung",
+          "bitte"
+        ],
+        "contour": "↘",
+        "note": "名词Quittung重读突出，连词与定冠词轻读，降调收尾"
+      }
     },
     {
       "id": "c17",
@@ -245,7 +382,15 @@
           "type": "assimilation",
           "note": "schönen 词尾 -en 常弱化压缩为鼻音延长，顺接 Tag。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schönen",
+          "Tag"
+        ],
+        "contour": "↘",
+        "note": "形容词与名词Tag重读，句末副词noch轻带降调收尾"
+      }
     }
   ]
 }

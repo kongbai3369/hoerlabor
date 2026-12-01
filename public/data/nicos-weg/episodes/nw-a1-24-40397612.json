@@ -31,7 +31,17 @@
           "type": "linking",
           "note": "groß 尾音与 und 首元音顺滑连读，弱化喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sehe",
+          "nicht",
+          "groß",
+          "rot"
+        ],
+        "contour": "↘",
+        "note": "动词、否定词与两个形容词重读，停顿后降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -47,7 +57,14 @@
           "type": "linking",
           "note": "冠词 das 尾音 s 与 Auto 首元音连读，听感接近 da-sAuto。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Auto"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读，定冠词das轻读压缩，猜测降调"
+      }
     },
     {
       "id": "c3",
@@ -75,7 +92,17 @@
           "type": "elision",
           "note": "nicht 在辅音前常吞掉词尾 -t，轻读作 nich 再接 groß。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Auto",
+          "rot",
+          "groß",
+          "klein"
+        ],
+        "contour": "↘",
+        "note": "名词与三组对比形容词重读，功能词轻读降调"
+      }
     },
     {
       "id": "c4",
@@ -83,7 +110,14 @@
       "startTime": 30.36,
       "endTime": 31.48,
       "german": "– Das Haus.",
-      "chinese": "– 房子。"
+      "chinese": "– 房子。",
+      "rhythm": {
+        "stressed": [
+          "Haus"
+        ],
+        "contour": "↘",
+        "note": "核心名词单核重读，定冠词das轻读干脆降调"
+      }
     },
     {
       "id": "c5",
@@ -99,7 +133,15 @@
           "type": "elision",
           "note": "bist 词尾 -t 在辅音 d 前常弱化，快速滑向后面的 dran。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "richtig",
+          "dran"
+        ],
+        "contour": "↘",
+        "note": "肯定形容词与副词dran重读，代词系动词轻读降调"
+      }
     },
     {
       "id": "c6",
@@ -121,7 +163,17 @@
           "type": "linking",
           "note": "das 尾音 s 与 ist 首元音连读，整组发音轻快连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sehe",
+          "nicht",
+          "groß",
+          "klein"
+        ],
+        "contour": "↘",
+        "note": "动词与末尾形容词重读，停顿营造悬念后降调收尾"
+      }
     },
     {
       "id": "c7",
@@ -129,7 +181,15 @@
       "startTime": 42.6,
       "endTime": 44.72,
       "german": "– Ich glaube nicht …",
-      "chinese": "– 应该不是吧……"
+      "chinese": "– 应该不是吧……",
+      "rhythm": {
+        "stressed": [
+          "glaube",
+          "nicht"
+        ],
+        "contour": "↗",
+        "note": "动词与否定词重读，拖音未完微微上扬表迟疑"
+      }
     },
     {
       "id": "c8",
@@ -151,7 +211,17 @@
           "type": "linking",
           "note": "groß 尾音 ß 与 und 首元音连读，过渡自然顺滑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sehe",
+          "nicht",
+          "groß",
+          "gelb"
+        ],
+        "contour": "↘",
+        "note": "感叹后动词与末尾颜色形容词重读，降调收尾"
+      }
     },
     {
       "id": "c9",
@@ -159,7 +229,14 @@
       "startTime": 54.36,
       "endTime": 55.36,
       "german": "– Das Haus.",
-      "chinese": "– 房子。"
+      "chinese": "– 房子。",
+      "rhythm": {
+        "stressed": [
+          "Haus"
+        ],
+        "contour": "↘",
+        "note": "核心名词单核重读，定冠词das轻读肯定降调"
+      }
     },
     {
       "id": "c10",
@@ -167,7 +244,14 @@
       "startTime": 55.4,
       "endTime": 56.48,
       "german": "– Ja.",
-      "chinese": "– 对。"
+      "chinese": "– 对。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "肯定词单核轻重读，平稳降调简洁确认"
+      }
     },
     {
       "id": "c11",
@@ -183,7 +267,16 @@
           "type": "linking",
           "note": "hier 尾音轻滑连向 ist 首元音，听感接近 hie-rist。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hier",
+          "August-Straußberg-Gasse",
+          "23"
+        ],
+        "contour": "↘",
+        "note": "指示副词、街名复合词与门牌号重读，降调确认"
+      }
     },
     {
       "id": "c12",
@@ -199,7 +292,15 @@
           "type": "elision",
           "note": "ist 在冠词 der 前常弱读脱落词尾 -t，轻读为 is der。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wo",
+          "Fahrradladen"
+        ],
+        "contour": "↘",
+        "note": "疑问词与复合名词重读，连词系动词冠词轻读降调"
+      }
     },
     {
       "id": "c13",
@@ -215,7 +316,15 @@
           "type": "linking",
           "note": "hier 尾音与 ist 首元音连读，省去词间停顿，重音留在后面。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hier",
+          "Fahrradladen"
+        ],
+        "contour": "↘",
+        "note": "地点副词与复合名词重读，否定冠词轻读降调"
+      }
     },
     {
       "id": "c14",
@@ -230,8 +339,28 @@
           "spoken": "sin richtig [zɪn ˈʁɪçtɪç]",
           "type": "elision",
           "note": "sind 在辅音前常弱读脱落词尾 -d，读成轻快的 sin richtig。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "richtig"
+        ],
+        "contour": "↘",
+        "note": "肯定词与形容词重读，连词代词系动词轻读降调"
+      }
     },
     {
       "id": "c15",
@@ -253,7 +382,16 @@
           "type": "elision",
           "note": "连续功能词中 ist 和 nicht 词尾 -t 均常弱读脱落，接近 is nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sehe",
+          "nicht",
+          "da"
+        ],
+        "contour": "↘",
+        "note": "动词、否定词与地点副词da重读，降调收尾"
+      }
     },
     {
       "id": "c16",
@@ -274,8 +412,24 @@
           "spoken": "es gip [ɛs ɡɪp]",
           "type": "elision",
           "note": "口语中 gibt 词尾 -t 常轻化弱读，整体语速紧凑。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Adresse",
+          "falsch",
+          "wirklich",
+          "Fahrradladen"
+        ],
+        "contour": "↘",
+        "note": "名词、形容词与副词重读，功能词轻读压缩降调"
+      }
     },
     {
       "id": "c17",
@@ -291,7 +445,17 @@
           "type": "assimilation",
           "note": "tut 与双唇音 mir 紧密衔接，词尾 t 不爆破停顿，直接滑入下一词。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "tut",
+          "leid",
+          "Nico",
+          "Komm"
+        ],
+        "contour": "↘",
+        "note": "道歉核心词、人名与祈使动词重读，安抚降调收尾"
+      }
     }
   ]
 }

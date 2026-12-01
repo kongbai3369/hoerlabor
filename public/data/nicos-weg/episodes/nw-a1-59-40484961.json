@@ -11,7 +11,14 @@
       "startTime": 9.68,
       "endTime": 11.08,
       "german": "– So …",
-      "chinese": "– 好了……"
+      "chinese": "– 好了……",
+      "rhythm": {
+        "stressed": [
+          "So"
+        ],
+        "contour": "↗",
+        "note": "过渡副词略微拖长并轻声带起下文，句末语调微扬保留悬念。"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +34,15 @@
           "type": "assimilation",
           "note": "ist 词尾 t 与 toll 词首 t 合并，只做一次清塞音爆破。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hemd",
+          "toll"
+        ],
+        "contour": "↘",
+        "note": "名词与形容词表语重读，冠词与系动词轻读压缩；陈述句降调。"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +50,22 @@
       "startTime": 20.32,
       "endTime": 22.08,
       "german": "– Ja, das gefällt mir.",
-      "chinese": "– 嗯，我很喜欢。"
+      "chinese": "– 嗯，我很喜欢。",
+      "liaisons": [
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "gefällt"
+        ],
+        "contour": "↘",
+        "note": "核心动词重读，应答词Ja与两个代词轻读带过；陈述句降调。"
+      }
     },
     {
       "id": "c4",
@@ -51,7 +81,15 @@
           "type": "linking",
           "note": "Jacke 与 auch 间喉塞音弱化，前后元音顺滑过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Jacke",
+          "auch"
+        ],
+        "contour": "↗",
+        "note": "名词与副词auch重读，定冠词Die轻读；省略疑问句末上扬。"
+      }
     },
     {
       "id": "c5",
@@ -59,7 +97,14 @@
       "startTime": 26.0,
       "endTime": 27.04,
       "german": "– Super.",
-      "chinese": "– 超赞。"
+      "chinese": "– 超赞。",
+      "rhythm": {
+        "stressed": [
+          "Super"
+        ],
+        "contour": "↘",
+        "note": "单词评价首音节重读，语气肯定干脆，句末自然降调收尾。"
+      }
     },
     {
       "id": "c6",
@@ -75,7 +120,15 @@
           "type": "elision",
           "note": "ist 词尾 t 在辅音 b 前弱读脱落，使语流更加紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "besser"
+        ],
+        "contour": "↘",
+        "note": "否定词与比较级表语重读，代词与系动词轻读；陈述句降调。"
+      }
     },
     {
       "id": "c7",
@@ -83,7 +136,14 @@
       "startTime": 33.72,
       "endTime": 35.04,
       "german": "Wie süß!",
-      "chinese": "好可爱啊！"
+      "chinese": "好可爱啊！",
+      "rhythm": {
+        "stressed": [
+          "süß"
+        ],
+        "contour": "↘",
+        "note": "形容词süß重读突出感叹，感叹词Wie轻读带过；句末降调。"
+      }
     },
     {
       "id": "c8",
@@ -99,7 +159,15 @@
           "type": "contraction",
           "note": "findest 与 du 口语合并，t 与 d 融合常听作 findeste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "findest",
+          "Farbe"
+        ],
+        "contour": "↘",
+        "note": "动词与名词重读，疑问词、代词与定冠词轻读；特殊疑问降调。"
+      }
     },
     {
       "id": "c9",
@@ -107,7 +175,14 @@
       "startTime": 38.12,
       "endTime": 39.52,
       "german": "Für mich!",
-      "chinese": "这件归我了！"
+      "chinese": "这件归我了！",
+      "rhythm": {
+        "stressed": [
+          "mich"
+        ],
+        "contour": "↘",
+        "note": "对比重音落在代词mich上，介词Für轻读压缩；感叹句降调。"
+      }
     },
     {
       "id": "c10",
@@ -123,7 +198,15 @@
           "type": "contraction",
           "note": "findest 与 du 口语融合，t 与 d 合并顺滑带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "findest",
+          "Hemd"
+        ],
+        "contour": "↘",
+        "note": "动词与名词重读，疑问词、代词及冠词轻读压缩；特殊疑问降调。"
+      }
     },
     {
       "id": "c11",
@@ -139,7 +222,15 @@
           "type": "assimilation",
           "note": "kostet 尾音 t 在 d 前弱化同化，避免生硬停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "viel",
+          "kostet"
+        ],
+        "contour": "↘",
+        "note": "程度副词与动词重读，疑问词与代词轻读带过；特殊疑问降调。"
+      }
     },
     {
       "id": "c12",
@@ -147,7 +238,15 @@
       "startTime": 48.32,
       "endTime": 49.64,
       "german": "– 25 Euro.",
-      "chinese": "– 25 欧元。"
+      "chinese": "– 25 欧元。",
+      "rhythm": {
+        "stressed": [
+          "25",
+          "Euro"
+        ],
+        "contour": "↘",
+        "note": "数词与货币单位名词重读，节拍清晰均衡，句末降调收尾。"
+      }
     },
     {
       "id": "c13",
@@ -163,7 +262,14 @@
           "type": "elision",
           "note": "ist 词尾 t 在 d 前常弱读脱落，直接连读后面的 das。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "okay"
+        ],
+        "contour": "↗",
+        "note": "表语okay核心重读，系动词与代词轻读压缩；一般疑问句上扬。"
+      }
     },
     {
       "id": "c14",
@@ -179,7 +285,14 @@
           "type": "linking",
           "note": "das 尾音 s 连 ist，ist 尾音 t 连 okay 元音，三词连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "okay"
+        ],
+        "contour": "↘",
+        "note": "句末表语重读，应答词Ja、代词与系动词轻读；陈述句降调。"
+      }
     },
     {
       "id": "c15",
@@ -187,7 +300,14 @@
       "startTime": 52.48,
       "endTime": 53.64,
       "german": "– Super!",
-      "chinese": "– 太棒了！"
+      "chinese": "– 太棒了！",
+      "rhythm": {
+        "stressed": [
+          "Super"
+        ],
+        "contour": "↘",
+        "note": "单词赞叹首音节重读，语气积极轻快，句末降调自然收尾。"
+      }
     },
     {
       "id": "c16",
@@ -203,7 +323,15 @@
           "type": "assimilation",
           "note": "steht 词尾 t 与 dir 声母 d 同化合并，只保留一次爆破。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "steht",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "动词与副词gut重读，代词Das与dir轻读；感叹句降调。"
+      }
     },
     {
       "id": "c17",
@@ -219,7 +347,15 @@
           "type": "linking",
           "note": "passt 词尾 t 与 auch 弱化喉塞音直接连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "passt",
+          "auch"
+        ],
+        "contour": "↘",
+        "note": "动词与副词auch重读，小品词与代词轻读压缩；陈述句降调。"
+      }
     },
     {
       "id": "c18",
@@ -235,7 +371,15 @@
           "type": "contraction",
           "note": "findest 与 du 口语常融合缩略为 findeste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "findest",
+          "Pullover"
+        ],
+        "contour": "↘",
+        "note": "动词与名词重读，疑问词、代词与冠词轻读；特殊疑问句降调。"
+      }
     },
     {
       "id": "c19",
@@ -243,7 +387,14 @@
       "startTime": 70.84,
       "endTime": 71.84,
       "german": "– Schön.",
-      "chinese": "– 挺好看的。"
+      "chinese": "– 挺好看的。",
+      "rhythm": {
+        "stressed": [
+          "Schön"
+        ],
+        "contour": "↘",
+        "note": "单词评价形容词重读，音高平稳略沉，句末降调自然收尾。"
+      }
     },
     {
       "id": "c20",
@@ -265,7 +416,17 @@
           "type": "linking",
           "note": "Hemd 词尾清化 t 与 an 弱化喉塞音直接连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Probier",
+          "andere",
+          "Hemd",
+          "an"
+        ],
+        "contour": "↘",
+        "note": "可分动词词干前缀与名词词组重读，小品词mal轻读；降调收尾。"
+      }
     },
     {
       "id": "c21",
@@ -281,7 +442,14 @@
           "type": "elision",
           "note": "ist 词尾 t 在 d 前弱读脱落，顺滑带出后面的 das。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Größe"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读，疑问词Welche与系动词代词轻读；特殊疑问降调。"
+      }
     },
     {
       "id": "c22",
@@ -297,7 +465,15 @@
           "type": "elision",
           "note": "nicht 词尾 t 在句末弱读轻化或脱落，读作 nich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "实义动词与否定副词重读，主语代词ich轻读；陈述句降调。"
+      }
     },
     {
       "id": "c23",
@@ -305,7 +481,14 @@
       "startTime": 81.36,
       "endTime": 82.48,
       "german": "– L.",
-      "chinese": "– L 码。"
+      "chinese": "– L 码。",
+      "rhythm": {
+        "stressed": [
+          "L"
+        ],
+        "contour": "↘",
+        "note": "单个尺码字母清晰重读，发音干脆利落，句末降调收尾。"
+      }
     },
     {
       "id": "c24",
@@ -327,7 +510,17 @@
           "type": "linking",
           "note": "das 尾音 s 与 ist 弱化喉塞音连读，ist 尾音轻读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Probier",
+          "M",
+          "an",
+          "groß"
+        ],
+        "contour": "↘",
+        "note": "动词词干、尺码与形容词重读，小品词mal与系动词轻读；降调。"
+      }
     },
     {
       "id": "c25",
@@ -343,7 +536,17 @@
           "type": "assimilation",
           "note": "steht 尾音 t 与 dir 声母 d 发生同化合并。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Jacke",
+          "steht",
+          "sehr",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "名词、动词与程度副词重读，小品词与冠代词轻读；陈述句降调。"
+      }
     },
     {
       "id": "c26",
@@ -359,7 +562,15 @@
           "type": "elision",
           "note": "finde 词尾 -e 弱化脱落，d 与 ich 直接连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "finde",
+          "schön"
+        ],
+        "contour": "↘",
+        "note": "动词与形容词重读，指示代词与人称代词轻读压缩；句末降调。"
+      }
     },
     {
       "id": "c27",
@@ -367,7 +578,16 @@
       "startTime": 98.92,
       "endTime": 99.88,
       "german": "So! Bitte schön.",
-      "chinese": "好了，请拿好。"
+      "chinese": "好了，请拿好。",
+      "rhythm": {
+        "stressed": [
+          "So",
+          "Bitte",
+          "schön"
+        ],
+        "contour": "↘",
+        "note": "感叹副词与礼貌套语重读，节奏明快利落，句末降调收尾。"
+      }
     },
     {
       "id": "c28",
@@ -383,7 +603,15 @@
           "type": "assimilation",
           "note": "vielen 词尾 -en 弱化同化为鼻音成音节 [ln̩]。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Vielen",
+          "Dank"
+        ],
+        "contour": "↘",
+        "note": "致谢短语修饰词与名词重读，语气诚恳平稳，句末降调收尾。"
+      }
     },
     {
       "id": "c29",
@@ -404,8 +632,24 @@
           "spoken": "nichs kaufen [nɪçs ˈkaʊ̯fn̩]",
           "type": "elision",
           "note": "nichts 中的 t 常弱读省去，由 chs 直接过渡到 kaufen。"
+        },
+        {
+          "phrase": "Eigentlich",
+          "spoken": "ei(g)n-tlich [ˈaɪ̯ɡn̩tlɪç]",
+          "type": "elision",
+          "note": "多音节词内部在快语速中常弱化中间音节并轻读 -t-，整体紧凑带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Eigentlich",
+          "gar",
+          "nichts",
+          "kaufen"
+        ],
+        "contour": "↘",
+        "note": "副词、否定词组与不定式重读，情态动词与代词轻读；句末降调。"
+      }
     },
     {
       "id": "c30",
@@ -413,7 +657,14 @@
       "startTime": 104.8,
       "endTime": 106.6,
       "german": "– Aber die Jacke …",
-      "chinese": "– 可那件夹克……"
+      "chinese": "– 可那件夹克……",
+      "rhythm": {
+        "stressed": [
+          "Jacke"
+        ],
+        "contour": "↗",
+        "note": "核心名词Jacke重读，连词与定冠词轻读；话语未完语调微扬。"
+      }
     },
     {
       "id": "c31",
@@ -429,7 +680,17 @@
           "type": "assimilation",
           "note": "steht 词尾 t 与 dir 声母 d 合并同化，听感流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Jacke",
+          "steht",
+          "sehr",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "名词、动词与修饰副词重读，冠词与代词轻读带过；陈述句降调。"
+      }
     },
     {
       "id": "c32",
@@ -437,7 +698,15 @@
       "startTime": 110.4,
       "endTime": 112.04,
       "german": "– Das hat Spaß gemacht.",
-      "chinese": "– 今天逛得很开心。"
+      "chinese": "– 今天逛得很开心。",
+      "rhythm": {
+        "stressed": [
+          "Spaß",
+          "gemacht"
+        ],
+        "contour": "↘",
+        "note": "名词Spaß与过去分词重读，代词与助动词轻读；陈述句降调。"
+      }
     },
     {
       "id": "c33",
@@ -453,7 +722,15 @@
           "type": "assimilation",
           "note": "b 清化与双唇音 m 同部位顺滑连接，几乎无停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gib",
+          "Hand"
+        ],
+        "contour": "↘",
+        "note": "祈使动词与名词Hand重读，小品词mal与物主代词轻读；降调。"
+      }
     },
     {
       "id": "c34",
@@ -461,7 +738,14 @@
       "startTime": 119.48,
       "endTime": 120.8,
       "german": "Nein …",
-      "chinese": "别……"
+      "chinese": "别……",
+      "rhythm": {
+        "stressed": [
+          "Nein"
+        ],
+        "contour": "↗",
+        "note": "否定词略带迟疑拉长，语气未尽而悬停，句末语调微扬。"
+      }
     },
     {
       "id": "c35",
@@ -476,8 +760,22 @@
           "spoken": "ein-kau-fn̩ [ˈaɪ̯nkaʊ̯fn̩]",
           "type": "assimilation",
           "note": "词尾 -en 弱化同化为唇齿鼻音成音节 [fn̩]。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wieder",
+          "einkaufen"
+        ],
+        "contour": "↘",
+        "note": "副词与实义动词重读，代词与小品词mal轻读；句末降调。"
+      }
     },
     {
       "id": "c36",
@@ -493,7 +791,14 @@
           "type": "linking",
           "note": "wo 与 ist 间喉塞音弱化连读，ist 尾音 t 常轻读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tasche"
+        ],
+        "contour": "↘",
+        "note": "名词Tasche重读，疑问词与系代词轻读；特殊疑问降调。"
+      }
     },
     {
       "id": "c37",
@@ -501,7 +806,15 @@
       "startTime": 135.24,
       "endTime": 136.48,
       "german": "– Da vorne!",
-      "chinese": "– 在前面那儿！"
+      "chinese": "– 在前面那儿！",
+      "rhythm": {
+        "stressed": [
+          "Da",
+          "vorne"
+        ],
+        "contour": "↘",
+        "note": "指示地点副词组重读，语气指向明确，句末降调干脆收尾。"
+      }
     }
   ]
 }

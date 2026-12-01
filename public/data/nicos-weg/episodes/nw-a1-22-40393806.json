@@ -19,7 +19,14 @@
           "type": "elision",
           "note": "快语速中 ist 词尾 -t 在 das 前常弱读脱落，顺滑读作 is-das。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "was"
+        ],
+        "contour": "↘",
+        "note": "疑问词was重读，话语词与系动词轻读，降调提问"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +48,14 @@
           "type": "linking",
           "note": "ist 词尾 t 直接与 eine 首元音连读，弱化喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tafel"
+        ],
+        "contour": "↘",
+        "note": "核心名词Tafel重读，指示代词冠词轻读降调"
+      }
     },
     {
       "id": "c3",
@@ -57,7 +71,17 @@
           "type": "contraction",
           "note": "口语中 kannst du 常融合成一体，du 弱化为轻读音节。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sehr",
+          "gut",
+          "Kannst",
+          "buchstabieren"
+        ],
+        "contour": "↗",
+        "note": "评价语降调后，情态动词与不定式重读，升调请求"
+      }
     },
     {
       "id": "c4",
@@ -65,7 +89,14 @@
       "startTime": 14.12,
       "endTime": 17.16,
       "german": "– T-A-F-E-L.",
-      "chinese": "– T-A-F-E-L。"
+      "chinese": "– T-A-F-E-L。",
+      "rhythm": {
+        "stressed": [
+          "T-A-F-E-L"
+        ],
+        "contour": "↘",
+        "note": "逐个字母清晰分读重读，末字母L降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -73,7 +104,15 @@
       "startTime": 17.4,
       "endTime": 18.96,
       "german": "– Super, Rana.",
-      "chinese": "– 太棒了，拉娜。"
+      "chinese": "– 太棒了，拉娜。",
+      "rhythm": {
+        "stressed": [
+          "Super",
+          "Rana"
+        ],
+        "contour": "↘",
+        "note": "评价形容词与人名重读，赞许语气降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -81,7 +120,14 @@
       "startTime": 19.04,
       "endTime": 20.08,
       "german": "– Der Tafel.",
-      "chinese": "– der Tafel（黑板）。"
+      "chinese": "– der Tafel（黑板）。",
+      "rhythm": {
+        "stressed": [
+          "Tafel"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读，误用的定冠词轻带，降调收尾"
+      }
     },
     {
       "id": "c7",
@@ -103,7 +149,16 @@
           "type": "assimilation",
           "note": "日常高频搭配，两词紧密连缀如同一词，中间不作停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Entschuldigung",
+          "kannst",
+          "wiederholen"
+        ],
+        "contour": "↗",
+        "note": "礼貌致歉后动词重读，noch mal轻读升调"
+      }
     },
     {
       "id": "c8",
@@ -111,7 +166,14 @@
       "startTime": 22.56,
       "endTime": 23.92,
       "german": "– Das Tafel?",
-      "chinese": "– das Tafel（黑板）？"
+      "chinese": "– das Tafel（黑板）？",
+      "rhythm": {
+        "stressed": [
+          "Tafel"
+        ],
+        "contour": "↗",
+        "note": "核心名词重读，冠词轻读，不确定尝试故句末升调"
+      }
     },
     {
       "id": "c9",
@@ -119,7 +181,14 @@
       "startTime": 24.16,
       "endTime": 25.6,
       "german": "– Die Tafel.",
-      "chinese": "– 是 die Tafel（黑板）。"
+      "chinese": "– 是 die Tafel（黑板）。",
+      "rhythm": {
+        "stressed": [
+          "Tafel"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读，冠词清楚但不抢重音，降调纠正"
+      }
     },
     {
       "id": "c10",
@@ -134,8 +203,24 @@
           "spoken": "un-dArtikel [ʊnt‿aʁˈtiːkl̩]",
           "type": "linking",
           "note": "und 尾音与 Artikel 首元音直接连读，弱化喉塞音使节奏更流畅。"
+        },
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nomen",
+          "Artikel",
+          "immer",
+          "zusammen"
+        ],
+        "contour": "↘",
+        "note": "两个语法名词与副词重读，连词轻读，引出下文降调"
+      }
     },
     {
       "id": "c11",
@@ -143,7 +228,16 @@
       "startTime": 29.48,
       "endTime": 33.96,
       "german": "der Stuhl, die Tafel, das Buch.",
-      "chinese": "椅子（der Stuhl）、黑板（die Tafel）、书（das Buch）。"
+      "chinese": "椅子（der Stuhl）、黑板（die Tafel）、书（das Buch）。",
+      "rhythm": {
+        "stressed": [
+          "Stuhl",
+          "Tafel",
+          "Buch"
+        ],
+        "contour": "↘",
+        "note": "三个名词依次重读，定冠词轻读压缩，末项降调"
+      }
     },
     {
       "id": "c12",
@@ -165,7 +259,17 @@
           "type": "linking",
           "note": "介词 mit 尾音 t 与 Artikeln 开头元音连读，不作硬性断句。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kennt",
+          "andere",
+          "Nomen",
+          "Artikeln"
+        ],
+        "contour": "↗",
+        "note": "动词、形容词与名词重读，介词代词轻读，句末升调"
+      }
     },
     {
       "id": "c13",
@@ -173,7 +277,14 @@
       "startTime": 36.16,
       "endTime": 37.76,
       "german": "– Die Tasche!",
-      "chinese": "– 包（die Tasche）！"
+      "chinese": "– 包（die Tasche）！",
+      "rhythm": {
+        "stressed": [
+          "Tasche"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读，定冠词die轻读压缩，回答降调"
+      }
     },
     {
       "id": "c14",
@@ -181,7 +292,15 @@
       "startTime": 37.8,
       "endTime": 39.52,
       "german": "– Richtig. Die Tasche.",
-      "chinese": "– 答对了，包（die Tasche）。"
+      "chinese": "– 答对了，包（die Tasche）。",
+      "rhythm": {
+        "stressed": [
+          "Richtig",
+          "Tasche"
+        ],
+        "contour": "↘",
+        "note": "肯定词与核心名词先后重读，冠词轻读，双降调"
+      }
     },
     {
       "id": "c15",
@@ -209,7 +328,16 @@
           "type": "linking",
           "note": "ist 词尾 t 与 auch 开头元音连读，听感接近 is-tauch。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tasche",
+          "auch",
+          "Tasche"
+        ],
+        "contour": "↘",
+        "note": "名词重读，第二句对比副词auch重读，降调收尾"
+      }
     },
     {
       "id": "c16",
@@ -225,7 +353,15 @@
           "type": "linking",
           "note": "das 与 ist 自然连读，注意 ist 在句中多为非重读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tasche",
+          "Jenny"
+        ],
+        "contour": "↘",
+        "note": "名词与物主名重读，冠词介词轻读压缩降调收尾"
+      }
     },
     {
       "id": "c17",
@@ -233,7 +369,14 @@
       "startTime": 51.8,
       "endTime": 54.32,
       "german": "Die Tasche, eine Tasche.",
-      "chinese": "这个包（die Tasche），一个包（eine Tasche）。"
+      "chinese": "这个包（die Tasche），一个包（eine Tasche）。",
+      "rhythm": {
+        "stressed": [
+          "Tasche"
+        ],
+        "contour": "↘",
+        "note": "对比定冠词与不定冠词搭配，名词重读降调收尾"
+      }
     },
     {
       "id": "c18",
@@ -249,7 +392,16 @@
           "type": "elision",
           "note": "und 在辅音 j 前常弱读脱落词尾 -d，直接读成 un 再接 jetzt。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "jetzt",
+          "Post-its",
+          "schreiben"
+        ],
+        "contour": "↘",
+        "note": "时间副词、名词与动词重读，功能词轻读，指令降调"
+      }
     },
     {
       "id": "c19",
@@ -257,7 +409,15 @@
       "startTime": 57.88,
       "endTime": 59.56,
       "german": "Das Wörterbuch hilft.",
-      "chinese": "词典能帮上忙。"
+      "chinese": "词典能帮上忙。",
+      "rhythm": {
+        "stressed": [
+          "Wörterbuch",
+          "hilft"
+        ],
+        "contour": "↘",
+        "note": "复合名词与动词重读，定冠词das轻读平稳降调"
+      }
     }
   ]
 }

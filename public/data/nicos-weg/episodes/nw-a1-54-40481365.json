@@ -24,8 +24,23 @@
           "spoken": "da-sist [das‿ɪst]",
           "type": "linking",
           "note": "das 尾音 s 与 ist 首元音连读，常进一步弱读为 da-sis。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tasche",
+          "mitnehmen",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "核心名词否定与可分动词重读，连词代词冠词轻读，感叹降调"
+      }
     },
     {
       "id": "c2",
@@ -47,7 +62,15 @@
           "type": "assimilation",
           "note": "词尾 -en 省略元音 e，与 d 同化连成成音节鼻音 n̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Doch",
+          "gefunden"
+        ],
+        "contour": "↘",
+        "note": "反驳肯定词Doch与过去分词重读，人称与助动词轻读，降调"
+      }
     },
     {
       "id": "c3",
@@ -63,7 +86,15 @@
           "type": "linking",
           "note": "gehört 尾音 t 与 uns 首元音连读，避免元音前生硬停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gehört",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "实义动词与句末否定词重读，连词与人称代词轻读，句末降调"
+      }
     },
     {
       "id": "c4",
@@ -78,8 +109,23 @@
           "spoken": "brau-chn̩ [ˈbʁaʊ̯xn̩]",
           "type": "assimilation",
           "note": "词尾 -en 弱化省去元音 e，在 ch 后直接发成成音节鼻音 n̩。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nehmen",
+          "nur",
+          "brauchen"
+        ],
+        "contour": "↘",
+        "note": "核心动词与限制副词重读，人称与关系代词轻读，陈述降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -94,8 +140,22 @@
           "spoken": "brau-chn̩ [ˈbʁaʊ̯xn̩]",
           "type": "assimilation",
           "note": "词尾 -en 弱读缩成成音节鼻音 n̩，句末收音短促自然。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nur",
+          "brauchen"
+        ],
+        "contour": "↘",
+        "note": "强调副词与动词重读呼应，关系代词与人称轻读，感叹降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -116,8 +176,24 @@
           "spoken": "wir-des [vɪʁt‿əs]",
           "type": "linking",
           "note": "wird 尾音与弱读的 es 连读，注意把代词轻带过去即可。"
+        },
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Oktober",
+          "kalt",
+          "November",
+          "kälter"
+        ],
+        "contour": "↗",
+        "note": "月份名词与形容词比较级重读，介词系动词轻读，未完从句微扬"
+      }
     },
     {
       "id": "c7",
@@ -139,7 +215,15 @@
           "type": "elision",
           "note": "nicht 尾音 -t 在辅音 f 前常脱落，后词词尾弱读为 n̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "frieren"
+        ],
+        "contour": "↘",
+        "note": "否定词与核心动词重读，连词代词与情态动词轻读，感叹降调"
+      }
     },
     {
       "id": "c8",
@@ -155,7 +239,17 @@
           "type": "linking",
           "note": "war 与非重读的 es 顺滑连读，不刻意停顿发喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "letzten",
+          "Jahr",
+          "schlimm",
+          "Kälte"
+        ],
+        "contour": "↘",
+        "note": "时间名词形容词与名词重读，介词系动词与冠词轻读，句末降调"
+      }
     },
     {
       "id": "c9",
@@ -171,7 +265,16 @@
           "type": "elision",
           "note": "und 词尾 -d 在辅音 j 前常弱读脱落，仅留鼻音 n 过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Besonders",
+          "Dezember",
+          "Januar"
+        ],
+        "contour": "↘",
+        "note": "程度副词与月份名词重读，介词与连词轻读压缩，句末降调收尾"
+      }
     },
     {
       "id": "c10",
@@ -192,8 +295,24 @@
           "spoken": "käl-tes-tn̩ [ˈkɛltəstn̩]",
           "type": "assimilation",
           "note": "最高级词尾 -en 弱读省去 e，直接由 t 过渡到鼻音 n̩。"
+        },
+        {
+          "phrase": "immer",
+          "spoken": "imma [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Dezember",
+          "Januar",
+          "immer",
+          "kältesten"
+        ],
+        "contour": "↘",
+        "note": "月份与形容词最高级重读，介词系动词与冠词轻读，感叹降调"
+      }
     },
     {
       "id": "c11",
@@ -215,7 +334,15 @@
           "type": "linking",
           "note": "词尾央元音 -er 与 als 平滑衔接，弱化元音间的顿挫感。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schöner",
+          "Hemd"
+        ],
+        "contour": "↘",
+        "note": "比较级形容词与名词重读，指示代词系动词与物主代词轻读，降调"
+      }
     },
     {
       "id": "c12",
@@ -231,7 +358,15 @@
           "type": "elision",
           "note": "ist 词尾 -t 在辅音 j 前常脱落，读成短促的 is ja。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hemd",
+          "alt"
+        ],
+        "contour": "↘",
+        "note": "名词与表语形容词重读，小品词ja与副词代词轻读，句末降调"
+      }
     },
     {
       "id": "c13",
@@ -247,7 +382,14 @@
           "type": "assimilation",
           "note": "词尾 -en 在软腭音 g 后常同化为软腭鼻音 ŋ̍，不发元音 e。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Deswegen"
+        ],
+        "contour": "↘",
+        "note": "因果副词单字重读强调，重音落于首音节，理由明确降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -269,7 +411,16 @@
           "type": "linking",
           "note": "brauch 尾音 ch 与冠词 ein 连读，冠词轻读即可。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "brauch",
+          "neues",
+          "Frühling"
+        ],
+        "contour": "↘",
+        "note": "动词形容词与季节名词重读，代词冠词与介词轻读，感叹降调"
+      }
     },
     {
       "id": "c15",
@@ -285,7 +436,15 @@
           "type": "linking",
           "note": "nimm 与代词 es 紧促连读，日常口语常直接缩读成 nimms。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nimm",
+          "mit"
+        ],
+        "contour": "↘",
+        "note": "重复祈使句重读动词与可分前缀，代词es弱读，催促降调收尾"
+      }
     },
     {
       "id": "c16",
@@ -300,8 +459,22 @@
           "spoken": "brau-chn̩ [ˈbʁaʊ̯xn̩]",
           "type": "assimilation",
           "note": "词尾 -en 省略元音 e，直接同化为成音节鼻音 n̩ 收尾。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nur",
+          "brauchen"
+        ],
+        "contour": "↘",
+        "note": "限制副词与实义动词重读，连词与人称代词轻读，克制降调收尾"
+      }
     }
   ]
 }

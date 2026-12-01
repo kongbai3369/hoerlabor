@@ -25,7 +25,17 @@
           "type": "assimilation",
           "note": "词尾 -en 在 t 后弱化为成音节鼻音 [n̩]，干脆收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Yanis",
+          "Süßigkeiten",
+          "lieber",
+          "Obst"
+        ],
+        "contour": "↘",
+        "note": "呼语、对比副词与食物名词重读，功能词与so轻读；降调"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +51,16 @@
           "type": "linking",
           "note": "es 词尾 s 与 ist 词首元音连读，消除喉塞音停顿，听感像 e-sist。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kein",
+          "Obst",
+          "da"
+        ],
+        "contour": "↘",
+        "note": "否定词、名词与表语da重读，形式主语与系动词轻读；降调"
+      }
     },
     {
       "id": "c3",
@@ -57,7 +76,16 @@
           "type": "assimilation",
           "note": "kaufen 词尾 -en 在唇齿音 f 后弱读脱落元音 e，直接带出鼻音收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wer",
+          "Obst",
+          "kaufen"
+        ],
+        "contour": "↘",
+        "note": "疑问词与核心宾语动词重读，情态动词轻读，特殊疑问句降调"
+      }
     },
     {
       "id": "c4",
@@ -65,7 +93,14 @@
       "startTime": 21.0,
       "endTime": 22.08,
       "german": "– Yanis!",
-      "chinese": "– 雅尼斯！"
+      "chinese": "– 雅尼斯！",
+      "rhythm": {
+        "stressed": [
+          "Yanis"
+        ],
+        "contour": "↘",
+        "note": "人名首音节重读，点明回答对象，语调果断下沉收尾"
+      }
     },
     {
       "id": "c5",
@@ -73,7 +108,15 @@
       "startTime": 22.52,
       "endTime": 24.08,
       "german": "– Oh, stimmt.",
-      "chinese": "– 哦，对哦。"
+      "chinese": "– 哦，对哦。",
+      "rhythm": {
+        "stressed": [
+          "Oh",
+          "stimmt"
+        ],
+        "contour": "↘",
+        "note": "感叹词与确认动词重读，顿悟停顿自然，句末降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -95,7 +138,17 @@
           "type": "elision",
           "note": "habe 词尾 -e 在非重读的 es 前弱化，常连读压缩成轻快的 hab-es。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Äpfel",
+          "Bananen",
+          "Birnen",
+          "vergessen"
+        ],
+        "contour": "↘",
+        "note": "并列水果名词与句末过去分词重读，助动词与代词轻读；降调"
+      }
     },
     {
       "id": "c7",
@@ -117,7 +170,17 @@
           "type": "linking",
           "note": "doch 词尾擦音与 auch 词首双元音连读，减少喉塞音断开感。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fleisch",
+          "Gemüse",
+          "Grill",
+          "gesund"
+        ],
+        "contour": "↘",
+        "note": "名词与形容词重读，小品词doch与介词连词轻读压缩；降调"
+      }
     },
     {
       "id": "c8",
@@ -133,7 +196,15 @@
           "type": "linking",
           "note": "两个相邻元音连读滑音，快语速中常弱化喉塞音，听感接近 so‿ein。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "leckerer",
+          "Kartoffelsalat"
+        ],
+        "contour": "↗",
+        "note": "形容词与复合名词重读，功能词与so ein轻读；尾音微扬留白"
+      }
     },
     {
       "id": "c9",
@@ -155,7 +226,17 @@
           "type": "elision",
           "note": "nicht 词尾 -t 在句中常弱读脱落，轻读为 nich，重音留给后面的 dick。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kartoffelsalat",
+          "gar",
+          "nicht",
+          "dick"
+        ],
+        "contour": "↘",
+        "note": "复合名词与强化否定结构及形容词重读，语气词轻读；句末降调"
+      }
     },
     {
       "id": "c10",
@@ -171,7 +252,14 @@
           "type": "contraction",
           "note": "介词 in 与定冠词 dem 缩略融合为 im，在句中轻读带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Urlaub"
+        ],
+        "contour": "↘",
+        "note": "核心名词Urlaub重读，代词、doch与介词缩略轻读；降调"
+      }
     },
     {
       "id": "c11",
@@ -193,7 +281,17 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音 [n̩]，省去中间的 e，节奏紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "Urlaub",
+          "spielen",
+          "Fußball"
+        ],
+        "contour": "↘",
+        "note": "否定词与对比名词重读，代词与介词轻读压缩；句末降调有力"
+      }
     },
     {
       "id": "c12",
@@ -209,7 +307,16 @@
           "type": "assimilation",
           "note": "essen 词尾 -en 弱化为成音节鼻音 [n̩]，顺滑衔接后面的 wir。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "morgen",
+          "essen",
+          "gesund"
+        ],
+        "contour": "↘",
+        "note": "时间副词、动词与形容词重读，介词与代词wir轻读；降调"
+      }
     },
     {
       "id": "c13",
@@ -217,7 +324,15 @@
       "startTime": 50.92,
       "endTime": 53.28,
       "german": "– Au! Ah!",
-      "chinese": "– 哎呦！啊！"
+      "chinese": "– 哎呦！啊！",
+      "rhythm": {
+        "stressed": [
+          "Au",
+          "Ah"
+        ],
+        "contour": "↘",
+        "note": "痛呼感叹词短促重读，语气直接强烈，句末降调收尾"
+      }
     }
   ]
 }

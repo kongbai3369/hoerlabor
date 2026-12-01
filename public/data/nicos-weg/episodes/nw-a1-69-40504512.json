@@ -18,8 +18,24 @@
           "spoken": "geh-tes / geht's [ɡeːt‿əs]",
           "type": "linking",
           "note": "geht 尾音 t 与弱读 es 连读，省去喉塞音，快语速常近乎 geht's。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Alles",
+          "okay",
+          "Geht",
+          "gut"
+        ],
+        "contour": "↗",
+        "note": "核心疑问实词重读，人称代词es dir轻读压缩；疑问句上扬"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +43,15 @@
       "startTime": 15.36,
       "endTime": 17.0,
       "german": "– Ich habe Schmerzen.",
-      "chinese": "– 我好疼。"
+      "chinese": "– 我好疼。",
+      "rhythm": {
+        "stressed": [
+          "habe",
+          "Schmerzen"
+        ],
+        "contour": "↘",
+        "note": "宾语名词Schmerzen主重读，代词轻读带过；陈述句降调"
+      }
     },
     {
       "id": "c3",
@@ -49,7 +73,15 @@
           "type": "linking",
           "note": "mal 尾音 l 直接滑向副词 an 的元音，消除停顿感，轻快收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sehen",
+          "an"
+        ],
+        "contour": "↘",
+        "note": "可分动词词干与重读前缀an重读，代词与mal轻读；降调"
+      }
     },
     {
       "id": "c4",
@@ -70,8 +102,24 @@
           "spoken": "is-tes [ɪst‿əs]",
           "type": "linking",
           "note": "疑问句首 ist 与 es 连读，s 与 t 顺滑过渡，不单独重读。"
+        },
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "genau",
+          "weh",
+          "Knie",
+          "Bein"
+        ],
+        "contour": "↘",
+        "note": "副词、疼痛词及部位名词重读，denn轻读；前扬后降收尾"
+      }
     },
     {
       "id": "c5",
@@ -79,7 +127,14 @@
       "startTime": 22.4,
       "endTime": 23.56,
       "german": "– Der Fuß.",
-      "chinese": "– 是脚。"
+      "chinese": "– 是脚。",
+      "rhythm": {
+        "stressed": [
+          "Fuß"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读，定冠词der轻读弱化，句末降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -87,7 +142,14 @@
       "startTime": 26.8,
       "endTime": 28.36,
       "german": "– Autsch.",
-      "chinese": "– 哎哟。"
+      "chinese": "– 哎哟。",
+      "rhythm": {
+        "stressed": [
+          "Autsch"
+        ],
+        "contour": "↘",
+        "note": "感叹词单音节重读，表达痛感或同情，句末降调收尾"
+      }
     },
     {
       "id": "c7",
@@ -109,7 +171,16 @@
           "type": "contraction",
           "note": "zu 与定冠词 dem 的标准缩略，短促轻读后引出重音词 Kühlen。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Haben",
+          "etwas",
+          "Kühlen"
+        ],
+        "contour": "↗",
+        "note": "动词与名词化动词Kühlen重读，zum轻读；疑问句上扬"
+      }
     },
     {
       "id": "c8",
@@ -117,7 +188,15 @@
       "startTime": 31.2,
       "endTime": 32.88,
       "german": "– Ja. Ich hole was.",
-      "chinese": "– 有。我去拿点东西。"
+      "chinese": "– 有。我去拿点东西。",
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "hole"
+        ],
+        "contour": "↘",
+        "note": "应答词与实义动词重读，代词ich与was轻读带过；降调"
+      }
     },
     {
       "id": "c9",
@@ -139,7 +218,17 @@
           "type": "linking",
           "note": "vor 尾音 r 轻滑过渡到 ein，省去硬喉塞音，快读接近 vo-r'n。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "paar",
+          "Wochen",
+          "auch",
+          "verletzt"
+        ],
+        "contour": "↘",
+        "note": "时间名词、副词与分词重读，助动词hab与冠词轻读；降调"
+      }
     },
     {
       "id": "c10",
@@ -167,7 +256,17 @@
           "type": "contraction",
           "note": "zu 与 dem 缩略成 zum，并顺势连读后续词首元音 Arzt。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "starke",
+          "Schmerzen",
+          "Arm",
+          "Arzt"
+        ],
+        "contour": "↘",
+        "note": "程度形容词与关键名词重读，介词缩略与助动词轻读；句末降调"
+      }
     },
     {
       "id": "c11",
@@ -195,7 +294,17 @@
           "type": "assimilation",
           "note": "舌尖边音 l 与鼻音 n 发音部位相近，顺滑过渡不卡顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "glaube",
+          "Schmerztabletten",
+          "schau",
+          "nach"
+        ],
+        "contour": "↘",
+        "note": "复合名词与可分动词重读，mal与代词轻读压缩；句末降调"
+      }
     },
     {
       "id": "c12",
@@ -203,7 +312,14 @@
       "startTime": 49.0,
       "endTime": 50.2,
       "german": "– Danke.",
-      "chinese": "– 谢谢。"
+      "chinese": "– 谢谢。",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "致谢词首音节重读，尾音轻柔自然，句末降调收尾"
+      }
     },
     {
       "id": "c13",
@@ -219,7 +335,15 @@
           "type": "contraction",
           "note": "zu 与 dem 缩略成 zum，在句中轻读过渡到重音词 Arzt。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bringen",
+          "Arzt"
+        ],
+        "contour": "↘",
+        "note": "主要动词与目的地名词重读，代词与介词缩略zum轻读；降调"
+      }
     }
   ]
 }

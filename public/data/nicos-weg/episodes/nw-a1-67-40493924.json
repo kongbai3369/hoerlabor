@@ -24,8 +24,24 @@
           "spoken": "un-schnel-lɐ [ʊnˈʃnɛlɐ]",
           "type": "elision",
           "note": "und 词尾辅音在 sch 前常弱读脱落，只留轻短的 un 连向 schneller。"
+        },
+        {
+          "phrase": "besser",
+          "spoken": "bessa [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Okay",
+          "besser",
+          "schneller",
+          "spielen"
+        ],
+        "contour": "↘",
+        "note": "副词比较级与实义动词重读，代词与情态动词轻读；句末降调"
+      }
     },
     {
       "id": "c2",
@@ -41,7 +57,17 @@
           "type": "linking",
           "note": "uns 词尾 s 直接连读后面的元音开头词 allen，弱化中间的喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Besonders",
+          "Technik",
+          "schlechter",
+          "geworden"
+        ],
+        "contour": "↘",
+        "note": "焦点词、名词与比较级表语重读，冠词介词代词轻读；句末降调"
+      }
     },
     {
       "id": "c3",
@@ -49,7 +75,14 @@
       "startTime": 32.32,
       "endTime": 33.16,
       "german": "Außerdem …",
-      "chinese": "而且……"
+      "chinese": "而且……",
+      "rhythm": {
+        "stressed": [
+          "Außerdem"
+        ],
+        "contour": "↗",
+        "note": "连接副词重读拉长，话语未完留白，句末微扬停顿"
+      }
     },
     {
       "id": "c4",
@@ -65,7 +98,17 @@
           "type": "assimilation",
           "note": "springen 词尾弱化为鼻音后，顺滑衔接后面的 und，语流不断开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "höher",
+          "springen",
+          "Tore",
+          "schießen"
+        ],
+        "contour": "↘",
+        "note": "比较级副词、名词与不定式动词重读，连词轻读；句末降调"
+      }
     },
     {
       "id": "c5",
@@ -81,7 +124,17 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音 [n̩]，省去中间的 e 音，节奏干净利落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "lachst",
+          "gleich",
+          "weiter",
+          "Sprints"
+        ],
+        "contour": "↘",
+        "note": "动词与可分副词及名词重读，人称代词与介词轻读；句末降调"
+      }
     },
     {
       "id": "c6",
@@ -102,8 +155,24 @@
           "spoken": "bis-dɐ / bist dɐ [bɪst dɐ]",
           "type": "elision",
           "note": "定冠词 der 在非重读位置常弱化为 dɐ，与前面 bist 紧连成一块。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Max",
+          "wissen",
+          "Bescheid",
+          "Schnellste"
+        ],
+        "contour": "↘",
+        "note": "呼语、固定搭配实词与最高级名词重读，冠词代词轻读；降调"
+      }
     },
     {
       "id": "c7",
@@ -124,8 +193,24 @@
           "spoken": "kan-n‿am [kan‿am]",
           "type": "linking",
           "note": "kann 尾音 n 与 am 词首元音连读，听起来像一个连贯的 kannam。"
+        },
+        {
+          "phrase": "vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Max",
+          "schnellsten",
+          "weitesten",
+          "schießen"
+        ],
+        "contour": "↘",
+        "note": "对比主语与最高级副词、动词重读，连接词与助动词轻读；降调"
+      }
     },
     {
       "id": "c8",
@@ -133,7 +218,14 @@
       "startTime": 45.76,
       "endTime": 46.64,
       "german": "– Ah!",
-      "chinese": "– 啊！"
+      "chinese": "– 啊！",
+      "rhythm": {
+        "stressed": [
+          "Ah"
+        ],
+        "contour": "↘",
+        "note": "感叹词单音节清晰重读，语气自然干脆，句末降调收尾"
+      }
     },
     {
       "id": "c9",
@@ -141,7 +233,14 @@
       "startTime": 46.76,
       "endTime": 47.56,
       "german": "– Und Tarek …",
-      "chinese": "– 至于塔里克……"
+      "chinese": "– 至于塔里克……",
+      "rhythm": {
+        "stressed": [
+          "Tarek"
+        ],
+        "contour": "↗",
+        "note": "人名核心重读，连词轻读，语流未完待续，句末微扬"
+      }
     },
     {
       "id": "c10",
@@ -157,7 +256,17 @@
           "type": "elision",
           "note": "erst 词尾 t 在辅音 m 前经常省音，读作 ers-mal，是日常极高频的连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "spielt",
+          "schlechtesten",
+          "trotzdem",
+          "ausruhen"
+        ],
+        "contour": "↘",
+        "note": "最高级、转折副词与核心动词重读，mal与代词轻读；降调"
+      }
     },
     {
       "id": "c11",
@@ -165,7 +274,14 @@
       "startTime": 53.0,
       "endTime": 54.16,
       "german": "– Ausruhen?",
-      "chinese": "– 休息？"
+      "chinese": "– 休息？",
+      "rhythm": {
+        "stressed": [
+          "Ausruhen"
+        ],
+        "contour": "↗",
+        "note": "回声反问重读动词词干，表达惊讶质疑，句末明显上扬"
+      }
     },
     {
       "id": "c12",
@@ -173,7 +289,14 @@
       "startTime": 54.16,
       "endTime": 54.4,
       "german": "– Ja.",
-      "chinese": "– 对啊。"
+      "chinese": "– 对啊。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "肯定应答词干脆重读，语气坚定直接，句末降调收尾"
+      }
     },
     {
       "id": "c13",
@@ -189,7 +312,17 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音 [n̩]，紧接在 ch 音后自然发出。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gute",
+          "Sportler",
+          "dreimal",
+          "Training"
+        ],
+        "contour": "↘",
+        "note": "形容词、名词与频率副词重读，介词pro轻读压缩；句末降调"
+      }
     },
     {
       "id": "c14",
@@ -197,7 +330,15 @@
       "startTime": 56.52,
       "endTime": 58.52,
       "german": "– Ich mache Krafttraining!",
-      "chinese": "– 我做力量训练！"
+      "chinese": "– 我做力量训练！",
+      "rhythm": {
+        "stressed": [
+          "mache",
+          "Krafttraining"
+        ],
+        "contour": "↘",
+        "note": "复合名词主重音在Kraft，动词轻快带过，代词弱读；降调"
+      }
     },
     {
       "id": "c15",
@@ -219,7 +360,17 @@
           "type": "elision",
           "note": "句末 nicht 词尾 -t 常弱读脱落，轻收作 nich，语气干脆。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wichtigste",
+          "Ernährung",
+          "Obst",
+          "Alkohol"
+        ],
+        "contour": "↘",
+        "note": "核心名词与否定重音突出，祈使动词带节奏，冠词轻读；降调"
+      }
     },
     {
       "id": "c16",
@@ -227,7 +378,16 @@
       "startTime": 66.6,
       "endTime": 68.0,
       "german": "– Und trink viel Wasser!",
-      "chinese": "– 还要多喝水！"
+      "chinese": "– 还要多喝水！",
+      "rhythm": {
+        "stressed": [
+          "trink",
+          "viel",
+          "Wasser"
+        ],
+        "contour": "↘",
+        "note": "祈使动词、数量词与名词重读，句首连词轻读带过；句末降调"
+      }
     },
     {
       "id": "c17",
@@ -249,7 +409,17 @@
           "type": "linking",
           "note": "was 词尾 s 与 ihr 词首元音连读，弱化喉塞音，听感接近 wa-sihr。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gut",
+          "Fitnessprofis",
+          "zeigt",
+          "draufhabt"
+        ],
+        "contour": "↘",
+        "note": "评价词、复合名词与动词重读，小品词mal及代词轻读；降调"
+      }
     }
   ]
 }

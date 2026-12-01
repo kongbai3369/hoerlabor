@@ -19,7 +19,14 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化同化为成音节鼻音 [dn̩]，听感干净紧凑。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gefunden"
+        ],
+        "contour": "↗",
+        "note": "句末过去分词重读，主宾代词与助动词轻读连贯；疑问句末上扬。"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +34,14 @@
       "startTime": 10.12,
       "endTime": 12.0,
       "german": "Wo war das denn? Welche Straße war das?",
-      "chinese": "那是在哪儿找到的？在哪条街？"
+      "chinese": "那是在哪儿找到的？在哪条街？",
+      "rhythm": {
+        "stressed": [
+          "Straße"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读，系动词与小品词轻读压缩；特殊疑问句降调收尾。"
+      }
     },
     {
       "id": "c3",
@@ -49,7 +63,17 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化同化为成音节鼻音 [sn̩]，语速自然收尾。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tasche",
+          "stand",
+          "Straße",
+          "Haus"
+        ],
+        "contour": "↘",
+        "note": "名词与动词重读，冠词、介词及填充副词轻读；陈述句降调。"
+      }
     },
     {
       "id": "c4",
@@ -65,7 +89,15 @@
           "type": "linking",
           "note": "das 词尾 s 与 ist 弱化喉塞音连读，ist 尾音 t 常轻读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "cooles",
+          "T-Shirt"
+        ],
+        "contour": "↘",
+        "note": "形容词与名词重读，代词、系动词与冠词轻读；感叹句降调。"
+      }
     },
     {
       "id": "c5",
@@ -81,7 +113,15 @@
           "type": "assimilation",
           "note": "und 词尾 d 与 du 声母 d 合并同化，只发一次 d 音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "tolle",
+          "Mützen"
+        ],
+        "contour": "↘",
+        "note": "形容词与名词重读，连词、代词与动词轻读；感叹句降调收尾。"
+      }
     },
     {
       "id": "c6",
@@ -89,7 +129,14 @@
       "startTime": 24.72,
       "endTime": 26.4,
       "german": "– Danke!",
-      "chinese": "– 谢谢！"
+      "chinese": "– 谢谢！",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "单词致谢首音节重读，尾音轻落干脆；句末降调收尾。"
+      }
     },
     {
       "id": "c7",
@@ -105,7 +152,16 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化同化为鼻音成音节 [tsn̩]，收尾简短有力。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "trägst",
+          "gerne",
+          "Mützen"
+        ],
+        "contour": "↗",
+        "note": "动词、副词与名词重读，代词轻读；句末反问词hm上扬。"
+      }
     },
     {
       "id": "c8",
@@ -113,7 +169,15 @@
       "startTime": 28.56,
       "endTime": 30.28,
       "german": "– Ja, sehr gern.",
-      "chinese": "– 是的，特别喜欢。"
+      "chinese": "– 是的，特别喜欢。",
+      "rhythm": {
+        "stressed": [
+          "sehr",
+          "gern"
+        ],
+        "contour": "↘",
+        "note": "程度副词与副词核心重读，应答词Ja轻读；句末降调收尾。"
+      }
     },
     {
       "id": "c9",
@@ -135,7 +199,17 @@
           "type": "contraction",
           "note": "am 为 an + dem 缩合，liebsten 尾音同化为成音节 [tn̩]。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Farbe",
+          "liebsten",
+          "Blau",
+          "Grün"
+        ],
+        "contour": "↗",
+        "note": "名词、最高级与两个颜色词重读，功能词轻读；选择询问上扬。"
+      }
     },
     {
       "id": "c10",
@@ -151,7 +225,15 @@
           "type": "linking",
           "note": "das 词尾 s 与 ist 弱化喉塞音连读，ist 尾音 t 常轻读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Grün",
+          "Lieblingsfarbe"
+        ],
+        "contour": "↘",
+        "note": "颜色词与复合名词重读，代词与系动词轻读；陈述句降调。"
+      }
     },
     {
       "id": "c11",
@@ -167,7 +249,17 @@
           "type": "assimilation",
           "note": "hast 词尾 t 与 ziemlich 词首 ts 合并，避免重复爆破。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "stimmt",
+          "viele",
+          "grüne",
+          "Sachen"
+        ],
+        "contour": "↗",
+        "note": "动词、修饰词与名词重读，代词与副词轻读；冒号引出下文微扬。"
+      }
     },
     {
       "id": "c12",
@@ -189,7 +281,17 @@
           "type": "linking",
           "note": "hier 尾音 r 轻化后与 auch 弱化喉塞音直接连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "T-Shirt",
+          "grün",
+          "Hemd",
+          "auch"
+        ],
+        "contour": "↘",
+        "note": "服饰名词、颜色词与结尾副词重读，系动词轻读；句末降调。"
+      }
     },
     {
       "id": "c13",
@@ -205,7 +307,17 @@
           "type": "linking",
           "note": "nicht 尾音 t 与介词 in 弱化喉塞音连读，听感如同一词。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "warmer",
+          "Pullover",
+          "nicht",
+          "Tasche"
+        ],
+        "contour": "↘",
+        "note": "形容词、名词与否定副词重读，代词与介冠词轻读；句末降调。"
+      }
     },
     {
       "id": "c14",
@@ -213,7 +325,14 @@
       "startTime": 45.92,
       "endTime": 46.72,
       "german": "– Pullover?",
-      "chinese": "– 毛衣？"
+      "chinese": "– 毛衣？",
+      "rhythm": {
+        "stressed": [
+          "Pullover"
+        ],
+        "contour": "↗",
+        "note": "单个名词反问重读，重音落在第二音节，句末语调明显上扬。"
+      }
     },
     {
       "id": "c15",
@@ -229,7 +348,14 @@
           "type": "linking",
           "note": "er 尾音轻化并与 ist 词首元音连读，ist 尾音常轻落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weg"
+        ],
+        "contour": "↘",
+        "note": "表语副词核心重读，应答词、代词与系动词轻读；句末降调。"
+      }
     },
     {
       "id": "c16",
@@ -245,7 +371,15 @@
           "type": "contraction",
           "note": "meinst 与 du 口语融合，t 与 d 合并常读成 meinste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Pullover",
+          "meinst"
+        ],
+        "contour": "↘",
+        "note": "名词与实义动词重读，疑问限定词与代词轻读；特殊疑问降调。"
+      }
     },
     {
       "id": "c17",
@@ -260,8 +394,22 @@
           "spoken": "die-zn̩ [ˈdiːzn̩]",
           "type": "assimilation",
           "note": "词尾 -en 弱化同化为成音节鼻音 [zn̩]，前接长元音。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Pullover",
+          "hier"
+        ],
+        "contour": "↗",
+        "note": "名词与地点副词重读，指示限定词轻读带过；确认问句上扬。"
+      }
     },
     {
       "id": "c18",
@@ -277,7 +425,17 @@
           "type": "linking",
           "note": "das 词尾 s 与 ist 弱化喉塞音连读，ist 尾音 t 常轻读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "nicht",
+          "warmer",
+          "Pullover"
+        ],
+        "contour": "↘",
+        "note": "否定词、形容词与名词重读，代词与系动词轻读；陈述句降调。"
+      }
     },
     {
       "id": "c19",
@@ -293,7 +451,16 @@
           "type": "linking",
           "note": "sonst 词尾 t 与 alles 词首元音连读，语流不断开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sonst",
+          "alles",
+          "da"
+        ],
+        "contour": "↗",
+        "note": "副词sonst与da重读，系动词与小品词轻读；一般疑问上扬。"
+      }
     },
     {
       "id": "c20",
@@ -301,7 +468,15 @@
       "startTime": 64.16,
       "endTime": 65.36,
       "german": "– Pass und Handy …",
-      "chinese": "– 护照和手机都还在……"
+      "chinese": "– 护照和手机都还在……",
+      "rhythm": {
+        "stressed": [
+          "Pass",
+          "Handy"
+        ],
+        "contour": "↗",
+        "note": "两个核心名词重读，连词und轻读带过；列举未完语调微扬。"
+      }
     },
     {
       "id": "c21",
@@ -317,7 +492,15 @@
           "type": "elision",
           "note": "hatte 词尾非重读 -e 弱化脱落并与 ein 直接连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hemd",
+          "buntes"
+        ],
+        "contour": "↘",
+        "note": "名词与形容词重读，物主代词、冠词与动词轻读；句末降调。"
+      }
     },
     {
       "id": "c22",
@@ -333,7 +516,16 @@
           "type": "linking",
           "note": "das 尾音 s 连 ist，ist 尾音 t 连 auch，三词连贯如一。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "auch",
+          "weg",
+          "Lieblingshemd"
+        ],
+        "contour": "↘",
+        "note": "副词与复合名词重读，代词及系动词轻读压缩；陈述句降调。"
+      }
     },
     {
       "id": "c23",
@@ -354,8 +546,24 @@
           "spoken": "gehn in [ɡeːn‿ɪn]",
           "type": "elision",
           "note": "gehen 中间非重读 e 略读为 gehn，顺滑过渡到 in。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Idee",
+          "gehen",
+          "Stadt",
+          "Hemd"
+        ],
+        "contour": "↗",
+        "note": "名词与实义动词重读，代词、冠词与介词轻读；分句未完微扬。"
+      }
     },
     {
       "id": "c24",
@@ -377,7 +585,17 @@
           "type": "contraction",
           "note": "hast 与 du 口语高频融合缩略，常听作 haste 或 hastu。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "warmen",
+          "Pullover",
+          "Hast",
+          "Lust"
+        ],
+        "contour": "↗",
+        "note": "形容词与名词重读，冠词与连词轻读压缩；一般疑问句上扬。"
+      }
     },
     {
       "id": "c25",
@@ -399,7 +617,17 @@
           "type": "elision",
           "note": "nicht 尾音 t 在辅音 f 前弱读脱落，只发 nich 顺接 viel。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "günstig",
+          "einkaufen",
+          "Geld"
+        ],
+        "contour": "↘",
+        "note": "动词、副词与名词重读，代词及情态动词轻读；陈述句降调收尾。"
+      }
     },
     {
       "id": "c26",
@@ -407,7 +635,15 @@
       "startTime": 81.8,
       "endTime": 83.64,
       "german": "– Ja, sehr gerne!",
-      "chinese": "– 好啊，我很乐意！"
+      "chinese": "– 好啊，我很乐意！",
+      "rhythm": {
+        "stressed": [
+          "sehr",
+          "gerne"
+        ],
+        "contour": "↘",
+        "note": "程度副词与副词核心重读，应答词Ja轻读带过；感叹句降调。"
+      }
     },
     {
       "id": "c27",
@@ -415,7 +651,14 @@
       "startTime": 83.68,
       "endTime": 84.76,
       "german": "– Cool!",
-      "chinese": "– 太酷了！"
+      "chinese": "– 太酷了！",
+      "rhythm": {
+        "stressed": [
+          "Cool"
+        ],
+        "contour": "↘",
+        "note": "单词感叹评价重读干脆，语气明快有力，句末降调收尾。"
+      }
     }
   ]
 }

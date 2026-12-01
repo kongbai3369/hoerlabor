@@ -24,8 +24,24 @@
           "spoken": "da-sich [das‿ɪç]",
           "type": "linking",
           "note": "dass 尾音 s 与 ich 首元音连读，弱化元音前的喉塞音。"
+        },
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fall",
+          "freue",
+          "wieder",
+          "da"
+        ],
+        "contour": "↘",
+        "note": "固定短语动词与状态副词重读，代词连词与介词轻读，句末降调"
+      }
     },
     {
       "id": "c2",
@@ -47,7 +63,17 @@
           "type": "linking",
           "note": "noch 尾辅音 ch 与 einen 首元音顺滑连读，冠词轻读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "schlafe",
+          "Hotel",
+          "morgen",
+          "Termin"
+        ],
+        "contour": "↗",
+        "note": "动词地点时间与名词重读，代词介词与冠词轻读，未完从句微扬"
+      }
     },
     {
       "id": "c3",
@@ -69,7 +95,15 @@
           "type": "linking",
           "note": "Hause 词首 h 在连贯语流中轻化，与前词 ch 顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "komme",
+          "Hause"
+        ],
+        "contour": "↘",
+        "note": "核心动词与地点名词重读，副词代词与介词轻读，句末降调收尾"
+      }
     },
     {
       "id": "c4",
@@ -85,7 +119,15 @@
           "type": "assimilation",
           "note": "相邻齿龈塞音 t 与 d 融合同化，听感近似单个辅音连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zug",
+          "genau"
+        ],
+        "contour": "↘",
+        "note": "交通名词与确认副词重读，介词与定冠词快速轻读，降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -101,7 +143,17 @@
           "type": "assimilation",
           "note": "双唇音 b 后的词尾 -en 常省略 e，同化为成音节鼻音 m̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zwei",
+          "Wochen",
+          "Kaum",
+          "glauben"
+        ],
+        "contour": "↘",
+        "note": "数量名词与感叹词组重读，代词系动词与介词轻读，感叹降调"
+      }
     },
     {
       "id": "c6",
@@ -109,7 +161,15 @@
       "startTime": 31.76,
       "endTime": 34.2,
       "german": "Ja, der Urlaub war großartig.",
-      "chinese": "是啊，假期特别棒。"
+      "chinese": "是啊，假期特别棒。",
+      "rhythm": {
+        "stressed": [
+          "Urlaub",
+          "großartig"
+        ],
+        "contour": "↘",
+        "note": "主语名词与评价形容词重读，冠词与过去式系动词轻读，降调"
+      }
     },
     {
       "id": "c7",
@@ -124,8 +184,22 @@
           "spoken": "wa-rich [vaːʁ‿ɪç]",
           "type": "linking",
           "note": "war 尾音与 ich 首元音直接连读，避免元音前明显停顿。"
+        },
+        {
+          "phrase": "natürlich",
+          "spoken": "natü-lich [naˈtyːɐ̯lɪç]",
+          "type": "elision",
+          "note": "快语速中 r 常弱化为轻滑音或与 l 连缀，听感像少了一拍。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "natürlich",
+          "schwimmen"
+        ],
+        "contour": "↘",
+        "note": "肯定副词与动作动词重读，系动词与人称代词轻读，陈述降调"
+      }
     },
     {
       "id": "c8",
@@ -133,7 +207,15 @@
       "startTime": 37.32,
       "endTime": 39.08,
       "german": "Das Meer war fantastisch.",
-      "chinese": "大海美极了。"
+      "chinese": "大海美极了。",
+      "rhythm": {
+        "stressed": [
+          "Meer",
+          "fantastisch"
+        ],
+        "contour": "↘",
+        "note": "主语名词与赞美形容词重读，定冠词与系动词轻读，降调收尾"
+      }
     },
     {
       "id": "c9",
@@ -149,7 +231,17 @@
           "type": "elision",
           "note": "jetzt 词尾 -t 在辅音 sch 前常脱落，语流更快更自然。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "vermisse",
+          "Strand",
+          "jetzt",
+          "schon"
+        ],
+        "contour": "↘",
+        "note": "动词名词与时间副词重读，代词与定冠词轻读，怀念陈述降调"
+      }
     },
     {
       "id": "c10",
@@ -171,7 +263,17 @@
           "type": "contraction",
           "note": "介词 von 与定冠词 dem 的高频缩合，短促轻读即可。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "viele",
+          "Fotos",
+          "Bergen",
+          "Strand"
+        ],
+        "contour": "↗",
+        "note": "数量与核心名词依次重读，代词助动词与介词轻读，列举未尽微扬"
+      }
     },
     {
       "id": "c11",
@@ -192,8 +294,24 @@
           "spoken": "i-chauch [ɪç‿aʊ̯x]",
           "type": "linking",
           "note": "ich 尾辅音 ch 与 auch 首元音连读，弱化中间喉塞音。"
+        },
+        {
+          "phrase": "natürlich",
+          "spoken": "natü-lich [naˈtyːɐ̯lɪç]",
+          "type": "elision",
+          "note": "快语速中 r 常弱化为轻滑音或与 l 连缀，听感像少了一拍。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "natürlich",
+          "Fotos",
+          "Hotel",
+          "gemacht"
+        ],
+        "contour": "↘",
+        "note": "副词名词与过去分词重读，助动词代词与介词轻读，陈述降调"
+      }
     },
     {
       "id": "c12",
@@ -215,7 +333,15 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化吞掉元音 e，直接由 s 带出成音节鼻音 n̩。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wieso",
+          "wissen"
+        ],
+        "contour": "↘",
+        "note": "疑问副词与实义动词重读，情态动词与代词轻读，特殊问句降调"
+      }
     },
     {
       "id": "c13",
@@ -231,7 +357,16 @@
           "type": "linking",
           "note": "sind 尾音与 alle 首元音连读，齿龈音自然过渡无停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hotels",
+          "alle",
+          "gleich"
+        ],
+        "contour": "↘",
+        "note": "复数名词与表语形容词重读，系动词轻读压缩，陈述句末降调"
+      }
     },
     {
       "id": "c14",
@@ -253,7 +388,17 @@
           "type": "assimilation",
           "note": "b 与后续双唇鼻音 m 相邻同化，双唇闭合一次顺滑过渡。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "keine",
+          "Sorge",
+          "großartig",
+          "entspannt"
+        ],
+        "contour": "↘",
+        "note": "安抚短语与副词动词重读，助动词与反身代词轻读，降调收尾"
+      }
     }
   ]
 }

@@ -11,7 +11,14 @@
       "startTime": 7.36,
       "endTime": 8.4,
       "german": "– Hi.",
-      "chinese": "– 嗨。"
+      "chinese": "– 嗨。",
+      "rhythm": {
+        "stressed": [
+          "Hi"
+        ],
+        "contour": "↘",
+        "note": "单音节问候短促清晰，语调自然下沉收尾"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +26,14 @@
       "startTime": 8.44,
       "endTime": 9.2,
       "german": "– Hi.",
-      "chinese": "– 嗨。"
+      "chinese": "– 嗨。",
+      "rhythm": {
+        "stressed": [
+          "Hi"
+        ],
+        "contour": "↘",
+        "note": "单音节回应简洁利落，句末微降调自然收尾"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +49,16 @@
           "type": "linking",
           "note": "前词尾小舌音弱化与后词首元音连读，语速快时词尾 t 常脱落。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hi",
+          "Lisa",
+          "Wer"
+        ],
+        "contour": "↘",
+        "note": "人名与疑问词重读，系词及小品词轻读；句末降调"
+      }
     },
     {
       "id": "c4",
@@ -51,7 +74,14 @@
           "type": "linking",
           "note": "词尾 s 与后词首元音连读，不要在 ist 前刻意停顿加喉塞音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "信息焦点人名重读，指示代词与系词轻读，降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -59,7 +89,15 @@
       "startTime": 13.6,
       "endTime": 15.44,
       "german": "– Hallo, ich bin Nico.",
-      "chinese": "– 你好，我是尼科。"
+      "chinese": "– 你好，我是尼科。",
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "问候语与人名重读，主语及系词轻读连贯，降调收尾"
+      }
     },
     {
       "id": "c6",
@@ -74,8 +112,24 @@
           "spoken": "machs-tu / machs-te [ˈmaxstə]",
           "type": "contraction",
           "note": "词尾 t 与人称代词 du 融合，听感接近单清音后接弱化元音。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Sebastian",
+          "machst",
+          "hier"
+        ],
+        "contour": "↘",
+        "note": "人名、动词与地点副词重读，代词轻读；特殊疑问降调"
+      }
     },
     {
       "id": "c7",
@@ -91,7 +145,14 @@
           "type": "elision",
           "note": "口语中第一人称词尾 e 常脱落，直接与后面的 ein 连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Problem"
+        ],
+        "contour": "↗",
+        "note": "核心名词重读，代词与冠词轻读；句末微扬引出下文"
+      }
     },
     {
       "id": "c8",
@@ -113,7 +174,17 @@
           "type": "linking",
           "note": "词尾清化后的 t 与后词首元音顺滑连读，避免生硬断开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tasche",
+          "weg",
+          "Handy",
+          "Pass"
+        ],
+        "contour": "↘",
+        "note": "失物名词与表消失的副词重读，物主代词轻读，末降"
+      }
     },
     {
       "id": "c9",
@@ -129,7 +200,16 @@
           "type": "linking",
           "note": "ist 词尾 t 与元音开头的 auch 连读，形成顺滑的过渡音节。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Yaras",
+          "Adresse",
+          "weg"
+        ],
+        "contour": "↘",
+        "note": "人名、名词与表状态副词重读，连词与系词轻读降调"
+      }
     },
     {
       "id": "c10",
@@ -157,7 +237,17 @@
           "type": "contraction",
           "note": "词尾 t 与 du 融合缩略，du 的元音常弱化为央元音 e。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "gut",
+          "woher",
+          "kommst"
+        ],
+        "contour": "↘",
+        "note": "否定词、形容词与疑问核心重读，代词轻读；句末降调"
+      }
     },
     {
       "id": "c11",
@@ -179,7 +269,17 @@
           "type": "elision",
           "note": "wohne 词尾 e 弱化脱落，鼻音 n 直接与介词 in 相连。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "komme",
+          "Spanien",
+          "wohne",
+          "Sevilla"
+        ],
+        "contour": "↘",
+        "note": "动词与国名城市重读，介词与人称代词轻读压缩，末降"
+      }
     },
     {
       "id": "c12",
@@ -195,7 +295,16 @@
           "type": "linking",
           "note": "wer 词尾弱化后与 ist 首元音连读，疑问句语调上扬时更流畅。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Schön",
+          "wer",
+          "Yara"
+        ],
+        "contour": "↘",
+        "note": "评价词、疑问词与人名重读，连词系词轻读，末降"
+      }
     },
     {
       "id": "c13",
@@ -203,7 +312,25 @@
       "startTime": 44.56,
       "endTime": 47.44,
       "german": "– Yara ist Nicos Tante. Er hat gesagt, sie hat hier",
-      "chinese": "– 雅拉是尼科的阿姨。他说她在这里"
+      "chinese": "– 雅拉是尼科的阿姨。他说她在这里",
+      "liaisons": [
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Yara",
+          "Tante",
+          "gesagt",
+          "hier"
+        ],
+        "contour": "↗",
+        "note": "人名、亲属名词与实义动词重读，句末未完保持微扬"
+      }
     },
     {
       "id": "c14",
@@ -225,7 +352,16 @@
           "type": "elision",
           "note": "句末否定词 nicht 常弱读吞掉词尾 t，收音落在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fahrradladen",
+          "Adresse",
+          "nicht"
+        ],
+        "contour": "↘",
+        "note": "复合名词重音在首音节，否定词重读，冠词轻读降调"
+      }
     },
     {
       "id": "c15",
@@ -247,7 +383,16 @@
           "type": "contraction",
           "note": "bist 与 du 在口语问句中紧密融合，du 弱化为轻读音节。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "gut",
+          "alt"
+        ],
+        "contour": "↘",
+        "note": "否定评价与核心形容词重读，虚词及系词轻读，末降"
+      }
     },
     {
       "id": "c16",
@@ -263,7 +408,17 @@
           "type": "contraction",
           "note": "动词词尾 t 与主语 du 融合成连贯音节，语速快时尾音弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "22",
+          "Jahre",
+          "Kommst",
+          "Deutschland"
+        ],
+        "contour": "↗",
+        "note": "数字名词与提问核心重读，介词代词轻读；一般疑问上扬"
+      }
     },
     {
       "id": "c17",
@@ -279,7 +434,17 @@
           "type": "elision",
           "note": "动词词尾 e 脱落，双唇鼻音 m 直接连向后词首元音 aus。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "25",
+          "Jahre",
+          "komme",
+          "Deutschland"
+        ],
+        "contour": "↘",
+        "note": "年龄数字与地名动词重读，连接词与介词轻读，末降"
+      }
     },
     {
       "id": "c18",
@@ -301,7 +466,17 @@
           "type": "elision",
           "note": "komme 词尾 e 常在口语中省去，直接与后面的 auch 连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "heiße",
+          "Nina",
+          "komme",
+          "Deutschland"
+        ],
+        "contour": "↗",
+        "note": "动词、人名与国名重读，代词介词轻读；句未完微扬"
+      }
     },
     {
       "id": "c19",
@@ -317,7 +492,16 @@
           "type": "elision",
           "note": "und 在双唇音 b 前词尾 d 脱落，直接顺滑过渡到 bin。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "23",
+          "Jahre",
+          "Hi"
+        ],
+        "contour": "↘",
+        "note": "数字、年龄名词与问候重读，连词系词轻读，降调收尾"
+      }
     },
     {
       "id": "c20",
@@ -325,7 +509,25 @@
       "startTime": 70.28,
       "endTime": 72.48,
       "german": "– Kann Nico zwei Tage hier wohnen?",
-      "chinese": "– 尼科能在这儿住两天吗？"
+      "chinese": "– 尼科能在这儿住两天吗？",
+      "liaisons": [
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "zwei",
+          "Tage",
+          "wohnen"
+        ],
+        "contour": "↗",
+        "note": "数词、时间名词与实义动词重读；一般疑问句末上扬"
+      }
     },
     {
       "id": "c21",
@@ -333,7 +535,15 @@
       "startTime": 73.44,
       "endTime": 75.04,
       "german": "– Klar. – Kein Problem!",
-      "chinese": "– 当然可以。 – 没问题！"
+      "chinese": "– 当然可以。 – 没问题！",
+      "rhythm": {
+        "stressed": [
+          "Klar",
+          "Problem"
+        ],
+        "contour": "↘",
+        "note": "肯定副词与核心名词重读，否定冠词自然轻读，降调"
+      }
     },
     {
       "id": "c22",
@@ -341,7 +551,15 @@
       "startTime": 75.08,
       "endTime": 76.44,
       "german": "– Willkommen in der Wagnergasse!",
-      "chinese": "– 欢迎来到瓦格纳街！"
+      "chinese": "– 欢迎来到瓦格纳街！",
+      "rhythm": {
+        "stressed": [
+          "Willkommen",
+          "Wagnergasse"
+        ],
+        "contour": "↘",
+        "note": "欢迎词与街道名重读，介词与定冠词轻读连贯，降调"
+      }
     },
     {
       "id": "c23",
@@ -349,7 +567,17 @@
       "startTime": 76.48,
       "endTime": 78.44,
       "german": "– Danke schön! – Herzlich willkommen!",
-      "chinese": "– 非常感谢！ – 热烈欢迎！"
+      "chinese": "– 非常感谢！ – 热烈欢迎！",
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "schön",
+          "Herzlich",
+          "willkommen"
+        ],
+        "contour": "↘",
+        "note": "礼貌感谢与欢迎词组均重读，语气热情，句末降调收尾"
+      }
     },
     {
       "id": "c24",
@@ -371,7 +599,15 @@
           "type": "linking",
           "note": "gibt 词尾 t 与弱读的 eine 相连，口语常缩略听成 gib-t’ne。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "gibt",
+          "Party"
+        ],
+        "contour": "↗",
+        "note": "核心动词与名词重读，冠词与形式主语轻读；疑问上扬"
+      }
     },
     {
       "id": "c25",
@@ -386,8 +622,29 @@
           "spoken": "ha-bm̩ ein / ham ’n [ham‿aɪ̯n]",
           "type": "assimilation",
           "note": "haben 鼻音同化缩略为 ham，再与轻读的 ein 连成一句。"
+        },
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "haben",
+          "kleines",
+          "Problem"
+        ],
+        "contour": "↘",
+        "note": "动词、形容词与名词重读，连词与冠词轻读压缩，末降"
+      }
     },
     {
       "id": "c26",
@@ -403,7 +660,15 @@
           "type": "elision",
           "note": "ist 在辅音 k 前词尾 t 常弱读脱落，只保留轻快的 is。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lampe",
+          "kaputt"
+        ],
+        "contour": "↘",
+        "note": "主语名词与表语形容词重读，定冠词与系词轻读，降调"
+      }
     },
     {
       "id": "c27",
@@ -419,7 +684,14 @@
           "type": "linking",
           "note": "情态动词尾鼻音 n 与 ich 首元音连读，不要刻意加停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kann"
+        ],
+        "contour": "↗",
+        "note": "情态动词重读表请求许可，人称代词轻读，句末上扬"
+      }
     },
     {
       "id": "c28",
@@ -441,7 +713,17 @@
           "type": "contraction",
           "note": "geht 与 es 缩略融合为单音节 geht’s，是高频口语形式。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Klar",
+          "Flughafen",
+          "geklappt",
+          "gut"
+        ],
+        "contour": "↗",
+        "note": "地点名词、动词与副词重读，介词缩写轻读；疑问上扬"
+      }
     },
     {
       "id": "c29",
@@ -469,7 +751,17 @@
           "type": "linking",
           "note": "und 与专有名词 Emma 连读，前词尾辅音直接带出元音 E。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mutter",
+          "Flugzeug",
+          "gut",
+          "Lotte"
+        ],
+        "contour": "↘",
+        "note": "各分句核心名词与副词重读，介词代词轻读，末降"
+      }
     },
     {
       "id": "c30",
@@ -477,7 +769,25 @@
       "startTime": 98.84,
       "endTime": 102.32,
       "german": "– Ey ... Wow, die Lampe funktioniert wieder.",
-      "chinese": "– 哎呀……哇，灯又亮了！"
+      "chinese": "– 哎呀……哇，灯又亮了！",
+      "liaisons": [
+        {
+          "phrase": "wieder",
+          "spoken": "wieda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wow",
+          "Lampe",
+          "funktioniert",
+          "wieder"
+        ],
+        "contour": "↘",
+        "note": "感叹词、名词与动词重读，定冠词轻读；句末降调收尾"
+      }
     },
     {
       "id": "c31",
@@ -493,7 +803,17 @@
           "type": "contraction",
           "note": "词尾 t 与 du 缩略融合，du 常弱化为轻声的 te。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Super",
+          "Danke",
+          "Möchtest",
+          "trinken"
+        ],
+        "contour": "↗",
+        "note": "赞叹词与动词原形重读，代词轻读；一般疑问句末上扬"
+      }
     },
     {
       "id": "c32",
@@ -501,7 +821,14 @@
       "startTime": 106.44,
       "endTime": 107.44,
       "german": "– Trinken?",
-      "chinese": "– 喝点什么？"
+      "chinese": "– 喝点什么？",
+      "rhythm": {
+        "stressed": [
+          "Trinken"
+        ],
+        "contour": "↗",
+        "note": "单个核心动词重读表确认，语调明显上扬收尾"
+      }
     },
     {
       "id": "c33",
@@ -509,7 +836,15 @@
       "startTime": 107.48,
       "endTime": 109.84,
       "german": "– Ja, trinken, ein Getränk!",
-      "chinese": "– 对，喝东西，来杯饮料！"
+      "chinese": "– 对，喝东西，来杯饮料！",
+      "rhythm": {
+        "stressed": [
+          "trinken",
+          "Getränk"
+        ],
+        "contour": "↘",
+        "note": "动词与名词重读强调，不定冠词轻读弱化，降调收尾"
+      }
     },
     {
       "id": "c34",
@@ -517,7 +852,14 @@
       "startTime": 110.88,
       "endTime": 111.96,
       "german": "– Oder zwei.",
-      "chinese": "– 或者两杯。"
+      "chinese": "– 或者两杯。",
+      "rhythm": {
+        "stressed": [
+          "zwei"
+        ],
+        "contour": "↘",
+        "note": "核心数词重读呼应前句，连词轻读压缩，句末降调"
+      }
     },
     {
       "id": "c35",
@@ -525,7 +867,14 @@
       "startTime": 112.96,
       "endTime": 114.4,
       "german": "– Oder drei.",
-      "chinese": "– 或者三杯。"
+      "chinese": "– 或者三杯。",
+      "rhythm": {
+        "stressed": [
+          "drei"
+        ],
+        "contour": "↘",
+        "note": "数词重读接续调侃，连词轻读带过，自然降调收尾"
+      }
     }
   ]
 }

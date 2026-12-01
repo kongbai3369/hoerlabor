@@ -11,7 +11,15 @@
       "startTime": 8.2,
       "endTime": 9.28,
       "german": "– Hallo, Papa!",
-      "chinese": "– 嗨，爸爸！"
+      "chinese": "– 嗨，爸爸！",
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Papa"
+        ],
+        "contour": "↘",
+        "note": "问候语与称呼Papa依次重读，语气亲切自然，句末降调。"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +27,15 @@
       "startTime": 9.32,
       "endTime": 11.92,
       "german": "– Ah! Hallo, Lisa!",
-      "chinese": "– 啊！你好，丽莎！"
+      "chinese": "– 啊！你好，丽莎！",
+      "rhythm": {
+        "stressed": [
+          "Hallo",
+          "Lisa"
+        ],
+        "contour": "↘",
+        "note": "感叹后重读问候语与人名Lisa，节奏欢快，句末降调收尾。"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +51,17 @@
           "type": "assimilation",
           "note": "Guten 词尾 -en 同化为鼻音成音节，与后面的 Tag 顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tag",
+          "Brunner",
+          "Name",
+          "Nico"
+        ],
+        "contour": "↗",
+        "note": "前句姓氏与Name重读，后句确认身份一般疑问句末上扬。"
+      }
     },
     {
       "id": "c4",
@@ -43,7 +69,16 @@
       "startTime": 18.24,
       "endTime": 20.12,
       "german": "– Ja. Ich heiße Nicolás González.",
-      "chinese": "– 是的。我叫尼古拉斯·冈萨雷斯。"
+      "chinese": "– 是的。我叫尼古拉斯·冈萨雷斯。",
+      "rhythm": {
+        "stressed": [
+          "heiße",
+          "Nicolás",
+          "González"
+        ],
+        "contour": "↘",
+        "note": "动词与全名依次重读，小品词ja与代词ich轻读，句末降调。"
+      }
     },
     {
       "id": "c5",
@@ -59,7 +94,17 @@
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音 n，紧跟塞擦音后快速收音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "González",
+          "freut",
+          "sehr",
+          "Setzen"
+        ],
+        "contour": "↘",
+        "note": "姓氏、动词与sehr重读，小品词doch与代词轻读，句末降调。"
+      }
     },
     {
       "id": "c6",
@@ -87,7 +132,15 @@
           "type": "assimilation",
           "note": "词尾 -en 在 f 后弱化为鼻音成音节，尾音更轻短。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wie",
+          "helfen"
+        ],
+        "contour": "↘",
+        "note": "疑问词与不定式动词helfen重读，情态词与代词轻读降调。"
+      }
     },
     {
       "id": "c7",
@@ -103,7 +156,15 @@
           "type": "linking",
           "note": "ist 词尾 t 与 Ihr 词首元音连读，削弱停顿后听感如 is-tihr。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wie",
+          "Geburtsdatum"
+        ],
+        "contour": "↘",
+        "note": "疑问词与复合名词重读突出，系动词与物主代词轻读，降调。"
+      }
     },
     {
       "id": "c8",
@@ -119,7 +180,16 @@
           "type": "assimilation",
           "note": "口语中 haben 词尾 -en 在 b 后同化为双唇鼻音 m，随后紧密带出 Sie。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "meine",
+          "Wann",
+          "Geburtstag"
+        ],
+        "contour": "↘",
+        "note": "疑问词Wann与名词Geburtstag重读，代词轻读，降调。"
+      }
     },
     {
       "id": "c9",
@@ -127,7 +197,14 @@
       "startTime": 32.2,
       "endTime": 33.8,
       "german": "Geburtstag?",
-      "chinese": "生日？"
+      "chinese": "生日？",
+      "rhythm": {
+        "stressed": [
+          "Geburtstag"
+        ],
+        "contour": "↗",
+        "note": "单字反复提示确认对方是否听懂，主重音突出且句末上扬。"
+      }
     },
     {
       "id": "c10",
@@ -135,7 +212,14 @@
       "startTime": 34.24,
       "endTime": 35.76,
       "german": "– Geburtstag.",
-      "chinese": "– 生日。"
+      "chinese": "– 生日。",
+      "rhythm": {
+        "stressed": [
+          "Geburtstag"
+        ],
+        "contour": "↘",
+        "note": "跟读确认词义，重音落在burts音节上，陈述句末降调。"
+      }
     },
     {
       "id": "c11",
@@ -143,7 +227,14 @@
       "startTime": 35.84,
       "endTime": 36.92,
       "german": "– Mhm.",
-      "chinese": "– 嗯。"
+      "chinese": "– 嗯。",
+      "rhythm": {
+        "stressed": [
+          "Mhm"
+        ],
+        "contour": "↘",
+        "note": "简短应答拟声词轻稳发音，表示认可记录，句末降调收尾。"
+      }
     },
     {
       "id": "c12",
@@ -151,7 +242,14 @@
       "startTime": 38.64,
       "endTime": 40.0,
       "german": "Adresse?",
-      "chinese": "地址？"
+      "chinese": "地址？",
+      "rhythm": {
+        "stressed": [
+          "Adresse"
+        ],
+        "contour": "↗",
+        "note": "单字省去句干直接提问，第二音节重读，句末语调上扬。"
+      }
     },
     {
       "id": "c13",
@@ -167,7 +265,15 @@
           "type": "assimilation",
           "note": "词尾非重读音节 -en 常极度弱化，仅保留鼻音尾音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nehmen",
+          "Adresse"
+        ],
+        "contour": "↘",
+        "note": "动词nehmen与名词Adresse重读，代词轻读压缩，降调。"
+      }
     },
     {
       "id": "c14",
@@ -183,7 +289,16 @@
           "type": "linking",
           "note": "wohne 词尾元音直接滑向 in，消除词间喉塞音顿挫。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wohne",
+          "Wagnergasse",
+          "136"
+        ],
+        "contour": "↘",
+        "note": "动词、街名与门牌号重读，代词介词冠词轻读压缩，降调。"
+      }
     },
     {
       "id": "c15",
@@ -191,7 +306,14 @@
       "startTime": 51.92,
       "endTime": 53.8,
       "german": "– Ihre Passnummer!",
-      "chinese": "– 您的护照号码！"
+      "chinese": "– 您的护照号码！",
+      "rhythm": {
+        "stressed": [
+          "Passnummer"
+        ],
+        "contour": "↘",
+        "note": "复合名词重音落在Pass上，物主代词轻读，指令降调收尾。"
+      }
     },
     {
       "id": "c16",
@@ -199,7 +321,14 @@
       "startTime": 54.28,
       "endTime": 55.48,
       "german": "Passnummer.",
-      "chinese": "护照号码。"
+      "chinese": "护照号码。",
+      "rhythm": {
+        "stressed": [
+          "Passnummer"
+        ],
+        "contour": "↘",
+        "note": "慢速复述复合名词首音节重读，提示关键词，平稳降调收尾。"
+      }
     },
     {
       "id": "c17",
@@ -215,7 +344,15 @@
           "type": "elision",
           "note": "ist 词尾 t 在辅音 w 前常弱读脱落，听作轻快的 is weg。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Pass",
+          "weg"
+        ],
+        "contour": "↘",
+        "note": "名词Pass与副词weg重读，物主代词与系动词轻读，降调。"
+      }
     },
     {
       "id": "c18",
@@ -237,7 +374,15 @@
           "type": "elision",
           "note": "nicht 词尾 t 在辅音 g 前常吞音弱读，轻快滑向 gut。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "nicht",
+          "gut"
+        ],
+        "contour": "↘",
+        "note": "否定词与形容词gut重读，代词das与系动词轻读，降调。"
+      }
     },
     {
       "id": "c19",
@@ -253,7 +398,14 @@
           "type": "linking",
           "note": "das 与 ist 跨词连读，在口语中合读为连续的 da-sist。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Yara"
+        ],
+        "contour": "↘",
+        "note": "人名Yara为信息焦点重读，句首代词与系动词轻读，降调。"
+      }
     },
     {
       "id": "c20",
@@ -269,7 +421,15 @@
           "type": "linking",
           "note": "ist 词尾 t 与半元音 Y 顺滑过渡连读，减少词间停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "wer",
+          "Yara"
+        ],
+        "contour": "↘",
+        "note": "疑问词wer与人名Yara重读，连词与系动词轻读，句末降调。"
+      }
     },
     {
       "id": "c21",
@@ -277,7 +437,14 @@
       "startTime": 72.24,
       "endTime": 73.24,
       "german": "– My aunt.",
-      "chinese": "– 我阿姨。"
+      "chinese": "– 我阿姨。",
+      "rhythm": {
+        "stressed": [
+          "aunt"
+        ],
+        "contour": "↘",
+        "note": "英语核心名词aunt重读，物主代词my轻读带过，句末降调。"
+      }
     },
     {
       "id": "c22",
@@ -285,7 +452,14 @@
       "startTime": 73.28,
       "endTime": 74.16,
       "german": "– Seine Tante!",
-      "chinese": "– 他的阿姨！"
+      "chinese": "– 他的阿姨！",
+      "rhythm": {
+        "stressed": [
+          "Tante"
+        ],
+        "contour": "↘",
+        "note": "核心名词Tante重读恍然明白，物主代词轻读，感叹降调。"
+      }
     },
     {
       "id": "c23",
@@ -301,7 +475,15 @@
           "type": "linking",
           "note": "ist 词尾 t 与 Ihre 词首元音跨词连音，消除喉塞音顿挫。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Yara",
+          "Tante"
+        ],
+        "contour": "↘",
+        "note": "人名与名词Tante重读确认信息，系动词与物主代词轻读降调。"
+      }
     },
     {
       "id": "c24",
@@ -309,7 +491,14 @@
       "startTime": 75.96,
       "endTime": 77.72,
       "german": "– Ja, meine Tante.",
-      "chinese": "– 是的，我的阿姨。"
+      "chinese": "– 是的，我的阿姨。",
+      "rhythm": {
+        "stressed": [
+          "Tante"
+        ],
+        "contour": "↘",
+        "note": "小品词ja与代词轻读，核心名词Tante重读肯定，句末降调。"
+      }
     },
     {
       "id": "c25",
@@ -331,7 +520,17 @@
           "type": "linking",
           "note": "eine 词尾元音自然滑入 Adresse，不作明显喉塞音切分。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wo",
+          "Yara",
+          "Haben",
+          "Adresse"
+        ],
+        "contour": "↗",
+        "note": "前句特殊疑问降调，后句名词Adresse重读且一般疑问上扬。"
+      }
     },
     {
       "id": "c26",
@@ -346,8 +545,23 @@
           "spoken": "da-ssie [das‿ziː]",
           "type": "assimilation",
           "note": "dass 词尾清 s 与 Sie 词首浊 s 合并同化，中间不留空隙。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Yara",
+          "informiert",
+          "hier"
+        ],
+        "contour": "↗",
+        "note": "人名、分词与hier重读，连词与代词轻读，一般疑问上扬。"
+      }
     },
     {
       "id": "c27",
@@ -355,7 +569,17 @@
       "startTime": 84.76,
       "endTime": 87.6,
       "german": "– Does Yara know you are here? Is she waiting for you?",
-      "chinese": "– 雅拉知道你在这里吗？她在等你吗？"
+      "chinese": "– 雅拉知道你在这里吗？她在等你吗？",
+      "rhythm": {
+        "stressed": [
+          "Yara",
+          "know",
+          "here",
+          "waiting"
+        ],
+        "contour": "↗",
+        "note": "英语实词重读突出，助动词、代词与介词轻读，一般疑问上扬。"
+      }
     },
     {
       "id": "c28",
@@ -377,7 +601,17 @@
           "type": "linking",
           "note": "hier 词尾滑音自然过渡到 ist，两词连贯无顿挫。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tante",
+          "weiß",
+          "nicht",
+          "hier"
+        ],
+        "contour": "↗",
+        "note": "名词、动词与否定词重读，代词轻读压缩，惊讶反问句末上扬。"
+      }
     },
     {
       "id": "c29",
@@ -385,7 +619,14 @@
       "startTime": 99.92,
       "endTime": 101.24,
       "german": "– Nein.",
-      "chinese": "– 不知道。"
+      "chinese": "– 不知道。",
+      "rhythm": {
+        "stressed": [
+          "Nein"
+        ],
+        "contour": "↘",
+        "note": "单字否定回答重读干脆，直接确认事实，句末平稳降调。"
+      }
     },
     {
       "id": "c30",
@@ -407,7 +648,16 @@
           "type": "linking",
           "note": "hier 词尾顺滑连向 in，词间几乎没有停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Warum",
+          "hier",
+          "Deutschland"
+        ],
+        "contour": "↘",
+        "note": "疑问词与地点重读，小品词denn及代词介词轻读，句末降调。"
+      }
     },
     {
       "id": "c31",
@@ -435,7 +685,16 @@
           "type": "assimilation",
           "note": "词尾 -en 在 d 后同化为鼻音成音节，全词由 heraus 缩略而来。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "weiß",
+          "nicht",
+          "rausfinden"
+        ],
+        "contour": "↘",
+        "note": "动词与否定词重读，代词及缩合助动词轻读压缩，句末降调。"
+      }
     },
     {
       "id": "c32",
@@ -443,7 +702,15 @@
       "startTime": 106.2,
       "endTime": 107.56,
       "german": "– Ich helfe Nico.",
-      "chinese": "– 我会帮尼科的。"
+      "chinese": "– 我会帮尼科的。",
+      "rhythm": {
+        "stressed": [
+          "helfe",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "动词与人名Nico重读，主语代词ich轻读，句末降调收尾。"
+      }
     },
     {
       "id": "c33",
@@ -451,7 +718,15 @@
       "startTime": 108.0,
       "endTime": 109.88,
       "german": "– Danke, Papa.",
-      "chinese": "– 谢谢你，爸爸。"
+      "chinese": "– 谢谢你，爸爸。",
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "Papa"
+        ],
+        "contour": "↘",
+        "note": "感谢词与称呼自然重读，语气柔和真挚，句末平稳降调。"
+      }
     },
     {
       "id": "c34",
@@ -459,7 +734,14 @@
       "startTime": 110.32,
       "endTime": 111.72,
       "german": "– Gerne.",
-      "chinese": "– 不客气。"
+      "chinese": "– 不客气。",
+      "rhythm": {
+        "stressed": [
+          "Gerne"
+        ],
+        "contour": "↘",
+        "note": "副词单字重读，首音节突出，礼貌回应句末降调收尾。"
+      }
     },
     {
       "id": "c35",
@@ -475,7 +757,17 @@
           "type": "linking",
           "note": "heute 词尾 -e 与 Abend 词首元音自然滑音连读，避免生硬断开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "telefonieren",
+          "Spaß",
+          "Abend",
+          "Party"
+        ],
+        "contour": "↘",
+        "note": "核心动词与名词重读，代词、介词与冠词轻读压缩，降调收尾。"
+      }
     },
     {
       "id": "c36",
@@ -483,7 +775,14 @@
       "startTime": 116.08,
       "endTime": 116.84,
       "german": "– Komm!",
-      "chinese": "– 走吧！"
+      "chinese": "– 走吧！",
+      "rhythm": {
+        "stressed": [
+          "Komm"
+        ],
+        "contour": "↘",
+        "note": "祈使动词单字重读，短促催促招呼，句末果断降调收尾。"
+      }
     },
     {
       "id": "c37",
@@ -491,7 +790,14 @@
       "startTime": 116.88,
       "endTime": 118.28,
       "german": "– Party?",
-      "chinese": "– 派对？"
+      "chinese": "– 派对？",
+      "rhythm": {
+        "stressed": [
+          "Party"
+        ],
+        "contour": "↗",
+        "note": "名词首音节重读，疑惑复述表示意外与询问，句末语调上扬。"
+      }
     }
   ]
 }

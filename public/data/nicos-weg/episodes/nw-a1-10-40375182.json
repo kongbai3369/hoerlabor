@@ -19,7 +19,16 @@
           "type": "linking",
           "note": "und 词尾清化辅音 t 与后词首元音跨词连读，听起来像连贯的 un-temma。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Lisa",
+          "Hallo",
+          "Emma"
+        ],
+        "contour": "↘",
+        "note": "人名与问候语依次重读，连词und轻读压缩，感叹降调。"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +36,14 @@
       "startTime": 18.28,
       "endTime": 19.12,
       "german": "– Hallo!",
-      "chinese": "– 你好！"
+      "chinese": "– 你好！",
+      "rhythm": {
+        "stressed": [
+          "Hallo"
+        ],
+        "contour": "↘",
+        "note": "问候词第二音节重读，热情回应，句末自然降调收尾。"
+      }
     },
     {
       "id": "c3",
@@ -35,7 +51,14 @@
       "startTime": 19.16,
       "endTime": 20.04,
       "german": "– Emma?!",
-      "chinese": "– 艾玛？！"
+      "chinese": "– 艾玛？！",
+      "rhythm": {
+        "stressed": [
+          "Emma"
+        ],
+        "contour": "↗",
+        "note": "人名首音节重读，带有惊讶追问语气，句末明显上扬。"
+      }
     },
     {
       "id": "c4",
@@ -43,7 +66,16 @@
       "startTime": 20.16,
       "endTime": 21.96,
       "german": "– Lotte! Tschüss, Lisa.",
-      "chinese": "– 洛特！再见，丽莎。"
+      "chinese": "– 洛特！再见，丽莎。",
+      "rhythm": {
+        "stressed": [
+          "Lotte",
+          "Tschüss",
+          "Lisa"
+        ],
+        "contour": "↘",
+        "note": "呼唤与道别人名依次重读，节奏紧凑明快，句末降调。"
+      }
     },
     {
       "id": "c5",
@@ -51,7 +83,17 @@
       "startTime": 22.0,
       "endTime": 24.52,
       "german": "– Tschüss, meine Süße. Hab viel Spaß, ja!",
-      "chinese": "– 再见，小宝贝。玩得开心点哦！"
+      "chinese": "– 再见，小宝贝。玩得开心点哦！",
+      "rhythm": {
+        "stressed": [
+          "Tschüss",
+          "Süße",
+          "viel",
+          "Spaß"
+        ],
+        "contour": "↘",
+        "note": "称呼与Spaß重读，代词与句末小品词ja轻读，降调收尾。"
+      }
     },
     {
       "id": "c6",
@@ -73,7 +115,17 @@
           "type": "elision",
           "note": "ist 词尾 t 在辅音 l 前常弱读脱落，直接顺滑过渡到 Lotte。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Herzlichen",
+          "Glückwunsch",
+          "alt",
+          "jetzt"
+        ],
+        "contour": "↘",
+        "note": "祝贺词组与alt、jetzt重读，特殊疑问句句末降调收尾。"
+      }
     },
     {
       "id": "c7",
@@ -89,7 +141,14 @@
           "type": "linking",
           "note": "ist 词尾 t 与 acht 词首元音相连，削弱喉塞音后听感如 is-tacht。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "acht"
+        ],
+        "contour": "↘",
+        "note": "数字acht为核心焦点重读，代词与系动词轻读，句末降调。"
+      }
     },
     {
       "id": "c8",
@@ -110,8 +169,24 @@
           "spoken": "ich hab [ɪç haːp]",
           "type": "elision",
           "note": "口语中 habe 省略词尾 -e 变为单音节 hab，节奏更轻快紧凑。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "auch",
+          "acht",
+          "Jahre",
+          "Schlafsack"
+        ],
+        "contour": "↗",
+        "note": "年龄与Schlafsack重读，虚词轻读，跨行未完略微上扬。"
+      }
     },
     {
       "id": "c9",
@@ -127,7 +202,14 @@
           "type": "linking",
           "note": "und 词尾清化 t 与 ihre 词首元音连读，削弱停顿后常听作 un-tihre。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Isomatte"
+        ],
+        "contour": "↘",
+        "note": "承接上句，连词与代词轻读压缩，名词Isomatte重读降调。"
+      }
     },
     {
       "id": "c10",
@@ -135,7 +217,15 @@
       "startTime": 35.2,
       "endTime": 36.32,
       "german": "– Super, danke!",
-      "chinese": "– 太好了，谢谢！"
+      "chinese": "– 太好了，谢谢！",
+      "rhythm": {
+        "stressed": [
+          "Super",
+          "danke"
+        ],
+        "contour": "↘",
+        "note": "两个赞叹与感谢实词重读，短促热情，句末降调收尾。"
+      }
     },
     {
       "id": "c11",
@@ -151,7 +241,16 @@
           "type": "contraction",
           "note": "口语中 hast 与 du 常融合连读，仅发一次 t 音且 du 弱化为轻音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wo",
+          "Traumfrau",
+          "kennengelernt"
+        ],
+        "contour": "↘",
+        "note": "疑问词、名词与过去分词重读，助动词代词轻读，降调收尾。"
+      }
     },
     {
       "id": "c12",
@@ -167,7 +266,14 @@
           "type": "contraction",
           "note": "介词 in 与冠词 dem 标准缩合为 Im，口语中短促轻读带出后面名词。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fundbüro"
+        ],
+        "contour": "↘",
+        "note": "缩合介词im轻读带过，复合名词重音在Fund，句末降调。"
+      }
     },
     {
       "id": "c13",
@@ -189,7 +295,15 @@
           "type": "assimilation",
           "note": "hat 词尾清塞音 t 与 sie 词首擦音迅速顺滑衔接，sie 易出现轻度清化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Fundbüro",
+          "abgegeben"
+        ],
+        "contour": "↗",
+        "note": "名词与分词abgegeben重读，介词代词轻读，一般疑问上扬。"
+      }
     },
     {
       "id": "c14",
@@ -205,7 +319,16 @@
           "type": "assimilation",
           "note": "keinen 词尾 -en 常弱化同化为鼻音成音节，与 Fall 连读轻快。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nein",
+          "gar",
+          "Fall"
+        ],
+        "contour": "↘",
+        "note": "否定词与副词gar、名词Fall重读，介词冠词轻读，降调。"
+      }
     },
     {
       "id": "c15",
@@ -221,7 +344,17 @@
           "type": "elision",
           "note": "日常快语速中 habe 词尾 -e 常弱读或近乎脱落，轻读带过。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "arbeitet",
+          "da",
+          "Tasche",
+          "verloren"
+        ],
+        "contour": "↗",
+        "note": "动词与Tasche、verloren重读，语义未完略微上扬。"
+      }
     },
     {
       "id": "c16",
@@ -243,7 +376,16 @@
           "type": "assimilation",
           "note": "hat 词尾 t 与 sie 迅速顺滑过渡，几乎不留空隙。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Mann",
+          "abgegeben",
+          "Amor"
+        ],
+        "contour": "↘",
+        "note": "名词与分词abgegeben重读，冠词连词代词轻读，句末降调。"
+      }
     },
     {
       "id": "c17",
@@ -265,7 +407,17 @@
           "type": "contraction",
           "note": "动词词尾 -st 与代词 du 口语融合为单音节，仅发一次 t 且 du 弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Finder",
+          "Tasche",
+          "willst",
+          "suchen"
+        ],
+        "contour": "↗",
+        "note": "名词组与动词重读，冠词连词代词轻读，一般疑问句末上扬。"
+      }
     },
     {
       "id": "c18",
@@ -273,7 +425,15 @@
       "startTime": 57.16,
       "endTime": 57.8,
       "german": "– Tasche verloren?",
-      "chinese": "– 包丢了？"
+      "chinese": "– 包丢了？",
+      "rhythm": {
+        "stressed": [
+          "Tasche",
+          "verloren"
+        ],
+        "contour": "↗",
+        "note": "名词与过去分词重读，省略句确认提问，句末语调上扬。"
+      }
     },
     {
       "id": "c19",
@@ -295,7 +455,17 @@
           "type": "linking",
           "note": "und 词尾 t 与 ich 词首元音顺滑连读，听感如紧凑的 un-tich。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "genau",
+          "Leben",
+          "verändert",
+          "bedanken"
+        ],
+        "contour": "↘",
+        "note": "副词、名词与核心动词重读，代词连词助动词轻读，降调收尾。"
+      }
     },
     {
       "id": "c20",
@@ -317,7 +487,17 @@
           "type": "linking",
           "note": "ruf 词尾 f 与可分前缀 an 词首元音紧密连读，听感接近 ru-fan。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "hörst",
+          "Finder",
+          "greif",
+          "Telefon"
+        ],
+        "contour": "↘",
+        "note": "动词与名词重读，小品词also、连词代词介词轻读，降调收尾。"
+      }
     },
     {
       "id": "c21",
@@ -325,7 +505,15 @@
       "startTime": 67.84,
       "endTime": 74.0,
       "german": "Die Telefonnummer ist 08007773344.",
-      "chinese": "电话号码是 0800 777 33 44。"
+      "chinese": "电话号码是 0800 777 33 44。",
+      "rhythm": {
+        "stressed": [
+          "Telefonnummer",
+          "08007773344"
+        ],
+        "contour": "↘",
+        "note": "主语复合名词与电话号码依次分组重读，冠词系词轻读降调。"
+      }
     },
     {
       "id": "c22",
@@ -347,7 +535,17 @@
           "type": "assimilation",
           "note": "词尾 -en 在 b 后同化为双唇鼻音 m 成音节，报号时省去中间元音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "0800",
+          "Sieben",
+          "Drei",
+          "Vier"
+        ],
+        "contour": "↘",
+        "note": "数字名称对比重读，小品词mal及冠词连词轻读，句末降调。"
+      }
     },
     {
       "id": "c23",
@@ -375,7 +573,17 @@
           "type": "elision",
           "note": "口语中 wollen 词尾常弱化缩音，wir 也轻读滑过，连作 wolln wa。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "kurz",
+          "Werbung",
+          "wissen",
+          "sucht"
+        ],
+        "contour": "↘",
+        "note": "副词、名词与核心动词重读，代词连词与情态词轻读，降调收尾。"
+      }
     },
     {
       "id": "c24",
@@ -391,7 +599,15 @@
           "type": "linking",
           "note": "Ruft 词尾 t 与 an 词首元音跨词连读，听感接近有力的 ruf-tan。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ruft",
+          "an"
+        ],
+        "contour": "↘",
+        "note": "祈使动词与可分前缀an均重读，号召有力，句末降调收尾。"
+      }
     }
   ]
 }

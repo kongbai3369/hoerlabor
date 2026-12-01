@@ -25,7 +25,16 @@
           "type": "elision",
           "note": "gerade 口语中第一音节非重读 e 极常脱落，读成两音节 grade。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wo",
+          "Grube",
+          "gerade"
+        ],
+        "contour": "↘",
+        "note": "疑问词、姓氏与时间副词重读，系动词轻读；特殊疑问句降调"
+      }
     },
     {
       "id": "c2",
@@ -47,7 +56,15 @@
           "type": "contraction",
           "note": "介词 bei 与定冠词 dem 缩略成 beim，轻快带出后词。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "noch",
+          "Patienten"
+        ],
+        "contour": "↘",
+        "note": "副词与名词Patienten重读，代词与介词缩略轻读；句末降调"
+      }
     },
     {
       "id": "c3",
@@ -63,7 +80,15 @@
           "type": "assimilation",
           "note": "guten 词尾 -en 弱化为成音节鼻音 [tn̩]，自然衔接 Tag。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Guten",
+          "Tag"
+        ],
+        "contour": "↘",
+        "note": "礼貌问候核心落在Tag，形容词带出节奏，句末降调收尾"
+      }
     },
     {
       "id": "c4",
@@ -79,7 +104,16 @@
           "type": "linking",
           "note": "kann 鼻音 n 直接连向 ich 词首元音，消除喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tag",
+          "Was",
+          "tun"
+        ],
+        "contour": "↘",
+        "note": "问候与疑问词、实义动词重读，情态动词与代词轻读；降调"
+      }
     },
     {
       "id": "c5",
@@ -100,8 +134,24 @@
           "spoken": "is der [ɪs dɐ]",
           "type": "elision",
           "note": "ist 在辅音 d 前常脱落词尾 t 读成 is，顺畅连向 der。"
+        },
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "suche",
+          "Patienten",
+          "Nico",
+          "hier"
+        ],
+        "contour": "↗",
+        "note": "动词与人物名词重读，末尾一般疑问句落在hier；句末上扬"
+      }
     },
     {
       "id": "c6",
@@ -117,7 +167,16 @@
           "type": "contraction",
           "note": "in 与 dem 缩略融合为 im，短促轻读后衔接长复合词。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ja",
+          "Behandlungszimmer",
+          "2"
+        ],
+        "contour": "↘",
+        "note": "肯定词、复合名词与房号重读，介词缩略im轻读；句末降调"
+      }
     },
     {
       "id": "c7",
@@ -133,7 +192,17 @@
           "type": "linking",
           "note": "wo 与 ist 连读时省去硬喉塞音，ist 轻快顺带过去。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Okay",
+          "wo",
+          "Zimmer",
+          "2"
+        ],
+        "contour": "↘",
+        "note": "疑问词、名词与数字重读，系动词ist轻读；特殊疑问句降调"
+      }
     },
     {
       "id": "c8",
@@ -155,7 +224,17 @@
           "type": "elision",
           "note": "und 尾音 d 在相同发音部位的 d 前脱落融合，读作 un dann。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Flur",
+          "lang",
+          "rechten",
+          "Seite"
+        ],
+        "contour": "↘",
+        "note": "路径名词、方向副词与方位形容词重读，功能词轻读；降调"
+      }
     },
     {
       "id": "c9",
@@ -163,7 +242,15 @@
       "startTime": 25.96,
       "endTime": 26.84,
       "german": "– Okay, danke!",
-      "chinese": "– 好的，谢谢！"
+      "chinese": "– 好的，谢谢！",
+      "rhythm": {
+        "stressed": [
+          "Okay",
+          "danke"
+        ],
+        "contour": "↘",
+        "note": "简短确认与致谢词重读，语速轻快平稳，句末降调收尾"
+      }
     },
     {
       "id": "c10",
@@ -171,7 +258,15 @@
       "startTime": 26.88,
       "endTime": 28.28,
       "german": "– Gern geschehen.",
-      "chinese": "– 不客气。"
+      "chinese": "– 不客气。",
+      "rhythm": {
+        "stressed": [
+          "Gern",
+          "geschehen"
+        ],
+        "contour": "↘",
+        "note": "客套应答重读副词与分词，语气亲切温和，句末降调收尾"
+      }
     },
     {
       "id": "c11",
@@ -179,7 +274,23 @@
       "startTime": 33.6,
       "endTime": 35.44,
       "german": "– Ah, hier …",
-      "chinese": "– 啊，在这儿……"
+      "chinese": "– 啊，在这儿……",
+      "liaisons": [
+        {
+          "phrase": "hier",
+          "spoken": "hiea [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ah",
+          "hier"
+        ],
+        "contour": "↗",
+        "note": "感叹与方位副词重读，边找边说未完待续，句末微扬留白"
+      }
     },
     {
       "id": "c12",
@@ -187,7 +298,14 @@
       "startTime": 37.68,
       "endTime": 39.0,
       "german": "Hallo?",
-      "chinese": "你好？"
+      "chinese": "你好？",
+      "rhythm": {
+        "stressed": [
+          "Hallo"
+        ],
+        "contour": "↗",
+        "note": "试探性呼唤拉高尾音，表达不确定寻人，句末明显上扬"
+      }
     },
     {
       "id": "c13",
@@ -209,7 +327,17 @@
           "type": "linking",
           "note": "schlimm 闭唇鼻音 m 直接连向可分前缀 aus 的双元音。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Gott",
+          "Nico",
+          "schlimm",
+          "aus"
+        ],
+        "contour": "↘",
+        "note": "惊呼名词、形容词与前缀aus重读，小品词ja轻读；降调"
+      }
     },
     {
       "id": "c14",
@@ -225,7 +353,15 @@
           "type": "elision",
           "note": "ist 在辅音 p 前常吞掉词尾 t 读成 is，紧接 was 读出。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Was",
+          "passiert"
+        ],
+        "contour": "↘",
+        "note": "疑问词与过去分词重读，助动词ist轻读带过；特殊疑问降调"
+      }
     },
     {
       "id": "c15",
@@ -233,7 +369,14 @@
       "startTime": 45.36,
       "endTime": 46.64,
       "german": "Oh …",
-      "chinese": "啊……"
+      "chinese": "啊……",
+      "rhythm": {
+        "stressed": [
+          "Oh"
+        ],
+        "contour": "↗",
+        "note": "惊讶叹词微拖长，发现认错人时语流中断，尾音略微上扬"
+      }
     },
     {
       "id": "c16",
@@ -241,7 +384,24 @@
       "startTime": 47.92,
       "endTime": 50.6,
       "german": "Das tut mir leid, sehr leid.",
-      "chinese": "真抱歉，实在太抱歉了。"
+      "chinese": "真抱歉，实在太抱歉了。",
+      "liaisons": [
+        {
+          "phrase": "mir",
+          "spoken": "mia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "tut",
+          "leid",
+          "sehr"
+        ],
+        "contour": "↘",
+        "note": "动词、固定搭配leid与程度副词sehr重读，代词轻读；降调"
+      }
     },
     {
       "id": "c17",
@@ -257,7 +417,14 @@
           "type": "elision",
           "note": "快语速道歉时词首非重读 Ent- 常极度弱化，重音落在 schul。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Entschuldigung"
+        ],
+        "contour": "↘",
+        "note": "致歉长词主重音在schuld，音节紧凑，句末降调收尾"
+      }
     },
     {
       "id": "c18",
@@ -265,7 +432,15 @@
       "startTime": 56.32,
       "endTime": 57.84,
       "german": "Gute Besserung!",
-      "chinese": "祝您早日康复！"
+      "chinese": "祝您早日康复！",
+      "rhythm": {
+        "stressed": [
+          "Gute",
+          "Besserung"
+        ],
+        "contour": "↘",
+        "note": "祝福形容词与名词Besserung重读，语调诚恳；降调收尾"
+      }
     },
     {
       "id": "c19",
@@ -273,7 +448,16 @@
       "startTime": 59.52,
       "endTime": 61.6,
       "german": "Das war das falsche Zimmer.",
-      "chinese": "刚才走错房间了。"
+      "chinese": "刚才走错房间了。",
+      "rhythm": {
+        "stressed": [
+          "war",
+          "falsche",
+          "Zimmer"
+        ],
+        "contour": "↘",
+        "note": "核心形容词falsche与名词Zimmer重读，冠词轻读；降调"
+      }
     },
     {
       "id": "c20",
@@ -281,7 +465,14 @@
       "startTime": 65.84,
       "endTime": 67.44,
       "german": "– Ja?",
-      "chinese": "– 请进。"
+      "chinese": "– 请进。",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↗",
+        "note": "应门疑问单音节上扬，询问来者何人，句末语调高升"
+      }
     },
     {
       "id": "c21",
@@ -289,7 +480,15 @@
       "startTime": 68.6,
       "endTime": 69.72,
       "german": "– Hey, Lisa!",
-      "chinese": "– 嘿，丽莎！"
+      "chinese": "– 嘿，丽莎！",
+      "rhythm": {
+        "stressed": [
+          "Hey",
+          "Lisa"
+        ],
+        "contour": "↘",
+        "note": "热情呼唤语与人名重读，语气惊喜明快，句末降调收尾"
+      }
     },
     {
       "id": "c22",
@@ -297,7 +496,15 @@
       "startTime": 69.8,
       "endTime": 70.8,
       "german": "– Hi, Lisa!",
-      "chinese": "– 嗨，丽莎！"
+      "chinese": "– 嗨，丽莎！",
+      "rhythm": {
+        "stressed": [
+          "Hi",
+          "Lisa"
+        ],
+        "contour": "↘",
+        "note": "简短问候与人名首音节重读，节奏轻快，句末降调收尾"
+      }
     },
     {
       "id": "c23",
@@ -312,8 +519,23 @@
           "spoken": "geh-tes / geht's [ɡeːt‿əs]",
           "type": "linking",
           "note": "geht 尾音 t 与弱读代词 es 连读，听感接近单音节 geht's。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nico",
+          "Geht",
+          "gut"
+        ],
+        "contour": "↗",
+        "note": "呼名后接关心问句，动词与gut重读，代词轻读；句末上扬"
+      }
     },
     {
       "id": "c24",
@@ -321,7 +543,15 @@
       "startTime": 75.36,
       "endTime": 76.48,
       "german": "– Na ja ...",
-      "chinese": "– 唉，也就那样吧……"
+      "chinese": "– 唉，也就那样吧……",
+      "rhythm": {
+        "stressed": [
+          "Na",
+          "ja"
+        ],
+        "contour": "↗",
+        "note": "犹豫应答拉长尾音，表达“还凑合”的未尽之意，语调微扬"
+      }
     }
   ]
 }

@@ -18,8 +18,24 @@
           "spoken": "vie-ln̩ Dank [ˈfiːln̩ daŋk]",
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音 [n̩]，语速快时与后词顺滑衔接。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Dank",
+          "Sachen",
+          "bald",
+          "zurück"
+        ],
+        "contour": "↗",
+        "note": "名词、副词与可分前缀重读，代词、介冠词轻读；尾词确认升调。"
+      }
     },
     {
       "id": "c2",
@@ -27,7 +43,15 @@
       "startTime": 11.08,
       "endTime": 11.88,
       "german": "– Gerne, Nico.",
-      "chinese": "– 不客气，尼科。"
+      "chinese": "– 不客气，尼科。",
+      "rhythm": {
+        "stressed": [
+          "Gerne",
+          "Nico"
+        ],
+        "contour": "↘",
+        "note": "礼貌应答副词与人名重读，语气温和亲切；简短回应句末降调收尾。"
+      }
     },
     {
       "id": "c3",
@@ -49,7 +73,17 @@
           "type": "elision",
           "note": "und 在辅音 d 前常弱读脱落词尾 -d，直接与 die 连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zwei",
+          "T-Shirts",
+          "Hose",
+          "behalten"
+        ],
+        "contour": "↘",
+        "note": "数词、名词与句末动词重读，冠词、连词、情态与代词轻读；降调。"
+      }
     },
     {
       "id": "c4",
@@ -71,7 +105,17 @@
           "type": "elision",
           "note": "口语中第一人称动词尾 -e 常脱落，并与 ich 顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tasche",
+          "Jacke",
+          "unbedingt",
+          "zurück"
+        ],
+        "contour": "↘",
+        "note": "物品名词、强调副词与可分前缀重读，冠词、连词与代词轻读；降调。"
+      }
     },
     {
       "id": "c5",
@@ -87,7 +131,16 @@
           "type": "assimilation",
           "note": "auf 尾音顺滑过渡，jeden 词尾弱化为鼻音 [n̩]，整组一气呵成。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "jeden",
+          "Fall",
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "固定短语核心词与礼貌道谢重读，介词轻读，结尾应答干脆；降调。"
+      }
     },
     {
       "id": "c6",
@@ -109,7 +162,17 @@
           "type": "linking",
           "note": "前词尾音 ch 与后词首元音 e 跨词连读，减弱元音前停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "zehn",
+          "Uhr",
+          "Urlaub",
+          "einkaufen"
+        ],
+        "contour": "↘",
+        "note": "时间、核心名词与可分动词重读，语气词、情态动词及虚词轻读；降调。"
+      }
     },
     {
       "id": "c7",
@@ -125,7 +188,17 @@
           "type": "assimilation",
           "note": "brauchen 词尾 -en 弱化为成音节鼻音 [n̩]，与 wir 紧凑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "was",
+          "brauchen",
+          "Sonnencreme",
+          "Saft"
+        ],
+        "contour": "↗",
+        "note": "疑问词、动词与列举物品名词重读，代词轻读；列举未完句末微升。"
+      }
     },
     {
       "id": "c8",
@@ -141,7 +214,16 @@
           "type": "contraction",
           "note": "动词尾 -st 与 du 在快语速中缩略合并，听感接近 kaufste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wo",
+          "kaufst",
+          "ein"
+        ],
+        "contour": "↘",
+        "note": "疑问词、动词词干与可分前缀重读，人称代词夹在中间轻读；降调。"
+      }
     },
     {
       "id": "c9",
@@ -163,7 +245,16 @@
           "type": "linking",
           "note": "前词尾辅音 t 与后词首元音 u 跨词连读，听感接近 Supermark-tum。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Supermarkt",
+          "Ecke",
+          "ein"
+        ],
+        "contour": "↘",
+        "note": "地点名词与句末可分前缀重读，代词、介冠词与动词弱读衔接；降调。"
+      }
     },
     {
       "id": "c10",
@@ -171,7 +262,17 @@
       "startTime": 31.24,
       "endTime": 33.08,
       "german": "– Ja, dann bring doch bitte noch Wasser mit.",
-      "chinese": "– 好，那麻烦你再顺便带点水吧。"
+      "chinese": "– 好，那麻烦你再顺便带点水吧。",
+      "rhythm": {
+        "stressed": [
+          "bring",
+          "bitte",
+          "Wasser",
+          "mit"
+        ],
+        "contour": "↘",
+        "note": "动词、名词与前缀重读，小品词轻读弱化；祈使句降调收尾。"
+      }
     },
     {
       "id": "c11",
@@ -179,7 +280,14 @@
       "startTime": 33.12,
       "endTime": 34.4,
       "german": "– Okay!",
-      "chinese": "– 好的！"
+      "chinese": "– 好的！",
+      "rhythm": {
+        "stressed": [
+          "Okay"
+        ],
+        "contour": "↘",
+        "note": "单字应答词重音在第二音节，干脆爽快地答应请求；感叹降调收尾。"
+      }
     },
     {
       "id": "c12",
@@ -187,7 +295,14 @@
       "startTime": 49.24,
       "endTime": 50.32,
       "german": "– Emma?",
-      "chinese": "– 艾玛？"
+      "chinese": "– 艾玛？",
+      "rhythm": {
+        "stressed": [
+          "Emma"
+        ],
+        "contour": "↗",
+        "note": "呼唤人名首音节重读，尾音轻扬以吸引孩子注意力；呼唤问句升调。"
+      }
     },
     {
       "id": "c13",
@@ -195,7 +310,14 @@
       "startTime": 50.36,
       "endTime": 51.68,
       "german": "– Ja?",
-      "chinese": "– 嗯？"
+      "chinese": "– 嗯？",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↗",
+        "note": "单字回应重读并上扬，表示正在倾听等待对方开口；应答疑问升调。"
+      }
     },
     {
       "id": "c14",
@@ -211,7 +333,14 @@
           "type": "elision",
           "note": "口语中 habe 词尾 -e 常弱读脱落，并与后续 ein 顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Geschenk"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读以制造惊喜，代词、动词、介词与冠词轻读压缩；降调。"
+      }
     },
     {
       "id": "c15",
@@ -219,7 +348,14 @@
       "startTime": 54.36,
       "endTime": 54.76,
       "german": "– Echt?",
-      "chinese": "– 真的吗？"
+      "chinese": "– 真的吗？",
+      "rhythm": {
+        "stressed": [
+          "Echt"
+        ],
+        "contour": "↗",
+        "note": "单字副词重读表达惊讶与惊喜，语气充满期待；确认疑问句升调收尾。"
+      }
     },
     {
       "id": "c16",
@@ -227,7 +363,15 @@
       "startTime": 54.8,
       "endTime": 56.0,
       "german": "– Mhm! – Cool!",
-      "chinese": "– 嗯哼！ – 太酷了！"
+      "chinese": "– 嗯哼！ – 太酷了！",
+      "rhythm": {
+        "stressed": [
+          "Mhm",
+          "Cool"
+        ],
+        "contour": "↘",
+        "note": "拟声应答与评价形容词分别重读，节奏活泼明快；感叹短句降调收尾。"
+      }
     },
     {
       "id": "c17",
@@ -235,7 +379,14 @@
       "startTime": 60.28,
       "endTime": 61.24,
       "german": "– Dein Bild!",
-      "chinese": "– 你的画！"
+      "chinese": "– 你的画！",
+      "rhythm": {
+        "stressed": [
+          "Bild"
+        ],
+        "contour": "↘",
+        "note": "核心名词重读点明礼物内容，物主代词轻读带过；欣喜感叹降调收尾。"
+      }
     },
     {
       "id": "c18",
@@ -243,7 +394,14 @@
       "startTime": 61.32,
       "endTime": 63.24,
       "german": "– Ja, für dich!",
-      "chinese": "– 对，送给你的！"
+      "chinese": "– 对，送给你的！",
+      "rhythm": {
+        "stressed": [
+          "dich"
+        ],
+        "contour": "↘",
+        "note": "受赠对象人称代词对比重读突出心意，应答词与介词轻读；感叹降调。"
+      }
     },
     {
       "id": "c19",
@@ -259,7 +417,15 @@
           "type": "elision",
           "note": "habe 词尾 -e 在日常口语中常脱落，直接与 auch 连成一音节感。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "auch",
+          "Geschenk"
+        ],
+        "contour": "↘",
+        "note": "焦点副词与礼物名词重读形成呼应，代词、动词与介冠词轻读；降调。"
+      }
     },
     {
       "id": "c20",
@@ -275,7 +441,17 @@
           "type": "linking",
           "note": "词尾弱化元音 -er [ɐ] 与后续元音 auf 自然滑音连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Notizbuch",
+          "neuen",
+          "Wörter",
+          "Deutsch"
+        ],
+        "contour": "↘",
+        "note": "礼物、修饰语及核心名词重读，指示词、冠词、介词轻读；句末降调。"
+      }
     },
     {
       "id": "c21",
@@ -283,7 +459,14 @@
       "startTime": 74.36,
       "endTime": 76.72,
       "german": "Und Seifenblasen!",
-      "chinese": "还有泡泡水！"
+      "chinese": "还有泡泡水！",
+      "rhythm": {
+        "stressed": [
+          "Seifenblasen"
+        ],
+        "contour": "↘",
+        "note": "复合名词重音落在首成分上，句首连词轻读压缩；惊喜感叹降调收尾。"
+      }
     },
     {
       "id": "c22",
@@ -291,7 +474,15 @@
       "startTime": 77.28,
       "endTime": 78.44,
       "german": "– Danke, Emma!",
-      "chinese": "– 谢谢你，艾玛！"
+      "chinese": "– 谢谢你，艾玛！",
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "Emma"
+        ],
+        "contour": "↘",
+        "note": "道谢词与人名并列重读，语气温暖真诚；礼貌感叹句句末降调收尾。"
+      }
     },
     {
       "id": "c23",
@@ -307,7 +498,16 @@
           "type": "contraction",
           "note": "动词尾 -st 与 du 常在口语中缩略融合，听感接近 wohnste。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wo",
+          "wohnst",
+          "jetzt"
+        ],
+        "contour": "↘",
+        "note": "疑问词、实义动词与时间副词重读，人称代词轻读压缩；问句降调。"
+      }
     },
     {
       "id": "c24",
@@ -315,7 +515,16 @@
       "startTime": 80.4,
       "endTime": 82.28,
       "german": "– Ich wohne bei Frau Kohlhaas.",
-      "chinese": "– 我住在科尔哈斯太太家。"
+      "chinese": "– 我住在科尔哈斯太太家。",
+      "rhythm": {
+        "stressed": [
+          "wohne",
+          "Frau",
+          "Kohlhaas"
+        ],
+        "contour": "↘",
+        "note": "动词、称呼与姓氏重读，人称代词与介词轻读粘连；陈述句降调收尾。"
+      }
     },
     {
       "id": "c25",
@@ -337,7 +546,17 @@
           "type": "linking",
           "note": "wohnt 尾音 t 与 in 首元音跨词连读，听感顺滑不卡顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "sehr",
+          "nett",
+          "wohnt",
+          "Kälberstraße"
+        ],
+        "contour": "↘",
+        "note": "评价短语、动词与街道复合名重读，代词、连词与介冠词轻读；降调。"
+      }
     },
     {
       "id": "c26",
@@ -353,7 +572,15 @@
           "type": "elision",
           "note": "快语速口语中 ist 词尾 -t 常弱读脱落，直接连成 is-das。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kälberstraße",
+          "Wo"
+        ],
+        "contour": "↘",
+        "note": "复述路名与疑问词重读，系动词与指示代词轻读；特殊疑问降调收尾。"
+      }
     },
     {
       "id": "c27",
@@ -361,7 +588,15 @@
       "startTime": 93.52,
       "endTime": 95.04,
       "german": "– Hier, da!",
-      "chinese": "– 这儿，就在这儿！"
+      "chinese": "– 这儿，就在这儿！",
+      "rhythm": {
+        "stressed": [
+          "Hier",
+          "da"
+        ],
+        "contour": "↘",
+        "note": "两个指示副词短促重读指明地图位置，节奏明快直接；感叹降调收尾。"
+      }
     },
     {
       "id": "c28",
@@ -377,7 +612,15 @@
           "type": "linking",
           "note": "da 与 ist 在口语中连贯滑读，且 ist 词尾 -t 常略微弱化。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Da",
+          "Friedensplatz"
+        ],
+        "contour": "↘",
+        "note": "指示副词与广场复合名重读，系动词与定冠词轻读带过；陈述句降调。"
+      }
     },
     {
       "id": "c29",
@@ -399,7 +642,16 @@
           "type": "elision",
           "note": "und 词尾 -d 在辅音 T 前常弱读脱落，直接读作 un Tarek。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "arbeiten",
+          "Max",
+          "Tarek"
+        ],
+        "contour": "↘",
+        "note": "动作动词与两个并列人名重读，句首副词与连词轻读；陈述降调收尾。"
+      }
     },
     {
       "id": "c30",
@@ -415,7 +667,15 @@
           "type": "linking",
           "note": "ich 尾音 ch 与 arbeite 首元音弱化喉塞音后跨词连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "arbeite",
+          "Theater"
+        ],
+        "contour": "↘",
+        "note": "实义动词与地标名词重读，人称代词、介词与冠词轻读压缩；降调。"
+      }
     },
     {
       "id": "c31",
@@ -437,7 +697,17 @@
           "type": "linking",
           "note": "ist 尾音与 in 跨词连读，减弱元音前的喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Kälberstraße",
+          "Nähe",
+          "Restaurant",
+          "Sprachschule"
+        ],
+        "contour": "↘",
+        "note": "主语路名、方位与两处地标名词重读，连介冠词轻读压缩；句末降调。"
+      }
     },
     {
       "id": "c32",
@@ -459,7 +729,16 @@
           "type": "linking",
           "note": "hier 尾音与 arbeitet 首元音顺滑连读，语流不断开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Polizeistation",
+          "arbeitet",
+          "Opa"
+        ],
+        "contour": "↘",
+        "note": "地标复合名、动词与亲属称谓重读，连词、副词与冠词轻读；降调。"
+      }
     },
     {
       "id": "c33",
@@ -467,7 +746,14 @@
       "startTime": 111.88,
       "endTime": 113.04,
       "german": "Opa!",
-      "chinese": "爷爷！"
+      "chinese": "爷爷！",
+      "rhythm": {
+        "stressed": [
+          "Opa"
+        ],
+        "contour": "↘",
+        "note": "单呼称谓首音节强重读，带有小孩欢呼的亲切感；呼喊感叹降调收尾。"
+      }
     }
   ]
 }

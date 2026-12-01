@@ -11,7 +11,15 @@
       "startTime": 12.68,
       "endTime": 14.16,
       "german": "– Hi, Mädels.",
-      "chinese": "– 嗨，姑娘们。"
+      "chinese": "– 嗨，姑娘们。",
+      "rhythm": {
+        "stressed": [
+          "Hi",
+          "Mädels"
+        ],
+        "contour": "↘",
+        "note": "问候词与称呼名词重读，语气亲切平稳降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -19,7 +27,22 @@
       "startTime": 14.28,
       "endTime": 16.2,
       "german": "– Du bist Wolfgang, oder?",
-      "chinese": "– 你就是沃尔夫冈，对吧？"
+      "chinese": "– 你就是沃尔夫冈，对吧？",
+      "liaisons": [
+        {
+          "phrase": "oder",
+          "spoken": "oda [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "Wolfgang"
+        ],
+        "contour": "↗",
+        "note": "代词、系动词与反问词轻读，人名重读且尾音上扬"
+      }
     },
     {
       "id": "c3",
@@ -27,7 +50,24 @@
       "startTime": 16.24,
       "endTime": 17.92,
       "german": "– Ja, aber alle sagen nur Wolf.",
-      "chinese": "– 对，不过大家都直接叫我沃尔夫。"
+      "chinese": "– 对，不过大家都直接叫我沃尔夫。",
+      "liaisons": [
+        {
+          "phrase": "aber",
+          "spoken": "aba [...ɐ]",
+          "type": "reduction",
+          "note": "词尾 -er 元音化为轻短央低元音 [ɐ]，注意不要发成重读的“啊”。"
+        }
+      ],
+      "rhythm": {
+        "stressed": [
+          "alle",
+          "sagen",
+          "Wolf"
+        ],
+        "contour": "↘",
+        "note": "连词与副词nur轻读带过，核心动词与简称重读降调"
+      }
     },
     {
       "id": "c4",
@@ -35,7 +75,15 @@
       "startTime": 17.96,
       "endTime": 19.36,
       "german": "– Hi, Wolf.",
-      "chinese": "– 嗨，沃尔夫。"
+      "chinese": "– 嗨，沃尔夫。",
+      "rhythm": {
+        "stressed": [
+          "Hi",
+          "Wolf"
+        ],
+        "contour": "↘",
+        "note": "问候词与人名先后重读，节奏简短且降调收尾"
+      }
     },
     {
       "id": "c5",
@@ -51,7 +99,15 @@
           "type": "linking",
           "note": "das 词尾 s 与 ist 跨词连读，且 ist 末尾 t 常弱化，读如 da-sis。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Nice",
+          "Wohnzimmer"
+        ],
+        "contour": "↗",
+        "note": "代词、系动词与冠词轻读，名词重读后疑问语调上扬"
+      }
     },
     {
       "id": "c6",
@@ -59,7 +115,14 @@
       "startTime": 23.0,
       "endTime": 24.68,
       "german": "– Ja, genau.",
-      "chinese": "– 对，没错。"
+      "chinese": "– 对，没错。",
+      "rhythm": {
+        "stressed": [
+          "genau"
+        ],
+        "contour": "↘",
+        "note": "应答词ja轻读略顿，确认副词重读并降调收尾"
+      }
     },
     {
       "id": "c7",
@@ -81,7 +144,16 @@
           "type": "elision",
           "note": "nicht 词尾的 t 在辅音 sch 前常脱落吞音，直接滑向 schön。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Tisch",
+          "nicht",
+          "schön"
+        ],
+        "contour": "↘",
+        "note": "冠词、复指代词与系动词轻读，名词及否定评价重读"
+      }
     },
     {
       "id": "c8",
@@ -103,7 +175,17 @@
           "type": "elision",
           "note": "ist 词尾 t 在辅音 f 前常弱化脱落，口语中轻快读作 is viel。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Stühle",
+          "alt",
+          "Schrank",
+          "groß"
+        ],
+        "contour": "↘",
+        "note": "冠词、系动词与连词轻读，家具名词形容词重读降调"
+      }
     },
     {
       "id": "c9",
@@ -118,8 +200,23 @@
           "spoken": "da-an [daː‿an]",
           "type": "linking",
           "note": "da 与 an 两个元音相邻，快速口语中喉塞音弱化，自然连读过渡。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Sofa",
+          "stellen",
+          "Wand"
+        ],
+        "contour": "↘",
+        "note": "代词、介词与冠词轻读压缩，家具、动作与位置重读"
+      }
     },
     {
       "id": "c10",
@@ -135,7 +232,16 @@
           "type": "linking",
           "note": "und 词尾辅音连向介词 in 的元音开头，弱化喉塞音读作 un-din。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Ecke",
+          "Schlagzeug",
+          "Drums"
+        ],
+        "contour": "↘",
+        "note": "连词、介冠词与物主词轻读，位置与乐器重读降调"
+      }
     },
     {
       "id": "c11",
@@ -157,7 +263,16 @@
           "type": "assimilation",
           "note": "können 词尾 -en 弱化为成音节鼻音，与弱读的 wir 顺滑连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "super",
+          "zusammen",
+          "jammen"
+        ],
+        "contour": "↘",
+        "note": "小品词doch、代词与情态动词轻读，实词重读降调"
+      }
     },
     {
       "id": "c12",
@@ -173,7 +288,15 @@
           "type": "linking",
           "note": "da 末尾元音直接滑向介词 in，快读时省略中间喉塞音停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "da",
+          "Ecke"
+        ],
+        "contour": "↗",
+        "note": "连词与介冠词轻读，话语未尽在Ecke处悬念微扬"
+      }
     },
     {
       "id": "c13",
@@ -188,8 +311,24 @@
           "spoken": "brau-chn̩ vie-le [ˈbʁaʊ̯xn̩ ˈfiːlə]",
           "type": "assimilation",
           "note": "brauchen 词尾 -en 弱化为成音节鼻音 n̩，轻快衔接后面的 viele。"
+        },
+        {
+          "phrase": "wir",
+          "spoken": "wia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Teppiche",
+          "Lampen",
+          "Kissen",
+          "Chillen"
+        ],
+        "contour": "↘",
+        "note": "代词、连词与缩合介词zum轻读，列举名词重读降调"
+      }
     },
     {
       "id": "c14",
@@ -204,8 +343,21 @@
           "spoken": "mel-dn̩ uns [ˈmɛldn̩‿ʊns]",
           "type": "linking",
           "note": "melden 词尾鼻音化后直接连向元音开头的 uns，连贯自然。"
+        },
+        {
+          "phrase": "dir",
+          "spoken": "dia [...ɐ̯]",
+          "type": "reduction",
+          "note": "词尾 -r 元音化为轻滑音 [ɐ̯]，与前面长元音连成一体。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "melden"
+        ],
+        "contour": "↗",
+        "note": "代词与介词短语轻读，动词重读且句末ja上扬征询"
+      }
     },
     {
       "id": "c15",
@@ -213,7 +365,14 @@
       "startTime": 56.84,
       "endTime": 58.08,
       "german": "– Ja ...",
-      "chinese": "– 好……"
+      "chinese": "– 好……",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↗",
+        "note": "单字应答拉长留白，语调平缓微扬显露犹豫"
+      }
     },
     {
       "id": "c16",
@@ -221,7 +380,14 @@
       "startTime": 63.92,
       "endTime": 65.2,
       "german": "– Wow.",
-      "chinese": "– 哇塞。"
+      "chinese": "– 哇塞。",
+      "rhythm": {
+        "stressed": [
+          "Wow"
+        ],
+        "contour": "↘",
+        "note": "单音节惊叹词重读饱满，随后语调沉稳下降"
+      }
     }
   ]
 }

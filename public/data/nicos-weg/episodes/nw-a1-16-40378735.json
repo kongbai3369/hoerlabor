@@ -11,7 +11,14 @@
       "startTime": 9.52,
       "endTime": 10.68,
       "german": "– Hallo.",
-      "chinese": "– 你好。"
+      "chinese": "– 你好。",
+      "rhythm": {
+        "stressed": [
+          "Hallo"
+        ],
+        "contour": "↘",
+        "note": "问候词重读次音节，语气礼貌自然，句末微降调收尾"
+      }
     },
     {
       "id": "c2",
@@ -33,7 +40,17 @@
           "type": "linking",
           "note": "zusammen 词尾 n 与 oder 首元音连读，中间不要停顿。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bestellung",
+          "Zahlen",
+          "zusammen",
+          "getrennt"
+        ],
+        "contour": "↘",
+        "note": "名词、动词与对比副词重读；选择问句末项降调收尾"
+      }
     },
     {
       "id": "c3",
@@ -41,7 +58,15 @@
       "startTime": 15.0,
       "endTime": 17.0,
       "german": "– Zusammen. Was kostet das?",
-      "chinese": "– 一起付。一共多少钱？"
+      "chinese": "– 一起付。一共多少钱？",
+      "rhythm": {
+        "stressed": [
+          "Zusammen",
+          "kostet"
+        ],
+        "contour": "↘",
+        "note": "方式副词与核心动词重读，代词轻读压缩，特殊疑问降调"
+      }
     },
     {
       "id": "c4",
@@ -49,7 +74,17 @@
       "startTime": 17.12,
       "endTime": 23.6,
       "german": "– Gut, Moment. Die drei Pizzen mit Salami sind 22,50.",
-      "chinese": "– 好的，请稍等。三份萨拉米香肠披萨是 22.50 欧元。"
+      "chinese": "– 好的，请稍等。三份萨拉米香肠披萨是 22.50 欧元。",
+      "rhythm": {
+        "stressed": [
+          "Moment",
+          "drei",
+          "Salami",
+          "22,50"
+        ],
+        "contour": "↘",
+        "note": "数量、配料与价格数字重读，冠词介词系词轻读，末降"
+      }
     },
     {
       "id": "c5",
@@ -65,7 +100,17 @@
           "type": "assimilation",
           "note": "haben 鼻音双唇同化缩略为 ha-bm̩/ham，与 wir 快速连读。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Thunfisch",
+          "Hawaii",
+          "Schinken",
+          "18"
+        ],
+        "contour": "↘",
+        "note": "披萨品类与总价数字重读，冠词介词轻读压缩，末降"
+      }
     },
     {
       "id": "c6",
@@ -81,7 +126,17 @@
           "type": "linking",
           "note": "bar 词尾轻化并与 oder 首元音连读，选择问句语调更连贯。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "40,50",
+          "Euro",
+          "bar",
+          "Karte"
+        ],
+        "contour": "↘",
+        "note": "总金额与付款方式对比重读，代词介词轻读；末项降调"
+      }
     },
     {
       "id": "c7",
@@ -97,7 +152,17 @@
           "type": "assimilation",
           "note": "词尾 t 与后面清擦音 s 紧贴同化，听感近似塞擦音 ts。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "bar",
+          "45",
+          "Euro",
+          "stimmt"
+        ],
+        "contour": "↘",
+        "note": "付款方式、金额与确认动词重读，代词系词轻读，末降"
+      }
     },
     {
       "id": "c8",
@@ -119,7 +184,16 @@
           "type": "elision",
           "note": "ist 在辅音 d 前词尾 t 常弱读脱落，直接过渡到 die。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "Rechnung",
+          "Tschüss"
+        ],
+        "contour": "↘",
+        "note": "致谢、名词与告别词重读，系词与定冠词轻读，降调"
+      }
     },
     {
       "id": "c9",
@@ -127,7 +201,14 @@
       "startTime": 39.24,
       "endTime": 40.04,
       "german": "– Danke.",
-      "chinese": "– 谢谢。"
+      "chinese": "– 谢谢。",
+      "rhythm": {
+        "stressed": [
+          "Danke"
+        ],
+        "contour": "↘",
+        "note": "致谢词首音节重读，尾音节轻化，语气客气降调收尾"
+      }
     },
     {
       "id": "c10",
@@ -135,7 +216,17 @@
       "startTime": 40.08,
       "endTime": 43.64,
       "german": "– So … Wer bekommt die Hawaii ohne Schinken?",
-      "chinese": "– 来……谁点的是不加火腿的夏威夷披萨？"
+      "chinese": "– 来……谁点的是不加火腿的夏威夷披萨？",
+      "rhythm": {
+        "stressed": [
+          "Wer",
+          "bekommt",
+          "Hawaii",
+          "Schinken"
+        ],
+        "contour": "↘",
+        "note": "疑问词、动词与餐品名重读，介词冠词轻读；疑问降调"
+      }
     },
     {
       "id": "c11",
@@ -143,7 +234,14 @@
       "startTime": 43.68,
       "endTime": 44.8,
       "german": "– Ich!",
-      "chinese": "– 我！"
+      "chinese": "– 我！",
+      "rhythm": {
+        "stressed": [
+          "Ich"
+        ],
+        "contour": "↘",
+        "note": "单音节代词作焦点重读自荐，短促清晰，降调收尾"
+      }
     },
     {
       "id": "c12",
@@ -151,7 +249,14 @@
       "startTime": 46.24,
       "endTime": 47.04,
       "german": "– Tonno?",
-      "chinese": "– 金枪鱼味的呢？"
+      "chinese": "– 金枪鱼味的呢？",
+      "rhythm": {
+        "stressed": [
+          "Tonno"
+        ],
+        "contour": "↗",
+        "note": "餐品简称首音节重读表询问归属，句末语调明显上扬"
+      }
     },
     {
       "id": "c13",
@@ -159,7 +264,14 @@
       "startTime": 47.08,
       "endTime": 48.04,
       "german": "– Ja!",
-      "chinese": "– 我点的！"
+      "chinese": "– 我点的！",
+      "rhythm": {
+        "stressed": [
+          "Ja"
+        ],
+        "contour": "↘",
+        "note": "单音节肯定词清晰重读回应，利落干脆，降调收尾"
+      }
     },
     {
       "id": "c14",
@@ -167,7 +279,14 @@
       "startTime": 48.6,
       "endTime": 49.52,
       "german": "– Salami?",
-      "chinese": "– 萨拉米香肠披萨呢？"
+      "chinese": "– 萨拉米香肠披萨呢？",
+      "rhythm": {
+        "stressed": [
+          "Salami"
+        ],
+        "contour": "↗",
+        "note": "配料名词次音节重读分发询问，句末语调上扬待答"
+      }
     },
     {
       "id": "c15",
@@ -175,7 +294,15 @@
       "startTime": 49.56,
       "endTime": 50.72,
       "german": "– Salami, ich!",
-      "chinese": "– 萨拉米，我的！"
+      "chinese": "– 萨拉米，我的！",
+      "rhythm": {
+        "stressed": [
+          "Salami",
+          "ich"
+        ],
+        "contour": "↘",
+        "note": "菜名与自指焦点词均重读认领，节奏明快，降调收尾"
+      }
     },
     {
       "id": "c16",
@@ -191,7 +318,16 @@
           "type": "linking",
           "note": "noch 词尾 ch 与 eine 首元音连读，日常口语常缩成 no-ch’ne。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Salami",
+          "noch",
+          "Salami"
+        ],
+        "contour": "↘",
+        "note": "重复菜名与副词重读递送，连词与冠词轻读，末降"
+      }
     },
     {
       "id": "c17",
@@ -199,7 +335,16 @@
       "startTime": 55.28,
       "endTime": 56.76,
       "german": "– Wie viel kostet die Pizza?",
-      "chinese": "– 这份披萨多少钱？"
+      "chinese": "– 这份披萨多少钱？",
+      "rhythm": {
+        "stressed": [
+          "viel",
+          "kostet",
+          "Pizza"
+        ],
+        "contour": "↘",
+        "note": "疑问副词、动词与名词重读，定冠词轻读；疑问降调"
+      }
     },
     {
       "id": "c18",
@@ -221,7 +366,16 @@
           "type": "linking",
           "note": "bist 词尾 t 直接连向 eingeladen 首元音，不要刻意断开。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Zehn",
+          "Trinkgeld",
+          "eingeladen"
+        ],
+        "contour": "↘",
+        "note": "金额、小费与过去分词重读，连词系词轻读，降调收尾"
+      }
     },
     {
       "id": "c19",
@@ -229,7 +383,15 @@
       "startTime": 61.44,
       "endTime": 63.08,
       "german": "– Danke schön!",
-      "chinese": "– 非常感谢！"
+      "chinese": "– 非常感谢！",
+      "rhythm": {
+        "stressed": [
+          "Danke",
+          "schön"
+        ],
+        "contour": "↘",
+        "note": "感谢双词均重读表达诚意，节奏清晰，句末降调收尾"
+      }
     },
     {
       "id": "c20",
@@ -250,8 +412,24 @@
           "spoken": "es-sn̩ [ˈɛsn̩]",
           "type": "assimilation",
           "note": "词尾 -en 弱化为成音节鼻音，中间元音 e 几乎不发出。"
+        },
+        {
+          "phrase": "vielleicht",
+          "spoken": "viel-leich [fiˈlaɪ̯ç]",
+          "type": "elision",
+          "note": "日常口语中词尾 -t 常弱读脱落，结尾轻收在 ch 上。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "vielleicht",
+          "letzte",
+          "Pizza",
+          "essen"
+        ],
+        "contour": "↘",
+        "note": "副词、形容词、名词与动词重读，关系代词轻读，末降"
+      }
     },
     {
       "id": "c21",
@@ -259,7 +437,14 @@
       "startTime": 68.36,
       "endTime": 69.76,
       "german": "– Stimmt.",
-      "chinese": "– 是啊。"
+      "chinese": "– 是啊。",
+      "rhythm": {
+        "stressed": [
+          "Stimmt"
+        ],
+        "contour": "↘",
+        "note": "单音节动词重读表示赞同，语气沉稳，降调收尾"
+      }
     },
     {
       "id": "c22",
@@ -267,7 +452,16 @@
       "startTime": 69.88,
       "endTime": 72.0,
       "german": "– Nawin geht weg.",
-      "chinese": "– 纳温要搬走了。"
+      "chinese": "– 纳温要搬走了。",
+      "rhythm": {
+        "stressed": [
+          "Nawin",
+          "geht",
+          "weg"
+        ],
+        "contour": "↘",
+        "note": "人名、动词与可分前缀重读，可分前缀落重音，末降"
+      }
     },
     {
       "id": "c23",
@@ -289,7 +483,14 @@
           "type": "linking",
           "note": "ist 词尾 t 与 eine 连读，语速快时常弱化为 is-t’ne。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Bye-bye-Party"
+        ],
+        "contour": "↗",
+        "note": "核心复合名词重读确认词义，系词冠词轻读；疑问上扬"
+      }
     },
     {
       "id": "c24",
@@ -297,7 +498,14 @@
       "startTime": 77.16,
       "endTime": 79.68,
       "german": "– Eine Abschiedsparty.",
-      "chinese": "– 是告别派对。"
+      "chinese": "– 是告别派对。",
+      "rhythm": {
+        "stressed": [
+          "Abschiedsparty"
+        ],
+        "contour": "↘",
+        "note": "复合名词主重音在首音节，不定冠词轻读弱化，末降"
+      }
     },
     {
       "id": "c25",
@@ -305,7 +513,14 @@
       "startTime": 79.76,
       "endTime": 81.96,
       "german": "– Abschiedsparty.",
-      "chinese": "– 告别派对。"
+      "chinese": "– 告别派对。",
+      "rhythm": {
+        "stressed": [
+          "Abschiedsparty"
+        ],
+        "contour": "↘",
+        "note": "单复合名词跟读巩固，重音落于首音节，降调收尾"
+      }
     },
     {
       "id": "c26",
@@ -327,7 +542,16 @@
           "type": "elision",
           "note": "口语中 jetzt 词尾的 t 常吞音脱落，听感接近 jetz。"
         }
-      ]
+      ],
+      "rhythm": {
+        "stressed": [
+          "Guten",
+          "Appetit",
+          "jetzt"
+        ],
+        "contour": "↘",
+        "note": "祝福名词词组与时间副词重读，节奏欢快，降调收尾"
+      }
     }
   ]
 }
