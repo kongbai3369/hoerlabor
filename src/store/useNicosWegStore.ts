@@ -23,6 +23,8 @@ interface NicosWegState {
   quality: NicosQuality;
   currentEpisodeId: string | null;
   completedEpisodes: string[];
+  practicedLiaisonKeys: string[];
+  liaisonOnlyFilter: boolean;
 
   // 运行时目录（不持久化）
   catalog: NicosCatalog | null;
@@ -34,6 +36,8 @@ interface NicosWegState {
   setQuality: (quality: NicosQuality) => void;
   setCurrentEpisodeId: (id: string) => void;
   markCompleted: (id: string) => void;
+  togglePracticedLiaison: (key: string) => void;
+  setLiaisonOnlyFilter: (value: boolean) => void;
   loadCatalog: () => Promise<void>;
 }
 
@@ -46,6 +50,8 @@ export const useNicosWegStore = create<NicosWegState>()(
       quality: 'sd',
       currentEpisodeId: null,
       completedEpisodes: [],
+      practicedLiaisonKeys: [],
+      liaisonOnlyFilter: true,
 
       catalog: null,
       catalogStatus: 'idle',
@@ -59,6 +65,15 @@ export const useNicosWegStore = create<NicosWegState>()(
         if (get().completedEpisodes.includes(id)) return;
         set({ completedEpisodes: [...get().completedEpisodes, id] });
       },
+      togglePracticedLiaison: (key) => {
+        const cur = get().practicedLiaisonKeys;
+        set({
+          practicedLiaisonKeys: cur.includes(key)
+            ? cur.filter((k) => k !== key)
+            : [...cur, key],
+        });
+      },
+      setLiaisonOnlyFilter: (liaisonOnlyFilter) => set({ liaisonOnlyFilter }),
 
       loadCatalog: async () => {
         const status = get().catalogStatus;
@@ -83,6 +98,8 @@ export const useNicosWegStore = create<NicosWegState>()(
         quality: state.quality,
         currentEpisodeId: state.currentEpisodeId,
         completedEpisodes: state.completedEpisodes,
+        practicedLiaisonKeys: state.practicedLiaisonKeys,
+        liaisonOnlyFilter: state.liaisonOnlyFilter,
       }),
     }
   )

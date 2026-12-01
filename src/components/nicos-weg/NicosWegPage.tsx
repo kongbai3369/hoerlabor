@@ -1,5 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
+  AudioLines,
   CheckCircle2,
   ChevronLeft,
   ChevronRight,
@@ -16,11 +17,13 @@ import { clampNicosRate, NICOS_MAX_RATE, NICOS_MIN_RATE, useNicosWegStore } from
 import { useNicosWegPlayer } from '../../hooks/useNicosWegPlayer';
 import { NICOS_LEVELS } from '../../types/nicosWeg';
 import type { NicosCue, NicosEpisodeDetail, NicosTextMode } from '../../types/nicosWeg';
+import { LIAISON_TYPE_META, LiaisonCardPanel, renderGermanWithLiaisons } from './LiaisonBreakdown';
 
 const TEXT_MODES: { mode: NicosTextMode; label: string; hint: string }[] = [
   { mode: 'bilingual', label: '中德双语', hint: '德语 + 中文翻译' },
   { mode: 'de_only', label: '仅德语', hint: '隐藏中文翻译' },
   { mode: 'blind', label: '盲听', hint: '隐藏全部文本' },
+  { mode: 'liaison', label: '口语连读', hint: '依托原声练习日常德语连音、弱读与缩略' },
 ];
 
 function formatTime(seconds: number): string {
@@ -62,6 +65,10 @@ export const NicosWegPage: React.FC = () => {
     setCurrentEpisodeId,
     completedEpisodes,
     markCompleted,
+    practicedLiaisonKeys,
+    togglePracticedLiaison,
+    liaisonOnlyFilter,
+    setLiaisonOnlyFilter,
   } = useNicosWegStore();
 
   const [search, setSearch] = useState('');
@@ -189,6 +196,47 @@ export const NicosWegPage: React.FC = () => {
 
   const activeIndex =
     player.singleCueIndex !== null ? player.singleCueIndex : findActiveCue(cues, player.currentTime);
+
+  const liaisonCues = useMemo(
+    () =>
+      cues
+        .map((cue, index) => ({ cue, index }))
+        .filter(({ cue }) => (cue.liaisons?.length ?? 0) > 0),
+    [cues]
+  );
+
+  const totalLiaisonPoints = useMemo(
+    () => liaisonCues.reduce((sum, item) => sum + (item.cue.liaisons?.length ?? 0), 0),
+    [liaisonCues]
+  );
+
+  const practicedInEpisode = useMemo(() => {
+    if (!currentEpisode) return 0;
+    return liaisonCues.filter(({ cue }) =>
+      practicedLiaisonKeys.includes(`${currentEpisode.id}:${cue.id}`)
+    ).length;
+  }, [currentEpisode, liaisonCues, practicedLiaisonKeys]);
+
+  const visibleCueItems = useMemo(() => {
+    if (textMode === 'liaison' && liaisonOnlyFilter && liaisonCues.length > 0) {
+      return liaisonCues;
+    }
+    return cues.map((cue, index) => ({ cue, index }));
+  }, [textMode, liaisonOnlyFilter, liaisonCues, cues]);
+
+  const playCueAtRate = (cueIndex: number, rate: number, loop?: boolean) => {
+    changeRate(rate);
+    if (typeof loop === 'boolean') {
+      player.setLoopCue(loop);
+    }
+    player.playCue(cueIndex);
+  };
+
+  const playNextLiaisonCue = () => {
+    if (liaisonCues.length === 0) return;
+    const next = liaisonCues.find((item) => item.index > activeIndex) ?? liaisonCues[0];
+    player.playCue(next.index);
+  };
 
   // 整段播放时让当前句保持在字幕列表可视范围内
   useEffect(() => {
@@ -428,6 +476,74 @@ export const NicosWegPage: React.FC = () => {
           </div>
         )}
 
+        {textMode === 'liaison' && currentEpisode && detail.status === 'ready' && (
+          <div
+            data-testid="nw-liaison-bar"
+            className="mx-3 lg:mx-5 mt-2 rounded-xl border border-violet-200 bg-gradient-to-r from-violet-50 to-indigo-50/60 px-3 py-2.5 space-y-2"
+          >
+            <div className="flex flex-wrap items-center gap-2 justify-between">
+              <div className="flex items-center gap-2">
+                <AudioLines className="w-4 h-4 text-violet-600 shrink-0" />
+                <span className="text-xs font-bold text-violet-950">口语连读专项练</span>
+                <span className="text-[11px] text-violet-700">
+                  {liaisonCues.length > 0
+                    ? `本集 ${liaisonCues.length} 句 · ${totalLiaisonPoints} 处连读（已练 ${practicedInEpisode}/${liaisonCues.length}）`
+                    : '本集台词较短，无明显连读点'}
+                </span>
+              </div>
+              <div className="flex flex-wrap items-center gap-1.5">
+                {liaisonCues.length > 0 && (
+                  <button
+                    type="button"
+                    data-testid="nw-liaison-filter"
+                    onClick={() => setLiaisonOnlyFilter(!liaisonOnlyFilter)}
+                    aria-pressed={liaisonOnlyFilter}
+                    className={`h-7 px-2.5 rounded-md text-[11px] font-bold border cursor-pointer transition ${
+                      liaisonOnlyFilter
+                        ? 'bg-violet-600 text-white border-violet-600'
+                        : 'bg-white text-slate-600 border-slate-200 hover:border-violet-300'
+                    }`}
+                  >
+                    {liaisonOnlyFilter ? `只看连读句 (${liaisonCues.length})` : `全部台词 (${cues.length})`}
+                  </button>
+                )}
+                <button
+                  type="button"
+                  onClick={() => changeRate(Math.abs(playbackRate - 0.75) < 0.01 ? 1.0 : 0.75)}
+                  className={`h-7 px-2.5 rounded-md text-[11px] font-bold border cursor-pointer transition ${
+                    Math.abs(playbackRate - 0.75) < 0.01
+                      ? 'bg-indigo-600 text-white border-indigo-600'
+                      : 'bg-white text-slate-600 border-slate-200 hover:border-indigo-300'
+                  }`}
+                >
+                  {Math.abs(playbackRate - 0.75) < 0.01 ? '0.75x 慢听中' : '切 0.75x 慢听'}
+                </button>
+                {liaisonCues.length > 0 && (
+                  <button
+                    type="button"
+                    data-testid="nw-next-liaison"
+                    onClick={playNextLiaisonCue}
+                    className="h-7 px-2.5 rounded-md text-[11px] font-bold bg-white border border-violet-300 text-violet-700 hover:bg-violet-100 cursor-pointer flex items-center gap-1"
+                  >
+                    <Play className="w-3 h-3" /> 下一连读句
+                  </button>
+                )}
+              </div>
+            </div>
+            <div className="flex flex-wrap items-center gap-2 text-[10px]">
+              <span className="text-slate-500">日常德语 4 类现象：</span>
+              {(['linking', 'contraction', 'elision', 'assimilation'] as const).map((t) => (
+                <span
+                  key={t}
+                  className={`px-1.5 py-0.5 rounded border font-semibold ${LIAISON_TYPE_META[t].badgeClass}`}
+                >
+                  {LIAISON_TYPE_META[t].label}
+                </span>
+              ))}
+            </div>
+          </div>
+        )}
+
         {/* 字幕列表 */}
         <div
           ref={cueListRef}
@@ -452,11 +568,18 @@ export const NicosWegPage: React.FC = () => {
               )}
             </div>
           )}
-          {cues.map((cue, i) => {
+          {visibleCueItems.map(({ cue, index: i }) => {
             const isActive = i === activeIndex;
             const isSingle = player.singleCueIndex === i;
             const revealed = textMode !== 'blind' || peeked.has(i);
-            const showZh = revealed && (textMode === 'bilingual' || (textMode === 'blind' && peeked.has(i)));
+            const showZh =
+              revealed &&
+              (textMode === 'bilingual' ||
+                textMode === 'liaison' ||
+                (textMode === 'blind' && peeked.has(i)));
+            const liaisons = cue.liaisons ?? [];
+            const practiceKey = currentEpisode ? `${currentEpisode.id}:${cue.id}` : cue.id;
+            const isPracticed = practicedLiaisonKeys.includes(practiceKey);
             return (
               <div
                 key={cue.id}
@@ -491,7 +614,9 @@ export const NicosWegPage: React.FC = () => {
                       data-testid="nw-cue-de"
                       className={`text-[15px] leading-relaxed ${isActive ? 'text-slate-900 font-medium' : 'text-slate-800'}`}
                     >
-                      {cue.german}
+                      {textMode === 'liaison'
+                        ? renderGermanWithLiaisons(cue.german, liaisons)
+                        : cue.german}
                     </p>
                   ) : (
                     <div className="flex items-center gap-2 py-1">
@@ -504,10 +629,34 @@ export const NicosWegPage: React.FC = () => {
                       {cue.chinese}
                     </p>
                   )}
+                  {textMode === 'liaison' && (
+                    <LiaisonCardPanel
+                      liaisons={liaisons}
+                      isPracticed={isPracticed}
+                      isLoopingThisCue={isSingle && player.isPlaying && player.loopCue}
+                      onPlayNormal={() => playCueAtRate(i, 1.0)}
+                      onPlaySlow={() => playCueAtRate(i, 0.75)}
+                      onPlayLoop={() => playCueAtRate(i, playbackRate, true)}
+                      onTogglePracticed={() => togglePracticedLiaison(practiceKey)}
+                    />
+                  )}
                   <div className="mt-1 flex items-center gap-2">
                     <span className="text-[10px] tabular-nums text-slate-400">
                       {formatTime(cue.startTime)} – {formatTime(cue.endTime)}
                     </span>
+                    {textMode !== 'liaison' && textMode !== 'blind' && liaisons.length > 0 && (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          changeTextMode('liaison');
+                          player.playCue(i);
+                        }}
+                        className="text-[10px] font-semibold text-violet-700 bg-violet-50 border border-violet-200 rounded px-1.5 py-0.5 hover:bg-violet-100 flex items-center gap-1 cursor-pointer"
+                        title="切换到口语连读模式练习本句"
+                      >
+                        <AudioLines className="w-3 h-3" /> {liaisons.length} 处连读
+                      </button>
+                    )}
                     {textMode === 'blind' && (
                       <button
                         type="button"
@@ -529,18 +678,25 @@ export const NicosWegPage: React.FC = () => {
               </div>
             );
           })}
-          {cues.length > 0 && (
+          {visibleCueItems.length > 0 && (
             <div className="flex items-center justify-center gap-2 py-3">
               <button
                 type="button"
-                onClick={() => player.playCue(Math.max(0, activeIndex - 1))}
+                onClick={() => {
+                  const pos = visibleCueItems.findIndex((x) => x.index >= activeIndex);
+                  const prevPos = pos <= 0 ? 0 : pos - 1;
+                  player.playCue(visibleCueItems[prevPos].index);
+                }}
                 className="h-8 px-3 rounded-full border border-slate-200 bg-white text-xs text-slate-600 flex items-center gap-1 cursor-pointer"
               >
                 <ChevronLeft className="w-3.5 h-3.5" /> 上句
               </button>
               <button
                 type="button"
-                onClick={() => player.playCue(Math.min(cues.length - 1, activeIndex + 1))}
+                onClick={() => {
+                  const next = visibleCueItems.find((x) => x.index > activeIndex) ?? visibleCueItems[visibleCueItems.length - 1];
+                  player.playCue(next.index);
+                }}
                 className="h-8 px-3 rounded-full border border-slate-200 bg-white text-xs text-slate-600 flex items-center gap-1 cursor-pointer"
               >
                 下句 <ChevronRight className="w-3.5 h-3.5" />

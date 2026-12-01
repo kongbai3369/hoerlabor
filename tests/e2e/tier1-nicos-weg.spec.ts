@@ -617,4 +617,37 @@ test.describe('Tier 1 — F09: Nicos Weg 3 Text Display Modes (bilingual, de_onl
     await expect(nicosCueChinese(nicosCueCards(page).first())).toBeHidden();
     expect(isMobileViewport(page) || !isMobileViewport(page)).toBe(true);
   });
+
+  test('T1-F09-06 liaison Mode Highlights Spoken Liaisons, Filters Cues & Supports Slow/Loop Playback @nicos-weg @r3', async ({
+    page,
+  }) => {
+    await gotoFreshApp(page, '/#/nicos-weg');
+    await waitForNicosCatalogLoaded(page);
+    await nicosLevelTab(page, 'A1').click();
+    const detail = await selectEpisodeAndCaptureDetail(page, 1);
+    await waitForVideoMetadata(page, 20_000);
+
+    await nicosModeButton(page, 'liaison').click();
+    await expect(nicosPageRoot(page).getByTestId('nw-liaison-bar')).toBeVisible();
+
+    const liaisonCount = await nicosCueCards(page).count();
+    expect(liaisonCount).toBeGreaterThan(0);
+    expect(liaisonCount).toBeLessThanOrEqual(detail.cues.length);
+
+    // Filter toggle shows all cues vs liaison-only cues
+    await nicosPageRoot(page).getByTestId('nw-liaison-filter').click();
+    await expect(nicosCueCards(page)).toHaveCount(detail.cues.length);
+    await nicosPageRoot(page).getByTestId('nw-liaison-filter').click();
+    await expect(nicosCueCards(page)).toHaveCount(liaisonCount);
+
+    // 0.75x slow playback button on a liaison cue sets playbackRate to 0.75 and starts playback
+    const firstLiaisonCard = nicosCueCards(page).first();
+    await firstLiaisonCard.getByRole('button', { name: /0\.75x 慢听/ }).click();
+    await expect
+      .poll(async () => (await getVideoState(page)).playbackRate, { timeout: 10_000 })
+      .toBeCloseTo(0.75, 2);
+    await expect
+      .poll(async () => (await getVideoState(page)).paused, { timeout: 10_000 })
+      .toBe(false);
+  });
 });

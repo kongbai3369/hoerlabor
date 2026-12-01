@@ -469,12 +469,13 @@ export async function setNicosSpeed(page: Page, rate: string): Promise<void> {
 
 export function nicosModeButton(
   page: Page,
-  mode: 'bilingual' | 'de_only' | 'blind'
+  mode: 'bilingual' | 'de_only' | 'blind' | 'liaison'
 ): Locator {
   const labelMap = {
     bilingual: /双语|中德/,
     de_only: /仅德语|纯德/,
     blind: /盲听/,
+    liaison: /口语连读|连读/,
   };
   return page
     .getByTestId(`nw-mode-${mode}`)
