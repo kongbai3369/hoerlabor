@@ -10,6 +10,12 @@ import {
   RotateCcw,
   Sparkles,
   Trash2,
+  GraduationCap,
+  Newspaper,
+  Podcast,
+  Mic,
+  PenLine,
+  Target,
 } from 'lucide-react';
 import type { CefrLevel, SourceCategory } from '../types/listening';
 import {
@@ -23,6 +29,14 @@ import { SourceBadge } from './SourceBadge';
 
 const LEVELS: Array<CefrLevel | 'ALL'> = ['ALL', 'A1', 'A2', 'B1', 'B2', 'C1', 'TestDaF'];
 const CATEGORY_ORDER: SourceCategory[] = ['exam', 'news', 'podcast', 'authentic', 'custom'];
+
+const CATEGORY_ICON: Record<SourceCategory, React.FC<{ className?: string; strokeWidth?: number | string }>> = {
+  exam: GraduationCap,
+  news: Newspaper,
+  podcast: Podcast,
+  authentic: Mic,
+  custom: PenLine,
+};
 
 interface SidebarProps {
   onSelectTrack?: () => void;
@@ -61,7 +75,6 @@ export const Sidebar: React.FC<SidebarProps> = ({ onSelectTrack }) => {
     [customTracks, remoteCatalog, loadedTrackDetails]
   );
 
-  // 动态统计各分类曲目数（仅展示存在语料的分类）
   const categoryCounts = useMemo(() => {
     const counts: Record<SourceCategory, number> = {
       exam: 0,
@@ -82,7 +95,6 @@ export const Sidebar: React.FC<SidebarProps> = ({ onSelectTrack }) => {
     [categoryCounts]
   );
 
-  // 动态提取当前分类下的具体来源机构/站点列表
   const availableSources = useMemo(() => {
     const map = new Map<string, number>();
     allTracks.forEach((t) => {
@@ -93,7 +105,6 @@ export const Sidebar: React.FC<SidebarProps> = ({ onSelectTrack }) => {
     return Array.from(map.entries());
   }, [allTracks, selectedSourceCategory]);
 
-  // 动态提取话题列表
   const topics = useMemo(() => {
     const set = new Set<string>();
     allTracks.forEach((t) => {
@@ -102,7 +113,6 @@ export const Sidebar: React.FC<SidebarProps> = ({ onSelectTrack }) => {
     return Array.from(set);
   }, [allTracks]);
 
-  // 多维联合筛选
   const filteredTracks = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     return allTracks.filter((track) => {
@@ -144,22 +154,22 @@ export const Sidebar: React.FC<SidebarProps> = ({ onSelectTrack }) => {
   };
 
   return (
-    <aside className="w-full lg:w-88 bg-white border-r border-slate-200/80 flex flex-col h-full select-none shrink-0 shadow-xs">
-      {/* 顶部品牌区与自定义导入入口 */}
-      <div className="p-3.5 border-b border-slate-200/80 flex items-center justify-between gap-3 bg-white">
+    <aside className="w-full lg:w-72 xl:w-84 bg-[#FAF8F4] border-r border-[#E5E0D5] flex flex-col h-full select-none shrink-0">
+      {/* 顶部语料库概览与自定义导入入口 */}
+      <div className="px-4 py-3.5 border-b border-[#E5E0D5]/80 flex items-center justify-between gap-3 bg-[#FAF8F4]">
         <div className="flex items-center gap-2.5 min-w-0">
-          <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-indigo-800 flex items-center justify-center text-white shadow-md shadow-indigo-600/25 shrink-0">
-            <Headphones className="w-5 h-5" />
+          <div className="lg:hidden w-8 h-8 rounded-lg bg-[#0F4C5C] flex items-center justify-center text-[#FAF8F4] shadow-[inset_0_1px_0_rgba(255,255,255,0.2)] shrink-0">
+            <Headphones className="w-4 h-4" strokeWidth={1.8} />
           </div>
           <div className="min-w-0">
-            <h1 className="text-sm sm:text-base font-bold text-slate-900 tracking-tight flex items-center gap-1.5 flex-wrap">
-              <span className="truncate">HörLabor 德语精听室</span>
-              <span className="text-[10px] font-semibold px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-300 shrink-0">
+            <h1 className="text-sm font-semibold text-[#1C1917] tracking-tight flex items-center gap-2 flex-wrap">
+              <span className="font-editorial text-[15px] truncate">HörLabor 语料库</span>
+              <span className="text-[10px] font-semibold tabular-nums px-2 py-0.5 rounded-full bg-[#ECF5F0] text-[#245C46] border border-[#C5DFD0] shrink-0">
                 {completedTrackIds.length}/{isCatalogLoaded ? allTracks.length : '…'} 已练
               </span>
             </h1>
-            <p className="text-[11px] text-slate-500 font-medium truncate">
-              真题 · 慢速新闻 · 播客 · 母语原声库
+            <p className="text-[11px] text-[#78716C] font-normal truncate mt-0.5">
+              真题 · 慢速新闻 · 播客 · 母语原声
             </p>
           </div>
         </div>
@@ -167,30 +177,33 @@ export const Sidebar: React.FC<SidebarProps> = ({ onSelectTrack }) => {
         <button
           onClick={() => setIsImportOpen(true)}
           title="导入自定义德语语料"
-          className="p-2 rounded-lg bg-indigo-50 hover:bg-indigo-100 text-indigo-600 border border-indigo-200/80 transition cursor-pointer shadow-2xs hover:shadow-xs active:scale-95 shrink-0"
+          className="p-2 rounded-xl bg-white hover:bg-[#E8F1F2] text-[#0F4C5C] border border-[#D6CFC2] hover:border-[#0F4C5C]/40 transition-all duration-180 ease-editorial cursor-pointer shadow-[0_1px_2px_rgba(28,25,23,0.04)] active:scale-[0.96] shrink-0"
         >
-          <Plus className="w-4 h-4" />
+          <Plus className="w-4 h-4" strokeWidth={1.85} />
         </button>
       </div>
 
       {/* 关键词搜索 + 未学筛选栏 */}
-      <div className="px-2.5 pt-2.5 pb-1.5 border-b border-slate-100 bg-white flex items-center gap-1.5">
+      <div className="px-3 pt-2.5 pb-2 border-b border-[#E5E0D5]/60 bg-[#FAF8F4] flex items-center gap-2">
         <div className="relative flex-1">
-          <Search className="w-3.5 h-3.5 text-slate-400 absolute left-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+          <Search
+            className="w-3.5 h-3.5 text-[#78716C] absolute left-2.5 top-1/2 -translate-y-1/2 pointer-events-none"
+            strokeWidth={1.75}
+          />
           <input
             type="text"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="搜标题、考点、来源…"
-            className="w-full pl-7 pr-6 py-1.5 rounded-lg bg-slate-50 border border-slate-200/80 text-xs text-slate-800 placeholder:text-slate-400 focus:bg-white focus:border-indigo-400 focus:outline-none transition"
+            className="w-full pl-8 pr-6 py-1.5 rounded-xl bg-[#EFECE5]/75 border border-[#E5E0D5] text-xs text-[#1C1917] placeholder:text-[#78716C] focus:bg-white focus:border-[#0F4C5C]/50 focus:ring-2 focus:ring-[#0F4C5C]/10 focus:outline-none transition-all duration-180 ease-editorial"
           />
           {searchQuery && (
             <button
               onClick={() => setSearchQuery('')}
               aria-label="清空搜索"
-              className="absolute right-1.5 top-1/2 -translate-y-1/2 p-0.5 text-slate-400 hover:text-slate-700 cursor-pointer"
+              className="absolute right-1.5 top-1/2 -translate-y-1/2 p-0.5 text-[#78716C] hover:text-[#1C1917] cursor-pointer"
             >
-              <X className="w-3 h-3" />
+              <X className="w-3 h-3" strokeWidth={1.75} />
             </button>
           )}
         </div>
@@ -198,95 +211,100 @@ export const Sidebar: React.FC<SidebarProps> = ({ onSelectTrack }) => {
         <button
           onClick={() => setOnlyUncompleted(!onlyUncompleted)}
           title="仅显示尚未听完练习的篇目"
-          className={`px-2 py-1.5 rounded-lg text-[11px] font-semibold border transition cursor-pointer whitespace-nowrap ${
+          className={`px-2.5 py-1.5 rounded-xl text-[11px] font-semibold border transition-all duration-180 ease-editorial cursor-pointer whitespace-nowrap active:scale-[0.97] ${
             onlyUncompleted
-              ? 'bg-emerald-50 border-emerald-300 text-emerald-800 shadow-2xs'
-              : 'bg-slate-50 border-slate-200/80 text-slate-600 hover:bg-slate-100'
+              ? 'bg-[#ECF5F0] border-[#B6D7C5] text-[#245C46]'
+              : 'bg-white border-[#E5E0D5] text-[#57534E] hover:bg-[#EFECE5]/60 hover:text-[#1C1917]'
           }`}
         >
           只看未学
         </button>
       </div>
 
-      {/* 动态内容分类筛选 (考级 / 新闻 / 播客 / 口语 / 自定义) */}
-      <div className="p-2 border-b border-slate-200/70 bg-slate-50/60 space-y-1.5">
+      {/* 动态内容分类筛选 */}
+      <div className="px-3 py-2 border-b border-[#E5E0D5]/70 bg-[#F6F4EF]/75 space-y-1.5">
         <div className="relative">
-          <div className="flex items-center gap-1 overflow-x-auto lg:flex-wrap lg:overflow-visible pb-0.5 pr-5 lg:pr-0 scrollbar-none">
+          <div className="flex items-center gap-1.5 overflow-x-auto lg:flex-wrap lg:overflow-visible pb-0.5 pr-5 lg:pr-0 scrollbar-none">
             <button
               onClick={() => setSelectedSourceCategory('ALL')}
-              className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition cursor-pointer whitespace-nowrap shrink-0 ${
+              className={`px-2.5 py-1 rounded-lg text-[11px] font-semibold tabular-nums transition-all duration-180 ease-editorial cursor-pointer whitespace-nowrap shrink-0 active:scale-[0.97] ${
                 selectedSourceCategory === 'ALL'
-                  ? 'bg-indigo-600 text-white shadow-xs font-bold'
-                  : 'bg-white text-slate-600 hover:text-slate-900 border border-slate-200/80'
+                  ? 'bg-[#0F4C5C] text-white shadow-[0_1px_3px_rgba(15,76,92,0.28)]'
+                  : 'bg-white text-[#57534E] hover:text-[#1C1917] border border-[#E5E0D5]'
               }`}
             >
               全部 ({isCatalogLoaded ? allTracks.length : '…'})
             </button>
             {activeCategories.map((cat) => {
               const meta = SOURCE_CATEGORY_META[cat];
+              const Icon = CATEGORY_ICON[cat];
               const active = selectedSourceCategory === cat;
               return (
                 <button
                   key={cat}
                   onClick={() => setSelectedSourceCategory(cat)}
-                  className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition cursor-pointer whitespace-nowrap shrink-0 inline-flex items-center gap-1 ${
+                  className={`px-2.5 py-1 rounded-lg text-[11px] font-semibold transition-all duration-180 ease-editorial cursor-pointer whitespace-nowrap shrink-0 inline-flex items-center gap-1 active:scale-[0.97] ${
                     active
-                      ? 'bg-indigo-600 text-white shadow-xs font-bold'
-                      : 'bg-white text-slate-600 hover:text-slate-900 border border-slate-200/80'
+                      ? 'bg-[#0F4C5C] text-white shadow-[0_1px_3px_rgba(15,76,92,0.28)]'
+                      : 'bg-white text-[#57534E] hover:text-[#1C1917] border border-[#E5E0D5]'
                   }`}
                 >
-                  <span>{meta.emoji}</span>
+                  <Icon className="w-3 h-3 shrink-0" strokeWidth={1.75} />
                   <span>{meta.label}</span>
-                  <span className={`text-[10px] ${active ? 'text-white/80' : 'text-slate-400'}`}>
+                  <span
+                    className={`text-[10px] tabular-nums ${
+                      active ? 'text-white/75' : 'text-[#78716C]'
+                    }`}
+                  >
                     {categoryCounts[cat]}
                   </span>
                 </button>
               );
             })}
           </div>
-          <div className="lg:hidden pointer-events-none absolute right-0 top-0 bottom-0 w-6 bg-gradient-to-l from-slate-50 to-transparent" />
+          <div className="lg:hidden pointer-events-none absolute right-0 top-0 bottom-0 w-6 bg-gradient-to-l from-[#F6F4EF] to-transparent" />
         </div>
 
-        {/* 当存在多个具体来源站点时，展示二级具体站点过滤胶囊 */}
+        {/* 二级具体站点过滤胶囊 */}
         {availableSources.length > 1 && (
           <div className="relative">
             <div className="flex items-center gap-1 overflow-x-auto pb-0.5 pr-6 scrollbar-none">
-            <button
-              onClick={() => setSelectedSource('ALL')}
-              className={`px-2 py-0.5 rounded-md text-[11px] font-medium transition cursor-pointer whitespace-nowrap ${
-                selectedSource === 'ALL'
-                  ? 'bg-slate-800 text-white font-semibold'
-                  : 'bg-slate-200/70 text-slate-600 hover:bg-slate-200'
-              }`}
-            >
-              全站点
-            </button>
-            {availableSources.map(([srcName, cnt]) => {
-              const info = getSourceDisplayInfo({ source: srcName });
-              const active = selectedSource === srcName;
-              return (
-                <button
-                  key={srcName}
-                  onClick={() => setSelectedSource(srcName)}
-                  className={`px-2 py-0.5 rounded-md text-[11px] font-medium transition cursor-pointer whitespace-nowrap inline-flex items-center gap-1 ${
-                    active
-                      ? 'bg-indigo-100 text-indigo-900 border border-indigo-300 font-semibold'
-                      : 'bg-white text-slate-600 border border-slate-200/80 hover:bg-slate-100'
-                  }`}
-                >
-                  <span>{info.shortLabel}</span>
-                  <span className="text-[10px] opacity-70">{cnt}</span>
-                </button>
-              );
-            })}
+              <button
+                onClick={() => setSelectedSource('ALL')}
+                className={`px-2 py-0.5 rounded-md text-[11px] font-medium transition-colors duration-160 cursor-pointer whitespace-nowrap ${
+                  selectedSource === 'ALL'
+                    ? 'bg-[#1C1917] text-[#FAF8F4] font-semibold'
+                    : 'bg-[#EFECE5] text-[#57534E] hover:bg-[#E5E0D5]'
+                }`}
+              >
+                全站点
+              </button>
+              {availableSources.map(([srcName, cnt]) => {
+                const info = getSourceDisplayInfo({ source: srcName });
+                const active = selectedSource === srcName;
+                return (
+                  <button
+                    key={srcName}
+                    onClick={() => setSelectedSource(srcName)}
+                    className={`px-2 py-0.5 rounded-md text-[11px] font-medium transition-colors duration-160 cursor-pointer whitespace-nowrap inline-flex items-center gap-1 ${
+                      active
+                        ? 'bg-[#E8F1F2] text-[#0F4C5C] border border-[#B9D3D8] font-semibold'
+                        : 'bg-white text-[#57534E] border border-[#E5E0D5] hover:bg-[#EFECE5]/60'
+                    }`}
+                  >
+                    <span>{info.shortLabel}</span>
+                    <span className="text-[10px] opacity-70 tabular-nums">{cnt}</span>
+                  </button>
+                );
+              })}
             </div>
-            <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-6 bg-gradient-to-l from-slate-50 to-transparent" />
+            <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-6 bg-gradient-to-l from-[#F6F4EF] to-transparent" />
           </div>
         )}
       </div>
 
-      {/* 欧标等级筛选栏（4列对称布局） */}
-      <div className="p-2.5 border-b border-slate-200/80 bg-slate-50/70">
+      {/* 欧标等级筛选栏 */}
+      <div className="px-3 py-2 border-b border-[#E5E0D5]/70 bg-[#FAF8F4]">
         <div className="grid grid-cols-4 gap-1.5">
           {LEVELS.map((lvl) => {
             const active = selectedLevel === lvl;
@@ -299,18 +317,26 @@ export const Sidebar: React.FC<SidebarProps> = ({ onSelectTrack }) => {
               <button
                 key={lvl}
                 onClick={() => setSelectedLevel(lvl)}
-                className={`py-1 px-1.5 rounded-lg text-xs font-semibold transition-all text-center cursor-pointer flex items-center justify-center gap-1 ${
+                className={`py-1 px-1.5 rounded-lg text-[11px] font-semibold whitespace-nowrap transition-all duration-180 ease-editorial text-center cursor-pointer flex items-center justify-center gap-1 active:scale-[0.97] ${
                   isTestDaf ? 'col-span-2' : 'col-span-1'
                 } ${
                   active
-                    ? 'bg-indigo-600 text-white shadow-xs font-bold'
-                    : 'bg-white text-slate-600 hover:text-slate-900 hover:bg-slate-100/80 border border-slate-200/80 shadow-2xs'
+                    ? 'bg-[#0F4C5C] text-white shadow-[0_1px_3px_rgba(15,76,92,0.25)]'
+                    : 'bg-white text-[#57534E] hover:text-[#1C1917] hover:bg-[#EFECE5]/50 border border-[#E5E0D5]'
                 }`}
               >
-                <span>{lvl === 'ALL' ? '全部等级' : lvl}</span>
+                <span>
+                  {lvl === 'ALL' ? (
+                    <>
+                      全部<span className="hidden xl:inline">等级</span>
+                    </>
+                  ) : (
+                    lvl
+                  )}
+                </span>
                 <span
-                  className={`text-[10px] px-1 rounded-full font-normal ${
-                    active ? 'bg-white/20 text-white' : 'text-slate-400'
+                  className={`text-[10px] tabular-nums font-normal ${
+                    active ? 'text-white/75' : 'text-[#78716C]'
                   }`}
                 >
                   {count}
@@ -321,33 +347,36 @@ export const Sidebar: React.FC<SidebarProps> = ({ onSelectTrack }) => {
         </div>
       </div>
 
-      {/* 主题标签分类栏 (Topics) */}
-      <div className="px-2.5 py-2 border-b border-slate-200/80 bg-white">
-        <div className="flex items-center gap-1.5 overflow-x-auto pb-0.5 scrollbar-none text-xs">
-          <Tag className="w-3.5 h-3.5 text-slate-400 shrink-0" />
-          <button
-            onClick={() => setSelectedTopic('ALL')}
-            className={`px-2.5 py-0.5 rounded-full text-[11px] font-medium whitespace-nowrap transition cursor-pointer ${
-              selectedTopic === 'ALL'
-                ? 'bg-slate-800 text-white font-semibold shadow-2xs'
-                : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
-            }`}
-          >
-            全部主题
-          </button>
-          {topics.map((t) => (
+      {/* 主题标签分类栏 */}
+      <div className="px-3 py-2 border-b border-[#E5E0D5]/70 bg-[#FAF8F4]">
+        <div className="relative">
+          <div className="flex items-center gap-1.5 overflow-x-auto pb-0.5 pr-6 scrollbar-none text-xs">
+            <Tag className="w-3.5 h-3.5 text-[#78716C] shrink-0" strokeWidth={1.75} />
             <button
-              key={t}
-              onClick={() => setSelectedTopic(t)}
-              className={`px-2.5 py-0.5 rounded-full text-[11px] font-medium whitespace-nowrap transition cursor-pointer ${
-                selectedTopic === t
-                  ? 'bg-indigo-600 text-white font-semibold shadow-2xs'
-                  : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
+              onClick={() => setSelectedTopic('ALL')}
+              className={`px-2.5 py-0.5 rounded-full text-[11px] font-medium whitespace-nowrap shrink-0 transition-colors duration-160 cursor-pointer ${
+                selectedTopic === 'ALL'
+                  ? 'bg-[#1C1917] text-[#FAF8F4] font-semibold'
+                  : 'bg-[#EFECE5] text-[#57534E] hover:bg-[#E5E0D5]'
               }`}
             >
-              {t}
+              全部主题
             </button>
-          ))}
+            {topics.map((t) => (
+              <button
+                key={t}
+                onClick={() => setSelectedTopic(t)}
+                className={`px-2.5 py-0.5 rounded-full text-[11px] font-medium whitespace-nowrap shrink-0 transition-colors duration-160 cursor-pointer ${
+                  selectedTopic === t
+                    ? 'bg-[#0F4C5C] text-white font-semibold'
+                    : 'bg-[#EFECE5] text-[#57534E] hover:bg-[#E5E0D5]'
+                }`}
+              >
+                {t}
+              </button>
+            ))}
+          </div>
+          <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-7 bg-gradient-to-l from-[#FAF8F4] to-transparent" />
         </div>
       </div>
 
@@ -355,12 +384,12 @@ export const Sidebar: React.FC<SidebarProps> = ({ onSelectTrack }) => {
       <div className="flex-1 overflow-y-auto p-3 space-y-2.5 pb-[calc(9rem+env(safe-area-inset-bottom,0px))] lg:pb-3">
         {filteredTracks.length === 0 ? (
           <div className="text-center py-10 px-4 space-y-3">
-            <p className="text-slate-400 text-sm">当前筛选条件下暂无匹配曲目</p>
+            <p className="text-[#78716C] text-sm">当前筛选条件下暂无匹配曲目</p>
             <button
               onClick={handleResetAll}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-indigo-50 text-indigo-700 hover:bg-indigo-100 border border-indigo-200 text-xs font-semibold cursor-pointer transition"
+              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#E8F1F2] text-[#0F4C5C] hover:bg-[#D8E7E9] border border-[#B9D3D8] text-xs font-semibold cursor-pointer transition-colors"
             >
-              <RotateCcw className="w-3.5 h-3.5" />
+              <RotateCcw className="w-3.5 h-3.5" strokeWidth={1.75} />
               <span>重置所有筛选</span>
             </button>
           </div>
@@ -378,21 +407,19 @@ export const Sidebar: React.FC<SidebarProps> = ({ onSelectTrack }) => {
                   setCurrentTrackId(track.id);
                   onSelectTrack?.();
                 }}
-                className={`w-full text-left p-3 rounded-xl border transition-all cursor-pointer relative overflow-hidden ${
-                  isSelected
-                    ? 'bg-indigo-50/80 border-indigo-300 ring-1 ring-indigo-500/25 shadow-xs'
-                    : 'bg-white border-slate-200/80 hover:bg-slate-50/80 hover:border-slate-300 shadow-2xs'
+                className={`w-full text-left p-3.5 rounded-xl cursor-pointer relative overflow-hidden ${
+                  isSelected ? 'bezel-card-active' : 'bezel-card'
                 }`}
               >
                 {isSelected && (
-                  <div className="absolute left-0 top-2 bottom-2 w-1 bg-indigo-600 rounded-r-full" />
+                  <div className="absolute left-0 top-2.5 bottom-2.5 w-1 bg-[#0F4C5C] rounded-r-full" />
                 )}
 
                 {/* 顶栏：分级 + 动态来源 + 主题 */}
-                <div className="flex items-center justify-between gap-1.5 mb-1.5 flex-wrap">
+                <div className="flex items-center justify-between gap-1.5 mb-2 flex-wrap">
                   <div className="flex items-center gap-1.5 min-w-0">
                     <span
-                      className={`text-[11px] font-bold px-2 py-0.5 rounded-md border shrink-0 ${
+                      className={`text-[10px] font-semibold px-1.5 py-0.5 rounded-md border shrink-0 ${
                         LEVEL_BADGE_STYLE[track.level]
                       }`}
                     >
@@ -401,16 +428,16 @@ export const Sidebar: React.FC<SidebarProps> = ({ onSelectTrack }) => {
                     <SourceBadge track={track} compact />
                   </div>
 
-                  <span className="text-[10px] text-slate-500 font-medium bg-slate-100 px-1.5 py-0.5 rounded border border-slate-200/60 truncate max-w-[110px]">
+                  <span className="text-[10px] text-[#57534E] font-medium bg-[#EFECE5]/80 px-1.5 py-0.5 rounded-md border border-[#E5E0D5] truncate max-w-[110px]">
                     {track.topic}
                   </span>
                 </div>
 
-                {/* 标题 + 完成打卡、自定义删除与听写分标 */}
+                {/* 标题 + 完成打卡、自定义删除 */}
                 <div className="flex items-start justify-between gap-1.5 mb-1.5">
                   <h3
-                    className={`text-sm font-semibold line-clamp-1 ${
-                      isSelected ? 'text-indigo-950 font-bold' : 'text-slate-800'
+                    className={`text-[13.5px] leading-snug line-clamp-1 ${
+                      isSelected ? 'text-[#0F4C5C] font-bold' : 'text-[#1C1917] font-semibold'
                     }`}
                   >
                     {track.title}
@@ -445,19 +472,19 @@ export const Sidebar: React.FC<SidebarProps> = ({ onSelectTrack }) => {
                         onMouseLeave={() => {
                           if (confirmDeleteId === track.id) setConfirmDeleteId(null);
                         }}
-                        className={`inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded text-[10px] font-semibold transition cursor-pointer ${
+                        className={`inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-md text-[10px] font-semibold transition-colors cursor-pointer ${
                           confirmDeleteId === track.id
-                            ? 'bg-rose-600 text-white'
-                            : 'text-slate-400 hover:text-rose-600 hover:bg-rose-50'
+                            ? 'bg-[#B9382C] text-white'
+                            : 'text-[#78716C] hover:text-[#B9382C] hover:bg-[#FDF1F0]'
                         }`}
                       >
-                        <Trash2 className="w-3 h-3" />
+                        <Trash2 className="w-3 h-3" strokeWidth={1.75} />
                         {confirmDeleteId === track.id && <span>确认?</span>}
                       </span>
                     )}
                     {isCompleted && (
                       <span title="已完成精听">
-                        <CheckCircle2 className="w-4 h-4 text-emerald-600" />
+                        <CheckCircle2 className="w-4 h-4 text-[#2E6F56]" strokeWidth={1.9} />
                       </span>
                     )}
                   </div>
@@ -465,15 +492,16 @@ export const Sidebar: React.FC<SidebarProps> = ({ onSelectTrack }) => {
 
                 {/* 考点 / 栏目副标签 */}
                 {track.taskSection && (
-                  <div className="mb-1.5 flex items-center gap-1.5 flex-wrap">
+                  <div className="mb-2 flex items-center gap-1.5 flex-wrap">
                     <span
                       title={track.taskSection}
-                      className="inline-flex items-center text-[10px] font-medium px-1.5 py-0.5 rounded bg-violet-50 text-violet-700 border border-violet-200/70 truncate max-w-full"
+                      className="inline-flex items-center gap-1 text-[10px] font-medium px-1.5 py-0.5 rounded-md bg-[#F4EEF4] text-[#6D3B6E] border border-[#DCC8DD] truncate max-w-full"
                     >
-                      🎯 {track.taskSection}
+                      <Target className="w-2.5 h-2.5 shrink-0" strokeWidth={1.9} />
+                      <span className="truncate">{track.taskSection}</span>
                     </span>
                     {score && score.total > 0 && (
-                      <span className="text-[10px] font-mono font-semibold px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">
+                      <span className="text-[10px] font-mono tabular-nums font-semibold px-1.5 py-0.5 rounded-md bg-[#ECF5F0] text-[#245C46] border border-[#C5DFD0]">
                         听写 {score.correct}/{score.total}
                       </span>
                     )}
@@ -481,21 +509,21 @@ export const Sidebar: React.FC<SidebarProps> = ({ onSelectTrack }) => {
                 )}
 
                 {/* 底栏：音频模式 + 句数 + 时长 */}
-                <div className="flex items-center justify-between text-xs text-slate-500 pt-1.5 border-t border-slate-100">
+                <div className="flex items-center justify-between text-xs text-[#78716C] pt-2 border-t border-[#EFECE5]">
                   {track.audioUrl ? (
-                    <span className="inline-flex items-center gap-1 text-[11px] text-emerald-700 font-medium">
-                      <Radio className="w-3 h-3 text-emerald-600" />
+                    <span className="inline-flex items-center gap-1 text-[11px] text-[#2E6F56] font-medium tabular-nums">
+                      <Radio className="w-3 h-3" strokeWidth={1.8} />
                       <span>
                         原声音频 ({track.duration ? `${Math.floor(track.duration)}s` : 'MP3'})
                       </span>
                     </span>
                   ) : (
-                    <span className="inline-flex items-center gap-1 text-[11px] text-amber-700 font-medium">
-                      <Sparkles className="w-3 h-3 text-amber-500" />
+                    <span className="inline-flex items-center gap-1 text-[11px] text-[#9A4B16] font-medium">
+                      <Sparkles className="w-3 h-3" strokeWidth={1.8} />
                       <span>TTS 文本驱动</span>
                     </span>
                   )}
-                  <span className="shrink-0 text-slate-400 font-medium text-[11px]">
+                  <span className="shrink-0 text-[#78716C] font-medium text-[11px] tabular-nums">
                     {segCount} 句精听
                   </span>
                 </div>
@@ -506,28 +534,28 @@ export const Sidebar: React.FC<SidebarProps> = ({ onSelectTrack }) => {
       </div>
 
       {/* 底部快捷键提示 */}
-      <div className="hidden lg:block p-3 border-t border-slate-200/80 bg-slate-50/90 text-[11px] text-slate-500 space-y-1.5 pb-28 select-none">
+      <div className="hidden lg:block px-4 py-3 border-t border-[#E5E0D5] bg-[#F6F4EF]/90 text-[11px] text-[#78716C] space-y-1.5 pb-28 select-none">
         <div className="flex justify-between items-center">
           <span>单句自由点播</span>
           <div className="flex items-center gap-1">
-            <kbd className="px-1.5 py-0.5 bg-white border border-slate-200 rounded text-slate-700 font-mono text-[10px] shadow-2xs">
+            <kbd className="px-1.5 py-0.5 bg-white border border-[#D6CFC2] rounded-md text-[#1C1917] font-mono text-[10px] shadow-[0_1px_0_#D6CFC2]">
               1~9
             </kbd>
-            <span className="text-slate-400">/</span>
-            <kbd className="px-1.5 py-0.5 bg-white border border-slate-200 rounded text-slate-700 font-mono text-[10px] shadow-2xs">
+            <span className="text-[#A8A29E]">/</span>
+            <kbd className="px-1.5 py-0.5 bg-white border border-[#D6CFC2] rounded-md text-[#1C1917] font-mono text-[10px] shadow-[0_1px_0_#D6CFC2]">
               ← / →
             </kbd>
           </div>
         </div>
         <div className="flex justify-between items-center">
           <span>播放 / 暂停</span>
-          <kbd className="px-1.5 py-0.5 bg-white border border-slate-200 rounded text-slate-700 font-mono text-[10px] shadow-2xs">
+          <kbd className="px-1.5 py-0.5 bg-white border border-[#D6CFC2] rounded-md text-[#1C1917] font-mono text-[10px] shadow-[0_1px_0_#D6CFC2]">
             Space
           </kbd>
         </div>
         <div className="flex justify-between items-center">
           <span>单句循环开关</span>
-          <kbd className="px-1.5 py-0.5 bg-white border border-slate-200 rounded text-slate-700 font-mono text-[10px] shadow-2xs">
+          <kbd className="px-1.5 py-0.5 bg-white border border-[#D6CFC2] rounded-md text-[#1C1917] font-mono text-[10px] shadow-[0_1px_0_#D6CFC2]">
             L
           </kbd>
         </div>

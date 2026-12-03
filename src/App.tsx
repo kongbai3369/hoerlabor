@@ -118,42 +118,64 @@ export const App: React.FC = () => {
   }, [activeView, currentTrack.segments.length, player]);
 
   return (
-    <div className="h-screen w-screen overflow-hidden flex flex-col bg-slate-50 text-slate-900 selection:bg-indigo-100 selection:text-indigo-900 font-sans">
-      {/* 桌面端顶部模块切换栏 */}
-      <header className="hidden lg:flex items-center justify-between px-4 h-11 shrink-0 bg-white border-b border-slate-200">
-        <div className="flex items-center gap-2 text-sm font-bold text-slate-800">
-          <Headphones className="w-4 h-4 text-indigo-600" />
-          <span>HörLabor 德语精听室</span>
+    <div className="h-screen w-screen overflow-hidden flex flex-col paper-canvas text-[#1C1917] selection:bg-[#E8F1F2] selection:text-[#0F4C5C] font-sans">
+      {/* 桌面端顶部模块切换栏 · 居中悬浮胶囊 (Fluid Island) */}
+      <header className="hidden lg:grid grid-cols-3 items-center px-5 h-13 shrink-0 bg-[#FAF8F4]/92 backdrop-blur-md border-b border-[#E5E0D5]/90 z-30">
+        <div className="flex items-center gap-2.5">
+          <div className="w-7 h-7 rounded-lg bg-[#0F4C5C] text-[#FAF8F4] flex items-center justify-center shadow-[inset_0_1px_0_rgba(255,255,255,0.22),0_2px_6px_rgba(15,76,92,0.25)]">
+            <Headphones className="w-3.5 h-3.5" strokeWidth={1.9} />
+          </div>
+          <div className="flex items-baseline gap-2">
+            <span className="font-editorial text-[16px] font-semibold text-[#1C1917] tracking-tight">
+              HörLabor
+            </span>
+            <span className="text-[11px] font-medium text-[#78716C] tracking-wide">
+              德语精听室
+            </span>
+          </div>
         </div>
-        <div className="flex items-center gap-1 bg-slate-100 p-0.5 rounded-lg" role="navigation" aria-label="主模块切换">
-          <button
-            type="button"
-            data-testid="nav-listening"
-            onClick={() => switchView('listening')}
-            aria-current={activeView === 'listening' ? 'page' : undefined}
-            className={`px-3 py-1 rounded-md text-xs font-bold cursor-pointer transition flex items-center gap-1.5 ${
-              activeView === 'listening'
-                ? 'bg-white text-indigo-700 shadow-sm'
-                : 'text-slate-600 hover:text-slate-900'
-            }`}
+
+        <div className="flex justify-center">
+          <div
+            className="inline-flex items-center gap-1 bg-[#EFECE5] p-1 rounded-full border border-[#E5E0D5] shadow-[inset_0_1px_2px_rgba(28,25,23,0.05)]"
+            role="navigation"
+            aria-label="主模块切换"
           >
-            <Headphones className="w-3.5 h-3.5" />
-            精听训练
-          </button>
-          <button
-            type="button"
-            data-testid="nav-nicos-weg"
-            onClick={() => switchView('nicos-weg')}
-            aria-current={activeView === 'nicos-weg' ? 'page' : undefined}
-            className={`px-3 py-1 rounded-md text-xs font-bold cursor-pointer transition flex items-center gap-1.5 ${
-              activeView === 'nicos-weg'
-                ? 'bg-white text-indigo-700 shadow-sm'
-                : 'text-slate-600 hover:text-slate-900'
-            }`}
-          >
-            <Film className="w-3.5 h-3.5" />
-            Nicos Weg
-          </button>
+            <button
+              type="button"
+              data-testid="nav-listening"
+              onClick={() => switchView('listening')}
+              aria-current={activeView === 'listening' ? 'page' : undefined}
+              className={`px-3.5 py-1 rounded-full text-xs font-semibold cursor-pointer transition-all duration-200 ease-editorial flex items-center gap-1.5 active:scale-[0.97] ${
+                activeView === 'listening'
+                  ? 'bg-white text-[#0F4C5C] shadow-[0_1px_3px_rgba(28,25,23,0.09),0_0_0_1px_rgba(28,25,23,0.04)]'
+                  : 'text-[#57534E] hover:text-[#1C1917]'
+              }`}
+            >
+              <Headphones className="w-3.5 h-3.5" strokeWidth={1.75} />
+              精听训练
+            </button>
+            <button
+              type="button"
+              data-testid="nav-nicos-weg"
+              onClick={() => switchView('nicos-weg')}
+              aria-current={activeView === 'nicos-weg' ? 'page' : undefined}
+              className={`px-3.5 py-1 rounded-full text-xs font-semibold cursor-pointer transition-all duration-200 ease-editorial flex items-center gap-1.5 active:scale-[0.97] ${
+                activeView === 'nicos-weg'
+                  ? 'bg-white text-[#0F4C5C] shadow-[0_1px_3px_rgba(28,25,23,0.09),0_0_0_1px_rgba(28,25,23,0.04)]'
+                  : 'text-[#57534E] hover:text-[#1C1917]'
+              }`}
+            >
+              <Film className="w-3.5 h-3.5" strokeWidth={1.75} />
+              Nicos Weg
+            </button>
+          </div>
+        </div>
+
+        <div className="flex items-center justify-end gap-2 text-[11px] text-[#78716C] tabular-nums">
+          <span className="px-2.5 py-1 rounded-full bg-[#EFECE5]/80 border border-[#E5E0D5]/80 font-medium text-[#57534E]">
+            CEFR A1–C1 · TestDaF
+          </span>
         </div>
       </header>
 
@@ -166,7 +188,7 @@ export const App: React.FC = () => {
             <div
               className={`${
                 mobilePane === 'tracks' ? 'flex w-full' : 'hidden'
-              } ${isSidebarOpen ? 'lg:flex lg:w-88' : 'lg:hidden'} h-full shrink-0`}
+              } ${isSidebarOpen ? 'lg:flex lg:w-72 xl:w-84' : 'lg:hidden'} h-full shrink-0`}
             >
               <Sidebar onSelectTrack={() => setMobilePane('listen')} />
             </div>
@@ -191,7 +213,7 @@ export const App: React.FC = () => {
             <div
               className={`${
                 mobilePane === 'vocab' ? 'flex w-full' : 'hidden'
-              } ${isVocabOpen ? 'lg:flex lg:w-80' : 'lg:hidden'} h-full shrink-0`}
+              } ${isVocabOpen ? 'lg:flex lg:w-72 xl:w-80' : 'lg:hidden'} h-full shrink-0`}
             >
               <VocabPanel
                 track={currentTrack}
@@ -205,22 +227,22 @@ export const App: React.FC = () => {
         </>
       )}
 
-      {/* 移动端原生 iOS 风格底部导航栏 */}
-      <nav className="lg:hidden fixed bottom-0 left-0 right-0 h-[calc(3.5rem+env(safe-area-inset-bottom,0px))] pb-[env(safe-area-inset-bottom,0px)] bg-white/95 backdrop-blur-md border-t border-slate-200/90 z-40 select-none flex items-center justify-around px-3 shadow-[0_-2px_12px_rgba(15,23,42,0.04)]">
+      {/* 移动端原生风格底部导航栏 */}
+      <nav className="lg:hidden fixed bottom-0 left-0 right-0 h-[calc(3.5rem+env(safe-area-inset-bottom,0px))] pb-[env(safe-area-inset-bottom,0px)] bg-[#FAF8F4]/95 backdrop-blur-md border-t border-[#E5E0D5] z-40 select-none flex items-center justify-around px-3 shadow-[0_-4px_16px_rgba(28,25,23,0.05)]">
         <button
           onClick={() => {
             switchView('listening');
             setMobilePane('tracks');
           }}
-          className={`flex-1 flex flex-col items-center justify-center gap-1 py-1 transition cursor-pointer ${
+          className={`flex-1 flex flex-col items-center justify-center gap-1 py-1 transition-colors duration-180 ease-editorial cursor-pointer active:scale-[0.96] ${
             activeView === 'listening' && mobilePane === 'tracks'
-              ? 'text-indigo-600 font-bold'
-              : 'text-slate-400 hover:text-slate-600 font-medium'
+              ? 'text-[#0F4C5C] font-semibold'
+              : 'text-[#78716C] hover:text-[#1C1917] font-medium'
           }`}
         >
           <div className="relative">
-            <Library className="w-5 h-5" />
-            <span className="absolute -top-1 -right-2 bg-slate-100 text-slate-500 text-[9px] font-bold px-1 rounded-full border border-slate-200">
+            <Library className="w-5 h-5" strokeWidth={1.75} />
+            <span className="absolute -top-1 -right-2.5 bg-[#EFECE5] text-[#57534E] text-[9px] font-semibold tabular-nums px-1 rounded-full border border-[#D6CFC2]">
               {allTracks.length}
             </span>
           </div>
@@ -233,13 +255,13 @@ export const App: React.FC = () => {
             switchView('listening');
             setMobilePane('listen');
           }}
-          className={`flex-1 flex flex-col items-center justify-center gap-1 py-1 transition cursor-pointer ${
+          className={`flex-1 flex flex-col items-center justify-center gap-1 py-1 transition-colors duration-180 ease-editorial cursor-pointer active:scale-[0.96] ${
             activeView === 'listening' && mobilePane === 'listen'
-              ? 'text-indigo-600 font-bold'
-              : 'text-slate-400 hover:text-slate-600 font-medium'
+              ? 'text-[#0F4C5C] font-semibold'
+              : 'text-[#78716C] hover:text-[#1C1917] font-medium'
           }`}
         >
-          <Headphones className="w-5 h-5" />
+          <Headphones className="w-5 h-5" strokeWidth={1.75} />
           <span className="text-[10px] leading-none">精听</span>
         </button>
 
@@ -248,16 +270,16 @@ export const App: React.FC = () => {
             switchView('listening');
             setMobilePane('vocab');
           }}
-          className={`flex-1 flex flex-col items-center justify-center gap-1 py-1 transition cursor-pointer ${
+          className={`flex-1 flex flex-col items-center justify-center gap-1 py-1 transition-colors duration-180 ease-editorial cursor-pointer active:scale-[0.96] ${
             activeView === 'listening' && mobilePane === 'vocab'
-              ? 'text-indigo-600 font-bold'
-              : 'text-slate-400 hover:text-slate-600 font-medium'
+              ? 'text-[#0F4C5C] font-semibold'
+              : 'text-[#78716C] hover:text-[#1C1917] font-medium'
           }`}
         >
           <div className="relative">
-            <BookMarked className="w-5 h-5" />
+            <BookMarked className="w-5 h-5" strokeWidth={1.75} />
             {savedVocab.length > 0 && (
-              <span className="absolute -top-1 -right-2 bg-amber-500 text-white text-[9px] font-bold px-1 rounded-full">
+              <span className="absolute -top-1 -right-2 bg-[#C85A32] text-white text-[9px] font-semibold tabular-nums px-1 rounded-full">
                 {savedVocab.length}
               </span>
             )}
@@ -268,13 +290,13 @@ export const App: React.FC = () => {
         <button
           data-testid="mobile-nav-nicos-weg"
           onClick={() => switchView('nicos-weg')}
-          className={`flex-1 flex flex-col items-center justify-center gap-1 py-1 transition cursor-pointer ${
+          className={`flex-1 flex flex-col items-center justify-center gap-1 py-1 transition-colors duration-180 ease-editorial cursor-pointer active:scale-[0.96] ${
             activeView === 'nicos-weg'
-              ? 'text-indigo-600 font-bold'
-              : 'text-slate-400 hover:text-slate-600 font-medium'
+              ? 'text-[#0F4C5C] font-semibold'
+              : 'text-[#78716C] hover:text-[#1C1917] font-medium'
           }`}
         >
-          <Film className="w-5 h-5" />
+          <Film className="w-5 h-5" strokeWidth={1.75} />
           <span className="text-[10px] leading-none">Nicos Weg</span>
         </button>
       </nav>

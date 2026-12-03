@@ -16,6 +16,9 @@ import {
   Play,
   ExternalLink,
   Loader2,
+  Tag,
+  Target,
+  Headphones,
 } from 'lucide-react';
 import type { ListeningTrack, SentenceSegment } from '../types/listening';
 import { LEVEL_BADGE_STYLE } from '../types/listening';
@@ -249,8 +252,8 @@ export const TranscriptView: React.FC<TranscriptViewProps> = ({
     if (displayMode !== 'dictation') {
       return (
         <p
-          className={`text-lg sm:text-xl font-medium leading-[1.8] tracking-normal transition-colors ${
-            isActive ? 'text-slate-900 font-semibold' : 'text-slate-700'
+          className={`text-[18px] sm:text-[20px] leading-[1.82] tracking-[-0.005em] transition-colors duration-200 ${
+            isActive ? 'text-[#1C1917] font-semibold' : 'text-[#292524] font-medium'
           }`}
         >
           {tokens.map((token, idx) => {
@@ -270,8 +273,8 @@ export const TranscriptView: React.FC<TranscriptViewProps> = ({
                     void handleWordSpeak(token);
                   }}
                   title={`点击听微软 Katja 标准德语发音: ${token}`}
-                  className={`rounded-md px-1 py-0.5 transition-all cursor-pointer bg-indigo-50/60 hover:bg-indigo-100/90 text-indigo-950 underline decoration-indigo-300 decoration-dotted underline-offset-4 ${
-                    isKeyword ? 'font-bold decoration-indigo-600 decoration-solid' : ''
+                  className={`rounded-md px-1 py-0.5 transition-colors duration-150 cursor-pointer bg-[#E8F1F2]/75 hover:bg-[#D5E6E9] text-[#0B3B48] underline decoration-[#0F4C5C]/40 decoration-dotted underline-offset-4 ${
+                    isKeyword ? 'font-bold decoration-[#0F4C5C] decoration-solid' : ''
                   }`}
                 >
                   {token}
@@ -282,9 +285,9 @@ export const TranscriptView: React.FC<TranscriptViewProps> = ({
             return (
               <span
                 key={idx}
-                className={`rounded-md px-0.5 py-0.5 transition-all ${
+                className={`rounded-md px-0.5 py-0.5 transition-colors ${
                   isKeyword
-                    ? 'underline decoration-indigo-400 decoration-2 underline-offset-4 text-indigo-950 font-bold'
+                    ? 'underline decoration-[#C85A32]/65 decoration-2 underline-offset-[5px] text-[#1C1917] font-semibold'
                     : ''
                 }`}
               >
@@ -297,7 +300,7 @@ export const TranscriptView: React.FC<TranscriptViewProps> = ({
     }
 
     return (
-      <div className="text-xl font-medium leading-loose text-slate-800 flex flex-wrap items-baseline gap-y-2">
+      <div className="text-[19px] font-medium leading-[2.1] text-[#292524] flex flex-wrap items-baseline gap-y-2">
         {tokens.map((token, tokenIdx) => {
           if (!matchesClozeToken(token, seg.clozeWords)) {
             return (
@@ -338,27 +341,27 @@ export const TranscriptView: React.FC<TranscriptViewProps> = ({
                   onKeyDown={(e) => handleKeyDownCloze(inputKey, e)}
                   placeholder={'_'.repeat(token.length)}
                   style={{ width: `${widthCh}ch` }}
-                  className={`px-2.5 py-1 text-base font-mono rounded-lg border outline-none transition-all text-center shadow-xs ${
+                  className={`px-2.5 py-1 text-[15px] font-mono rounded-lg border outline-none transition-all duration-180 ease-editorial text-center ${
                     showJudgement && isCorrect
-                      ? 'bg-emerald-50 border-emerald-500 text-emerald-800 font-bold ring-1 ring-emerald-500/20'
+                      ? 'bg-[#ECF5F0] border-[#2E6F56] text-[#245C46] font-bold ring-1 ring-[#2E6F56]/20'
                       : showJudgement && isCaseOnlyDiff
-                      ? 'bg-amber-50 border-amber-500 text-amber-900 font-semibold ring-1 ring-amber-400/30'
+                      ? 'bg-[#FBF3E6] border-[#C87D28] text-[#9A4B16] font-semibold ring-1 ring-[#C87D28]/25'
                       : showJudgement && userVal.length > 0
-                      ? 'bg-rose-50/70 border-rose-300 text-rose-900 font-medium'
-                      : 'bg-white border-slate-300 text-slate-900 focus:border-indigo-600 focus:ring-2 focus:ring-indigo-500/20'
+                      ? 'bg-[#FDF1F0] border-[#D98279] text-[#9C3B30] font-medium'
+                      : 'bg-[#FAF8F4] border-[#D6CFC2] text-[#1C1917] focus:bg-white focus:border-[#0F4C5C] focus:ring-2 focus:ring-[#0F4C5C]/15'
                   }`}
                 />
                 {showJudgement && isCorrect && (
-                  <CheckCircle2 className="w-4 h-4 text-emerald-600 ml-1 shrink-0" />
+                  <CheckCircle2 className="w-4 h-4 text-emerald-600 ml-1 shrink-0" strokeWidth={2} />
                 )}
               </span>
               {showJudgement && isCaseOnlyDiff && !showAnswerHints && (
-                <span className="text-[11px] text-amber-700 font-medium mt-0.5">
+                <span className="text-[11px] text-[#9A4B16] font-medium mt-0.5">
                   拼写正确 · 注意大小写
                 </span>
               )}
               {showAnswerHints && !(showJudgement && isCorrect) && (
-                <span className="text-xs text-amber-700 font-mono mt-1 font-semibold">
+                <span className="text-xs text-[#9A4B16] font-mono mt-1 font-semibold">
                   答案: {token}
                 </span>
               )}
@@ -370,58 +373,61 @@ export const TranscriptView: React.FC<TranscriptViewProps> = ({
   };
 
   return (
-    <main className="flex-1 flex flex-col h-full bg-slate-50/50 overflow-hidden relative">
-      <header className="px-4 py-3 sm:px-5 sm:py-3.5 border-b border-slate-200/80 bg-white/95 backdrop-blur-md flex flex-wrap items-center justify-between gap-2.5 sm:gap-3 shrink-0 shadow-xs z-10">
+    <main className="flex-1 flex flex-col h-full paper-canvas overflow-hidden relative">
+      <header className="px-4 py-3.5 sm:px-6 sm:py-4 border-b border-[#E5E0D5]/90 bg-[#FAF8F4]/92 backdrop-blur-md flex flex-wrap items-center justify-between gap-3 shrink-0 z-10">
         <div className="flex items-center gap-3 min-w-0">
           {onToggleSidebar && (
             <button
               onClick={onToggleSidebar}
               title={isSidebarOpen ? '收起曲库侧栏' : '展开曲库侧栏'}
-              className="hidden lg:flex p-1.5 rounded-lg text-slate-500 hover:text-slate-800 hover:bg-slate-100 border border-slate-200/70 transition cursor-pointer shadow-2xs shrink-0"
+              className="hidden lg:flex p-1.5 rounded-lg text-[#57534E] hover:text-[#1C1917] hover:bg-[#EFECE5] border border-[#E5E0D5] bg-white transition-all duration-180 ease-editorial cursor-pointer active:scale-[0.96] shrink-0"
             >
               {isSidebarOpen ? (
-                <PanelLeftClose className="w-4 h-4" />
+                <PanelLeftClose className="w-4 h-4" strokeWidth={1.75} />
               ) : (
-                <PanelLeftOpen className="w-4 h-4" />
+                <PanelLeftOpen className="w-4 h-4" strokeWidth={1.75} />
               )}
             </button>
           )}
 
           <div className="min-w-0">
-            <div className="flex items-center gap-2 mb-1.5 flex-wrap">
+            <div className="flex items-center gap-1.5 mb-1.5 flex-wrap">
               <span
-                className={`px-2.5 py-0.5 text-xs font-bold rounded-md border shadow-2xs ${
+                className={`px-2 py-0.5 text-[11px] font-semibold rounded-md border ${
                   LEVEL_BADGE_STYLE[track.level]
                 }`}
               >
                 {track.level}
               </span>
               <SourceBadge track={track} />
-              <span className="text-xs bg-indigo-50 text-indigo-700 px-2 py-0.5 rounded-md border border-indigo-200/80 font-medium">
-                🏷️ {track.topic}
+              <span className="inline-flex items-center gap-1 text-[11px] bg-[#EFECE5] text-[#44403C] px-2 py-0.5 rounded-full border border-[#E5E0D5] font-medium">
+                <Tag className="w-3 h-3 text-[#78716C]" strokeWidth={1.75} />
+                <span>{track.topic}</span>
               </span>
               {track.taskSection && (
                 <span
                   title={track.taskSection}
-                  className="text-xs bg-violet-50 text-violet-700 border border-violet-200/80 px-2 py-0.5 rounded-md font-medium"
+                  className="inline-flex items-center gap-1 text-[11px] bg-[#F4EEF4] text-[#6D3B6E] border border-[#DCC8DD] px-2 py-0.5 rounded-full font-medium"
                 >
-                  🎯 {track.taskSection}
+                  <Target className="w-3 h-3 shrink-0" strokeWidth={1.75} />
+                  <span>{track.taskSection}</span>
                 </span>
               )}
-              <span className="text-[11px] text-emerald-700 font-medium bg-emerald-50/70 border border-emerald-200 px-2 py-0.5 rounded-full">
-                🎧 {track.audioUrl ? '德语原声' : 'TTS 驱动'} · {track.segments.length} 句
+              <span className="inline-flex items-center gap-1 text-[11px] text-[#245C46] font-medium tabular-nums bg-[#ECF5F0] border border-[#C5DFD0] px-2 py-0.5 rounded-full">
+                <Headphones className="w-3 h-3 shrink-0" strokeWidth={1.75} />
+                <span>{track.audioUrl ? '德语原声' : 'TTS 驱动'} · {track.segments.length} 句</span>
               </span>
               <button
                 type="button"
                 onClick={() => toggleTrackCompleted(track.id)}
                 title={isTrackCompleted ? '点击取消已练标记' : '手动标记本篇为已练'}
-                className={`inline-flex items-center gap-1 text-[11px] px-2 py-0.5 rounded-full font-semibold border transition cursor-pointer ${
+                className={`inline-flex items-center gap-1 text-[11px] px-2.5 py-0.5 rounded-full font-semibold border transition-all duration-180 ease-editorial cursor-pointer active:scale-[0.97] ${
                   isTrackCompleted
-                    ? 'text-emerald-800 bg-emerald-100/80 border-emerald-300 hover:bg-emerald-200/70'
-                    : 'text-slate-600 bg-white border-slate-200 hover:border-emerald-300 hover:text-emerald-700'
+                    ? 'text-[#245C46] bg-[#ECF5F0] border-[#B6D7C5] hover:bg-[#DFEFE6]'
+                    : 'text-[#57534E] bg-white border-[#D6CFC2] hover:border-[#2E6F56] hover:text-[#245C46]'
                 }`}
               >
-                <CheckCircle2 className="w-3 h-3" />
+                <CheckCircle2 className="w-3 h-3" strokeWidth={1.9} />
                 <span>{isTrackCompleted ? '已精听' : '标记已练'}</span>
               </button>
               {track.originalPageUrl && (
@@ -429,28 +435,28 @@ export const TranscriptView: React.FC<TranscriptViewProps> = ({
                   href={track.originalPageUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-[11px] text-slate-600 hover:text-indigo-700 bg-slate-100 hover:bg-indigo-50 border border-slate-200 px-2 py-0.5 rounded-full transition font-medium"
+                  className="inline-flex items-center gap-1 text-[11px] text-[#57534E] hover:text-[#0F4C5C] bg-white hover:bg-[#E8F1F2] border border-[#E5E0D5] px-2 py-0.5 rounded-full transition-colors font-medium"
                   title="查看原始出处网页"
                 >
                   <span>原文出处</span>
-                  <ExternalLink className="w-2.5 h-2.5" />
+                  <ExternalLink className="w-2.5 h-2.5" strokeWidth={1.75} />
                 </a>
               )}
             </div>
-            <h2 className="text-base md:text-lg font-bold text-slate-900 tracking-tight truncate">
+            <h2 className="font-editorial text-lg md:text-[21px] font-semibold text-[#1C1917] leading-snug line-clamp-2">
               {track.title}
             </h2>
           </div>
         </div>
 
-        <div className="flex items-center gap-2.5 flex-wrap">
+        <div className="flex items-center gap-2 flex-wrap">
           {/* 点词查音模式切换按钮 */}
           <button
             onClick={toggleWordLookup}
-            className={`px-3 py-1.5 rounded-lg text-xs font-semibold inline-flex items-center gap-1.5 border transition cursor-pointer ${
+            className={`px-3 py-1.5 rounded-xl text-xs font-semibold inline-flex items-center gap-1.5 border transition-all duration-180 ease-editorial cursor-pointer active:scale-[0.97] ${
               isWordLookupActive
-                ? 'bg-indigo-600 border-indigo-600 text-white shadow-xs'
-                : 'bg-white border-slate-200 text-slate-600 hover:text-slate-900 hover:bg-slate-50 shadow-2xs'
+                ? 'bg-[#0F4C5C] border-[#0F4C5C] text-white shadow-[0_2px_6px_rgba(15,76,92,0.25)]'
+                : 'bg-white border-[#D6CFC2] text-[#44403C] hover:text-[#1C1917] hover:bg-[#EFECE5]/60'
             }`}
             title={
               isWordLookupActive
@@ -458,30 +464,31 @@ export const TranscriptView: React.FC<TranscriptViewProps> = ({
                 : '点词查音已关闭：轻触卡片直接播放原声（点击开启微软 Katja 单字点读）'
             }
           >
-            <Volume2 className="w-3.5 h-3.5" />
+            <Volume2 className="w-3.5 h-3.5" strokeWidth={1.75} />
             <span>{isWordLookupActive ? '点词查音: 开' : '点词查音'}</span>
           </button>
 
           {/* 星标难句筛选按钮 */}
           <button
             onClick={() => setOnlyStarred((prev) => !prev)}
-            className={`px-3 py-1.5 rounded-lg text-xs font-medium inline-flex items-center gap-1.5 border transition cursor-pointer ${
+            className={`px-3 py-1.5 rounded-xl text-xs font-semibold tabular-nums inline-flex items-center gap-1.5 border transition-all duration-180 ease-editorial cursor-pointer active:scale-[0.97] ${
               onlyStarred
-                ? 'bg-amber-50 border-amber-300 text-amber-800 shadow-xs font-semibold'
-                : 'bg-white border-slate-200 text-slate-600 hover:text-slate-900 hover:bg-slate-50 shadow-2xs'
+                ? 'bg-[#FBF3E6] border-[#EBD2AD] text-[#9A4B16]'
+                : 'bg-white border-[#D6CFC2] text-[#44403C] hover:text-[#1C1917] hover:bg-[#EFECE5]/60'
             }`}
           >
             <Star
-              className="w-3.5 h-3.5 text-amber-500"
+              className="w-3.5 h-3.5 text-[#C85A32]"
+              strokeWidth={1.75}
               fill={onlyStarred ? 'currentColor' : 'none'}
             />
             <span>难句本 ({trackStarredCount})</span>
           </button>
 
           {displayMode === 'dictation' && (
-            <div className="flex items-center gap-2 bg-slate-100/90 border border-slate-200 px-3 py-1.5 rounded-xl shadow-2xs">
-              <div className="flex items-center gap-1 border-r border-slate-200/80 pr-2">
-                <Keyboard className="w-3.5 h-3.5 text-slate-400 mr-1 hidden sm:inline" />
+            <div className="flex items-center gap-2 bg-[#EFECE5] border border-[#D6CFC2] px-2.5 py-1.5 rounded-xl">
+              <div className="flex items-center gap-1 border-r border-[#D6CFC2] pr-2">
+                <Keyboard className="w-3.5 h-3.5 text-[#78716C] mr-0.5 hidden sm:inline" strokeWidth={1.75} />
                 {GERMAN_CHARS.map((ch) => (
                   <button
                     key={ch}
@@ -494,20 +501,20 @@ export const TranscriptView: React.FC<TranscriptViewProps> = ({
                       e.preventDefault();
                       handleInsertGermanChar(ch);
                     }}
-                    className="w-6 h-6 rounded bg-white hover:bg-indigo-600 hover:text-white border border-slate-200 text-slate-700 text-xs font-mono font-semibold transition cursor-pointer shadow-2xs active:scale-95"
+                    className="w-6 h-6 rounded-md bg-white hover:bg-[#0F4C5C] hover:text-white border border-[#D6CFC2] text-[#1C1917] text-xs font-mono font-semibold transition-colors cursor-pointer active:scale-95"
                   >
                     {ch}
                   </button>
                 ))}
               </div>
 
-              <div className="text-xs text-slate-600 font-medium">
+              <div className="text-xs text-[#57534E] font-medium tabular-nums">
                 {isDictationPendingCheck ? (
-                  <span className="font-bold text-slate-700">
+                  <span className="font-bold text-[#1C1917]">
                     已填 {filledBlanksCount}/{totalBlanks}
                   </span>
                 ) : (
-                  <span className="font-bold text-emerald-600">
+                  <span className="font-bold text-[#2E6F56]">
                     {correctBlanks}/{totalBlanks}
                   </span>
                 )}
@@ -522,7 +529,7 @@ export const TranscriptView: React.FC<TranscriptViewProps> = ({
                       [track.id]: !prev[track.id],
                     }))
                   }
-                  className="px-2 py-0.5 rounded bg-indigo-600 hover:bg-indigo-700 text-xs text-white font-semibold transition cursor-pointer shadow-2xs"
+                  className="px-2.5 py-0.5 rounded-md bg-[#0F4C5C] hover:bg-[#0B3B48] text-xs text-white font-semibold transition-colors cursor-pointer"
                 >
                   {isDictationPendingCheck ? '核对' : '隐藏判分'}
                 </button>
@@ -540,10 +547,10 @@ export const TranscriptView: React.FC<TranscriptViewProps> = ({
                     ? '当前为交卷核对模式（点击切回即时判分）'
                     : '当前为即时判分模式（点击切换为交卷后再核对）'
                 }
-                className={`px-2 py-0.5 rounded border text-xs font-semibold transition cursor-pointer shadow-2xs ${
+                className={`px-2 py-0.5 rounded-md border text-xs font-semibold transition-colors cursor-pointer ${
                   isDictationCheckMode
-                    ? 'bg-indigo-50 border-indigo-300 text-indigo-700'
-                    : 'bg-white border-slate-200 hover:bg-slate-50 text-slate-600'
+                    ? 'bg-[#E8F1F2] border-[#B9D3D8] text-[#0F4C5C]'
+                    : 'bg-white border-[#D6CFC2] hover:bg-[#FAF8F4] text-[#57534E]'
                 }`}
               >
                 {isDictationCheckMode ? '交卷核对' : '即时判分'}
@@ -551,7 +558,7 @@ export const TranscriptView: React.FC<TranscriptViewProps> = ({
 
               <button
                 onClick={() => setShowAnswerHints((prev) => !prev)}
-                className="px-2 py-0.5 rounded bg-white border border-slate-200 hover:bg-slate-50 text-xs text-amber-700 font-semibold transition cursor-pointer shadow-2xs"
+                className="px-2 py-0.5 rounded-md bg-white border border-[#D6CFC2] hover:bg-[#FBF3E6] text-xs text-[#9A4B16] font-semibold transition-colors cursor-pointer"
               >
                 {showAnswerHints ? '隐藏' : '答案'}
               </button>
@@ -571,13 +578,13 @@ export const TranscriptView: React.FC<TranscriptViewProps> = ({
                   if (confirmClearDictation) setConfirmClearDictation(false);
                 }}
                 title="清空本篇听写记录"
-                className={`inline-flex items-center gap-1 px-1.5 py-1 rounded border text-xs font-semibold transition cursor-pointer shadow-2xs ${
+                className={`inline-flex items-center gap-1 px-1.5 py-1 rounded-md border text-xs font-semibold transition-colors cursor-pointer ${
                   confirmClearDictation
-                    ? 'bg-rose-600 border-rose-600 text-white'
-                    : 'bg-white border-slate-200 hover:bg-rose-50 hover:text-rose-600 hover:border-rose-200 text-slate-500'
+                    ? 'bg-[#B9382C] border-[#B9382C] text-white'
+                    : 'bg-white border-[#D6CFC2] hover:bg-[#FDF1F0] hover:text-[#B9382C] hover:border-[#ECCAC5] text-[#57534E]'
                 }`}
               >
-                <RotateCcw className="w-3.5 h-3.5" />
+                <RotateCcw className="w-3.5 h-3.5" strokeWidth={1.75} />
                 {confirmClearDictation && <span>确认清空?</span>}
               </button>
             </div>
@@ -587,23 +594,23 @@ export const TranscriptView: React.FC<TranscriptViewProps> = ({
             <button
               onClick={onToggleVocab}
               title={isVocabOpen ? '收起生词抽屉' : '展开生词抽屉'}
-              className="hidden lg:flex p-1.5 rounded-lg text-slate-500 hover:text-slate-800 hover:bg-slate-100 border border-slate-200/70 transition cursor-pointer shadow-2xs"
+              className="hidden lg:flex p-1.5 rounded-lg text-[#57534E] hover:text-[#1C1917] hover:bg-[#EFECE5] border border-[#E5E0D5] bg-white transition-all duration-180 ease-editorial cursor-pointer active:scale-[0.96]"
             >
               {isVocabOpen ? (
-                <PanelRightClose className="w-4 h-4" />
+                <PanelRightClose className="w-4 h-4" strokeWidth={1.75} />
               ) : (
-                <PanelRightOpen className="w-4 h-4" />
+                <PanelRightOpen className="w-4 h-4" strokeWidth={1.75} />
               )}
             </button>
           )}
         </div>
       </header>
 
-      {/* 点词查音模式开启时的醒目横幅 */}
+      {/* 点词查音模式开启时的提示条 */}
       {isWordLookupActive && (
-        <div className="bg-indigo-50 border-b border-indigo-200/80 px-4 py-2 flex items-center justify-between text-xs text-indigo-900 shrink-0 select-none gap-3">
+        <div className="bg-[#E8F1F2] border-b border-[#B9D3D8] px-5 py-2 flex items-center justify-between text-xs text-[#0B3B48] shrink-0 select-none gap-3">
           <div className="flex items-center gap-2 min-w-0">
-            <Volume2 className="w-4 h-4 text-indigo-600 shrink-0 animate-pulse" />
+            <Volume2 className="w-4 h-4 text-[#0F4C5C] shrink-0 animate-pulse" strokeWidth={1.85} />
             <span className="font-medium truncate">
               {lookupNotice ||
                 '点词查音已开启：轻触文中任意单词即可播放微软 Katja 标准德语发音；点击句首序号可单独精听该句。'}
@@ -611,196 +618,203 @@ export const TranscriptView: React.FC<TranscriptViewProps> = ({
           </div>
           <button
             onClick={toggleWordLookup}
-            className="text-xs font-bold text-indigo-700 hover:text-indigo-900 bg-white border border-indigo-200 px-2 py-0.5 rounded shadow-2xs shrink-0 cursor-pointer"
+            className="text-xs font-semibold text-[#0F4C5C] hover:text-[#0B3B48] bg-white border border-[#B9D3D8] px-2.5 py-0.5 rounded-full shrink-0 cursor-pointer"
           >
             退出查词
           </button>
         </div>
       )}
 
-      {/* 句子卡片流：留足安全底距，绝不被底部播放器遮挡 */}
-      <div className="flex-1 overflow-y-auto px-3.5 sm:px-4 md:px-8 py-5 sm:py-6 pb-[calc(11.5rem+env(safe-area-inset-bottom,0px))] md:pb-40 space-y-4">
-        {isLoadingDetail && track.segments.length === 0 ? (
-          <div className="flex flex-col items-center justify-center py-20 text-slate-500 gap-3">
-            <Loader2 className="w-6 h-6 animate-spin text-indigo-600" />
-            <span className="text-sm font-medium">正在加载本篇精听文稿与时间轴…</span>
-          </div>
-        ) : (
-          track.segments.map((seg, idx) => {
-            const isStarred = starredSegmentIds.includes(seg.id);
-            if (onlyStarred && !isStarred) return null;
+      {/* 句子卡片流：居中阅读栏宽，双层微光边框 + 留足底部悬浮播放器安全区 */}
+      <div className="flex-1 overflow-y-auto px-3.5 sm:px-6 md:px-10 py-6 sm:py-8 pb-[calc(11.5rem+env(safe-area-inset-bottom,0px))] md:pb-44">
+        <div className="max-w-3xl mx-auto space-y-4">
+          {isLoadingDetail && track.segments.length === 0 ? (
+            <div className="flex flex-col items-center justify-center py-24 text-[#78716C] gap-3">
+              <Loader2 className="w-6 h-6 animate-spin text-[#0F4C5C]" strokeWidth={1.75} />
+              <span className="text-sm font-medium">正在加载本篇精听文稿与时间轴…</span>
+            </div>
+          ) : (
+            track.segments.map((seg, idx) => {
+              const isStarred = starredSegmentIds.includes(seg.id);
+              if (onlyStarred && !isStarred) return null;
 
-            const isActive = idx === player.activeSegmentIndex;
-            const isBlind = displayMode === 'blind' && !peekedSegments[seg.id];
+              const isActive = idx === player.activeSegmentIndex;
+              const isBlind = displayMode === 'blind' && !peekedSegments[seg.id];
 
-            return (
-              <div
-                key={seg.id}
-                ref={(el) => {
-                  segmentRefs.current[idx] = el;
-                }}
-                onClick={() => player.seekToSegment(idx, true)}
-                className={`group relative rounded-2xl p-4 sm:p-5 md:p-6 transition-all duration-200 cursor-pointer overflow-hidden ${
-                  isActive
-                    ? 'bg-white border border-indigo-200/90 shadow-[0_8px_24px_-4px_rgba(79,70,229,0.12),0_2px_6px_-1px_rgba(79,70,229,0.08)] ring-1 ring-indigo-500/15'
-                    : 'bg-white/85 hover:bg-white border border-slate-200/80 hover:border-indigo-200/70 shadow-[0_1px_3px_rgba(0,0,0,0.02)] hover:shadow-sm'
-                }`}
-              >
-                {/* 激活句专有圆润普鲁士蓝垂直导轨 */}
-                {isActive && (
-                  <div className="absolute left-0 top-3 bottom-3 w-1.5 bg-gradient-to-b from-indigo-500 to-indigo-700 rounded-r-full shadow-sm shadow-indigo-500/30" />
-                )}
-
-                <div className="flex items-center justify-between mb-2.5">
-                  <div className="flex items-center gap-2">
-                    <button
-                      type="button"
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        player.playSegment(idx, 'single');
-                      }}
-                      title={`点击立即精听第 ${idx + 1} 句（播完即停，不改变当前连播设置）`}
-                      className={`w-7 h-7 rounded-full text-xs font-bold flex items-center justify-center transition-all cursor-pointer ${
-                        isActive
-                          ? 'bg-indigo-600 text-white shadow-xs ring-2 ring-indigo-200 scale-105'
-                          : 'bg-slate-100 text-slate-600 hover:bg-indigo-600 hover:text-white'
-                      }`}
-                    >
-                      {isActive ? (
-                        player.isPlaying ? (
-                          <Volume2 className="w-3.5 h-3.5 animate-pulse" />
-                        ) : (
-                          <Play className="w-3.5 h-3.5 fill-current ml-0.5" />
-                        )
-                      ) : (
-                        idx + 1
-                      )}
-                    </button>
-
-                    <button
-                      type="button"
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        player.playSegment(idx, 'single');
-                      }}
-                      title={`单独精听第 ${idx + 1} 句`}
-                      className={`inline-flex items-center gap-1 text-xs px-2 py-0.5 rounded-md font-semibold transition cursor-pointer ${
-                        isActive
-                          ? 'bg-indigo-100 text-indigo-800'
-                          : 'bg-slate-100 hover:bg-indigo-50 text-slate-600 hover:text-indigo-600'
-                      }`}
-                    >
-                      <Play className="w-3 h-3 fill-current" />
-                      <span>播此句</span>
-                    </button>
-
-                    {isActive && !player.isShadowingPause && (
-                      <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-700 bg-indigo-50/90 px-2 sm:px-2.5 py-0.5 rounded-full border border-indigo-200/70 shadow-2xs">
-                        <Volume2 className="w-3.5 h-3.5 animate-pulse text-indigo-600 shrink-0" />
-                        <span className="hidden sm:inline">
-                          {player.isLoopingSentence
-                            ? '单句循环精听中'
-                            : isWordLookupActive
-                            ? '当前朗读句 · 点词查音中'
-                            : player.playbackMode === 'single'
-                            ? '单句精听中 · 播完即停'
-                            : '连续原声播放中'}
-                        </span>
-                        <span className="sm:hidden">
-                          {player.isLoopingSentence
-                            ? '单句循环'
-                            : isWordLookupActive
-                            ? '点词查音'
-                            : player.playbackMode === 'single'
-                            ? '单句精听'
-                            : '原声朗读'}
-                        </span>
-                      </span>
-                    )}
-
-                    {isActive && player.isShadowingPause && (
-                      <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200 shadow-2xs">
-                        <Mic className="w-3.5 h-3.5 animate-bounce text-emerald-600" />
-                        <span>请开口跟读复述...</span>
-                      </span>
-                    )}
-                  </div>
-
-                  <div className="flex items-center gap-2">
-                    {displayMode === 'blind' && (
-                      <button
-                        onClick={(e) => togglePeekSegment(seg.id, e)}
-                        className="inline-flex items-center gap-1 text-xs px-2.5 py-1 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 font-medium transition cursor-pointer shadow-2xs"
-                      >
-                        {peekedSegments[seg.id] ? (
-                          <>
-                            <EyeOff className="w-3.5 h-3.5 text-slate-600" />
-                            <span>遮罩</span>
-                          </>
-                        ) : (
-                          <>
-                            <Eye className="w-3.5 h-3.5 text-slate-600" />
-                            <span>核对</span>
-                          </>
-                        )}
-                      </button>
-                    )}
-
-                    <button
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        toggleStarSegment(seg.id);
-                      }}
-                      title={isStarred ? '取消难句星标' : '标记为重点难句'}
-                      className={`p-1.5 rounded-lg transition cursor-pointer ${
-                        isStarred
-                          ? 'text-amber-500 bg-amber-50 hover:bg-amber-100 shadow-2xs'
-                          : 'text-slate-400 hover:text-amber-500 hover:bg-slate-100'
-                      }`}
-                    >
-                      <Star
-                        className="w-4 h-4"
-                        fill={isStarred ? 'currentColor' : 'none'}
-                      />
-                    </button>
-                  </div>
-                </div>
-
+              return (
                 <div
-                  className={`transition-all duration-200 ${
-                    isBlind ? 'blur-md select-none opacity-50' : ''
+                  key={seg.id}
+                  ref={(el) => {
+                    segmentRefs.current[idx] = el;
+                  }}
+                  onClick={() => player.seekToSegment(idx, true)}
+                  className={`group relative rounded-2xl p-5 sm:p-6 md:p-7 cursor-pointer overflow-hidden ${
+                    isActive ? 'bezel-card-active' : 'bezel-card'
                   }`}
                 >
-                  {renderGermanSentence(seg, isActive)}
+                  {/* 激活句左侧普鲁士青导轨 */}
+                  {isActive && (
+                    <div className="absolute left-0 top-4 bottom-4 w-[3.5px] bg-[#0F4C5C] rounded-r-full" />
+                  )}
 
-                  {(displayMode === 'bilingual' ||
-                    (displayMode === 'blind' && peekedSegments[seg.id]) ||
-                    displayMode === 'dictation') && (
-                    <p className="mt-3 text-sm text-slate-600 leading-relaxed font-normal">
-                      {seg.chinese}
-                    </p>
+                  <div className="flex items-center justify-between mb-3.5">
+                    <div className="flex items-center gap-2">
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          player.playSegment(idx, 'single');
+                        }}
+                        title={`点击立即精听第 ${idx + 1} 句（播完即停，不改变当前连播设置）`}
+                        className={`w-7 h-7 rounded-full text-xs font-semibold tabular-nums flex items-center justify-center transition-all duration-180 ease-editorial cursor-pointer active:scale-[0.94] ${
+                          isActive
+                            ? 'bg-[#0F4C5C] text-white shadow-[0_2px_8px_rgba(15,76,92,0.3)]'
+                            : 'bg-[#EFECE5] text-[#57534E] hover:bg-[#0F4C5C] hover:text-white'
+                        }`}
+                      >
+                        {isActive ? (
+                          player.isPlaying ? (
+                            <Volume2 className="w-3.5 h-3.5 animate-pulse" strokeWidth={1.9} />
+                          ) : (
+                            <Play className="w-3.5 h-3.5 fill-current ml-0.5" strokeWidth={1.75} />
+                          )
+                        ) : (
+                          idx + 1
+                        )}
+                      </button>
+
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          player.playSegment(idx, 'single');
+                        }}
+                        title={`单独精听第 ${idx + 1} 句`}
+                        className={`inline-flex items-center gap-1 text-[11px] px-2.5 py-1 rounded-full font-semibold whitespace-nowrap shrink-0 transition-all duration-180 ease-editorial cursor-pointer active:scale-[0.96] ${
+                          isActive
+                            ? 'bg-[#E8F1F2] text-[#0F4C5C] border border-[#B9D3D8]'
+                            : 'bg-[#F6F4EF] hover:bg-[#E8F1F2] text-[#57534E] hover:text-[#0F4C5C] border border-[#E5E0D5]'
+                        }`}
+                      >
+                        <Play className="w-2.5 h-2.5 fill-current shrink-0" />
+                        <span>播此句</span>
+                      </button>
+
+                      {isActive && !player.isShadowingPause && (
+                        <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold whitespace-nowrap shrink-0 text-[#0F4C5C] bg-[#E8F1F2]/90 px-2.5 py-0.5 rounded-full border border-[#B9D3D8]">
+                          <Volume2 className="w-3 h-3 animate-pulse text-[#0F4C5C] shrink-0" strokeWidth={1.9} />
+                          <span className="hidden sm:inline">
+                            {player.isLoopingSentence
+                              ? '单句循环精听中'
+                              : isWordLookupActive
+                              ? '当前朗读句 · 点词查音中'
+                              : player.playbackMode === 'single'
+                              ? '单句精听中 · 播完即停'
+                              : '连续原声播放中'}
+                          </span>
+                          <span className="sm:hidden">
+                            {player.isLoopingSentence
+                              ? '单句循环'
+                              : isWordLookupActive
+                              ? '点词查音'
+                              : player.playbackMode === 'single'
+                              ? '单句精听'
+                              : '原声朗读'}
+                          </span>
+                        </span>
+                      )}
+
+                      {isActive && player.isShadowingPause && (
+                        <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-[#245C46] bg-[#ECF5F0] px-2.5 py-0.5 rounded-full border border-[#C5DFD0]">
+                          <Mic className="w-3 h-3 animate-bounce text-[#2E6F56]" strokeWidth={1.9} />
+                          <span>请开口跟读复述...</span>
+                        </span>
+                      )}
+                    </div>
+
+                    <div className="flex items-center gap-1.5">
+                      {displayMode === 'blind' && (
+                        <button
+                          onClick={(e) => togglePeekSegment(seg.id, e)}
+                          className="inline-flex items-center gap-1 text-[11px] px-2.5 py-1 rounded-full bg-[#EFECE5] hover:bg-[#E5E0D5] text-[#44403C] border border-[#D6CFC2] font-medium transition-colors cursor-pointer"
+                        >
+                          {peekedSegments[seg.id] ? (
+                            <>
+                              <EyeOff className="w-3 h-3 text-[#57534E]" strokeWidth={1.75} />
+                              <span>遮罩</span>
+                            </>
+                          ) : (
+                            <>
+                              <Eye className="w-3 h-3 text-[#57534E]" strokeWidth={1.75} />
+                              <span>核对</span>
+                            </>
+                          )}
+                        </button>
+                      )}
+
+                      <button
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          toggleStarSegment(seg.id);
+                        }}
+                        title={isStarred ? '取消难句星标' : '标记为重点难句'}
+                        className={`p-1.5 rounded-lg transition-all duration-180 ease-editorial cursor-pointer active:scale-[0.94] ${
+                          isStarred
+                            ? 'text-[#C85A32] bg-[#FBF3E6] hover:bg-[#F6E6CE]'
+                            : 'text-[#A8A29E] hover:text-[#C85A32] hover:bg-[#EFECE5]/70'
+                        }`}
+                      >
+                        <Star
+                          className="w-4 h-4"
+                          strokeWidth={1.75}
+                          fill={isStarred ? 'currentColor' : 'none'}
+                        />
+                      </button>
+                    </div>
+                  </div>
+
+                  <div
+                    className={`transition-opacity duration-200 ${
+                      isBlind ? 'blur-md select-none opacity-45' : ''
+                    }`}
+                  >
+                    {renderGermanSentence(seg, isActive)}
+
+                    {(displayMode === 'bilingual' ||
+                      (displayMode === 'blind' && peekedSegments[seg.id]) ||
+                      displayMode === 'dictation') && (
+                      <p className="mt-3 text-[14px] text-[#57534E] leading-relaxed font-normal">
+                        {seg.chinese}
+                      </p>
+                    )}
+                  </div>
+
+                  {isBlind && (
+                    <div className="mt-3.5 inline-flex items-center justify-between gap-3 text-xs text-[#9A4B16] bg-[#FBF3E6] px-3.5 py-2 rounded-xl border border-[#EBD2AD] font-medium w-full sm:w-auto">
+                      <div className="flex items-center gap-1.5">
+                        <Sparkles className="w-3.5 h-3.5 text-[#C85A32] shrink-0" strokeWidth={1.75} />
+                        <span>盲听训练中：点击卡片可重新听句</span>
+                      </div>
+                      <button
+                        onClick={(e) => togglePeekSegment(seg.id, e)}
+                        className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-white hover:bg-[#F6E6CE] text-[#9A4B16] border border-[#EBD2AD] font-semibold transition-colors cursor-pointer text-[11px]"
+                      >
+                        <Eye className="w-3 h-3 text-[#9A4B16]" strokeWidth={1.75} />
+                        <span>核对原文</span>
+                      </button>
+                    </div>
                   )}
                 </div>
+              );
+            })
+          )}
 
-                {isBlind && (
-                  <div className="mt-3 inline-flex items-center justify-between gap-3 text-xs text-amber-800 bg-amber-50/90 px-3 py-1.5 rounded-xl border border-amber-200/80 font-medium w-full sm:w-auto shadow-2xs">
-                    <div className="flex items-center gap-1.5">
-                      <Sparkles className="w-3.5 h-3.5 text-amber-600 shrink-0" />
-                      <span>盲听训练中：点击卡片可重新听句</span>
-                    </div>
-                    <button
-                      onClick={(e) => togglePeekSegment(seg.id, e)}
-                      className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-white hover:bg-amber-100 text-amber-900 border border-amber-300 font-semibold transition cursor-pointer text-[11px] shadow-2xs"
-                    >
-                      <Eye className="w-3 h-3 text-amber-700" />
-                      <span>核对原文</span>
-                    </button>
-                  </div>
-                )}
-              </div>
-            );
-          })
-        )}
+          {onlyStarred && trackStarredCount === 0 && (
+            <div className="text-center py-16 text-[#78716C] text-sm">
+              本篇暂无星标难句，点击句子右上角星标即可加入难句本。
+            </div>
+          )}
+        </div>
       </div>
     </main>
   );

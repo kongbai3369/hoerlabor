@@ -9,12 +9,12 @@ export type EngineMode = 'audio' | 'tts';
 export type SourceCategory = 'exam' | 'news' | 'podcast' | 'authentic' | 'custom';
 
 export const LEVEL_BADGE_STYLE: Record<CefrLevel, string> = {
-  A1: 'bg-emerald-50 text-emerald-700 border-emerald-300/80',
-  A2: 'bg-teal-50 text-teal-700 border-teal-300/80',
-  B1: 'bg-sky-50 text-sky-700 border-sky-300/80',
-  B2: 'bg-indigo-50 text-indigo-700 border-indigo-300/80',
-  C1: 'bg-purple-50 text-purple-700 border-purple-300/80',
-  TestDaF: 'bg-amber-50 text-amber-800 border-amber-300/80',
+  A1: 'bg-[#ECF5F0] text-[#245C46] border-[#C5DFD0]',
+  A2: 'bg-[#E8F3F1] text-[#1D5E5C] border-[#BBDAD5]',
+  B1: 'bg-[#EAF1F6] text-[#1E5372] border-[#C1D7E6]',
+  B2: 'bg-[#E8F1F2] text-[#0F4C5C] border-[#B9D3D8]',
+  C1: 'bg-[#F4EEF4] text-[#6D3B6E] border-[#DCC8DD]',
+  TestDaF: 'bg-[#FBF3E6] text-[#9A4B16] border-[#EBD2AD]',
 };
 
 export const SOURCE_CATEGORY_META: Record<
@@ -47,7 +47,7 @@ export function getSourceDisplayInfo(
       label: '歌德学院官网真题',
       shortLabel: '歌德真题',
       category: trackOrSource.sourceCategory || 'exam',
-      badgeClass: 'bg-emerald-50 text-emerald-800 border-emerald-300',
+      badgeClass: 'bg-[#ECF5F0] text-[#245C46] border-[#C5DFD0]',
       iconKey: 'award',
     };
   }
@@ -56,7 +56,7 @@ export function getSourceDisplayInfo(
       label: '德福官网官方真题',
       shortLabel: '德福真题',
       category: trackOrSource.sourceCategory || 'exam',
-      badgeClass: 'bg-amber-50 text-amber-900 border-amber-300',
+      badgeClass: 'bg-[#FBF3E6] text-[#9A4B16] border-[#EBD2AD]',
       iconKey: 'graduation',
     };
   }
@@ -65,7 +65,7 @@ export function getSourceDisplayInfo(
       label: 'telc 官方真题',
       shortLabel: 'telc 真题',
       category: trackOrSource.sourceCategory || 'exam',
-      badgeClass: 'bg-cyan-50 text-cyan-800 border-cyan-300',
+      badgeClass: 'bg-[#E8F3F5] text-[#1A5A69] border-[#BDDCE3]',
       iconKey: 'award',
     };
   }
@@ -74,7 +74,7 @@ export function getSourceDisplayInfo(
       label: 'ÖSD 奥地利真题',
       shortLabel: 'ÖSD 真题',
       category: trackOrSource.sourceCategory || 'exam',
-      badgeClass: 'bg-rose-50 text-rose-800 border-rose-300',
+      badgeClass: 'bg-[#FCF0EE] text-[#9C3B30] border-[#ECCAC5]',
       iconKey: 'award',
     };
   }
@@ -83,7 +83,7 @@ export function getSourceDisplayInfo(
       label: 'DSH 高校入学真题',
       shortLabel: 'DSH 真题',
       category: trackOrSource.sourceCategory || 'exam',
-      badgeClass: 'bg-orange-50 text-orange-800 border-orange-300',
+      badgeClass: 'bg-[#FBF1EA] text-[#A24923] border-[#EDD1BE]',
       iconKey: 'graduation',
     };
   }
@@ -92,7 +92,7 @@ export function getSourceDisplayInfo(
       label: 'Nachrichtenleicht 简明新闻',
       shortLabel: '简明新闻',
       category: trackOrSource.sourceCategory || 'news',
-      badgeClass: 'bg-sky-50 text-sky-800 border-sky-300',
+      badgeClass: 'bg-[#EAF1F6] text-[#1E5372] border-[#C1D7E6]',
       iconKey: 'newspaper',
     };
   }
@@ -101,7 +101,7 @@ export function getSourceDisplayInfo(
       label: src.length > 3 ? src : 'DW 德国之声',
       shortLabel: sLower.includes('langsam') ? 'DW 慢速新闻' : 'DW 德国之声',
       category: trackOrSource.sourceCategory || 'news',
-      badgeClass: 'bg-blue-50 text-blue-800 border-blue-300',
+      badgeClass: 'bg-[#E8F1F2] text-[#0F4C5C] border-[#B9D3D8]',
       iconKey: 'radio',
     };
   }
@@ -110,7 +110,7 @@ export function getSourceDisplayInfo(
       label: 'Tagesschau 简明新闻',
       shortLabel: 'Tagesschau',
       category: trackOrSource.sourceCategory || 'news',
-      badgeClass: 'bg-indigo-50 text-indigo-800 border-indigo-300',
+      badgeClass: 'bg-[#EEF0F6] text-[#2F456E] border-[#C9D2E6]',
       iconKey: 'newspaper',
     };
   }
@@ -119,7 +119,7 @@ export function getSourceDisplayInfo(
       label: 'Slow German 慢速播客',
       shortLabel: 'Slow German',
       category: trackOrSource.sourceCategory || 'podcast',
-      badgeClass: 'bg-purple-50 text-purple-800 border-purple-300',
+      badgeClass: 'bg-[#F4EEF4] text-[#6D3B6E] border-[#DCC8DD]',
       iconKey: 'podcast',
     };
   }
@@ -128,7 +128,7 @@ export function getSourceDisplayInfo(
       label: 'Deutschlandfunk 电台',
       shortLabel: 'DLF 广播',
       category: trackOrSource.sourceCategory || 'podcast',
-      badgeClass: 'bg-slate-100 text-slate-800 border-slate-300',
+      badgeClass: 'bg-[#EFECE5] text-[#44403C] border-[#D6CFC2]',
       iconKey: 'radio',
     };
   }
@@ -137,7 +137,7 @@ export function getSourceDisplayInfo(
       label: 'Audio-Lingua 母语口语',
       shortLabel: 'Audio-Lingua',
       category: trackOrSource.sourceCategory || 'authentic',
-      badgeClass: 'bg-teal-50 text-teal-800 border-teal-300',
+      badgeClass: 'bg-[#E8F3F1] text-[#1D5E5C] border-[#BBDAD5]',
       iconKey: 'mic',
     };
   }
@@ -146,7 +146,7 @@ export function getSourceDisplayInfo(
     label: src || '自定义语料',
     shortLabel: src || '自定义',
     category: trackOrSource.sourceCategory || 'custom',
-    badgeClass: 'bg-slate-100 text-slate-700 border-slate-300',
+    badgeClass: 'bg-[#EFECE5] text-[#57534E] border-[#D6CFC2]',
     iconKey: 'user',
   };
 }
